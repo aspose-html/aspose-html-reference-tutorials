@@ -71,7 +71,7 @@ Nếu bạn đã đáp ứng các mục trên, tuyệt vời—bắt đầu thô
 Điều đầu tiên bạn cần là gói Aspose.HTML chính thức. Nó bao gồm mọi công việc nặng (phân tích, xử lý CSS, nhúng hình ảnh) để bạn không phải tự làm lại.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Sử dụng môi trường ảo (`python -m venv venv`) để cô lập phụ thuộc khỏi các gói site‑packages toàn cục. Điều này tránh xung đột phiên bản sau này.

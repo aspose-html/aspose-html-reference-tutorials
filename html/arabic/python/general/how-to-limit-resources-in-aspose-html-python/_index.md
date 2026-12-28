@@ -70,7 +70,7 @@ url: /ar/python/general/how-to-limit-resources-in-aspose-html-python/
 - حزمة `aspose-html` مثبتة:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 إذا كنت تستخدم بيئة افتراضية (مستحسن جدًا)، فعّلها أولاً—بدون عناء.

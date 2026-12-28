@@ -49,7 +49,7 @@ Trabalhar com fontes HTML massivas frequentemente gera erros de recursão profun
 Pré-requisitos:
 
 * Python 3.8 ou superior.  
-* Aspose.HTML for Python via .NET (instale com `pip install aspose-html`).  
+* Aspose.HTML for Python via .NET (instale com `pip install aspose-html-net`).  
 * Um arquivo de licença válido do Aspose.HTML (opcional, mas recomendado para produção).  
 
 ---

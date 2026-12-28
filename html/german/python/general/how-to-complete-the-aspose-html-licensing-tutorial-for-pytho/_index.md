@@ -64,7 +64,7 @@ Bevor Sie das **aspose html licensing tutorial** starten, stellen Sie sicher, da
 
 * Eine gültige Aspose.HTML‑Lizenzdatei (`Aspose.HTML.Python.via.NET.lic`).  
 * Python 3.8 oder neuer, installiert auf einem Rechner mit der .NET‑Laufzeit (das Tutorial geht von .NET 6+ aus).  
-* Das Paket `aspose.html`, installiert via `pip install aspose-html`.  
+* Das Paket `aspose.html`, installiert via `pip install aspose-html-net`.  
 * Grundlegende Kenntnisse von Python‑Importen und Ausnahmebehandlung.
 
 > **Pro‑Tipp:** Bewahren Sie die Lizenzdatei außerhalb Ihres Source‑Control‑Verzeichnisses auf, um eine versehentliche Offenlegung des Schlüssels zu vermeiden.

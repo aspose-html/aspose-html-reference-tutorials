@@ -44,7 +44,7 @@ Kütüphaneyi lisanslamaktan kaynak yönetimini yapılandırmaya, PDF'yi kaydetm
 ## Önkoşullar
 
 * Python 3.8 ve üzeri yüklü.
-* `aspose.html` paketi (`pip install aspose-html`) – bu, Python için resmi Aspose.HTML SDK'sıdır (.NET üzerinden).
+* `aspose.html` paketi (`pip install aspose-html-net`) – bu, Python için resmi Aspose.HTML SDK'sıdır (.NET üzerinden).
 * Geçerli bir Aspose.HTML lisans dosyası (değerlendirme modu için isteğe bağlı).
 * Dönüştürmek istediğiniz bir HTML dosyası (`large_page.html`).
 
@@ -56,7 +56,7 @@ Kütüphaneyi lisanslamaktan kaynak yönetimini yapılandırmaya, PDF'yi kaydetm
 
 ```python
 # Install the SDK (run once in your terminal)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the Aspose.HTML namespace
 from aspose.html import License, HTMLDocument, ResourceHandlingOptions, PdfSaveOptions, MarkdownSaveOptions, Converter

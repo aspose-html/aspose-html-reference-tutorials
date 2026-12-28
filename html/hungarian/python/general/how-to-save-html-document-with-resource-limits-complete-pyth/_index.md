@@ -83,7 +83,7 @@ Ebben az útmutatóban egy gyakorlati, vég‑től‑végig megoldást mutatunk 
 ### Előfeltételek
 
 - Python 3.8 vagy újabb telepítve.  
-- Aspose.HTML for Python csomag (`pip install aspose-html`).  
+- Aspose.HTML for Python csomag (`pip install aspose-html-net`).  
 - A feldolgozni kívánt HTML fájl helyi másolata (pl. `big_site.html`).  
 - Alapvető ismeretek a Python szkriptek írásáról (haladó tudás nem szükséges).
 
@@ -226,7 +226,7 @@ Nyisd meg a generált fájlt egy böngészőben – észre fogod venni, hogy a h
 | **Körkörös importok** | A CSS A importálja a B‑t, ami újra importálja az A‑t, végtelen ciklust okozva. | Az Aspose.HTML felismeri a ciklusokat, de alacsony `max_handling_depth`‑el (pl. 2) megakadályozható a túlzott feldolgozás. |
 | **Nagy beágyazott képek** | Ha később `opts.embed_images = True`‑t állítod, a nagy képek felrobbanthatják a fájlméretet. | Méretezd vagy tömörítsd a képeket a beágyazás előtt, vagy tartsd őket külsőként. |
 | **Helytelen útvonalelválasztók** | Windows‑háttérslash (`\`) használata nyers stringek nélkül escape‑karakter hibákat okoz. | Használj nyers stringet (`r"C:\path\file.html"`) vagy előre‑döntött perjeleket (`/`). |
-| **Verzióeltérés** | Régebbi Aspose.HTML verziók nem tartalmazzák a `max_handling_depth`‑et. | Frissíts a `pip install --upgrade aspose-html` paranccsal. |
+| **Verzióeltérés** | Régebbi Aspose.HTML verziók nem tartalmazzák a `max_handling_depth`‑et. | Frissíts a `pip install --upgrade aspose-html-net` paranccsal. |
 
 ### Mikor növeld a `max_handling_depth`‑et
 

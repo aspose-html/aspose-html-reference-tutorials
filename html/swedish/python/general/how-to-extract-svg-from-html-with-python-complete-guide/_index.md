@@ -54,7 +54,7 @@ I den här handledningen visar vi dig exakt **how to extract SVG** med Aspose.HT
 ## Vad du behöver
 
 * Python 3.8+ (koden använder f‑strings, så 3.6+ är det absoluta minimumet)
-* `pip install aspose-html` – det kommersiella biblioteket som driver vår HTML‑parsing
+* `pip install aspose-html-net` – det kommersiella biblioteket som driver vår HTML‑parsing
 * En mapp med en `input.html`‑fil som innehåller de SVG‑filer du vill hämta
 * Skrivbehörighet till utmatningskatalogen (vi kallar den `YOUR_DIRECTORY`)
 

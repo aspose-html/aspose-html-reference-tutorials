@@ -72,7 +72,7 @@ A licenc alkalmazása az első lépés, mielőtt bármely Aspose.HTML funkciót,
 Mielőtt elkezdené, győződjön meg róla, hogy rendelkezik:
 
 - Python 3.8 vagy újabb verzióval.
-- Az **Aspose.HTML for .NET** csomaggal, amely telepíthető a `pip install aspose-html` paranccsal.
+- Az **Aspose.HTML for .NET** csomaggal, amely telepíthető a `pip install aspose-html-net` paranccsal.
 - Érvényes Aspose.HTML licencfájllal (`Aspose.HTML.Python.via.NET.lic`).
 - Alapvető ismeretekkel a Python import rendszeréről.
 

@@ -95,7 +95,7 @@ print(f"✅ Conversion complete: '{output_path}' has been created.")
 打开终端并运行：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *该包包含本机二进制文件，首次安装可能需要几秒钟。*  
@@ -174,7 +174,7 @@ Converter.convert(input_path, output_path, options)
 |------|------|----------|
 | 图像未显示 | 相对 `src` 路径指向工作文件夹之外 | 使用绝对路径或将资源复制到与 HTML 文件相同的目录 |
 | CSS 样式缺失 | 外部样式表 URL 被防火墙阻止 | 将样式表下载到本地并使用相对路径引用 |
-| Converter 抛出 `ImportError` | 当前环境未安装 Aspose.HTML | 在激活的虚拟环境中重新运行 `pip install aspose-html` |
+| Converter 抛出 `ImportError` | 当前环境未安装 Aspose.HTML | 在激活的虚拟环境中重新运行 `pip install aspose-html-net` |
 | PDF 文件体积过大 | 嵌入的字体未进行子集化 | 若仅需标准字体，可设置 `options.embed_fonts = False` |
 
 **专业提示：** 在批量转换多个文件时，将转换调用包装在 `try / except` 块中，以记录失败而不中断整个过程。

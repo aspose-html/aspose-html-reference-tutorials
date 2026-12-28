@@ -57,7 +57,7 @@ Než se pustíme dál, ujistěte se, že máte:
 - Balíček `aspose.html` (nebo libovolnou knihovnu, která poskytuje `HTMLSaveOptions`, `HTMLDocument` a `ResourceHandlingOptions`). Nainstalujte jej pomocí:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - Velký HTML soubor, který chcete zpracovat (příklad používá `input.html` ve složce nazvané `YOUR_DIRECTORY`).  

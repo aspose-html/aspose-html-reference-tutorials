@@ -56,7 +56,7 @@ Bu öğreticide, Python için Aspose.HTML kütüphanesini kullanarak **SVG nası
 ## Gereksinimler
 
 * Python 3.8+ (kod f‑string kullanıyor, bu yüzden 3.6+ en düşük gereksinimdir)
-* `pip install aspose-html` – HTML ayrıştırmamızı sağlayan ticari kütüphane
+* `pip install aspose-html-net` – HTML ayrıştırmamızı sağlayan ticari kütüphane
 * `input.html` dosyasını içeren ve çıkarmak istediğiniz SVG'leri barındıran bir klasör
 * Çıktı dizinine yazma izni (biz ona `YOUR_DIRECTORY` diyeceğiz)
 

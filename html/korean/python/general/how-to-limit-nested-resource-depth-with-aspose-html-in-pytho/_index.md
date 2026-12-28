@@ -71,7 +71,7 @@ Aspose.HTML으로 HTML을 변환하면서 **중첩 리소스 깊이를 제한**�
 ## 사전 요구 사항
 
 - Python 3.8 이상 설치  
-- `aspose.html` 패키지 (`pip install aspose-html`)  
+- `aspose.html` 패키지 (`pip install aspose-html-net`)  
 - Aspose.HTML 변환 워크플로우에 대한 기본적인 이해  
 
 이 항목들은 아래 예제에 필요한 유일한 종속성입니다.

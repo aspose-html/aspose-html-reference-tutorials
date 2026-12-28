@@ -58,7 +58,7 @@ url: /ru/python/general/how-to-extract-svg-from-html-with-python-complete-guide/
 Прежде чем погрузиться, убедитесь, что у вас есть:
 
 * Python 3.8+ (код использует f‑строки, так что минимум 3.6)
-* `pip install aspose-html` – коммерческая библиотека, обеспечивающая наш парсинг HTML
+* `pip install aspose-html-net` – коммерческая библиотека, обеспечивающая наш парсинг HTML
 * Папка с файлом `input.html`, содержащим SVG, которые нужно извлечь
 * Права записи в каталог вывода (мы назовём его `YOUR_DIRECTORY`)
 

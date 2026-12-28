@@ -64,7 +64,7 @@ Der Leitfaden führt Sie durch jeden erforderlichen Schritt, vom Laden des Quell
 - Eine aktive Aspose.HTML for Python Lizenz (oder eine kostenlose Testversion). Installieren Sie das Paket mit:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - Eine Beispiel‑HTML‑Datei (`sample.html`) in einem bekannten Verzeichnis, z. B. `YOUR_DIRECTORY/`.

@@ -57,7 +57,7 @@ En este tutorial recorreremos todo el proceso: cargar un archivo HTML, configura
 ## Lo que necesitarás
 
 - Python 3.9+ (el ejemplo usa la biblioteca Aspose.HTML para Python, pero los conceptos se aplican a cualquier API similar)
-- Paquete `aspose.html` instalado (`pip install aspose-html`)
+- Paquete `aspose.html` instalado (`pip install aspose-html-net`)
 - Un archivo HTML de muestra (lo llamaremos `sample.html`) colocado en una carpeta a la que puedas referenciar
 - Un editor de texto o IDE de tu elección
 

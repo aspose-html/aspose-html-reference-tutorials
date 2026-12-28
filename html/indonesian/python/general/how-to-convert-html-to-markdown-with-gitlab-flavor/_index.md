@@ -73,7 +73,7 @@ Sebelum memulai, pastikan Anda memiliki:
 | Persyaratan | Alasan |
 |-------------|--------|
 | Python ≥ 3.8 | Diperlukan untuk paket Aspose.HTML Python. |
-| `aspose.html` package | Menyediakan `HTMLDocument`, `MarkdownSaveOptions`, dan `Converter`. Instal dengan `pip install aspose-html`. |
+| `aspose.html` package | Menyediakan `HTMLDocument`, `MarkdownSaveOptions`, dan `Converter`. Instal dengan `pip install aspose-html-net`. |
 | An HTML source file (e.g., `article.html`) | File sumber HTML (misalnya `article.html`) |
 | Write permission to the output directory | Izin menulis ke direktori output |
 
@@ -82,7 +82,7 @@ Sebelum memulai, pastikan Anda memiliki:
 ## Install the Aspose.HTML Python package
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paket ini menyertakan binary native untuk Windows, macOS, dan Linux, sehingga tidak diperlukan pustaka sistem tambahan.

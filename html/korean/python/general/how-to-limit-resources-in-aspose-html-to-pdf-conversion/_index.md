@@ -74,7 +74,7 @@ Aspose로 HTML을 PDF로 변환할 때 **리소스를 제한하는 방법**이 �
 
 - Python 3.8+이 설치되어 있어야 합니다(코드는 공식 Aspose.HTML for Python 라이브러리를 사용합니다).
 - Aspose.HTML for Python 라이선스 또는 유효한 평가 키.
-- `aspose-html` 패키지가 설치되어 있어야 합니다(`pip install aspose-html`).
+- `aspose-html` 패키지가 설치되어 있어야 합니다(`pip install aspose-html-net`).
 - 외부 CSS/JS/이미지를 참조하는 샘플 HTML 파일(`complex_page.html`)—보통 깊은 리소스 재귀를 일으키는 파일.
 
 그게 전부입니다—무거운 프레임워크도, Docker도 필요 없습니다. 순수 Python과 Aspose만 있으면 됩니다.
@@ -84,7 +84,7 @@ Aspose로 HTML을 PDF로 변환할 때 **리소스를 제한하는 방법**이 �
 먼저 PyPI에서 라이브러리를 가져옵니다. 터미널을 열고 다음을 실행하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 가상 환경(`python -m venv venv`)을 사용하면 프로젝트 의존성을 깔끔하게 관리할 수 있습니다.

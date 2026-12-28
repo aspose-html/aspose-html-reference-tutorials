@@ -73,7 +73,7 @@ Vše předpokládá, že již máte platný licenční soubor Aspose.HTML (`Aspo
 Než budete moci **apply Aspose license**, musí být přítomna podkladová knihovna. Nejjednodušší cesta je použít `pip` s Aspose‑HTML kolečkem, které zabaluje .NET sestavení.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Pokud pracujete ve virtuálním prostředí (vřele doporučeno), nejprve jej aktivujte. Tím izolujete závislosti a vyhnete se konfliktům verzí s jinými projekty.

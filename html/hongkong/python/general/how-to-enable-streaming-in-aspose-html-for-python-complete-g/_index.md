@@ -37,7 +37,7 @@ url: /zh-hant/python/general/how-to-enable-streaming-in-aspose-html-for-python-c
 ## 前置條件
 
 - Python 3.8+（建議使用最新的 3.x 版本）  
-- `aspose.html` 套件已安裝（`pip install aspose-html`）  
+- `aspose.html` 套件已安裝（`pip install aspose-html-net`）  
 - 足夠的磁碟空間以存放輸入與輸出檔案  
 
 如果你已具備上述條件，讓我們開始吧。
@@ -49,7 +49,7 @@ url: /zh-hant/python/general/how-to-enable-streaming-in-aspose-html-for-python-c
 在執行任何程式碼之前，你需要先安裝此函式庫。打開終端機並輸入：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 接著匯入我們將會使用的類別：

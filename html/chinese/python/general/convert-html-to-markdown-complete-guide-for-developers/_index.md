@@ -65,7 +65,7 @@ url: /zh/python/general/convert-html-to-markdown-complete-guide-for-developers/
 1. **Python 3.8+** 已安装（该库兼容任何现代解释器）。
 2. **Aspose.HTML for Python via .NET** 已安装。你可以使用以下方式获取：
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 3. 一个输入 HTML 文件（例如 `input.html`），放置在可引用的文件夹中。
 

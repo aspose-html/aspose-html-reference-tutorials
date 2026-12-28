@@ -58,7 +58,7 @@ Tratteremo anche il *perché* di ogni passaggio così potrai adattare il modello
 ## Prerequisiti
 
 - Python 3.8+ installato  
-- Pacchetto `aspose.html` (`pip install aspose-html`)  
+- Pacchetto `aspose.html` (`pip install aspose-html-net`)  
 - Familiarità di base con il markup SVG (un rettangolo è sufficiente per iniziare)  
 - Una cartella vuota dove vivranno i file generati (sostituisci `YOUR_DIRECTORY` nel codice)
 

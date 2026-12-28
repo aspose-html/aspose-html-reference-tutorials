@@ -70,7 +70,7 @@ Python 프로젝트에서 **Aspose.HTML 라이선스 파일을 적용**해야 �
 시작하기 전에 다음을 확인하세요:
 
 * Python 3.8 이상 설치
-* `pip install aspose-html` 로 **Aspose.HTML for Python via .NET** 패키지(`aspose-html`)를 설치
+* `pip install aspose-html-net` 로 **Aspose.HTML for Python via .NET** 패키지(`aspose-html`)를 설치
 * 코드가 읽을 수 있는 위치에 유효한 라이선스 파일(`Aspose.HTML.Python.via.NET.lic`)을 배치
 * Aspose.HTML 버전과 일치하는 .NET 런타임(패키지 설치 프로그램이 보통 처리함)
 

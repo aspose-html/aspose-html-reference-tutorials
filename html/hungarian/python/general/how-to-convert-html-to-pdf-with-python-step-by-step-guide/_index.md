@@ -58,7 +58,7 @@ Ebben az útmutatóban végigvezetünk mindenen, amit tudnod kell a **PDF létre
 Mielőtt belemerülnénk a kódba, győződj meg róla, hogy a következőkkel rendelkezel:
 
 - **Python 3.8+** telepítve a gépeden (a szkript Windows, macOS és Linux rendszereken működik).  
-- **Aspose.HTML for Python via .NET** – telepítheted a `pip install aspose-html` paranccsal.  
+- **Aspose.HTML for Python via .NET** – telepítheted a `pip install aspose-html-net` paranccsal.  
 - **Érvényes Aspose.HTML licenc** vagy használhatod a kiértékelési verziót (vízjelek jelennek meg).  
 - **HTML fájl**, amelyet konvertálni szeretnél (ezt `input.html`‑nek hívjuk).  
 - Egy mappa, ahol írási jogosultsággal rendelkezel a kimeneti PDF‑hez (`output.pdf`).
@@ -70,7 +70,7 @@ Ha bármelyik ismeretlennek tűnik, ne aggódj – pontosan megmutatom, hogyan �
 Először nyiss egy terminált és futtasd:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Egy ilyesmit kell látnod:

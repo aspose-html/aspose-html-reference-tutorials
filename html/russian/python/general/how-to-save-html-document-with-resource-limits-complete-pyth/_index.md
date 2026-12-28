@@ -82,7 +82,7 @@ url: /ru/python/general/how-to-save-html-document-with-resource-limits-complete-
 ### Предварительные требования
 
 - Установлен Python 3.8 или новее.  
-- Пакет Aspose.HTML для Python (`pip install aspose-html`).  
+- Пакет Aspose.HTML для Python (`pip install aspose-html-net`).  
 - Локальная копия HTML‑файла, который нужно обработать (например, `big_site.html`).  
 - Базовые знания скриптинга на Python (не требуется продвинутый уровень).
 
@@ -225,7 +225,7 @@ Saved limited HTML to 'YOUR_DIRECTORY/big_site_limited.html' with max depth 3.
 | **Циклические импорты** | CSS A импортирует B, а B — снова A, вызывая бесконечный цикл. | Aspose.HTML обнаруживает циклы, но низкое значение `max_handling_depth` (например, 2) предотвращает «разъедающие» процессы. |
 | **Большие встроенные изображения** | При включении `opts.embed_images = True` крупные изображения раздувают размер файла. | Сжмите или уменьшите изображения перед встраиванием, либо оставьте их внешними. |
 | **Неправильные разделители путей** | Использование обратных слешей (`\`) в Windows без raw‑строк приводит к ошибкам экранирования. | Применяйте raw‑строки (`r"C:\path\file.html"`) или прямые слеши (`/`). |
-| **Несоответствие версий** | Старые версии Aspose.HTML не поддерживают `max_handling_depth`. | Обновите пакет командой `pip install --upgrade aspose-html`. |
+| **Несоответствие версий** | Старые версии Aspose.HTML не поддерживают `max_handling_depth`. | Обновите пакет командой `pip install --upgrade aspose-html-net`. |
 
 ### Когда стоит увеличить `max_handling_depth`
 

@@ -78,7 +78,7 @@ Ebben az útmutatóban megtanulod, hogyan **tölts be nagy html dokumentum** fá
 Mielőtt elkezdenéd, győződj meg róla, hogy rendelkezel a következőkkel:
 
 * Python 3.8 vagy újabb telepítve.
-* Az Aspose.HTML for Python könyvtár (`aspose-html`) telepítve a `pip install aspose-html` paranccsal.
+* Az Aspose.HTML for Python könyvtár (`aspose-html`) telepítve a `pip install aspose-html-net` paranccsal.
 * Egy nagy méretű HTML fájl (pl. `bigpage.html`), amely beágyazott erőforrásokat tartalmaz, mint képek, CSS vagy iframe-ek.
 
 Ha bármelyik elem hiányzik, először telepítsd azt; az alábbi lépések feltételezik, hogy a környezet készen áll.

@@ -55,7 +55,7 @@ Bu önkoşullar, **html to pdf tutorial**'ın Windows, macOS veya Linux'ta sorun
 
 ```bash
 # Install the Aspose.HTML package from PyPI
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Yukarıdaki komutu çalıştırmak, `aspose.html` modülünü Python ortamınıza ekler. Kurulumdan sonra, **aspose html converter**'ın çekirdeği olan `Converter` sınıfını içe aktarabilirsiniz.

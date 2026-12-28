@@ -31,7 +31,7 @@ schemas:
     text: '- Python 3.8 or newer installed on your machine. - A modest amount of familiarity
       with the command line. - The `aspose.html` (or similar) package that provides
       `HTMLDocument`, `MarkdownSaveOptions`, and `MarkdownFeatures`. If you don’t
-      have it yet, you can install it with `pip install aspose-html`.'
+      have it yet, you can install it with `pip install aspose-html-net`.'
   - name: Missing Source File
     text: 'If the source HTML file is missing, `HTMLDocument` throws a `FileNotFoundError`.
       Wrap the load step in a `try/except` block to give a friendly message:'
@@ -82,7 +82,7 @@ I den här guiden visar vi dig ett praktiskt sätt att **konvertera html till ma
 
 - Python 3.8 eller nyare installerat på din maskin.
 - En viss förtrogenhet med kommandoraden.
-- Paketet `aspose.html` (eller liknande) som tillhandahåller `HTMLDocument`, `MarkdownSaveOptions` och `MarkdownFeatures`. Om du inte har det ännu kan du installera det med `pip install aspose-html`.
+- Paketet `aspose.html` (eller liknande) som tillhandahåller `HTMLDocument`, `MarkdownSaveOptions` och `MarkdownFeatures`. Om du inte har det ännu kan du installera det med `pip install aspose-html-net`.
 
 > **Proffstips:** Om du använder en virtuell miljö (starkt rekommenderat), aktivera den innan du installerar paketet för att hålla dina beroenden prydliga.
 
@@ -94,7 +94,7 @@ Först, låt oss få biblioteket på plats. Kodexemplet nedan visar de exakta im
 
 ```python
 # Install the library (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, MarkdownFeatures
 ```
@@ -182,7 +182,7 @@ När vi sätter ihop allt, här är ett färdigt skript som täcker installation
 # how_to_export_html.py – Export HTML to Markdown
 # -------------------------------------------------
 
-# pip install aspose-html   # Uncomment if needed
+# pip install aspose-html-net   # Uncomment if needed
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, MarkdownFeatures
 import sys

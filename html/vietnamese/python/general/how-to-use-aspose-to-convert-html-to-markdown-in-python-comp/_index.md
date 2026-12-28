@@ -53,7 +53,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ thực tế cho
 ## Những gì bạn sẽ cần
 
 - Python 3.8 hoặc mới hơn (code cũng hoạt động với 3.10+)
-- Gói `aspose.html` – cài đặt bằng `pip install aspose-html`
+- Gói `aspose.html` – cài đặt bằng `pip install aspose-html-net`
 - Một tệp HTML đơn giản mà bạn muốn chuyển đổi (chúng ta sẽ gọi nó là `sample.html`)
 - Một IDE hoặc trình soạn thảo văn bản (VS Code, PyCharm, hoặc thậm chí một tệp `.py` thuần)
 

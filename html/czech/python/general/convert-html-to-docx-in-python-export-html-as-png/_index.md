@@ -73,7 +73,7 @@ Pokud vám některý z těchto bodů není známý, pozastavte se zde a vše nas
 Nejprve nainstalujte balíček z PyPI. Otevřete terminál (nebo příkazový řádek) a spusťte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Použijte virtuální prostředí (`python -m venv venv`) k izolaci závislostí. To zabraňuje konfliktům verzí s ostatními projekty.

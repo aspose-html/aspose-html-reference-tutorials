@@ -35,7 +35,7 @@ url: /ja/python/general/how-to-enable-streaming-in-aspose-html-for-python-comple
 ## 前提条件
 
 - Python 3.8以上（最新の3.x系が推奨）  
-- `aspose.html` パッケージがインストール済み（`pip install aspose-html`）  
+- `aspose.html` パッケージがインストール済み（`pip install aspose-html-net`）  
 - 入出力ファイル用に十分なディスク容量  
 
 これらが揃っていれば、さっそく始めましょう。
@@ -47,7 +47,7 @@ url: /ja/python/general/how-to-enable-streaming-in-aspose-html-for-python-comple
 コードを実行する前にライブラリが必要です。ターミナルを開いて次のコマンドを入力してください。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 次に、使用するクラスをインポートします。

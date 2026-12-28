@@ -70,7 +70,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 - Gói `aspose-html` đã được cài đặt:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Nếu bạn đang sử dụng môi trường ảo (được khuyến nghị mạnh mẽ), hãy kích hoạt nó trước—không có gì phức tạp.

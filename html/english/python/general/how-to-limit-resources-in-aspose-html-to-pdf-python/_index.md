@@ -72,7 +72,7 @@ In this guide we’ll walk through a complete, runnable example that shows **how
 First things first. If you haven’t already, pull the package from PyPI:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Use a virtual environment (`python -m venv venv`) to keep dependencies isolated. It prevents version clashes, especially if you juggle multiple PDF libraries.

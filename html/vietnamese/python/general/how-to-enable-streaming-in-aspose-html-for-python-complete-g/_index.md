@@ -39,7 +39,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua các bước chính xác để
 ## Yêu Cầu Trước
 
 - Python 3.8+ (phiên bản 3.x mới nhất được ưu tiên)  
-- `aspose.html` package đã được cài đặt (`pip install aspose-html`)  
+- `aspose.html` package đã được cài đặt (`pip install aspose-html-net`)  
 - Một lượng không gian đĩa vừa đủ cho các tệp đầu vào và đầu ra  
 
 Nếu bạn đã có những thứ này, hãy bắt đầu.
@@ -51,7 +51,7 @@ Nếu bạn đã có những thứ này, hãy bắt đầu.
 Trước khi bất kỳ mã nào chạy, bạn cần thư viện. Mở terminal và gõ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Tiếp theo, nhập các lớp chúng ta sẽ sử dụng:

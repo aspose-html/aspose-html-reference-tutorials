@@ -65,7 +65,7 @@ Du får också lära dig **hur du konverterar HTML** med fin‑granulär kontrol
 ## Vad du behöver
 
 - Python 3.9 eller nyare  
-- `aspose-html`‑paketet (`pip install aspose-html`)  
+- `aspose-html`‑paketet (`pip install aspose-html-net`)  
 - En lokal HTML‑fil (t.ex. `large_page.html`) som du vill omvandla  
 
 Inga ytterligare byggverktyg eller externa konverterare krävs.

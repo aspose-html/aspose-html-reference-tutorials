@@ -42,7 +42,7 @@ HTML naar Markdown converteren is gebruikelijk wanneer je rijke inhoud wilt opsl
 ## Wat je nodig hebt
 
 - Python 3.8+ (het Aspose.HTML‑pakket werkt op elke ondersteunde versie)
-- `aspose.html`‑bibliotheek geïnstalleerd via `pip install aspose-html`
+- `aspose.html`‑bibliotheek geïnstalleerd via `pip install aspose-html-net`
 - Een basisbegrip van Python‑functies en bestandspaden
 - (Optioneel) Een virtuele omgeving om afhankelijkheden geïsoleerd te houden
 

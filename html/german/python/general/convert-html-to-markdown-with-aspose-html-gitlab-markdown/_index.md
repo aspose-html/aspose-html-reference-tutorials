@@ -48,7 +48,7 @@ Viele Entwickler automatisieren die Berichtserstellung, Dokumentations‑Pipelin
 Bevor Sie beginnen, stellen Sie sicher, dass Sie Folgendes haben:
 
 * Python 3.8 oder neuer installiert.
-* Das `aspose.html`‑Paket (`pip install aspose-html`).
+* Das `aspose.html`‑Paket (`pip install aspose-html-net`).
 * Zugriff auf die HTML‑Datei, die Sie verarbeiten möchten.
 * Grundlegende Kenntnisse in Python und HTML‑DOM‑Manipulation.
 

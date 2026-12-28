@@ -56,7 +56,7 @@ Trong hướng dẫn này, chúng tôi sẽ đi qua một giải pháp hoàn ch�
 ## Yêu cầu trước
 
 - Đã cài đặt Python 3.8 hoặc mới hơn.
-- Có giấy phép Aspose.HTML for Python đang hoạt động (hoặc dùng bản dùng thử miễn phí). Bạn có thể cài đặt gói bằng `pip install aspose-html`.
+- Có giấy phép Aspose.HTML for Python đang hoạt động (hoặc dùng bản dùng thử miễn phí). Bạn có thể cài đặt gói bằng `pip install aspose-html-net`.
 - Một tệp HTML mẫu chứa ít nhất một thẻ `<img>` (chúng tôi sẽ gọi nó là `page-with-images.html`).
 - Hiểu biết cơ bản về các script Python và môi trường ảo.
 
@@ -79,7 +79,7 @@ Mỗi bước được chia thành một phần riêng, đầy đủ mã và gi�
 First, install the library if you haven’t already:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Sử dụng môi trường ảo (`python -m venv .venv`) để giữ các phụ thuộc riêng biệt. Điều này ngăn ngừa xung đột phiên bản với các dự án khác.

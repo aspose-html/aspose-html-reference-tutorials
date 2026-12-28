@@ -81,7 +81,7 @@ In this tutorial we’ll walk through a practical, end‑to‑end solution that 
 ### Prerequisites
 
 - Python 3.8 or newer installed.  
-- Aspose.HTML for Python package (`pip install aspose-html`).  
+- Aspose.HTML for Python package (`pip install aspose-html-net`).  
 - A local copy of the HTML file you want to process (e.g., `big_site.html`).  
 - Basic familiarity with Python scripting (no advanced knowledge required).
 
@@ -224,7 +224,7 @@ Open the generated file in a browser—you’ll notice that external CSS/JS beyo
 | **Circular imports** | CSS A imports B, which imports A again, causing an infinite loop. | Aspose.HTML detects cycles, but setting a low `max_handling_depth` (e.g., 2) prevents runaway processing. |
 | **Huge embedded images** | If you later enable `opts.embed_images = True`, large images inflate the file size. | Resize or compress images before embedding, or keep them external. |
 | **Incorrect path separators** | Using Windows backslashes (`\`) without raw strings leads to escape‑character bugs. | Use raw strings (`r"C:\path\file.html"`) or forward slashes (`/`). |
-| **Version mismatch** | Older Aspose.HTML versions lack `max_handling_depth`. | Upgrade via `pip install --upgrade aspose-html`. |
+| **Version mismatch** | Older Aspose.HTML versions lack `max_handling_depth`. | Upgrade via `pip install --upgrade aspose-html-net`. |
 
 ### When to Increase `max_handling_depth`
 

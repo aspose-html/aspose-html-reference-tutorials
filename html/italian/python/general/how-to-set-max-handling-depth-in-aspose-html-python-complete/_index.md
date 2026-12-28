@@ -76,7 +76,7 @@ Non è necessaria alcuna esperienza pregressa con Aspose.HTML—basta una config
 ## Prerequisiti
 
 1. Python 3.8 o successivo installato sulla tua macchina.  
-2. Il pacchetto Aspose.HTML per Python via .NET (`aspose-html`) installato (`pip install aspose-html`).  
+2. Il pacchetto Aspose.HTML per Python via .NET (`aspose-html`) installato (`pip install aspose-html-net`).  
 3. Un file HTML di esempio (ad es. `big_page.html`) che contiene le risorse nidificate che vuoi controllare.  
 
 Se hai già tutto questo, ottimo—tuffiamoci.

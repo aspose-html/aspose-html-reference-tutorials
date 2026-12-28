@@ -52,7 +52,7 @@ Không cần thư viện bổ sung nào; Aspose.HTML xử lý mã hoá, phân t�
 Trước khi bạn có thể **load html file python**, hãy cài đặt gói chính thức từ PyPI:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo:** Sử dụng môi trường ảo (`python -m venv .venv`) để giữ các phụ thuộc riêng biệt.

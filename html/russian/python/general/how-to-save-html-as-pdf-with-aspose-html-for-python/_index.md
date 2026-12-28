@@ -68,7 +68,7 @@ url: /ru/python/general/how-to-save-html-as-pdf-with-aspose-html-for-python/
 
 * Python 3.8 или новее установлен.
 * Активная лицензия Aspose.HTML для Python (или временный ключ оценки).
-* Пакет `aspose-html`, установленный через `pip install aspose-html`.
+* Пакет `aspose-html`, установленный через `pip install aspose-html-net`.
 * Локальная копия HTML‑файла, который вы хотите конвертировать (в руководстве используется `huge.html` как пример).
 
 > **Pro tip:** Держите HTML‑файл и результирующий PDF в одном каталоге, чтобы упростить работу с путями, особенно при тестировании больших файлов.

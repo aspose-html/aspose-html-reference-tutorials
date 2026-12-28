@@ -63,7 +63,7 @@ En este tutorial recorreremos un escenario del mundo real: tomar una página HTM
 ## Lo que necesitarás
 
 - **Python 3.8+** (el código usa anotaciones de tipo pero funciona en cualquier versión reciente)  
-- **Aspose.HTML for Python via .NET** – instala con `pip install aspose-html`  
+- **Aspose.HTML for Python via .NET** – instala con `pip install aspose-html-net`  
 - Un **archivo HTML grande** que deseas reducir o transformar (el ejemplo usa `big_page.html`)  
 - Una cantidad modesta de espacio en disco para el archivo de salida  
 

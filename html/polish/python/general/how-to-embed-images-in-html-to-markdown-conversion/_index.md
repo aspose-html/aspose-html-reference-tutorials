@@ -57,7 +57,7 @@ W tym samouczku przeprowadzimy Cię przez kompletną, gotową do uruchomienia r
 Zanim zanurkujemy, upewnij się, że masz:
 
 - Zainstalowany Python 3.8 lub nowszy.
-- Aktywną licencję Aspose.HTML for Python (lub darmową wersję próbną). Pakiet możesz zainstalować poleceniem `pip install aspose-html`.
+- Aktywną licencję Aspose.HTML for Python (lub darmową wersję próbną). Pakiet możesz zainstalować poleceniem `pip install aspose-html-net`.
 - Przykładowy plik HTML zawierający przynajmniej jeden znacznik `<img>` (nazwijmy go `page-with-images.html`).
 - Podstawową znajomość skryptów Python oraz środowisk wirtualnych.
 
@@ -80,7 +80,7 @@ Każdy krok jest rozbity w osobnej sekcji, wraz z kodem i wyjaśnieniem.
 Najpierw zainstaluj bibliotekę, jeśli jeszcze tego nie zrobiłeś:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Wskazówka:** Użyj środowiska wirtualnego (`python -m venv .venv`), aby utrzymać zależności w izolacji. Zapobiega to konfliktom wersji z innymi projektami.

@@ -67,7 +67,7 @@ In this tutorial we’ll walk through extracting every `<svg>` element, **saving
 ## What You’ll Need
 
 - Python 3.8 or newer (the script uses type hints, so a recent interpreter is best)
-- `aspose.html` library for Python (`pip install aspose-html`)
+- `aspose.html` library for Python (`pip install aspose-html-net`)
 - A sample HTML file that contains one or more `<svg>` tags (we’ll call it `page_with_svgs.html`)
 - Write permission to the directory where you want the extracted SVGs saved
 
@@ -145,7 +145,7 @@ Putting everything together gives you a compact, production‑ready script. Feel
 # -*- coding: utf-8 -*-
 """
 How to extract SVG from HTML and save each graphic as a separate file.
-Requires: aspose-html (pip install aspose-html)
+Requires: aspose-html (pip install aspose-html-net)
 """
 
 from pathlib import Path

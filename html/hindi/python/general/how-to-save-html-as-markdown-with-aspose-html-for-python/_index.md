@@ -64,7 +64,7 @@ url: /hi/python/general/how-to-save-html-as-markdown-with-aspose-html-for-python
 - `pip` के माध्यम से स्थापित `aspose-html` पैकेज।  
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** पैकेज को एक वर्चुअल एनवायरनमेंट में इंस्टॉल करें ताकि अन्य प्रोजेक्ट्स के साथ संस्करण संघर्ष न हो।

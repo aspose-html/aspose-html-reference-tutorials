@@ -70,7 +70,7 @@ To je vše—žádné těžké frameworky, žádné Docker triky. Jen čistý Py
 Nejprve: potřebujete knihovnu, která skutečně umí parsovat HTML a generovat markdown. Aspose.HTML je komerční balíček, ale nabízí bezplatnou zkušební verzi, která je pro učení naprosto dostačující.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Pokud pracujete ve virtuálním prostředí (vysoce doporučeno), aktivujte jej před spuštěním `pip install`. Udrží to vaše globální site‑packages čisté.

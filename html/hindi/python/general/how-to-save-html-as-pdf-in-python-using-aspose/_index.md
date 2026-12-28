@@ -84,7 +84,7 @@ url: /hi/python/general/how-to-save-html-as-pdf-in-python-using-aspose/
 Aspose.HTML एक शुद्ध‑Python व्हील के रूप में वितरित किया जाता है। इसे pip के साथ इंस्टॉल करें:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 पैकेज में सभी नेटिव बाइनरी शामिल हैं, इसलिए आपको अलग रनटाइम की आवश्यकता नहीं है।

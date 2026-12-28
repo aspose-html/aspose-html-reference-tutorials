@@ -62,7 +62,7 @@ Bu öğreticide **HTML belge** dosyalarını Aspose.HTML for Python ile nasıl y
 Başlamadan önce şunların yüklü olduğundan emin olun:
 
 - Python 3.8 veya daha yeni bir sürüm.
-- `aspose-html` paketi ( `pip install aspose-html` ile kurulur).
+- `aspose-html` paketi ( `pip install aspose-html-net` ile kurulur).
 - Test etmek istediğiniz yerel bir HTML dosyası (ör. `big_page.html`).
 - Python ve HTML kaynak yükleme konusunda temel bilgi.
 

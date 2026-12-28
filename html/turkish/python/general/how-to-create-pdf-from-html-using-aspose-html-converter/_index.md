@@ -75,7 +75,7 @@ Tek dış bağımlılık **Aspose.HTML for Python via .NET**'tir; bunu `pip` ile
 Aspose HTML Converter, `pythonnet` köprüsü aracılığıyla çalışan bir NuGet paketi olarak dağıtılır. `aspose.html` ve `pythonnet` paketlerini tek komutta kurun:
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 Bu komut kütüphaneyi indirir, .NET çalışma zamanını kaydeder ve `aspose.html` Python paketini kullanılabilir hâle getirir. İzin hataları alırsanız `--user` ekleyin veya komutu bir sanal ortamda çalıştırın.
@@ -197,7 +197,7 @@ Bu CSS'i HTML dosyanıza ekleyin, aynı dönüşüm adımlarını çalıştırı
 * **Uzman ipucu:** Betik zamanlanmış bir iş olarak çalıştırıldığında her zaman mutlak yollar kullanın. Çalışma dizini değiştiğinde göreli yollar kırılabilir.  
 * **Tuzak:** Özel bir ağda barındırılan dış kaynaklara (fontlar, resimler) referans veren bir HTML dosyasını dönüştürmeye çalışmak, betiğin ağ erişimi olmadığı sürece başarısız olur. Bu kaynakları önceden indirin veya veri URI'ları olarak gömün.  
 * **Uzman ipucu:** Büyük belgeler için `pdf_options.optimize_output = True` ayarını etkinleştirerek kaliteyi korurken dosya boyutunu azaltın.  
-* **Tuzak:** Eski bir Aspose HTML sürümü kullanmak render farklarına yol açabilir. Kütüphaneyi `pip install -U aspose.html` ile güncel tutun.
+* **Tuzak:** Eski bir Aspose HTML sürümü kullanmak render farklarına yol açabilir. Kütüphaneyi `pip install -U aspose-html-net` ile güncel tutun.
 
 ## Sonuç
 

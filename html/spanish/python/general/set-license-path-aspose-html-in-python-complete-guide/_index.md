@@ -56,7 +56,7 @@ Puedes obtener una licencia de prueba o completa en la [página del producto Asp
 El SDK se distribuye a través de PyPI. Ejecuta el siguiente comando en tu terminal o símbolo del sistema:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Consejo profesional:** Usa un entorno virtual (`python -m venv venv`) para mantener las dependencias aisladas de otros proyectos.

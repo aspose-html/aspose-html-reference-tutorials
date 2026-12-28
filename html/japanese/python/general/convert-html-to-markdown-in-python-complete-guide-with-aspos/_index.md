@@ -62,7 +62,7 @@ HTMLをMarkdownに**変換**したい場合は、このチュートリアルでA
 - 有効な Aspose.HTML for Python のライセンス（または無料トライアル）。以下のコマンドでパッケージをインストールします：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - 既知のディレクトリ（例: `YOUR_DIRECTORY/`）に配置したサンプルHTMLファイル（`sample.html`）。

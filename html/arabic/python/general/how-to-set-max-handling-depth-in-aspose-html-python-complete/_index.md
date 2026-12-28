@@ -74,7 +74,7 @@ url: /ar/python/general/how-to-set-max-handling-depth-in-aspose-html-python-comp
 ## المتطلبات المسبقة
 
 1. Python 3.8 أو أحدث مثبت على جهازك.  
-2. حزمة Aspose.HTML for Python via .NET (`aspose-html`) مُثبتة (`pip install aspose-html`).  
+2. حزمة Aspose.HTML for Python via .NET (`aspose-html`) مُثبتة (`pip install aspose-html-net`).  
 3. ملف HTML تجريبي (مثال: `big_page.html`) يحتوي على موارد متداخلة تريد التحكم فيها.  
 
 إذا كان لديك كل ذلك، رائع—لنبدأ.

@@ -44,7 +44,7 @@ url: /hi/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdo
 ## आवश्यकताएँ
 
 * Python 3.8 या नया स्थापित हो।
-* `aspose.html` पैकेज (`pip install aspose-html`) – यह Python के लिए आधिकारिक Aspose.HTML SDK है, .NET के माध्यम से।
+* `aspose.html` पैकेज (`pip install aspose-html-net`) – यह Python के लिए आधिकारिक Aspose.HTML SDK है, .NET के माध्यम से।
 * एक वैध Aspose.HTML लाइसेंस फ़ाइल (मूल्यांकन मोड के लिए वैकल्पिक)।
 * एक HTML फ़ाइल (`large_page.html`) जिसे आप बदलना चाहते हैं।
 
@@ -56,7 +56,7 @@ url: /hi/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdo
 
 ```python
 # Install the SDK (run once in your terminal)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the Aspose.HTML namespace
 from aspose.html import License, HTMLDocument, ResourceHandlingOptions, PdfSaveOptions, MarkdownSaveOptions, Converter

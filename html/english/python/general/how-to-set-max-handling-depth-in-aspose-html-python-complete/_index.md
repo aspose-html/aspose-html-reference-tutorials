@@ -74,7 +74,7 @@ No prior experience with Aspose.HTML is required—just a basic Python setup and
 ## Prerequisites
 
 1. Python 3.8 or newer installed on your machine.  
-2. The Aspose.HTML for Python via .NET package (`aspose-html`) installed (`pip install aspose-html`).  
+2. The Aspose.HTML for Python via .NET package (`aspose-html`) installed (`pip install aspose-html-net`).  
 3. A sample HTML file (e.g., `big_page.html`) that contains nested resources you want to control.  
 
 If you already have these, great—let’s dive in.

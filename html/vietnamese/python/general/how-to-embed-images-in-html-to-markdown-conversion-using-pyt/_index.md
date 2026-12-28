@@ -67,7 +67,7 @@ Việc nhúng hình ảnh dưới dạng Base64 loại bỏ sự phụ thuộc v
 
 > **Yêu cầu trước**  
 > • Đã cài đặt Python 3.8+  
-> • Gói `aspose.html` (`pip install aspose-html`)  
+> • Gói `aspose.html` (`pip install aspose-html-net`)  
 > • Một tệp HTML cục bộ (`sample.html`) chứa ít nhất một thẻ `<img>`  
 
 Kết thúc hướng dẫn này, bạn sẽ có thể chạy một script tạo ra `embedded_images.md`, một tệp Markdown với mọi hình ảnh đã được nhúng dưới dạng URI dữ liệu Base64.

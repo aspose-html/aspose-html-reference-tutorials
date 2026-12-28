@@ -99,7 +99,7 @@ Mielőtt belevágnánk a kódba, győződj meg róla, hogy a következők rendel
 A könyvtár telepítése egyetlen paranccsal elvégezhető:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tipp:** Ha virtuális környezetben dolgozol (erősen ajánlott), előbb aktiváld, hogy a függőségek rendezettek maradjanak.

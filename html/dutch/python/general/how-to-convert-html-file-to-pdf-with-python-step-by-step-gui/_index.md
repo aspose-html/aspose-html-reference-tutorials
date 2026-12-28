@@ -70,7 +70,7 @@ Voordat je begint, zorg dat je het volgende hebt:
 Het eerste wat je nodig hebt is het officiële Aspose.HTML‑pakket. Voer het volgende commando uit in je terminal:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Het pakket bevat de `Converter`‑klasse die het zware werk doet van het omzetten van HTML‑markup naar een PDF‑document.

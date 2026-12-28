@@ -59,7 +59,7 @@ Wir gehen auch auf das *why* hinter jedem Schritt ein, sodass Sie das Muster an 
 ## Voraussetzungen
 
 - Python 3.8+ installiert  
-- `aspose.html`‑Paket (`pip install aspose-html`)  
+- `aspose.html`‑Paket (`pip install aspose-html-net`)  
 - Grundlegende Kenntnisse in SVG‑Markup (ein Rechteck reicht zum Starten)  
 - Ein leerer Ordner, in dem die erzeugten Dateien abgelegt werden (ersetzen Sie `YOUR_DIRECTORY` im Code)
 

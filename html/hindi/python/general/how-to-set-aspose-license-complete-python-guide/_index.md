@@ -76,7 +76,7 @@ url: /hi/python/general/how-to-set-aspose-license-complete-python-guide/
 
 ## आवश्यकताएँ
 
-- **Aspose.HTML for Python via .NET** स्थापित (`pip install aspose-html`)।
+- **Aspose.HTML for Python via .NET** स्थापित (`pip install aspose-html-net`)।
 - एक वैध **Aspose.HTML .NET लाइसेंस फ़ाइल** (`Aspose.HTML.Python.via.NET.lic`)।
 - पैकेज के साथ संगत .NET रनटाइम (आमतौर पर Windows, macOS, या Linux पर .NET 6+)।
 - बुनियादी Python ज्ञान और अपनी पसंद का IDE या एडिटर।

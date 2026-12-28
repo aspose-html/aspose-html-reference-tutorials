@@ -51,7 +51,7 @@ url: /ru/python/general/load-large-html-with-custom-resource-handling-in-python/
 
 * Установленный Python 3.8 или новее.  
 * Действующая лицензия Aspose.HTML for Python (или бесплатная пробная версия).  
-* Пакет `aspose.html`, установленный командой `pip install aspose-html`.  
+* Пакет `aspose.html`, установленный командой `pip install aspose-html-net`.  
 * Большой HTML‑файл (например, `big.html`), который вы хотите протестировать.  
 
 Дополнительные сторонние библиотеки не требуются.

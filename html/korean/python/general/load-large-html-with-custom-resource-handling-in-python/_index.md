@@ -49,7 +49,7 @@ Python에서 **큰 HTML** 파일을 로드해야 할 경우, 이 가이드는 As
 
 * Python 3.8 이상 설치  
 * 활성화된 Aspose.HTML for Python 라이선스(또는 무료 체험)  
-* `pip install aspose-html` 로 설치한 `aspose.html` 패키지  
+* `pip install aspose-html-net` 로 설치한 `aspose.html` 패키지  
 * 테스트할 큰 HTML 파일(예: `big.html`)  
 
 추가 서드파티 라이브러리는 필요하지 않습니다.

@@ -69,7 +69,7 @@ Ebben a tutorialban végigvezetünk a minden `<svg>` elem kinyerésén, **SVG f�
 ## Amire szükséged lesz
 
 - Python 3.8 vagy újabb (a szkript típusjelöléseket használ, ezért a legújabb interpreter a legjobb)
-- `aspose.html` könyvtár Pythonhoz (`pip install aspose-html`)
+- `aspose.html` könyvtár Pythonhoz (`pip install aspose-html-net`)
 - Egy minta HTML‑fájl, amely egy vagy több `<svg>` tagot tartalmaz (nevezzük `page_with_svgs.html`‑nek)
 - Írási jogosultság a könyvtárban, ahová a kinyert SVG‑ket menteni szeretnéd
 
@@ -147,7 +147,7 @@ Mindent egy helyen összerakva egy kompakt, production‑kész szkriptet kapsz. 
 # -*- coding: utf-8 -*-
 """
 How to extract SVG from HTML and save each graphic as a separate file.
-Requires: aspose-html (pip install aspose-html)
+Requires: aspose-html (pip install aspose-html-net)
 """
 
 from pathlib import Path

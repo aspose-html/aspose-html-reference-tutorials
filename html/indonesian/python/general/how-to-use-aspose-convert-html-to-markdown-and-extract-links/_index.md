@@ -56,7 +56,7 @@ Dalam tutorial ini kita akan melangkah melalui proses mengonversi file HTML ke *
 ## Prasyarat
 
 - Python 3.8 atau lebih baru  
-- Paket `aspose.html` (pasang lewat `pip install aspose-html`)  
+- Paket `aspose.html` (pasang lewat `pip install aspose-html-net`)  
 - File HTML input (`input.html`) yang ingin Anda proses  
 - Izin menulis ke direktori output  
 
@@ -67,7 +67,7 @@ Sekarang, mari kita mulai.
 Pertama, Anda memerlukan pustaka Aspose.HTML. Ini adalah produk komersial, tetapi percobaan gratis sudah cukup untuk belajar.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Setelah terpasang, impor kelas‑kelas yang akan kita gunakan:

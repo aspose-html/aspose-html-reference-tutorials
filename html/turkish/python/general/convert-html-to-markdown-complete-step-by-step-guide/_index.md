@@ -63,7 +63,7 @@ Bu eğitimde, **export HTML as Markdown**, **generate Markdown from HTML** yapma
 - **Aspose.HTML for Python via .NET** (veya `HTMLDocument`, `MarkdownSaveOptions` ve `Converter` sağlayan herhangi bir kütüphane). Şu komutla kurabilirsiniz:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - **sample HTML file** (`input.html`) kontrol ettiğiniz bir klasöre yerleştirilmiş. Dosya tek bir `<h1>` etiketi kadar basit ya da tablolar ve resimler içeren tam bir sayfa kadar karmaşık olabilir.

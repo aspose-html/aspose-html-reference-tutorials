@@ -39,7 +39,7 @@ En este tutorial recorreremos un script Python limpio de tres pasos que **guarda
 ## Requisitos previos
 
 - Python 3.8+ instalado (el código funciona en Windows, macOS y Linux)
-- Paquete `aspose.html` – puedes instalarlo mediante `pip install aspose-html`
+- Paquete `aspose.html` – puedes instalarlo mediante `pip install aspose-html-net`
 - Un archivo HTML sencillo que quieras convertir (lo llamaremos `input.html`)
 
 Sin dependencias del sistema adicionales, sin navegadores sin cabeza. Sólo Python puro.

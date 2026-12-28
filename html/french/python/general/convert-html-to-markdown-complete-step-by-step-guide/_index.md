@@ -61,7 +61,7 @@ Dans ce tutoriel, nous allons parcourir une solution pratique qui vous permet d'
 - **Aspose.HTML for Python via .NET** (ou toute bibliothèque qui fournit `HTMLDocument`, `MarkdownSaveOptions` et `Converter`). Vous pouvez l’installer avec :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - Un **fichier HTML d’exemple** (`input.html`) placé dans un dossier que vous contrôlez. Le fichier peut être aussi simple qu’une balise `<h1>` unique ou aussi complexe qu’une page complète avec tableaux et images.

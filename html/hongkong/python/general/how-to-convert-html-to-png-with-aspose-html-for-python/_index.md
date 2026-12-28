@@ -74,7 +74,7 @@ url: /zh-hant/python/general/how-to-convert-html-to-png-with-aspose-html-for-pyt
 在終端機或命令提示字元中執行以下指令：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 此套件包含您將用於 **convert HTML to PNG** 的 `Converter`、`RasterImageSaveOptions` 與 `ImageFormat` 類別。

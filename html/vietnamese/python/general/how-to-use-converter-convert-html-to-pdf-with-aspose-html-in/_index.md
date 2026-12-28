@@ -49,13 +49,13 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 
 * Python 3.8+ được cài đặt (code sử dụng type hints nhưng vẫn chạy được trên các phiên bản 3.x trước đó).  
 * Giấy phép Aspose.HTML cho Python đang hoạt động (bạn có thể bắt đầu với bản dùng thử miễn phí).  
-* Gói Aspose.HTML đã được cài đặt qua `pip install aspose-html`.  
+* Gói Aspose.HTML đã được cài đặt qua `pip install aspose-html-net`.  
 * Một tệp HTML cục bộ mà bạn muốn chuyển đổi (ví dụ sử dụng `huge_page.html`).  
 
 Nếu bạn chưa cài đặt gói, chạy:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Xong—không cần gì thêm.

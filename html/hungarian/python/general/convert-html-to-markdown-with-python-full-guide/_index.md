@@ -93,7 +93,7 @@ Ha már megvannak ezek, nagyszerű – vágjunk bele. Ha nem, a „Telepítés�
 Először is szerezzük be a könyvtárat. Nyiss egy terminált és futtasd:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ez az egy soros parancs letölti az összes szükséges lefordított binárist. Tapasztalatom szerint a telepítés egy tipikus szélessávú kapcsolaton kevesebb, mint egy perc alatt befejeződik.  

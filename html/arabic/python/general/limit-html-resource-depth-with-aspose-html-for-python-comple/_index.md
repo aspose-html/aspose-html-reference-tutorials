@@ -76,7 +76,7 @@ url: /ar/python/general/limit-html-resource-depth-with-aspose-html-for-python-co
 إذا كان أي من ذلك غير مألوف لك، توقف واحصل على حزمة Aspose.HTML للبايثون الرسمية:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ---

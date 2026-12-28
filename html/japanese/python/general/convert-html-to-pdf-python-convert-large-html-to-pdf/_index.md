@@ -56,7 +56,7 @@ Webレポートや請求書のために **convert html to pdf python** が必要
 
 - Python 3.8 以上がインストールされていること  
 - 有効な Aspose.HTML for Python ライセンス（または無料トライアル）  
-- `aspose-html` パッケージがインストールされていること（`pip install aspose-html`）  
+- `aspose-html` パッケージがインストールされていること（`pip install aspose-html-net`）  
 - 変換したい HTML ファイルが入っているフォルダー（例: `big.html`）  
 
 これらの要件により、コードは Windows、macOS、Linux のいずれでも追加設定なしで実行できます。
@@ -67,7 +67,7 @@ Webレポートや請求書のために **convert html to pdf python** が必要
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the essential Aspose.HTML classes
 from aspose.html import Converter, HTMLDocument, ResourceHandlingOptions

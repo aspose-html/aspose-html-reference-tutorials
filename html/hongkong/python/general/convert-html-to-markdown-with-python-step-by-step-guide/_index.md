@@ -76,7 +76,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-with-python-step-by-step-g
 Aspose.HTML 提供範例中使用的 `Converter` 類別與 `MarkdownSaveOptions`。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 此套件已包含所有原生二進位檔，無需額外的系統函式庫。

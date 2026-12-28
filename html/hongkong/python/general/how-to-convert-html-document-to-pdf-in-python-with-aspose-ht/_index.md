@@ -68,7 +68,7 @@ url: /zh-hant/python/general/how-to-convert-html-document-to-pdf-in-python-with-
 Aspose.HTML for Python 以 wheel 形式發佈，內含 .NET 執行環境。使用 `pip` 安裝：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 此指令會下載最新的穩定版，支援 PDF、PNG、JPEG 及其他輸出格式。安裝完成後，您即可在任何 Python 程式中匯入此函式庫。
@@ -133,7 +133,7 @@ else:
 # Complete example that converts a local HTML file to PDF using Aspose.HTML
 
 # Step 1: Install the library (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Step 2: Import required classes
 from aspose.html import Converter

@@ -70,7 +70,7 @@ Bạn cũng sẽ thấy cách tiếp cận này hoạt động cho nhiệm vụ 
 * Một tệp HTML đầu vào mà bạn muốn chuyển đổi (ví dụ: `input.html`).
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Giữ các tệp HTML của bạn trong thư mục `resources/` riêng biệt để tránh các bất ngờ liên quan đến đường dẫn khi script chạy từ các thư mục làm việc khác nhau.

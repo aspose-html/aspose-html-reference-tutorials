@@ -63,7 +63,7 @@ In questo tutorial percorreremo uno scenario reale: prendere una pagina HTML ing
 ## Cosa ti servirà
 
 - **Python 3.8+** (il codice usa type hints ma funziona su qualsiasi versione recente)  
-- **Aspose.HTML for Python via .NET** – installa con `pip install aspose-html`  
+- **Aspose.HTML for Python via .NET** – installa con `pip install aspose-html-net`  
 - Un **large HTML file** che desideri ridurre o trasformare (l'esempio usa `big_page.html`)  
 - Una modesta quantità di spazio su disco per il file di output  
 

@@ -64,7 +64,7 @@ Anda juga akan belajar **cara mengatur formatter** opsi, mengapa pengaturan ters
 * Paket `aspose.html` (atau perpustakaan apa pun yang menyediakan `HTMLDocument`, `MarkdownSaveOptions`, dan `Converter`). Instal dengan:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * Sebuah file HTML contoh (`sample.html`) ditempatkan di direktori yang dapat Anda referensikan, misalnya `YOUR_DIRECTORY/`.

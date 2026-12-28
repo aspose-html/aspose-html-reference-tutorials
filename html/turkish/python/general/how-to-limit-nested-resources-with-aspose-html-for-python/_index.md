@@ -47,7 +47,7 @@ Bu öğretici, bilmeniz gereken her şeyi kapsar: gerekli içe aktarmalar, bir `
 Başlamadan önce şunların yüklü olduğundan emin olun:
 
 * Python 3.8 veya daha yeni bir sürüm.
-* **Aspose.HTML for Python via .NET** paketi (`aspose.html`) kurulu (`pip install aspose-html`).
+* **Aspose.HTML for Python via .NET** paketi (`aspose.html`) kurulu (`pip install aspose-html-net`).
 * Yüklemek istediğiniz HTML dosyasının yerel bir kopyası (ör. `large_page.html`).
 * Python istisna yönetimi konusunda temel bilgi.
 
@@ -56,7 +56,7 @@ Başlamadan önce şunların yüklü olduğundan emin olun:
 İlk olarak, kütüphane henüz yüklü değilse kurun:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ardından kullanacağınız sınıfları içe aktarın. `ResourceHandlingOptions` sınıfı **iç içe kaynakları sınırlamak** için anahtar iken, `HTMLDocument` gerçek yüklemeyi gerçekleştirir.

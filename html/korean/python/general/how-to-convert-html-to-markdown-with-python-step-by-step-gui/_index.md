@@ -54,7 +54,7 @@ HTML을 **convert HTML to Markdown**해야 한다면, 이 가이드는 전체 �
 먼저, `HTMLDocument`, `MarkdownSaveOptions`, `Converter`를 제공하는 라이브러리를 설치합니다. 다음 명령을 실행하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 이 패키지는 **generate markdown from html**을 빠르고 높은 정확도로 수행하는 네이티브 엔진을 포함합니다. 일반적인 광대역 연결에서는 설치가 보통 1분 이내에 완료됩니다.

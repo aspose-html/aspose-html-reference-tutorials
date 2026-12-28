@@ -69,7 +69,7 @@ Sem frameworks pesados, sem serviços externos — apenas código Python puro.
 A maneira mais fácil de *convert html to pdf* em Python é com o pacote **Aspose.HTML for Python via .NET**. Ele lida com CSS, JavaScript e até recursos externos como imagens.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Dica profissional:** Se você estiver atrás de um proxy corporativo, adicione `--proxy http://your-proxy:port` ao comando.

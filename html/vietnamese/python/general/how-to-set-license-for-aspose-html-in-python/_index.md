@@ -79,7 +79,7 @@ Các yêu cầu này đảm bảo quá trình **apply license aspose** có thể
 Nhiệm vụ đầu tiên là cài đặt thư viện Aspose.HTML chính thức cho Python. Gói này được phân phối dưới dạng một wrapper dựa trên .NET, vì vậy lệnh cài đặt sẽ kéo các binary cần thiết.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Chạy lệnh này sẽ thêm mô-đun `aspose.html` vào môi trường của bạn, cho phép các lớp cấp phép được nhập khẩu.
@@ -178,7 +178,7 @@ Kết hợp tất cả các phần lại, dưới đây là một script hoàn c
 # -------------------------------------------------
 
 # Install the package first:
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import License, HtmlDocument, PdfSaveOptions
 import os

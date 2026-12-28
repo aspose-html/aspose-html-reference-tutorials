@@ -77,7 +77,7 @@ HTML から Markdown への変換中に画像を **埋め込む方法** が必�
 
 * Python 3.8 以上がインストールされていること。  
 * 有効な Aspose.HTML for Python ライセンス（評価用の無料トライアルでも可）。  
-* 仮想環境で `pip install aspose-html` を実行していること。  
+* 仮想環境で `pip install aspose-html-net` を実行していること。  
 * ローカルまたはリモートの画像を参照している HTML ファイル（`input.html`）。
 
 これらの項目のいずれかが不足している場合は、実行時エラーを防ぐために今すぐインストールしてください。

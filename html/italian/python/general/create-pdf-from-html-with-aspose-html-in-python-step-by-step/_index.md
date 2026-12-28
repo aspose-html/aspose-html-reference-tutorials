@@ -76,7 +76,7 @@ Non sono richiesti strumenti di terze parti aggiuntivi — l'SDK gestisce CSS, i
 Aspose.HTML è distribuito tramite PyPI, quindi l'installazione è un unico comando `pip`.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Suggerimento:** Esegui il comando all'interno di un ambiente virtuale per mantenere le dipendenze isolate dagli altri progetti.

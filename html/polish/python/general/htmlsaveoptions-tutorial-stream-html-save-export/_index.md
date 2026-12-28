@@ -57,7 +57,7 @@ Zanim zaczniemy, upewnij się, że masz:
 - Pakiet `aspose.html` (lub dowolną bibliotekę udostępniającą `HTMLSaveOptions`, `HTMLDocument` i `ResourceHandlingOptions`). Zainstaluj go za pomocą:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - Duży plik HTML, który chcesz przetworzyć (przykład używa `input.html` w folderze o nazwie `YOUR_DIRECTORY`).  

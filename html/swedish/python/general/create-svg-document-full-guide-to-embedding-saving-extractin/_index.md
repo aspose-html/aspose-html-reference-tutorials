@@ -58,7 +58,7 @@ Vi kommer också att beröra *varför* bakom varje steg så att du kan anpassa m
 ## Förutsättningar
 
 - Python 3.8+ installerat  
-- `aspose.html`-paketet (`pip install aspose-html`)  
+- `aspose.html`-paketet (`pip install aspose-html-net`)  
 - Grundläggande kunskap om SVG‑markup (en rektangel räcker för att komma igång)  
 - En tom mapp där de genererade filerna ska lagras (ersätt `YOUR_DIRECTORY` i koden)
 

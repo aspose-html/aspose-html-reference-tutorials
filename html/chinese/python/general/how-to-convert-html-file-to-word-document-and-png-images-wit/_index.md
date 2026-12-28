@@ -63,7 +63,7 @@ url: /zh/python/general/how-to-convert-html-file-to-word-document-and-png-images
 你可以使用以下方式安装库：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **专业提示：** 在虚拟环境中安装该包，以保持依赖隔离。

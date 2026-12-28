@@ -78,7 +78,7 @@ url: /zh-hant/python/general/how-to-embed-images-when-converting-html-to-markdow
 
 * 已安裝 Python 3.8 或更新版本。  
 * 有效的 Aspose.HTML for Python 授權（免費試用版可用於評估）。  
-* 在您的虛擬環境中執行 `pip install aspose-html`。  
+* 在您的虛擬環境中執行 `pip install aspose-html-net`。  
 * 一個引用本機或遠端圖像的 HTML 檔案（`input.html`）。
 
 如果缺少上述任一項，請立即安裝，以免執行時發生錯誤。

@@ -52,7 +52,7 @@ Başlamadan önce şunların yüklü olduğundan emin olun:
 Tek dış bağımlılık **Aspose.HTML for Python via .NET**'tir. Şu komutla kurun:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **İpucu:** Kurulumu doğrulamak için `python -c "import aspose.html"` komutunu çalıştırın; hata çıkmazsa paket hazır demektir.

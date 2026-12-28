@@ -39,7 +39,7 @@ url: /ja/python/general/extract-svg-from-html-with-python-complete-guide/
 作業を始める前に、以下が揃っていることを確認してください。
 
 - Python 3.8 以上がインストールされていること（最近のバージョンであれば問題ありません）。
-- `aspose.html` パッケージ。`pip install aspose-html` でインストールできます。
+- `aspose.html` パッケージ。`pip install aspose-html-net` でインストールできます。
 - 抽出したい SVG グラフィックが含まれるローカルの HTML ファイル。
 - 基本的な Python の知識—特別なスキルは不要です。スクリプトを実行できれば OK です。
 

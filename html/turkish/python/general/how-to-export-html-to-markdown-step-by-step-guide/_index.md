@@ -31,7 +31,7 @@ schemas:
     text: '- Python 3.8 or newer installed on your machine. - A modest amount of familiarity
       with the command line. - The `aspose.html` (or similar) package that provides
       `HTMLDocument`, `MarkdownSaveOptions`, and `MarkdownFeatures`. If you don’t
-      have it yet, you can install it with `pip install aspose-html`.'
+      have it yet, you can install it with `pip install aspose-html-net`.'
   - name: Missing Source File
     text: 'If the source HTML file is missing, `HTMLDocument` throws a `FileNotFoundError`.
       Wrap the load step in a `try/except` block to give a friendly message:'
@@ -82,7 +82,7 @@ Bu rehberde, küçük bir Python kütüphanesi kullanarak **html'yi markdown'a d
 
 - Makinenizde yüklü Python 3.8 veya daha yeni bir sürüm.
 - Komut satırıyla ilgili temel bir bilgi.
-- `aspose.html` (veya benzeri) paketinin `HTMLDocument`, `MarkdownSaveOptions` ve `MarkdownFeatures` sağladığını unutmayın. Henüz yoksa, `pip install aspose-html` ile kurabilirsiniz.
+- `aspose.html` (veya benzeri) paketinin `HTMLDocument`, `MarkdownSaveOptions` ve `MarkdownFeatures` sağladığını unutmayın. Henüz yoksa, `pip install aspose-html-net` ile kurabilirsiniz.
 
 > **Pro tip:** Sanal bir ortam (yüksek derecede önerilir) kullanıyorsanız, paketi kurmadan önce ortamı etkinleştirerek bağımlılıkları düzenli tutun.
 
@@ -94,7 +94,7 @@ Bu rehberde, küçük bir Python kütüphanesi kullanarak **html'yi markdown'a d
 
 ```python
 # Install the library (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, MarkdownFeatures
 ```
@@ -182,7 +182,7 @@ Her şeyi bir araya getirerek, kurulum, hata yönetimi ve isteğe bağlı özell
 # how_to_export_html.py – Export HTML to Markdown
 # -------------------------------------------------
 
-# pip install aspose-html   # Uncomment if needed
+# pip install aspose-html-net   # Uncomment if needed
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, MarkdownFeatures
 import sys

@@ -72,7 +72,7 @@ url: /ko/python/general/convert-html-to-markdown-in-python-full-step-by-step-gui
 아직 설치하지 않으셨다면, `HTMLDocument`와 `MarkdownSaveOptions`를 제공하는 라이브러리를 설치하세요. 터미널에서 한 번 실행하면 됩니다:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 가상 환경(`python -m venv .venv`)을 사용하면 패키지가 전역 site‑packages와 격리됩니다.
@@ -187,7 +187,7 @@ This is a paragraph extracted from the original HTML file.
 
 ## Step‑by‑Step Recap
 
-1. **Install** `aspose-html` → `pip install aspose-html`.
+1. **Install** `aspose-html` → `pip install aspose-html-net`.
 2. **Load** your HTML document file using `HTMLDocument`.
 3. **Configure** `MarkdownSaveOptions` with `git = True`.
 4. **Convert** and **save** using `Converter.convert_html`.

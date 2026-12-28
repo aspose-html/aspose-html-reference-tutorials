@@ -71,7 +71,7 @@ url: /hi/python/general/how-to-apply-aspose-html-license-in-python/
 ## पूर्वापेक्षाएँ
 
 - Python 3.8 या उससे नया स्थापित हो।
-- **Aspose.HTML for .NET** पैकेज `pip install aspose-html` के माध्यम से स्थापित हो।
+- **Aspose.HTML for .NET** पैकेज `pip install aspose-html-net` के माध्यम से स्थापित हो।
 - एक वैध Aspose.HTML लाइसेंस फ़ाइल (`Aspose.HTML.Python.via.NET.lic`)।
 - Python के import सिस्टम की बुनियादी समझ।
 

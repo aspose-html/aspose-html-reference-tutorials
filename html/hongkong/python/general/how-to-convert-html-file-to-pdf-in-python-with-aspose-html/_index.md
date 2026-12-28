@@ -52,7 +52,7 @@ url: /zh-hant/python/general/how-to-convert-html-file-to-pdf-in-python-with-aspo
 在終端機中執行以下指令：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 此套件包含我們稍後會使用的 `Converter` 類別。安裝僅需數秒，且不需要額外的執行環境。

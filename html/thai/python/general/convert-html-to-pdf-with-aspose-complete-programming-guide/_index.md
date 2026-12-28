@@ -92,7 +92,7 @@ url: /th/python/general/convert-html-to-pdf-with-aspose-complete-programming-gui
 ```bash
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** เก็บ virtual environment แยกไว้; จะช่วยป้องกันการชนกันของเวอร์ชันเมื่อคุณเพิ่มไลบรารี PDF อื่นในภายหลัง

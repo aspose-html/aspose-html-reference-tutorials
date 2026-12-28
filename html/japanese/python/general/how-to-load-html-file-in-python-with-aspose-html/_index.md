@@ -70,7 +70,7 @@ Python で HTML を扱う際、多くは文字列のパースで止まります�
 ## 手順 1: Aspose.HTML for Python をインストール
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 このパッケージには本ガイド全体で使用する `aspose.html` 名前空間が含まれています。一度インストールすれば、**HTML ファイルを Python で読み込む** 機能がどのプロジェクトでも利用可能になります。

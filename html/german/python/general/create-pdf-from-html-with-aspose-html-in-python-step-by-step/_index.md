@@ -78,7 +78,7 @@ Keine zusätzlichen Drittanbieter‑Tools sind erforderlich – das SDK übernim
 Aspose.HTML wird über PyPI bereitgestellt, daher ist die Installation ein einziger `pip`‑Befehl.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro‑Tipp:** Führen Sie den Befehl innerhalb einer virtuellen Umgebung aus, um Abhängigkeiten von anderen Projekten zu isolieren.

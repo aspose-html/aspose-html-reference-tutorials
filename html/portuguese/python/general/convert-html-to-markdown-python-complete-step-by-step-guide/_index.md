@@ -72,7 +72,7 @@ Também abordaremos alguns cenários “e se”, como personalizar a pasta de sa
 Primeiro de tudo: instale o pacote Aspose.HTML. Abra um terminal e execute:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 O instalador baixa os binários principais e o wrapper Python, de modo que você já pode importar a biblioteca no seu script.

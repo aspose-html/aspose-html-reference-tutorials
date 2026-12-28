@@ -29,7 +29,7 @@ schemas:
   steps:
   - name: Prerequisites
     text: '* Python 3.8 or newer. * Aspose.HTML for Python installed (`pip install
-      aspose-html`). * A local HTML file that includes multiple levels of linked resources
+      aspose-html-net`). * A local HTML file that includes multiple levels of linked resources
       (e.g., CSS → @import → more CSS).'
   - name: Common patterns that trigger recursion
     text: '| Pattern | Why it recurses | How the depth limit helps | |---------|----------------|---------------------------|
@@ -67,7 +67,7 @@ En las siguientes secciones aprenderá por qué es importante limitar los recurs
 ### Requisitos previos
 
 * Python 3.8 o superior.
-* Aspose.HTML para Python instalado (`pip install aspose-html`).
+* Aspose.HTML para Python instalado (`pip install aspose-html-net`).
 * Un archivo HTML local que incluya varios niveles de recursos vinculados (p. ej., CSS → @import → más CSS).
 
 ---

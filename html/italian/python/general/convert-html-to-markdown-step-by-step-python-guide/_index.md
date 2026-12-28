@@ -93,7 +93,7 @@ Prima di immergerti nel codice, assicurati di avere:
 Se ti manca qualcosa, esegui il seguente comando nel terminale:
 
 ```bash
-python -m pip install aspose-html
+python -m pip install aspose-html-net
 ```
 
 > **Consiglio:** Usa un ambiente virtuale (`python -m venv venv`) per mantenere le dipendenze isolate.

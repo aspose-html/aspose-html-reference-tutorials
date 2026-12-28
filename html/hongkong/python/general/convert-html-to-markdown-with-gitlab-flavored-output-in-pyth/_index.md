@@ -63,7 +63,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-with-gitlab-flavored-outpu
 ## 您需要的環境
 
 - Python 3.9 或更新版本  
-- `aspose-html` 套件（`pip install aspose-html`）  
+- `aspose-html` 套件（`pip install aspose-html-net`）  
 - 您想要轉換的本機 HTML 檔案（例如 `large_page.html`）  
 
 不需要額外的建置工具或外部轉換器。

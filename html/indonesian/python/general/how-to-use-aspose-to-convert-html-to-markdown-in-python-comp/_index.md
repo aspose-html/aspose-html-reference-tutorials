@@ -54,7 +54,7 @@ Dalam tutorial ini kami akan membahas contoh praktis yang menunjukkan secara tep
 ## Apa yang Anda Butuhkan
 
 - Python 3.8 atau lebih baru (kode juga berfungsi dengan 3.10+)  
-- paket `aspose.html` – instal melalui `pip install aspose-html`  
+- paket `aspose.html` – instal melalui `pip install aspose-html-net`  
 - File HTML sederhana yang ingin Anda ubah (kami akan menyebutnya `sample.html`)  
 - IDE atau editor teks (VS Code, PyCharm, atau bahkan file `.py` biasa)
 

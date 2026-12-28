@@ -45,7 +45,7 @@ url: /ru/python/general/how-to-save-html-with-controlled-depth-step-by-step-pyth
 ### Требования
 
 * Python 3.8 или новее.  
-* Пакет `aspose.html` (установите с помощью `pip install aspose-html`).  
+* Пакет `aspose.html` (установите с помощью `pip install aspose-html-net`).  
 * Пример HTML‑файла (`bigpage.html`) в папке, в которую у вас есть права записи.  
 
 Если чего‑то не хватает, установите сейчас — иначе фрагменты кода не будут работать.
@@ -57,7 +57,7 @@ url: /ru/python/general/how-to-save-html-with-controlled-depth-step-by-step-pyth
 Прежде чем мы сможем **загрузить HTML‑документ**, нам нужны правильные инструменты. Библиотека Aspose.HTML для Python предоставляет чистый API как для загрузки, так и для сохранения.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

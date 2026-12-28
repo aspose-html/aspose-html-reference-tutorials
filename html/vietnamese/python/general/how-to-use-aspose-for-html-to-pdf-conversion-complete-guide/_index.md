@@ -82,7 +82,7 @@ Không cần tài liệu bên ngoài—tất cả những gì bạn cần đều
 | Yêu cầu | Lý do quan trọng |
 |-------------|----------------|
 | Python 3.8+ | Các gói wheel của Aspose.HTML chỉ hỗ trợ 3.8 trở lên. |
-| Gói `aspose.html` (`pip install aspose-html`) | Thư viện cốt lõi thực hiện các thao tác chuyển đổi. |
+| Gói `aspose.html` (`pip install aspose-html-net`) | Thư viện cốt lõi thực hiện các thao tác chuyển đổi. |
 | Một tệp HTML hợp lệ (`huge_report.html`) | Nguồn dữ liệu bạn sẽ chuyển đổi. |
 | Quyền ghi vào thư mục đầu ra | Cần thiết cho **save HTML as PDF**. |
 
@@ -93,7 +93,7 @@ Nếu bạn đã có đầy đủ các mục trên, tuyệt vời—cùng bắt 
 Đầu tiên, bạn cần cài thư viện trong môi trường ảo. Mở terminal và chạy:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Sau khi cài xong, nhập các lớp sẽ dùng:

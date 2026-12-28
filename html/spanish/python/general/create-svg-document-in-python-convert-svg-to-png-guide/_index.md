@@ -51,7 +51,7 @@ source venv/bin/activate   # on Windows use `venv\Scripts\activate`
 Luego instala el paquete Aspose.HTML:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Consejo profesional:** La rueda `aspose-html` incluye todos los binarios nativos, por lo que no necesitarás bibliotecas del sistema adicionales.

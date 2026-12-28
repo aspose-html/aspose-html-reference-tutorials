@@ -83,7 +83,7 @@ Harici bir belgeye gerek yok—gereken her şey burada.
 | Gereksinim | Neden Önemli |
 |-------------|----------------|
 | Python 3.8+ | Aspose.HTML’in tekerlekleri 3.8 ve üzerini hedefler. |
-| `aspose.html` package (`pip install aspose-html`) | Ağır işi yapan çekirdek kütüphane. |
+| `aspose.html` package (`pip install aspose-html-net`) | Ağır işi yapan çekirdek kütüphane. |
 | A valid HTML file (`huge_report.html`) | Dönüştüreceğiniz kaynak. |
 | Write permission to the output folder | **HTML'yi PDF olarak kaydetmek** için gerekli. |
 
@@ -94,7 +94,7 @@ Bu maddeleri zaten işaretlediyseniz, harika—hadi başlayalım.
 İlk iş olarak, sanal ortamınıza kütüphaneyi eklemeniz gerekir. Bir terminal açın ve şu komutu çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Kurulum tamamlandıktan sonra, çalışacağınız sınıfları içe aktarın:

@@ -60,7 +60,7 @@ Berita baik? Dengan beberapa baris Python dan perpustakaan yang tepat, Anda dapa
 - The **Aspose.HTML for Python via .NET** (atau perpustakaan serupa yang menyediakan `HTMLDocument`, `MarkdownSaveOptions`, dll.). Instal dengan:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - File HTML yang ingin Anda konversi, sebaiknya dengan referensi CSS eksternal dan gambar, misalnya `sample_with_images.html`.  

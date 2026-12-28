@@ -93,7 +93,7 @@ url: /el/python/general/convert-html-to-markdown-with-python-full-guide/
 Πρώτο πράγμα, πάρτε τη βιβλιοθήκη. Ανοίξτε ένα τερματικό και τρέξτε:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Αυτή η εντολή εγκαθιστά όλα τα προ-συγκεντρωμένα binaries που χρειάζεστε. Από την εμπειρία μου, η εγκατάσταση ολοκληρώνεται σε λιγότερο από ένα λεπτό με τυπική σύνδεση broadband.  

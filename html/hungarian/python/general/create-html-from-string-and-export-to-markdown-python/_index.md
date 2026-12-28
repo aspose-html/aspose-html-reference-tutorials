@@ -70,7 +70,7 @@ A HTML programozott kezelése gyakori, amikor webtartalmat kapargatsz, jelentés
 You can install the Aspose.HTML package with:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tipp:** Ellenőrizd a telepítést a `python -c "import aspose.html"` parancs futtatásával; ha nincs hiba, a csomag készen áll.

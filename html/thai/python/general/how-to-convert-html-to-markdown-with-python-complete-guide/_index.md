@@ -68,7 +68,7 @@ url: /th/python/general/how-to-convert-html-to-markdown-with-python-complete-gui
 * ไฟล์ HTML อินพุตที่คุณต้องการแปลง (เช่น `input.html`)
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **เคล็ดลับ:** เก็บไฟล์ HTML ของคุณไว้ในโฟลเดอร์ `resources/` เฉพาะเพื่อหลีกเลี่ยงปัญหาเกี่ยวกับเส้นทางเมื่อสคริปต์ทำงานจากไดเรกทอรีทำงานที่ต่างกัน

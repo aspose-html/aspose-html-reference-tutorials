@@ -94,7 +94,7 @@ HTML을 markdown으로 변환해야 했지만 어떤 Python 라이브러리가 �
 먼저, 변환을 담당하는 **python html markdown library**가 필요합니다. 이 패키지는 `pip`을 통해 배포되며 강력한 Aspose.HTML .NET 엔진을 래핑합니다.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Why this step matters:** 라이브러리가 없으면 직접 HTML 파서를 작성해야 하는데, 이는 오류가 발생하기 쉽고 시간도 많이 소요됩니다. Aspose는 중첩 테이블, 인라인 스타일, 잘못된 태그와 같은 엣지 케이스를 기본적으로 처리합니다.

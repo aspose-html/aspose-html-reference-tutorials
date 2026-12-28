@@ -67,7 +67,7 @@ Voordat we beginnen, zorg dat je het volgende hebt:
 1. **Python 3.8+** geïnstalleerd (de bibliotheek werkt met elke moderne interpreter).
 2. **Aspose.HTML for Python via .NET** geïnstalleerd. Je kunt het verkrijgen met:
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 3. Een invoer‑HTML‑bestand (bijv. `input.html`) geplaatst in een map die je kunt refereren.
 

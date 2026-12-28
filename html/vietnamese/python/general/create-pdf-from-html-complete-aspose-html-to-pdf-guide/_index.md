@@ -61,7 +61,7 @@ Trong **bài hướng dẫn HTML sang PDF** này, chúng tôi sẽ đi qua từn
 > Pro tip: Nếu bạn đang dùng Windows, hãy cài đặt gói **pythonnet** trước; nó kết nối Python với thư viện .NET nền tảng mà Aspose sử dụng.
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 Bây giờ các điều kiện tiên quyết đã được giải quyết, chúng ta hãy bắt tay vào thực hành.

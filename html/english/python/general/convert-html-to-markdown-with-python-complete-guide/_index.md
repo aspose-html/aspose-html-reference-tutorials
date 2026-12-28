@@ -97,7 +97,7 @@ Before we dive into code, let’s clarify why you might prefer GitLab’s markdo
 First things first, you need the **python html markdown library** that powers the conversion. The package is distributed via `pip` and wraps the robust Aspose.HTML .NET engine.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Why this step matters:** Without the library, you’d have to write your own HTML parser, which is error‑prone and time‑consuming. Aspose handles edge cases like nested tables, inline styles, and malformed tags out of the box.

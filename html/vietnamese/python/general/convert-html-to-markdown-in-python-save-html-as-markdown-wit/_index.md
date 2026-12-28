@@ -44,7 +44,7 @@ Việc chuyển đổi HTML sang Markdown thường được thực hiện khi b
 ## Những gì bạn cần
 
 - Python 3.8+ (gói Aspose.HTML hoạt động trên bất kỳ phiên bản hỗ trợ nào)
-- Thư viện `aspose.html` được cài đặt qua `pip install aspose-html`
+- Thư viện `aspose.html` được cài đặt qua `pip install aspose-html-net`
 - Kiến thức cơ bản về hàm Python và đường dẫn tệp
 - (Tùy chọn) Môi trường ảo để cô lập các phụ thuộc
 

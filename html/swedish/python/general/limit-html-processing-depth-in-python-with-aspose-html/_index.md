@@ -74,7 +74,7 @@ Denna handledning visar hur du konfigurerar **resource handling options** för a
 Biblioteket distribueras via PyPI. Kör följande kommando i din terminal:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Installationen hämtar de kärn‑native‑binärerna för den aktuella plattformen, så inga ytterligare systempaket krävs.

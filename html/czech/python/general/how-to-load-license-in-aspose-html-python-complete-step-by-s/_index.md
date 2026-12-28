@@ -55,7 +55,7 @@ V tomto tutoriálu vás provedeme **načtením licence** tím, že nasměrujeme 
 
 ## Co budete potřebovat
 
-- **Aspose.HTML for Python via .NET** nainstalovaný (`pip install aspose-html-python-via-net`).  
+- **Aspose.HTML for Python via .NET** nainstalovaný (`pip install aspose-html-net`).  
 - Platný **soubor licence Aspose.HTML** (`Aspose.HTML.Python.via.NET.lic`).  
 - Python 3.8+ (stejná verze, kterou používáte ve svém projektu).  
 - Přístup k nastavení proměnných prostředí ve vašem OS (Windows, macOS nebo Linux).  

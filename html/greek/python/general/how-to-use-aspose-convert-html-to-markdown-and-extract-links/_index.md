@@ -57,7 +57,7 @@ url: /el/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-l
 ## Προαπαιτούμενα
 
 - Python 3.8 ή νεότερο  
-- Πακέτο `aspose.html` (εγκατάσταση μέσω `pip install aspose-html`)  
+- Πακέτο `aspose.html` (εγκατάσταση μέσω `pip install aspose-html-net`)  
 - Ένα αρχείο εισόδου HTML (`input.html`) που θέλετε να επεξεργαστείτε  
 - Δικαιώματα εγγραφής στον φάκελο εξόδου  
 
@@ -68,7 +68,7 @@ url: /el/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-l
 Πρώτα απ' όλα, χρειάζεστε τη βιβλιοθήκη Aspose.HTML. Είναι εμπορικό προϊόν, αλλά μια δωρεάν δοκιμή λειτουργεί καλά για εκμάθηση.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Μόλις εγκατασταθεί, εισάγετε τις κλάσεις που θα χρησιμοποιήσουμε:

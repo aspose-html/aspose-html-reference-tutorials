@@ -72,7 +72,7 @@ Aplicar a licença é uma operação de uma única linha depois que as classes n
 Antes de começar, certifique‑se de que você tem:
 
 * Python 3.8 ou mais recente instalado.  
-* O pacote **Aspose.HTML for Python via .NET** (`aspose-html`) instalado via `pip install aspose-html`.  
+* O pacote **Aspose.HTML for Python via .NET** (`aspose-html`) instalado via `pip install aspose-html-net`.  
 * Um arquivo de licença válido (`Aspose.HTML.Python.via.NET.lic`) colocado em algum local que seu código possa ler.  
 * O runtime .NET que corresponde à versão do Aspose.HTML (o instalador do pacote geralmente cuida disso).
 

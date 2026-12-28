@@ -64,7 +64,7 @@ Hướng dẫn sẽ đưa bạn qua từng bước cần thiết, từ việc t�
 - Giấy phép Aspose.HTML cho Python đang hoạt động (hoặc dùng bản dùng thử miễn phí). Cài đặt gói bằng:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - Một tệp HTML mẫu (`sample.html`) được đặt trong thư mục đã biết, ví dụ `YOUR_DIRECTORY/`.

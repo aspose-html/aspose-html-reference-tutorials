@@ -56,7 +56,7 @@ url: /zh-hant/python/general/how-to-convert-html-to-pdf-with-python-step-by-step
 ## 前置條件 – 需要的項目
 
 - **Python 3.8+** 已安裝於你的機器上（此腳本支援 Windows、macOS 與 Linux）。
-- **Aspose.HTML for Python via .NET** – 可使用 `pip install aspose-html` 安裝。
+- **Aspose.HTML for Python via .NET** – 可使用 `pip install aspose-html-net` 安裝。
 - **有效的 Aspose.HTML 授權**，或使用評估版（會顯示浮水印）。
 - 你想要轉換的 **HTML 檔案**（以下稱為 `input.html`）。
 - 一個你有寫入權限的資料夾，用於儲存產生的 PDF（`output.pdf`）。
@@ -68,7 +68,7 @@ url: /zh-hant/python/general/how-to-convert-html-to-pdf-with-python-step-by-step
 首先，開啟終端機並執行：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 你應該會看到類似以下的訊息：

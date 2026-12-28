@@ -39,7 +39,7 @@ Dalam tutorial ini kami akan memandu Anda langkah demi langkah untuk **load HTML
 ## Prasyarat
 
 - Python 3.8+ (seri 3.x terbaru lebih disarankan)  
-- Paket `aspose.html` terpasang (`pip install aspose-html`)  
+- Paket `aspose.html` terpasang (`pip install aspose-html-net`)  
 - Ruang disk yang cukup untuk file input dan output  
 
 Jika Anda sudah memiliki semua itu, mari kita mulai.
@@ -51,7 +51,7 @@ Jika Anda sudah memiliki semua itu, mari kita mulai.
 Sebelum kode apa pun dijalankan, Anda memerlukan pustaka tersebut. Buka terminal dan ketik:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Kemudian impor kelas‑kelas yang akan kita gunakan:

@@ -78,7 +78,7 @@ url: /ar/python/general/create-markdown-from-html-full-python-guide-with-images/
 - مجلد يحتوي على ملفات HTML التي تريد تحويلها.  
 - معرفة أساسية بنظام استيراد Python.
 
-إذا كان أي من ذلك غير مألوف لك، توقف هنا، احصل على المكتبة من PyPI (`pip install aspose-html`) واحصل على مفتاح تجريبي من موقع Aspose. بمجرد أن تكون جاهزًا، عد إلى المتابعة.
+إذا كان أي من ذلك غير مألوف لك، توقف هنا، احصل على المكتبة من PyPI (`pip install aspose-html-net`) واحصل على مفتاح تجريبي من موقع Aspose. بمجرد أن تكون جاهزًا، عد إلى المتابعة.
 
 ---
 
@@ -87,7 +87,7 @@ url: /ar/python/general/create-markdown-from-html-full-python-guide-with-images/
 قبل أن تتمكن من **تحويل html مع الصور**، يجب أن تكون المكتبة موجودة في بيئتك.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 بعد التثبيت، أنشئ مجلد مشروع صغير:

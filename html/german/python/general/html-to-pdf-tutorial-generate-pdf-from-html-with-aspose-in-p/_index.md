@@ -70,7 +70,7 @@ Das war’s. Keine schweren PDF‑Drucker, keine externen Dienste – nur reiner
 Zuerst das Wichtigste. Um **PDF aus HTML zu erzeugen** benötigen Sie das Aspose.HTML‑Paket. Öffnen Sie ein Terminal und führen Sie aus:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro‑Tipp:** Wenn Sie in einer virtuellen Umgebung arbeiten (dringend empfohlen), aktivieren Sie diese vor der Installation. So bleiben Ihre Abhängigkeiten übersichtlich und Versionskonflikte werden vermieden.

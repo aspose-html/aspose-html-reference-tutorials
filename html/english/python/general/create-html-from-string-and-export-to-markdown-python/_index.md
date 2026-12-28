@@ -69,7 +69,7 @@ Working with HTML programmatically is common when scraping web content, generati
 You can install the Aspose.HTML package with:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Verify the installation by running `python -c "import aspose.html"`; no error means the package is ready.

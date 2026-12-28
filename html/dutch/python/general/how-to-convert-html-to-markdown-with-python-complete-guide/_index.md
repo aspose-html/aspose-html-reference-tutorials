@@ -69,7 +69,7 @@ Je zult ook zien hoe dezelfde aanpak werkt voor de bredere taak van **how to con
 * Een invoer‑HTML‑bestand dat je wilt transformeren (bijv. `input.html`).
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Bewaar je HTML‑bestanden in een speciale `resources/`‑map om pad‑gerelateerde verrassingen te vermijden wanneer het script vanuit verschillende werkmappen wordt uitgevoerd.

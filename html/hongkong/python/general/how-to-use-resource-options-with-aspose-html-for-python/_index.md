@@ -79,7 +79,7 @@ url: /zh-hant/python/general/how-to-use-resource-options-with-aspose-html-for-py
 ## 前置條件
 
 * 已安裝 Python 3.8 或更新版本。
-* 已安裝 Aspose.HTML for Python 套件（`aspose-html`），可透過 `pip install aspose-html` 安裝。
+* 已安裝 Aspose.HTML for Python 套件（`aspose-html`），可透過 `pip install aspose-html-net` 安裝。
 * 一個包含巢狀資源的範例 HTML 檔（例如 `bigpage.html`）。
 * 具備基本的 Python 語法與物件導向程式設計概念。
 

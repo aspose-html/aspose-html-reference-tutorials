@@ -74,7 +74,7 @@ Bu rehberde, Aspose.HTML for Python kullanarak **kaynakları nasıl sınırlayac
 İlk iş olarak, eğer henüz yapmadıysanız, paketi PyPI'dan indirin:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro ipucu:** Bağımlılıkları izole tutmak için bir sanal ortam kullanın (`python -m venv venv`). Bu, özellikle birden fazla PDF kütüphanesiyle çalışıyorsanız sürüm çakışmalarını önler.

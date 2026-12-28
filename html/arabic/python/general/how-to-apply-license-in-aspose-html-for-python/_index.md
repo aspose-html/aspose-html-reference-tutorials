@@ -73,7 +73,7 @@ url: /ar/python/general/how-to-apply-license-in-aspose-html-for-python/
 Aspose.HTML للبايثون موزعة كحزمة تعتمد على .NET يمكنك تثبيتها عبر `pip`. نفّذ الأمر التالي في الطرفية أو موجه الأوامر:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 يقوم المثبت بسحب مكونات .NET runtime اللازمة ويجعل مساحة الاسم `aspose.html` متاحة لكود البايثون الخاص بك. تثبيت الحزمة خطوة واحدة فقط؛ بعد ذلك يمكنك التركيز على **كيفية تطبيق الترخيص** في سكريبتاتك.

@@ -79,7 +79,7 @@ In questo tutorial vedremo tutto ciò che ti serve per far funzionare la tua **l
 
 Prima di immergerci, assicurati di avere:
 
-- **Aspose.HTML for Python via .NET** installato (`pip install aspose-html`).
+- **Aspose.HTML for Python via .NET** installato (`pip install aspose-html-net`).
 - Un file di licenza **Aspose.HTML .NET** valido (`Aspose.HTML.Python.via.NET.lic`).
 - Runtime .NET compatibile con il pacchetto (tipicamente .NET 6+ su Windows, macOS o Linux).
 - Conoscenze di base di Python e un IDE o editor a tua scelta.

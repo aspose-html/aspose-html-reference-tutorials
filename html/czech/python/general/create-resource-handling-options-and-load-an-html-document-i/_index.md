@@ -59,7 +59,7 @@ V tomto tutoriálu se naučíte **jak načíst soubory HTML dokumentu** pomocí 
 ## Co budete potřebovat
 
 - Python 3.8 nebo novější nainstalovaný.  
-- Balíček `aspose-html` (nainstalujte pomocí `pip install aspose-html`).  
+- Balíček `aspose-html` (nainstalujte pomocí `pip install aspose-html-net`).  
 - Lokální HTML soubor (např. `big_page.html`), který chcete otestovat.  
 - Základní znalost Pythonu a načítání HTML zdrojů.  
 

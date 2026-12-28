@@ -53,7 +53,7 @@ url: /zh-hant/python/general/convert-html-to-pdf-python-convert-large-html-to-pd
 
 - 已安裝 Python 3.8 或更新版本  
 - 有效的 Aspose.HTML for Python 授權（或免費試用）  
-- 已安裝 `aspose-html` 套件（`pip install aspose-html`）  
+- 已安裝 `aspose-html` 套件（`pip install aspose-html-net`）  
 - 包含欲轉換之 HTML 檔案的資料夾（例如 `big.html`）  
 
 這些需求可確保程式碼在 Windows、macOS 或 Linux 上執行，且不需額外設定。
@@ -64,7 +64,7 @@ url: /zh-hant/python/general/convert-html-to-pdf-python-convert-large-html-to-pd
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the essential Aspose.HTML classes
 from aspose.html import Converter, HTMLDocument, ResourceHandlingOptions

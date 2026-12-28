@@ -79,7 +79,7 @@ Az Aspose.HTML előzetes ismerete nem szükséges – csak egy működő Python�
 Mielőtt elkezdenéd, győződj meg róla, hogy rendelkezel:
 
 * Python 3.8 vagy újabb telepítve  
-* Internetkapcsolat a Aspose.HTML csomag letöltéséhez (`pip install aspose-html`)  
+* Internetkapcsolat a Aspose.HTML csomag letöltéséhez (`pip install aspose-html-net`)  
 * Egy HTML fájl, amelyet konvertálni szeretnél (pl. `sample.html`)  
 
 Ha sok fájlt szeretnél feldolgozni, fontold meg a kód függvénybe vagy CLI szkriptbe csomagolását – ez az útmutató egyetlen konverzióra fókuszál a tisztaság kedvéért.
@@ -91,7 +91,7 @@ Ha sok fájlt szeretnél feldolgozni, fontold meg a kód függvénybe vagy CLI s
 A konverziós API a `aspose.html` csomagban található. Telepítsd egyszer, majd importáld a használandó osztályokat.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

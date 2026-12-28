@@ -61,7 +61,7 @@ url: /ru/python/general/how-to-load-html-in-python-with-aspose-html-step-by-step
 ## Требования
 
 * Python 3.8 или новее установлен.
-* `aspose.html` пакет (установить через `pip install aspose-html`).
+* `aspose.html` пакет (установить через `pip install aspose-html-net`).
 * Пример HTML‑файла (например, `index.html`) в известной директории.
 * Базовое знакомство с системой импорта Python.
 
@@ -73,7 +73,7 @@ url: /ru/python/general/how-to-load-html-in-python-with-aspose-html-step-by-step
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the core class that represents an HTML document
 from aspose.html import HTMLDocument

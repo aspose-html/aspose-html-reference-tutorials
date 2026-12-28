@@ -70,7 +70,7 @@ Bạn sẽ học cách cấu hình `HtmlSaveOptions`, bật streaming và lưu t
 Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 
 * Python 3.8 trở lên đã được cài đặt.
-* Thư viện `aspose.html` (`pip install aspose-html`) – cung cấp `HTMLDocument` và `HtmlSaveOptions`.
+* Thư viện `aspose.html` (`pip install aspose-html-net`) – cung cấp `HTMLDocument` và `HtmlSaveOptions`.
 * Một thư mục chứa tệp HTML lớn mà bạn muốn làm việc (ví dụ: `large.html`).
 
 Các yêu cầu này rất tối thiểu, vì vậy bạn có thể tập trung vào logic cốt lõi của việc tải tài liệu HTML một cách hiệu quả.

@@ -75,7 +75,7 @@ Než se pustíme dál, ujistěte se, že máte:
 
 1. Python 3.8 nebo novější nainstalovaný.  
 2. Aktivní licenci Aspose.HTML pro Python (bezplatná zkušební verze stačí pro většinu experimentů).  
-3. `pip install aspose-html` spuštěný ve vašem virtuálním prostředí.  
+3. `pip install aspose-html-net` spuštěný ve vašem virtuálním prostředí.  
 4. HTML soubor, který chcete převést na Markdown (budeme ho nazývat `article.html`).
 
 Pokud vám něco chybí, zastavte se teď a vše nastavte — jinak narazíte později na chyby při importu.
@@ -85,7 +85,7 @@ Pokud vám něco chybí, zastavte se teď a vše nastavte — jinak narazíte 
 Nejprve si stáhněte knihovnu z PyPI a načtěte třídy, které budeme používat.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

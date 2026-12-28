@@ -93,7 +93,7 @@ url: /th/python/general/convert-html-to-markdown-step-by-step-python-guide/
 หากคุณขาดส่วนใดส่วนหนึ่ง ให้รันคำสั่งต่อไปนี้ในเทอร์มินัลของคุณ:
 
 ```bash
-python -m pip install aspose-html
+python -m pip install aspose-html-net
 ```
 
 > **Pro tip:** ใช้ virtual environment (`python -m venv venv`) เพื่อแยกการพึ่งพาออกจากระบบหลัก

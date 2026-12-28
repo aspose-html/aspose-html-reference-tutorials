@@ -61,7 +61,7 @@ I den här handledningen går vi igenom hela processen: läsa in en HTML‑fil, 
 
 > **Förutsättningar**  
 > • Python 3.8+ installerat  
-> • `aspose.html`‑paketet (`pip install aspose-html`)  
+> • `aspose.html`‑paketet (`pip install aspose-html-net`)  
 > • En enkel HTML‑fil du vill konvertera (vi kallar den `input.html`)
 
 Om du har de grundläggande förutsättningarna på plats, låt oss dyka in.

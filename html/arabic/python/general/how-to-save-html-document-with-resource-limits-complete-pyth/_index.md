@@ -81,7 +81,7 @@ url: /ar/python/general/how-to-save-html-document-with-resource-limits-complete-
 ### المتطلبات المسبقة
 
 - تثبيت Python 3.8 أو أحدث.  
-- حزمة Aspose.HTML للبايثون (`pip install aspose-html`).  
+- حزمة Aspose.HTML للبايثون (`pip install aspose-html-net`).  
 - نسخة محلية من ملف HTML الذي تريد معالجته (مثال: `big_site.html`).  
 - معرفة أساسية ببرمجة بايثون (لا تحتاج إلى معرفة متقدمة).
 
@@ -224,7 +224,7 @@ Saved limited HTML to 'YOUR_DIRECTORY/big_site_limited.html' with max depth 3.
 | **استيرادات دائرية** | ملف CSS A يستورد B، وB يستورد A مرة أخرى، مما يسبب حلقة لا نهائية. | Aspose.HTML يكتشف الدورات، لكن ضبط `max_handling_depth` منخفض (مثلاً 2) يمنع المعالجة المفرطة. |
 | **صور مدمجة ضخمة** | إذا فعلت لاحقًا `opts.embed_images = True`، فإن الصور الكبيرة تزيد حجم الملف. | قلِّص أو ضغط الصور قبل تضمينها، أو أبقها خارجية. |
 | **فواصل المسارات غير صحيحة** | استخدام شرطات مائلة عكسية (`\`) في ويندوز دون سلاسل خام يؤدي إلى أخطاء هروب الأحرف. | استخدم سلاسل خام (`r"C:\path\file.html"`) أو شرطات مائلة أمامية (`/`). |
-| **عدم توافق الإصدارات** | إصدارات Aspose.HTML القديمة لا تدعم `max_handling_depth`. | حدّث عبر `pip install --upgrade aspose-html`. |
+| **عدم توافق الإصدارات** | إصدارات Aspose.HTML القديمة لا تدعم `max_handling_depth`. | حدّث عبر `pip install --upgrade aspose-html-net`. |
 
 ### متى تزيد `max_handling_depth`
 

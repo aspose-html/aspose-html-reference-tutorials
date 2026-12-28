@@ -59,7 +59,7 @@ In this tutorial we’ll walk through the entire process: loading an HTML file, 
 Before we dive in, make sure you have:
 
 - Python 3.9+ (the example uses the Aspose.HTML for Python library, but the concepts apply to any similar API)
-- `aspose.html` package installed (`pip install aspose-html`)
+- `aspose.html` package installed (`pip install aspose-html-net`)
 - A sample HTML file (we’ll call it `sample.html`) placed in a folder you can reference
 - A text editor or IDE of your choice
 

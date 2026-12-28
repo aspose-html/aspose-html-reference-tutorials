@@ -65,7 +65,7 @@ Kod działa na Windows, macOS i Linux, o ile pakiet Aspose.HTML jest dostępny.
 Aspose.HTML udostępnia czysto‑Pythonowe API, które abstrahuje logikę konwersji. Zainstaluj je przy użyciu pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Uruchomienie tego polecenia dodaje pakiet `aspose.html` do twojego środowiska, udostępniając klasy `HTMLDocument`, `MarkdownSaveOptions`, `ResourceHandlingOptions` oraz `Converter`.

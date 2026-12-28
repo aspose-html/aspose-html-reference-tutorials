@@ -84,7 +84,7 @@ HTML을 빠르게 **PDF로 변환**해야 한다면, 이 가이드는 Aspose.HTM
 You can install the SDK with pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ---

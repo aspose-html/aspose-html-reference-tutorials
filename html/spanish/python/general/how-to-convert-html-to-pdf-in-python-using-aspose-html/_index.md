@@ -98,7 +98,7 @@ print(f"✅ Conversion complete: '{output_path}' has been created.")
 Abre una terminal y ejecuta:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *El paquete incluye binarios nativos, por lo que la primera instalación puede tardar unos segundos.*  
@@ -177,7 +177,7 @@ Converter.convert(input_path, output_path, options)
 |----------|-------|----------|
 | Las imágenes no aparecen | Rutas `src` relativas apuntan fuera de la carpeta de trabajo | Usa rutas absolutas o copia los recursos al mismo directorio que el archivo HTML |
 | Falta estilo CSS | URL de hoja de estilo externa bloqueada por firewall | Descarga la hoja de estilo localmente y referencia con una ruta relativa |
-| El convertidor lanza `ImportError` | Aspose.HTML no está instalado en el entorno actual | Vuelve a ejecutar `pip install aspose-html` dentro del entorno virtual activo |
+| El convertidor lanza `ImportError` | Aspose.HTML no está instalado en el entorno actual | Vuelve a ejecutar `pip install aspose-html-net` dentro del entorno virtual activo |
 | El PDF es más grande de lo esperado | Las fuentes incrustadas no se subestablecen | Configura `options.embed_fonts = False` si solo necesitas fuentes estándar |
 
 **Consejo profesional:** Cuando conviertas muchos archivos en lote, envuelve la llamada de conversión en un bloque `try / except` para registrar fallos sin detener todo el proceso.

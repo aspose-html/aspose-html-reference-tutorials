@@ -58,7 +58,7 @@ Le chargement de fichiers HTML est une tâche courante lorsque vous générez de
 
 | Exigence | Comment satisfaire |
 |-------------|----------------|
-| Aspose.HTML for Python package | `pip install aspose-html` |
+| Aspose.HTML for Python package | `pip install aspose-html-net` |
 | Fichier de licence valide (optionnel pour l'évaluation) | Placez `Aspose.Total.lic` à la racine de votre projet ou définissez la licence par programme. |
 | Un fichier HTML à tester | Enregistrez un simple `input.html` dans un dossier que vous pouvez référencer, par ex., `./samples/input.html`. |
 | Connaissances de base en Python | Ce tutoriel suppose que vous pouvez exécuter un script depuis la ligne de commande. |

@@ -92,7 +92,7 @@ Bevor wir in den Konvertierungscode eintauchen, stellen Sie sicher, dass Sie Fol
 Öffnen Sie ein Terminal und führen Sie aus:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro‑Tipp:** Wenn Sie hinter einem Firmen‑Proxy sitzen, fügen Sie `--proxy http://your-proxy:port` zum Befehl hinzu.

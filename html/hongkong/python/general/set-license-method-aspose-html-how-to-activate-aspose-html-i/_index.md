@@ -74,7 +74,7 @@ brew install --cask dotnet-sdk   # macOS
 sudo apt-get install dotnet-sdk-6.0   # Ubuntu
 
 # Install the Python wrapper
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *為何需要此步驟？* .NET 執行環境是封裝的前提；若缺少它，`License` 類別無法實例化，且會拋出 `PlatformNotSupportedException`。

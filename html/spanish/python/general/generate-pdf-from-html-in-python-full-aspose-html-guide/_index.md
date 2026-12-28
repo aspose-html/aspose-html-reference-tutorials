@@ -92,7 +92,7 @@ No se requieren otras dependencias; Aspose.HTML incluye todo lo que necesitas.
 Lo primero, vamos a obtener la biblioteca en tu sistema. Abre una terminal y ejecuta:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ese único comando descarga la última rueda de Aspose.HTML y sus binarios nativos. Si estás usando un entorno virtual (altamente recomendado), asegúrate de que esté activado antes de ejecutar la instalación.

@@ -71,7 +71,7 @@ Cobriremos tudo, desde a instalação do pacote correto, carregamento de um arqu
 Se ainda não o fez, instale a biblioteca que nos fornece `HTMLDocument` e `MarkdownSaveOptions`. Execute isso uma vez no seu terminal:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Use um ambiente virtual (`python -m venv .venv`) para que o pacote fique isolado dos seus site‑packages globais.
@@ -186,7 +186,7 @@ Absolutamente. Substitua o construtor baseado em arquivo por `HTMLDocument.from_
 
 ## Recapitulação Passo a Passo
 
-1. **Instalar** `aspose-html` → `pip install aspose-html`.
+1. **Instalar** `aspose-html` → `pip install aspose-html-net`.
 2. **Carregar** seu arquivo de documento HTML usando `HTMLDocument`.
 3. **Configurar** `MarkdownSaveOptions` com `git = True`.
 4. **Converter** e **salvar** usando `Converter.convert_html`.

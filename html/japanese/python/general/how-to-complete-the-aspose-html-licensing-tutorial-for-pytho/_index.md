@@ -59,7 +59,7 @@ url: /ja/python/general/how-to-complete-the-aspose-html-licensing-tutorial-for-p
 
 * 有効な Aspose.HTML ライセンスファイル (`Aspose.HTML.Python.via.NET.lic`)。  
 * .NET ランタイムがインストールされたマシン上に Python 3.8 以上がインストールされていること（本チュートリアルは .NET 6+ を前提としています）。  
-* `pip install aspose-html` でインストールした `aspose.html` パッケージ。  
+* `pip install aspose-html-net` でインストールした `aspose.html` パッケージ。  
 * Python のインポートと例外処理に関する基本的な知識。
 
 > **プロのコツ:** ライセンスファイルはソース管理ディレクトリの外に置き、キーが誤って公開リポジトリに流出しないようにしましょう。

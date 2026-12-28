@@ -66,7 +66,7 @@ Useremo la potente libreria Aspose.HTML for Python, che ti offre un controllo fi
 Aspose.HTML è una libreria commerciale, ma offre un pacchetto gratuito NuGet/PyPI che funziona perfettamente per la maggior parte dei compiti di conversione.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Se incontri un errore di permesso, anteponi `--user` o esegui il comando all'interno del tuo ambiente virtuale. Una volta installato, puoi importare le classi necessarie direttamente da `aspose.html`.

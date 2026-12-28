@@ -46,7 +46,7 @@ Zanim rozpoczniesz, upewnij się, że masz:
 
 * Python 3.8 lub nowszy zainstalowany.
 * Aktywną licencję Aspose.HTML for Python (lub darmową wersję próbną) – możesz ją uzyskać na stronie Aspose.
-* Pakiet `aspose-html` zainstalowany poleceniem `pip install aspose-html`.
+* Pakiet `aspose-html` zainstalowany poleceniem `pip install aspose-html-net`.
 * Folder zawierający plik `input.html`, który chcesz przetworzyć.
 
 Te wymagania są minimalne; sam tutorial działa w dowolnym IDE lub edytorze, którego używasz.

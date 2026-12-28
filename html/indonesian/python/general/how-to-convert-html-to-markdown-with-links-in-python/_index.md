@@ -65,7 +65,7 @@ Pada bagian berikut kami akan membahas semuanya mulai dari menginstal pustaka hi
 Anda dapat menginstal paket Aspose.HTML dengan pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip profesional:** Gunakan lingkungan virtual (`python -m venv venv`) untuk menjaga dependensi terisolasi.

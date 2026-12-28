@@ -49,7 +49,7 @@ source venv/bin/activate   # on Windows use `venv\Scripts\activate`
 接著安裝 Aspose.HTML 套件：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **專業提示：** `aspose-html` wheel 會自動包含所有原生二進位檔案，無需額外安裝系統函式庫。

@@ -45,7 +45,7 @@ Không có phép màu, chỉ có mã rõ ràng mà bạn có thể sao chép‑d
 ### Yêu Cầu Trước
 
 * Python 3.8 hoặc mới hơn.  
-* Gói `aspose.html` (cài đặt bằng `pip install aspose-html`).  
+* Gói `aspose.html` (cài đặt bằng `pip install aspose-html-net`).  
 * Một tệp HTML mẫu (`bigpage.html`) đặt trong thư mục bạn có quyền ghi.  
 
 Nếu bạn thiếu bất kỳ mục nào trong số này, hãy cài đặt ngay—nếu không, các đoạn mã sẽ không chạy.
@@ -57,7 +57,7 @@ Nếu bạn thiếu bất kỳ mục nào trong số này, hãy cài đặt ngay
 Trước khi chúng ta có thể **load html document**, chúng ta cần những công cụ phù hợp. Thư viện Aspose.HTML cho Python cung cấp cho chúng ta một API sạch sẽ cho cả việc tải và lưu.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

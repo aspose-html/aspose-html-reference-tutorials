@@ -73,7 +73,7 @@ Aspose API를 처음 호출했을 때 라이선스 예외가 발생해 머리를
 **Aspose 라이선스를 적용**하려면 먼저 기본 라이브러리가 존재해야 합니다. 가장 쉬운 방법은 .NET 어셈블리를 래핑한 Aspose‑HTML 휠을 `pip`으로 설치하는 것입니다.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **팁:** 가상 환경(강력히 권장) 안에서 작업한다면 먼저 활성화하세요. 이렇게 하면 의존성을 격리하고 다른 프로젝트와의 버전 충돌을 방지할 수 있습니다.

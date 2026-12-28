@@ -72,7 +72,7 @@ Se hai mai copiato uno snippet di HTML da una risposta API o da un file e ti sei
 
 **Prerequisiti**  
 - Python 3.8+ installato sulla tua macchina.  
-- Il pacchetto `aspose-html` (installalo con `pip install aspose-html`).  
+- Il pacchetto `aspose-html` (installalo con `pip install aspose-html-net`).  
 - Una comprensione di base della struttura HTML—nulla di complicato, solo tag e ID.
 
 Se ti trovi a tuo agio con il terminale e puoi eseguire `pip`, sei pronto. Immergiamoci.

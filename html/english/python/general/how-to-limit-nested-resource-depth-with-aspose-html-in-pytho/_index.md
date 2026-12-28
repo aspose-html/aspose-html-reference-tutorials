@@ -73,7 +73,7 @@ You’ll also learn why setting a depth limit matters, see the complete code exa
 Before you start, make sure you have:
 
 - Python 3.8 or newer installed  
-- The `aspose.html` package (`pip install aspose-html`)  
+- The `aspose.html` package (`pip install aspose-html-net`)  
 - Basic familiarity with Aspose.HTML’s conversion workflow  
 
 These items are the only dependencies for the examples below.

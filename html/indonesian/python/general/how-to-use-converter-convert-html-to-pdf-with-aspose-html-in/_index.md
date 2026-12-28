@@ -50,13 +50,13 @@ Sebelum kita menyelam lebih dalam, pastikan Anda memiliki:
 
 * Python 3.8+ terpasang (kode menggunakan type hints tetapi dapat berjalan pada versi 3.x sebelumnya).  
 * Lisensi Aspose.HTML untuk Python yang aktif (Anda dapat memulai dengan percobaan gratis).  
-* Paket Aspose.HTML terpasang melalui `pip install aspose-html`.  
+* Paket Aspose.HTML terpasang melalui `pip install aspose-html-net`.  
 * File HTML lokal yang ingin Anda konversi (contoh menggunakan `huge_page.html`).  
 
 Jika Anda belum menginstal paketnya, jalankan:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Itu saja—tidak ada yang lain diperlukan.

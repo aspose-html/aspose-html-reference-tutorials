@@ -51,7 +51,7 @@ Het converteren van e‑books is een veelvoorkomende taak voor ontwikkelaars die
 * Het `aspose.html`‑pakket, dat je installeert met pip.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Gebruik een virtuele omgeving (`python -m venv venv`) om afhankelijkheden geïsoleerd te houden van andere projecten.

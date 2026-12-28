@@ -58,7 +58,7 @@ We behandelen ook het *waarom* achter elke stap zodat je het patroon kunt aanpas
 ## Prerequisites
 
 - Python 3.8+ geïnstalleerd  
-- `aspose.html` package (`pip install aspose-html`)  
+- `aspose.html` package (`pip install aspose-html-net`)  
 - Basiskennis van SVG‑markup (een rechthoek is genoeg om te beginnen)  
 - Een lege map waarin de gegenereerde bestanden worden opgeslagen (vervang `YOUR_DIRECTORY` in de code)
 

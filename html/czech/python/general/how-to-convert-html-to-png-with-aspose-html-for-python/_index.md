@@ -73,7 +73,7 @@ Převod HTML na PNG je běžná potřeba, když chcete vložit webové grafy do 
 Spusťte následující příkaz ve vašem terminálu nebo příkazovém řádku:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Balíček obsahuje třídy `Converter`, `RasterImageSaveOptions` a `ImageFormat`, které použijete k **převodu HTML na PNG**.

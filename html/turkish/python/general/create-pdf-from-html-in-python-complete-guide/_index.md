@@ -99,7 +99,7 @@ Bu maddelerden biri size yabancı geliyorsa, ilk adıma göz atın – kurulum k
 İlk olarak Aspose.HTML kütüphanesine ihtiyacınız var. Bu ticari bir ürün, ancak öğrenme ve prototipleme için mükemmel çalışan ücretsiz bir **değerlendirme modu** sunar.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro ipucu:** Sanal bir ortam içinde çalışıyorsanız (şiddetle tavsiye edilir), komutu çalıştırmadan önce ortamı etkinleştirin. Bu, bağımlılıklarınızı izole eder ve sürüm çakışmalarını önler.

@@ -69,7 +69,7 @@ url: /ko/python/general/how-to-load-html-document-with-streaming-in-python/
 시작하기 전에 다음이 준비되어 있는지 확인하세요:
 
 * Python 3.8 이상이 설치되어 있어야 합니다.
-* `aspose.html` 라이브러리 (`pip install aspose-html`) – `HTMLDocument`와 `HtmlSaveOptions`를 제공합니다.
+* `aspose.html` 라이브러리 (`pip install aspose-html-net`) – `HTMLDocument`와 `HtmlSaveOptions`를 제공합니다.
 * 처리하려는 대용량 HTML 파일이 들어 있는 디렉터리 (예: `large.html`).
 
 요구 사항이 최소이므로, 효율적인 HTML 문서 로드 핵심 로직에 집중할 수 있습니다.

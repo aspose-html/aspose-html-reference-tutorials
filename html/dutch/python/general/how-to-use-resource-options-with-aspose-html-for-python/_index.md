@@ -82,7 +82,7 @@ Er zijn geen externe tools nodig, behalve de Aspose.HTML voor Python‑bibliothe
 ## Vereisten
 
 * Python 3.8 of hoger geïnstalleerd.
-* Aspose.HTML voor Python‑pakket (`aspose-html`) geïnstalleerd (`pip install aspose-html`).
+* Aspose.HTML voor Python‑pakket (`aspose-html`) geïnstalleerd (`pip install aspose-html-net`).
 * Een voorbeeld‑HTML‑bestand (bijv. `bigpage.html`) dat geneste resources bevat.
 * Basiskennis van Python‑syntaxis en object‑georiënteerd programmeren.
 

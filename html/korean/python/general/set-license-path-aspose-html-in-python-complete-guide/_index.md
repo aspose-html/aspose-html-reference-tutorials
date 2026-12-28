@@ -57,7 +57,7 @@ Python 프로젝트에 **set license path aspose.html** 을 설정해야 한다�
 SDK는 PyPI를 통해 배포됩니다. 터미널이나 명령 프롬프트에서 다음 명령을 실행하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 이 명령은 `License` 클래스를 포함하는 최신 **Aspose HTML SDK** 버전을 가져옵니다.

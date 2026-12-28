@@ -58,7 +58,7 @@ HTML を **Markdown に変換** したいけど、不要なタグまで取り込
 始める前に以下を用意してください：
 
 - Python 3.9 以上（例では Aspose.HTML for Python ライブラリを使用していますが、同様の API であればどれでも構いません）
-- `aspose.html` パッケージ（`pip install aspose-html`）
+- `aspose.html` パッケージ（`pip install aspose-html-net`）
 - サンプル HTML ファイル（ここでは `sample.html` と呼びます）を参照できるフォルダーに配置
 - お好みのテキストエディタまたは IDE
 

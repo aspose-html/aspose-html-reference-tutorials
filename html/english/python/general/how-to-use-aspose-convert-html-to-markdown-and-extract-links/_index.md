@@ -55,7 +55,7 @@ In this tutorial we’ll walk through converting an HTML file to a **markdown fi
 ## Prerequisites
 
 - Python 3.8 or newer  
-- `aspose.html` package (install via `pip install aspose-html`)  
+- `aspose.html` package (install via `pip install aspose-html-net`)  
 - An input HTML file (`input.html`) you want to process  
 - Write permission to the output directory  
 
@@ -66,7 +66,7 @@ Now, let’s get our hands dirty.
 First off, you need the Aspose.HTML library. It’s a commercial product, but a free trial works fine for learning.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Once installed, import the classes we’ll use:

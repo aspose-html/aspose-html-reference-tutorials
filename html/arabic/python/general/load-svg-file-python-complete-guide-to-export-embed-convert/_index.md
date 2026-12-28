@@ -51,7 +51,7 @@ url: /ar/python/general/load-svg-file-python-complete-guide-to-export-embed-conv
 ### المتطلبات المسبقة
 
 - Python 3.8 أو أحدث.
-- حزمة `aspose.html` (قم بالتثبيت عبر `pip install aspose-html`).
+- حزمة `aspose.html` (قم بالتثبيت عبر `pip install aspose-html-net`).
 - مجلد يمكنك الكتابة فيه (استبدل `YOUR_DIRECTORY` في الكود بمسار فعلي).
 
 إذا كان لديك هذه الأساسيات، لنبدأ.

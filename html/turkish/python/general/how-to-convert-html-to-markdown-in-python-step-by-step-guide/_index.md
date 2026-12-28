@@ -47,7 +47,7 @@ Bir HTML dosyasını yüklemeyi, dönüşüm seçeneklerini yapılandırmayı ve
 * `aspose.html` paketini (veya `HTMLDocument`, `MarkdownSaveOptions` ve `Converter` sağlayan uyumlu herhangi bir kütüphaneyi). Kurulum için:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * Dönüştürmek istediğiniz bir HTML dosyası, örneğin referans verebileceğiniz bir klasöre yerleştirilmiş `doc.html`.

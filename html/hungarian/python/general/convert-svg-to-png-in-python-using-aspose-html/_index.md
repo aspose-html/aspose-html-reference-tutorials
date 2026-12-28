@@ -56,7 +56,7 @@ Ezek a követelmények biztosítják, hogy a kód további beállítások nélk�
 Futtasd a következő parancsot a terminálodban vagy virtuális környezetedben:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A csomag tartalmazza a konverziós folyamatban használt `Converter` és `SVGDocument` osztályokat. Telepítés után közvetlenül importálhatod őket az `aspose.html` névtérből.

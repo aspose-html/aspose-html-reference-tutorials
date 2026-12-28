@@ -81,7 +81,7 @@ url: /zh/python/general/how-to-save-html-as-pdf-in-python-using-aspose/
 Aspose.HTML 以纯 Python wheel 形式发布。使用 pip 安装：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 该包已包含所有本机二进制文件，无需额外的运行时环境。

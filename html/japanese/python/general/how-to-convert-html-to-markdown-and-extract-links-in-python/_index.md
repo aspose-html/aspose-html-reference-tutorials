@@ -62,7 +62,7 @@ HTML を **Markdown に変換** する必要がある場合、このチュート
 以下のコマンドでライブラリをインストールできます:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** 依存関係を分離するために仮想環境を使用してください。

@@ -52,7 +52,7 @@ V tomto tutoriálu projdeme praktickým příkladem, který přesně ukazuje **j
 ## Co budete potřebovat
 
 - Python 3.8 nebo novější (kód funguje také s 3.10+)  
-- balíček `aspose.html` – nainstalujte jej pomocí `pip install aspose-html`  
+- balíček `aspose.html` – nainstalujte jej pomocí `pip install aspose-html-net`  
 - jednoduchý HTML soubor, který chcete převést (nazveme ho `sample.html`)  
 - IDE nebo textový editor (VS Code, PyCharm nebo i prostý `.py` soubor)
 

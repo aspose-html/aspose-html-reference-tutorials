@@ -40,7 +40,7 @@ Dalam tutorial ini kami akan membahas semua yang Anda perlukan: memuat halaman H
 ## Prasyarat
 
 - Python 3.8+ terinstal (versi terbaru apa pun dapat digunakan).
-- Paket `aspose.html`. Instal dengan `pip install aspose-html`.
+- Paket `aspose.html`. Instal dengan `pip install aspose-html-net`.
 - Salinan lokal file HTML yang berisi grafik SVG yang ingin Anda ekstrak.
 - Familiaritas dasar dengan Python—tidak perlu hal rumit, cukup kemampuan menjalankan skrip.
 

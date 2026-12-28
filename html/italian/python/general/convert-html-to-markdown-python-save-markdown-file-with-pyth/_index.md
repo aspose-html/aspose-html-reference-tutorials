@@ -54,7 +54,7 @@ La buona notizia? Con poche righe di codice puoi anche **save markdown file with
 ## Prerequisiti
 
 * Python 3.8 o versioni successive installato.  
-* Pacchetto `aspose-html` (`pip install aspose-html`) – questa è la libreria che esegue effettivamente il lavoro pesante.  
+* Pacchetto `aspose-html` (`pip install aspose-html-net`) – questa è la libreria che esegue effettivamente il lavoro pesante.  
 * Una cartella scrivibile dove vivrà il file Markdown generato (lo chiameremo `YOUR_DIRECTORY`).  
 
 Se li hai già, ottimo—passiamo oltre.

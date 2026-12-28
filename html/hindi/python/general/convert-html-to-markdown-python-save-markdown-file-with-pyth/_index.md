@@ -55,7 +55,7 @@ url: /hi/python/general/convert-html-to-markdown-python-save-markdown-file-with-
 ## आवश्यकताएँ
 
 * Python 3.8 या नया स्थापित हो।
-* `aspose-html` पैकेज (`pip install aspose-html`) – यह वह लाइब्रेरी है जो वास्तव में भारी काम करती है।
+* `aspose-html` पैकेज (`pip install aspose-html-net`) – यह वह लाइब्रेरी है जो वास्तव में भारी काम करती है।
 * एक लिखने योग्य फ़ोल्डर जहाँ उत्पन्न Markdown फ़ाइल रहेगी (हम इसे `YOUR_DIRECTORY` कहेंगे)。
 
 यदि आपके पास ये सब हैं, तो बढ़िया—आगे बढ़ते हैं।

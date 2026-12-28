@@ -71,7 +71,7 @@ Na konci tohoto tutoriálu budete mít připravený skript, který:
 
 Probereme vše, co potřebujete vědět, od předpokladů po řešení okrajových případů:
 
-- **Prerequisites** – Python 3.9+, `pip install aspose-html` (nebo jakýkoli podobný konvertér).  
+- **Prerequisites** – Python 3.9+, `pip install aspose-html-net` (nebo jakýkoli podobný konvertér).  
 - **Step‑by‑step code** který můžete vložit do souboru nazvaného `html_to_md.py`.  
 - **Why each setting matters**—zejména volba `max_handling_depth`, která odpovídá na otázku **jak omezit zdroje**.  
 - **Common pitfalls** jako chybějící soubory, nepodporované tagy nebo nechtěné načtení příliš mnoha zdrojů.  
@@ -86,7 +86,7 @@ Připravení? Ponořme se.
 Než budeme moci **načíst HTML dokument**, potřebujeme knihovnu, která rozumí jak HTML, tak Markdownu. Příklad používá **Aspose.HTML for Python via .NET**, ale jakákoli knihovna s podobnými API (např. `html2text`, `pandoc`) bude fungovat.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Pokud dáváte přednost čistě Python řešení, nahraďte importovací příkazy v následujících sekcích `import html2text`. Základní koncepty zůstávají stejné.

@@ -57,7 +57,7 @@ url: /hi/python/general/create-svg-document-full-guide-to-embedding-saving-extra
 ## प्री‑रिक्विज़िट्स
 
 - Python 3.8+ इंस्टॉल हो  
-- `aspose.html` पैकेज (`pip install aspose-html`)  
+- `aspose.html` पैकेज (`pip install aspose-html-net`)  
 - SVG मार्कअप की बेसिक समझ (एक रेक्टैंगल से शुरुआत कर सकते हैं)  
 - एक खाली फ़ोल्डर जहाँ जेनरेटेड फ़ाइलें रखी जाएँगी (कोड में `YOUR_DIRECTORY` को बदलें)
 

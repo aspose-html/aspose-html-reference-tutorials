@@ -97,7 +97,7 @@ url: /zh-hant/python/general/create-pdf-from-html-in-python-complete-guide/
 首先需要安裝 Aspose.HTML 函式庫。它是商業產品，但提供免費的 **evaluation mode**，足以用於學習與原型開發。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **專業提示：** 若你在虛擬環境中工作（強烈建議），請先啟動該環境再執行指令。這樣可讓相依套件彼此隔離，避免版本衝突。

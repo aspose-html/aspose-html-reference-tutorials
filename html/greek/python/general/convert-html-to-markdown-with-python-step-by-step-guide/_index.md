@@ -75,7 +75,7 @@ url: /el/python/general/convert-html-to-markdown-with-python-step-by-step-guide/
 Aspose.HTML παρέχει την κλάση `Converter` και το `MarkdownSaveOptions` που χρησιμοποιούνται στο παράδειγμα.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Το πακέτο περιλαμβάνει όλα τα εγγενή binaries, επομένως δεν απαιτούνται πρόσθετες βιβλιοθήκες συστήματος.

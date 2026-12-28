@@ -69,7 +69,7 @@ A HTML PDF‑re konvertálása gyakori igény jelentések, számlázás vagy web
 Az első dolog, amire szükséged van, a hivatalos Aspose.HTML csomag. Futtasd a következő parancsot a terminálodban:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A csomag tartalmazza a `Converter` osztályt, amely elvégzi a HTML jelölőnyelv PDF dokumentummá alakításának nehéz feladatát.

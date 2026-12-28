@@ -83,7 +83,7 @@ Non sono necessari strumenti esterni oltre alla libreria Aspose.HTML per Python 
 ## Prerequisiti
 
 * Python 3.8 o successivo installato.
-* Pacchetto Aspose.HTML per Python (`aspose-html`) installato (`pip install aspose-html`).
+* Pacchetto Aspose.HTML per Python (`aspose-html`) installato (`pip install aspose-html-net`).
 * Un file HTML di esempio (ad es. `bigpage.html`) che contenga risorse annidate.
 * Familiarità di base con la sintassi Python e la programmazione orientata agli oggetti.
 

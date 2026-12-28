@@ -65,7 +65,7 @@ Dans les sections suivantes, nous couvrirons tout, de l'installation de la bibli
 Vous pouvez installer le package Aspose.HTML avec pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Astuce :** Utilisez un environnement virtuel (`python -m venv venv`) pour isoler les dépendances.

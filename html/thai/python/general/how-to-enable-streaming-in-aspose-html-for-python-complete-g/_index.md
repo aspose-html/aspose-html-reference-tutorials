@@ -37,7 +37,7 @@ url: /th/python/general/how-to-enable-streaming-in-aspose-html-for-python-comple
 ## ข้อกำหนดเบื้องต้น
 
 - Python 3.8+ (แนะนำให้ใช้รุ่นล่าสุดของซีรีส์ 3.x)  
-- แพคเกจ `aspose.html` ติดตั้งแล้ว (`pip install aspose-html`)  
+- แพคเกจ `aspose.html` ติดตั้งแล้ว (`pip install aspose-html-net`)  
 - พื้นที่ดิสก์ที่เพียงพอสำหรับไฟล์อินพุตและเอาต์พุต  
 
 หากคุณมีทั้งหมดนี้แล้ว, ไปต่อกันเลย.
@@ -49,7 +49,7 @@ url: /th/python/general/how-to-enable-streaming-in-aspose-html-for-python-comple
 ก่อนที่โค้ดใดจะทำงาน คุณต้องมีไลบรารีนี้ เปิดเทอร์มินัลและพิมพ์:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 จากนั้นนำเข้าคลาสที่เราจะใช้:

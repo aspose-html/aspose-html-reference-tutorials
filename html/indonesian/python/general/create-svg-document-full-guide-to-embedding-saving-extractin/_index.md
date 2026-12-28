@@ -59,7 +59,7 @@ Kami juga akan membahas *mengapa* setiap langkah dilakukan sehingga Anda dapat m
 ## Prasyarat
 
 - Python 3.8+ terpasang  
-- paket `aspose.html` (`pip install aspose-html`)  
+- paket `aspose.html` (`pip install aspose-html-net`)  
 - Familiaritas dasar dengan markup SVG (sebuah persegi panjang sudah cukup untuk memulai)  
 - Folder kosong tempat file yang dihasilkan akan disimpan (ganti `YOUR_DIRECTORY` dalam kode)
 

@@ -59,7 +59,7 @@ url: /el/python/general/how-to-convert-html-to-pdf-with-python-step-by-step-guid
 Πριν βουτήξουμε στον κώδικα, βεβαιωθείτε ότι έχετε τα εξής:
 
 - **Python 3.8+** εγκατεστημένο στο μηχάνημά σας (το script λειτουργεί σε Windows, macOS και Linux).  
-- **Aspose.HTML for Python via .NET** – μπορείτε να το εγκαταστήσετε με `pip install aspose-html`.  
+- **Aspose.HTML for Python via .NET** – μπορείτε να το εγκαταστήσετε με `pip install aspose-html-net`.  
 - Μία **έγκυρη άδεια Aspose.HTML** ή μπορείτε να εργαστείτε με την δοκιμαστική έκδοση (θα εμφανιστούν υδατογράμματα).  
 - Ένα **αρχείο HTML** που θέλετε να μετατρέψετε (θα το ονομάσουμε `input.html`).  
 - Ένας φάκελος όπου έχετε δικαίωμα εγγραφής **για το παραγόμενο PDF** (`output.pdf`).
@@ -71,7 +71,7 @@ url: /el/python/general/how-to-convert-html-to-pdf-with-python-step-by-step-guid
 Πρώτα, ανοίξτε ένα τερματικό και εκτελέστε:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Θα πρέπει να δείτε κάτι όπως:

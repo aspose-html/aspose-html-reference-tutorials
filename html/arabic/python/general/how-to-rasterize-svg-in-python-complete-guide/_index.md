@@ -71,7 +71,7 @@ url: /ar/python/general/how-to-rasterize-svg-in-python-complete-guide/
 
 - Python 3.8 أو أحدث (المكتبة تدعم 3.6+)
 - نسخة يمكن تثبيتها عبر pip من **Aspose.HTML for Python via .NET**  
-  (`pip install aspose-html`) – هذه هي الاعتماد الخارجي الوحيد.
+  (`pip install aspose-html-net`) – هذه هي الاعتماد الخارجي الوحيد.
 - ملف SVG تريد تحويله إلى نقطية (أي رسم متجه سيعمل).
 
 هذا كل شيء. لا تحتاج إلى حزم معالجة صور ضخمة، ولا أدوات سطر أوامر خارجية. فقط بايثون وحزمة واحدة.
@@ -84,7 +84,7 @@ url: /ar/python/general/how-to-rasterize-svg-in-python-complete-guide/
 
 ```python
 # Install via pip (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the necessary Aspose.HTML classes
 from aspose.html import SVGDocument, ImageSaveOptions

@@ -91,7 +91,7 @@ url: /th/python/general/convert-html-to-markdown-with-python-full-guide/
 สิ่งแรกที่ต้องทำ—รับไลบรารี เปิดเทอร์มินัลและรัน:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 บรรทัดเดียวนี้จะดึงไบนารีที่คอมไพล์ไว้ทั้งหมดที่คุณต้องการ จากประสบการณ์ของผม การติดตั้งเสร็จภายในน้อยกว่านาทีบนการเชื่อมต่อบรอดแบนด์ทั่วไป  

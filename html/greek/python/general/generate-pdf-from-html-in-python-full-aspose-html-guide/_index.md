@@ -93,7 +93,7 @@ url: /el/python/general/generate-pdf-from-html-in-python-full-aspose-html-guide/
 Πρώτα απ’ όλα—ας πάρουμε τη βιβλιοθήκη στο σύστημά σας. Ανοίξτε ένα τερματικό και τρέξτε:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Αυτή η εντολή κατεβάζει το πιο πρόσφατο wheel του Aspose.HTML και τα αντίστοιχα native binaries. Αν χρησιμοποιείτε εικονικό περιβάλλον (συνιστάται έντονα), βεβαιωθείτε ότι είναι ενεργό πριν εκτελέσετε την εγκατάσταση.

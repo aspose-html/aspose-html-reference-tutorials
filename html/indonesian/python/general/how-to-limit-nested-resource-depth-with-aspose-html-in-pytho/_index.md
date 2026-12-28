@@ -74,7 +74,7 @@ Anda juga akan mempelajari mengapa menetapkan batas kedalaman penting, melihat c
 Sebelum memulai, pastikan Anda memiliki:
 
 - Python 3.8 atau yang lebih baru terpasang  
-- Paket `aspose.html` (`pip install aspose-html`)  
+- Paket `aspose.html` (`pip install aspose-html-net`)  
 - Familiaritas dasar dengan alur kerja konversi Aspose.HTML  
 
 Item‑item ini adalah satu‑satunya ketergantungan untuk contoh di bawah ini.

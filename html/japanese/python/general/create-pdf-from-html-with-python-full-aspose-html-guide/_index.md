@@ -100,7 +100,7 @@ Aspose の事前経験は不要です。Python の基本的な知識と、エク
 まずはライブラリをマシンにインストールしましょう。ターミナルを開いて次を実行します：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 仮想環境（`python -m venv venv`）を使用して依存関係を整理しましょう。特に複数のプロジェクトを扱う場合に有効です。

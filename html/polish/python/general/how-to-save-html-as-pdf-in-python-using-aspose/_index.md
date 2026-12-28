@@ -84,7 +84,7 @@ Jeśli już to masz, możesz od razu przejść do kroku instalacji.
 Aspose.HTML jest dystrybuowany jako czysty pakiet wheel dla Pythona. Zainstaluj go przy pomocy pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Pakiet zawiera wszystkie natywne binaria, więc nie potrzebujesz osobnego środowiska uruchomieniowego.

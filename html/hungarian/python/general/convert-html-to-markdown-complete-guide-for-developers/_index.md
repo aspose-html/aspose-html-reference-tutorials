@@ -68,7 +68,7 @@ Mielőtt belevágnánk, győződj meg róla, hogy rendelkezel:
 1. **Python 3.8+** telepítve (a könyvtár bármely modern interpreterrel működik).
 2. **Aspose.HTML for Python via .NET** telepítve. Ezt a következővel szerezheted be:
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 3. Egy bemeneti HTML fájl (pl. `input.html`) egy olyan mappában, amelyre hivatkozhatsz.
 

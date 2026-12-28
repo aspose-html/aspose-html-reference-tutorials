@@ -54,7 +54,7 @@ url: /zh-hant/python/general/how-to-convert-a-local-html-file-to-pdf-with-python
 Aspose.HTML SDK 透過 PyPI 發佈。請在您的虛擬環境中使用 `pip` 安裝：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 執行指令會顯示已安裝的版本，確認套件可供匯入使用。

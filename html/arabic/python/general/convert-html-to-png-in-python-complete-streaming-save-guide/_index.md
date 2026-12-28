@@ -52,7 +52,7 @@ url: /ar/python/general/convert-html-to-png-in-python-complete-streaming-save-gu
 قبل أن نتمكن من **تحويل HTML إلى PNG**، نحتاج إلى مكتبة تفهم عرض HTML وتستطيع إخراج صور نقطية. في هذا المثال سنستخدم **Aspose.HTML for Python via .NET**، التي توفر فئة `Converter` مع دعم مدمج للحفظ المتدفق.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة محترف:** إذا كنت تعمل في بيئة محدودة (مثل AWS Lambda)، فكر في استخدام صورة Docker خفيفة تحتوي مسبقًا على الاعتمادات الأصلية. سيوفر لك ذلك عناء التعامل مع أخطاء وقت التشغيل لاحقًا.

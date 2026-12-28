@@ -59,7 +59,7 @@ url: /th/python/general/how-to-load-html-in-python-with-aspose-html-step-by-step
 ## ข้อกำหนดเบื้องต้น
 
 * ติดตั้ง Python 3.8 หรือใหม่กว่า
-* แพ็กเกจ `aspose.html` (ติดตั้งโดยใช้ `pip install aspose-html`)
+* แพ็กเกจ `aspose.html` (ติดตั้งโดยใช้ `pip install aspose-html-net`)
 * ตัวอย่างไฟล์ HTML (เช่น `index.html`) ในไดเรกทอรีที่รู้จัก
 * ความคุ้นเคยพื้นฐานกับระบบ import ของ Python
 
@@ -71,7 +71,7 @@ url: /th/python/general/how-to-load-html-in-python-with-aspose-html-step-by-step
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the core class that represents an HTML document
 from aspose.html import HTMLDocument

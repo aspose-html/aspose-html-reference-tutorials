@@ -54,7 +54,7 @@ url: /zh-hant/python/general/how-to-convert-html-to-markdown-with-python-step-by
 首先，安裝提供 `HTMLDocument`、`MarkdownSaveOptions` 與 `Converter` 的函式庫。執行以下指令：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 此套件內含原生引擎，可快速且高保真地 **generate markdown from html**。在一般寬頻環境下，安裝通常在一分鐘內完成。

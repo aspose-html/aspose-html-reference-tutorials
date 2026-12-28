@@ -42,7 +42,7 @@ Dans ce tutoriel, nous parcourrons un script Python propre en trois étapes qui 
 Avant de commencer, assurez-vous d'avoir :
 
 - Python 3.8+ installé (le code fonctionne sous Windows, macOS et Linux)
-- `aspose.html` package – vous pouvez l'installer via `pip install aspose-html`
+- `aspose.html` package – vous pouvez l'installer via `pip install aspose-html-net`
 - Un fichier HTML simple que vous souhaitez convertir (nous l'appellerons `input.html`)
 
 Aucune dépendance système supplémentaire, aucun navigateur sans tête. Juste du Python pur.

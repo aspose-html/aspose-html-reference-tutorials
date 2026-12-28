@@ -67,7 +67,7 @@ Tất cả đều được hỗ trợ bởi thư viện **Aspose.HTML for Python
 ## Yêu cầu trước
 
 - Python 3.8+ (thư viện được đóng gói dưới dạng .NET, vì vậy cần một trình thông dịch mới).
-- Gói `aspose.html` đã được cài đặt (`pip install aspose-html`).
+- Gói `aspose.html` đã được cài đặt (`pip install aspose-html-net`).
 - Một tệp HTML vừa phải (`bigpage.html` trong ví dụ này) mà bạn muốn chuyển đổi.
 - Kiến thức cơ bản về lập trình Python—không cần gì phức tạp.
 

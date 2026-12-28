@@ -96,7 +96,7 @@ HTML を **Markdown に変換** する必要がある場合、このガイドで
 以下のコマンドでライブラリをインストールします:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Aspose.HTML を使用した HTML から Markdown への変換

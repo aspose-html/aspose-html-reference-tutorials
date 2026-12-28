@@ -51,7 +51,7 @@ SVG 파일을 **파이썬에서 로드**하고 유용하게 활용하는 방법�
 ### 사전 요구 사항
 
 - Python 3.8 이상
-- `aspose.html` 패키지 (`pip install aspose-html` 로 설치)
+- `aspose.html` 패키지 (`pip install aspose-html-net` 로 설치)
 - 쓰기 가능한 폴더 (코드의 `YOUR_DIRECTORY` 를 실제 경로로 교체)
 
 위 조건을 갖췄다면 바로 시작해 보세요.

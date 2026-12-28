@@ -44,7 +44,7 @@ url: /ru/python/general/configure-resource-handling-while-loading-html-in-python
 
 * Установлен Python 3.8 или новее.  
 * Действующая лицензия Aspose.HTML for Python (или бесплатная пробная версия) — её можно получить на сайте Aspose.  
-* Пакет `aspose-html`, установленный командой `pip install aspose-html`.  
+* Пакет `aspose-html`, установленный командой `pip install aspose-html-net`.  
 * Папка, содержащая файл `input.html`, который вы хотите обработать.
 
 Эти требования минимальны; учебник работает в любой IDE или редакторе, который вы предпочитаете.

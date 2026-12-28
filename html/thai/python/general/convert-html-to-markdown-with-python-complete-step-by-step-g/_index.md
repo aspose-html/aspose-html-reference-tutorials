@@ -77,7 +77,7 @@ url: /th/python/general/convert-html-to-markdown-with-python-complete-step-by-st
 ติดตั้งแพ็กเกจด้วย pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **เคล็ดลับ:** หากคุณอยู่หลังพร็อกซี ให้ตั้งค่าตัวแปรสภาพแวดล้อม `HTTPS_PROXY` ก่อนรัน pip

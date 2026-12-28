@@ -40,7 +40,7 @@ Neste tutorial vamos percorrer tudo o que você precisa: carregar uma página HT
 Antes de mergulharmos, certifique‑se de que você tem:
 
 - Python 3.8+ instalado (qualquer versão recente serve).
-- O pacote `aspose.html`. Instale‑o via `pip install aspose-html`.
+- O pacote `aspose.html`. Instale‑o via `pip install aspose-html-net`.
 - Uma cópia local do arquivo HTML que contém os gráficos SVG que você deseja extrair.
 - Familiaridade básica com Python—nada sofisticado, apenas a capacidade de executar um script.
 

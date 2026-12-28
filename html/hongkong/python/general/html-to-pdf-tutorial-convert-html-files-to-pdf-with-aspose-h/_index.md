@@ -97,7 +97,7 @@ url: /zh-hant/python/general/html-to-pdf-tutorial-convert-html-files-to-pdf-with
 你可以使用單一指令安裝函式庫：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 若你在虛擬環境中工作（強烈建議），請先啟動它，以保持相依性整潔。

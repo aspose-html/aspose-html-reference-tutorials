@@ -73,7 +73,7 @@ url: /zh-hant/python/general/how-to-limit-nested-resource-depth-with-aspose-html
 在開始之前，請確保您已具備：
 
 - 已安裝 Python 3.8 或更新版本  
-- 已安裝 `aspose.html` 套件（`pip install aspose-html`）  
+- 已安裝 `aspose.html` 套件（`pip install aspose-html-net`）  
 - 具備 Aspose.HTML 轉換工作流程的基本認識  
 
 上述項目即為以下範例唯一的相依性。

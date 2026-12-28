@@ -37,7 +37,7 @@ In this tutorial we’ll walk through the exact steps to **load HTML document Py
 ## Prerequisites
 
 - Python 3.8+ (the latest 3.x series is preferred)  
-- `aspose.html` package installed (`pip install aspose-html`)  
+- `aspose.html` package installed (`pip install aspose-html-net`)  
 - A modest amount of disk space for the input and output files  
 
 If you’ve got those, let’s dive in.
@@ -49,7 +49,7 @@ If you’ve got those, let’s dive in.
 Before any code runs you need the library. Open a terminal and type:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Then import the classes we’ll use:

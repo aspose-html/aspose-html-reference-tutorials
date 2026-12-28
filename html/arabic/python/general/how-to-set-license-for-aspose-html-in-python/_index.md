@@ -77,7 +77,7 @@ url: /ar/python/general/how-to-set-license-for-aspose-html-in-python/
 المهمة الأولى هي تثبيت مكتبة Aspose.HTML الرسمية لبايثون. الحزمة موزعة كغلاف مبني على .NET، لذا أمر التثبيت يجلب الثنائيات المطلوبة.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 تنفيذ هذا الأمر يضيف وحدة `aspose.html` إلى بيئتك، مما يجعل فئات الترخيص متاحة للاستيراد.
@@ -176,7 +176,7 @@ def render_pdf(html_content, output_path):
 # -------------------------------------------------
 
 # Install the package first:
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import License, HtmlDocument, PdfSaveOptions
 import os

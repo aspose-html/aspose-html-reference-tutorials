@@ -49,7 +49,7 @@ Werken met enorme HTML‑bronnen veroorzaakt vaak deep‑recursion‑fouten of b
 Vereisten:
 
 * Python 3.8 of nieuwer.  
-* Aspose.HTML for Python via .NET (installeren met `pip install aspose-html`).  
+* Aspose.HTML for Python via .NET (installeren met `pip install aspose-html-net`).  
 * Een geldig Aspose.HTML‑licentiebestand (optioneel maar aanbevolen voor productie).  
 
 ---

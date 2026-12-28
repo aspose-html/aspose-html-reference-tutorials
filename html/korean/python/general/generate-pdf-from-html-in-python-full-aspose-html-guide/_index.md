@@ -91,7 +91,7 @@ Python 프로젝트에서 **HTML에서 PDF 생성**이 필요했지만 어떤 �
 먼저, 라이브러리를 시스템에 설치합니다. 터미널을 열고 다음을 실행하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 이 단일 명령은 최신 Aspose.HTML 휠과 해당 네이티브 바이너리를 가져옵니다. 가상 환경을 사용 중이라면(강력히 권장) 설치하기 전에 활성화되어 있는지 확인하세요.

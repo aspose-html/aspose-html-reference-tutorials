@@ -54,7 +54,7 @@ url: /ko/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 - `aspose.html` 패키지(`HTMLSaveOptions`, `HTMLDocument`, `ResourceHandlingOptions`를 제공하는 라이브러리)입니다. 다음 명령으로 설치하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - 처리하려는 대용량 HTML 파일 (`예제에서는 `YOUR_DIRECTORY` 폴더에 있는 `input.html`을 사용합니다).  

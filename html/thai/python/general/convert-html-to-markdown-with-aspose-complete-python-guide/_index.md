@@ -84,7 +84,7 @@ url: /th/python/general/convert-html-to-markdown-with-aspose-complete-python-gui
 3. **แพ็กเกจ Aspose.HTML** ติดตั้งผ่าน `pip`  
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 หากเจอข้อผิดพลาดเรื่องสิทธิ์ ให้ลองเพิ่ม `--user` หรือใช้ virtual environment

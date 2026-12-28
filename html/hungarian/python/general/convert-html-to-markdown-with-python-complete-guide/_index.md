@@ -98,7 +98,7 @@ Mielőtt a kódba merülnénk, tisztázzuk, miért érdemes a GitLab saját mark
 Először is szükséged van a **python html markdown library**‑ra, amely a konverziót hajtja végre. A csomag a `pip`‑en keresztül érhető el, és a robusztus Aspose.HTML .NET motorra épül.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Miért fontos ez a lépés:** A könyvtár nélkül saját HTML‑parsert kellene írnod, ami hibára hajlamos és időigényes. Az Aspose alapból kezeli a szélsőséges eseteket, mint a beágyazott táblázatok, beágyazott stílusok és hibás címkék.

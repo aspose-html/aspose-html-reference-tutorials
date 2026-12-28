@@ -67,7 +67,7 @@ Sebelum memulai, pastikan Anda memiliki:
 Anda dapat menginstal pustaka dengan:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Instal paket di dalam lingkungan virtual untuk menjaga ketergantungan tetap terisolasi.

@@ -98,7 +98,7 @@ Antes de sumergirnos en el código, aclaremos por qué podrías preferir el sabo
 Lo primero es que necesitas la **python html markdown library** que impulsa la conversión. El paquete se distribuye vía `pip` y envuelve el robusto motor Aspose.HTML .NET.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Why this step matters:** Sin la biblioteca, tendrías que escribir tu propio parser HTML, lo cual es propenso a errores y consume mucho tiempo. Aspose maneja casos límite como tablas anidadas, estilos en línea y etiquetas mal formadas de forma nativa.

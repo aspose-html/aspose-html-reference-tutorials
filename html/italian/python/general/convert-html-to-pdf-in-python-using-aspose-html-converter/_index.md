@@ -81,7 +81,7 @@ Prima di iniziare, assicurati di avere:
 * File HTML o EPUB di esempio che desideri convertire.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Suggerimento:** Installa il pacchetto all'interno di un ambiente virtuale per mantenere le dipendenze isolate.

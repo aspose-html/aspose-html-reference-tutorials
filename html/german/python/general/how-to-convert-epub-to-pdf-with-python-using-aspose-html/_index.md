@@ -50,7 +50,7 @@ Das Konvertieren von E‑Books ist eine häufige Aufgabe für Entwickler, die Le
 * Das `aspose.html`‑Paket, das Sie mit pip installieren.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro Tipp:** Verwenden Sie eine virtuelle Umgebung (`python -m venv venv`), um Abhängigkeiten von anderen Projekten zu isolieren.

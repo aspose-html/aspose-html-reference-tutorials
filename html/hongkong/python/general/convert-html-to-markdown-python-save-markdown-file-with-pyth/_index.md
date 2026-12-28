@@ -56,7 +56,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-python-save-markdown-file-
 Before we dive in, make sure you have:
 
 * 已安裝 Python 3.8 或更新版本。
-* `aspose-html` 套件（`pip install aspose-html`）——這是實際執行繁重工作的函式庫。
+* `aspose-html` 套件（`pip install aspose-html-net`）——這是實際執行繁重工作的函式庫。
 * 一個可寫入的資料夾，用於存放產生的 Markdown 檔案（我們稱之為 `YOUR_DIRECTORY`）。
 
 If you already have those, great—let's move on.

@@ -63,7 +63,7 @@ Dans ce tutoriel, nous parcourrons un scénario réel : prendre une page HTML 
 ## Ce dont vous avez besoin
 
 - **Python 3.8+** (le code utilise des annotations de type mais fonctionne sur toute version récente)  
-- **Aspose.HTML for Python via .NET** – installez avec `pip install aspose-html`  
+- **Aspose.HTML for Python via .NET** – installez avec `pip install aspose-html-net`  
 - Un **fichier HTML volumineux** que vous souhaitez réduire ou transformer (l’exemple utilise `big_page.html`)  
 - Une quantité modeste d’espace disque pour le fichier de sortie  
 

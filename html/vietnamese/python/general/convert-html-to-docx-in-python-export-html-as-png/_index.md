@@ -71,7 +71,7 @@ Nếu bất kỳ mục nào ở trên không quen thuộc, hãy tạm dừng ở
 First things first—install the package from PyPI. Open your terminal (or command prompt) and run:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Sử dụng môi trường ảo (`python -m venv venv`) để giữ các phụ thuộc riêng biệt. Điều này ngăn ngừa xung đột phiên bản với các dự án khác.

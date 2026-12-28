@@ -64,7 +64,7 @@ Python プロジェクトで **HTML を Markdown として保存** したい場�
 - `pip` で `aspose-html` パッケージがインストールされていること。  
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** 他のプロジェクトとのバージョン競合を避けるため、仮想環境にパッケージをインストールしてください。

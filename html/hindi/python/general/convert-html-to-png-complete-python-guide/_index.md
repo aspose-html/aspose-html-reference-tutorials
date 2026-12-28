@@ -40,7 +40,7 @@ url: /hi/python/general/convert-html-to-png-complete-python-guide/
 ## आवश्यकताएँ
 
 - Python 3.8+ स्थापित हो (कोड Windows, macOS, और Linux पर काम करता है)
-- `aspose.html` पैकेज – आप इसे `pip install aspose-html` के माध्यम से स्थापित कर सकते हैं
+- `aspose.html` पैकेज – आप इसे `pip install aspose-html-net` के माध्यम से स्थापित कर सकते हैं
 - एक साधारण HTML फ़ाइल जिसे आप बदलना चाहते हैं (हम इसे `input.html` कहेंगे)
 
 कोई अतिरिक्त सिस्टम डिपेंडेंसी नहीं, कोई हेडलेस ब्राउज़र नहीं। सिर्फ शुद्ध Python।

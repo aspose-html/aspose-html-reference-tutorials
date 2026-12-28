@@ -67,7 +67,7 @@ url: /ar/python/general/convert-epub-to-pdf-with-python-complete-guide/
 
 ```bash
 # Install the package from PyPI
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة احترافية:** إذا كنت تعمل داخل بيئة افتراضية (مستحسن جدًا)، فعّلها أولًا. هذا يحافظ على عزل تبعيات مشروعك ويسهل الترقيات المستقبلية.

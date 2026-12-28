@@ -82,7 +82,7 @@ url: /hi/python/general/how-to-use-aspose-to-stream-html-to-a-file-in-python/
 अपने टर्मिनल में निम्न कमांड चलाएँ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 पैकेज में वह `HTMLDocument` और `SaveOptions` क्लासेस होते हैं जिनकी आपको आवश्यकता होगी। इंस्टॉल करने के बाद, आप संस्करण की जाँच इस कमांड से कर सकते हैं:

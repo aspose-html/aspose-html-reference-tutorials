@@ -82,7 +82,7 @@ url: /ar/python/general/how-to-convert-html-to-pdf-in-python-step-by-step-guide/
 أولاً، تحتاج إلى المكتبة نفسها. اسم الحزمة هو `aspose-html`. افتح الطرفية ونفّذ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة احترافية:** استخدم بيئة افتراضية (`python -m venv .venv`) لتبقى الاعتمادات معزولة عن حزم site‑packages العامة.

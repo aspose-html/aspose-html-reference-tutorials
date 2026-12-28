@@ -74,7 +74,7 @@ HTML को PNG में बदलना एक सामान्य आवश
 टर्मिनल या कमांड प्रॉम्प्ट में निम्न कमांड चलाएँ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 इस पैकेज में `Converter`, `RasterImageSaveOptions`, और `ImageFormat` क्लासेज़ शामिल हैं जिन्हें आप **HTML को PNG में बदलने** के लिए उपयोग करेंगे।

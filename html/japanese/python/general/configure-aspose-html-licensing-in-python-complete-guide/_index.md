@@ -79,7 +79,7 @@ Pythonプロジェクト（.NETランタイム上で動作）で **Aspose HTML �
 まず最初に、Python から基盤となる .NET ライブラリとやり取りできる公式の Aspose.HTML ラッパーが必要です。仮想環境内で以下のコマンドを実行してください。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **なぜ重要か:** このパッケージはネイティブな .NET アセンブリを自動的に取得するため、C# プロジェクトで使用するのと同じライセンス機構を Python から利用できます。

@@ -44,13 +44,13 @@ Zakończysz przewodnik pełnym skryptem, który odczytuje plik HTML, wybiera tyl
 
 * Python 3.8 lub nowszy zainstalowany.
 * Aktywna licencja Aspose.HTML for Python (bezpłatna wersja próbna działa w celach ewaluacyjnych).
-* `pip install aspose-html` aby zainstalować SDK.
+* `pip install aspose-html-net` aby zainstalować SDK.
 * Przykładowy plik HTML (`sample.html`) znajdujący się w folderze, do którego możesz odwołać się.
 
 Jeśli jeszcze nie zainstalowałeś SDK, uruchom:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Krok 1: Załaduj dokument HTML, który chcesz skonwertować

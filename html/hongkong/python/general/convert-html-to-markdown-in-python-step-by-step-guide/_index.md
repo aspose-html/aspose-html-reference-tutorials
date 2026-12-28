@@ -48,7 +48,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-in-python-step-by-step-gui
 先決條件：
 
 * Python 3.8 或更新版本。  
-* 透過 .NET 的 Aspose.HTML for Python（使用 `pip install aspose-html` 安裝）。  
+* 透過 .NET 的 Aspose.HTML for Python（使用 `pip install aspose-html-net` 安裝）。  
 * 有效的 Aspose.HTML 授權檔案（非必須，但建議於正式環境使用）。
 
 ---

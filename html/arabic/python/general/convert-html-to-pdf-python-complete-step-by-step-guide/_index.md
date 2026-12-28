@@ -66,7 +66,7 @@ url: /ar/python/general/convert-html-to-pdf-python-complete-step-by-step-guide/
 ## المتطلبات المسبقة
 
 - Python 3.8+ (المكتبة تُوزَّع كحزمة مبنية على .NET, لذا يلزم مفسّر حديث).
-- حزمة `aspose.html` مُثبتة (`pip install aspose-html`).
+- حزمة `aspose.html` مُثبتة (`pip install aspose-html-net`).
 - ملف HTML بسيط (`bigpage.html` في هذا المثال) ترغب في تحويله.
 - إلمام أساسي ببرمجة Python—بدون تعقيدات.
 

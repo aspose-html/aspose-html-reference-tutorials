@@ -70,7 +70,7 @@ Aplicar la licencia es el primer paso antes de poder usar cualquier característ
 ## Requisitos previos
 
 - Python 3.8 o superior instalado.
-- El paquete **Aspose.HTML for .NET** instalado mediante `pip install aspose-html`.
+- El paquete **Aspose.HTML for .NET** instalado mediante `pip install aspose-html-net`.
 - Un archivo de licencia válido de Aspose.HTML (`Aspose.HTML.Python.via.NET.lic`).
 - Familiaridad básica con el sistema de importación de Python.
 

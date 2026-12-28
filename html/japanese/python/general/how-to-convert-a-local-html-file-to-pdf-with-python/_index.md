@@ -56,7 +56,7 @@ Python プロジェクトで **ローカル HTML ファイルを PDF に変換**
 Aspose.HTML SDK は PyPI 経由で配布されています。仮想環境で `pip` を使ってインストールします。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 コマンドを実行するとインストールされたバージョンが表示され、パッケージがインポート可能であることが確認できます。

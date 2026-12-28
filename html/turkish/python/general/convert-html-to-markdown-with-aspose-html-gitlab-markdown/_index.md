@@ -49,7 +49,7 @@ Birçok geliştirici, HTML kaynaklarının GitLab'ın doğru şekilde render ede
 Başlamadan önce şunların yüklü olduğundan emin olun:
 
 * Python 3.8 veya daha yeni bir sürüm.
-* `aspose.html` paketi (`pip install aspose-html`).
+* `aspose.html` paketi (`pip install aspose-html-net`).
 * İşlemek istediğiniz HTML dosyasına erişim.
 * Python ve HTML DOM manipülasyonu konusunda temel bilgi.
 

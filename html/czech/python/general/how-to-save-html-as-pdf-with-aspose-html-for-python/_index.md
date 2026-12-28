@@ -69,7 +69,7 @@ Než začnete, ujistěte se, že máte:
 
 * Python 3.8 nebo novější nainstalovaný.
 * Aktivní licenci Aspose.HTML pro Python (nebo dočasný evaluační klíč).
-* Balíček `aspose-html` nainstalovaný pomocí `pip install aspose-html`.
+* Balíček `aspose-html` nainstalovaný pomocí `pip install aspose-html-net`.
 * Lokální kopii HTML souboru, který chcete převést (v tutoriálu se jako zástupný název používá `huge.html`).
 
 > **Tip:** Uložte HTML soubor a výstupní PDF do stejného adresáře, aby bylo zjednodušeno zacházení s cestami, zejména při testování velkých souborů.

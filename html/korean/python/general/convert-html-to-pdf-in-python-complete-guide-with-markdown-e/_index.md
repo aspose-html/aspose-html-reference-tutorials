@@ -46,7 +46,7 @@ HTML을 **Python에서 PDF로 변환**해야 한다면, 이 튜토리얼에서 �
 시작하기 전에 다음이 준비되어 있는지 확인하세요.
 
 * Python 3.8 이상 설치
-* `aspose.html` 패키지 (`pip install aspose-html`) – .NET을 통해 제공되는 공식 Aspose.HTML SDK
+* `aspose.html` 패키지 (`pip install aspose-html-net`) – .NET을 통해 제공되는 공식 Aspose.HTML SDK
 * 유효한 Aspose.HTML 라이선스 파일 (평가 모드에서는 선택 사항)  
 * 변환하려는 HTML 파일 (`large_page.html`)
 
@@ -58,7 +58,7 @@ HTML을 **Python에서 PDF로 변환**해야 한다면, 이 튜토리얼에서 �
 
 ```python
 # Install the SDK (run once in your terminal)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the Aspose.HTML namespace
 from aspose.html import License, HTMLDocument, ResourceHandlingOptions, PdfSaveOptions, MarkdownSaveOptions, Converter

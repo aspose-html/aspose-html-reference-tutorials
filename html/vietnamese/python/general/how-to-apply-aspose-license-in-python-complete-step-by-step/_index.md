@@ -74,7 +74,7 @@ Tất cả những điều này giả định bạn đã có một file giấy p
 Trước khi bạn có thể **áp dụng giấy phép Aspose**, thư viện nền tảng phải có sẵn. Cách dễ nhất là dùng `pip` với gói Aspose‑HTML dạng wheel bao bọc các assembly .NET.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo hữu ích:** Nếu bạn đang làm việc trong một môi trường ảo (được khuyến nghị mạnh mẽ), hãy kích hoạt nó trước. Điều này giúp các phụ thuộc của bạn được cô lập và tránh xung đột phiên bản với các dự án khác.

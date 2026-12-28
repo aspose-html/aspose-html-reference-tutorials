@@ -45,7 +45,7 @@ Ingen magi, bara tydlig kod du kan kopiera‑klistra och köra idag.
 ### Förutsättningar
 
 * Python 3.8 eller nyare.  
-* `aspose.html`‑paketet (installera med `pip install aspose-html`).  
+* `aspose.html`‑paketet (installera med `pip install aspose-html-net`).  
 * En exempel‑HTML‑fil (`bigpage.html`) placerad i en mapp du kan skriva till.  
 
 Om du saknar någon av dessa, installera dem nu – annars kommer kodsnuttarna inte att fungera.
@@ -57,7 +57,7 @@ Om du saknar någon av dessa, installera dem nu – annars kommer kodsnuttarna i
 Innan vi kan **ladda html‑dokument** behöver vi rätt verktyg. Aspose.HTML för Python‑biblioteket ger oss ett rent API för både laddning och sparning.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

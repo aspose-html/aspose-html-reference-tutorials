@@ -60,7 +60,7 @@ Sebelum Anda memulai, pastikan Anda memiliki:
 
 - Python 3.8+ terpasang di mesin pengembangan Anda.
 - Runtime .NET 6.0 (atau lebih baru) karena Aspose.HTML untuk Python berjalan di atas jembatan .NET Core.
-- Paket **Aspose.HTML for Python via .NET** terpasang (`pip install aspose-html`).
+- Paket **Aspose.HTML for Python via .NET** terpasang (`pip install aspose-html-net`).
 - File lisensi yang valid bernama `Aspose.HTML.Python.via.NET.lic` ditempatkan di direktori yang diketahui.
 - Izin untuk membaca file lisensi dari direktori yang Anda tentukan.
 
@@ -125,7 +125,7 @@ Jika skrip berjalan tanpa menghasilkan pengecualian lisensi dan PDF yang dihasil
 |-------|-------|-----|
 | `FileNotFoundError` | String path yang salah atau file tidak ada | Gunakan raw string (`r"path"`), double backslashes, atau `os.path.abspath` untuk membangun path absolut. |
 | `InvalidLicenseException` | File lisensi rusak atau kedaluwarsa | Pastikan file lisensi cocok dengan yang diunduh dari portal Aspose dan tanggal kedaluwarsa masih berlaku. |
-| `ImportError` | Paket `aspose-html` belum terpasang | Jalankan `pip install aspose-html` dan pastikan runtime .NET dapat diakses dari lingkungan Python. |
+| `ImportError` | Paket `aspose-html` belum terpasang | Jalankan `pip install aspose-html-net` dan pastikan runtime .NET dapat diakses dari lingkungan Python. |
 | Lisensi tidak diterapkan pada objek selanjutnya | Lisensi diatur setelah membuat `HtmlDocument` | Panggil `set_license` **sebelum** objek Aspose.HTML apa pun di‑instansiasi. |
 
 **Tips profesional:** Simpan path lisensi dalam file konfigurasi atau variabel lingkungan. Ini membuat kode tetap bersih dan memudahkan pergantian lingkungan (pengembangan, staging, produksi).

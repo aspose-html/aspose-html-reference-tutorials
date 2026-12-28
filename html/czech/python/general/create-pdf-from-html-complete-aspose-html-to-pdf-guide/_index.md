@@ -61,7 +61,7 @@ V tomto **HTML do PDF tutoriálu** projdeme každý řádek, který potřebujete
 > Pro tip: Pokud používáte Windows, nejprve nainstalujte balíček **pythonnet**; propojuje Python s podkladovou .NET knihovnou, kterou Aspose používá.
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 Nyní, když jsou předpoklady vyřešeny, pojďme se pustit do práce.

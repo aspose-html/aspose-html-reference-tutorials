@@ -40,7 +40,7 @@ HTML에서 **SVG를 추출**하려고 직접 마크업을 복사해 본 적 있�
 시작하기 전에 다음이 준비되어 있는지 확인하세요:
 
 - Python 3.8+ 설치 (최근 버전이면 모두 OK).
-- `aspose.html` 패키지. `pip install aspose-html` 로 설치합니다.
+- `aspose.html` 패키지. `pip install aspose-html-net` 로 설치합니다.
 - 추출하려는 SVG 그래픽이 포함된 HTML 파일의 로컬 복사본.
 - Python에 대한 기본적인 이해—특별한 지식은 필요 없으며, 스크립트를 실행할 수 있으면 됩니다.
 

@@ -55,7 +55,7 @@ url: /el/python/general/how-to-load-license-in-aspose-html-python-complete-step-
 
 ## Τι Θα Χρειαστείτε
 
-- **Aspose.HTML for Python via .NET** εγκατεστημένο (`pip install aspose-html-python-via-net`).  
+- **Aspose.HTML for Python via .NET** εγκατεστημένο (`pip install aspose-html-net`).  
 - Ένα έγκυρο **Aspose.HTML license file** (`Aspose.HTML.Python.via.NET.lic`).  
 - Python 3.8+ (η ίδια έκδοση που χρησιμοποιείτε για το έργο σας).  
 - Πρόσβαση για ορισμό μεταβλητών περιβάλλοντος στο λειτουργικό σας σύστημα (Windows, macOS ή Linux).  

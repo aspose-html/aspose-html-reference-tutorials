@@ -43,7 +43,7 @@ url: /el/python/general/convert-html-to-png-complete-python-guide/
 Πριν ξεκινήσουμε, βεβαιωθείτε ότι έχετε:
 
 - Εγκατεστημένο Python 3.8+ (ο κώδικας λειτουργεί σε Windows, macOS και Linux)
-- Πακέτο `aspose.html` – μπορείτε να το εγκαταστήσετε μέσω `pip install aspose-html`
+- Πακέτο `aspose.html` – μπορείτε να το εγκαταστήσετε μέσω `pip install aspose-html-net`
 - Ένα απλό αρχείο HTML που θέλετε να μετατρέψετε (θα το ονομάσουμε `input.html`)
 
 Καμία επιπλέον εξάρτηση συστήματος, χωρίς headless browsers. Απλώς καθαρός Python.

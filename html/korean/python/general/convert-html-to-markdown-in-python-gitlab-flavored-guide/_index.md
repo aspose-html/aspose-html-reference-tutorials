@@ -70,7 +70,7 @@ HTML을 **Markdown으로 변환**하면서 머리를 싸매는 일이 궁금했�
 먼저 해야 할 일: HTML을 파싱하고 markdown을 출력할 수 있는 라이브러리가 필요합니다. Aspose.HTML은 상용 등급 패키지이지만, 학습용으로 충분한 무료 체험판을 제공합니다.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 가상 환경(virtual environment) 안에서 작업하고 있다면(`highly recommended`), `pip install`을 실행하기 전에 환경을 활성화하세요. 전역 site‑packages를 깔끔하게 유지할 수 있습니다.

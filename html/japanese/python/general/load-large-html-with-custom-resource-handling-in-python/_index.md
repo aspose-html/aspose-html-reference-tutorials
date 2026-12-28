@@ -47,7 +47,7 @@ Pythonで **大きなHTML** ファイルを **ロード** する必要がある�
 
 * Python 3.8 以上がインストールされていること。  
 * 有効な Aspose.HTML for Python ライセンス（または無料トライアル）。  
-* `pip install aspose-html` でインストールした `aspose.html` パッケージ。  
+* `pip install aspose-html-net` でインストールした `aspose.html` パッケージ。  
 * テスト用の大きな HTML ファイル（例: `big.html`）。  
 
 追加のサードパーティライブラリは不要です。

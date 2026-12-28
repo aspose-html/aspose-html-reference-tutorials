@@ -76,7 +76,7 @@ Vorkenntnisse mit Aspose.HTML sind nicht erforderlich; grundlegende Python‑Ken
 Bevor Sie **HTML in PDF** konvertieren können, benötigen Sie das Aspose.HTML‑SDK. Das Paket wird über PyPI verteilt und funktioniert mit Python 3.7+.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Der Installer lädt alle notwendigen nativen Binärdateien herunter, sodass Sie nichts selbst kompilieren müssen. Arbeiten Sie hinter einem Unternehmens‑Proxy, fügen Sie das Flag `--proxy` entsprechend hinzu.
@@ -194,7 +194,7 @@ Unten finden Sie ein eigenständiges Skript, das Installationshinweise, HTML‑V
 """
 Create PDF from HTML in Python using Aspose.HTML.
 This script demonstrates a complete workflow:
-1. Install the SDK (pip install aspose-html)
+1. Install the SDK (pip install aspose-html-net)
 2. Prepare a sample HTML file
 3. Configure PDF save options
 4. Convert the HTML to PDF
@@ -209,7 +209,7 @@ import pathlib, tempfile, sys
 try:
     from aspose.html import Converter, PdfSaveOptions
 except ImportError:
-    print("Aspose.HTML is not installed. Run: pip install aspose-html")
+    print("Aspose.HTML is not installed. Run: pip install aspose-html-net")
     sys.exit(1)
 
 # -------------------------------------------------

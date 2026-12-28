@@ -63,7 +63,7 @@ Ebben a **HTML‑ból PDF‑be tutorialban** végigvezetünk minden szükséges 
 > Pro tipp: Ha Windows‑t használsz, először telepítsd a **pythonnet** csomagot; ez hidat képez a Python és az Aspose által használt .NET alaprendszer között.
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 Miután a követelmények rendezve vannak, vágjunk bele.

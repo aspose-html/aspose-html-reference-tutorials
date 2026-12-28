@@ -72,7 +72,7 @@ url: /ar/python/general/convert-html-to-docx-in-python-export-html-as-png/
 أولاً، قم بتثبيت الحزمة من PyPI. افتح الطرفية (أو موجه الأوامر) وشغّل:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة احترافية:** استخدم بيئة افتراضية (`python -m venv venv`) لعزل الاعتمادات. هذا يمنع تعارض الإصدارات مع مشاريع أخرى.

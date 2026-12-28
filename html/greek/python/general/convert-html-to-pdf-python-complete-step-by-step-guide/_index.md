@@ -68,7 +68,7 @@ url: /el/python/general/convert-html-to-pdf-python-complete-step-by-step-guide/
 ## Προαπαιτούμενα
 
 - Python 3.8+ (η βιβλιοθήκη διανέμεται ως πακέτο βασισμένο σε .NET, οπότε απαιτείται πρόσφατος διερμηνέας).
-- `aspose.html` package installed (`pip install aspose-html`).
+- `aspose.html` package installed (`pip install aspose-html-net`).
 - Ένα μετριοπαθές αρχείο HTML (`bigpage.html` σε αυτό το παράδειγμα) που θέλετε να μετατρέψετε.
 - Βασική εξοικείωση με scripting σε Python—χωρίς περίπλοκα.
 

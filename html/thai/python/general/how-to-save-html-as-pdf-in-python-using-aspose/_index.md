@@ -82,7 +82,7 @@ url: /th/python/general/how-to-save-html-as-pdf-in-python-using-aspose/
 Aspose.HTML แจกจ่ายเป็น wheel แบบ pure‑Python ติดตั้งด้วย pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 แพ็กเกจนี้รวมไบนารีเนทีฟทั้งหมดไว้แล้ว ไม่ต้องมี runtime แยกต่างหาก

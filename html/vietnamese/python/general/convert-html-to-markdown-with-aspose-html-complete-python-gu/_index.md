@@ -61,7 +61,7 @@ Trong tutorial này chúng ta sẽ đi qua toàn bộ quy trình: tải một t�
 
 > **Prerequisites**  
 > • Python 3.8+ đã được cài đặt  
-> • Gói `aspose.html` (`pip install aspose-html`)  
+> • Gói `aspose.html` (`pip install aspose-html-net`)  
 > • Một tệp HTML đơn giản mà bạn muốn chuyển đổi (chúng tôi sẽ gọi nó là `input.html`)  
 
 Nếu bạn đã có những yếu tố cơ bản này, hãy bắt đầu ngay.

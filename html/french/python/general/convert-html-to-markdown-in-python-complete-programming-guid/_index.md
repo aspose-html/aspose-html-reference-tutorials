@@ -64,7 +64,7 @@ Vous apprendrez également **comment définir les options du formateur**, pourqu
 * Le paquet `aspose.html` (ou toute bibliothèque qui fournit `HTMLDocument`, `MarkdownSaveOptions` et `Converter`). Installez-le avec :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * Un fichier HTML d’exemple (`sample.html`) placé dans un répertoire que vous pouvez référencer, par ex., `YOUR_DIRECTORY/`.

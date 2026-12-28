@@ -64,7 +64,7 @@ HTML 파일을 **Word 문서로 빠르게 변환**해야 한다면, 이 가이�
 다음 명령으로 라이브러리를 설치할 수 있습니다:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 가상 환경 안에 패키지를 설치하면 의존성을 격리할 수 있습니다.

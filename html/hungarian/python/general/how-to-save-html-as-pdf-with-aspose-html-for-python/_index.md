@@ -71,7 +71,7 @@ Mielőtt elkezdenéd, győződj meg róla, hogy a következőkkel rendelkezel:
 
 * Python 3.8 vagy újabb telepítve.
 * Aktív Aspose.HTML for Python licenc (vagy ideiglenes értékelő kulcs).
-* Az `aspose-html` csomag telepítve a `pip install aspose-html` paranccsal.
+* Az `aspose-html` csomag telepítve a `pip install aspose-html-net` paranccsal.
 * A konvertálni kívánt HTML‑fájl helyi másolata (a bemutatóban a `huge.html` helyőrzőként szerepel).
 
 > **Pro tipp:** Tartsd a HTML‑fájlt és a kimeneti PDF‑et ugyanabban a könyvtárban, hogy egyszerűbb legyen az útvonalkezelés, különösen nagy fájlok tesztelésekor.

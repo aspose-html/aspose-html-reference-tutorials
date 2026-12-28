@@ -74,7 +74,7 @@ url: /th/python/general/how-to-create-pdf-from-html-using-aspose-html-converter/
 Aspose HTML Converter แจกจ่ายเป็นแพ็กเกจ NuGet ที่ทำงานผ่านสะพาน `pythonnet` ติดตั้งทั้ง `aspose.html` และ `pythonnet` ด้วยคำสั่งเดียว:
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 การรันคำสั่งนี้จะดาวน์โหลดไลบรารี, ลงทะเบียน .NET runtime, และทำให้แพ็กเกจ Python `aspose.html` พร้อมใช้งาน หากพบข้อผิดพลาดเรื่องสิทธิ์ ให้เพิ่ม `--user` หรือรันคำสั่งในสภาพแวดล้อมเสมือน
@@ -196,7 +196,7 @@ for filename in os.listdir(folder):
 * **Pro tip:** ควรใช้เส้นทางแบบ absolute เสมอเมื่อสคริปต์ทำงานเป็นงานที่กำหนดเวลาไว้ เส้นทางแบบ relative อาจทำให้เกิดข้อผิดพลาดหากไดเรกทอรีทำงานเปลี่ยนแปลง.  
 * **Pitfall:** การพยายามแปลงไฟล์ HTML ที่อ้างอิงทรัพยากรภายนอก (ฟอนต์, รูปภาพ) ที่โฮสต์บนเครือข่ายส่วนตัวจะล้มเหลือเว้นแต่สคริปต์มีการเข้าถึงเครือข่าย ดาวน์โหลดทรัพยากรเหล่านั้นล่วงหน้าหรือฝังเป็น data URIs.  
 * **Pro tip:** ตั้งค่า `pdf_options.optimize_output = True` สำหรับเอกสารขนาดใหญ่เพื่อลดขนาดไฟล์โดยไม่สูญเสียคุณภาพ.  
-* **Pitfall:** การใช้เวอร์ชันเก่าของ Aspose HTML อาจทำให้เกิดความแตกต่างในการเรนเดอร์ ควรอัปเดตไลบรารีด้วย `pip install -U aspose.html`.
+* **Pitfall:** การใช้เวอร์ชันเก่าของ Aspose HTML อาจทำให้เกิดความแตกต่างในการเรนเดอร์ ควรอัปเดตไลบรารีด้วย `pip install -U aspose-html-net`.
 
 ## สรุป
 

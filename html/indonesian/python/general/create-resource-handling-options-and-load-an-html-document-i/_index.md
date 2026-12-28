@@ -61,7 +61,7 @@ Dalam tutorial ini Anda akan belajar **cara memuat file dokumen HTML** dengan As
 Sebelum memulai, pastikan Anda memiliki:
 
 - Python 3.8 atau yang lebih baru terpasang.
-- Paket `aspose-html` (pasang dengan `pip install aspose-html`).
+- Paket `aspose-html` (pasang dengan `pip install aspose-html-net`).
 - File HTML lokal (misalnya, `big_page.html`) yang ingin Anda uji.
 - Pengetahuan dasar tentang Python dan pemuatan sumber daya HTML.
 

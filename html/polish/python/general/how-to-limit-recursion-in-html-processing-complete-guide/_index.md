@@ -89,7 +89,7 @@ Zanim przejdziemy dalej, upewnij się, że masz:
 | Duży plik HTML (`big_document.html`), który chcesz oczyścić | Demonstruje działanie limitu rekurencji |
 | Uprawnienia do zapisu w folderze wyjściowym | Potrzebne do `doc.save(...)` |
 
-Jeśli czegoś brakuje, zainstaluj bibliotekę poleceniem `pip install aspose.html` (lub odpowiednim pakietem) i będziesz gotowy do działania.
+Jeśli czegoś brakuje, zainstaluj bibliotekę poleceniem `pip install aspose-html-net` (lub odpowiednim pakietem) i będziesz gotowy do działania.
 
 ---
 

@@ -39,7 +39,7 @@ url: /ja/python/general/convert-html-to-png-complete-python-guide/
 以下を事前に用意してください：
 
 - Python 3.8+ がインストール済み（コードは Windows、macOS、Linux で動作します）
-- `aspose.html` パッケージ – `pip install aspose-html` でインストールできます
+- `aspose.html` パッケージ – `pip install aspose-html-net` でインストールできます
 - 変換したいシンプルな HTML ファイル（ここでは `input.html` と呼びます）
 
 余計なシステム依存は不要です。ヘッドレスブラウザも不要。純粋な Python だけです。

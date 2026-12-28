@@ -95,7 +95,7 @@ print(f"✅ Conversion complete: '{output_path}' has been created.")
 開啟終端機並執行：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *此套件會捆綁原生二進位檔，首次安裝可能需要幾秒鐘。*  
@@ -174,7 +174,7 @@ Converter.convert(input_path, output_path, options)
 |-------|-------|-----|
 | Images not appearing | Relative `src` paths point outside the working folder | Use absolute paths or copy assets into the same directory as the HTML file |
 | CSS styles missing | External stylesheet URL blocked by firewall | Download the stylesheet locally and reference it with a relative path |
-| Converter throws `ImportError` | Aspose.HTML not installed in the current environment | Re‑run `pip install aspose-html` inside the active virtual environment |
+| Converter throws `ImportError` | Aspose.HTML not installed in the current environment | Re‑run `pip install aspose-html-net` inside the active virtual environment |
 | PDF is larger than expected | Embedded fonts are not subsetted | Set `options.embed_fonts = False` if you only need standard fonts |
 
 **Pro tip:** 當批次轉換多個檔案時，將轉換呼叫包在 `try / except` 區塊中，以記錄失敗而不會中斷整個流程。

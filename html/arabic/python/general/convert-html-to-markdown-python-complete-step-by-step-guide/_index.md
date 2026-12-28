@@ -72,7 +72,7 @@ url: /ar/python/general/convert-html-to-markdown-python-complete-step-by-step-gu
 أولاً: تثبيت حزمة Aspose.HTML. افتح الطرفية ونفّذ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 يقوم المثبّت بتنزيل الثنائيات الأساسية وملف الغلاف الخاص بـ Python، وبالتالي يمكنك استيراد المكتبة في سكربتك.

@@ -55,7 +55,7 @@ url: /hi/python/general/convert-html-to-markdown-with-gitlab-markdown/
 सबसे पहले, PyPI से पैकेज प्राप्त करें:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** निर्भरताओं को अलग रखने के लिए एक वर्चुअल एनवायरनमेंट (`python -m venv venv`) का उपयोग करें। यह बाद में आपके बहुत सारे सिरदर्द से बचाता है।
@@ -125,7 +125,7 @@ options.bullet_list_marker = "*"      # use * instead of -
 #!/usr/bin/env python3
 """
 Convert HTML to Markdown with GitLab flavored markdown support.
-Requires: aspose-html (pip install aspose-html)
+Requires: aspose-html (pip install aspose-html-net)
 """
 
 import sys

@@ -76,7 +76,7 @@ Zanim zaczniemy, upewnij się, że masz:
 
 - Python 3.8+ zainstalowany (kod korzysta z oficjalnej biblioteki Aspose.HTML dla Pythona).
 - Licencję Aspose.HTML dla Pythona lub ważny klucz ewaluacyjny.
-- Pakiet `aspose-html` zainstalowany (`pip install aspose-html`).
+- Pakiet `aspose-html` zainstalowany (`pip install aspose-html-net`).
 - Przykładowy plik HTML (`complex_page.html`) odwołujący się do zewnętrznych CSS/JS/obrazów — coś, co normalnie spowodowałoby głęboką rekurencję zasobów.
 
 To wszystko — bez ciężkich frameworków, bez magii Dockera. Po prostu czysty Python i Aspose.
@@ -86,7 +86,7 @@ To wszystko — bez ciężkich frameworków, bez magii Dockera. Po prostu czysty
 Na początek pobierz bibliotekę z PyPI. Otwórz terminal i uruchom:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Użyj wirtualnego środowiska (`python -m venv venv`), aby zależności projektu były uporządkowane.

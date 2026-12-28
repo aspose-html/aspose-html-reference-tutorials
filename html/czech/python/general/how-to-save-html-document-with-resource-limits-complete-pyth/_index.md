@@ -81,7 +81,7 @@ V tomto tutoriálu projdeme praktické, end‑to‑end řešení, které ukazuje
 ### Předpoklady
 
 - Python 3.8 nebo novější nainstalovaný.  
-- Balíček Aspose.HTML pro Python (`pip install aspose-html`).  
+- Balíček Aspose.HTML pro Python (`pip install aspose-html-net`).  
 - Lokální kopie HTML souboru, který chcete zpracovat (např. `big_site.html`).  
 - Základní znalost skriptování v Pythonu (není vyžadována pokročilá znalost).
 
@@ -224,7 +224,7 @@ Otevřete vygenerovaný soubor v prohlížeči – všimnete si, že externí CS
 | **Circular imports** | CSS A importuje B, který zase importuje A, což vede k nekonečné smyčce. | Aspose.HTML detekuje cykly, ale nastavení nízké `max_handling_depth` (např. 2) zabrání nekontrolovanému zpracování. |
 | **Huge embedded images** | Pokud později povolíte `opts.embed_images = True`, velké obrázky zvětší velikost souboru. | Před vložením obrázky zmenšete nebo komprimujte, nebo je nechte externí. |
 | **Incorrect path separators** | Používání zpětných lomítek Windows (`\`) bez raw stringů vede k chybám únikových znaků. | Používejte raw stringy (`r"C:\path\file.html"`) nebo dopředná lomítka (`/`). |
-| **Version mismatch** | Starší verze Aspose.HTML postrádají `max_handling_depth`. | Aktualizujte pomocí `pip install --upgrade aspose-html`. |
+| **Version mismatch** | Starší verze Aspose.HTML postrádají `max_handling_depth`. | Aktualizujte pomocí `pip install --upgrade aspose-html-net`. |
 
 ### Kdy zvýšit `max_handling_depth`
 

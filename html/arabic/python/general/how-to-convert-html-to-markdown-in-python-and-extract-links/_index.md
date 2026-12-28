@@ -46,13 +46,13 @@ url: /ar/python/general/how-to-convert-html-to-markdown-in-python-and-extract-li
 
 * Python 3.8 أو أحدث مثبت.
 * ترخيص فعال لـ Aspose.HTML for Python (الإصدار التجريبي المجاني يكفي للتقييم).
-* `pip install aspose-html` لتثبيت الـ SDK.
+* `pip install aspose-html-net` لتثبيت الـ SDK.
 * ملف HTML تجريبي (`sample.html`) موجود في مجلد يمكنك الإشارة إليه.
 
 إذا لم تقم بتثبيت SDK بعد، نفّذ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## الخطوة 1: تحميل مستند HTML الذي تريد تحويله

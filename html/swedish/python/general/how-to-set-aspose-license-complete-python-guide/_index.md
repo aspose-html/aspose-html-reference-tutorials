@@ -78,7 +78,7 @@ I den här handledningen går vi igenom allt du behöver för att få din **Aspo
 
 Innan vi dyker ner, se till att du har:
 
-- **Aspose.HTML for Python via .NET** installerad (`pip install aspose-html`).
+- **Aspose.HTML for Python via .NET** installerad (`pip install aspose-html-net`).
 - En giltig **Aspose.HTML .NET-licensfil** (`Aspose.HTML.Python.via.NET.lic`).
 - .NET‑runtime som är kompatibel med paketet (vanligtvis .NET 6+ på Windows, macOS eller Linux).
 - Grundläggande kunskaper i Python samt en IDE eller editor du föredrar.

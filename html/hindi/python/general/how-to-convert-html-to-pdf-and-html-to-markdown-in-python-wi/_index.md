@@ -86,7 +86,7 @@ url: /hi/python/general/how-to-convert-html-to-pdf-and-html-to-markdown-in-pytho
 आप SDK को pip के साथ इंस्टॉल कर सकते हैं:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ---

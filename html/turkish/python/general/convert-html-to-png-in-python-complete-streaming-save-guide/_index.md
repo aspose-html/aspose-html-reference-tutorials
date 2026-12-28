@@ -52,7 +52,7 @@ Görüntü dönüştürme kütüphaneleriyle ilgili önceden bir deneyime ihtiya
 **HTML'yi PNG'ye dönüştürmeden** önce, HTML renderlamasını anlayan ve raster görüntüler üretebilen bir kütüphaneye ihtiyacımız var. Bu örnekte **Aspose.HTML for Python via .NET**'i kullanacağız; bu kütüphane, yerleşik streaming desteğine sahip bir `Converter` sınıfı sunar.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Kısıtlı bir ortamda (ör. AWS Lambda) iseniz, yerel bağımlılıkları zaten içeren ince bir Docker imajı kullanmayı düşünün. Bu, daha sonra çalışma zamanı hatalarıyla uğraşmanızı önler.

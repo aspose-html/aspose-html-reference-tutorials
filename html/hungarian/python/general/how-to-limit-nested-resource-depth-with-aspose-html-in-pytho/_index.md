@@ -71,7 +71,7 @@ url: /hu/python/general/how-to-limit-nested-resource-depth-with-aspose-html-in-p
 ## Előfeltételek
 
 - Python 3.8 vagy újabb telepítve  
-- Az `aspose.html` csomag (`pip install aspose-html`)  
+- Az `aspose.html` csomag (`pip install aspose-html-net`)  
 - Alapvető ismeretek az Aspose.HTML konverziós munkafolyamatáról  
 
 Ezek az egyetlen függőségek a lenti példákhoz.

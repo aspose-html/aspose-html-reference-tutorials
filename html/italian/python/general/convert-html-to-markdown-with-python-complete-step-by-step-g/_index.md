@@ -78,7 +78,7 @@ Prima di iniziare, assicurati di avere:
 Installa il pacchetto con pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Suggerimento:** Se sei dietro un proxy, imposta la variabile d'ambiente `HTTPS_PROXY` prima di eseguire pip.

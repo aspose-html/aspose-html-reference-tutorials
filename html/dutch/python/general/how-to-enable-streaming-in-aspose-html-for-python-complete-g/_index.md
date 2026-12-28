@@ -39,7 +39,7 @@ In deze tutorial lopen we stap voor stap door hoe je **HTML‑document laden in 
 ## Vereisten
 
 - Python 3.8+ (de nieuwste 3.x‑reeks heeft de voorkeur)  
-- `aspose.html`‑package geïnstalleerd (`pip install aspose-html`)  
+- `aspose.html`‑package geïnstalleerd (`pip install aspose-html-net`)  
 - Een bescheiden hoeveelheid schijfruimte voor de invoer‑ en uitvoerbestanden  
 
 Als je deze hebt, laten we dan beginnen.
@@ -51,7 +51,7 @@ Als je deze hebt, laten we dan beginnen.
 Voordat er code wordt uitgevoerd, heb je de bibliotheek nodig. Open een terminal en typ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Importeer vervolgens de klassen die we gaan gebruiken:

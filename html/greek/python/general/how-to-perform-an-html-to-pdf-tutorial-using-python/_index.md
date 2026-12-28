@@ -57,7 +57,7 @@ url: /el/python/general/how-to-perform-an-html-to-pdf-tutorial-using-python/
 Ανοίξτε ένα τερματικό και εκτελέστε την παρακάτω εντολή:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Το wheel `aspose-html` περιλαμβάνει τις εγγενείς βιβλιοθήκες που απαιτούνται για υψηλής ποιότητας απόδοση, οπότε δεν χρειάζονται επιπλέον εξαρτήσεις συστήματος.

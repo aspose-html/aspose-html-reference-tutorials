@@ -72,7 +72,7 @@ Geen externe documentatie nodig—kopieer, plak en voer uit.
 
 We behandelen alles wat je moet weten, van vereisten tot edge‑case handling:
 
-- **Prerequisites** – Python 3.9+, `pip install aspose-html` (of een vergelijkbare converter).  
+- **Prerequisites** – Python 3.9+, `pip install aspose-html-net` (of een vergelijkbare converter).  
 - **Stap‑voor‑stap code** die je kunt plaatsen in een bestand genaamd `html_to_md.py`.  
 - **Waarom elke instelling belangrijk is**—met name de `max_handling_depth`‑optie die beantwoordt **hoe je assets beperkt**.  
 - **Veelvoorkomende valkuilen** zoals ontbrekende bestanden, niet‑ondersteunde tags, of per ongeluk te veel assets ophalen.  
@@ -87,7 +87,7 @@ Klaar? Laten we beginnen.
 Voordat we een **HTML‑document kunnen laden**, hebben we een bibliotheek nodig die zowel HTML als Markdown begrijpt. Het voorbeeld gebruikt **Aspose.HTML for Python via .NET**, maar elke bibliotheek met vergelijkbare API’s (bijv. `html2text`, `pandoc`) werkt ook.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Als je de voorkeur geeft aan een pure‑Python oplossing, vervang dan de import‑statements in de volgende secties door `import html2text`. De kernconcepten blijven identiek.

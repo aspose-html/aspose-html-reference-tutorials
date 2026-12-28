@@ -79,7 +79,7 @@ Persyaratan ini memastikan proses **menerapkan lisensi aspose** dapat selesai ta
 Tugas pertama adalah menginstal pustaka resmi Aspose.HTML untuk Python. Paket ini didistribusikan sebagai wrapper berbasis .NET, sehingga perintah instalasi akan mengunduh binary yang diperlukan.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Menjalankan perintah ini menambahkan modul `aspose.html` ke lingkungan Anda, sehingga kelas lisensi tersedia untuk diimpor.
@@ -178,7 +178,7 @@ Menggabungkan semua bagian, berikut skrip lengkap yang dapat Anda salin, tempel,
 # -------------------------------------------------
 
 # Install the package first:
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import License, HtmlDocument, PdfSaveOptions
 import os

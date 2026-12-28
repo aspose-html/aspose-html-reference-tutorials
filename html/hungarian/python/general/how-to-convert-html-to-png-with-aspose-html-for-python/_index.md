@@ -76,7 +76,7 @@ Mielőtt elkezdené, győződjön meg róla, hogy rendelkezik:
 Futtassa a következő parancsot a terminálban vagy a parancssorban:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A csomag tartalmazza a `Converter`, `RasterImageSaveOptions` és `ImageFormat` osztályokat, amelyeket a **HTML PNG-re konvertálásához** használni fog.

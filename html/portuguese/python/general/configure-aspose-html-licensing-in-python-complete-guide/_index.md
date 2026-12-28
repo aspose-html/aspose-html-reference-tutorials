@@ -80,7 +80,7 @@ Antes de mergulharmos, certifique‑se de que você tem:
 A primeira coisa que você precisa é o wrapper oficial Aspose.HTML que permite ao Python conversar com a biblioteca .NET subjacente. Execute o comando a seguir dentro do seu ambiente virtual:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Por que isso importa:** O pacote traz as assemblies nativas do .NET automaticamente, o que significa que você pode usar o mesmo mecanismo de licenciamento que usaria em um projeto C# — diretamente do Python.

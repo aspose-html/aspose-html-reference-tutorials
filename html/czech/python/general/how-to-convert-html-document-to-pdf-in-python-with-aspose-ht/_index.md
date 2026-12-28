@@ -70,7 +70,7 @@ Generování PDF z HTML souboru je běžná potřeba pro reportování, fakturac
 Aspose.HTML for Python je distribuována jako wheel, který obaluje .NET runtime. Nainstalujte ji pomocí `pip`:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Příkaz stáhne nejnovější stabilní verzi, která podporuje PDF, PNG, JPEG a další výstupní formáty. Po instalaci můžete knihovnu importovat v libovolném Python skriptu.
@@ -135,7 +135,7 @@ Níže je kompletní spustitelný program. Uložte jej jako `convert_html_to_pdf
 # Complete example that converts a local HTML file to PDF using Aspose.HTML
 
 # Step 1: Install the library (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Step 2: Import required classes
 from aspose.html import Converter

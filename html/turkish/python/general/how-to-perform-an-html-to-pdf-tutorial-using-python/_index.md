@@ -57,7 +57,7 @@ Başlamadan önce şunların yüklü olduğundan emin olun:
 Bir terminal açın ve aşağıdaki komutu çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 `aspose-html` tekerleği, yüksek‑kaliteli render için gereken yerel kütüphaneleri içinde barındırır; ek sistem bağımlılıkları gerekmez.

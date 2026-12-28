@@ -67,7 +67,7 @@ Mielőtt elkezdené, győződjön meg róla, hogy rendelkezik a következőkkel:
 - A `aspose-html` csomag telepítve van a `pip`‑en keresztül.  
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tipp:** Telepítse a csomagot egy virtuális környezetbe, hogy elkerülje a verzióütközéseket más projektekben.

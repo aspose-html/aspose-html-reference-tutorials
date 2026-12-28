@@ -78,7 +78,7 @@ Není vyžadována žádná předchozí znalost Aspose.HTML – stačí funkčn�
 Než začnete, ujistěte se, že máte:
 
 * Python 3.8 nebo novější nainstalovaný  
-* Přístup k internetu pro stažení balíčku Aspose.HTML (`pip install aspose-html`)  
+* Přístup k internetu pro stažení balíčku Aspose.HTML (`pip install aspose-html-net`)  
 * HTML soubor, který chcete převést (např. `sample.html`)  
 
 Pokud plánujete zpracovávat mnoho souborů, zvažte zabalení kódu do funkce nebo CLI skriptu – tento průvodce se zaměřuje na jediný převod pro přehlednost.
@@ -90,7 +90,7 @@ Pokud plánujete zpracovávat mnoho souborů, zvažte zabalení kódu do funkce 
 API pro převod se nachází v balíčku `aspose.html`. Nainstalujte jej jednou a poté importujte třídy, které budete používat.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

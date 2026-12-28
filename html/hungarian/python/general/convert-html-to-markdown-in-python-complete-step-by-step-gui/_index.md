@@ -71,7 +71,7 @@ Ha ezek már rendben vannak, kezdjünk is bele.
 Az első dolog, amire szükséged van, a hivatalos Aspose.HTML csomag. Ez tartalmazza a nehéz munkákat (parszolás, CSS‑kezelés, képek beágyazása), így nem kell újra feltalálni a kereket.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Használj virtuális környezetet (`python -m venv venv`), hogy a függőségek elkülönüljenek a globális site‑packages‑től. Ez később elkerüli a verzióütközéseket.

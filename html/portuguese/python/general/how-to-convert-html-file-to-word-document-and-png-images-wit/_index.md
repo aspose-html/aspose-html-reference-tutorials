@@ -66,7 +66,7 @@ Antes de começar, certifique‑se de que você tem:
 Você pode instalar a biblioteca com:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Dica profissional:** Instale o pacote dentro de um ambiente virtual para manter as dependências isoladas.

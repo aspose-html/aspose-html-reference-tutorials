@@ -77,7 +77,7 @@ url: /zh-hant/python/general/create-pdf-from-html-with-aspose-html-in-python-ste
 Aspose.HTML 透過 PyPI 發佈，只需一條 `pip` 指令即可安裝。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **專業提示：** 在虛擬環境中執行此指令，可將相依套件與其他專案隔離。

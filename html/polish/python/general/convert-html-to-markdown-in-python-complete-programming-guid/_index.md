@@ -64,7 +64,7 @@ Dowiesz się także, jak **ustawić opcje formatatora**, dlaczego te ustawienia 
 * Pakiet `aspose.html` (lub dowolna biblioteka dostarczająca `HTMLDocument`, `MarkdownSaveOptions` i `Converter`). Zainstaluj go przy pomocy:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * Przykładowy plik HTML (`sample.html`) umieszczony w katalogu, do którego możesz odwoływać się, np. `YOUR_DIRECTORY/`.

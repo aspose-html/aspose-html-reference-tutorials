@@ -61,7 +61,7 @@ url: /ar/python/general/how-to-complete-the-aspose-html-licensing-tutorial-for-p
 
 * ملف ترخيص Aspose.HTML صالح (`Aspose.HTML.Python.via.NET.lic`).  
 * Python 3.8 أو أحدث مثبت على جهاز يحتوي على بيئة تشغيل .NET (يفترض الدرس .NET 6+).  
-* حزمة `aspose.html` مثبتة عبر `pip install aspose-html`.  
+* حزمة `aspose.html` مثبتة عبر `pip install aspose-html-net`.  
 * إلمام أساسي باستيراد الوحدات في Python ومعالجة الاستثناءات.
 
 > **نصيحة احترافية:** احفظ ملف الترخيص خارج دليل التحكم في المصدر لتجنب كشف المفتاح عن طريق الخطأ.

@@ -72,7 +72,7 @@ url: /th/python/general/convert-html-to-markdown-in-python-full-step-by-step-gui
 หากคุณยังไม่ได้ติดตั้ง, ให้ติดตั้งไลบรารีที่ให้เราใช้ `HTMLDocument` และ `MarkdownSaveOptions` รันคำสั่งนี้ครั้งเดียวในเทอร์มินัลของคุณ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **เคล็ดลับ:** ใช้ virtual environment (`python -m venv .venv`) เพื่อให้แพคเกจแยกจาก site‑packages ของระบบ
@@ -187,7 +187,7 @@ Markdown ที่ได้จะสะท้อนโครงสร้าง�
 
 ## สรุปขั้นตอนแบบเป็นลำดับ
 
-1. **Install** `aspose-html` → `pip install aspose-html`.
+1. **Install** `aspose-html` → `pip install aspose-html-net`.
 2. **Load** เอกสาร HTML ของคุณด้วย `HTMLDocument`.
 3. **Configure** `MarkdownSaveOptions` ด้วย `git = True`.
 4. **Convert** และ **save** ด้วย `Converter.convert_html`.

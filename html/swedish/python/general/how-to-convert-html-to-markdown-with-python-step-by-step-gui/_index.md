@@ -54,7 +54,7 @@ Handledningen täcker allt från att installera det nödvändiga biblioteket til
 Först, installera biblioteket som tillhandahåller `HTMLDocument`, `MarkdownSaveOptions` och `Converter`. Kör följande kommando:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paketet inkluderar den inbyggda motorn som behövs för att **generera markdown från html** snabbt och med hög noggrannhet. Installationen slutförs vanligtvis på under en minut på en standard bredbandsanslutning.

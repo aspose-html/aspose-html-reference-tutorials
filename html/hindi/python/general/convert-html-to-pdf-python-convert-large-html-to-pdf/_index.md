@@ -57,7 +57,7 @@ url: /hi/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/
 
 - Python 3.8 या नया संस्करण स्थापित  
 - एक सक्रिय Aspose.HTML for Python लाइसेंस (या फ्री ट्रायल)  
-- `aspose-html` पैकेज इंस्टॉल किया हुआ (`pip install aspose-html`)  
+- `aspose-html` पैकेज इंस्टॉल किया हुआ (`pip install aspose-html-net`)  
 - वह फ़ोल्डर जिसमें वह HTML फ़ाइल है जिसे आप कन्वर्ट करना चाहते हैं (उदाहरण के लिए, `big.html`)  
 
 ये आवश्यकताएँ सुनिश्चित करती हैं कि कोड Windows, macOS, या Linux पर अतिरिक्त कॉन्फ़िगरेशन के बिना चलेगा।
@@ -68,7 +68,7 @@ url: /hi/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the essential Aspose.HTML classes
 from aspose.html import Converter, HTMLDocument, ResourceHandlingOptions

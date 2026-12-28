@@ -52,7 +52,7 @@ Memiliki prasyarat ini terpasang memastikan kode berjalan tanpa konfigurasi tamb
 ## Langkah 1: Instal paket Aspose.HTML
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paket `aspose-html` menyediakan kelas‑kelas yang digunakan untuk memuat, mengonfigurasi, dan menyimpan dokumen. Menginstalnya sekali saja sudah cukup untuk semua impor selanjutnya.
@@ -135,7 +135,7 @@ Buka `big_page.pdf` dengan penampil PDF apa pun. Anda akan melihat tata letak ha
 # -------------------------------------------------------------
 # Full example: limit resources while converting HTML to PDF
 # -------------------------------------------------------------
-# pip install aspose-html   # Run once before execution
+# pip install aspose-html-net   # Run once before execution
 # -------------------------------------------------------------
 
 from aspose.html import HTMLDocument

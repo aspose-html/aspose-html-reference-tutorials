@@ -77,7 +77,7 @@ Bu rehberde ayrıca Aspose.HTML for Python ile **load large html document** dosy
 Başlamadan önce aşağıdakilerin kurulu olduğundan emin olun:
 
 * Python 3.8 veya daha yeni bir sürüm yüklü.
-* Aspose.HTML for Python kütüphanesi (`aspose-html`) `pip install aspose-html` ile yüklü.
+* Aspose.HTML for Python kütüphanesi (`aspose-html`) `pip install aspose-html-net` ile yüklü.
 * Görseller, CSS veya iframe'ler gibi iç içe kaynaklar içeren büyük bir HTML dosyası (ör. `bigpage.html`).
 
 Bu öğelerden herhangi biri eksikse, önce kurun; aşağıdaki adımlar ortamın hazır olduğunu varsayar.

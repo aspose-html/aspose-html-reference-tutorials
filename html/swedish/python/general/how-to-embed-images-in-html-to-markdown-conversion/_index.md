@@ -57,7 +57,7 @@ I den här handledningen går vi igenom en komplett, körbar lösning som **konv
 Innan vi dyker ner, se till att du har:
 
 - Python 3.8 eller nyare installerat.  
-- En aktiv Aspose.HTML för Python‑licens (eller en gratis provversion). Du kan installera paketet via `pip install aspose-html`.  
+- En aktiv Aspose.HTML för Python‑licens (eller en gratis provversion). Du kan installera paketet via `pip install aspose-html-net`.  
 - En exempel‑HTML‑fil som innehåller minst ett `<img>`‑element (vi kallar den `page-with-images.html`).  
 - Grundläggande kunskap om Python‑skript och virtuella miljöer.
 
@@ -84,7 +84,7 @@ Varje steg bryts ner i sin egen sektion, komplett med kod och förklaring.
 Först, installera biblioteket om du ännu inte gjort det:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Använd en virtuell miljö (`python -m venv .venv`) för att hålla dina beroenden isolerade. Det förhindrar versionskonflikter med andra projekt.
@@ -180,7 +180,7 @@ Nedan är det kompletta, självständiga skriptet som innehåller alla steg som 
 Complete script: how to embed images during HTML‑to‑Markdown conversion (Python)
 
 Prerequisites:
-- pip install aspose-html
+- pip install aspose-html-net
 - Valid Aspose.HTML license (or use the free trial)
 """
 

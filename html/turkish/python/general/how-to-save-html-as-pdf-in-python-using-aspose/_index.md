@@ -84,7 +84,7 @@ Bu gereksinimlere zaten sahipseniz, doğrudan kurulum adımına geçebilirsiniz.
 Aspose.HTML saf‑Python tekerleği (wheel) olarak dağıtılır. Pip ile kurun:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paket tüm yerel ikili dosyaları içerir, bu yüzden ayrı bir çalışma zamanı (runtime) yüklemenize gerek yoktur.

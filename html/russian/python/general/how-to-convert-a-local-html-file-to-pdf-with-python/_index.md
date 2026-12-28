@@ -58,7 +58,7 @@ url: /ru/python/general/how-to-convert-a-local-html-file-to-pdf-with-python/
 Aspose.HTML SDK распространяется через PyPI. Установите его с помощью `pip` в вашем виртуальном окружении:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Выполнение команды выводит установленную версию, подтверждая, что пакет готов к импорту.

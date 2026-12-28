@@ -50,7 +50,7 @@ HTML を **Markdown に変換** する必要がある場合、このガイドで
 唯一の外部依存関係は **Aspose.HTML for Python via .NET** です。以下でインストールします。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** `python -c "import aspose.html"` を実行してインストールを確認してください。エラーが出なければパッケージは準備完了です。

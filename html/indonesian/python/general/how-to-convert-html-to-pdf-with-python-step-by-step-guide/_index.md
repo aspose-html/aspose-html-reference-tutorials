@@ -56,7 +56,7 @@ Dalam panduan ini kami akan membahas semua yang perlu Anda ketahui untuk **membu
 ## Prasyarat – Apa yang Anda Butuhkan
 
 - **Python 3.8+** terinstal di mesin Anda (skrip ini bekerja di Windows, macOS, dan Linux).  
-- **Aspose.HTML for Python via .NET** – Anda dapat menginstalnya dengan `pip install aspose-html`.  
+- **Aspose.HTML for Python via .NET** – Anda dapat menginstalnya dengan `pip install aspose-html-net`.  
 - **Lisensi Aspose.HTML yang valid** atau Anda dapat menggunakan versi evaluasi (watermark akan muncul).  
 - **File HTML** yang ingin Anda konversi (kami akan menyebutnya `input.html`).  
 - Sebuah folder di mana Anda memiliki izin menulis untuk PDF yang dihasilkan (`output.pdf`).
@@ -68,7 +68,7 @@ Jika ada yang terdengar tidak familiar, jangan khawatir—saya akan menunjukkan 
 Pertama, buka terminal dan jalankan:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Anda akan melihat sesuatu seperti:

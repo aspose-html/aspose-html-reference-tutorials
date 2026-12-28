@@ -48,7 +48,7 @@ Làm việc với các nguồn HTML khổng lồ thường gây ra lỗi đệ q
 Yêu cầu trước:
 
 * Python 3.8 hoặc mới hơn.  
-* Aspose.HTML for Python via .NET (cài đặt bằng `pip install aspose-html`).  
+* Aspose.HTML for Python via .NET (cài đặt bằng `pip install aspose-html-net`).  
 * Một tệp giấy phép Aspose.HTML hợp lệ (không bắt buộc nhưng khuyến nghị cho môi trường sản xuất).  
 
 ---

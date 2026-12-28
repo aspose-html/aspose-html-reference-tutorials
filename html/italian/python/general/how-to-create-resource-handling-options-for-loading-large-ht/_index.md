@@ -76,7 +76,7 @@ In questa guida imparerai anche come **caricare grandi documenti html** con Aspo
 ## Prerequisiti
 
 * Python 3.8 o versioni successive installato.
-* La libreria Aspose.HTML per Python (`aspose-html`) installata tramite `pip install aspose-html`.
+* La libreria Aspose.HTML per Python (`aspose-html`) installata tramite `pip install aspose-html-net`.
 * Un file HTML di dimensioni considerevoli (ad esempio `bigpage.html`) che contiene risorse annidate come immagini, CSS o iframe.
 
 Se uno di questi elementi manca, installalo prima; i passaggi seguenti presumono che l'ambiente sia pronto.

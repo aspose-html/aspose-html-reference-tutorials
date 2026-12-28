@@ -62,7 +62,7 @@ La licence est la première barrière que vous devez franchir avant de pouvoir u
 
 * Un fichier de licence Aspose.HTML valide (`Aspose.HTML.Python.via.NET.lic`).  
 * Python 3.8 ou plus récent installé sur une machine disposant du runtime .NET (le tutoriel suppose .NET 6+).  
-* Le package `aspose.html` installé via `pip install aspose-html`.  
+* Le package `aspose.html` installé via `pip install aspose-html-net`.  
 * Une connaissance de base des importations Python et de la gestion des exceptions.
 
 > **Astuce :** Conservez le fichier de licence en dehors de votre répertoire de contrôle de version pour éviter une exposition accidentelle de la clé.

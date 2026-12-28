@@ -56,7 +56,7 @@ url: /th/python/general/how-to-complete-an-aspose-html-licensing-tutorial-in-pyt
 
 - Python 3.8+ ที่ติดตั้งบนเครื่องพัฒนาของคุณ
 - .NET 6.0 (หรือใหม่กว่า) runtime เนื่องจาก Aspose.HTML for Python ทำงานบน .NET Core bridge
-- แพ็กเกจ **Aspose.HTML for Python via .NET** ที่ติดตั้งแล้ว (`pip install aspose-html`)
+- แพ็กเกจ **Aspose.HTML for Python via .NET** ที่ติดตั้งแล้ว (`pip install aspose-html-net`)
 - ไฟล์ใบอนุญาตที่ถูกต้องชื่อ `Aspose.HTML.Python.via.NET.lic` ที่วางไว้ในไดเรกทอรีที่รู้จัก
 - สิทธิ์ในการอ่านไฟล์ใบอนุญาตจากไดเรกทอรีที่คุณระบุ
 
@@ -129,7 +129,7 @@ print("PDF generated successfully – license is active.")
 |-------|-------|-----|
 | `FileNotFoundError` | สตริงพาธไม่ถูกต้องหรือไฟล์หาย | ใช้ raw string (`r"path"`), ใช้ backslash คู่, หรือ `os.path.abspath` เพื่อสร้างพาธแบบเต็ม |
 | `InvalidLicenseException` | ไฟล์ใบอนุญาตเสียหายหรือหมดอายุ | ตรวจสอบว่าไฟล์ใบอนุญาตตรงกับไฟล์ที่ดาวน์โหลดจากพอร์ทัลของ Aspose และวันหมดอายุยังคงใช้ได้ |
-| `ImportError` | แพ็กเกจ `aspose-html` ไม่ได้ติดตั้ง | รัน `pip install aspose-html` และตรวจสอบว่า .NET runtime สามารถเข้าถึงได้จากสภาพแวดล้อม Python |
+| `ImportError` | แพ็กเกจ `aspose-html` ไม่ได้ติดตั้ง | รัน `pip install aspose-html-net` และตรวจสอบว่า .NET runtime สามารถเข้าถึงได้จากสภาพแวดล้อม Python |
 | License ไม่ได้ถูกนำไปใช้กับอ็อบเจ็กต์ต่อไป | ตั้งค่า License หลังจากสร้าง `HtmlDocument` | เรียก `set_license` **ก่อน** ที่จะสร้างอ็อบเจ็กต์ Aspose.HTML ใด ๆ |
 
 **Pro tip:** เก็บพาธของใบอนุญาตในไฟล์กำหนดค่า หรือในตัวแปรสภาพแวดล้อม วิธีนี้ทำให้โค้ดสะอาดและง่ายต่อการสลับสภาพแวดล้อม (development, staging, production)

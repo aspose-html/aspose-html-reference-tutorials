@@ -73,7 +73,7 @@ url: /ru/python/general/how-to-create-pdf-from-html-in-python-with-aspose-html/
 Запустите следующую команду в вашем терминале:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Пакет включает класс `Converter` и класс `PdfSaveOptions`, которые вы будете использовать для **конвертации html в pdf**. Установка обычно завершается за несколько секунд и добавляет модуль `aspose.html` в ваши site‑packages.

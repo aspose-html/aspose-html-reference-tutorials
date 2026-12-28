@@ -55,7 +55,7 @@ Trong tutorial này chúng ta sẽ hướng dẫn **cách tải giấy phép** b
 
 ## Những gì bạn cần
 
-- **Aspose.HTML for Python via .NET** đã được cài đặt (`pip install aspose-html-python-via-net`).  
+- **Aspose.HTML for Python via .NET** đã được cài đặt (`pip install aspose-html-net`).  
 - Một **tệp giấy phép Aspose.HTML** hợp lệ (`Aspose.HTML.Python.via.NET.lic`).  
 - Python 3.8+ (phiên bản bạn dùng cho dự án).  
 - Quyền truy cập để thiết lập biến môi trường trên hệ điều hành của bạn (Windows, macOS hoặc Linux).  

@@ -72,7 +72,7 @@ To je vše. Žádné extra pip balíčky, žádné složité příkazové řádk
 Nejprve: nainstalujte balíček Aspose.HTML. Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Instalátor stáhne jádrové binární soubory a Python wrapper, takže můžete knihovnu importovat ve svém skriptu.

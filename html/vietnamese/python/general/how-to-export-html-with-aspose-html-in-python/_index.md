@@ -68,7 +68,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 Đầu tiên—cài đặt thư viện vào máy của bạn.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Bây giờ import lớp `Converter` vào script của bạn.

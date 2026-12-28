@@ -70,7 +70,7 @@ Lavorare con HTML in modo programmatico è comune quando si estrae contenuto web
 Puoi installare il pacchetto Aspose.HTML con:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Suggerimento:** Verifica l'installazione eseguendo `python -c "import aspose.html"`; nessun errore significa che il pacchetto è pronto.

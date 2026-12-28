@@ -76,7 +76,7 @@ Python에서 **HTML 처리 깊이를 제한**해야 하는 경우, Aspose.HTML�
 이 라이브러리는 PyPI를 통해 배포됩니다. 터미널에서 다음 명령을 실행하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 설치 과정에서 현재 플랫폼에 맞는 핵심 네이티브 바이너리가 자동으로 다운로드되므로 추가 시스템 패키지는 필요하지 않습니다.

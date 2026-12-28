@@ -59,7 +59,7 @@ In deze tutorial leer je **hoe je HTML-documenten** laadt met Aspose.HTML voor P
 ## Wat je nodig hebt
 
 - Python 3.8 of nieuwer geïnstalleerd.
-- Het `aspose-html` pakket (installeren met `pip install aspose-html`).
+- Het `aspose-html` pakket (installeren met `pip install aspose-html-net`).
 - Een lokaal HTML‑bestand (bijv. `big_page.html`) dat je wilt testen.
 - Basiskennis van Python en HTML‑resource‑laden.
 

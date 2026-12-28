@@ -74,7 +74,7 @@ Ebben a tutorialban egy teljes, futtatható példán keresztül mutatjuk be, **h
 
 - Python 3.8+ telepítve (a kód a hivatalos Aspose.HTML for Python könyvtárat használja).
 - Aspose.HTML for Python licenc vagy érvényes értékelő kulcs.
-- Telepítve legyen az `aspose-html` csomag (`pip install aspose-html`).
+- Telepítve legyen az `aspose-html` csomag (`pip install aspose-html-net`).
 - Egy minta HTML‑fájl (`complex_page.html`), amely külső CSS/JS/képeket hivatkozik — valami, ami normál esetben mély erőforrás‑rekurziót okozna.
 
 Ennyi — nincs nehéz keretrendszer, nincs Docker varázslat. Csak tiszta Python és Aspose.
@@ -84,7 +84,7 @@ Ennyi — nincs nehéz keretrendszer, nincs Docker varázslat. Csak tiszta P
 Először is, szerezd be a könyvtárat a PyPI‑ról. Nyiss egy terminált és futtasd:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Használj virtuális környezetet (`python -m venv venv`), hogy a projekt függőségei rendezettek maradjanak.

@@ -73,7 +73,7 @@ url: /zh/python/general/convert-html-to-markdown-in-python-with-aspose-full-guid
 在运行任何代码之前，需要先获取 Aspose HTML 包。最简便的方式是通过 `pip`：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *小技巧*：如果你使用虚拟环境（强烈推荐），请先激活它——这样可以保持依赖整洁，避免版本冲突。

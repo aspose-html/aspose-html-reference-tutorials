@@ -54,7 +54,7 @@ HTMLファイルのロードは、PDFを生成したり、テキストを抽出�
 
 | 要件 | 満たし方 |
 |-------------|----------------|
-| Aspose.HTML for Python パッケージ | `pip install aspose-html` |
+| Aspose.HTML for Python パッケージ | `pip install aspose-html-net` |
 | 有効なライセンスファイル（評価用はオプション） | `Aspose.Total.lic` をプロジェクトのルートに配置するか、プログラムでライセンスを設定してください。 |
 | テスト用HTMLファイル | 参照できるフォルダーにシンプルな `input.html` を保存します。例: `./samples/input.html` |
 | 基本的なPython知識 | このチュートリアルは、コマンドラインからスクリプトを実行できることを前提としています。 |

@@ -70,7 +70,7 @@ If you already have these, great—you’re ready to roll. If not, grab the late
 Aspose.HTML is a commercial library, but it offers a fully functional free trial that’s perfect for learning. Install it via `pip`:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Use a virtual environment (`python -m venv venv && source venv/bin/activate` on macOS/Linux or `venv\Scripts\activate` on Windows) so the package doesn’t clash with other projects.

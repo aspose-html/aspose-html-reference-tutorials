@@ -47,7 +47,7 @@ url: /el/python/general/how-to-save-html-with-controlled-depth-step-by-step-pyth
 ### Προαπαιτούμενα
 
 * Python 3.8 ή νεότερη.  
-* Το πακέτο `aspose.html` (εγκαταστήστε το με `pip install aspose-html`).  
+* Το πακέτο `aspose.html` (εγκαταστήστε το με `pip install aspose-html-net`).  
 * Ένα δείγμα αρχείου HTML (`bigpage.html`) τοποθετημένο σε φάκελο στον οποίο μπορείτε να γράψετε.  
 
 Αν λείπει κάτι από τα παραπάνω, εγκαταστήστε το τώρα—διαφορετικά τα αποσπάσματα κώδικα δεν θα εκτελεστούν.
@@ -59,7 +59,7 @@ url: /el/python/general/how-to-save-html-with-controlled-depth-step-by-step-pyth
 Πριν μπορέσουμε να **φορτώσουμε html έγγραφο**, χρειαζόμαστε τα σωστά εργαλεία. Η βιβλιοθήκη Aspose.HTML for Python μας παρέχει ένα καθαρό API τόσο για τη φόρτωση όσο και για την αποθήκευση.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

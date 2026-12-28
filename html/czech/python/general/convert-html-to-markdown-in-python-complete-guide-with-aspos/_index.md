@@ -64,7 +64,7 @@ Průvodce vás provede každým potřebným krokem, od načtení zdrojového dok
 - Aktivní licence Aspose.HTML pro Python (nebo bezplatná zkušební verze). Nainstalujte balíček pomocí:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - Ukázkový HTML soubor (`sample.html`) umístěný v známém adresáři, např. `YOUR_DIRECTORY/`.

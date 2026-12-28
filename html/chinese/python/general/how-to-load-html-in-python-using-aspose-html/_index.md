@@ -50,7 +50,7 @@ url: /zh/python/general/how-to-load-html-in-python-using-aspose-html/
 在您能够 **load html file python** 之前，请从 PyPI 安装官方包：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **专业提示：** 使用虚拟环境（`python -m venv .venv`）来保持依赖的隔离。

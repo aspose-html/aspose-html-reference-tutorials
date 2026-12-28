@@ -46,7 +46,7 @@ Chúng ta sẽ đi qua từng bước cần thiết — từ cấp phép cho th�
 Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 * Python 3.8 hoặc mới hơn đã được cài đặt.
-* Gói `aspose.html` (`pip install aspose-html`) – đây là SDK chính thức của Aspose.HTML cho Python qua .NET.
+* Gói `aspose.html` (`pip install aspose-html-net`) – đây là SDK chính thức của Aspose.HTML cho Python qua .NET.
 * Tệp giấy phép Aspose.HTML hợp lệ (tùy chọn cho chế độ đánh giá).  
 * Một tệp HTML (`large_page.html`) mà bạn muốn chuyển đổi.
 
@@ -58,7 +58,7 @@ Nếu bạn đang sử dụng chế độ đánh giá miễn phí, có thể b�
 
 ```python
 # Install the SDK (run once in your terminal)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the Aspose.HTML namespace
 from aspose.html import License, HTMLDocument, ResourceHandlingOptions, PdfSaveOptions, MarkdownSaveOptions, Converter

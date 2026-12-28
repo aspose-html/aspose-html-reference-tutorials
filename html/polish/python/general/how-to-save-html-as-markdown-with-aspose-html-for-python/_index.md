@@ -64,7 +64,7 @@ Poniższy przykład demonstruje minimalny, gotowy do produkcji przepływ pracy. 
 - Pakiet `aspose-html` zainstalowany za pomocą `pip`.  
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Wskazówka:** Zainstaluj pakiet w wirtualnym środowisku, aby uniknąć konfliktów wersji z innymi projektami.

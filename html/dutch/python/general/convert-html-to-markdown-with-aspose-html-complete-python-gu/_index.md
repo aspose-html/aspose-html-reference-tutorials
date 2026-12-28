@@ -61,7 +61,7 @@ In deze tutorial lopen we het volledige proces door: een HTML‑bestand laden, d
 
 > **Voorvereisten**  
 > • Python 3.8+ geïnstalleerd  
-> • `aspose.html` pakket (`pip install aspose-html`)  
+> • `aspose.html` pakket (`pip install aspose-html-net`)  
 > • Een eenvoudig HTML‑bestand dat je wilt converteren (we noemen het `input.html`)  
 
 Als je deze basis hebt, laten we erin duiken.

@@ -91,7 +91,7 @@ Không cần bất kỳ phụ thuộc nào khác; Aspose.HTML đã bao gồm m�
 Đầu tiên, hãy đưa thư viện vào hệ thống của bạn. Mở terminal và chạy:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Lệnh duy nhất này sẽ tải về bánh xe (wheel) Aspose.HTML mới nhất và các binary gốc của nó. Nếu bạn đang sử dụng môi trường ảo (rất khuyến nghị), hãy chắc chắn rằng nó đã được kích hoạt trước khi chạy lệnh cài đặt.

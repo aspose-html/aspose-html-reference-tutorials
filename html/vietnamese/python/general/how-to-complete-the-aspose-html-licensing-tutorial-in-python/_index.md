@@ -73,7 +73,7 @@ Trước khi bắt đầu quá trình cấp phép, hãy chắc chắn rằng b�
 Bước đầu tiên là thêm thư viện Aspose.HTML vào môi trường Python của bạn. Sử dụng `pip` để cài đặt gói bao bọc các assembly .NET:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Gói `aspose-html` chứa các lớp **Aspose.HTML Python license** và tự động tải runtime .NET cần thiết. Sau khi cài đặt, bạn có thể import thư viện mà không cần cấu hình thêm nào.

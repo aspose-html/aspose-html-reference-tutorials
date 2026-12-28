@@ -41,7 +41,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-in-python-save-html-as-mar
 ## 您需要的條件
 
 - Python 3.8+（Aspose.HTML 套件可在任何支援的版本上運作）
-- `aspose.html` 函式庫，使用 `pip install aspose-html` 安裝
+- `aspose.html` 函式庫，使用 `pip install aspose-html-net` 安裝
 - 對 Python 函式與檔案路徑的基本了解
 - （可選）使用虛擬環境以保持相依性隔離
 

@@ -92,7 +92,7 @@ Eğer bunlara sahipseniz harika—hadi başlayalım. Yoksa, “Kurulum” adım�
 İlk iş, kütüphaneyi almak. Bir terminal açın ve çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Bu tek satır, ihtiyacınız olan tüm derlenmiş ikili dosyaları çeker. Deneyimlerime göre, kurulum tipik bir genişbant bağlantısında bir dakikadan kısa sürer.  

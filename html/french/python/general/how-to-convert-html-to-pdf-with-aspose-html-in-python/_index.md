@@ -55,7 +55,7 @@ Ces éléments garantissent que la conversion s'exécute sans erreurs d'autorisa
 La première étape prépare votre environnement. Exécutez la commande suivante dans votre terminal :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Le package `aspose-html` contient la classe `Converter` qui effectue la conversion. L'installer globalement ou dans un environnement virtuel fonctionne de la même manière.

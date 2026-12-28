@@ -53,7 +53,7 @@ Tidak ada pustaka tambahan yang diperlukan; Aspose.HTML menangani encoding, pars
 Sebelum Anda dapat **load html file python**, instal paket resmi dari PyPI:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Gunakan lingkungan virtual (`python -m venv .venv`) untuk menjaga dependensi terisolasi.

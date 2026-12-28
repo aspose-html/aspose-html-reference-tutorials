@@ -74,7 +74,7 @@ url: /zh-hant/python/general/how-to-set-aspose-license-complete-python-guide/
 
 ## 前置條件
 
-- 已安裝 **Aspose.HTML for Python via .NET**（`pip install aspose-html`）。
+- 已安裝 **Aspose.HTML for Python via .NET**（`pip install aspose-html-net`）。
 - 有效的 **Aspose.HTML .NET 授權檔**（`Aspose.HTML.Python.via.NET.lic`）。
 - 與套件相容的 .NET 執行環境（通常在 Windows、macOS 或 Linux 上為 .NET 6 以上）。
 - 基本的 Python 知識以及你慣用的 IDE 或編輯器。

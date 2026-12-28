@@ -40,7 +40,7 @@ In this tutorial we'll walk through everything you need: loading an HTML page, l
 ## Előfeltételek
 
 - Python 3.8+ telepítve (bármely friss verzió működik).
-- `aspose.html` csomag. Telepítsd a `pip install aspose-html` paranccsal.
+- `aspose.html` csomag. Telepítsd a `pip install aspose-html-net` paranccsal.
 - A helyi másolat a HTML fájlról, amely a kinyerni kívánt SVG grafikákat tartalmazza.
 - Alapvető ismeretek a Pythonról – semmi különös, csak a képesség, hogy egy szkriptet futtass.
 

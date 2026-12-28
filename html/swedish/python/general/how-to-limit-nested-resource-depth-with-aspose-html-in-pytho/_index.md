@@ -73,7 +73,7 @@ Du får också veta varför det är viktigt att sätta en djupbegränsning, se d
 Innan du börjar, se till att du har:
 
 - Python 3.8 eller nyare installerat  
-- Paketet `aspose.html` (`pip install aspose-html`)  
+- Paketet `aspose.html` (`pip install aspose-html-net`)  
 - Grundläggande kunskap om Aspose.HTML:s konverteringsarbetsflöde  
 
 Dessa objekt är de enda beroenden som behövs för exemplen nedan.

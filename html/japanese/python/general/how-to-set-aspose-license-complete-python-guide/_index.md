@@ -76,7 +76,7 @@ url: /ja/python/general/how-to-set-aspose-license-complete-python-guide/
 
 開始する前に、以下が揃っていることを確認してください。
 
-- **Aspose.HTML for Python via .NET** がインストールされていること（`pip install aspose-html`）。
+- **Aspose.HTML for Python via .NET** がインストールされていること（`pip install aspose-html-net`）。
 - 有効な **Aspose.HTML .NET ライセンス ファイル**（`Aspose.HTML.Python.via.NET.lic`）。
 - パッケージと互換性のある .NET ランタイム（通常は Windows、macOS、Linux 上の .NET 6 以上）。
 - 基本的な Python の知識と、お好みの IDE またはエディタ。

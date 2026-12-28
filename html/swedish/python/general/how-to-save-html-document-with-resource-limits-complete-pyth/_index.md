@@ -81,7 +81,7 @@ I den här handledningen går vi igenom en praktisk, end‑to‑end‑lösning s
 ### Förutsättningar
 
 - Python 3.8 eller nyare installerat.  
-- Aspose.HTML för Python‑paketet (`pip install aspose-html`).  
+- Aspose.HTML för Python‑paketet (`pip install aspose-html-net`).  
 - En lokal kopia av HTML‑filen du vill bearbeta (t.ex. `big_site.html`).  
 - Grundläggande kunskap om Python‑skriptning (ingen avancerad kunskap krävs).
 
@@ -224,7 +224,7 @@ Saved limited HTML to 'YOUR_DIRECTORY/big_site_limited.html' with max depth 3.
 | **Cirkulära import** | CSS A importerar B, som importerar A igen, vilket orsakar en oändlig loop. | Aspose.HTML upptäcker cykler, men att sätta ett lågt `max_handling_depth` (t.ex. 2) förhindrar okontrollerad bearbetning. |
 | **Stora inbäddade bilder** | Om du senare aktiverar `opts.embed_images = True`, ökar stora bilder filstorleken. | Ändra storlek eller komprimera bilder innan inbäddning, eller håll dem externa. |
 | **Felaktiga sökvägsavgränsare** | Användning av Windows‑bakåtsnedstreck (`\`) utan råa strängar leder till escape‑tecken‑buggar. | Använd råa strängar (`r"C:\path\file.html"`) eller framåtsnedstreck (`/`). |
-| **Versionsmismatch** | Äldre Aspose.HTML‑versioner saknar `max_handling_depth`. | Uppgradera via `pip install --upgrade aspose-html`. |
+| **Versionsmismatch** | Äldre Aspose.HTML‑versioner saknar `max_handling_depth`. | Uppgradera via `pip install --upgrade aspose-html-net`. |
 
 ### När du ska öka `max_handling_depth`
 

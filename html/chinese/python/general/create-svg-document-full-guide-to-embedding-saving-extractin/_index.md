@@ -55,7 +55,7 @@ url: /zh/python/general/create-svg-document-full-guide-to-embedding-saving-extra
 ## 前置条件
 
 - 已安装 Python 3.8+  
-- 已安装 `aspose.html` 包（`pip install aspose-html`）  
+- 已安装 `aspose.html` 包（`pip install aspose-html-net`）  
 - 对 SVG 标记有基本了解（只需一个矩形即可开始）  
 - 一个用于存放生成文件的空文件夹（代码中请将 `YOUR_DIRECTORY` 替换为实际路径）
 

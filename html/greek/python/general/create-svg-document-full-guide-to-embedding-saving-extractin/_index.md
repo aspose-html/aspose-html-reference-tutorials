@@ -58,7 +58,7 @@ url: /el/python/general/create-svg-document-full-guide-to-embedding-saving-extra
 ## Προαπαιτούμενα
 
 - Python 3.8+ εγκατεστημένο  
-- Πακέτο `aspose.html` (`pip install aspose-html`)  
+- Πακέτο `aspose.html` (`pip install aspose-html-net`)  
 - Βασική εξοικείωση με τη σήμανση SVG (ένα ορθογώνιο είναι αρκετό για να ξεκινήσετε)  
 - Ένας κενός φάκελος όπου θα αποθηκευτούν τα παραγόμενα αρχεία (αντικαταστήστε το `YOUR_DIRECTORY` στον κώδικα)
 

@@ -73,7 +73,7 @@ url: /hi/python/general/how-to-convert-html-to-markdown-with-gitlab-flavor/
 | आवश्यकता | कारण |
 |-------------|--------|
 | Python ≥ 3.8 | Aspose.HTML Python पैकेज के लिए आवश्यक। |
-| `aspose.html` package | `HTMLDocument`, `MarkdownSaveOptions`, और `Converter` प्रदान करता है। `pip install aspose-html` के साथ स्थापित करें। |
+| `aspose.html` package | `HTMLDocument`, `MarkdownSaveOptions`, और `Converter` प्रदान करता है। `pip install aspose-html-net` के साथ स्थापित करें। |
 | An HTML source file (e.g., `article.html`) | वह फ़ाइल जिसे आप बदलना चाहते हैं। |
 | Write permission to the output directory | स्क्रिप्ट `article.md` बनाएगी। |
 
@@ -82,7 +82,7 @@ url: /hi/python/general/how-to-convert-html-to-markdown-with-gitlab-flavor/
 ## Aspose.HTML Python पैकेज स्थापित करें
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 यह पैकेज Windows, macOS, और Linux के लिए नेटिव बाइनरीज़ को बंडल करता है, इसलिए अतिरिक्त सिस्टम लाइब्रेरीज़ की आवश्यकता नहीं है।

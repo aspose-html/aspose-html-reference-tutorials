@@ -68,7 +68,7 @@ url: /zh-hant/python/general/create-html-from-string-and-export-to-markdown-pyth
 你可以使用以下指令安裝 Aspose.HTML 套件：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **小技巧：** 透過執行 `python -c "import aspose.html"` 來驗證安裝是否成功；若未出現錯誤，即表示套件已就緒。

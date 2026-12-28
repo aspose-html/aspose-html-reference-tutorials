@@ -91,7 +91,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-step-by-step-python-guide/
 若缺少上述任一項，請在終端機執行以下指令：
 
 ```bash
-python -m pip install aspose-html
+python -m pip install aspose-html-net
 ```
 
 > **小技巧：** 使用虛擬環境（`python -m venv venv`）可讓相依套件彼此隔離。

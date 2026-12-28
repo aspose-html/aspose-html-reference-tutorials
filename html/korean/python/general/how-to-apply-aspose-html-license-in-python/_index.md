@@ -72,7 +72,7 @@ Python 프로젝트에서 **Aspose HTML 라이선스**를 적용해야 한다면
 시작하기 전에 다음이 준비되어 있어야 합니다:
 
 - Python 3.8 이상 설치되어 있어야 합니다.
-- `pip install aspose-html` 명령으로 **Aspose.HTML for .NET** 패키지를 설치합니다.
+- `pip install aspose-html-net` 명령으로 **Aspose.HTML for .NET** 패키지를 설치합니다.
 - 유효한 Aspose.HTML 라이선스 파일(`Aspose.HTML.Python.via.NET.lic`)이 필요합니다.
 - Python의 import 시스템에 대한 기본적인 이해가 필요합니다.
 

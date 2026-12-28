@@ -68,7 +68,7 @@ HTMLをMarkdownに**convert html markdown**したい場合、このチュート�
 * 変換したい入力HTMLファイル（例: `input.html`）。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** スクリプトが異なる作業ディレクトリから実行されたときにパス関連の問題を避けるため、HTMLファイルは専用の `resources/` フォルダーに保存しておきましょう。

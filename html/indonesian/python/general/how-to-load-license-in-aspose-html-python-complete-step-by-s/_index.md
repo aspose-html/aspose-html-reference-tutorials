@@ -54,7 +54,7 @@ Dalam tutorial ini kita akan membahas **cara memuat lisensi** dengan menunjuk As
 
 ## Apa yang Anda Butuhkan
 
-- **Aspose.HTML for Python via .NET** terpasang (`pip install aspose-html-python-via-net`).  
+- **Aspose.HTML for Python via .NET** terpasang (`pip install aspose-html-net`).  
 - File **lisensi Aspose.HTML** yang valid (`Aspose.HTML.Python.via.NET.lic`).  
 - Python 3.8+ (versi yang sama dengan yang Anda gunakan untuk proyek).  
 - Akses untuk mengatur variabel lingkungan pada OS Anda (Windows, macOS, atau Linux).  

@@ -50,7 +50,7 @@ url: /th/python/general/convert-html-to-markdown-with-gitlab-markdown-flavor/
 การพึ่งพาภายนอกเพียงอย่างเดียวคือ **Aspose.HTML for Python via .NET**. ติดตั้งด้วย:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **เคล็ดลับ:** ตรวจสอบการติดตั้งโดยรัน `python -c "import aspose.html"`; หากไม่มีข้อผิดพลาดหมายความว่าแพ็กเกจพร้อมใช้งาน

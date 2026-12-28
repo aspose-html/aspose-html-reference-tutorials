@@ -58,7 +58,7 @@ Ebben az útmutatóban végigvezetünk egy teljes, futtatható megoldáson, amel
 Mielőtt belevágnánk, győződj meg róla, hogy a következők rendelkezésre állnak:
 
 - Python 3.8 vagy újabb telepítve.
-- Aktív Aspose.HTML for Python licenc (vagy ingyenes próba). A csomagot a `pip install aspose-html` paranccsal telepítheted.
+- Aktív Aspose.HTML for Python licenc (vagy ingyenes próba). A csomagot a `pip install aspose-html-net` paranccsal telepítheted.
 - Minta HTML fájl, amely legalább egy `<img>` elemet tartalmaz (ezt `page-with-images.html`‑nek hívjuk).
 - Alapvető ismeretek Python szkriptekről és virtuális környezetekről.
 
@@ -85,7 +85,7 @@ Minden lépést külön szekcióban bontunk le, kóddal és magyarázattal együ
 Először telepítsd a könyvtárat, ha még nem tetted meg:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tipp:** Használj virtuális környezetet (`python -m venv .venv`), hogy a függőségeid izoláltak legyenek. Ez megakadályozza a verzióütközéseket más projektekben.

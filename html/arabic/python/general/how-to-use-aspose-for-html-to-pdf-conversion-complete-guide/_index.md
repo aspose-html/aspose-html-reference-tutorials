@@ -82,7 +82,7 @@ url: /ar/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 | المتطلب | لماذا يهم |
 |-------------|----------------|
 | Python 3.8+ | تستهدف حزم Aspose.HTML إصدارات 3.8 وما فوق. |
-| `aspose.html` package (`pip install aspose-html`) | المكتبة الأساسية التي تقوم بالمعالجة. |
+| `aspose.html` package (`pip install aspose-html-net`) | المكتبة الأساسية التي تقوم بالمعالجة. |
 | A valid HTML file (`huge_report.html`) | الملف المصدر الذي ستقوم بتحويله. |
 | Write permission to the output folder | مطلوب لـ **حفظ HTML كـ PDF**. |
 
@@ -93,7 +93,7 @@ url: /ar/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 أولًا وقبل كل شيء. تحتاج إلى المكتبة في بيئة العمل الافتراضية الخاصة بك. افتح الطرفية واكتب:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 بعد التثبيت، استورد الفئات التي ستعمل معها:

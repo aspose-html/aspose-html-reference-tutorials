@@ -77,7 +77,7 @@ Trước khi bắt đầu, hãy chắc chắn bạn đã có:
 
 1. Python 3.8 hoặc mới hơn đã được cài đặt.  
 2. Giấy phép Aspose.HTML cho Python đang hoạt động (bản dùng thử miễn phí đủ cho hầu hết các thí nghiệm).  
-3. `pip install aspose-html` đã được thực thi trong môi trường ảo của bạn.  
+3. `pip install aspose-html-net` đã được thực thi trong môi trường ảo của bạn.  
 4. Một tệp HTML mà bạn muốn chuyển thành Markdown (chúng tôi sẽ gọi nó là `article.html`).
 
 Nếu bất kỳ mục nào còn thiếu, hãy tạm dừng và cài đặt chúng ngay—không thì bạn sẽ gặp lỗi import sau này.
@@ -87,7 +87,7 @@ Nếu bất kỳ mục nào còn thiếu, hãy tạm dừng và cài đặt chú
 Đầu tiên, lấy thư viện từ PyPI và import các lớp chúng ta sẽ dùng.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

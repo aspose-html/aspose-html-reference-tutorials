@@ -57,7 +57,7 @@ Az írás végére képes leszel:
 
 | Követelmény | Hogyan teljesítsd |
 |-------------|-------------------|
-| Aspose.HTML for Python csomag | `pip install aspose-html` |
+| Aspose.HTML for Python csomag | `pip install aspose-html-net` |
 | Érvényes licencfájl (opcionális értékeléshez) | Helyezd a `Aspose.Total.lic` fájlt a projekt gyökerébe, vagy állítsd be a licencet programozottan. |
 | Teszteléshez egy HTML fájl | Ments egy egyszerű `input.html` fájlt egy mappába, amelyre hivatkozhatsz, például `./samples/input.html`. |
 | Alap Python ismeretek | Ez az útmutató feltételezi, hogy parancssorból tudsz szkriptet futtatni. |

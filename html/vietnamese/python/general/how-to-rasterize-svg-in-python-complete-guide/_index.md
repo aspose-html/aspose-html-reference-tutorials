@@ -70,7 +70,7 @@ Chúng ta cũng sẽ đề cập đến **change SVG dimensions**, thảo luận
 
 - Python 3.8 hoặc mới hơn (thư viện hỗ trợ 3.6+)
 - Một bản sao có thể cài đặt bằng pip của **Aspose.HTML for Python via .NET**  
-  (`pip install aspose-html`) – đây là phụ thuộc bên ngoài duy nhất.
+  (`pip install aspose-html-net`) – đây là phụ thuộc bên ngoài duy nhất.
 - Một tệp SVG mà bạn muốn rasterize (bất kỳ đồ họa vector nào cũng được).
 
 Đó là tất cả. Không cần bộ công cụ xử lý ảnh nặng, không cần công cụ CLI bên ngoài. Chỉ cần Python và một gói duy nhất.
@@ -83,7 +83,7 @@ Chúng ta cũng sẽ đề cập đến **change SVG dimensions**, thảo luận
 
 ```python
 # Install via pip (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the necessary Aspose.HTML classes
 from aspose.html import SVGDocument, ImageSaveOptions

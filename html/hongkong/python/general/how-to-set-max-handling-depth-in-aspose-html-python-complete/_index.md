@@ -72,7 +72,7 @@ url: /zh-hant/python/general/how-to-set-max-handling-depth-in-aspose-html-python
 ## 前置條件
 
 1. 在機器上安裝 Python 3.8 或更新版本。  
-2. 安裝 Aspose.HTML for Python via .NET 套件（`aspose-html`），使用指令 `pip install aspose-html`。  
+2. 安裝 Aspose.HTML for Python via .NET 套件（`aspose-html`），使用指令 `pip install aspose-html-net`。  
 3. 準備一個範例 HTML 檔案（例如 `big_page.html`），其中包含你想要控制的嵌套資源。
 
 如果你已具備上述條件，太好了——讓我們開始吧。

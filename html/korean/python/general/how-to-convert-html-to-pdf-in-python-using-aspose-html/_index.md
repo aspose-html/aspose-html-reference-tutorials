@@ -97,7 +97,7 @@ print(f"✅ Conversion complete: '{output_path}' has been created.")
 터미널을 열고 다음을 실행하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *패키지에 네이티브 바이너리가 포함되어 있어 최초 설치 시 몇 초 정도 걸릴 수 있습니다.*  
@@ -176,7 +176,7 @@ Converter.convert(input_path, output_path, options)
 |-------|-------|-----|
 | 이미지가 표시되지 않음 | 상대 `src` 경로가 작업 폴더 밖을 가리킴 | 절대 경로를 사용하거나 자산을 HTML 파일과 같은 디렉터리로 복사 |
 | CSS 스타일 누락 | 외부 스타일시트 URL이 방화벽에 차단됨 | 스타일시트를 로컬에 다운로드하고 상대 경로로 참조 |
-| Converter가 `ImportError` 발생 | 현재 환경에 Aspose.HTML이 설치되지 않음 | 활성 가상 환경에서 `pip install aspose-html` 재실행 |
+| Converter가 `ImportError` 발생 | 현재 환경에 Aspose.HTML이 설치되지 않음 | 활성 가상 환경에서 `pip install aspose-html-net` 재실행 |
 | PDF 파일 크기가 예상보다 큼 | 임베드된 폰트가 서브셋되지 않음 | 표준 폰트만 필요하면 `options.embed_fonts = False` 설정 |
 
 **프로 팁:** 다수 파일을 배치 변환할 때는 `try / except` 블록으로 변환 호출을 감싸 실패를 로그에 남기고 전체 프로세스가 중단되지 않도록 하세요.

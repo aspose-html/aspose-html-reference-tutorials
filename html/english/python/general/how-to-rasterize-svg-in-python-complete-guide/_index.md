@@ -71,7 +71,7 @@ Before we dive, make sure you have:
 
 - Python 3.8 or newer (the library supports 3.6+)
 - A pip‑installable copy of **Aspose.HTML for Python via .NET**  
-  (`pip install aspose-html`) – this is the only external dependency.
+  (`pip install aspose-html-net`) – this is the only external dependency.
 - An SVG file you want to rasterize (any vector graphic will do).
 
 That’s it. No heavy image‑processing suites, no external CLI tools. Just Python and a single package.
@@ -84,7 +84,7 @@ First things first—let’s get the library onto your machine and import the cl
 
 ```python
 # Install via pip (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the necessary Aspose.HTML classes
 from aspose.html import SVGDocument, ImageSaveOptions

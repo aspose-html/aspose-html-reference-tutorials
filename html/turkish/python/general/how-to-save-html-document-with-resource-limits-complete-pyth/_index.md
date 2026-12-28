@@ -82,7 +82,7 @@ Bu öğreticide, Aspose.HTML for Python ile **html belgesini nasıl kaydederim**
 ### Ön Koşullar
 
 - Python 3.8 ve üzeri yüklü.  
-- Aspose.HTML for Python paketi (`pip install aspose-html`).  
+- Aspose.HTML for Python paketi (`pip install aspose-html-net`).  
 - İşlemek istediğiniz HTML dosyasının yerel bir kopyası (ör. `big_site.html`).  
 - Python betikleme konusunda temel bilgi (ileri seviye bilgi gerekmez).
 
@@ -225,7 +225,7 @@ Oluşturulan dosyayı bir tarayıcıda açın—üçüncü seviyenin ötesindeki
 | **Döngüsel içe aktarmalar** | CSS A, B'yi içe aktarır; B tekrar A'yı içe aktarır ve sonsuz döngü oluşur. | Aspose.HTML döngüleri algılar, ancak düşük bir `max_handling_depth` (ör. 2) ayarlamak aşırı işleme önler. |
 | **Büyük gömülü resimler** | `opts.embed_images = True` etkinleştirildiğinde, büyük resimler dosya boyutunu şişirir. | Resimleri gömmeden önce yeniden boyutlandırın veya sıkıştırın, ya da dışarıda tutun. |
 | **Yanlış yol ayırıcıları** | Windows ters eğik çizgi (`\`) raw string olmadan kullanıldığında kaçış karakteri hatası verir. | Raw string kullanın (`r"C:\path\file.html"`) veya ileri eğik çizgi (`/`) tercih edin. |
-| **Sürüm uyumsuzluğu** | Eski Aspose.HTML sürümlerinde `max_handling_depth` bulunmaz. | `pip install --upgrade aspose-html` ile yükseltin. |
+| **Sürüm uyumsuzluğu** | Eski Aspose.HTML sürümlerinde `max_handling_depth` bulunmaz. | `pip install --upgrade aspose-html-net` ile yükseltin. |
 
 ### `max_handling_depth` Değerini Ne Zaman Artırmalısınız
 

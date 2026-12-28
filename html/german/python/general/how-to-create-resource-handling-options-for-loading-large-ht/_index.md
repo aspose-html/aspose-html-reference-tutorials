@@ -76,7 +76,7 @@ In diesem Leitfaden lernen Sie außerdem, wie Sie **große HTML‑Dokumente** mi
 ## Voraussetzungen
 
 * Python 3.8 oder neuer installiert.
-* Die Aspose.HTML für Python Bibliothek (`aspose-html`) installiert via `pip install aspose-html`.
+* Die Aspose.HTML für Python Bibliothek (`aspose-html`) installiert via `pip install aspose-html-net`.
 * Eine umfangreiche HTML‑Datei (z. B. `bigpage.html`), die verschachtelte Ressourcen wie Bilder, CSS oder iFrames enthält.
 
 Falls einer dieser Punkte fehlt, installieren Sie ihn zuerst; die nachfolgenden Schritte gehen von einer bereitgestellten Umgebung aus.

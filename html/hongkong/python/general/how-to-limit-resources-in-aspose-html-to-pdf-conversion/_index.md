@@ -72,7 +72,7 @@ url: /zh-hant/python/general/how-to-limit-resources-in-aspose-html-to-pdf-conver
 
 - 已安裝 Python 3.8+（程式碼使用官方的 Aspose.HTML for Python 套件）。
 - Aspose.HTML for Python 授權或有效的評估金鑰。
-- 已安裝 `aspose-html` 套件（`pip install aspose-html`）。
+- 已安裝 `aspose-html` 套件（`pip install aspose-html-net`）。
 - 一個範例 HTML 檔案（`complex_page.html`），其中引用了外部 CSS/JS/圖片——這類檔案通常會導致深層資源遞迴。
 
 就這些——不需要大型框架，也不需要 Docker。只要純粹的 Python 與 Aspose。
@@ -82,7 +82,7 @@ url: /zh-hant/python/general/how-to-limit-resources-in-aspose-html-to-pdf-conver
 首先，從 PyPI 取得套件。打開終端機並執行：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **專業提示：** 使用虛擬環境（`python -m venv venv`）可以讓專案的相依性保持整潔。

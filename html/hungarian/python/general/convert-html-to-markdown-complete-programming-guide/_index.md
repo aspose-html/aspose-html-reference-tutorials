@@ -80,7 +80,7 @@ A jó hír? Néhány Python sor és az Aspose.HTML segítségével bármely HTML
 Ha már megvannak ezek, nagyszerű. Ha nem, nyisd meg a terminált és futtasd:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ez az egyetlen parancs letölti az **Aspose.HTML for Python via .NET** könyvtárat, amely a háttérben végzi a nehéz munkát.

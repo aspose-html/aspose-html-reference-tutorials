@@ -56,7 +56,7 @@ Neste guia, percorreremos tudo o que você precisa saber para **criar PDF a part
 ## Pré‑requisitos – O Que Você Precisa
 
 - **Python 3.8+** instalado na sua máquina (o script funciona no Windows, macOS e Linux).  
-- **Aspose.HTML for Python via .NET** – você pode instalá-lo com `pip install aspose-html`.  
+- **Aspose.HTML for Python via .NET** – você pode instalá-lo com `pip install aspose-html-net`.  
 - Uma **licença válida do Aspose.HTML** ou você pode usar a versão de avaliação (marcas d'água aparecerão).  
 - Um **arquivo HTML** que você deseja converter (vamos chamá‑lo de `input.html`).  
 - Uma pasta onde você tem permissão de escrita para o PDF resultante (`output.pdf`).
@@ -68,7 +68,7 @@ Se algum desses itens lhe for desconhecido, não se preocupe—vou mostrar exata
 Primeiro, abra um terminal e execute:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Você deverá ver algo como:

@@ -72,7 +72,7 @@ Nếu bạn cần **áp dụng giấy phép Aspose HTML** trong một dự án P
 Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 
 - Python 3.8 hoặc mới hơn được cài đặt.
-- Gói **Aspose.HTML for .NET** đã được cài đặt qua `pip install aspose-html`.
+- Gói **Aspose.HTML for .NET** đã được cài đặt qua `pip install aspose-html-net`.
 - Tệp giấy phép Aspose.HTML hợp lệ (`Aspose.HTML.Python.via.NET.lic`).
 - Kiến thức cơ bản về hệ thống import của Python.
 

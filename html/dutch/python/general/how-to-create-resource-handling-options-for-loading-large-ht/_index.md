@@ -74,7 +74,7 @@ In deze gids leer je ook hoe je **grote html‑documenten** kunt laden met Aspos
 ## Vereisten
 
 * Python 3.8 of nieuwer geïnstalleerd.
-* De Aspose.HTML voor Python bibliotheek (`aspose-html`) geïnstalleerd via `pip install aspose-html`.
+* De Aspose.HTML voor Python bibliotheek (`aspose-html`) geïnstalleerd via `pip install aspose-html-net`.
 * Een omvangrijk HTML‑bestand (bijv. `bigpage.html`) dat geneste resources bevat zoals afbeeldingen, CSS of iframes.
 
 Als een van deze items ontbreekt, installeer ze dan eerst; de onderstaande stappen gaan uit van een gereed omgeving.

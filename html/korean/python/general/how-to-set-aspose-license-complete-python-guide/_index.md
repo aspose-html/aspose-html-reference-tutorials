@@ -78,7 +78,7 @@ Python 프로젝트에서 평가 제한에 걸리지 않고 **Aspose 라이선�
 
 시작하기 전에 다음이 준비되어 있는지 확인하세요:
 
-- **Aspose.HTML for Python via .NET**가 설치되어 있음 (`pip install aspose-html`).
+- **Aspose.HTML for Python via .NET**가 설치되어 있음 (`pip install aspose-html-net`).
 - 유효한 **Aspose.HTML .NET 라이선스 파일** (`Aspose.HTML.Python.via.NET.lic`).
 - 패키지와 호환되는 .NET 런타임 (보통 Windows, macOS, Linux에서 .NET 6 이상).
 - 기본적인 Python 지식과 원하는 IDE 또는 편집기.

@@ -89,7 +89,7 @@ Lo primero es obtener la biblioteca Aspose.HTML que impulsa el motor de conversi
 ```bash
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Consejo profesional:** Mantén tus dependencias en un `requirements.txt` para que puedas recrear el entorno más adelante:

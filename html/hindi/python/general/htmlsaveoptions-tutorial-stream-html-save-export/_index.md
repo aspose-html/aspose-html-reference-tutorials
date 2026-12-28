@@ -57,7 +57,7 @@ url: /hi/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 - `aspose.html` पैकेज (या कोई भी लाइब्रेरी जो `HTMLSaveOptions`, `HTMLDocument`, और `ResourceHandlingOptions` प्रदान करती हो)। इसे इस तरह इंस्टॉल करें:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - एक बड़ी HTML फ़ाइल जिसे आप प्रोसेस करना चाहते हैं (उदाहरण में `input.html` फ़ाइल `YOUR_DIRECTORY` फ़ोल्डर में है)।  

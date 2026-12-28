@@ -68,7 +68,7 @@ Att applicera licensen är en enradig operation när de nödvändiga klasserna h
 ## Förutsättningar
 
 * Python 3.8 eller nyare installerat.
-* Paketet **Aspose.HTML for Python via .NET** (`aspose-html`) installerat via `pip install aspose-html`.
+* Paketet **Aspose.HTML for Python via .NET** (`aspose-html`) installerat via `pip install aspose-html-net`.
 * En giltig licensfil (`Aspose.HTML.Python.via.NET.lic`) placerad någonstans där din kod kan läsa den.
 * .NET‑runtime som matchar Aspose.HTML‑versionen (paketinstallatören hanterar vanligtvis detta).
 

@@ -64,7 +64,7 @@ Kód funguje na Windows, macOS i Linuxu, pokud je k dispozici balíček Aspose.H
 Aspose.HTML poskytuje čisté Python API, které abstrahuje logiku převodu. Nainstalujte jej pomocí pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Spuštěním tohoto příkazu se do vašeho prostředí přidá balíček `aspose.html`, což zpřístupní třídy `HTMLDocument`, `MarkdownSaveOptions`, `ResourceHandlingOptions` a `Converter`.

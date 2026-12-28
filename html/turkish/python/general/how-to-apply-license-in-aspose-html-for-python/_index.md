@@ -74,7 +74,7 @@ Bu ön koşullara sahipseniz, doğrudan uygulamaya geçebilirsiniz.
 Aspose.HTML for Python, `pip` aracılığıyla kurduğunuz .NET‑tabanlı bir pakettir. Terminalinizde ya da komut istemcinizde aşağıdaki komutu çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Kurulum, gerekli .NET çalışma zamanı bileşenlerini indirir ve `aspose.html` ad alanını Python kodunuzda kullanılabilir hâle getirir. Paketi kurmak tek seferlik bir adımdır; bundan sonra **lisansı nasıl uygulayacağınızı** betiklerinizde odaklanabilirsiniz.

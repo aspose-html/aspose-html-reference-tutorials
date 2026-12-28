@@ -58,7 +58,7 @@ Diese Voraussetzungen stellen sicher, dass der Code ohne zusätzliche Konfigurat
 Führen Sie den folgenden Befehl in Ihrem Terminal oder Ihrer virtuellen Umgebung aus:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Das Paket enthält die Klassen `Converter` und `SVGDocument`, die im Konvertierungsprozess verwendet werden. Nach der Installation können Sie sie direkt aus dem Namespace `aspose.html` importieren.

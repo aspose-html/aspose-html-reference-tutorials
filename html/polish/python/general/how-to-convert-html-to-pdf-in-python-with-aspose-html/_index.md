@@ -49,7 +49,7 @@ Przejdziemy przez każdy krok, wyjaśnimy, dlaczego każda linia ma znaczenie, i
 * Pakiet `aspose.html` zainstalowany:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Posiadanie ich zapewnia, że konwersja przebiega bez błędów w czasie wykonywania.

@@ -63,7 +63,7 @@ HTML ファイルを Markdown に変換する際に画像を埋め込む必要�
 
 > **Prerequisites**  
 > • Python 3.8+ がインストールされていること  
-> • `aspose.html` パッケージ（`pip install aspose-html`）  
+> • `aspose.html` パッケージ（`pip install aspose-html-net`）  
 > • 少なくとも 1 つの `<img>` タグを含むローカル HTML ファイル（`sample.html`）  
 
 このガイドの最後まで読むと、`embedded_images.md` という、すべての画像が Base64 データ URI として埋め込まれた Markdown ファイルを生成するスクリプトを実行できるようになります。

@@ -65,7 +65,7 @@ Voor je begint, zorg dat je het volgende hebt:
 * Het `aspose.html`‑pakket (of een andere bibliotheek die `HTMLDocument`, `MarkdownSaveOptions` en `Converter` levert). Installeer het met:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * Een voorbeeld‑HTML‑bestand (`sample.html`) geplaatst in een map die je kunt refereren, bijvoorbeeld `YOUR_DIRECTORY/`.

@@ -98,7 +98,7 @@ print(f"✅ Conversion complete: '{output_path}' has been created.")
 Bir terminal açın ve şu komutu çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *Paket yerel ikili dosyalar içerdiği için ilk kurulum birkaç saniye sürebilir.*  
@@ -177,7 +177,7 @@ Converter.convert(input_path, output_path, options)
 |-------|-------|-----|
 | Görseller görünmüyor | Göreceli `src` yolları çalışma klasörünün dışına işaret ediyor | Mutlak yollar kullanın veya varlıkları HTML dosyasıyla aynı dizine kopyalayın |
 | CSS stilleri eksik | Dış stil sayfası URL’si güvenlik duvarı tarafından engelleniyor | Stil sayfasını yerel olarak indirin ve göreceli bir yol ile referans verin |
-| Converter `ImportError` veriyor | Aspose.HTML mevcut ortamda yüklü değil | Aktif sanal ortam içinde `pip install aspose-html` komutunu yeniden çalıştırın |
+| Converter `ImportError` veriyor | Aspose.HTML mevcut ortamda yüklü değil | Aktif sanal ortam içinde `pip install aspose-html-net` komutunu yeniden çalıştırın |
 | PDF beklenenden büyük | Gömülü fontlar alt küme (subset) edilmemiş | Standart fontlar yeterli ise `options.embed_fonts = False` ayarlayın |
 
 **Pro ipucu:** Birden çok dosyayı toplu olarak dönüştürürken, dönüşüm çağrısını `try / except` bloğu içinde sararak hataları kaydedebilir ve tüm sürecin durmasını önleyebilirsiniz.

@@ -78,7 +78,7 @@ url: /hi/python/general/convert-html-to-markdown-with-python-complete-step-by-st
 पैकेज को pip से इंस्टॉल करें:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** यदि आप प्रॉक्सी के पीछे हैं, तो pip चलाने से पहले `HTTPS_PROXY` एनवायरनमेंट वैरिएबल सेट करें।

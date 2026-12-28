@@ -79,7 +79,7 @@ A végére képes leszel **html‑t markdown‑ra exportálni** minden külső e
 - Egy mappa, amely tartalmazza a konvertálni kívánt HTML‑t.  
 - Alapvető ismeretek a Python import rendszeréről.
 
-Ha bármelyik pont ismeretlennek tűnik, állj meg itt, szerezd be a könyvtárat a PyPI‑ról (`pip install aspose-html`) és egy próba kulcsot az Aspose weboldaláról. Miután készen állsz, folytasd a következő lépéssel.
+Ha bármelyik pont ismeretlennek tűnik, állj meg itt, szerezd be a könyvtárat a PyPI‑ról (`pip install aspose-html-net`) és egy próba kulcsot az Aspose weboldaláról. Miután készen állsz, folytasd a következő lépéssel.
 
 ---
 
@@ -88,7 +88,7 @@ Ha bármelyik pont ismeretlennek tűnik, állj meg itt, szerezd be a könyvtára
 Mielőtt **html‑t képekkel konvertálnál**, a könyvtárnak jelen kell lennie a környezetedben.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A telepítés után hozz létre egy kis projektmappát:

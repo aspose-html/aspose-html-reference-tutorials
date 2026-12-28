@@ -71,7 +71,7 @@ Ayrıca **SVG boyutlarını değiştirme** konusuna değinecek, **vektörü rast
 Başlamadan önce, aşağıdakilere sahip olduğunuzdan emin olun:
 
 - Python 3.8 veya daha yeni (kütüphane 3.6+ destekler)
-- pip ile kurulabilir bir **Aspose.HTML for Python via .NET** kopyası (`pip install aspose-html`) – bu tek dış bağımlılıktır.
+- pip ile kurulabilir bir **Aspose.HTML for Python via .NET** kopyası (`pip install aspose-html-net`) – bu tek dış bağımlılıktır.
 - Rasterleştirmek istediğiniz bir SVG dosyası (herhangi bir vektör grafik yeterlidir).
 
 Hepsi bu. Ağır görüntü işleme paketleri, harici CLI araçları yok. Sadece Python ve tek bir paket.
@@ -84,7 +84,7 @@ Hepsi bu. Ağır görüntü işleme paketleri, harici CLI araçları yok. Sadece
 
 ```python
 # Install via pip (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the necessary Aspose.HTML classes
 from aspose.html import SVGDocument, ImageSaveOptions

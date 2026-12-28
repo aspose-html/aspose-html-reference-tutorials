@@ -57,7 +57,7 @@ Chúng ta cũng sẽ đề cập tới *lý do* của mỗi bước để bạn 
 ## Các yêu cầu trước
 
 - Python 3.8+ đã được cài đặt  
-- Gói `aspose.html` (`pip install aspose-html`)  
+- Gói `aspose.html` (`pip install aspose-html-net`)  
 - Kiến thức cơ bản về cú pháp SVG (một hình chữ nhật là đủ để bắt đầu)  
 - Một thư mục trống nơi các tệp được tạo sẽ được lưu (thay `YOUR_DIRECTORY` trong mã)
 

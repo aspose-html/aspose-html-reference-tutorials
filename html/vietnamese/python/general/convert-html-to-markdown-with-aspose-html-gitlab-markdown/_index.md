@@ -45,7 +45,7 @@ Nhiều nhà phát triển tự động hoá việc tạo báo cáo, các pipeli
 ## Yêu cầu trước
 
 * Cài đặt Python 3.8 hoặc mới hơn.
-* Gói `aspose.html` (`pip install aspose-html`).
+* Gói `aspose.html` (`pip install aspose-html-net`).
 * Truy cập vào tệp HTML bạn muốn xử lý.
 * Kiến thức cơ bản về Python và thao tác DOM HTML.
 

@@ -83,7 +83,7 @@ url: /zh/python/general/how-to-use-aspose-to-stream-html-to-a-file-in-python/
 在终端中运行以下命令：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 该包包含您需要的 `HTMLDocument` 和 `SaveOptions` 类。安装完成后，您可以通过以下方式验证版本：

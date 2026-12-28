@@ -69,7 +69,7 @@ Inizieremo configurando l'ambiente, poi ci immergeremo nel codice di conversione
 Prima di tutto. Per **generate pdf from html** hai bisogno del pacchetto Aspose.HTML. Apri un terminale ed esegui:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Se stai lavorando all'interno di un ambiente virtuale (altamente consigliato), attivalo prima di installare. Questo mantiene le dipendenze ordinate ed evita conflitti di versione.

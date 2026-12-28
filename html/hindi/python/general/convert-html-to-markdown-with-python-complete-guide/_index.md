@@ -98,7 +98,7 @@ url: /hi/python/general/convert-html-to-markdown-with-python-complete-guide/
 सबसे पहले, आपको वह **python html markdown library** चाहिए जो रूपांतरण को सक्षम करती है। यह पैकेज `pip` के माध्यम से वितरित किया जाता है और मजबूत Aspose.HTML .NET इंजन को रैप करता है।
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Why this step matters:** लाइब्रेरी के बिना आपको अपना खुद का HTML पार्सर लिखना पड़ेगा, जो त्रुटिप्रवण और समय‑साध्य है। Aspose ने नेस्टेड टेबल्स, इनलाइन स्टाइल्स और खराब टैग्स जैसे एज केसों को बॉक्स से बाहर संभाल लिया है।

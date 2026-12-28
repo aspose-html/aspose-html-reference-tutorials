@@ -53,7 +53,7 @@ I slutet av den här guiden har du ett färdigt Python‑exempel som hanterar va
 ### Förutsättningar
 
 - Python 3.8 eller nyare.
-- `aspose.html`‑paketet (installera via `pip install aspose-html`).
+- `aspose.html`‑paketet (installera via `pip install aspose-html-net`).
 - En mapp du kan skriva till (ersätt `YOUR_DIRECTORY` i koden med en faktisk sökväg).
 
 Om du har dessa grunder, låt oss dyka in.

@@ -82,7 +82,7 @@ url: /hi/python/general/how-to-save-html-document-with-resource-limits-complete-
 ### प्री‑रिक्विज़िट्स
 
 - Python 3.8 या उससे नया स्थापित हो।  
-- Aspose.HTML for Python पैकेज (`pip install aspose-html`)।  
+- Aspose.HTML for Python पैकेज (`pip install aspose-html-net`)।  
 - वह स्थानीय HTML फ़ाइल जिसकी आप प्रोसेसिंग करना चाहते हैं (उदा., `big_site.html`)।  
 - Python स्क्रिप्टिंग की बेसिक समझ (कोई एडवांस्ड नॉलेज आवश्यक नहीं)।
 
@@ -225,7 +225,7 @@ Saved limited HTML to 'YOUR_DIRECTORY/big_site_limited.html' with max depth 3.
 | **Circular imports** | CSS A imports B, which imports A again, causing an infinite loop. | Aspose.HTML detects cycles, but setting a low `max_handling_depth` (e.g., 2) prevents runaway processing. |
 | **Huge embedded images** | If you later enable `opts.embed_images = True`, large images inflate the file size. | Resize or compress images before embedding, or keep them external. |
 | **Incorrect path separators** | Using Windows backslashes (`\`) without raw strings leads to escape‑character bugs. | Use raw strings (`r"C:\path\file.html"`) or forward slashes (`/`). |
-| **Version mismatch** | Older Aspose.HTML versions lack `max_handling_depth`. | Upgrade via `pip install --upgrade aspose-html`. |
+| **Version mismatch** | Older Aspose.HTML versions lack `max_handling_depth`. | Upgrade via `pip install --upgrade aspose-html-net`. |
 
 ### जब `max_handling_depth` बढ़ाना हो
 

@@ -68,7 +68,7 @@ Güçlü Aspose.HTML for Python kütüphanesini kullanacağız; bu kütüphane d
 Aspose.HTML ticari bir kütüphanedir, ancak çoğu dönüşüm görevi için mükemmel çalışan ücretsiz bir NuGet/PyPI paketi sunarlar.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 İzin hatası alırsanız, komuta `--user` ekleyin veya sanal ortamınız içinde çalıştırın. Kurulum tamamlandıktan sonra gerekli sınıfları doğrudan `aspose.html` üzerinden içe aktarabilirsiniz.

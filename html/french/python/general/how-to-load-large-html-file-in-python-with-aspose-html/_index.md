@@ -86,7 +86,7 @@ Les étapes ci‑dessous fonctionnent avec Python 3.9+ sur Windows, macOS ou L
 Ouvrez un terminal et exécutez :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Le package contient la classe `HTMLDocument` et le type `ResourceHandlingOptions` nécessaires pour les scripts **load html document python**.
@@ -230,7 +230,7 @@ Vous devriez voir le titre et un extrait du code source HTML affichés dans la c
 | **Erreurs de dépassement de mémoire** lorsque le fichier HTML dépasse plusieurs centaines de mégaoctets | Aspose.HTML charge l’ensemble du DOM en mémoire | Utilisez `max_handling_depth` pour arrêter la récupération profonde des ressources, et envisagez de diffuser les gros actifs séparément |
 | **Images ou CSS externes manquants** | La limite de profondeur est trop basse, donc les ressources sont ignorées | Augmentez `max_handling_depth` à `2` ou `3` si vous avez besoin de ces ressources |
 | **Chemin de fichier incorrect** | Les chemins relatifs sont résolus par rapport au répertoire de travail actuel | Utilisez des chemins absolus ou `os.path.abspath` pour normaliser |
-| **Fonctionnalités HTML5 non prises en charge** | Les versions plus anciennes d’Aspose.HTML peuvent ne pas prendre en charge les dernières spécifications | Mettez à jour vers le SDK le plus récent (`pip install --upgrade aspose-html`) |
+| **Fonctionnalités HTML5 non prises en charge** | Les versions plus anciennes d’Aspose.HTML peuvent ne pas prendre en charge les dernières spécifications | Mettez à jour vers le SDK le plus récent (`pip install --upgrade aspose-html-net`) |
 
 **Pro tip :** Lors du traitement de nombreux gros fichiers en lot, réutilisez une seule instance de `ResourceHandlingOptions` pour éviter les allocations répétées.
 

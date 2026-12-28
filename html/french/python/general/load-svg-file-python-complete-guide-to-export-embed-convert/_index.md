@@ -55,7 +55,7 @@ Vous vous êtes déjà demandé comment **load SVG file python** et ensuite fair
 ### Prérequis
 
 - Python 3.8 ou plus récent.
-- Package `aspose.html` (installer via `pip install aspose-html`).
+- Package `aspose.html` (installer via `pip install aspose-html-net`).
 - Un dossier dans lequel vous pouvez écrire (remplacez `YOUR_DIRECTORY` dans le code par un chemin réel).
 
 Si vous avez ces bases, plongeons‑nous dedans.

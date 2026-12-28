@@ -74,7 +74,7 @@ Hepsi bu. Ağır framework'ler, Docker karmaşası yok. Sadece saf Python.
 Henüz yapmadıysanız, `HTMLDocument` ve `MarkdownSaveOptions` sağlayan kütüphaneyi kurun. Terminalinizde bir kez çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Paketin küresel site‑paketlerinizden izole kalması için bir sanal ortam (`python -m venv .venv`) kullanın.
@@ -189,7 +189,7 @@ Kesinlikle. Dosya‑tabanlı yapıcıyı `HTMLDocument.from_string(your_html_str
 
 ## Adım‑Adım Özet
 
-1. **Kur** `aspose-html` → `pip install aspose-html`.
+1. **Kur** `aspose-html` → `pip install aspose-html-net`.
 2. **Yükle** HTML belge dosyanı `HTMLDocument` ile.
 3. **Yapılandır** `MarkdownSaveOptions` içinde `git = True`.
 4. **Dönüştür** ve **kaydet** `Converter.convert_html` ile.

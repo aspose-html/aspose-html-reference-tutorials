@@ -77,7 +77,7 @@ Deze vereisten zorgen ervoor dat het **apply license aspose**‑proces kan worde
 De eerste taak is het installeren van de officiële Aspose.HTML‑bibliotheek voor Python. Het pakket wordt gedistribueerd als een .NET‑gebaseerde wrapper, dus het installatie‑commando haalt de benodigde binaries op.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Het uitvoeren van dit commando voegt de `aspose.html`‑module toe aan je omgeving, waardoor de licentieklassen beschikbaar zijn voor import.
@@ -179,7 +179,7 @@ Alle onderdelen samengevoegd, hier is een compleet script dat je kunt kopiëren,
 # -------------------------------------------------
 
 # Install the package first:
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import License, HtmlDocument, PdfSaveOptions
 import os

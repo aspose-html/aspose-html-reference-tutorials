@@ -62,7 +62,7 @@ url: /ru/python/general/create-pdf-from-html-complete-aspose-html-to-pdf-guide/
 > Pro tip: Если вы работаете в Windows, сначала установите пакет **pythonnet**; он соединяет Python с базовой .NET‑библиотекой, которую использует Aspose.
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 Теперь, когда предварительные требования выполнены, давайте приступим к делу.

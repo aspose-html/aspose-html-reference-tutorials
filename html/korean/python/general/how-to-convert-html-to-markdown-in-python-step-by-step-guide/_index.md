@@ -45,7 +45,7 @@ HTML 파일을 로드하고, 변환 옵션을 구성한 뒤, 최종적으로 **H
 * `aspose.html` 패키지(또는 `HTMLDocument`, `MarkdownSaveOptions`, `Converter`를 제공하는 호환 라이브러리). 다음 명령으로 설치합니다:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * 변환하려는 HTML 파일, 예를 들어 `doc.html`을 참조 가능한 폴더에 배치합니다.

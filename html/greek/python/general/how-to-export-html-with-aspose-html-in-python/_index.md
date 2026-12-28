@@ -68,7 +68,7 @@ url: /el/python/general/how-to-export-html-with-aspose-html-in-python/
 Πρώτα απ' όλα—ας εγκαταστήσουμε τη βιβλιοθήκη στο σύστημά σας.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Τώρα εισάγουμε την κλάση `Converter` στο script σας.

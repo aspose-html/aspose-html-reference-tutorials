@@ -51,7 +51,7 @@ Aspose.HTML for Python で **ライセンスをロードする方法** を、膨
 
 ## 必要なもの
 
-- **Aspose.HTML for Python via .NET** がインストール済み (`pip install aspose-html-python-via-net`)。  
+- **Aspose.HTML for Python via .NET** がインストール済み (`pip install aspose-html-net`)。  
 - 有効な **Aspose.HTML ライセンスファイル** (`Aspose.HTML.Python.via.NET.lic`)。  
 - Python 3.8+（プロジェクトで使用しているバージョン）。  
 - OS（Windows、macOS、Linux）で環境変数を設定できる権限。  

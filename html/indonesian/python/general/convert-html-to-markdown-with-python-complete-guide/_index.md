@@ -97,7 +97,7 @@ Sebelum kita masuk ke kode, mari klarifikasi mengapa Anda mungkin lebih memilih 
 Hal pertama yang perlu Anda lakukan adalah menginstal **python html markdown library** yang menggerakkan konversi. Paket ini didistribusikan melalui `pip` dan membungkus mesin Aspose.HTML .NET yang kuat.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mengapa langkah ini penting:** Tanpa pustaka ini, Anda harus menulis parser HTML sendiri, yang rawan kesalahan dan memakan waktu. Aspose menangani kasus tepi seperti tabel bersarang, gaya inline, dan tag yang tidak terstruktur dengan baik secara otomatis.

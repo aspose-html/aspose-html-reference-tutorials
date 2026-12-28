@@ -54,7 +54,7 @@ url: /ja/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-l
 ## 前提条件
 
 - Python 3.8 以上  
-- `aspose.html` パッケージ（`pip install aspose-html` でインストール）  
+- `aspose.html` パッケージ（`pip install aspose-html-net` でインストール）  
 - 処理したい入力 HTML ファイル（`input.html`）  
 - 出力ディレクトリへの書き込み権限  
 
@@ -65,7 +65,7 @@ url: /ja/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-l
 まずは Aspose.HTML ライブラリを入手します。商用製品ですが、学習目的であれば無料トライアルで十分です。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 インストールが完了したら、使用するクラスをインポートします。

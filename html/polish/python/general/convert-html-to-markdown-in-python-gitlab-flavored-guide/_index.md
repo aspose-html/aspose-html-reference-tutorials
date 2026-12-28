@@ -72,7 +72,7 @@ To wszystko — bez ciężkich frameworków, bez żonglowania Dockerem. Po prost
 Najpierw potrzebujesz biblioteki, która naprawdę potrafi parsować HTML i generować markdown. Aspose.HTML to pakiet klasy komercyjnej, ale oferuje darmową wersję próbną, która w zupełności wystarczy do nauki.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Jeśli pracujesz w wirtualnym środowisku (bardzo zalecane), aktywuj je przed uruchomieniem `pip install`. Dzięki temu Twoje globalne site‑packages pozostaną czyste.

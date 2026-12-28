@@ -53,7 +53,7 @@ Ebben az útmutatóban egy gyakorlati példán keresztül mutatjuk be, hogyan **
 ## Amire szükséged lesz
 
 - Python 3.8 vagy újabb (a kód 3.10+ verzióval is működik)  
-- `aspose.html` csomag – telepíthető a `pip install aspose-html` paranccsal  
+- `aspose.html` csomag – telepíthető a `pip install aspose-html-net` paranccsal  
 - Egy egyszerű HTML fájl, amelyet át szeretnél alakítani (ezt `sample.html`‑nek hívjuk)  
 - Egy IDE vagy szövegszerkesztő (VS Code, PyCharm, vagy akár egy egyszerű `.py` fájl)
 

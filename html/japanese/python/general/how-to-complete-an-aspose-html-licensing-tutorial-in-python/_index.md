@@ -58,7 +58,7 @@ Python で **aspose html licensing tutorial** を実行する必要がある場�
 
 - 開発マシンに Python 3.8 以上がインストールされていること。
 - Aspose.HTML for Python は .NET Core ブリッジ上で動作するため、.NET 6.0（またはそれ以降）のランタイムが必要です。
-- **Aspose.HTML for Python via .NET** パッケージがインストールされていること（`pip install aspose-html`）。
+- **Aspose.HTML for Python via .NET** パッケージがインストールされていること（`pip install aspose-html-net`）。
 - `Aspose.HTML.Python.via.NET.lic` という名前の有効なライセンスファイルが既知のディレクトリに配置されていること。
 - 指定したディレクトリからライセンスファイルを読み取る権限があること。
 
@@ -123,7 +123,7 @@ print("PDF generated successfully – license is active.")
 |------|------|------|
 | `FileNotFoundError` | パス文字列が間違っている、またはファイルが存在しない | 生文字列 (`r"path"`)、二重バックスラッシュ、または `os.path.abspath` を使用して絶対パスを構築 |
 | `InvalidLicenseException` | ライセンスファイルが破損または期限切れ | Aspose ポータルからダウンロードしたライセンスファイルと一致しているか、期限が有効か確認 |
-| `ImportError` | `aspose-html` パッケージが未インストール | `pip install aspose-html` を実行し、.NET ランタイムが Python 環境からアクセス可能か確認 |
+| `ImportError` | `aspose-html` パッケージが未インストール | `pip install aspose-html-net` を実行し、.NET ランタイムが Python 環境からアクセス可能か確認 |
 | 後続オブジェクトにライセンスが適用されない | `HtmlDocument` 作成後にライセンスを設定した | `HtmlDocument` などの Aspose.HTML オブジェクトを生成する **前に** `set_license` を呼び出す |
 
 **プロのコツ:** ライセンスパスは設定ファイルまたは環境変数に保存しましょう。これによりコードがすっきりし、開発・ステージング・本番といった環境間の切り替えが容易になります。

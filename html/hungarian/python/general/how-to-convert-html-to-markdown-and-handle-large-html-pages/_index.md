@@ -100,7 +100,7 @@ Az útmutató feltételezi, hogy a Python 3.8+ telepítve van, és alapvető i
 Install the library with:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Convert HTML to Markdown with Aspose.HTML

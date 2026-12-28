@@ -72,7 +72,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-in-python-full-step-by-ste
 如果尚未安裝，請在終端機執行一次以下指令，以取得提供 `HTMLDocument` 與 `MarkdownSaveOptions` 的函式庫：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **小技巧：** 使用虛擬環境 (`python -m venv .venv`) 可以讓套件與全域 site‑packages 隔離。
@@ -187,7 +187,7 @@ This is a paragraph extracted from the original HTML file.
 
 ## Step‑by‑Step Recap
 
-1. **安裝** `aspose-html` → `pip install aspose-html`。
+1. **安裝** `aspose-html` → `pip install aspose-html-net`。
 2. **載入** 你的 HTML 文件，使用 `HTMLDocument`。
 3. **設定** `MarkdownSaveOptions`，將 `git = True`。
 4. **轉換** 並 **儲存**，使用 `Converter.convert_html`。

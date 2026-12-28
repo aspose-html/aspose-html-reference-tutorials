@@ -56,7 +56,7 @@ Dans ce tutoriel, vous apprendrez à configurer l'environnement, écrire le scri
 Ouvrez un terminal et exécutez la commande suivante :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Le wheel `aspose-html` regroupe les bibliothèques natives nécessaires à un rendu de haute qualité, aucune dépendance système supplémentaire n'est requise.

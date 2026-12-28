@@ -99,7 +99,7 @@ Koda geçmeden önce, aşağıdakilere sahip olduğunuzdan emin olun:
 Kütüphaneyi tek bir komutla kurabilirsiniz:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **İpucu:** Sanal bir ortam içinde çalışıyorsanız (şiddetle tavsiye edilir), bağımlılıkları düzenli tutmak için önce onu etkinleştirin.

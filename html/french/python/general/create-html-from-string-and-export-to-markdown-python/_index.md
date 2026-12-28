@@ -71,7 +71,7 @@ Travailler avec du HTML de manière programmatique est courant lors du scraping 
 Vous pouvez installer le package Aspose.HTML avec :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Astuce :** Vérifiez l'installation en exécutant `python -c "import aspose.html"` ; aucune erreur signifie que le package est prêt.

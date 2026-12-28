@@ -50,7 +50,7 @@ Převod e‑knih je častý úkol pro vývojáře, kteří vytvářejí čtecí 
 * Balíček `aspose.html`, který nainstalujete pomocí pip.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Použijte virtuální prostředí (`python -m venv venv`), aby byly závislosti izolovány od ostatních projektů.

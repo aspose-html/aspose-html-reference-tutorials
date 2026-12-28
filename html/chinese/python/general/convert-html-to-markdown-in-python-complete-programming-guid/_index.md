@@ -64,7 +64,7 @@ url: /zh/python/general/convert-html-to-markdown-in-python-complete-programming-
 * `aspose.html` 包（或任何提供 `HTMLDocument`、`MarkdownSaveOptions` 与 `Converter` 的库）。使用以下方式安装：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * 一个示例 HTML 文件（`sample.html`），放置在您可以引用的目录中，例如 `YOUR_DIRECTORY/`。

@@ -65,14 +65,14 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 - Một tệp HTML mà bạn muốn chuyển đổi (ví dụ: `input.html`).
 - Giấy phép Aspose.HTML hợp lệ (tùy chọn cho môi trường production; bản đánh giá miễn phí vẫn hoạt động cho việc thử nghiệm).
 
-> **Mẹo chuyên nghiệp:** Nếu bạn dự định chạy điều này trên pipeline CI/CD, hãy thêm `pip install aspose-html` vào file `requirements.txt` để phụ thuộc được theo dõi tự động.
+> **Mẹo chuyên nghiệp:** Nếu bạn dự định chạy điều này trên pipeline CI/CD, hãy thêm `pip install aspose-html-net` vào file `requirements.txt` để phụ thuộc được theo dõi tự động.
 
 ## Bước 1: Cài đặt gói Aspose.HTML cho Python
 
 Aspose cung cấp một gói thuần Python bao gồm các binary gốc cho Windows, macOS và Linux. Cài đặt bằng pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Lệnh này sẽ tải về bánh `aspose-html` và tất cả các file DLL/so cần thiết. Sau khi cài đặt, bạn có thể import thư viện trực tiếp trong script của mình.

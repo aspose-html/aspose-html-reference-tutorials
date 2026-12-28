@@ -71,7 +71,7 @@ Ha már megvannak ezek, nagyszerű—készen állsz a munkára. Ha nem, töltsd 
 Az Aspose.HTML egy kereskedelmi könyvtár, de teljesen funkcionális ingyenes próbaidőszakot kínál, ami tökéletes a tanuláshoz. Telepítsd a `pip`‑en keresztül:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tipp:** Használj virtuális környezetet (`python -m venv venv && source venv/bin/activate` macOS/Linux rendszeren vagy `venv\Scripts\activate` Windowson), hogy a csomag ne ütközzön más projektekbe.

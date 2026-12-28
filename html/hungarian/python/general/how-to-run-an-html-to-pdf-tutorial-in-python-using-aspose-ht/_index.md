@@ -55,7 +55,7 @@ Az első lépés a hivatalos Aspose.HTML csomag telepítése. Ez egy tisztán Py
 
 ```bash
 # Install the Aspose.HTML package from PyPI
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A fenti parancs futtatása hozzáadja az `aspose.html` modult a Python környezetedhez. A telepítés után importálhatod a `Converter` osztályt, amely az **aspose html converter** magja.

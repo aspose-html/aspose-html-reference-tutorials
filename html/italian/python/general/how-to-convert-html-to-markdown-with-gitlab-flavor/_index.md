@@ -72,7 +72,7 @@ Alla fine di questo tutorial potrai eseguire uno script in una sola riga che pro
 | Requisito | Motivo |
 |-------------|--------|
 | Python ≥ 3.8 | Necessario per il pacchetto Python Aspose.HTML. |
-| `aspose.html` package | Fornisce `HTMLDocument`, `MarkdownSaveOptions` e `Converter`. Installalo con `pip install aspose-html`. |
+| `aspose.html` package | Fornisce `HTMLDocument`, `MarkdownSaveOptions` e `Converter`. Installalo con `pip install aspose-html-net`. |
 | Un file sorgente HTML (es., `article.html`) | Il file che desideri convertire. |
 | Permessi di scrittura nella directory di output | Lo script creerà `article.md`. |
 
@@ -81,7 +81,7 @@ Alla fine di questo tutorial potrai eseguire uno script in una sola riga che pro
 ## Installa il pacchetto Python Aspose.HTML
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Il pacchetto include i binari nativi per Windows, macOS e Linux, quindi non sono necessarie librerie di sistema aggiuntive.

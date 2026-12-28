@@ -73,7 +73,7 @@ Aplikace licence je prvním krokem, než můžete použít jakékoli funkce Aspo
 Než začnete, ujistěte se, že máte:
 
 - Python 3.8 nebo novější nainstalovaný.
-- Balíček **Aspose.HTML for .NET** nainstalovaný pomocí `pip install aspose-html`.
+- Balíček **Aspose.HTML for .NET** nainstalovaný pomocí `pip install aspose-html-net`.
 - Platný soubor licence Aspose.HTML (`Aspose.HTML.Python.via.NET.lic`).
 - Základní znalost import systému v Pythonu.
 

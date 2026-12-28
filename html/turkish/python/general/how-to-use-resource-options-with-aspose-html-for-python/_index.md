@@ -82,7 +82,7 @@ Aspose.HTML for Python kütüphanesi ve standart bir Python 3 ortamı dışın
 ## Önkoşullar
 
 * Python 3.8 veya daha yeni bir sürüm kurulu.
-* Aspose.HTML for Python paketi (`aspose-html`) kurulu (`pip install aspose-html`).
+* Aspose.HTML for Python paketi (`aspose-html`) kurulu (`pip install aspose-html-net`).
 * İç içe kaynaklar içeren bir örnek HTML dosyası (ör. `bigpage.html`).
 * Python sözdizimi ve nesne‑yönelimli programlamaya temel aşinalık.
 

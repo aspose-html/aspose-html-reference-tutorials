@@ -57,12 +57,12 @@ Chuyển đổi HTML sang Markdown là một nhiệm vụ phổ biến khi bạn
 | Yêu cầu | Lý do quan trọng |
 |-------------|----------------|
 | Python 3.8+ | SDK Aspose.HTML nhắm tới các môi trường Python hiện đại. |
-| `aspose-html` package | Cung cấp `HTMLDocument`, `Converter`, và `MarkdownSaveOptions`. Cài đặt bằng `pip install aspose-html`. |
+| `aspose-html` package | Cung cấp `HTMLDocument`, `Converter`, và `MarkdownSaveOptions`. Cài đặt bằng `pip install aspose-html-net`. |
 | An HTML file to convert | Nội dung nguồn mà bạn sẽ chuyển đổi sang Markdown. |
 | Write permission to the output folder | Cần thiết để lưu tệp `.md` đã tạo. |
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Sử dụng môi trường ảo (`python -m venv venv`) để cô lập các phụ thuộc.

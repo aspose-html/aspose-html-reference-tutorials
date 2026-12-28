@@ -72,7 +72,7 @@ Práce s HTML v Pythonu často končí u parsování řetězců. Použitím Aspo
 ## Krok 1: Instalace Aspose.HTML pro Python
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Balíček obsahuje jmenný prostor `aspose.html`, který se používá v celém tomto průvodci. Jednorázová instalace zpřístupní funkci **load html file python** v jakémkoli projektu.

@@ -76,7 +76,7 @@ url: /ru/python/general/create-pdf-from-html-with-aspose-html-in-python-step-by-
 Aspose.HTML распространяется через PyPI, поэтому установка выполняется одной командой `pip`.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Полезный совет:** Запускайте команду внутри виртуального окружения, чтобы зависимости были изолированы от других проектов.

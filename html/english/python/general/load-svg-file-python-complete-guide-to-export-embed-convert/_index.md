@@ -51,7 +51,7 @@ By the end of this guide you’ll have a ready‑to‑run Python snippet that ha
 ### Prerequisites
 
 - Python 3.8 or newer.
-- `aspose.html` package (install via `pip install aspose-html`).
+- `aspose.html` package (install via `pip install aspose-html-net`).
 - A folder you can write to (replace `YOUR_DIRECTORY` in the code with an actual path).
 
 If you’ve got those basics, let’s dive in.

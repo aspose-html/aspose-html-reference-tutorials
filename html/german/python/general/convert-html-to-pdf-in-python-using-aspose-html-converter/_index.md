@@ -82,7 +82,7 @@ Bevor Sie beginnen, stellen Sie sicher, dass Sie Folgendes haben:
 * Beispiel‑HTML‑ oder EPUB‑Dateien, die Sie konvertieren möchten.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Profi‑Tipp:** Installieren Sie das Paket in einer virtuellen Umgebung, um Abhängigkeiten zu isolieren.

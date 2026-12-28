@@ -75,7 +75,7 @@ Bunun tümü, geçerli bir Aspose.HTML lisans dosyanızın (`Aspose.HTML.Python.
 **Aspose lisansını** uygulamadan önce temel kütüphanenin mevcut olması gerekir. En kolay yol, .NET derlemelerini saran Aspose‑HTML tekerleğini `pip` ile kullanmaktır.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Sanal bir ortam içinde çalışıyorsanız (şiddetle tavsiye edilir), önce onu etkinleştirin. Bu, bağımlılıklarınızı izole eder ve diğer projelerle sürüm çakışmalarını önler.

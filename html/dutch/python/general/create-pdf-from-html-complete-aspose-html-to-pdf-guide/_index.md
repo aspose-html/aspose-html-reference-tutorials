@@ -62,7 +62,7 @@ In deze **HTML naar PDF tutorial** lopen we elke regel door die je nodig hebt, l
 > Pro tip: Als je op Windows werkt, installeer dan eerst het **pythonnet** pakket; het verbindt Python met de onderliggende .NET bibliotheek die Aspose gebruikt.
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 Nu de vereisten geregeld zijn, laten we de handen uit de mouwen steken.

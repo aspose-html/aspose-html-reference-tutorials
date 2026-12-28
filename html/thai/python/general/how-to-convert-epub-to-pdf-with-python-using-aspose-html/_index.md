@@ -51,7 +51,7 @@ url: /th/python/general/how-to-convert-epub-to-pdf-with-python-using-aspose-html
 * แพคเกจ `aspose.html` ซึ่งคุณติดตั้งด้วย pip
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **เคล็ดลับ:** ใช้ virtual environment (`python -m venv venv`) เพื่อแยกการพึ่งพาออกจากโปรเจกต์อื่น ๆ

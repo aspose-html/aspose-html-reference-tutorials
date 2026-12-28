@@ -53,7 +53,7 @@ source venv/bin/activate   # on Windows use `venv\Scripts\activate`
 Installeer vervolgens het Aspose.HTML‑pakket:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Het `aspose-html`‑wheel haalt alle native binaries binnen, dus je hebt geen extra systeem‑bibliotheken nodig.

@@ -72,7 +72,7 @@ url: /hi/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide
 सबसे पहले: आपको वह लाइब्रेरी चाहिए जो वास्तव में HTML को पार्स कर सके और markdown आउटपुट दे सके। Aspose.HTML एक कमर्शियल‑ग्रेड पैकेज है, लेकिन यह एक मुफ्त ट्रायल प्रदान करता है जो सीखने के लिए पूरी तरह पर्याप्त है।
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** यदि आप वर्चुअल एनवायरनमेंट के अंदर काम कर रहे हैं (बहुत अनुशंसित), तो `pip install` चलाने से पहले उसे सक्रिय करें। यह आपके ग्लोबल site‑packages को साफ़ रखता है।

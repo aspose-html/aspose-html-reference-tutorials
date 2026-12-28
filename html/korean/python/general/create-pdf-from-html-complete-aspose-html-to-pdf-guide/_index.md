@@ -63,7 +63,7 @@ HTML을 **PDF로 만들** 때, 수많은 의존성이 없는 라이브러리를 
 > 팁: Windows 환경이라면 먼저 **pythonnet** 패키지를 설치하세요. 이 패키지는 Python과 Aspose가 사용하는 .NET 라이브러리 사이를 연결해 줍니다.
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 필수 사항을 모두 갖췄으니, 이제 직접 코드를 작성해 보겠습니다.

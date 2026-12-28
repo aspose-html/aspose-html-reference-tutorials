@@ -47,7 +47,7 @@ Sok fejlesztő automatizálja a jelentéskészítést, dokumentációs pipeline�
 ## Előfeltételek
 
 * Python 3.8 vagy újabb telepítve.
-* Az `aspose.html` csomag (`pip install aspose-html`).
+* Az `aspose.html` csomag (`pip install aspose-html-net`).
 * Hozzáférés a feldolgozni kívánt HTML fájlhoz.
 * Alapvető ismeretek a Python és a HTML DOM manipuláció terén.
 

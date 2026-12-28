@@ -74,7 +74,7 @@ Mindez feltételezi, hogy már rendelkezel egy érvényes Aspose.HTML licencfáj
 Mielőtt **alkalmaznád az Aspose licencet**, a mögöttes könyvtárnak jelen kell lennie. A legegyszerűbb mód a `pip` használata az Aspose‑HTML kerékkel, amely a .NET assembly‑ket becsomagolja.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tipp:** Ha virtuális környezetben dolgozol (erősen ajánlott), először aktiváld azt. Így a függőségek izoláltak maradnak, és elkerülheted a verzióütközéseket más projektekkel.

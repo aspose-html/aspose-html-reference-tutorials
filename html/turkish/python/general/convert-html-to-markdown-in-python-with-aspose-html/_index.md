@@ -45,7 +45,7 @@ Bu öğreticide, Aspose.HTML for Python kullanarak **save markdown from html** i
 ## Gereksinimler
 
 - Python 3.8+ (kod 3.9, 3.10 ve daha yeni sürümlerde de çalışır)
-- `aspose.html` paketi – `pip install aspose-html` komutuyla kurun
+- `aspose.html` paketi – `pip install aspose-html-net` komutuyla kurun
 - Bir metin editörü veya IDE (VS Code, PyCharm veya klasik bir not defteri)
 
 Hepsi bu. Harici hizmet yok, karmaşık regex'ler yok. Hemen koda geçelim.
@@ -55,7 +55,7 @@ Hepsi bu. Harici hizmet yok, karmaşık regex'ler yok. Hemen koda geçelim.
 İlk olarak, kütüphaneyi PyPI'dan alın. Bir terminal açın ve çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Kurulum tamamlandıktan sonra, ihtiyacımız olan sınıfları içe aktaralım:

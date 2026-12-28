@@ -66,14 +66,14 @@ url: /el/python/general/how-to-convert-html-file-to-pdf-in-python-using-aspose/
 - Ένα αρχείο HTML που θέλετε να μετατρέψετε (π.χ. `input.html`).
 - Ένα έγκυρο license του Aspose.HTML (προαιρετικό για παραγωγή· η δωρεάν αξιολόγηση λειτουργεί για δοκιμές).
 
-> **Pro tip:** Αν σκοπεύετε να το εκτελέσετε σε CI/CD pipeline, προσθέστε `pip install aspose-html` στο `requirements.txt` ώστε η εξάρτηση να παρακολουθείται αυτόματα.
+> **Pro tip:** Αν σκοπεύετε να το εκτελέσετε σε CI/CD pipeline, προσθέστε `pip install aspose-html-net` στο `requirements.txt` ώστε η εξάρτηση να παρακολουθείται αυτόματα.
 
 ## Βήμα 1: Εγκατάσταση του πακέτου Aspose.HTML για Python
 
 Η Aspose παρέχει ένα καθαρό πακέτο Python που περιλαμβάνει τα εγγενή binaries για Windows, macOS και Linux. Εγκαταστήστε το με pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Η εντολή κατεβάζει το wheel `aspose-html` και όλα τα απαιτούμενα native DLL/so αρχεία. Μετά την εγκατάσταση μπορείτε να εισάγετε τη βιβλιοθήκη απευθείας στο script σας.

@@ -56,7 +56,7 @@ url: /ar/python/general/convert-html-to-markdown-with-aspose-converter-in-python
 يتم توزيع Aspose HTML Converter عبر PyPI. نفّذ الأمر التالي في الطرفية أو موجه الأوامر:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 يقوم هذا بتثبيت حزمة `aspose.html`، التي توفر الفئات `Converter`، `HTMLDocument`، `MarkdownSaveOptions`، و`ResourceHandlingOptions` اللازمة لسكربتات **markdown conversion python**.

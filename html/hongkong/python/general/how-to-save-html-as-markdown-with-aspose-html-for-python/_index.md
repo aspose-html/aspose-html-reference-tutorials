@@ -63,7 +63,7 @@ url: /zh-hant/python/general/how-to-save-html-as-markdown-with-aspose-html-for-p
 - 透過 `pip` 安裝 `aspose-html` 套件。  
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **專業提示：** 建議將套件安裝在虛擬環境中，以避免與其他專案的版本衝突。

@@ -62,7 +62,7 @@ url: /ru/python/general/how-to-use-saveoptions-in-aspose-html-python/
 ## Что понадобится
 
 - **Python 3.8+** (код использует подсказки типов, но работает на любой современной версии)  
-- **Aspose.HTML for Python via .NET** — установить через `pip install aspose-html`  
+- **Aspose.HTML for Python via .NET** — установить через `pip install aspose-html-net`  
 - **Большой HTML‑файл**, который вы хотите уменьшить или преобразовать (в примере используется `big_page.html`)  
 - Небольшой объём свободного места на диске для выходного файла  
 

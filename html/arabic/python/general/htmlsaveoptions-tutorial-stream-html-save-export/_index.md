@@ -54,7 +54,7 @@ url: /ar/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 - حزمة `aspose.html` (أو أي مكتبة توفر `HTMLSaveOptions` و `HTMLDocument` و `ResourceHandlingOptions`). قم بتثبيتها باستخدام:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - ملف HTML كبير تريد معالجته (المثال يستخدم `input.html` في مجلد يُدعى `YOUR_DIRECTORY`).  

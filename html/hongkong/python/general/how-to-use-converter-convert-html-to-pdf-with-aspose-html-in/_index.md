@@ -46,13 +46,13 @@ url: /zh-hant/python/general/how-to-use-converter-convert-html-to-pdf-with-aspos
 
 * 已安裝 Python 3.8+（程式碼使用型別提示，但在較早的 3.x 版本亦可運作）。  
 * 擁有有效的 Aspose.HTML for Python 授權（可先使用免費試用版）。  
-* `pip install aspose-html` 安裝的 Aspose.HTML 套件。  
+* `pip install aspose-html-net` 安裝的 Aspose.HTML 套件。  
 * 欲轉換的本機 HTML 檔案（範例使用 `huge_page.html`）。  
 
 如果尚未安裝套件，請執行：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 就這樣——不需要其他任何東西。

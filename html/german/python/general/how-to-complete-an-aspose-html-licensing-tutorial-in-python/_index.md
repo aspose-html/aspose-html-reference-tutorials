@@ -58,7 +58,7 @@ Das Tutorial deckt alles ab, was für eine erfolgreiche Lizenzaktivierung erford
 
 - Python 3.8+ installiert auf Ihrem Entwicklungsrechner.
 - .NET 6.0 (oder höher) Runtime, weil Aspose.HTML für Python auf der .NET Core‑Bridge läuft.
-- Das **Aspose.HTML for Python via .NET**‑Paket installiert (`pip install aspose-html`).
+- Das **Aspose.HTML for Python via .NET**‑Paket installiert (`pip install aspose-html-net`).
 - Eine gültige Lizenzdatei namens `Aspose.HTML.Python.via.NET.lic` in einem bekannten Verzeichnis abgelegt.
 - Berechtigungen, die Lizenzdatei aus dem angegebenen Verzeichnis zu lesen.
 
@@ -123,7 +123,7 @@ Wenn das Skript ohne eine Lizenzierungs‑Exception ausgeführt wird und das res
 |---------|---------|--------|
 | `FileNotFoundError` | Falscher Pfadstring oder fehlende Datei | Verwenden Sie einen rohen String (`r"path"`), doppelte Backslashes oder `os.path.abspath`, um einen absoluten Pfad zu erstellen. |
 | `InvalidLicenseException` | Beschädigte oder abgelaufene Lizenzdatei | Stellen Sie sicher, dass die Lizenzdatei mit der von dem Aspose‑Portal heruntergeladenen übereinstimmt und dass das Ablaufdatum noch gültig ist. |
-| `ImportError` | `aspose-html`‑Paket nicht installiert | Führen Sie `pip install aspose-html` aus und stellen Sie sicher, dass die .NET‑Runtime aus der Python‑Umgebung erreichbar ist. |
+| `ImportError` | `aspose-html`‑Paket nicht installiert | Führen Sie `pip install aspose-html-net` aus und stellen Sie sicher, dass die .NET‑Runtime aus der Python‑Umgebung erreichbar ist. |
 | License not applied to subsequent objects | Lizenz nach Erstellung eines `HtmlDocument` gesetzt | Rufen Sie `set_license` **vor** der Instanziierung von Aspose.HTML‑Objekten auf. |
 
 **Pro‑Tipp:** Speichern Sie den Lizenzpfad in einer Konfigurationsdatei oder Umgebungsvariable. So bleibt der Code sauber und das Wechseln zwischen Umgebungen (Entwicklung, Staging, Produktion) wird erleichtert.

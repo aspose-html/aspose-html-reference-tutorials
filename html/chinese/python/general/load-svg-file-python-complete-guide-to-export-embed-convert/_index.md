@@ -51,7 +51,7 @@ url: /zh/python/general/load-svg-file-python-complete-guide-to-export-embed-conv
 ### 前置条件
 
 - Python 3.8 或更高版本。
-- `aspose.html` 包（通过 `pip install aspose-html` 安装）。
+- `aspose.html` 包（通过 `pip install aspose-html-net` 安装）。
 - 一个可写入的文件夹（在代码中将 `YOUR_DIRECTORY` 替换为实际路径）。
 
 如果你已经具备上述条件，下面开始吧。

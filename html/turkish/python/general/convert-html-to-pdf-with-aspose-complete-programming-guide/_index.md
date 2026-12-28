@@ -94,7 +94,7 @@ Bir terminal (veya PowerShell) açın ve şu komutu çalıştırın:
 ```bash
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro ipucu:** Sanal ortamı izole tutun; daha sonra başka PDF kütüphaneleri eklediğinizde sürüm çakışmalarını önler.

@@ -68,7 +68,7 @@ Before you start, make sure you have:
 You can install the library with:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Installeer het pakket binnen een virtuele omgeving om afhankelijkheden geïsoleerd te houden.

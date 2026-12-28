@@ -78,7 +78,7 @@ Előzetes tapasztalat az Aspose.HTML‑ről nem szükséges – csak egy alap Py
 ## Előfeltételek
 
 1. Python 3.8 vagy újabb telepítve a gépeden.  
-2. Az Aspose.HTML for Python via .NET csomag (`aspose-html`) telepítve (`pip install aspose-html`).  
+2. Az Aspose.HTML for Python via .NET csomag (`aspose-html`) telepítve (`pip install aspose-html-net`).  
 3. Egy minta HTML fájl (pl. `big_page.html`), amely beágyazott erőforrásokat tartalmaz, amelyeket szabályozni szeretnél.  
 
 Ha már mindez megvan, nagyszerű – vágjunk bele.

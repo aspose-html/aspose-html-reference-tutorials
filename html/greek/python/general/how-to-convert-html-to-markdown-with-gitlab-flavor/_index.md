@@ -74,7 +74,7 @@ Before you start, make sure you have:
 | Απαίτηση | Αιτία |
 |-------------|--------|
 | Python ≥ 3.8 | Απαιτείται για το πακέτο Aspose.HTML Python. |
-| `aspose.html` package | Παρέχει `HTMLDocument`, `MarkdownSaveOptions` και `Converter`. Εγκαταστήστε με `pip install aspose-html`. |
+| `aspose.html` package | Παρέχει `HTMLDocument`, `MarkdownSaveOptions` και `Converter`. Εγκαταστήστε με `pip install aspose-html-net`. |
 | Ένα αρχείο πηγής HTML (π.χ., `article.html`) | Το αρχείο που θέλετε να μετατρέψετε. |
 | Δικαίωμα εγγραφής στον φάκελο εξόδου | Το σενάριο θα δημιουργήσει το `article.md`. |
 
@@ -83,7 +83,7 @@ Before you start, make sure you have:
 ## Εγκατάσταση του πακέτου Aspose.HTML για Python
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Το πακέτο περιλαμβάνει τα εγγενή δυαδικά αρχεία για Windows, macOS και Linux, οπότε δεν απαιτούνται πρόσθετες βιβλιοθήκες συστήματος.

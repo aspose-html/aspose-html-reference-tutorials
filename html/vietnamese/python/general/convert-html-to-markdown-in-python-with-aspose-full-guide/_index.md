@@ -74,7 +74,7 @@ Không cần kiến thức sâu về Aspose—chỉ cần một môi trường P
 Trước khi bất kỳ mã nào chạy, bạn cần gói Aspose HTML. Cách đơn giản nhất là qua `pip`:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *Pro tip:* Nếu bạn đang sử dụng môi trường ảo (được khuyến nghị mạnh mẽ), hãy kích hoạt nó trước—điều này giúp giữ các phụ thuộc gọn gàng và tránh xung đột phiên bản.

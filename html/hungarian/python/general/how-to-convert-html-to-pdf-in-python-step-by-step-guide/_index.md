@@ -84,7 +84,7 @@ Nem szükséges előzetes Aspose tapasztalat; elegendő az alap Python tudás é
 Először is szükséged van magára a könyvtárra. A csomag neve `aspose-html`. Nyiss egy terminált és futtasd:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tipp:** Használj virtuális környezetet (`python -m venv .venv`), hogy a függőség elkülönüljön a globális site‑packages‑től.

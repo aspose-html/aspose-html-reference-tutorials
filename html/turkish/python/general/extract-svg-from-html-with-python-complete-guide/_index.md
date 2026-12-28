@@ -42,7 +42,7 @@ Bu öğreticide her şeyi adım adım göstereceğiz: bir HTML sayfasını yükl
 İlerlemeye başlamadan önce şunların yüklü olduğundan emin olun:
 
 - Python 3.8+ (herhangi bir güncel sürüm yeterli).
-- `aspose.html` paketi. `pip install aspose-html` komutuyla kurun.
+- `aspose.html` paketi. `pip install aspose-html-net` komutuyla kurun.
 - SVG grafikleri içeren yerel HTML dosyanız.
 - Python'a temel aşinalık—özel bir şey değil, sadece bir betik çalıştırabilmek.
 

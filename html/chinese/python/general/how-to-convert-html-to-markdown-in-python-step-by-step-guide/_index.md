@@ -47,7 +47,7 @@ url: /zh/python/general/how-to-convert-html-to-markdown-in-python-step-by-step-g
 * 已安装 `aspose.html` 包（或任何提供 `HTMLDocument`、`MarkdownSaveOptions` 和 `Converter` 的兼容库）。使用以下方式安装：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * 准备好要转换的 HTML 文件，例如放在可引用文件夹中的 `doc.html`。

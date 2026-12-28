@@ -89,7 +89,7 @@ Antes de sumergirnos, asegúrate de tener:
 | Un archivo HTML grande (`big_document.html`) que quieras limpiar | Demuestra el límite de recursión en acción |
 | Permisos de escritura en la carpeta de salida | Necesario para `doc.save(...)` |
 
-Si falta alguno de estos, instala la biblioteca con `pip install aspose.html` (o el paquete correspondiente) y estarás listo para continuar.
+Si falta alguno de estos, instala la biblioteca con `pip install aspose-html-net` (o el paquete correspondiente) y estarás listo para continuar.
 
 ---
 

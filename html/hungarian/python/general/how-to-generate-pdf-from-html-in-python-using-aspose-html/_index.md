@@ -90,7 +90,7 @@ A alapvető konverzión túl bemutatjuk, hogyan **konvertáljunk HTML fájlt PDF
 Először add hozzá a hivatalos Aspose.HTML csomagot a PyPI‑ról. A könyvtár tartalmazza a tutorial során használt `Converter` osztályt.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Miért ez a lépés?** A csomag telepítése biztosítja, hogy a legújabb, teljes funkcionalitású API‑t használod, amely támogatja a **python convert HTML to PDF** magas hűségű CSS, SVG és JavaScript rendereléssel.
@@ -194,7 +194,7 @@ Az alábbiakban a teljes, futtatható példát láthatod, amely egyesíti a fent
 Generate PDF from HTML in Python using Aspose.HTML.
 
 This script demonstrates a complete workflow:
-1. Install Aspose.HTML (`pip install aspose-html`).
+1. Install Aspose.HTML (`pip install aspose-html-net`).
 2. Load a local or remote HTML source.
 3. Convert the source to PDF with a single call.
 4. Verify the result and handle common edge cases.

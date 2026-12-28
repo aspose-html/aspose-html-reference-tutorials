@@ -69,7 +69,7 @@ Aspose에 대한 사전 경험은 필요 없으며, Python 기본 문법과 파�
 먼저 공식 Aspose.HTML 패키지를 설치해야 합니다. 이 패키지는 파싱, CSS 처리, 이미지 삽입 등 무거운 작업을 모두 포함하고 있어 직접 구현할 필요가 없습니다.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 가상 환경(`python -m venv venv`)을 사용하면 전역 site‑packages와 격리된 상태로 의존성을 관리할 수 있어 버전 충돌을 방지할 수 있습니다.

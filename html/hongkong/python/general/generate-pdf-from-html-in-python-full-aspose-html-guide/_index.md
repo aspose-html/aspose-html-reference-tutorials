@@ -90,7 +90,7 @@ url: /zh-hant/python/general/generate-pdf-from-html-in-python-full-aspose-html-g
 首先，先把函式庫安裝到系統中。打開終端機並執行：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 這條指令會下載最新的 Aspose.HTML wheel 以及其原生二進位檔。如果你使用虛擬環境（強烈建議），請先啟動環境再執行安裝。

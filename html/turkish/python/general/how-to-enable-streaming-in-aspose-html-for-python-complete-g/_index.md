@@ -39,7 +39,7 @@ Bu öğreticide, **HTML belgesini Python tarzında yükleme**, akışı açma ve
 ## Önkoşullar
 
 - Python 3.8+ (en yeni 3.x serisi tercih edilir)  
-- `aspose.html` paketi kurulu (`pip install aspose-html`)  
+- `aspose.html` paketi kurulu (`pip install aspose-html-net`)  
 - Girdi ve çıktı dosyaları için makul bir disk alanı  
 
 Eğer bunlara sahipseniz, başlayalım.
@@ -51,7 +51,7 @@ Eğer bunlara sahipseniz, başlayalım.
 Herhangi bir kod çalıştırılmadan önce kütüphaneye ihtiyacınız var. Terminali açın ve şunu yazın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ardından kullanacağımız sınıfları içe aktarın:

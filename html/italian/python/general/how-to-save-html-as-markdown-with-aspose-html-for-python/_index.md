@@ -65,7 +65,7 @@ Prima di iniziare, assicurati di avere:
 - Il pacchetto `aspose-html` installato tramite `pip`.  
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Suggerimento:** Installa il pacchetto in un ambiente virtuale per evitare conflitti di versione con altri progetti.

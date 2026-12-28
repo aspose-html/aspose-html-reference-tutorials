@@ -83,7 +83,7 @@ url: /el/python/general/how-to-use-resource-options-with-aspose-html-for-python/
 ## Προαπαιτούμενα
 
 * Εγκατεστημένο Python 3.8 ή νεότερο.
-* Πακέτο Aspose.HTML για Python (`aspose-html`) εγκατεστημένο (`pip install aspose-html`).
+* Πακέτο Aspose.HTML για Python (`aspose-html`) εγκατεστημένο (`pip install aspose-html-net`).
 * Ένα δείγμα αρχείου HTML (π.χ., `bigpage.html`) που περιέχει ένθετους πόρους.
 * Βασική εξοικείωση με τη σύνταξη της Python και τον αντικειμενοστραφή προγραμματισμό.
 

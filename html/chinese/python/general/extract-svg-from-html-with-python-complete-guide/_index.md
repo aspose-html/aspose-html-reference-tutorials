@@ -40,7 +40,7 @@ url: /zh/python/general/extract-svg-from-html-with-python-complete-guide/
 在开始之前，请确保你已经：
 
 - 已安装 Python 3.8+（任何近期版本均可）。
-- 安装了 `aspose.html` 包。通过 `pip install aspose-html` 安装。
+- 安装了 `aspose.html` 包。通过 `pip install aspose-html-net` 安装。
 - 本地复制包含您想提取的 SVG 图形的 HTML 文件。
 - 对 Python 有基本了解——无需高级技巧，只需能够运行脚本。
 

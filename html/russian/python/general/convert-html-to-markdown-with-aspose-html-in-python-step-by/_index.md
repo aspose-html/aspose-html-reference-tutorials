@@ -75,7 +75,7 @@ url: /ru/python/general/convert-html-to-markdown-with-aspose-html-in-python-step
 
 1. Python 3.8 или новее.  
 2. Действующая лицензия Aspose.HTML for Python (бесплатная пробная версия подходит для большинства экспериментов).  
-3. Выполненная команда `pip install aspose-html` в вашем виртуальном окружении.  
+3. Выполненная команда `pip install aspose-html-net` в вашем виртуальном окружении.  
 4. HTML‑файл, который вы хотите превратить в Markdown (назовём его `article.html`).
 
 Если чего‑то не хватает, сделайте паузу и настройте всё — иначе позже вы получите ошибки импорта.
@@ -85,7 +85,7 @@ url: /ru/python/general/convert-html-to-markdown-with-aspose-html-in-python-step
 Сначала получим библиотеку из PyPI и импортируем нужные классы.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

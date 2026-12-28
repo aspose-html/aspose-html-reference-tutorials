@@ -69,7 +69,7 @@ Sie werden außerdem sehen, wie derselbe Ansatz für die umfassendere Aufgabe **
 * Eine Eingabe‑HTML‑Datei, die Sie transformieren möchten (z. B. `input.html`).
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Bewahren Sie Ihre HTML‑Dateien in einem dedizierten `resources/`‑Ordner auf, um pfadbezogene Überraschungen zu vermeiden, wenn das Skript aus verschiedenen Arbeitsverzeichnissen ausgeführt wird.

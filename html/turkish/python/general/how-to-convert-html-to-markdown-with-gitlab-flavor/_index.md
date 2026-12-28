@@ -74,7 +74,7 @@ Başlamadan önce şunların olduğundan emin olun:
 | Gereksinim | Açıklama |
 |------------|----------|
 | Python ≥ 3.8 | Aspose.HTML Python paketinin gerektirdiği sürüm. |
-| `aspose.html` paketi | `HTMLDocument`, `MarkdownSaveOptions` ve `Converter` sınıflarını sağlar. `pip install aspose-html` ile kurun. |
+| `aspose.html` paketi | `HTMLDocument`, `MarkdownSaveOptions` ve `Converter` sınıflarını sağlar. `pip install aspose-html-net` ile kurun. |
 | Bir HTML kaynak dosyası (ör. `article.html`) | Dönüştürmek istediğiniz dosya. |
 | Çıktı dizinine yazma izni | Betik `article.md` dosyasını oluşturacak. |
 
@@ -83,7 +83,7 @@ Başlamadan önce şunların olduğundan emin olun:
 ## Aspose.HTML Python paketini kurun
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paket, Windows, macOS ve Linux için yerel ikili dosyaları içerdiğinden ek sistem kütüphanelerine ihtiyaç duymaz.

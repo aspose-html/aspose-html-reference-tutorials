@@ -72,7 +72,7 @@ Das Anwenden der Lizenz ist ein Einzeiler, sobald die erforderlichen Klassen imp
 Bevor Sie beginnen, stellen Sie sicher, dass Sie Folgendes haben:
 
 * Python 3.8 oder neuer installiert.
-* Das **Aspose.HTML for Python via .NET**‑Paket (`aspose-html`) installiert via `pip install aspose-html`.
+* Das **Aspose.HTML for Python via .NET**‑Paket (`aspose-html`) installiert via `pip install aspose-html-net`.
 * Eine gültige Lizenzdatei (`Aspose.HTML.Python.via.NET.lic`) an einem Ort, den Ihr Code lesen kann, abgelegt.
 * Die .NET‑Runtime, die zur Aspose.HTML‑Version passt (der Paket‑Installer erledigt dies in der Regel).
 

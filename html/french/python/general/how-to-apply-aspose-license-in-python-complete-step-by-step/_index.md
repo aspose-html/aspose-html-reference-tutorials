@@ -74,7 +74,7 @@ Tout cela part du principe que vous possédez déjà un fichier de licence Aspos
 Avant de pouvoir **appliquer une licence Aspose**, la bibliothèque sous‑jacente doit être présente. La façon la plus simple est d’utiliser `pip` avec le paquet Aspose‑HTML qui encapsule les assemblages .NET.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Astuce :** Si vous travaillez dans un environnement virtuel (fortement recommandé), activez‑le d’abord. Cela garde vos dépendances isolées et évite les conflits de version avec d’autres projets.

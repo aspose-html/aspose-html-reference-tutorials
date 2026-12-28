@@ -72,7 +72,7 @@ url: /zh/python/general/convert-html-to-markdown-python-complete-step-by-step-gu
 首先，安装 Aspose.HTML 包。在终端中运行：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 安装程序会下载核心二进制文件和 Python 包装器，随后你就可以在脚本中导入该库了。

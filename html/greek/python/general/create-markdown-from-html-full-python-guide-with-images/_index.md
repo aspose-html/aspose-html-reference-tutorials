@@ -79,7 +79,7 @@ url: /el/python/general/create-markdown-from-html-full-python-guide-with-images/
 - Ένας φάκελος που περιέχει το HTML που θέλετε να μετατρέψετε.  
 - Βασική εξοικείωση με το σύστημα import του Python.
 
-Αν κάτι από αυτά δεν σας είναι γνωστό, κάντε παύση εδώ, κατεβάστε τη βιβλιοθήκη από το PyPI (`pip install aspose-html`) και αποκτήστε ένα δοκιμαστικό κλειδί από την ιστοσελίδα της Aspose. Μόλις είστε έτοιμοι, συνεχίστε.
+Αν κάτι από αυτά δεν σας είναι γνωστό, κάντε παύση εδώ, κατεβάστε τη βιβλιοθήκη από το PyPI (`pip install aspose-html-net`) και αποκτήστε ένα δοκιμαστικό κλειδί από την ιστοσελίδα της Aspose. Μόλις είστε έτοιμοι, συνεχίστε.
 
 ---
 
@@ -88,7 +88,7 @@ url: /el/python/general/create-markdown-from-html-full-python-guide-with-images/
 Πριν μπορέσετε να **convert html with images**, η βιβλιοθήκη πρέπει να είναι παρούσα στο περιβάλλον σας.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Μετά την εγκατάσταση, δημιουργήστε έναν μικρό φάκελο έργου:

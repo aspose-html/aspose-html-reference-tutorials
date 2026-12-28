@@ -63,7 +63,7 @@ El ejemplo a continuación muestra un flujo de trabajo mínimo y listo para prod
 - El paquete `aspose-html` instalado mediante `pip`.  
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Consejo:** Instala el paquete en un entorno virtual para evitar conflictos de versiones con otros proyectos.

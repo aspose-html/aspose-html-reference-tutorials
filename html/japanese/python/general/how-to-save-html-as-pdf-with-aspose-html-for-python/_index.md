@@ -65,7 +65,7 @@ In this guide you’ll learn how to **convert HTML to PDF**, configure resource 
 
 * Python 3.8 以上がインストールされていること。
 * 有効な Aspose.HTML for Python ライセンス（または一時評価キー）。
-* `aspose-html` パッケージが `pip install aspose-html` でインストールされていること。
+* `aspose-html` パッケージが `pip install aspose-html-net` でインストールされていること。
 * 変換したいHTMLファイルのローカルコピー（チュートリアルでは `huge.html` をプレースホルダーとして使用）。
 
 > **プロのコツ:** HTMLファイルと出力PDFを同じディレクトリに置くことで、パス処理が簡素化され、特に大きなファイルをテストする際に便利です。

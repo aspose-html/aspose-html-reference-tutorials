@@ -72,7 +72,7 @@ Pokud jste někdy zírali na obrovskou HTML zprávu a přemýšleli, jak ji pře
 Nejprve si stáhněte knihovnu z PyPI. Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Pokud používáte virtuální prostředí (vřele doporučeno), aktivujte jej před instalací. Tím zajistíte, že váš projekt zůstane přehledný a nedojde ke konfliktu s jinými balíčky.

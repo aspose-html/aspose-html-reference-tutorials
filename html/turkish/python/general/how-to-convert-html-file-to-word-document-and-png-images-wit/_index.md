@@ -67,7 +67,7 @@ Başlamadan önce aşağıdakilere sahip olduğunuzdan emin olun:
 Kütüphaneyi şu şekilde kurabilirsiniz:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Bağımlılıkları izole tutmak için paketi bir sanal ortam içinde kurun.

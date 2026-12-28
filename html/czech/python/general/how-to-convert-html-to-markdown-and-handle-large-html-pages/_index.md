@@ -99,7 +99,7 @@ Tutoriál předpokládá, že máte nainstalovaný Python 3.8+ a základní zn
 Nainstalujte knihovnu pomocí:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Převod HTML na Markdown pomocí Aspose.HTML

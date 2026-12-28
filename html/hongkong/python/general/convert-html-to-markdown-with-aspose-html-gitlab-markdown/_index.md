@@ -47,7 +47,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-with-aspose-html-gitlab-ma
 開始之前，請確保您已具備：
 
 * 已安裝 Python 3.8 以上版本。
-* `aspose.html` 套件（`pip install aspose-html`）。
+* `aspose.html` 套件（`pip install aspose-html-net`）。
 * 可存取欲處理的 HTML 檔案。
 * 具備 Python 與 HTML DOM 操作的基本概念。
 

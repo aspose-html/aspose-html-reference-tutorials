@@ -66,7 +66,7 @@ HTML을 **convert HTML to PDF Python** 하는 방법을 고민해 본 적 있나
 ## Prerequisites
 
 - Python 3.8+ (라이브러리가 .NET 기반 패키지이므로 최신 인터프리터가 필요합니다).
-- `aspose.html` 패키지 설치 (`pip install aspose-html`).
+- `aspose.html` 패키지 설치 (`pip install aspose-html-net`).
 - 변환하려는 적당한 HTML 파일 (`bigpage.html` 예시).
 - 기본적인 Python 스크립팅 지식—특별한 사전 지식은 필요 없습니다.
 

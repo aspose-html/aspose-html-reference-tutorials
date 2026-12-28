@@ -70,7 +70,7 @@ url: /ru/python/general/how-to-limit-resources-in-aspose-html-python/
 - Пакет `aspose-html`, установленный:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Если вы используете виртуальное окружение (настоятельно рекомендуется), сначала активируйте его — без проблем.

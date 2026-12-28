@@ -52,7 +52,7 @@ Jde o to, že mnoho vývojářů sahá po workflow „uložit na disk a pak čí
 Než budeme moci **převést HTML na PNG**, potřebujeme knihovnu, která rozumí renderování HTML a dokáže výstupem rastrové obrázky. V tomto příkladu použijeme **Aspose.HTML for Python via .NET**, která nabízí třídu `Converter` s vestavěnou podporou streamování.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Pokud pracujete v omezeném prostředí (např. AWS Lambda), zvažte použití štíhlého Docker obrazu, který již obsahuje nativní závislosti. Ušetří vám to pozdější boj s chybami za běhu.

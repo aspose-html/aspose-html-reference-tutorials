@@ -80,7 +80,7 @@ HTML ドキュメントのサイズをリンクされたリソースのサイズ
 ### 前提条件
 
 - Python 3.8 以上がインストールされていること。  
-- Aspose.HTML for Python パッケージ (`pip install aspose-html`) が利用可能。  
+- Aspose.HTML for Python パッケージ (`pip install aspose-html-net`) が利用可能。  
 - 処理対象となるローカルの HTML ファイル（例: `big_site.html`）。  
 - 基本的な Python スクリプトの知識（高度な知識は不要）。
 
@@ -223,7 +223,7 @@ Saved limited HTML to 'YOUR_DIRECTORY/big_site_limited.html' with max depth 3.
 | **Circular imports** | CSS A が B をインポートし、B が再び A をインポートして無限ループになる。 | Aspose.HTML はサイクルを検出しますが、`max_handling_depth` を低く（例: 2）設定すると過剰処理を防げます。 |
 | **Huge embedded images** | 後で `opts.embed_images = True` を有効にすると、大容量画像がファイルサイズを膨らませる。 | 埋め込む前に画像をリサイズ・圧縮するか、外部参照のままにする。 |
 | **Incorrect path separators** | Windows のバックスラッシュ (`\`) を生文字列なしで使用するとエスケープ文字になる。 | 生文字列 (`r"C:\path\file.html"`) またはスラッシュ (`/`) を使用する。 |
-| **Version mismatch** | 古い Aspose.HTML バージョンには `max_handling_depth` が存在しない。 | `pip install --upgrade aspose-html` でアップグレードする。 |
+| **Version mismatch** | 古い Aspose.HTML バージョンには `max_handling_depth` が存在しない。 | `pip install --upgrade aspose-html-net` でアップグレードする。 |
 
 ### `max_handling_depth` を増やすべきとき
 

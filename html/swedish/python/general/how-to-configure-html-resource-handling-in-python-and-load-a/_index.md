@@ -44,7 +44,7 @@ Att bearbeta HTML innebär ofta externa resurser såsom bilder, CSS‑ eller Jav
 Innan du börjar, se till att du har:
 
 - Python 3.8 eller nyare installerat.
-- `aspose.html`‑paketet (installera med `pip install aspose-html`).
+- `aspose.html`‑paketet (installera med `pip install aspose-html-net`).
 - En inmatnings‑HTML‑fil placerad i en känd katalog (t.ex. `YOUR_DIRECTORY/input.html`).
 
 Dessa förutsättningar säkerställer att koden körs utan ytterligare konfiguration.
@@ -167,7 +167,7 @@ Dessa variationer låter dig finjustera **configure html resource handling** fö
 
 ## Felsökningschecklista
 
-- **ImportError** – Verifiera att `aspose-html` är installerat (`pip install aspose-html`).
+- **ImportError** – Verifiera att `aspose-html` är installerat (`pip install aspose-html-net`).
 - **FileNotFoundError** – Dubbelkolla att `input_path` pekar på en befintlig fil.
 - **Unexpected resource loss** – Om resurser försvinner, öka `max_handling_depth` eller aktivera specifika `handle_*`‑flaggor.
 - **Performance concerns** – Sänk djupet eller inaktivera onödiga hanterare (t.ex. JavaScript) för att snabba upp bearbetningen.

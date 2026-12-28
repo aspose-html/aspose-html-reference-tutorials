@@ -61,7 +61,7 @@ Práce s HTML v Pythonu často znamená žonglování s více knihovnami nebo ps
 ## Požadavky
 
 * Python 3.8 nebo novější nainstalovaný.
-* `aspose.html` balíček (nainstalujte pomocí `pip install aspose-html`).
+* `aspose.html` balíček (nainstalujte pomocí `pip install aspose-html-net`).
 * Ukázkový HTML soubor (např. `index.html`) v známém adresáři.
 * Základní znalost import systému v Pythonu.
 
@@ -73,7 +73,7 @@ Prvním krokem je zpřístupnit třídy Aspose.HTML ve vašem skriptu.
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the core class that represents an HTML document
 from aspose.html import HTMLDocument

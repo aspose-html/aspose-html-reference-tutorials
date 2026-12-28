@@ -67,7 +67,7 @@ Aspose の経験は不要です。Python とファイル I/O の基本的な理�
 最初に必要なのは公式の Aspose.HTML パッケージです。パース、CSS 処理、画像埋め込みなどの重い処理をすべて含んでいるため、ゼロから実装する必要はありません。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 仮想環境（`python -m venv venv`）を使用して、依存関係をグローバルの site‑packages から分離してください。これにより、後でバージョン衝突を防げます。

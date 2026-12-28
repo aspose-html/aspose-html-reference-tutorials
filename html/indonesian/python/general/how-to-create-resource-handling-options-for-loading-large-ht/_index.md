@@ -78,7 +78,7 @@ Dalam panduan ini Anda juga akan belajar cara **memuat dokumen html besar** deng
 Sebelum memulai, pastikan Anda memiliki:
 
 * Python 3.8 atau yang lebih baru terpasang.
-* Perpustakaan Aspose.HTML untuk Python (`aspose-html`) terpasang melalui `pip install aspose-html`.
+* Perpustakaan Aspose.HTML untuk Python (`aspose-html`) terpasang melalui `pip install aspose-html-net`.
 * File HTML berukuran besar (misalnya `bigpage.html`) yang berisi sumber daya bersarang seperti gambar, CSS, atau iframe.
 
 Jika ada yang belum ada, instal dulu; langkah-langkah di bawah mengasumsikan lingkungan sudah siap.

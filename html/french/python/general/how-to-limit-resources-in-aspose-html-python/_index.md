@@ -69,7 +69,7 @@ Nous couvrirons également **comment définir la profondeur** pour la gestion de
 - Le package `aspose-html` installé :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Si vous utilisez un environnement virtuel (fortement recommandé), activez‑le d’abord—pas de souci.

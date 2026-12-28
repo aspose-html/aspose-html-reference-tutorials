@@ -44,13 +44,13 @@ Dokončíte průvodce kompletním skriptem, který načte HTML soubor, vybere po
 
 * Nainstalovaný Python 3.8 nebo novější.
 * Aktivní licence Aspose.HTML pro Python (bezplatná zkušební verze funguje pro hodnocení).
-* `pip install aspose-html` pro instalaci SDK.
+* `pip install aspose-html-net` pro instalaci SDK.
 * Vzorek HTML souboru (`sample.html`), který se nachází ve složce, na kterou můžete odkazovat.
 
 Pokud SDK ještě nenainstalovali, spusťte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Krok 1: Načtěte HTML dokument, který chcete převést

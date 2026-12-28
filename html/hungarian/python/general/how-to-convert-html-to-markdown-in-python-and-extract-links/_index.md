@@ -47,13 +47,13 @@ A útmutató végén egy teljes szkriptet kapsz, amely beolvas egy HTML-fájlt, 
 
 * Python 3.8 vagy újabb telepítve.
 * Aktív Aspose.HTML for Python licenc (az ingyenes próba a kiértékeléshez megfelelő).
-* `pip install aspose-html` a SDK telepítéséhez.
+* `pip install aspose-html-net` a SDK telepítéséhez.
 * Egy minta HTML-fájl (`sample.html`), amely egy olyan mappában található, amelyre hivatkozhatsz.
 
 Ha még nem telepítetted a SDK-t, futtasd:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## 1. lépés: Töltsd be a konvertálni kívánt HTML-dokumentumot

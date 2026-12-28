@@ -62,7 +62,7 @@ url: /hi/python/general/convert-html-to-markdown-in-python-complete-guide-with-a
 - एक सक्रिय Aspose.HTML for Python लाइसेंस (या मुफ्त ट्रायल)। पैकेज को इस कमांड से स्थापित करें:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - `sample.html` नामक एक नमूना HTML फ़ाइल को ज्ञात डायरेक्टरी में रखें, उदाहरण के लिए `YOUR_DIRECTORY/`।

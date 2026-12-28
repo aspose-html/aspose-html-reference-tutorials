@@ -73,7 +73,7 @@ url: /th/python/general/how-to-apply-aspose-license-in-python-complete-step-by-s
 ก่อนที่คุณจะ **ใช้ลิขสิทธิ์ Aspose**, ไลบรารีพื้นฐานต้องถูกติดตั้งไว้ก่อน วิธีที่ง่ายที่สุดคือใช้ `pip` พร้อมกับ Aspose‑HTML wheel ที่ห่อหุ้ม .NET assemblies
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **เคล็ดลับ:** หากคุณทำงานภายใน virtual environment (แนะนำอย่างยิ่ง) ให้เปิดใช้งานก่อน วิธีนี้จะทำให้ dependencies ของคุณแยกจากโปรเจกต์อื่นและหลีกเลี่ยงการชนกันของเวอร์ชัน

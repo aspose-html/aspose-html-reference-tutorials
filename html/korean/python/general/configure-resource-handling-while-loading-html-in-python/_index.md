@@ -43,7 +43,7 @@ Processing HTML files that reference images, stylesheets, or scripts can quickly
 
 * Python 3.8 이상이 설치되어 있어야 합니다.
 * 활성화된 Aspose.HTML for Python 라이선스(또는 무료 체험) – Aspose 웹사이트에서 얻을 수 있습니다.
-* `aspose-html` 패키지를 `pip install aspose-html` 로 설치합니다.
+* `aspose-html` 패키지를 `pip install aspose-html-net` 로 설치합니다.
 * 처리하려는 `input.html` 파일이 들어 있는 폴더가 필요합니다.
 
 These requirements are minimal; the tutorial works in any IDE or editor you prefer.

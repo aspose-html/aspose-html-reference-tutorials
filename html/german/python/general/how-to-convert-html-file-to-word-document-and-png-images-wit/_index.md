@@ -64,7 +64,7 @@ Das Tutorial deckt den kompletten Workflow ab: Installation von Aspose.HTML, Vor
 Sie können die Bibliothek installieren mit:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Profi‑Tipp:** Installieren Sie das Paket in einer virtuellen Umgebung, um Abhängigkeiten isoliert zu halten.

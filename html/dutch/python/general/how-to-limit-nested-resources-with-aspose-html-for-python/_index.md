@@ -47,7 +47,7 @@ Deze tutorial behandelt alles wat je moet weten: de benodigde imports, het aanma
 Voordat je begint, zorg ervoor dat je het volgende hebt:
 
 * Python 3.8 of nieuwer geïnstalleerd.
-* Het **Aspose.HTML for Python via .NET**‑pakket (`aspose.html`) geïnstalleerd (`pip install aspose-html`).
+* Het **Aspose.HTML for Python via .NET**‑pakket (`aspose.html`) geïnstalleerd (`pip install aspose-html-net`).
 * Een lokale kopie van het HTML‑bestand dat je wilt laden (bijv. `large_page.html`).
 * Basiskennis van Python‑exception handling.
 
@@ -56,7 +56,7 @@ Voordat je begint, zorg ervoor dat je het volgende hebt:
 Installeer eerst de bibliotheek als je dat nog niet gedaan hebt:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Importeer vervolgens de klassen die je gaat gebruiken. De `ResourceHandlingOptions`‑klasse is de sleutel om **geneste resources te beperken**, terwijl `HTMLDocument` het daadwerkelijke laden uitvoert.

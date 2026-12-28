@@ -50,7 +50,7 @@ Travailler avec d’énormes sources HTML déclenche souvent des erreurs de réc
 Prérequis :
 
 * Python 3.8 ou supérieur.  
-* Aspose.HTML for Python via .NET (installer avec `pip install aspose-html`).  
+* Aspose.HTML for Python via .NET (installer avec `pip install aspose-html-net`).  
 * Un fichier de licence Aspose.HTML valide (optionnel mais recommandé pour la production).  
 
 ---

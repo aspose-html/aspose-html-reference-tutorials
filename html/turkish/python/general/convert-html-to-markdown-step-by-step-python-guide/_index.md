@@ -93,7 +93,7 @@ Kodlamaya başlamadan önce şunların yüklü olduğundan emin olun:
 Eğer bunlardan birini eksikse, terminalinizde aşağıdakileri çalıştırın:
 
 ```bash
-python -m pip install aspose-html
+python -m pip install aspose-html-net
 ```
 
 > **Pro ipucu:** Bağımlılıkları izole tutmak için bir sanal ortam (`python -m venv venv`) kullanın.

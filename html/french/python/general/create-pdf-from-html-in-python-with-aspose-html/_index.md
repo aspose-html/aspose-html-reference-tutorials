@@ -80,7 +80,7 @@ python -m venv venv
 source venv/bin/activate   # On Windows: venv\Scripts\activate
 
 # Install the Aspose.HTML package
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Le package `aspose-html` regroupe les binaires natifs nécessaires à la conversion **html to pdf python**, aucune bibliothèque système supplémentaire n’est requise.

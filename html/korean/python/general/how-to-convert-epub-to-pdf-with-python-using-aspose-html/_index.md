@@ -51,7 +51,7 @@ EPUB을 **PDF로 빠르게 변환**해야 할 때, 이 튜토리얼은 정확한
 * `aspose.html` 패키지(pip으로 설치).
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **전문가 팁:** 가상 환경(`python -m venv venv`)을 사용하면 다른 프로젝트와 의존성을 격리할 수 있습니다.

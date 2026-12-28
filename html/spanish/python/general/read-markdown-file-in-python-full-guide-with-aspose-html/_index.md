@@ -82,7 +82,7 @@ Eso es todo—sin frameworks pesados, sin APIs externas. Vamos a comenzar.
 Lo primero: necesitas el paquete Aspose.HTML. Se distribuye a través de PyPI, así que un solo comando `pip` hace el trabajo.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Consejo profesional:** Si estás usando un entorno virtual (altamente recomendado), actívalo antes de ejecutar el comando de instalación. Esto mantiene tu Python global ordenado.

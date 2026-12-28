@@ -95,7 +95,7 @@ HTMLを**Markdownに変換**したいと思ったことはありますか？し�
 まず最初に、変換を支える **python html markdown library** を入手します。このパッケージは `pip` 経由で配布されており、堅牢な Aspose.HTML .NET エンジンをラップしています。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **このステップが重要な理由:** ライブラリがなければ、HTMLパーサを自前で実装しなければなりませんが、エラーが起きやすく時間もかかります。Aspose は入れ子テーブル、インラインスタイル、壊れたタグなどのエッジケースを自動で処理します。

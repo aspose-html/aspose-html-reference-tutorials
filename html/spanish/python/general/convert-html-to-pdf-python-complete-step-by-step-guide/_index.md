@@ -67,7 +67,7 @@ Todo esto está impulsado por la biblioteca **Aspose.HTML for Python via .NET**,
 ## Requisitos previos
 
 - Python 3.8+ (la biblioteca se distribuye como un paquete basado en .NET, por lo que se requiere un intérprete reciente).
-- Paquete `aspose.html` instalado (`pip install aspose-html`).
+- Paquete `aspose.html` instalado (`pip install aspose-html-net`).
 - Un archivo HTML modesto (`bigpage.html` en este ejemplo) que deseas convertir.
 - Familiaridad básica con la escritura de scripts en Python—nada complicado.
 

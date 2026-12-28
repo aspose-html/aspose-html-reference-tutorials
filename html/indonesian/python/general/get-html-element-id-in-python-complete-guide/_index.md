@@ -72,7 +72,7 @@ Jika Anda pernah menyalin potongan HTML dari respons API atau file dan bertanya-
 
 **Prasyarat**  
 - Python 3.8+ terpasang di mesin Anda.  
-- Paket `aspose-html` (pasang via `pip install aspose-html`).  
+- Paket `aspose-html` (pasang via `pip install aspose-html-net`).  
 - Pemahaman dasar tentang struktur HTML—tidak rumit, hanya tag dan ID.
 
 Jika Anda nyaman dengan terminal dan dapat menjalankan `pip`, Anda siap. Mari kita mulai.

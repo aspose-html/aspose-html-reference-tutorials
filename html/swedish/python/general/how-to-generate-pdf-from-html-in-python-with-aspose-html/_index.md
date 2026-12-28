@@ -70,7 +70,7 @@ Att generera PDF från HTML är ett vanligt behov för rapportering, fakturering
 Aspose.HTML för Python distribueras via PyPI. Installera det med `pip`:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paketet innehåller modulen `aspose.html` och alla inhemska binärer som krävs för rendering. Att installera det en gång räcker för alla projekt som använder samma Python‑interpreter.

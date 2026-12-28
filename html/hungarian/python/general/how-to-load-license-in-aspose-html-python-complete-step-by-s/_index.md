@@ -56,7 +56,7 @@ Ebben az útmutatóban végigvezetünk a **licenc betöltésének** folyamatán 
 
 ## Amit szükséged lesz
 
-- **Aspose.HTML for Python via .NET** telepítve (`pip install aspose-html-python-via-net`).  
+- **Aspose.HTML for Python via .NET** telepítve (`pip install aspose-html-net`).  
 - Egy érvényes **Aspose.HTML licencfájl** (`Aspose.HTML.Python.via.NET.lic`).  
 - Python 3.8+ (ugyanaz a verzió, amit a projektedben használsz).  
 - Hozzáférés a környezeti változók beállításához az operációs rendszereden (Windows, macOS vagy Linux).  

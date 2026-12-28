@@ -56,7 +56,7 @@ PythonでSVGをPNGに変換する必要がある場合、このガイドではAs
 ターミナルまたは仮想環境で次のコマンドを実行してください。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 このパッケージには、変換プロセスで使用する `Converter` と `SVGDocument` クラスが含まれています。インストール後は、`aspose.html` 名前空間から直接インポートできます。

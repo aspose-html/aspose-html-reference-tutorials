@@ -66,7 +66,7 @@ In diesem Tutorial gehen wir die genauen Schritte durch, um **html in pdf zu kon
 Zuerst das Wichtigste – holen wir die Bibliothek auf Ihren Rechner.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Importieren Sie nun die Klasse `Converter` in Ihrem Skript.

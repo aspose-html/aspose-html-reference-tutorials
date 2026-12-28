@@ -65,7 +65,7 @@ Předtím, než začnete, ujistěte se, že máte:
 Můžete nainstalovat knihovnu pomocí:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Nainstalujte balíček uvnitř virtuálního prostředí, aby byly závislosti izolovány.

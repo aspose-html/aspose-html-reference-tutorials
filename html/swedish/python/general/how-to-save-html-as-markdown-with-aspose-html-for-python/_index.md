@@ -63,7 +63,7 @@ Exemplet nedan demonstrerar ett minimalt, produktionsklart arbetsflöde. Du komm
 - `aspose-html`‑paketet installerat via `pip`.  
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Proffstips:** Installera paketet i en virtuell miljö för att undvika versionskonflikter med andra projekt.

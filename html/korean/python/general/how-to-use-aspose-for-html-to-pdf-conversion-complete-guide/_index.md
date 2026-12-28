@@ -82,7 +82,7 @@ url: /ko/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 | Requirement | Why it matters |
 |-------------|----------------|
 | Python 3.8+ | Aspose.HTML의 휠이 3.8 이상을 대상으로 합니다. |
-| `aspose.html` 패키지 (`pip install aspose-html`) | 핵심 라이브러리로 실제 변환 작업을 수행합니다. |
+| `aspose.html` 패키지 (`pip install aspose-html-net`) | 핵심 라이브러리로 실제 변환 작업을 수행합니다. |
 | 유효한 HTML 파일 (`huge_report.html`) | 변환할 소스 파일입니다. |
 | 출력 폴더에 대한 쓰기 권한 | **HTML을 PDF로 저장**하기 위해 필요합니다. |
 
@@ -93,7 +93,7 @@ url: /ko/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 먼저 가상 환경에 라이브러리를 설치해야 합니다. 터미널을 열고 다음을 실행합니다:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 설치가 끝났으면, 사용할 클래스를 임포트합니다:

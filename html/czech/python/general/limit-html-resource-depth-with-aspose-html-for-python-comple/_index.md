@@ -78,7 +78,7 @@ Než se pustíme dál, ujistěte se, že máte:
 Pokud vám některá z těchto položek není známá, zastavte se a stáhněte oficiální balíček Aspose.HTML pro Python:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ---

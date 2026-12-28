@@ -45,7 +45,7 @@ Quy trình hoạt động với bất kỳ tệp HTML chuẩn nào và tạo ra 
 Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 * Python 3.8+ đã được cài đặt (script sử dụng gói `aspose.html`, nhưng bất kỳ thư viện nào có API tương tự cũng được).
-* Gói `aspose.html` đã được cài đặt: `pip install aspose-html`.
+* Gói `aspose.html` đã được cài đặt: `pip install aspose-html-net`.
 * Một tệp HTML bạn muốn chuyển đổi, ví dụ `article.html` trong một thư mục bạn có thể tham chiếu.
 
 > **Pro tip:** Nếu bạn muốn dùng môi trường ảo, tạo một môi trường bằng `python -m venv venv` và kích hoạt nó trước khi cài đặt gói.
@@ -59,7 +59,7 @@ mkdir markdown_converter
 cd markdown_converter
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Điều này tạo ra một môi trường cô lập để **script html to markdown** không gây xung đột với các dự án khác. Sau khi cài đặt, bạn đã sẵn sàng viết code chuyển đổi.

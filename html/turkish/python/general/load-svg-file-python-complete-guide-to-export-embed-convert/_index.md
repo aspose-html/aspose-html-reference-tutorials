@@ -55,7 +55,7 @@ Bu rehberin sonunda, bağımsız bir `.svg` dosyasını okumaktan temizlenmiş b
 ### Önkoşullar
 
 - Python 3.8 veya daha yeni bir sürüm.
-- `aspose.html` paketi (`pip install aspose-html` ile kurulur).
+- `aspose.html` paketi (`pip install aspose-html-net` ile kurulur).
 - Yazma izniniz olan bir klasör (kod içinde `YOUR_DIRECTORY` ifadesini gerçek bir yol ile değiştirin).
 
 Bu temellere sahipseniz, başlayalım.

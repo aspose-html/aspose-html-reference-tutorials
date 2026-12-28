@@ -100,7 +100,7 @@ url: /ru/python/general/html-to-pdf-tutorial-convert-html-files-to-pdf-with-aspo
 Вы можете установить библиотеку одной командой:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Если вы работаете внутри виртуального окружения (настоятельно рекомендуется), сначала активируйте его, чтобы зависимости оставались упорядоченными.

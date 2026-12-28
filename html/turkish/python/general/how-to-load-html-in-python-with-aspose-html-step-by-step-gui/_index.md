@@ -61,7 +61,7 @@ Python’da HTML ile çalışmak genellikle birden fazla kütüphaneyle uğraşm
 ## Önkoşullar
 
 * Python 3.8 veya daha yeni bir sürüm yüklü olmalı.
-* `aspose.html` paketi (kurulum: `pip install aspose-html`).
+* `aspose.html` paketi (kurulum: `pip install aspose-html-net`).
 * Bilinen bir dizinde örnek bir HTML dosyası (örn. `index.html`).
 * Python’un import sistemine temel bir aşinalık.
 
@@ -73,7 +73,7 @@ Ek bir üçüncü‑taraf ayrıştırıcıya ihtiyaç yoktur.
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the core class that represents an HTML document
 from aspose.html import HTMLDocument

@@ -50,7 +50,7 @@ Chuyển đổi sách điện tử là một nhiệm vụ thường gặp đối
 * Gói `aspose.html`, bạn cài đặt bằng pip.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Sử dụng môi trường ảo (`python -m venv venv`) để giữ các phụ thuộc tách biệt khỏi các dự án khác.

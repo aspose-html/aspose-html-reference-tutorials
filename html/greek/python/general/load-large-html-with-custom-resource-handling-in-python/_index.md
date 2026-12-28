@@ -51,7 +51,7 @@ url: /el/python/general/load-large-html-with-custom-resource-handling-in-python/
 
 * Εγκατεστημένο Python 3.8 ή νεότερο.
 * Ένα ενεργό license του Aspose.HTML for Python (ή δωρεάν δοκιμή).
-* Το πακέτο `aspose.html` εγκατεστημένο μέσω `pip install aspose-html`.
+* Το πακέτο `aspose.html` εγκατεστημένο μέσω `pip install aspose-html-net`.
 * Ένα μεγάλο αρχείο HTML (π.χ., `big.html`) που θέλετε να δοκιμάσετε.
 
 Δεν απαιτούνται επιπλέον βιβλιοθήκες τρίτων.

@@ -67,7 +67,7 @@ Osadzanie obrazów jako Base64 eliminuje zależności od zewnętrznych plików, 
 
 > **Wymagania wstępne**  
 > • Python 3.8+ zainstalowany  
-> • pakiet `aspose.html` (`pip install aspose-html`)  
+> • pakiet `aspose.html` (`pip install aspose-html-net`)  
 > • lokalny plik HTML (`sample.html`) zawierający przynajmniej jeden znacznik `<img>`  
 
 Po zakończeniu tego przewodnika będziesz w stanie uruchomić skrypt, który wygeneruje `embedded_images.md`, plik Markdown z każdym obrazem już osadzonym jako Base64 data URI.

@@ -66,7 +66,7 @@ Bu öğreticide **convert html to pdf**, **convert html to png** ve **convert ht
 İlk olarak, kütüphaneyi makinenize alalım.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Şimdi betiğinizde `Converter` sınıfını içe aktarın.

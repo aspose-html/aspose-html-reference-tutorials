@@ -53,7 +53,7 @@ Non sono necessarie librerie aggiuntive; Aspose.HTML gestisce internamente codif
 Prima di poter **caricare file html python**, installa il pacchetto ufficiale da PyPI:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Suggerimento:** Usa un ambiente virtuale (`python -m venv .venv`) per mantenere le dipendenze isolate.

@@ -62,7 +62,7 @@ HTML から **PDF を作成** したいけれど、依存関係が大量に必�
 > プロのコツ: Windows を使用している場合は、まず **pythonnet** パッケージをインストールしてください。これは Python と Aspose が使用する基盤の .NET ライブラリを橋渡しします。
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 前提条件が整ったので、さっそく手を動かしてみましょう。

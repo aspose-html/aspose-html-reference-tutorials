@@ -78,7 +78,7 @@ url: /ar/python/general/how-to-set-aspose-license-complete-python-guide/
 
 قبل أن نبدأ، تأكد من وجود ما يلي:
 
-- **Aspose.HTML for Python via .NET** مثبت (`pip install aspose-html`).
+- **Aspose.HTML for Python via .NET** مثبت (`pip install aspose-html-net`).
 - ملف ترخيص **Aspose.HTML .NET** صالح (`Aspose.HTML.Python.via.NET.lic`).
 - بيئة تشغيل .NET متوافقة مع الحزمة (عادةً .NET 6+ على Windows أو macOS أو Linux).
 - معرفة أساسية بـ Python وبيئة تطوير أو محرر من اختيارك.

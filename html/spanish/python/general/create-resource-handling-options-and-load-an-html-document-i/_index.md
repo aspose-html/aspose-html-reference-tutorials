@@ -62,7 +62,7 @@ En este tutorial aprenderá **cómo cargar documentos HTML** con Aspose.HTML par
 Antes de comenzar, asegúrese de tener:
 
 - Python 3.8 o superior instalado.
-- El paquete `aspose-html` (instalar con `pip install aspose-html`).
+- El paquete `aspose-html` (instalar con `pip install aspose-html-net`).
 - Un archivo HTML local (p. ej., `big_page.html`) que desea probar.
 - Conocimientos básicos de Python y de carga de recursos HTML.
 

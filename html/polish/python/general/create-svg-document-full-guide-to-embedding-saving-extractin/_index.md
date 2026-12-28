@@ -58,7 +58,7 @@ Omówimy również *dlaczego* każdy krok jest potrzebny, abyś mógł dostosowa
 ## Wymagania wstępne
 
 - Python 3.8+ zainstalowany  
-- pakiet `aspose.html` (`pip install aspose-html`)  
+- pakiet `aspose.html` (`pip install aspose-html-net`)  
 - Podstawowa znajomość składni SVG (prostokąt wystarczy, aby rozpocząć)  
 - Pusty folder, w którym będą przechowywane wygenerowane pliki (zastąp `YOUR_DIRECTORY` w kodzie)
 

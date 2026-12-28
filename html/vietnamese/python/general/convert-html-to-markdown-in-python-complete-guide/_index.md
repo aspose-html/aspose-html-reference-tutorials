@@ -90,7 +90,7 @@ Kết thúc bài viết, bạn sẽ có một script có thể tái sử dụng 
 ```bash
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Giữ các phụ thuộc trong một file `requirements.txt` để bạn có thể tái tạo môi trường sau này:

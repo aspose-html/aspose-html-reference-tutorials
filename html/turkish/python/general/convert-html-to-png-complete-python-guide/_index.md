@@ -40,7 +40,7 @@ Bu öğreticide, Aspose.HTML kütüphanesini kullanarak **HTML'yi PNG olarak kay
 ## Önkoşullar
 
 - Python 3.8+ yüklü (kod Windows, macOS ve Linux'ta çalışır)
-- `aspose.html` paketi – `pip install aspose-html` ile kurabilirsiniz
+- `aspose.html` paketi – `pip install aspose-html-net` ile kurabilirsiniz
 - Dönüştürmek istediğiniz basit bir HTML dosyası (ona `input.html` diyeceğiz)
 
 Ek sistem bağımlılıkları yok, headless tarayıcı yok. Sadece saf Python.

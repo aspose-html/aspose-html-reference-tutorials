@@ -78,7 +78,7 @@ Không cần kiến thức trước về Aspose.HTML—chỉ cần một cài đ
 Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 * Python 3.8 hoặc mới hơn đã được cài đặt  
-* Kết nối Internet để tải gói Aspose.HTML (`pip install aspose-html`)  
+* Kết nối Internet để tải gói Aspose.HTML (`pip install aspose-html-net`)  
 * Một tệp HTML bạn muốn chuyển đổi (ví dụ, `sample.html`)  
 
 Nếu bạn dự định xử lý nhiều tệp, hãy cân nhắc đóng gói mã trong một hàm hoặc script CLI—hướng dẫn này tập trung vào một chuyển đổi duy nhất để rõ ràng.
@@ -90,7 +90,7 @@ Nếu bạn dự định xử lý nhiều tệp, hãy cân nhắc đóng gói m�
 API chuyển đổi nằm trong gói `aspose.html`. Cài đặt một lần, sau đó nhập các lớp bạn sẽ sử dụng.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

@@ -71,7 +71,7 @@ Before we dive in, make sure you have:
 Aspose.HTML — коммерческая библиотека, но она предоставляет полностью функциональную бесплатную пробную версию, идеально подходящую для обучения. Установите её через `pip`:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Используйте виртуальное окружение (`python -m venv venv && source venv/bin/activate` на macOS/Linux или `venv\Scripts\activate` на Windows), чтобы пакет не конфликтовал с другими проектами.

@@ -71,7 +71,7 @@ Po zakończeniu tego samouczka będziesz mógł uruchomić jednowierszowy skrypt
 | Wymaganie | Powód |
 |-------------|--------|
 | Python ≥ 3.8 | Wymagany dla pakietu Aspose.HTML Python. |
-| `aspose.html` package | Udostępnia `HTMLDocument`, `MarkdownSaveOptions` i `Converter`. Zainstaluj przy pomocy `pip install aspose-html`. |
+| `aspose.html` package | Udostępnia `HTMLDocument`, `MarkdownSaveOptions` i `Converter`. Zainstaluj przy pomocy `pip install aspose-html-net`. |
 | An HTML source file (e.g., `article.html`) | Plik źródłowy HTML (np. `article.html`) |
 | Write permission to the output directory | Uprawnienia zapisu do katalogu wyjściowego. Skrypt utworzy `article.md`. |
 
@@ -80,7 +80,7 @@ Po zakończeniu tego samouczka będziesz mógł uruchomić jednowierszowy skrypt
 ## Zainstaluj pakiet Aspose.HTML dla Pythona
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Pakiet zawiera natywne binaria dla Windows, macOS i Linux, więc nie są potrzebne dodatkowe biblioteki systemowe.

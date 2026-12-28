@@ -40,7 +40,7 @@ V tomto tutoriálu uvidíte, jak převést soubor HTML na PDF, jak přímo před
 
 - Python 3.8+ (kód funguje také na 3.10 a novějších)  
 - Aktivní licence Aspose.HTML for Python nebo bezplatný evaluační klíč  
-- `pip install aspose-html` pro stažení knihovny z PyPI  
+- `pip install aspose-html-net` pro stažení knihovny z PyPI  
 - Buď lokální soubor HTML, řetězec HTML, nebo URL, kterou chcete převést  
 
 To je vše — žádné těžkopádné prohlížeče, žádný Selenium, jen čistý Python.
@@ -50,7 +50,7 @@ To je vše — žádné těžkopádné prohlížeče, žádný Selenium, jen
 Než budeme moci **create pdf from html**, musíme knihovnu nainstalovat a importovat. Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Pokud máte licenční soubor, umístěte jej na místo, které je přístupné (například do kořene projektu) a načtěte jej co nejdříve:

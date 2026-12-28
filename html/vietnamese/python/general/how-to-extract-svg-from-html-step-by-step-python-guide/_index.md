@@ -69,7 +69,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua việc trích xuất mọi ph�
 ## Những Gì Bạn Cần Chuẩn Bị
 
 - Python 3.8 hoặc mới hơn (script sử dụng type hints, vì vậy phiên bản interpreter mới nhất là tốt nhất)
-- Thư viện `aspose.html` cho Python (`pip install aspose-html`)
+- Thư viện `aspose.html` cho Python (`pip install aspose-html-net`)
 - Một file HTML mẫu chứa một hoặc nhiều thẻ `<svg>` (chúng ta sẽ gọi nó là `page_with_svgs.html`)
 - Quyền ghi vào thư mục mà bạn muốn lưu các SVG đã trích xuất
 
@@ -147,7 +147,7 @@ Kết hợp mọi thứ lại với nhau sẽ cho bạn một script ngắn gọ
 # -*- coding: utf-8 -*-
 """
 How to extract SVG from HTML and save each graphic as a separate file.
-Requires: aspose-html (pip install aspose-html)
+Requires: aspose-html (pip install aspose-html-net)
 """
 
 from pathlib import Path

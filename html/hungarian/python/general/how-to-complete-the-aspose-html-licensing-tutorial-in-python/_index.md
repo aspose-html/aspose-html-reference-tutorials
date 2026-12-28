@@ -71,7 +71,7 @@ Mielőtt elkezdenéd a licencelési folyamatot, győződj meg róla, hogy a köv
 Az első lépés az Aspose.HTML könyvtár hozzáadása a Python környezetedhez. Használd a `pip`‑et a .NET assembly‑ket becsomagoló csomag telepítéséhez:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Az `aspose-html` csomag tartalmazza az **Aspose.HTML Python license** osztályokat, és automatikusan betölti a szükséges .NET futtatókörnyezetet. Telepítés után a könyvtárat bármilyen további konfiguráció nélkül importálhatod.

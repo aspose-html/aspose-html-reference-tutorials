@@ -56,7 +56,7 @@ Het goede nieuws? Met slechts een paar regels code kun je ook **markdown‑besta
 Voordat we beginnen, zorg dat je het volgende hebt:
 
 * Python 3.8 of nieuwer geïnstalleerd.
-* `aspose-html`‑pakket (`pip install aspose-html`) – dit is de bibliotheek die het zware werk doet.
+* `aspose-html`‑pakket (`pip install aspose-html-net`) – dit is de bibliotheek die het zware werk doet.
 * Een beschrijfbare map waar het gegenereerde Markdown‑bestand wordt opgeslagen (we noemen het `YOUR_DIRECTORY`).
 
 Als je dit al hebt, prima—laten we doorgaan.

@@ -72,7 +72,7 @@ Python'da HTML ile çalışmak genellikle stringleri ayrıştırmakla sınırlı
 ## Adım 1: Aspose.HTML'i Python için kurun
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paket, bu rehber boyunca kullanılan `aspose.html` ad alanını içerir. Bir kez kurulduğunda **load html file python** yeteneği herhangi bir projede kullanılabilir hale gelir.

@@ -70,7 +70,7 @@ Tutto qui—nessun framework pesante, nessun Docker da gestire. Solo puro Python
 Prima di tutto: ti serve la libreria che sa davvero come analizzare HTML e generare markdown. Aspose.HTML è un pacchetto di livello commerciale, ma offre una versione di prova gratuita perfettamente adeguata per l'apprendimento.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Se lavori all'interno di un ambiente virtuale (altamente consigliato), attivalo prima di eseguire `pip install`. Mantiene puliti i tuoi site‑packages globali.

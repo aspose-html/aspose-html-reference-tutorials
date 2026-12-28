@@ -66,7 +66,7 @@ Incrustar imágenes como Base64 elimina dependencias de archivos externos, lo qu
 
 > **Prerequisites**  
 > • Python 3.8+ instalado  
-> • Paquete `aspose.html` (`pip install aspose-html`)  
+> • Paquete `aspose.html` (`pip install aspose-html-net`)  
 > • Un archivo HTML local (`sample.html`) que contenga al menos una etiqueta `<img>`  
 
 Al final de esta guía podrás ejecutar un script que produce `embedded_images.md`, un archivo Markdown con cada imagen ya incrustada como un URI de datos Base64.

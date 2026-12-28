@@ -50,7 +50,7 @@ url: /ja/python/general/convert-html-to-png-in-python-complete-streaming-save-gu
 **convert HTML to PNG** を行う前に、HTML のレンダリングとラスタ画像の出力を理解できるライブラリが必要です。この例では、ストリーミングサポートが組み込まれた `Converter` クラスを提供する **Aspose.HTML for Python via .NET** を使用します。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 制約のある環境（例: AWS Lambda）で実行する場合は、ネイティブ依存関係がすでに含まれたスリムな Docker イメージを使用することを検討してください。後でランタイムエラーに悩まされるリスクを減らせます。

@@ -56,7 +56,7 @@ In this tutorial we’ll show you exactly **how to extract SVG** using the Aspos
 Before we dive in, make sure you have:
 
 * Python 3.8+ (the code uses f‑strings, so 3.6+ is the absolute minimum)
-* `pip install aspose-html` – the commercial library that powers our HTML parsing
+* `pip install aspose-html-net` – the commercial library that powers our HTML parsing
 * A folder with an `input.html` file that contains the SVGs you want to pull out
 * Write permission to the output directory (we’ll call it `YOUR_DIRECTORY`)
 

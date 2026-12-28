@@ -86,7 +86,7 @@ Det enda som krävs är en Python 3‑miljö och en licensfil för Aspose.HTML
 Du kan installera SDK:n med pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ---

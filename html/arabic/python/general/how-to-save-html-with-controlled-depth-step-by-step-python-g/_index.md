@@ -45,7 +45,7 @@ url: /ar/python/general/how-to-save-html-with-controlled-depth-step-by-step-pyth
 ### المتطلبات المسبقة
 
 * Python 3.8 أو أحدث.  
-* حزمة `aspose.html` (تثبيت عبر `pip install aspose-html`).  
+* حزمة `aspose.html` (تثبيت عبر `pip install aspose-html-net`).  
 * ملف HTML تجريبي (`bigpage.html`) موجود في مجلد يمكنك الكتابة فيه.  
 
 إذا كان أي من هذه غير متوفر، قم بتثبيته الآن—وإلا لن تعمل مقتطفات الكود.
@@ -57,7 +57,7 @@ url: /ar/python/general/how-to-save-html-with-controlled-depth-step-by-step-pyth
 قبل أن نتمكن من **تحميل مستند html**، نحتاج إلى الأدوات المناسبة. مكتبة Aspose.HTML للبايثون توفر لنا API نظيفة للتحميل والحفظ على حد سواء.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

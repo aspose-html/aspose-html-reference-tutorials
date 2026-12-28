@@ -73,7 +73,7 @@ Travailler avec du HTML en Python s’arrête souvent à l’analyse de chaînes
 ## Étape 1 : Installer Aspose.HTML pour Python
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Le package inclut l’espace de noms `aspose.html` utilisé tout au long de ce guide. L’installer une fois rend la fonctionnalité **load html file python** disponible dans tout projet.

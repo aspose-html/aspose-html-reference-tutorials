@@ -79,7 +79,7 @@ Die gute Nachricht? Mit ein paar Zeilen Python und Aspose.HTML können Sie jede 
 Wenn Sie das bereits haben, großartig. Wenn nicht, öffnen Sie Ihr Terminal und führen Sie aus:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Dieser einzelne Befehl holt die **Aspose.HTML for Python via .NET**‑Bibliothek, die die schwere Arbeit im Hintergrund erledigt.

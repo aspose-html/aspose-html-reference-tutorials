@@ -100,7 +100,7 @@ url: /el/python/general/how-to-convert-html-to-markdown-and-handle-large-html-pa
 Εγκαταστήστε τη βιβλιοθήκη με:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Μετατροπή HTML σε Markdown με Aspose.HTML

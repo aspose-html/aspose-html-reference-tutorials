@@ -85,7 +85,7 @@ url: /el/python/general/create-markdown-from-html-in-python-complete-guide/
 Ο πιο εύκολος τρόπος για **να δημιουργήσετε markdown από HTML** σε Python είναι να χρησιμοποιήσετε το πακέτο `aspose.html`, το οποίο περιλαμβάνει μια αξιόπιστη κλάση `MarkdownSaveOptions`. Εκτελέστε την παρακάτω εντολή:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Συμβουλή:** Αν εργάζεστε μέσα σε ένα εικονικό περιβάλλον (συνιστάται έντονα), ενεργοποιήστε το πρώτα· διαφορετικά το πακέτο θα εγκατασταθεί παγκοσμίως και μπορεί να συγκρουστεί με άλλα έργα.
@@ -223,7 +223,7 @@ options.decode_entities = False
 
 ## Σύντομη Επανάληψη
 
-- Εγκαταστήστε το `aspose-html` (`pip install aspose-html`).  
+- Εγκαταστήστε το `aspose-html` (`pip install aspose-html-net`).  
 - Φορτώστε το HTML σας με `HTMLDocument`.  
 - Προαιρετικά προσαρμόστε το `MarkdownSaveOptions`.  
 - Καλέστε το `Converter.convert_html` για να λάβετε ένα αρχείο `.md`.  

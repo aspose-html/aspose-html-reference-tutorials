@@ -72,7 +72,7 @@ Itu saja. Tidak ada paket pip tambahan, tidak ada flag baris perintah yang rumit
 Hal pertama yang harus dilakukan: instal paket Aspose.HTML. Buka terminal dan jalankan:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Penginstal akan mengunduh binary inti dan wrapper Python, sehingga Anda siap mengimpor pustaka ini dalam skrip Anda.

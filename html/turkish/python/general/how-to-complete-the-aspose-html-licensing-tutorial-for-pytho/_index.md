@@ -61,7 +61,7 @@ Lisanslama, Aspose.HTML’nin PDF dönüşümü, görüntü işleme veya gelişm
 
 * Geçerli bir Aspose.HTML lisans dosyası (`Aspose.HTML.Python.via.NET.lic`).  
 * Python 3.8 veya daha yeni bir sürüm, .NET çalışma zamanına sahip bir makinede kurulu (öğretici .NET 6+ varsayar).  
-* `aspose.html` paketinin `pip install aspose-html` ile kurulmuş olması.  
+* `aspose.html` paketinin `pip install aspose-html-net` ile kurulmuş olması.  
 * Python importları ve istisna yönetimi konusunda temel bilgi.
 
 > **Pro tip:** Lisans dosyasını, anahtarın yanlışlıkla ortaya çıkmasını önlemek için kaynak kontrol dizininizin dışına koyun.

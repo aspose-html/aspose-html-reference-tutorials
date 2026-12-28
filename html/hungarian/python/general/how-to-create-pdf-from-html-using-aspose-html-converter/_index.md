@@ -76,7 +76,7 @@ Az egyetlen külső függőség a **Aspose.HTML for Python via .NET**, amelyet `
 Az Aspose HTML Converter egy NuGet csomagként kerül terjesztésre, amely a `pythonnet` hidat használja. Telepítse egyszerre az `aspose.html`‑t és a `pythonnet`‑et egy parancsban:
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 Ez a parancs letölti a könyvtárat, regisztrálja a .NET futtatókörnyezetet, és elérhetővé teszi az `aspose.html` Python csomagot. Ha jogosultsági hibákat kap, adja hozzá a `--user` kapcsolót, vagy futtassa a parancsot egy virtuális környezetben.
@@ -198,7 +198,7 @@ Ezt a CSS‑t helyezze el a HTML fájlban, majd futtassa ugyanazokat a konverzi�
 * **Pro tip:** Mindig használjon abszolút útvonalakat, ha a szkript ütemezett feladatként fut. A relatív útvonalak hibát okozhatnak, ha a munkakönyvtár megváltozik.  
 * **Buktató:** Ha egy HTML fájl olyan külső erőforrásokra hivatkozik (betűkészletek, képek), amelyek privát hálózaton vannak, a konverzió sikertelen lesz, hacsak a szkriptnek nincs hálózati hozzáférése. Töltse le ezeket az erőforrásokat előre, vagy ágyazza be őket data URI‑ként.  
 * **Pro tip:** Állítsa be `pdf_options.optimize_output = True`‑t nagy dokumentumoknál, hogy a fájlméret csökkenjen a minőség romlása nélkül.  
-* **Buktató:** Az Aspose HTML elavult verziójának használata megjelenítési különbségeket okozhat. Tartsa naprakészen a könyvtárat a `pip install -U aspose.html` paranccsal.
+* **Buktató:** Az Aspose HTML elavult verziójának használata megjelenítési különbségeket okozhat. Tartsa naprakészen a könyvtárat a `pip install -U aspose-html-net` paranccsal.
 
 ## Összegzés
 

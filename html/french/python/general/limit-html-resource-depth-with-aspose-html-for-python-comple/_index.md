@@ -80,7 +80,7 @@ Avant de commencer, assurez‑vous d’avoir :
 Si l’un de ces points vous est inconnu, faites une pause et récupérez le package officiel d’Aspose.HTML pour Python :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ---

@@ -85,7 +85,7 @@ url: /zh-hant/python/general/how-to-limit-recursion-in-html-processing-complete-
 | 一個大型 HTML 檔案（`big_document.html`）作為清理目標 | 示範遞迴限制的實際效果 |
 | 輸出資料夾的寫入權限 | `doc.save(...)` 需要寫入檔案 |
 
-如果缺少任何項目，請使用 `pip install aspose.html`（或相應套件）安裝函式庫，即可開始。
+如果缺少任何項目，請使用 `pip install aspose-html-net`（或相應套件）安裝函式庫，即可開始。
 
 ---
 

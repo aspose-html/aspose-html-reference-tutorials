@@ -59,7 +59,7 @@ Bonne nouvelle ? En quelques lignes de code, vous pouvez également **save markd
 Avant de plonger, assurez‑vous d'avoir :
 
 * Python 3.8 ou plus récent installé.
-* `aspose-html` package (`pip install aspose-html`) – c’est la bibliothèque qui effectue réellement le travail lourd.
+* `aspose-html` package (`pip install aspose-html-net`) – c’est la bibliothèque qui effectue réellement le travail lourd.
 * Un dossier accessible en écriture où le fichier Markdown généré sera stocké (nous l'appellerons `YOUR_DIRECTORY`).
 
 Si vous avez déjà tout cela, super—passons à la suite.

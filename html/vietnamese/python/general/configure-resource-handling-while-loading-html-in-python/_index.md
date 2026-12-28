@@ -43,7 +43,7 @@ Việc xử lý các tệp HTML tham chiếu đến hình ảnh, stylesheet ho�
 
 * Python 3.8 hoặc mới hơn đã được cài đặt.
 * Một giấy phép Aspose.HTML cho Python đang hoạt động (hoặc bản dùng thử miễn phí) – bạn có thể lấy nó từ trang web Aspose.
-* Gói `aspose-html` được cài đặt qua `pip install aspose-html`.
+* Gói `aspose-html` được cài đặt qua `pip install aspose-html-net`.
 * Một thư mục chứa tệp `input.html` mà bạn muốn xử lý.
 
 Các yêu cầu này là tối thiểu; hướng dẫn hoạt động trong bất kỳ IDE hoặc trình soạn thảo nào bạn thích.

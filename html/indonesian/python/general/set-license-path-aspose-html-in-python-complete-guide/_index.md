@@ -59,7 +59,7 @@ Anda dapat memperoleh lisensi percobaan atau penuh dari [Aspose HTML for Python 
 SDK didistribusikan melalui PyPI. Jalankan perintah berikut di terminal atau command prompt Anda:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Perintah ini mengambil versi terbaru **Aspose HTML SDK**, yang mencakup kelas `License` yang akan digunakan nanti dalam tutorial.

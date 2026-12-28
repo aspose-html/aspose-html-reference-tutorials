@@ -65,7 +65,7 @@ url: /ar/python/general/how-to-embed-images-in-html-to-markdown-conversion-using
 
 > **المتطلبات المسبقة**  
 > • Python 3.8+ مثبت  
-> • حزمة `aspose.html` (`pip install aspose-html`)  
+> • حزمة `aspose.html` (`pip install aspose-html-net`)  
 > • ملف HTML محلي (`sample.html`) يحتوي على علامة `<img>` واحدة على الأقل  
 
 بنهاية هذا الدليل ستتمكن من تشغيل سكريبت ينتج ملف `embedded_images.md`، وهو ملف Markdown يحتوي على كل صورة مدمجة مسبقًا كسلسلة Base64 URI.

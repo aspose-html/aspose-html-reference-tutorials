@@ -56,7 +56,7 @@ Den goda nyheten? Med bara några rader kod kan du också **save markdown file w
 Innan vi dyker ner, se till att du har:
 
 * Python 3.8 eller nyare installerat.  
-* `aspose-html`‑paketet (`pip install aspose-html`) – detta är biblioteket som faktiskt gör det tunga lyftet.  
+* `aspose-html`‑paketet (`pip install aspose-html-net`) – detta är biblioteket som faktiskt gör det tunga lyftet.  
 * En skrivbar mapp där den genererade Markdown‑filen ska ligga (vi kallar den `YOUR_DIRECTORY`).
 
 Om du redan har detta, toppen—låt oss gå vidare.

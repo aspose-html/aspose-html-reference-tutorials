@@ -59,7 +59,7 @@ Dobrá zpráva? S několika řádky Pythonu a správnou knihovnou můžete **př
 - **Aspose.HTML for Python via .NET** (nebo jakákoli podobná knihovna, která poskytuje `HTMLDocument`, `MarkdownSaveOptions` atd.). Nainstalujte ji pomocí:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - HTML soubor, který chcete převést, nejlépe s externími odkazy na CSS a obrázky, např. `sample_with_images.html`.  

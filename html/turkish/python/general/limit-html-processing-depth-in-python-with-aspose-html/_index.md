@@ -76,7 +76,7 @@ Başlamadan önce şunların yüklü olduğundan emin olun:
 Kütüphane PyPI üzerinden dağıtılır. Terminalinizde aşağıdaki komutu çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Kurulum, mevcut platform için temel yerel ikili dosyaları çeker; ek sistem paketlerine ihtiyaç yoktur.

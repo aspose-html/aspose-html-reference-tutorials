@@ -89,7 +89,7 @@ Bevor wir starten, stellen Sie sicher, dass Sie Folgendes haben:
 | Eine große HTML‑Datei (`big_document.html`), die Sie bereinigen möchten | Demonstriert die Rekursionsbegrenzung in Aktion |
 | Schreibberechtigungen für den Ausgabordner | Benötigt für `doc.save(...)` |
 
-Falls etwas fehlt, installieren Sie die Bibliothek mit `pip install aspose.html` (oder dem entsprechenden Paket) und Sie sind startklar.
+Falls etwas fehlt, installieren Sie die Bibliothek mit `pip install aspose-html-net` (oder dem entsprechenden Paket) und Sie sind startklar.
 
 ---
 

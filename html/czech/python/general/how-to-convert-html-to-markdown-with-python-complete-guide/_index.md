@@ -69,7 +69,7 @@ Také uvidíte, jak stejný přístup funguje pro širší úkol **how to conver
 * Vstupní HTML soubor, který chcete převést (např. `input.html`).
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Uchovávejte své HTML soubory v samostatné složce `resources/`, aby se předešlo překvapením souvisejícím s cestami, když skript běží z různých pracovních adresářů.

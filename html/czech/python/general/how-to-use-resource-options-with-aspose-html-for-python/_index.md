@@ -81,7 +81,7 @@ Zpracování složitých webových stránek často zahrnuje mnoho vnořených zd
 ## Požadavky
 
 * Python 3.8 nebo novější nainstalovaný.
-* Balíček Aspose.HTML pro Python (`aspose-html`) nainstalovaný (`pip install aspose-html`).
+* Balíček Aspose.HTML pro Python (`aspose-html`) nainstalovaný (`pip install aspose-html-net`).
 * Ukázkový HTML soubor (např. `bigpage.html`) obsahující vnořené zdroje.
 * Základní znalost syntaxe Pythonu a objektově orientovaného programování.
 

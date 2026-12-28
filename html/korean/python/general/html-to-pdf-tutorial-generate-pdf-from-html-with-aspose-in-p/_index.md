@@ -71,7 +71,7 @@ HTML 페이지를 깔끔한 PDF로 바꾸고 싶지만 명령줄 도구와 씨�
 먼저 **generate pdf from html** 하려면 Aspose.HTML 패키지를 설치해야 합니다. 터미널을 열고 다음을 실행하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 가상 환경(virtual environment) 안에서 작업한다면(강력히 권장) 설치 전에 활성화하세요. 이렇게 하면 의존성을 깔끔하게 관리하고 버전 충돌을 방지할 수 있습니다.

@@ -57,7 +57,7 @@ Samouczek obejmuje wszystko, co potrzebne do pomyślnej aktywacji licencji, w ty
 
 - Python 3.8+ zainstalowany na Twojej maszynie deweloperskiej.
 - .NET 6.0 (lub nowszy) runtime, ponieważ Aspose.HTML for Python działa na mostku .NET Core.
-- Pakiet **Aspose.HTML for Python via .NET** zainstalowany (`pip install aspose-html`).
+- Pakiet **Aspose.HTML for Python via .NET** zainstalowany (`pip install aspose-html-net`).
 - Ważny plik licencji o nazwie `Aspose.HTML.Python.via.NET.lic` umieszczony w znanym katalogu.
 - Uprawnienia do odczytu pliku licencji z określonego katalogu.
 
@@ -122,7 +122,7 @@ Jeśli skrypt uruchomi się bez podnoszenia wyjątku licencyjnego, a wygenerowan
 |-------|-------|-----|
 | `FileNotFoundError` | Nieprawidłowy ciąg ścieżki lub brakujący plik | Użyj surowego łańcucha (`r"path"`), podwójnych backslashów lub `os.path.abspath`, aby zbudować ścieżkę bezwzględną. |
 | `InvalidLicenseException` | Uszkodzony lub wygasły plik licencji | Sprawdź, czy plik licencji jest taki sam jak pobrany z portalu Aspose oraz czy data wygaśnięcia jest nadal ważna. |
-| `ImportError` | `aspose-html` nie jest zainstalowany | Uruchom `pip install aspose-html` i upewnij się, że środowisko .NET jest dostępne z poziomu Pythona. |
+| `ImportError` | `aspose-html` nie jest zainstalowany | Uruchom `pip install aspose-html-net` i upewnij się, że środowisko .NET jest dostępne z poziomu Pythona. |
 | License not applied to subsequent objects | Licencja ustawiona po utworzeniu `HtmlDocument` | Wywołaj `set_license` **przed** utworzeniem jakichkolwiek obiektów Aspose.HTML. |
 
 **Wskazówka:** Przechowuj ścieżkę do licencji w pliku konfiguracyjnym lub zmiennej środowiskowej. Dzięki temu kod pozostaje czysty i łatwo przełączać środowiska (development, staging, production).

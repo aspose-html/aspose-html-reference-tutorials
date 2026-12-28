@@ -73,7 +73,7 @@ Si vous avez déjà contemplé un énorme rapport HTML et vous êtes demandé co
 Tout d’abord, récupérez la bibliothèque depuis PyPI. Ouvrez un terminal et exécutez :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Si vous utilisez un environnement virtuel (fortement recommandé), activez‑le avant l’installation. Cela garantit que votre projet reste propre et que vous n’aurez pas de conflits avec d’autres paquets.

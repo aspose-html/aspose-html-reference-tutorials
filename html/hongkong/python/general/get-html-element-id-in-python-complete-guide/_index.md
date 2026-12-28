@@ -70,7 +70,7 @@ url: /zh-hant/python/general/get-html-element-id-in-python-complete-guide/
 
 **先決條件**  
 - 在你的機器上已安裝 Python 3.8+。  
-- `aspose-html` 套件（透過 `pip install aspose-html` 安裝）。  
+- `aspose-html` 套件（透過 `pip install aspose-html-net` 安裝）。  
 - 基本的 HTML 結構認識——不需高階，只要了解標籤與 ID。  
 
 如果你對終端機操作熟悉且能執行 `pip`，就可以開始了。讓我們深入探討。

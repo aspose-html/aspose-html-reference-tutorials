@@ -55,7 +55,7 @@ I den här handledningen kommer du att lära dig hur du sätter upp miljön, skr
 Öppna en terminal och kör följande kommando:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 `aspose-html`‑wheeln innehåller de inhemska biblioteken som behövs för rendering av hög kvalitet, så inga ytterligare systemberoenden krävs.

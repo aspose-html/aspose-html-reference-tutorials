@@ -67,7 +67,7 @@ url: /ko/python/general/convert-html-to-markdown-complete-guide-for-developers/
 1. **Python 3.8+** (모든 최신 인터프리터와 호환됩니다)
 2. **Aspose.HTML for Python via .NET** 설치. 다음 명령으로 가져올 수 있습니다:  
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 3. 변환할 입력 HTML 파일(e.g., `input.html`)을 참조 가능한 폴더에 배치
 

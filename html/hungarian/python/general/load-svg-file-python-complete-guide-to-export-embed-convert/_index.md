@@ -55,7 +55,7 @@ A útmutató végére egy azonnal futtatható Python kódrészletet kapsz, amely
 ### Előfeltételek
 
 - Python 3.8 vagy újabb.
-- `aspose.html` csomag (telepítés: `pip install aspose-html`).
+- `aspose.html` csomag (telepítés: `pip install aspose-html-net`).
 - Egy mappa, amelybe írni tudsz (cseréld le a `YOUR_DIRECTORY`-t a kódban egy valós útvonalra).
 
 Ha megvannak ezek az alapok, merüljünk el benne.

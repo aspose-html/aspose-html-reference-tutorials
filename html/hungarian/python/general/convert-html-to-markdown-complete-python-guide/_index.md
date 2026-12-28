@@ -66,7 +66,7 @@ A konverziós folyamat finomhangolásához a hatékony Aspose.HTML for Python k�
 Az Aspose.HTML egy kereskedelmi könyvtár, de ingyenes szintű NuGet/PyPI csomagot kínálnak, amely a legtöbb konverziós feladathoz tökéletesen működik.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ha jogosultsági hibát kapsz, tedd a `--user` kapcsolót elé, vagy futtasd a parancsot a virtuális környezetben. Telepítés után a szükséges osztályokat közvetlenül az `aspose.html`‑ből importálhatod.

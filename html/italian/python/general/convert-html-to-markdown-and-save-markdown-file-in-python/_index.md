@@ -76,7 +76,7 @@ Non è necessario alcun conoscenza preliminare di Aspose.HTML—basta un'install
 Prima di iniziare, assicurati di avere:
 
 * Python 3.8 o versioni successive installate  
-* Accesso a Internet per scaricare il pacchetto Aspose.HTML (`pip install aspose-html`)  
+* Accesso a Internet per scaricare il pacchetto Aspose.HTML (`pip install aspose-html-net`)  
 * Un file HTML che desideri convertire (ad es., `sample.html`)  
 
 Se prevedi di elaborare molti file, considera di racchiudere il codice in una funzione o in uno script CLI—questa guida si concentra su una singola conversione per chiarezza.
@@ -88,7 +88,7 @@ Se prevedi di elaborare molti file, considera di racchiudere il codice in una fu
 L'API di conversione si trova nel pacchetto `aspose.html`. Installala una volta, poi importa le classi che utilizzerai.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

@@ -65,7 +65,7 @@ W kolejnych sekcjach omówimy wszystko, od instalacji biblioteki po obsługę pr
 You can install the Aspose.HTML package with pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Wskazówka:** Użyj wirtualnego środowiska (`python -m venv venv`), aby utrzymać zależności w izolacji.

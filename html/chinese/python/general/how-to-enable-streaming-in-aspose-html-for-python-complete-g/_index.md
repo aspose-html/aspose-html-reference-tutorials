@@ -37,7 +37,7 @@ url: /zh/python/general/how-to-enable-streaming-in-aspose-html-for-python-comple
 ## 前置条件
 
 - Python 3.8+（推荐使用最新的 3.x 版本）  
-- 已安装 `aspose.html` 包（`pip install aspose-html`）  
+- 已安装 `aspose.html` 包（`pip install aspose-html-net`）  
 - 用于输入和输出文件的适量磁盘空间  
 
 如果你已经具备上述条件，下面开始吧。
@@ -49,7 +49,7 @@ url: /zh/python/general/how-to-enable-streaming-in-aspose-html-for-python-comple
 在运行任何代码之前，需要先获取库。打开终端并输入：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 然后导入我们将使用的类：

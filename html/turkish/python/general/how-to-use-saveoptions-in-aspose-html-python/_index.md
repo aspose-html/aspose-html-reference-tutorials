@@ -62,7 +62,7 @@ Bu öğreticide gerçek bir senaryoyu adım adım inceleyeceğiz: hantal bir HTM
 ## Gereksinimler
 
 - **Python 3.8+** (kod tip ipuçları kullanıyor ancak herhangi bir yeni sürümde çalışır)  
-- **Aspose.HTML for Python via .NET** – `pip install aspose-html` komutuyla kurun  
+- **Aspose.HTML for Python via .NET** – `pip install aspose-html-net` komutuyla kurun  
 - **large HTML file** dosyasını küçültmek veya dönüştürmek istiyorsanız (örnek `big_page.html` kullanır)  
 - Çıktı dosyası için makul bir miktarda disk alanı  
 

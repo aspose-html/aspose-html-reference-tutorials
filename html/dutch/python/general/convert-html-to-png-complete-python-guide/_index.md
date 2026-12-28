@@ -42,7 +42,7 @@ In deze tutorial lopen we een nette, drie‑stappen Python‑script door die **H
 Voordat we beginnen, zorg dat je het volgende hebt:
 
 - Python 3.8+ geïnstalleerd (de code werkt op Windows, macOS en Linux)
-- `aspose.html`‑pakket – je kunt het installeren via `pip install aspose-html`
+- `aspose.html`‑pakket – je kunt het installeren via `pip install aspose-html-net`
 - Een eenvoudig HTML‑bestand dat je wilt converteren (we noemen het `input.html`)
 
 Geen extra systeem‑afhankelijkheden, geen headless browsers. Gewoon pure Python.

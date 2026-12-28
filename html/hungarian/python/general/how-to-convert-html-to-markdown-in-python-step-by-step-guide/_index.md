@@ -47,7 +47,7 @@ Végigvezetünk egy HTML-fájl betöltésén, a konverziós beállítások konfi
 * Az `aspose.html` csomag (vagy bármely kompatibilis könyvtár, amely biztosítja a `HTMLDocument`, `MarkdownSaveOptions` és `Converter` osztályokat). Telepítsd a következővel:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * Egy HTML-fájl, amelyet át szeretnél alakítani, például `doc.html`, egy olyan mappában elhelyezve, amelyre hivatkozhatsz.

@@ -79,7 +79,7 @@ Než začnete, ujistěte se, že máte:
 
 * Python 3.8 nebo novější nainstalovaný.  
 * Platnou licenci Aspose.HTML pro Python (bezplatná zkušební verze funguje pro hodnocení).  
-* `pip install aspose-html` spuštěný ve vašem virtuálním prostředí.  
+* `pip install aspose-html-net` spuštěný ve vašem virtuálním prostředí.  
 * HTML soubor (`input.html`), který odkazuje na lokální nebo vzdálené obrázky.
 
 Pokud některá z těchto položek chybí, nainstalujte ji nyní, abyste se vyhnuli chybám za běhu.

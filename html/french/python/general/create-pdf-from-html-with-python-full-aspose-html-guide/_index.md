@@ -105,7 +105,7 @@ Si l'un de ces éléments manque, les étapes ci‑dessous vous indiqueront exac
 Première chose à faire—installons la bibliothèque sur votre machine. Ouvrez un terminal et exécutez :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Astuce :** Utilisez un environnement virtuel (`python -m venv venv`) pour garder les dépendances propres, surtout si vous gérez plusieurs projets.

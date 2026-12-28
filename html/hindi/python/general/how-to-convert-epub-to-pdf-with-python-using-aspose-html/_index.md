@@ -52,7 +52,7 @@ url: /hi/python/general/how-to-convert-epub-to-pdf-with-python-using-aspose-html
 * `aspose.html` पैकेज, जिसे आप pip से इंस्टॉल करेंगे।
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** वर्चुअल एन्वायरनमेंट (`python -m venv venv`) का उपयोग करें ताकि निर्भरताएँ अन्य प्रोजेक्ट्स से अलग रहें।

@@ -85,7 +85,7 @@ The only prerequisites are a Python 3 environment and an Aspose.HTML for Pytho
 You can install the SDK with pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ---

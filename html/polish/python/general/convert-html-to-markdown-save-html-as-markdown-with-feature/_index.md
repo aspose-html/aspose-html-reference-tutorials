@@ -59,7 +59,7 @@ W tym tutorialu przejdziemy przez cały proces: wczytanie pliku HTML, skonfiguro
 Zanim zaczniemy, upewnij się, że masz:
 
 - Python 3.9+ (przykład używa biblioteki Aspose.HTML for Python, ale koncepcje działają z dowolnym podobnym API)
-- pakiet `aspose.html` zainstalowany (`pip install aspose-html`)
+- pakiet `aspose.html` zainstalowany (`pip install aspose-html-net`)
 - przykładowy plik HTML (nazwijmy go `sample.html`) umieszczony w folderze, do którego możesz odwołać się w kodzie
 - edytor tekstu lub IDE według własnego wyboru
 

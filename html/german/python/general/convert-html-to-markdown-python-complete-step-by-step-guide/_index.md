@@ -72,7 +72,7 @@ Das war's. Keine zusätzlichen pip‑Pakete, keine umständlichen Befehlszeilen�
 Zuerst: Installieren Sie das Aspose.HTML‑Paket. Öffnen Sie ein Terminal und führen Sie aus:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Schritt 1: Erstellen eines `HTMLDocument` aus einem String

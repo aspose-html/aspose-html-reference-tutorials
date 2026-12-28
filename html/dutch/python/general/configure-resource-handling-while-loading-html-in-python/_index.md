@@ -46,7 +46,7 @@ Voordat je begint, zorg dat je het volgende hebt:
 
 * Python 3.8 of nieuwer geïnstalleerd.
 * Een actieve Aspose.HTML for Python‑licentie (of een gratis proefversie) – je kunt deze verkrijgen via de Aspose‑website.
-* Het `aspose-html`‑pakket geïnstalleerd via `pip install aspose-html`.
+* Het `aspose-html`‑pakket geïnstalleerd via `pip install aspose-html-net`.
 * Een map met een `input.html`‑bestand dat je wilt verwerken.
 
 Deze vereisten zijn minimaal; de tutorial werkt in elke IDE of editor die je verkiest.

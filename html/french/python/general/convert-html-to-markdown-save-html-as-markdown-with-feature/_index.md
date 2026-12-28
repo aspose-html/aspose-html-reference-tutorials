@@ -61,7 +61,7 @@ Dans ce tutoriel, nous parcourrons l’ensemble du processus : charger un fich
 Avant de commencer, assurez‑vous d’avoir :
 
 - Python 3.9+ (l’exemple utilise la bibliothèque Aspose.HTML for Python, mais les concepts s’appliquent à toute API similaire)
-- Le package `aspose.html` installé (`pip install aspose-html`)
+- Le package `aspose.html` installé (`pip install aspose-html-net`)
 - Un fichier HTML d’exemple (nous l’appellerons `sample.html`) placé dans un dossier que vous pouvez référencer
 - Un éditeur de texte ou un IDE de votre choix
 

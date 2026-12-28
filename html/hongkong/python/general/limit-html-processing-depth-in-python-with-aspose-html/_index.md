@@ -72,7 +72,7 @@ url: /zh-hant/python/general/limit-html-processing-depth-in-python-with-aspose-h
 此函式庫透過 PyPI 發佈。請在終端機中執行以下指令：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 安裝過程會下載目前平台的核心原生二進位檔，無需額外的系統套件。

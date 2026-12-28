@@ -85,7 +85,7 @@ url: /zh/python/general/how-to-limit-recursion-in-html-processing-complete-guide
 | 一个需要清理的超大 HTML 文件（`big_document.html`） | 演示递归限制的实际效果 |
 | 对输出文件夹的写权限 | `doc.save(...)` 需要写入 |
 
-如果缺少任何项，请使用 `pip install aspose.html`（或相应的包）进行安装，即可开始。
+如果缺少任何项，请使用 `pip install aspose-html-net`（或相应的包）进行安装，即可开始。
 
 ---
 

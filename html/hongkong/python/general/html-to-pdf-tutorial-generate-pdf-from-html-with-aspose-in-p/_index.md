@@ -68,7 +68,7 @@ url: /zh-hant/python/general/html-to-pdf-tutorial-generate-pdf-from-html-with-as
 首先，若要 **generate pdf from html** 必須安裝 Aspose.HTML 套件。打開終端機並執行：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 若你在虛擬環境中工作（強烈建議），請先啟動它再安裝。這樣可以保持相依性整潔，避免版本衝突。

@@ -47,7 +47,7 @@ Ez a bemutató mindent lefed, amit tudnia kell: a szükséges importálásokat, 
 ## Előfeltételek
 
 * Python 3.8 vagy újabb telepítve.
-* A **Aspose.HTML for Python via .NET** csomag (`aspose.html`) telepítve (`pip install aspose-html`).
+* A **Aspose.HTML for Python via .NET** csomag (`aspose.html`) telepítve (`pip install aspose-html-net`).
 * A betölteni kívánt HTML fájl helyi másolata (pl. `large_page.html`).
 * Alapvető ismeretek a Python kivételkezelésről.
 
@@ -56,7 +56,7 @@ Ez a bemutató mindent lefed, amit tudnia kell: a szükséges importálásokat, 
 Először telepítse a könyvtárat, ha még nem tette meg:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ezután importálja a szükséges osztályokat. A `ResourceHandlingOptions` osztály a **beágyazott erőforrások korlátozásához** kulcsfontosságú, míg az `HTMLDocument` végzi a tényleges betöltést.

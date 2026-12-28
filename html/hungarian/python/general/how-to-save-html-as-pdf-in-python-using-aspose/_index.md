@@ -84,7 +84,7 @@ Ha már rendelkezik ezekkel, közvetlenül a telepítési lépéshez léphet.
 Az Aspose.HTML tiszta‑Python wheel‑ként kerül terjesztésre. Telepítse pip‑pel:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A csomag tartalmazza az összes natív binárist, így nem szükséges külön futtatókörnyezet.

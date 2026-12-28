@@ -92,7 +92,7 @@ url: /zh-hant/python/general/convert-html-to-pdf-with-aspose-complete-programmin
 ```bash
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **專業提示：** 保持虛擬環境的獨立性；這可避免在之後加入其他 PDF 函式庫時發生版本衝突。

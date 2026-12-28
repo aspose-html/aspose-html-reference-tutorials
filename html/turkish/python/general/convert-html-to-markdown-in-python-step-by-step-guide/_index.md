@@ -50,7 +50,7 @@ Devasa HTML kaynaklarıyla çalışmak genellikle derin‑rekürsiyon hataların
 Önkoşullar:
 
 * Python 3.8 ve üzeri.  
-* .NET üzerinden Aspose.HTML for Python (kurulum: `pip install aspose-html`).  
+* .NET üzerinden Aspose.HTML for Python (kurulum: `pip install aspose-html-net`).  
 * Geçerli bir Aspose.HTML lisans dosyası (opsiyonel ancak üretim için önerilir).  
 
 ---

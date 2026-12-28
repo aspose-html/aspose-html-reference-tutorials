@@ -67,7 +67,7 @@ url: /ru/python/general/how-to-convert-html-to-markdown-with-links-in-python/
 Установить пакет Aspose.HTML можно через pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Используйте виртуальное окружение (`python -m venv venv`), чтобы изолировать зависимости.

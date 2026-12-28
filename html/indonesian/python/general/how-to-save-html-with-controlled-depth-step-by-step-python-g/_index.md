@@ -47,7 +47,7 @@ Tidak ada sulap, hanya kode jelas yang dapat Anda salin‑tempel dan jalankan ha
 ### Prasyarat
 
 * Python 3.8 atau lebih baru.  
-* Paket `aspose.html` (pasang dengan `pip install aspose-html`).  
+* Paket `aspose.html` (pasang dengan `pip install aspose-html-net`).  
 * File HTML contoh (`bigpage.html`) yang ditempatkan di folder yang dapat Anda tulis.  
 
 Jika Anda belum memiliki salah satu dari ini, pasang sekarang—jika tidak, cuplikan kode tidak akan dapat dijalankan.
@@ -59,7 +59,7 @@ Jika Anda belum memiliki salah satu dari ini, pasang sekarang—jika tidak, cupl
 Sebelum kita dapat **memuat dokumen html**, kita memerlukan alat yang tepat. Pustaka Aspose.HTML untuk Python memberikan API bersih untuk memuat maupun menyimpan.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

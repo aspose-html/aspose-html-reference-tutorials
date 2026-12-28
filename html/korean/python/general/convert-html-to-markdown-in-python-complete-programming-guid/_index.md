@@ -64,7 +64,7 @@ HTML을 빠르게 **Markdown으로 변환**해야 한다면, 이 가이드가 �
 * `aspose.html` 패키지 (또는 `HTMLDocument`, `MarkdownSaveOptions`, `Converter`를 제공하는 라이브러리). 다음 명령으로 설치합니다:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * 예시 HTML 파일(`sample.html`)을 참조 가능한 디렉터리에 배치합니다. 예: `YOUR_DIRECTORY/`

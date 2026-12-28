@@ -70,7 +70,7 @@ Dat is alles—geen zware frameworks, geen Docker‑gedoe. Gewoon pure Python en
 Allereerst: je hebt de bibliotheek nodig die daadwerkelijk HTML kan parseren en markdown kan genereren. Aspose.HTML is een commercieel pakket, maar biedt een gratis proefversie die meer dan voldoende is voor leren.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Als je werkt binnen een virtuele omgeving (sterk aanbevolen), activeer deze dan voordat je `pip install` uitvoert. Het houdt je globale site‑packages schoon.

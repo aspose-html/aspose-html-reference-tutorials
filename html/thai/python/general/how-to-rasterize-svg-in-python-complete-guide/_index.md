@@ -71,7 +71,7 @@ url: /th/python/general/how-to-rasterize-svg-in-python-complete-guide/
 
 - Python 3.8 หรือใหม่กว่า (ไลบรารีรองรับ 3.6+)
 - สำเนาที่ติดตั้งผ่าน pip ของ **Aspose.HTML for Python via .NET**  
-  (`pip install aspose-html`) – นี่คือ dependency ภายนอกเพียงอย่างเดียว
+  (`pip install aspose-html-net`) – นี่คือ dependency ภายนอกเพียงอย่างเดียว
 - ไฟล์ SVG ที่คุณต้องการ rasterize (กราฟิกเวกเตอร์ใดก็ได้)
 
 เท่านี้เอง ไม่ต้องใช้ชุดเครื่องมือประมวลผลภาพหนัก, ไม่ต้องมีเครื่องมือ CLI ภายนอก เพียง Python และแพ็กเกจเดียว
@@ -84,7 +84,7 @@ url: /th/python/general/how-to-rasterize-svg-in-python-complete-guide/
 
 ```python
 # Install via pip (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the necessary Aspose.HTML classes
 from aspose.html import SVGDocument, ImageSaveOptions

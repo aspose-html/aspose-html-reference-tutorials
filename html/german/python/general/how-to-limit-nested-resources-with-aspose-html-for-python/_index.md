@@ -47,7 +47,7 @@ Dieses Tutorial behandelt alles, was Sie wissen müssen: die erforderlichen Impo
 Bevor Sie beginnen, stellen Sie sicher, dass Sie Folgendes haben:
 
 * Python 3.8 oder neuer installiert.
-* Das **Aspose.HTML for Python via .NET**‑Paket (`aspose.html`) installiert (`pip install aspose-html`).
+* Das **Aspose.HTML for Python via .NET**‑Paket (`aspose.html`) installiert (`pip install aspose-html-net`).
 * Eine lokale Kopie der HTML‑Datei, die Sie laden möchten (z. B. `large_page.html`).
 * Grundlegende Kenntnisse im Umgang mit Python‑Ausnahmebehandlung.
 
@@ -56,7 +56,7 @@ Bevor Sie beginnen, stellen Sie sicher, dass Sie Folgendes haben:
 Zuerst installieren Sie die Bibliothek, falls Sie das noch nicht getan haben:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Importieren Sie anschließend die Klassen, die Sie verwenden werden. Die Klasse `ResourceHandlingOptions` ist der Schlüssel, um **verschachtelte Ressourcen** zu begrenzen, während `HTMLDocument` das eigentliche Laden übernimmt.

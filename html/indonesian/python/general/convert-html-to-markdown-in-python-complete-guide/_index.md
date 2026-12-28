@@ -90,7 +90,7 @@ Langkah pertama. Kita membutuhkan pustaka Aspose.HTML yang menjadi mesin konvers
 ```bash
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tips profesional:** Simpan dependensi Anda dalam file `requirements.txt` sehingga Anda dapat mereplikasi lingkungan nanti:

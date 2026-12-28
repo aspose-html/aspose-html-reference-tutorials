@@ -52,7 +52,7 @@ In this tutorial we’ll walk through a practical example that shows exactly **h
 ## What You’ll Need
 
 - Python 3.8 or newer (the code works with 3.10+ as well)  
-- `aspose.html` package – install it via `pip install aspose-html`  
+- `aspose.html` package – install it via `pip install aspose-html-net`  
 - A simple HTML file you want to transform (we’ll call it `sample.html`)  
 - An IDE or text editor (VS Code, PyCharm, or even a plain `.py` file)
 

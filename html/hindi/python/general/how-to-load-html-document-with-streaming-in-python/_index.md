@@ -68,7 +68,7 @@ url: /hi/python/general/how-to-load-html-document-with-streaming-in-python/
 ## आवश्यकताएँ
 
 * Python 3.8 या उससे नया स्थापित हो।
-* `aspose.html` लाइब्रेरी (`pip install aspose-html`) – यह `HTMLDocument` और `HtmlSaveOptions` प्रदान करती है।
+* `aspose.html` लाइब्रेरी (`pip install aspose-html-net`) – यह `HTMLDocument` और `HtmlSaveOptions` प्रदान करती है।
 * एक डायरेक्टरी जिसमें वह बड़ा HTML फ़ाइल हो जिसे आप काम करना चाहते हैं (उदाहरण के लिए `large.html`).
 
 ये आवश्यकताएँ न्यूनतम हैं, इसलिए आप बड़े HTML दस्तावेज़ को कुशलतापूर्वक लोड करने के मूल तर्क पर ध्यान केंद्रित कर सकते हैं।

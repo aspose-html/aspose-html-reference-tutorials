@@ -43,7 +43,7 @@ HTML’yi Markdown’a dönüştürmek, zengin içeriği hafif, sürüm‑kontro
 ## Gereksinimler
 
 - Python 3.8+ (Aspose.HTML paketi desteklenen herhangi bir sürümde çalışır)
-- `aspose.html` kütüphanesi: `pip install aspose-html` ile kurulur
+- `aspose.html` kütüphanesi: `pip install aspose-html-net` ile kurulur
 - Python fonksiyonları ve dosya yolları hakkında temel bilgi
 - (İsteğe bağlı) Bağımlılıkları izole tutmak için bir sanal ortam
 

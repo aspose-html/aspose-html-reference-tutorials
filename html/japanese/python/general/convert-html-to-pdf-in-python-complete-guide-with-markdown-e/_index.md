@@ -44,7 +44,7 @@ url: /ja/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdo
 開始する前に、以下が揃っていることを確認してください。
 
 * Python 3.8 以上がインストールされていること。
-* `aspose.html` パッケージ (`pip install aspose-html`) – これは公式の Aspose.HTML SDK for Python via .NET です。
+* `aspose.html` パッケージ (`pip install aspose-html-net`) – これは公式の Aspose.HTML SDK for Python via .NET です。
 * 有効な Aspose.HTML ライセンスファイル（評価モードを使用する場合は任意）。  
 * 変換したい HTML ファイル（例: `large_page.html`）。
 
@@ -56,7 +56,7 @@ url: /ja/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdo
 
 ```python
 # Install the SDK (run once in your terminal)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the Aspose.HTML namespace
 from aspose.html import License, HTMLDocument, ResourceHandlingOptions, PdfSaveOptions, MarkdownSaveOptions, Converter

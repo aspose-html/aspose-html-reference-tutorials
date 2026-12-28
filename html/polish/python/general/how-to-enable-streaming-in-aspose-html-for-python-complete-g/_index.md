@@ -38,7 +38,7 @@ W tym samouczku przeprowadzimy Cię krok po kroku przez **ładowanie dokumentu H
 ## Wymagania wstępne
 
 - Python 3.8+ (preferowana najnowsza wersja 3.x)  
-- pakiet `aspose.html` zainstalowany (`pip install aspose-html`)  
+- pakiet `aspose.html` zainstalowany (`pip install aspose-html-net`)  
 - umiarkowana ilość miejsca na dysku dla plików wejściowych i wyjściowych  
 
 Jeśli masz to wszystko, zanurzmy się w temat.
@@ -50,7 +50,7 @@ Jeśli masz to wszystko, zanurzmy się w temat.
 Zanim uruchomisz jakikolwiek kod, potrzebujesz biblioteki. Otwórz terminal i wpisz:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Następnie zaimportuj klasy, których będziemy używać:

@@ -59,7 +59,7 @@ In questo tutorial percorreremo l’intero processo: caricamento di un file HTML
 Prima di iniziare, assicurati di avere:
 
 - Python 3.9+ (l’esempio utilizza la libreria Aspose.HTML per Python, ma i concetti si applicano a qualsiasi API simile)
-- pacchetto `aspose.html` installato (`pip install aspose-html`)
+- pacchetto `aspose.html` installato (`pip install aspose-html-net`)
 - Un file HTML di esempio (lo chiameremo `sample.html`) posizionato in una cartella a cui puoi fare riferimento
 - Un editor di testo o IDE a tua scelta
 

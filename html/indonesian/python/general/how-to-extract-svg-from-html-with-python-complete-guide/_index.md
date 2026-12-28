@@ -56,7 +56,7 @@ Di tutorial ini kami akan menunjukkan secara tepat **bagaimana cara mengekstrak 
 ## Apa yang Anda Butuhkan
 
 * Python 3.8+ (kode menggunakan f‑strings, jadi 3.6+ adalah minimum mutlak)
-* `pip install aspose-html` – pustaka komersial yang mendukung parsing HTML kami
+* `pip install aspose-html-net` – pustaka komersial yang mendukung parsing HTML kami
 * Sebuah folder dengan file `input.html` yang berisi SVG yang ingin Anda ambil
 * Izin menulis ke direktori output (kami akan menyebutnya `YOUR_DIRECTORY`)
 

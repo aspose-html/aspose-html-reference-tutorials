@@ -67,7 +67,7 @@ Chúng tôi sẽ bắt đầu bằng việc thiết lập môi trường, sau đ
 Đầu tiên, để **generate pdf from html** bạn cần gói Aspose.HTML. Mở terminal và chạy:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Nếu bạn đang làm việc trong môi trường ảo (được khuyến nghị mạnh mẽ), hãy kích hoạt nó trước khi cài đặt. Điều này giữ cho các phụ thuộc của bạn gọn gàng và tránh xung đột phiên bản.

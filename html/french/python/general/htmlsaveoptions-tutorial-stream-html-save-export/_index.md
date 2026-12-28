@@ -58,7 +58,7 @@ Avant de commencer, assurez‑vous d'avoir :
 - Le package `aspose.html` (ou toute bibliothèque qui fournit `HTMLSaveOptions`, `HTMLDocument` et `ResourceHandlingOptions`). Installez‑le avec :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - Un grand fichier HTML que vous souhaitez traiter (l’exemple utilise `input.html` dans un dossier nommé `YOUR_DIRECTORY`).  

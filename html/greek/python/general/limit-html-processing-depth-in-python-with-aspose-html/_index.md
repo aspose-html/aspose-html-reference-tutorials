@@ -75,7 +75,7 @@ url: /el/python/general/limit-html-processing-depth-in-python-with-aspose-html/
 Η βιβλιοθήκη διανέμεται μέσω PyPI. Εκτελέστε την παρακάτω εντολή στο τερματικό σας:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Η εγκατάσταση κατεβάζει τα βασικά εγγενή δυαδικά αρχεία για την τρέχουσα πλατφόρμα, έτσι δεν απαιτούνται επιπλέον πακέτα συστήματος.

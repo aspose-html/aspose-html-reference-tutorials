@@ -69,7 +69,7 @@ W tym tutorialu przejdziemy przez wyodrębnianie każdego elementu `<svg>`, **za
 ## Co będzie potrzebne
 
 - Python 3.8 lub nowszy (skrypt używa podpowiedzi typów, więc zalecany jest aktualny interpreter)
-- Biblioteka `aspose.html` dla Pythona (`pip install aspose-html`)
+- Biblioteka `aspose.html` dla Pythona (`pip install aspose-html-net`)
 - Przykładowy plik HTML zawierający co najmniej jeden tag `<svg>` (nazwijmy go `page_with_svgs.html`)
 - Uprawnienia do zapisu w katalogu, w którym mają zostać zapisane wyodrębnione SVG
 
@@ -147,7 +147,7 @@ Połączenie wszystkich elementów daje kompaktowy, gotowy do produkcji skrypt. 
 # -*- coding: utf-8 -*-
 """
 How to extract SVG from HTML and save each graphic as a separate file.
-Requires: aspose-html (pip install aspose-html)
+Requires: aspose-html (pip install aspose-html-net)
 """
 
 from pathlib import Path

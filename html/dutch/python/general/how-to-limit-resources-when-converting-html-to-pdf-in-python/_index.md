@@ -52,7 +52,7 @@ Het hebben van deze vereisten geïnstalleerd zorgt ervoor dat de code zonder ext
 ## Stap 1: Installeer het Aspose.HTML‑pakket
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Het `aspose-html`‑pakket levert de klassen die worden gebruikt voor het laden, configureren en opslaan van documenten. Eenmalig installeren voldoet aan alle latere imports.
@@ -135,7 +135,7 @@ Open `big_page.pdf` in een PDF‑viewer. Je zou de oorspronkelijke paginalay-out
 # -------------------------------------------------------------
 # Full example: limit resources while converting HTML to PDF
 # -------------------------------------------------------------
-# pip install aspose-html   # Run once before execution
+# pip install aspose-html-net   # Run once before execution
 # -------------------------------------------------------------
 
 from aspose.html import HTMLDocument

@@ -39,7 +39,7 @@ In questo tutorial percorreremo i passaggi esatti per **caricare un documento HT
 ## Prerequisiti
 
 - Python 3.8+ (la serie più recente 3.x è preferita)  
-- Pacchetto `aspose.html` installato (`pip install aspose-html`)  
+- Pacchetto `aspose.html` installato (`pip install aspose-html-net`)  
 - Una quantità modesta di spazio su disco per i file di input e output  
 
 Se li hai, immergiamoci.
@@ -51,7 +51,7 @@ Se li hai, immergiamoci.
 Prima che qualsiasi codice venga eseguito è necessaria la libreria. Apri un terminale e digita:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Quindi importa le classi che utilizzeremo:

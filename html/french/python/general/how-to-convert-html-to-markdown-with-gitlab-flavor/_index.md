@@ -74,7 +74,7 @@ Avant de commencer, assurez-vous d'avoir :
 | Exigence | Raison |
 |----------|--------|
 | Python ≥ 3.8 | Nécessaire pour le package Python Aspose.HTML. |
-| `aspose.html` package | Fournit `HTMLDocument`, `MarkdownSaveOptions` et `Converter`. Installez avec `pip install aspose-html`. |
+| `aspose.html` package | Fournit `HTMLDocument`, `MarkdownSaveOptions` et `Converter`. Installez avec `pip install aspose-html-net`. |
 | Un fichier source HTML (par ex., `article.html`) | Le fichier que vous souhaitez convertir. |
 | Permission d'écriture sur le répertoire de sortie | Le script créera `article.md`. |
 
@@ -83,7 +83,7 @@ Avant de commencer, assurez-vous d'avoir :
 ## Installer le package Python Aspose.HTML
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Le package regroupe les binaires natifs pour Windows, macOS et Linux, ainsi aucune bibliothèque système supplémentaire n'est requise.

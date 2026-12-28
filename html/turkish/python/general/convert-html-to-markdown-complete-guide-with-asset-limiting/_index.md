@@ -73,7 +73,7 @@ Harici bir dokümantasyona ihtiyaç yok—kopyala, yapıştır ve çalıştır.
 
 İhtiyacınız olan her şeyi, ön koşullardan kenar‑durum yönetimine kadar ele alacağız:
 
-- **Ön Koşullar** – Python 3.9+, `pip install aspose-html` (veya benzer bir dönüştürücü).  
+- **Ön Koşullar** – Python 3.9+, `pip install aspose-html-net` (veya benzer bir dönüştürücü).  
 - **Adım‑adım kod**; `html_to_md.py` adlı bir dosyaya bırakabilirsiniz.  
 - **Her ayarın neden önemli olduğu**—özellikle **varlıkları nasıl sınırlayacağınızı** yanıtlayan `max_handling_depth` seçeneği.  
 - **Yaygın tuzaklar**; eksik dosyalar, desteklenmeyen etiketler veya istemeden çok fazla varlık çekmek.  
@@ -88,7 +88,7 @@ Hazır mısınız? Hadi başlayalım.
 **HTML belgesini yüklemeden** önce, hem HTML hem de Markdown'ı anlayan bir kütüphane gerekir. Örnekte **Aspose.HTML for Python via .NET** kullanılıyor, ancak benzer API'lere sahip herhangi bir kütüphane (ör. `html2text`, `pandoc`) de iş görür.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro ipucu:** Saf‑Python bir çözüm tercih ediyorsanız, sonraki bölümlerdeki import satırlarını `import html2text` ile değiştirin. Temel kavramlar aynı kalır.

@@ -48,7 +48,7 @@ Innan du börjar, se till att du har:
 * `aspose.html`‑paketet (eller något kompatibelt bibliotek som tillhandahåller `HTMLDocument`, `MarkdownSaveOptions` och `Converter`). Installera det med:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * En HTML‑fil du vill omvandla, t.ex. `doc.html` placerad i en mapp du kan referera till.

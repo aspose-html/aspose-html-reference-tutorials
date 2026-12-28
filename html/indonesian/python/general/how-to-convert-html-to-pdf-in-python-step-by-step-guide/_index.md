@@ -83,7 +83,7 @@ Tidak diperlukan pengalaman sebelumnya dengan Aspose; cukup pengetahuan dasar Py
 Pertama, Anda memerlukan pustaka itu sendiri. Paketnya bernama `aspose-html`. Buka terminal dan jalankan:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Gunakan lingkungan virtual (`python -m venv .venv`) agar dependensi tetap terisolasi dari paket‑paket global Anda.

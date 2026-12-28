@@ -48,7 +48,7 @@ HTML을 **Markdown으로 변환**해야 할 경우, 이 가이드는 **GitLab �
 유일한 외부 종속성은 **Aspose.HTML for Python via .NET**입니다. 다음과 같이 설치합니다:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** `python -c "import aspose.html"` 명령을 실행하여 설치를 확인하세요; 오류가 없으면 패키지가 준비된 것입니다.

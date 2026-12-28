@@ -98,7 +98,7 @@ print(f"✅ Conversion complete: '{output_path}' has been created.")
 Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *Balíček obsahuje nativní binární soubory, takže první instalace může trvat několik sekund.*  
@@ -177,7 +177,7 @@ Converter.convert(input_path, output_path, options)
 |---|---|---|
 | Obrázky se nezobrazují | Relativní cesty `src` ukazují mimo pracovní složku | Použijte absolutní cesty nebo zkopírujte assets do stejného adresáře jako HTML soubor |
 | CSS styly chybí | URL externího stylesheetu je blokováno firewallem | Stáhněte stylesheet lokálně a odkažte na něj relativní cestou |
-| Converter vyhazuje `ImportError` | Aspose.HTML není nainstalováno v aktuálním prostředí | Znovu spusťte `pip install aspose-html` v aktivním virtuálním prostředí |
+| Converter vyhazuje `ImportError` | Aspose.HTML není nainstalováno v aktuálním prostředí | Znovu spusťte `pip install aspose-html-net` v aktivním virtuálním prostředí |
 | PDF je větší, než se očekávalo | Vložené fonty nejsou podmnoženy | Nastavte `options.embed_fonts = False`, pokud potřebujete jen standardní fonty |
 
 **Pro tip:** Při konverzi mnoha souborů najednou obalte volání konverze do bloku `try / except`, abyste zaznamenali selhání bez zastavení celého procesu.

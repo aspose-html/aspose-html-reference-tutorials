@@ -85,7 +85,7 @@ url: /ar/python/general/how-to-limit-recursion-in-html-processing-complete-guide
 | A large HTML file (`big_document.html`) you want to clean | يوضح حد التكرار عمليًا |
 | Write permissions to the output folder | مطلوب لـ `doc.save(...)` |
 
-إذا كان أي من هذه مفقودًا، قم بتثبيت المكتبة باستخدام `pip install aspose.html` (أو الحزمة المناسبة) وستكون جاهزًا للانطلاق.
+إذا كان أي من هذه مفقودًا، قم بتثبيت المكتبة باستخدام `pip install aspose-html-net` (أو الحزمة المناسبة) وستكون جاهزًا للانطلاق.
 
 ---
 

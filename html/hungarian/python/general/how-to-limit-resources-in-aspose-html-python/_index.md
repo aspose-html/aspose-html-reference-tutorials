@@ -70,7 +70,7 @@ Kitérünk arra is, **hogyan állítsuk be a mélységet** az erőforrás‑keze
 - `aspose-html` csomag telepítve:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ha virtuális környezetet használsz (erősen ajánlott), először aktiváld – semmi gond.

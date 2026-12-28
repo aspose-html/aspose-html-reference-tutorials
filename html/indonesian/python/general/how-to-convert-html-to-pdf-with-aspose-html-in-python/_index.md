@@ -55,7 +55,7 @@ Item‑item ini memastikan konversi berjalan tanpa kesalahan izin atau kompatibi
 Langkah pertama menyiapkan lingkungan Anda. Jalankan perintah berikut di terminal Anda:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Wheel `aspose-html` berisi kelas `Converter` yang melakukan konversi. Menginstalnya secara global atau di dalam lingkungan virtual bekerja dengan cara yang sama.

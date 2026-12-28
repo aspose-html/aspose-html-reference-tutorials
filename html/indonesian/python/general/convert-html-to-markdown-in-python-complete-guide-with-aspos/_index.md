@@ -65,7 +65,7 @@ Panduan ini membawa Anda melalui setiap langkah yang diperlukan, mulai dari memu
 - Lisensi Aspose.HTML untuk Python yang aktif (atau percobaan gratis). Instal paket dengan:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - File HTML contoh (`sample.html`) ditempatkan di direktori yang diketahui, misalnya `YOUR_DIRECTORY/`.

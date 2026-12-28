@@ -66,7 +66,7 @@ Trước khi bắt đầu, hãy đảm bảo bạn có:
 * Gói `aspose.html` (hoặc bất kỳ thư viện nào cung cấp `HTMLDocument`, `MarkdownSaveOptions`, và `Converter`). Cài đặt bằng lệnh:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * Một file HTML mẫu (`sample.html`) đặt trong thư mục bạn có thể tham chiếu, ví dụ: `YOUR_DIRECTORY/`.

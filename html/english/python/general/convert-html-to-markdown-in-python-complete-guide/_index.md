@@ -88,7 +88,7 @@ First things first. We need the Aspose.HTML library that powers the conversion e
 ```bash
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Keep your dependencies in a `requirements.txt` so you can recreate the environment later:

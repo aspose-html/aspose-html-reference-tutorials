@@ -63,7 +63,7 @@ Você também aprenderá **como definir o formatador** opções, por que essas c
 * O pacote `aspose.html` (ou qualquer biblioteca que forneça `HTMLDocument`, `MarkdownSaveOptions` e `Converter`). Instale‑o com:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * Um arquivo HTML de exemplo (`sample.html`) colocado em um diretório que você pode referenciar, por exemplo, `YOUR_DIRECTORY/`.

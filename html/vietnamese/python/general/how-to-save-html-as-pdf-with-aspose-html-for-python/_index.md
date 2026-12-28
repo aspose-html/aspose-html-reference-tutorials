@@ -68,7 +68,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 
 * Python 3.8 hoặc mới hơn được cài đặt.
 * Giấy phép Aspose.HTML cho Python đang hoạt động (hoặc khóa dùng thử tạm thời).
-* Gói `aspose-html` đã được cài đặt qua `pip install aspose-html`.
+* Gói `aspose-html` đã được cài đặt qua `pip install aspose-html-net`.
 * Một bản sao cục bộ của tệp HTML bạn muốn chuyển đổi (bài hướng dẫn sử dụng `huge.html` làm ví dụ).
 
 > **Mẹo chuyên nghiệp:** Giữ tệp HTML và PDF đầu ra trong cùng một thư mục để đơn giản hoá việc xử lý đường dẫn, đặc biệt khi thử nghiệm các tệp lớn.

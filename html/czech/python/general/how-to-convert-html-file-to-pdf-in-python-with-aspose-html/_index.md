@@ -54,7 +54,7 @@ Konverzi provádí knihovna `Aspose.HTML`, která parsuje HTML, aplikuje CSS a v
 Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Krok 2: Importujte třídy pro konverzi

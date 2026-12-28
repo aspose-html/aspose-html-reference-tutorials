@@ -70,7 +70,7 @@ Hepsi bu—ağır çerçeveler yok, Docker karmaşası yok. Sadece saf Python ve
 İlk iş olarak: HTML'yi ayrıştırıp markdown üretebilen kütüphaneye ihtiyacınız var. Aspose.HTML ticari bir paket, ancak öğrenme için tamamen yeterli ücretsiz bir deneme sürümü sunar.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Sanal bir ortam içinde çalışıyorsanız (şiddetle tavsiye edilir), `pip install` komutunu çalıştırmadan önce ortamı etkinleştirin. Bu, global site‑paketlerinizi temiz tutar.

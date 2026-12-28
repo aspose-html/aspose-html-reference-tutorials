@@ -42,7 +42,7 @@ url: /zh-hant/python/general/how-to-create-markdown-from-html-using-a-simple-scr
 ## 前置條件
 
 * 已安裝 Python 3.8+（腳本使用 `aspose.html` 套件，但任何具類似 API 的函式庫皆可）。
-* 已安裝 `aspose.html` 套件：`pip install aspose-html`。
+* 已安裝 `aspose.html` 套件：`pip install aspose-html-net`。
 * 你想要轉換的 HTML 檔案，例如位於可參考資料夾中的 `article.html`。
 
 > **專業提示：** 若你偏好使用虛擬環境，可使用 `python -m venv venv` 建立，並在安裝套件前啟用它。
@@ -56,7 +56,7 @@ mkdir markdown_converter
 cd markdown_converter
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 此操作會建立隔離的環境，使 **html to markdown script** 不會與其他專案衝突。安裝完成後，即可開始撰寫轉換程式碼。

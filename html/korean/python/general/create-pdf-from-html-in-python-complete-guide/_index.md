@@ -99,7 +99,7 @@ Aspose 사용 경험은 필요 없으며, 기본적인 Python 지식과 최신 P
 먼저 Aspose.HTML 라이브러리를 설치해야 합니다. 상용 제품이지만 학습 및 프로토타이핑에 충분한 무료 **평가 모드**를 제공합니다.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 가상 환경(강력히 권장) 안에서 작업한다면, 명령을 실행하기 전에 환경을 활성화하세요. 이렇게 하면 의존성을 격리하고 버전 충돌을 방지할 수 있습니다.

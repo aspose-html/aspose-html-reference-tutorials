@@ -69,7 +69,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-in-python-complete-step-by
 首先，你需要安裝官方的 Aspose.HTML 套件。它已將所有繁重的工作（解析、CSS 處理、圖片嵌入）封裝好，讓你不必重新發明輪子。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 使用虛擬環境（`python -m venv venv`）可將相依套件與全域 site‑packages 隔離，避免日後版本衝突。

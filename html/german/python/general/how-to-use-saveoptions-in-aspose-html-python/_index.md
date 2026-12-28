@@ -63,7 +63,7 @@ In diesem Tutorial führen wir Sie durch ein praxisnahes Szenario: Wir nehmen ei
 ## Was Sie benötigen
 
 - **Python 3.8+** (der Code verwendet Typ‑Hinweise, läuft aber auf jeder aktuellen Version)  
-- **Aspose.HTML for Python via .NET** – installieren Sie mit `pip install aspose-html`  
+- **Aspose.HTML for Python via .NET** – installieren Sie mit `pip install aspose-html-net`  
 - Eine **große HTML‑Datei**, die Sie verkleinern oder transformieren möchten (im Beispiel wird `big_page.html` verwendet)  
 - Ein bescheidener Speicherplatz für die Ausgabedatei  
 

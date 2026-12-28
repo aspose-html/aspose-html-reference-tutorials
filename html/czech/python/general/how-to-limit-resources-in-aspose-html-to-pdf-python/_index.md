@@ -72,7 +72,7 @@ V tomto průvodci projdeme kompletním, spustitelným příkladem, který ukazuj
 Nejprve základní věc. Pokud jste tak ještě neučinili, stáhněte balíček z PyPI:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Použijte virtuální prostředí (`python -m venv venv`), aby byly závislosti izolované. Zabrání to konfliktům verzí, zejména pokud pracujete s více PDF knihovnami.

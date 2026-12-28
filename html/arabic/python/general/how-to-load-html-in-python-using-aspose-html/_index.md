@@ -52,7 +52,7 @@ url: /ar/python/general/how-to-load-html-in-python-using-aspose-html/
 قبل أن تتمكن من **load html file python**، قم بتثبيت الحزمة الرسمية من PyPI:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة احترافية:** استخدم بيئة افتراضية (`python -m venv .venv`) للحفاظ على عزل الاعتمادات.

@@ -50,7 +50,7 @@ Mengonversi e‑book adalah tugas yang sering dilakukan oleh pengembang yang mem
 * Paket `aspose.html`, yang dapat Anda instal dengan pip.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Gunakan lingkungan virtual (`python -m venv venv`) untuk menjaga dependensi terisolasi dari proyek lain.

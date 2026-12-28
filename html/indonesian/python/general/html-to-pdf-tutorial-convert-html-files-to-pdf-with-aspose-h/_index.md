@@ -99,7 +99,7 @@ Sebelum kita masuk ke kode, pastikan Anda memiliki hal‑hal berikut:
 Anda dapat menginstal pustaka dengan satu perintah:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Jika Anda bekerja di dalam lingkungan virtual (sangat disarankan), aktifkan terlebih dahulu agar dependensi tetap rapi.

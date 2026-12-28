@@ -85,7 +85,7 @@ Jedinými předpoklady jsou prostředí Python 3 a licenční soubor Aspose.HT
 SDK můžete nainstalovat pomocí pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ---

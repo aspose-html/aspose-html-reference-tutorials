@@ -45,7 +45,7 @@ Pemrosesan HTML sering melibatkan sumber daya eksternal seperti gambar, CSS, ata
 Sebelum memulai, pastikan Anda memiliki:
 
 - Python 3.8 atau yang lebih baru terpasang.
-- Paket `aspose.html` (pasang dengan `pip install aspose-html`).
+- Paket `aspose.html` (pasang dengan `pip install aspose-html-net`).
 - File HTML input yang berada di direktori yang diketahui (misalnya, `YOUR_DIRECTORY/input.html`).
 
 Prasyarat ini memastikan kode dapat berjalan tanpa pengaturan tambahan.
@@ -168,7 +168,7 @@ Variasi ini memungkinkan Anda menyesuaikan **configure html resource handling** 
 
 ## Daftar periksa pemecahan masalah
 
-- **ImportError** – Pastikan `aspose-html` terpasang (`pip install aspose-html`).
+- **ImportError** – Pastikan `aspose-html` terpasang (`pip install aspose-html-net`).
 - **FileNotFoundError** – Periksa kembali bahwa `input_path` mengarah ke file yang ada.
 - **Kehilangan sumber daya yang tidak terduga** – Jika sumber daya menghilang, tingkatkan `max_handling_depth` atau aktifkan flag `handle_*` tertentu.
 - **Kekhawatiran kinerja** – Turunkan kedalaman atau nonaktifkan handler yang tidak diperlukan (misalnya, JavaScript) untuk mempercepat pemrosesan.

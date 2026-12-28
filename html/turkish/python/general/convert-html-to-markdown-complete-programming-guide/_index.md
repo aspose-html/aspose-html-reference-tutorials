@@ -79,7 +79,7 @@ HTML'yi **convert HTML to markdown** yaparken satır içi resimleri kaybetmeden 
 Eğer bunlara zaten sahipseniz, harika. Yoksa, terminalinizi açın ve şu komutu çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Bu tek komut, sahne arkasında ağır işi yapan **Aspose.HTML for Python via .NET** kütüphanesini indirir.

@@ -74,7 +74,7 @@ Todo esto asume que ya tienes un archivo de licencia válido de Aspose.HTML (`As
 Antes de poder **aplicar la licencia Aspose**, la biblioteca subyacente debe estar presente. La forma más fácil es usar `pip` con la rueda Aspose‑HTML que envuelve los ensamblados .NET.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Consejo profesional:** Si trabajas dentro de un entorno virtual (altamente recomendado), actívalo primero. Esto mantiene tus dependencias aisladas y evita conflictos de versiones con otros proyectos.

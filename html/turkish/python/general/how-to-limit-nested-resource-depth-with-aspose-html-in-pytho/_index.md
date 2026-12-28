@@ -75,7 +75,7 @@ Ayrıca bir derinlik sınırı ayarlamanın neden önemli olduğunu öğrenecek,
 Başlamadan önce şunların yüklü olduğundan emin olun:
 
 - Python 3.8 ve üzeri yüklü  
-- `aspose.html` paketi (`pip install aspose-html`)  
+- `aspose.html` paketi (`pip install aspose-html-net`)  
 - Aspose.HTML dönüşüm iş akışı hakkında temel bilgi  
 
 Bu öğeler, aşağıdaki örnekler için tek bağımlılıklardır.

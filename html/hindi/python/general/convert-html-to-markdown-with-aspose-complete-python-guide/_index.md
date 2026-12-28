@@ -86,7 +86,7 @@ Aspose के साथ कोई पूर्व अनुभव आवश्�
 3. `pip` के माध्यम से **Aspose.HTML पैकेज** स्थापित किया गया।  
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 यदि आपको कोई परमिशन एरर मिलता है, तो `--user` जोड़ें या वर्चुअल एनवायरनमेंट का उपयोग करें।

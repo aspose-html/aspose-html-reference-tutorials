@@ -64,14 +64,14 @@ Lépésről lépésre végigvezetünk a SDK telepítésén, néhány kódsor ír
 - Egy HTML fájl, amelyet konvertálni szeretnél (pl. `input.html`).
 - Érvényes Aspose.HTML licenc (opcionális a termeléshez; az ingyenes értékelés teszteléshez működik).
 
-> **Pro tipp:** Ha ezt CI/CD pipeline-ban szeretnéd futtatni, add hozzá a `pip install aspose-html`-t a `requirements.txt`-hez, hogy a függőség automatikusan nyomon legyen követve.
+> **Pro tipp:** Ha ezt CI/CD pipeline-ban szeretnéd futtatni, add hozzá a `pip install aspose-html-net`-t a `requirements.txt`-hez, hogy a függőség automatikusan nyomon legyen követve.
 
 ## 1. lépés: Az Aspose.HTML Python csomag telepítése
 
 Az Aspose egy tisztán Python csomagot biztosít, amely tartalmazza a natív binárisokat Windows, macOS és Linux számára. Telepítsd pip-pel:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A parancs letölti az `aspose-html` wheel-t és az összes szükséges natív DLL/so fájlt. Telepítés után közvetlenül importálhatod a könyvtárat a szkriptedben.

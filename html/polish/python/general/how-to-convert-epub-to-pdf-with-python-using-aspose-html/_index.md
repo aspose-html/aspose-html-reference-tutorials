@@ -52,7 +52,7 @@ Zanim rozpoczniesz, upewnij się, że masz:
 * Pakiet `aspose.html`, który instalujesz przy pomocy pip.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Użyj wirtualnego środowiska (`python -m venv venv`), aby izolować zależności od innych projektów.

@@ -45,7 +45,7 @@ url: /ar/python/general/convert-html-to-markdown-in-python-with-aspose-html/
 ## ما ستحتاجه
 
 - Python 3.8+ (الكود يعمل على 3.9، 3.10، والإصدارات الأحدث)
-- حزمة `aspose.html` – ثبّتها عبر `pip install aspose-html`
+- حزمة `aspose.html` – ثبّتها عبر `pip install aspose-html-net`
 - محرر نصوص أو بيئة تطوير (VS Code، PyCharm، أو حتى المفكرة التقليدية)
 
 هذا كل ما تحتاجه. لا خدمات خارجية، لا تعبيرات regex معقدة. لننطلق مباشرة إلى الكود.
@@ -55,7 +55,7 @@ url: /ar/python/general/convert-html-to-markdown-in-python-with-aspose-html/
 أولاً، احصل على المكتبة من PyPI. افتح الطرفية ونفّذ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 بعد التثبيت، استورد الفئات التي سنحتاجها:

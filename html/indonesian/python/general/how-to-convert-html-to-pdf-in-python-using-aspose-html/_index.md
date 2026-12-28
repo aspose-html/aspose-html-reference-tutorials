@@ -98,7 +98,7 @@ print(f"✅ Conversion complete: '{output_path}' has been created.")
 Buka terminal dan jalankan:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *Paket ini menyertakan binary native, jadi instalasi pertama mungkin memerlukan beberapa detik.*  
@@ -177,7 +177,7 @@ Converter.convert(input_path, output_path, options)
 |---------|----------|--------|
 | Gambar tidak muncul | Path `src` relatif mengarah ke luar folder kerja | Gunakan path absolut atau salin aset ke direktori yang sama dengan file HTML |
 | Gaya CSS hilang | URL stylesheet eksternal diblokir firewall | Unduh stylesheet secara lokal dan referensikan dengan path relatif |
-| Converter melempar `ImportError` | Aspose.HTML belum terinstal di lingkungan saat ini | Jalankan kembali `pip install aspose-html` di dalam lingkungan virtual yang aktif |
+| Converter melempar `ImportError` | Aspose.HTML belum terinstal di lingkungan saat ini | Jalankan kembali `pip install aspose-html-net` di dalam lingkungan virtual yang aktif |
 | PDF lebih besar dari yang diharapkan | Font ter‑embed tidak dipotong (subset) | Setel `options.embed_fonts = False` jika Anda hanya memerlukan font standar |
 
 **Pro tip:** Saat mengonversi banyak file secara batch, bungkus pemanggilan konversi dalam blok `try / except` untuk mencatat kegagalan tanpa menghentikan seluruh proses.

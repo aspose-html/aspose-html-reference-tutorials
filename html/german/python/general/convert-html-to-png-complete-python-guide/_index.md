@@ -42,7 +42,7 @@ In diesem Tutorial führen wir Sie durch ein sauberes, dreischrittiges Python‑
 Bevor wir starten, stellen Sie sicher, dass Sie Folgendes haben:
 
 - Python 3.8+ installiert (der Code funktioniert unter Windows, macOS und Linux)
-- `aspose.html`‑Paket – installieren Sie es mit `pip install aspose-html`
+- `aspose.html`‑Paket – installieren Sie es mit `pip install aspose-html-net`
 - Eine einfache HTML‑Datei, die Sie konvertieren möchten (wir nennen sie `input.html`)
 
 Keine zusätzlichen Systemabhängigkeiten, keine Headless‑Browser. Nur reines Python.

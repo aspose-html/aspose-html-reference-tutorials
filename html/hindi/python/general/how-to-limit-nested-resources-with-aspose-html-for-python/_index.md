@@ -48,7 +48,7 @@ url: /hi/python/general/how-to-limit-nested-resources-with-aspose-html-for-pytho
 शुरू करने से पहले सुनिश्चित करें कि आपके पास है:
 
 * Python 3.8 या उससे नया संस्करण स्थापित हो।
-* **Aspose.HTML for Python via .NET** पैकेज (`aspose.html`) स्थापित हो (`pip install aspose-html`)।
+* **Aspose.HTML for Python via .NET** पैकेज (`aspose.html`) स्थापित हो (`pip install aspose-html-net`)।
 * वह स्थानीय HTML फ़ाइल जिसकी आपको लोडिंग करनी है (उदाहरण के लिए `large_page.html`)।
 * Python में एक्सेप्शन हैंडलिंग की बुनियादी समझ।
 
@@ -57,7 +57,7 @@ url: /hi/python/general/how-to-limit-nested-resources-with-aspose-html-for-pytho
 पहले, यदि अभी तक नहीं किया है तो लाइब्रेरी इंस्टॉल करें:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 फिर उन क्लासेज़ को इम्पोर्ट करें जिनका आप उपयोग करेंगे। `ResourceHandlingOptions` क्लास **नेस्टेड रिसोर्सेज को सीमित** करने की कुंजी है, जबकि `HTMLDocument` वास्तविक लोडिंग करता है।

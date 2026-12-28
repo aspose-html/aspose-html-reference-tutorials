@@ -57,7 +57,7 @@ Dans ce tutoriel, nous allons parcourir la conversion d’un fichier HTML en **f
 ## Prérequis
 
 - Python 3.8 ou plus récent  
-- `aspose.html` package (install via `pip install aspose-html`)  
+- `aspose.html` package (install via `pip install aspose-html-net`)  
 - Un fichier HTML d’entrée (`input.html`) que vous souhaitez traiter  
 - Permission d’écriture sur le répertoire de sortie  
 
@@ -68,7 +68,7 @@ Maintenant, mettons les mains à la pâte.
 Tout d’abord, vous avez besoin de la bibliothèque Aspose.HTML. C’est un produit commercial, mais une version d’essai gratuite suffit pour apprendre.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Une fois installé, importez les classes que nous allons utiliser :

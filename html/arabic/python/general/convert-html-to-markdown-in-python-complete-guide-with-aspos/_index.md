@@ -63,7 +63,7 @@ url: /ar/python/general/convert-html-to-markdown-in-python-complete-guide-with-a
 - رخصة نشطة لـ Aspose.HTML للـ Python (أو نسخة تجريبية مجانية). قم بتثبيت الحزمة باستخدام:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - ملف HTML تجريبي (`sample.html`) موجود في دليل معروف، مثال: `YOUR_DIRECTORY/`.

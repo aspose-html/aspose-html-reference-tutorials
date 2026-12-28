@@ -47,7 +47,7 @@ HTML을 **markdown으로 변환**해야 할 경우, 이 가이드는 Python에�
 시작하기 전에 다음이 준비되어 있는지 확인하세요:
 
 * Python 3.8 이상이 설치되어 있어야 합니다.
-* `aspose.html` 패키지 (`pip install aspose-html`).
+* `aspose.html` 패키지 (`pip install aspose-html-net`).
 * 처리하려는 HTML 파일에 대한 접근 권한.
 * Python 및 HTML DOM 조작에 대한 기본적인 이해.
 

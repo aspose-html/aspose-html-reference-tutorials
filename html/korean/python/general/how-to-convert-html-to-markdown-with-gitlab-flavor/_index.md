@@ -72,7 +72,7 @@ HTML을 **마크다운으로 변환**해야 하는 경우, 이 가이드는 Aspo
 | Requirement | Reason |
 |-------------|--------|
 | Python ≥ 3.8 | Aspose.HTML Python 패키지에 필요합니다. |
-| `aspose.html` package | `HTMLDocument`, `MarkdownSaveOptions`, `Converter`를 제공합니다. `pip install aspose-html` 로 설치합니다. |
+| `aspose.html` package | `HTMLDocument`, `MarkdownSaveOptions`, `Converter`를 제공합니다. `pip install aspose-html-net` 로 설치합니다. |
 | HTML 소스 파일 (예: `article.html`) | 변환하려는 파일입니다. |
 | 출력 디렉터리에 대한 쓰기 권한 | 스크립트가 `article.md`를 생성합니다. |
 
@@ -81,7 +81,7 @@ HTML을 **마크다운으로 변환**해야 하는 경우, 이 가이드는 Aspo
 ## Install the Aspose.HTML Python package
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 이 패키지는 Windows, macOS, Linux용 네이티브 바이너리를 포함하고 있어 추가 시스템 라이브러리가 필요하지 않습니다.

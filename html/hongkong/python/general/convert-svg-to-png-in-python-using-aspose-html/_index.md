@@ -56,7 +56,7 @@ url: /zh-hant/python/general/convert-svg-to-png-in-python-using-aspose-html/
 在終端機或虛擬環境中執行以下指令：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 此套件包含在轉換過程中使用的 `Converter` 與 `SVGDocument` 類別。安裝完成後，您即可直接從 `aspose.html` 命名空間匯入它們。

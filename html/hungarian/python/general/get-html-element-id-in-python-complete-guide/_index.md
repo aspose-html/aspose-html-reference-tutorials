@@ -72,7 +72,7 @@ Ha már valaha másoltál egy HTML részletet egy API válaszból vagy egy fájl
 
 **Előfeltételek**  
 - Python 3.8+ telepítve a gépeden.  
-- Az `aspose-html` csomag (telepítés: `pip install aspose-html`).  
+- Az `aspose-html` csomag (telepítés: `pip install aspose-html-net`).  
 - Alapvető HTML struktúra ismerete – semmi bonyolult, csak címkék és ID‑k.
 
 Ha kényelmesen használod a terminált és tudsz `pip`‑et futtatni, már készen állsz. Merüljünk el.

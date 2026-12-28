@@ -68,7 +68,7 @@ Nếu bạn đã có những thứ này, tuyệt vời—bạn đã sẵn sàng.
 Aspose.HTML là một thư viện thương mại, nhưng nó cung cấp bản dùng thử miễn phí đầy đủ chức năng, rất phù hợp để học. Cài đặt nó qua `pip`:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Sử dụng môi trường ảo (`python -m venv venv && source venv/bin/activate` trên macOS/Linux hoặc `venv\Scripts\activate` trên Windows) để gói không xung đột với các dự án khác.

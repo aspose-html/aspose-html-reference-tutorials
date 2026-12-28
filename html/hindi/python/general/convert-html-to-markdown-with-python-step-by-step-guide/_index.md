@@ -77,7 +77,7 @@ url: /hi/python/general/convert-html-to-markdown-with-python-step-by-step-guide/
 Aspose.HTML उदाहरण में उपयोग किए गए `Converter` क्लास और `MarkdownSaveOptions` प्रदान करता है।
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 पैकेज में सभी नेटिव बाइनरी शामिल हैं, इसलिए अतिरिक्त सिस्टम लाइब्रेरी की आवश्यकता नहीं है।

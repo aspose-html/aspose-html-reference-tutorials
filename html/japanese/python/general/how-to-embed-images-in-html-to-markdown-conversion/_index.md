@@ -56,7 +56,7 @@ url: /ja/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 以下を事前に用意してください。
 
 - Python 3.8 以上がインストールされていること。
-- 有効な Aspose.HTML for Python ライセンス（または無料トライアル）。`pip install aspose-html` でパッケージをインストールできます。
+- 有効な Aspose.HTML for Python ライセンス（または無料トライアル）。`pip install aspose-html-net` でパッケージをインストールできます。
 - 少なくとも 1 つの `<img>` タグを含むサンプル HTML ファイル（例: `page-with-images.html`）。
 - Python スクリプトと仮想環境の基本的な知識。
 
@@ -83,7 +83,7 @@ url: /ja/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 まだインストールしていない場合は、まずライブラリをインストールします。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** 仮想環境 (`python -m venv .venv`) を使用して依存関係を分離すると、他のプロジェクトとのバージョン衝突を防げます。
@@ -179,7 +179,7 @@ print(f"Conversion complete! Markdown saved to: {output_md_path}")
 Complete script: how to embed images during HTML‑to‑Markdown conversion (Python)
 
 Prerequisites:
-- pip install aspose-html
+- pip install aspose-html-net
 - Valid Aspose.HTML license (or use the free trial)
 """
 

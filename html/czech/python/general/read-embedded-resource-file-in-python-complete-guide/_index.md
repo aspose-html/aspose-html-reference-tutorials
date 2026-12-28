@@ -27,7 +27,7 @@ schemas:
   steps:
   - name: Prerequisites
     text: '- Python 3.6+ (the code works on 3.8, 3.10, and even 3.11). - The `aspose.html`
-      package installed (`pip install aspose-html`). - A valid `license.lic` file
+      package installed (`pip install aspose-html-net`). - A valid `license.lic` file
       placed under `your_package/resources/`. - Basic familiarity with packaging a
       Python module (i.e., `setup.py` or `pyproject.toml`).'
   - name: Why `pkgutil.get_data`?
@@ -89,7 +89,7 @@ V tomto tutoriálu projdeme konkrétní příklad: načtení licence Aspose.HTML
 ### Předpoklady
 
 - Python 3.6+ (kód funguje na 3.8, 3.10 a dokonce i 3.11).
-- Balíček `aspose.html` nainstalován (`pip install aspose-html`).
+- Balíček `aspose.html` nainstalován (`pip install aspose-html-net`).
 - Platný soubor `license.lic` umístěný v `your_package/resources/`.
 - Základní povědomí o balíčkování Python modulu (např. `setup.py` nebo `pyproject.toml`).
 

@@ -69,7 +69,7 @@ Hepsi bu. Ağır PDF yazıcıları yok, harici hizmetler yok—sadece saf Python
 İlk olarak. **generate pdf from html** yapmak için Aspose.HTML paketine ihtiyacınız var. Bir terminal açın ve şu komutu çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro ipucu:** Sanal bir ortamda çalışıyorsanız (şiddetle tavsiye edilir), kurulumdan önce etkinleştirin. Bu, bağımlılıkları düzenli tutar ve sürüm çakışmalarını önler.

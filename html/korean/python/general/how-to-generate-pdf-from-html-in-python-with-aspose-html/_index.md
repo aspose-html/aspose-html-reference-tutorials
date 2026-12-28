@@ -72,7 +72,7 @@ HTML을 PDF로 생성하는 것은 보고서, 청구서, 아카이브 등에서 
 Aspose.HTML for Python은 PyPI를 통해 배포됩니다. `pip`으로 설치하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 이 패키지는 `aspose.html` 모듈과 렌더링에 필요한 모든 네이티브 바이너리를 포함합니다. 동일한 Python 인터프리터를 대상으로 하는 모든 프로젝트에서 한 번만 설치하면 충분합니다.

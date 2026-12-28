@@ -103,7 +103,7 @@ url: /el/python/general/create-pdf-from-html-with-python-full-aspose-html-guide/
 Πρώτα απ' όλα—ας εγκαταστήσουμε τη βιβλιοθήκη στον υπολογιστή σας. Ανοίξτε ένα τερματικό και εκτελέστε:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Χρησιμοποιήστε ένα εικονικό περιβάλλον (`python -m venv venv`) για να διατηρείτε τις εξαρτήσεις οργανωμένες, ειδικά αν διαχειρίζεστε πολλαπλά έργα.

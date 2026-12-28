@@ -56,7 +56,7 @@ Dans ce tutoriel, nous allons parcourir **comment charger une licence** en indiq
 
 ## Ce dont vous avez besoin
 
-- **Aspose.HTML for Python via .NET** installé (`pip install aspose-html-python-via-net`).  
+- **Aspose.HTML for Python via .NET** installé (`pip install aspose-html-net`).  
 - Un fichier de licence **Aspose.HTML valide** (`Aspose.HTML.Python.via.NET.lic`).  
 - Python 3.8+ (la même version que vous utilisez pour votre projet).  
 - Un accès pour définir des variables d’environnement sur votre OS (Windows, macOS ou Linux).  

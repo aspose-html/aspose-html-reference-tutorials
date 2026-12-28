@@ -64,7 +64,7 @@ url: /zh-hant/python/general/how-to-save-html-as-pdf-with-aspose-html-for-python
 
 * 已安裝 Python 3.8 或更新版本。
 * 有效的 Aspose.HTML for Python 授權（或臨時評估金鑰）。
-* 已透過 `pip install aspose-html` 安裝 `aspose-html` 套件。
+* 已透過 `pip install aspose-html-net` 安裝 `aspose-html` 套件。
 * 您想要轉換的 HTML 檔案的本機副本（本教學使用 `huge.html` 作為範例檔案）。
 
 > **Pro tip:** 為簡化路徑處理，特別是在測試大型檔案時，請將 HTML 檔案與輸出 PDF 放在同一目錄中。

@@ -44,7 +44,7 @@ url: /th/python/general/how-to-create-markdown-from-html-using-a-simple-script/
 ก่อนเริ่มทำงาน ให้ตรวจสอบว่าคุณมี:
 
 * Python 3.8+ ติดตั้งอยู่ (สคริปต์ใช้แพ็กเกจ `aspose.html` แต่ไลบรารีใด ๆ ที่มี API คล้ายกันก็ใช้งานได้)
-* แพ็กเกจ `aspose.html` ติดตั้งแล้ว: `pip install aspose-html`
+* แพ็กเกจ `aspose.html` ติดตั้งแล้ว: `pip install aspose-html-net`
 * ไฟล์ HTML ที่ต้องการแปลง เช่น `article.html` อยู่ในโฟลเดอร์ที่คุณอ้างอิงได้
 
 > **Pro tip:** หากคุณต้องการใช้ virtual environment ให้สร้างด้วยคำสั่ง `python -m venv venv` แล้วเปิดใช้งานก่อนติดตั้งแพ็กเกจ
@@ -58,7 +58,7 @@ mkdir markdown_converter
 cd markdown_converter
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 การทำเช่นนี้จะสร้างสภาพแวดล้อมแยกจากโครงการอื่น ๆ เพื่อให้ **สคริปต์ html to markdown** ไม่ขัดแย้งกับโปรเจกต์อื่น หลังจากติดตั้งเสร็จ คุณพร้อมที่จะเขียนโค้ดแปลงแล้ว

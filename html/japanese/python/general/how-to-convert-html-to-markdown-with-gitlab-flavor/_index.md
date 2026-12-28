@@ -69,7 +69,7 @@ HTMLを**markdownに変換**する必要がある場合、このガイドではA
 | 要件 | 理由 |
 |------|------|
 | Python ≥ 3.8 | Aspose.HTML Pythonパッケージに必要です。 |
-| `aspose.html` package | `HTMLDocument`、`MarkdownSaveOptions`、`Converter`を提供します。`pip install aspose-html`でインストールしてください。 |
+| `aspose.html` package | `HTMLDocument`、`MarkdownSaveOptions`、`Converter`を提供します。`pip install aspose-html-net`でインストールしてください。 |
 | HTMLソースファイル（例：`article.html`） | 変換したいファイルです。 |
 | 出力ディレクトリへの書き込み権限 | スクリプトは`article.md`を作成します。 |
 
@@ -78,7 +78,7 @@ HTMLを**markdownに変換**する必要がある場合、このガイドではA
 ## Install the Aspose.HTML Python package
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 このパッケージにはWindows、macOS、Linux用のネイティブバイナリが同梱されているため、追加のシステムライブラリは不要です。

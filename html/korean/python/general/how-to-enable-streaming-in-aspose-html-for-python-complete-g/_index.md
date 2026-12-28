@@ -37,7 +37,7 @@ url: /ko/python/general/how-to-enable-streaming-in-aspose-html-for-python-comple
 ## Prerequisites
 
 - Python 3.8+ (가능하면 최신 3.x 버전)  
-- `aspose.html` 패키지 설치 (`pip install aspose-html`)  
+- `aspose.html` 패키지 설치 (`pip install aspose-html-net`)  
 - 입력·출력 파일을 위한 적당한 디스크 공간  
 
 위 조건을 갖췄다면 바로 시작해 보세요.
@@ -49,7 +49,7 @@ url: /ko/python/general/how-to-enable-streaming-in-aspose-html-for-python-comple
 코드를 실행하기 전에 라이브러리를 먼저 설치해야 합니다. 터미널을 열고 다음을 입력하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 그 다음 사용할 클래스를 임포트합니다:

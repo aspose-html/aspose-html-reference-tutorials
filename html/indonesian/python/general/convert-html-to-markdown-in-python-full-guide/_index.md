@@ -71,7 +71,7 @@ Jika Anda sudah memiliki semua ini, bagus—Anda siap memulai. Jika belum, unduh
 Aspose.HTML adalah pustaka komersial, tetapi menyediakan trial gratis yang berfungsi penuh dan sangat cocok untuk belajar. Instal melalui `pip`:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Gunakan lingkungan virtual (`python -m venv venv && source venv/bin/activate` pada macOS/Linux atau `venv\Scripts\activate` pada Windows) agar paket tidak bentrok dengan proyek lain.

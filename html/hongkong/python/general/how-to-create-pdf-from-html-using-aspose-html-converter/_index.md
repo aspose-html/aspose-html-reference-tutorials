@@ -74,7 +74,7 @@ url: /zh-hant/python/general/how-to-create-pdf-from-html-using-aspose-html-conve
 Aspose HTML Converter 以 NuGet 套件形式發布，透過 `pythonnet` 橋接執行。一次指令即可安裝 `aspose.html` 與 `pythonnet`：
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 執行此指令會下載函式庫、註冊 .NET 執行環境，並讓 `aspose.html` Python 套件可供使用。若遇到權限錯誤，請加上 `--user` 或在虛擬環境中執行指令。
@@ -196,7 +196,7 @@ for filename in os.listdir(folder):
 * **專業提示**：腳本若以排程方式執行，請務必使用絕對路徑。相對路徑在工作目錄變更時可能失效。  
 * **陷阱**：若 HTML 參照的外部資源（字型、圖片）位於私有網路，且腳本無法存取網路，轉換將失敗。請事先下載這些資源或以 data URI 方式嵌入。  
 * **專業提示**：對於大型文件，可設定 `pdf_options.optimize_output = True` 以在不犧牲品質的前提下減少檔案大小。  
-* **陷阱**：使用過舊的 Aspose HTML 版本可能導致渲染差異。請使用 `pip install -U aspose.html` 保持函式庫為最新版本。
+* **陷阱**：使用過舊的 Aspose HTML 版本可能導致渲染差異。請使用 `pip install -U aspose-html-net` 保持函式庫為最新版本。
 
 ## 結論
 

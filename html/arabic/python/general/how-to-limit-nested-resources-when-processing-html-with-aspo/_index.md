@@ -91,7 +91,7 @@ url: /ar/python/general/how-to-limit-nested-resources-when-processing-html-with-
 # ---------------------------------------------------------
 # Step 0: Install the Aspose.HTML package (if not already)
 # ---------------------------------------------------------
-# pip install aspose-html
+# pip install aspose-html-net
 
 # ---------------------------------------------------------
 # Step 1: Import the required classes

@@ -81,7 +81,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một giải pháp thực tế
 ### Yêu Cầu Trước
 
 - Python 3.8 trở lên đã được cài đặt.  
-- Gói Aspose.HTML cho Python (`pip install aspose-html`).  
+- Gói Aspose.HTML cho Python (`pip install aspose-html-net`).  
 - Một bản sao cục bộ của tệp HTML bạn muốn xử lý (ví dụ, `big_site.html`).  
 - Kiến thức cơ bản về lập trình Python (không yêu cầu kiến thức nâng cao).
 
@@ -224,7 +224,7 @@ Mở tệp đã tạo trong trình duyệt — bạn sẽ nhận thấy các CSS
 | **Nhập khẩu vòng** | CSS A nhập B, B lại nhập A lại, gây vòng lặp vô hạn. | Aspose.HTML phát hiện các vòng lặp, nhưng đặt `max_handling_depth` thấp (ví dụ, 2) sẽ ngăn xử lý vượt mức. |
 | **Hình ảnh nhúng lớn** | Nếu bạn sau này bật `opts.embed_images = True`, các hình ảnh lớn sẽ làm tăng kích thước tệp. | Thay đổi kích thước hoặc nén hình ảnh trước khi nhúng, hoặc giữ chúng ở dạng ngoại vi. |
 | **Dấu phân tách đường dẫn không đúng** | Sử dụng dấu gạch chéo ngược Windows (`\`) mà không dùng raw string dẫn đến lỗi ký tự escape. | Sử dụng raw strings (`r"C:\path\file.html"`) hoặc dấu gạch chéo (`/`). |
-| **Phiên bản không khớp** | Các phiên bản cũ của Aspose.HTML không có `max_handling_depth`. | Nâng cấp bằng `pip install --upgrade aspose-html`. |
+| **Phiên bản không khớp** | Các phiên bản cũ của Aspose.HTML không có `max_handling_depth`. | Nâng cấp bằng `pip install --upgrade aspose-html-net`. |
 
 ### Khi Nên Tăng `max_handling_depth`
 

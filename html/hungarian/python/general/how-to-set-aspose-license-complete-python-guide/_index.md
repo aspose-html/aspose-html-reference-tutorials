@@ -77,7 +77,7 @@ Ebben az útmutatóban végigvezetünk minden szükséges lépésen, hogy a **As
 
 ## Előfeltételek
 
-- **Aspose.HTML for Python via .NET** telepítve (`pip install aspose-html`).
+- **Aspose.HTML for Python via .NET** telepítve (`pip install aspose-html-net`).
 - Érvényes **Aspose.HTML .NET licencfájl** (`Aspose.HTML.Python.via.NET.lic`).
 - .NET futtatókörnyezet, amely kompatibilis a csomaggal (általában .NET 6+ Windows, macOS vagy Linux rendszereken).
 - Alapvető Python ismeretek és egy tetszőleges IDE vagy szerkesztő.

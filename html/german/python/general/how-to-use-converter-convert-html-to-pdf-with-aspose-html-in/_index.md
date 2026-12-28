@@ -49,13 +49,13 @@ Bevor wir loslegen, stellen Sie sicher, dass Sie Folgendes haben:
 
 * Python 3.8+ installiert (der Code verwendet Typ‑Hints, funktioniert aber auch mit früheren 3.x‑Versionen).  
 * Eine aktive Aspose.HTML‑Lizenz für Python (Sie können mit einer kostenlosen Testversion beginnen).  
-* Das Aspose.HTML‑Paket installiert via `pip install aspose-html`.  
+* Das Aspose.HTML‑Paket installiert via `pip install aspose-html-net`.  
 * Eine lokale HTML‑Datei, die Sie konvertieren möchten (im Beispiel wird `huge_page.html` verwendet).  
 
 Wenn Sie das Paket noch nicht installiert haben, führen Sie aus:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Das war's – nichts Weiteres erforderlich.

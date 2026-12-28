@@ -62,7 +62,7 @@ In this tutorial we’ll walk through a real‑world scenario: taking a bulky HT
 ## What You’ll Need
 
 - **Python 3.8+** (the code uses type hints but runs on any recent version)  
-- **Aspose.HTML for Python via .NET** – install with `pip install aspose-html`  
+- **Aspose.HTML for Python via .NET** – install with `pip install aspose-html-net`  
 - A **large HTML file** you want to shrink or transform (the example uses `big_page.html`)  
 - A modest amount of disk space for the output file  
 

@@ -67,7 +67,7 @@ url: /th/python/general/how-to-convert-html-file-to-pdf-with-python-step-by-step
 สิ่งแรกที่คุณต้องการคือแพ็กเกจ Aspose.HTML อย่างเป็นทางการ ให้รันคำสั่งต่อไปนี้ในเทอร์มินัลของคุณ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 แพ็กเกจนี้รวมคลาส `Converter` ที่ทำหน้าที่แปลงโค้ด HTML ให้เป็นเอกสาร PDF

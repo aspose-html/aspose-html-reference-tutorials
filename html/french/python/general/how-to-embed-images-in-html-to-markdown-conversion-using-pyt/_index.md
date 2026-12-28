@@ -67,7 +67,7 @@ Intégrer les images en Base64 élimine les dépendances de fichiers externes, c
 
 > **Pré-requis**  
 > • Python 3.8+ installé  
-> • package `aspose.html` (`pip install aspose-html`)  
+> • package `aspose.html` (`pip install aspose-html-net`)  
 > • Un fichier HTML local (`sample.html`) contenant au moins une balise `<img>`  
 
 À la fin de ce guide, vous pourrez exécuter un script qui produit `embedded_images.md`, un fichier Markdown avec chaque image déjà intégrée sous forme d'URI de données Base64.

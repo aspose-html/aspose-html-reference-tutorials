@@ -58,7 +58,7 @@ url: /hi/python/general/set-license-path-aspose-html-in-python-complete-guide/
 SDK PyPI के माध्यम से वितरित किया जाता है। अपने टर्मिनल या कमांड प्रॉम्प्ट में निम्न कमांड चलाएँ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 यह कमांड नवीनतम **Aspose HTML SDK** संस्करण को पुल करता है, जिसमें बाद में ट्यूटोरियल में उपयोग किया गया `License` क्लास शामिल है।

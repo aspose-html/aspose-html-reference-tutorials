@@ -94,7 +94,7 @@ Open a terminal (or PowerShell) and run:
 ```bash
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Conservez l'environnement virtuel isolé ; cela évite les conflits de versions lorsque vous ajoutez plus tard d'autres bibliothèques PDF.

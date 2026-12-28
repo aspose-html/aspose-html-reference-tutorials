@@ -47,7 +47,7 @@ HTML を **markdown に変換** したい場合、このガイドでは Python �
 開始する前に、以下が揃っていることを確認してください。
 
 * Python 3.8 以上がインストールされていること。
-* `aspose.html` パッケージ (`pip install aspose-html`) が利用可能であること。
+* `aspose.html` パッケージ (`pip install aspose-html-net`) が利用可能であること。
 * 処理対象となる HTML ファイルにアクセスできること。
 * Python と HTML DOM 操作の基本的な知識があること。
 

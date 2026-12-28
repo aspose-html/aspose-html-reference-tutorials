@@ -47,7 +47,7 @@ Wir gehen Schritt für Schritt durch das Laden einer HTML‑Datei, das Konfiguri
 * Das `aspose.html`‑Paket (oder eine kompatible Bibliothek, die `HTMLDocument`, `MarkdownSaveOptions` und `Converter` bereitstellt). Installieren Sie es mit:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * Eine HTML‑Datei, die Sie umwandeln möchten, z. B. `doc.html`, in einem Ordner, auf den Sie verweisen können.

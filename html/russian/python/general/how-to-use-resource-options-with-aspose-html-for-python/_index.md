@@ -82,7 +82,7 @@ url: /ru/python/general/how-to-use-resource-options-with-aspose-html-for-python/
 ## Требования
 
 * Python 3.8 или новее.
-* Пакет Aspose.HTML for Python (`aspose-html`) установлен (`pip install aspose-html`).
+* Пакет Aspose.HTML for Python (`aspose-html`) установлен (`pip install aspose-html-net`).
 * Пример HTML‑файла (например, `bigpage.html`), содержащий вложенные ресурсы.
 * Базовое знакомство с синтаксисом Python и объектно‑ориентированным программированием.
 

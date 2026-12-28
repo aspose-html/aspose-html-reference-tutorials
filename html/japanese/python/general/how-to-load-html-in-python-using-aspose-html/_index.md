@@ -60,7 +60,7 @@ Before you can **load html file python**, install the official package from PyPI
 **load html file python** を実行できるようになる前に、公式パッケージを PyPI からインストールします。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** 仮想環境 (`python -m venv .venv`) を使用して依存関係を分離しましょう。

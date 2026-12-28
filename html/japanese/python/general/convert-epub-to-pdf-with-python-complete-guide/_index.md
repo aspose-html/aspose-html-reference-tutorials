@@ -64,7 +64,7 @@ Aspose の事前知識は不要です。Python とファイル I/O の基本が�
 
 ```bash
 # Install the package from PyPI
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** 仮想環境内で作業している場合（強く推奨）、まず仮想環境を有効化してください。これによりプロジェクトの依存関係が分離され、将来のアップグレードが楽になります。

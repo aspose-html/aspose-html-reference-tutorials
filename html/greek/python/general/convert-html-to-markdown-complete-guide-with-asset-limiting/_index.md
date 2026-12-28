@@ -73,7 +73,7 @@ url: /el/python/general/convert-html-to-markdown-complete-guide-with-asset-limit
 
 Θα καλύψουμε όλα όσα χρειάζεστε, από προαπαιτούμενα μέχρι διαχείριση edge‑case:
 
-- **Prerequisites** – Python 3.9+, `pip install aspose-html` (ή οποιονδήποτε παρόμοιο μετατροπέα).  
+- **Prerequisites** – Python 3.9+, `pip install aspose-html-net` (ή οποιονδήποτε παρόμοιο μετατροπέα).  
 - **Step‑by‑step code** που μπορείτε να τοποθετήσετε σε ένα αρχείο με όνομα `html_to_md.py`.  
 - **Γιατί κάθε ρύθμιση είναι σημαντική**—ιδιαίτερα η επιλογή `max_handling_depth` που απαντά στο **πώς να περιορίσετε τα assets**.  
 - **Συνηθισμένα προβλήματα** όπως ελλιπή αρχεία, μη υποστηριζόμενα tags ή τυχαία λήψη υπερβολικών assets.  
@@ -88,7 +88,7 @@ url: /el/python/general/convert-html-to-markdown-complete-guide-with-asset-limit
 Πριν μπορέσουμε να **φορτώσουμε HTML έγγραφο**, χρειαζόμαστε μια βιβλιοθήκη που καταλαβαίνει τόσο HTML όσο και Markdown. Το παράδειγμα χρησιμοποιεί **Aspose.HTML for Python via .NET**, αλλά οποιαδήποτε βιβλιοθήκη με παρόμοιες API (π.χ., `html2text`, `pandoc`) θα λειτουργήσει.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Αν προτιμάτε μια λύση μόνο‑Python, αντικαταστήστε τις δηλώσεις import στις επόμενες ενότητες με `import html2text`. Οι βασικές έννοιες παραμένουν ίδιες.

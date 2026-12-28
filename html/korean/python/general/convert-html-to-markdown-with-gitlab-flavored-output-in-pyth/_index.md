@@ -65,7 +65,7 @@ HTML을 **markdown으로 변환**해야 할 경우, 이 가이드는 완전하�
 ## 필요 사항
 
 - Python 3.9 이상  
-- `aspose-html` 패키지 (`pip install aspose-html`)  
+- `aspose-html` 패키지 (`pip install aspose-html-net`)  
 - 변환하려는 로컬 HTML 파일 (예: `large_page.html`)
 
 추가 빌드 도구나 외부 변환기가 필요하지 않습니다.

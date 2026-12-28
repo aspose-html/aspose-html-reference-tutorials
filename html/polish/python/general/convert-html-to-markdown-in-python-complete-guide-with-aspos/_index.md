@@ -64,7 +64,7 @@ Poradnik przeprowadza Cię przez każdy wymagany krok, od wczytania dokumentu ź
 - Aktywna licencja Aspose.HTML for Python (lub darmowa wersja próbna). Zainstaluj pakiet za pomocą:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - Przykładowy plik HTML (`sample.html`) umieszczony w znanym katalogu, np. `YOUR_DIRECTORY/`.

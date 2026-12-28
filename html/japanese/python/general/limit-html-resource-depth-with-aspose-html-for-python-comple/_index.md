@@ -75,7 +75,7 @@ Python でウェブページを変換または処理する際に **HTML リソ�
 これらに心当たりがない場合は、一度公式の Aspose.HTML for Python パッケージを取得してください。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ---

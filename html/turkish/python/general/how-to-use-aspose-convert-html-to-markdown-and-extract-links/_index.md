@@ -56,7 +56,7 @@ Bu öğreticide bir HTML dosyasını **markdown dosyasına** dönüştürmeyi ad
 ## Önkoşullar
 
 - Python 3.8 veya daha yeni  
-- `aspose.html` paketi (`pip install aspose-html` ile kurulur)  
+- `aspose.html` paketi (`pip install aspose-html-net` ile kurulur)  
 - İşlemek istediğiniz bir giriş HTML dosyası (`input.html`)  
 - Çıktı dizinine yazma izni  
 
@@ -67,7 +67,7 @@ Bu öğreticide bir HTML dosyasını **markdown dosyasına** dönüştürmeyi ad
 İlk olarak, Aspose.HTML kütüphanesine ihtiyacınız var. Bu ticari bir ürün, ancak ücretsiz deneme sürümü öğrenmek için gayet yeterli.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Kurulduktan sonra, kullanacağımız sınıfları içe aktarın:

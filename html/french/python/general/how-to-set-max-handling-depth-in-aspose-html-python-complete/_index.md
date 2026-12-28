@@ -76,7 +76,7 @@ Aucune expérience préalable avec Aspose.HTML n'est requise — juste une confi
 ## Prérequis
 
 1. Python 3.8 ou une version plus récente installé sur votre machine.  
-2. Le package Aspose.HTML pour Python via .NET (`aspose-html`) installé (`pip install aspose-html`).  
+2. Le package Aspose.HTML pour Python via .NET (`aspose-html`) installé (`pip install aspose-html-net`).  
 3. Un fichier HTML d'exemple (par ex., `big_page.html`) contenant les ressources imbriquées que vous souhaitez contrôler.  
 
 Si vous avez déjà tout cela, super — plongeons‑nous.

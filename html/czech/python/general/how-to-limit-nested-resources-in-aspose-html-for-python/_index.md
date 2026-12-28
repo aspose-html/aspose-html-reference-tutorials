@@ -29,7 +29,7 @@ schemas:
   steps:
   - name: Prerequisites
     text: '* Python 3.8 or newer. * Aspose.HTML for Python installed (`pip install
-      aspose-html`). * A local HTML file that includes multiple levels of linked resources
+      aspose-html-net`). * A local HTML file that includes multiple levels of linked resources
       (e.g., CSS → @import → more CSS).'
   - name: Common patterns that trigger recursion
     text: '| Pattern | Why it recurses | How the depth limit helps | |---------|----------------|---------------------------|
@@ -67,7 +67,7 @@ V následujících sekcích se dozvíte, proč je omezení vnořených zdrojů d
 ### Předpoklady
 
 * Python 3.8 nebo novější.
-* Aspose.HTML pro Python nainstalovaný (`pip install aspose-html`).
+* Aspose.HTML pro Python nainstalovaný (`pip install aspose-html-net`).
 * Lokální HTML soubor, který obsahuje více úrovní propojených zdrojů (např. CSS → @import → další CSS).
 
 ---

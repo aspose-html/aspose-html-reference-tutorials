@@ -67,7 +67,7 @@ Než se ponoříme dál, ujistěte se, že máte:
 1. **Python 3.8+** nainstalovaný (knihovna funguje s libovolným moderním interpretem).
 2. **Aspose.HTML for Python via .NET** nainstalovaný. Můžete jej získat pomocí:
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 3. Vstupní HTML soubor (např. `input.html`) umístěný ve složce, na kterou můžete odkazovat.
 

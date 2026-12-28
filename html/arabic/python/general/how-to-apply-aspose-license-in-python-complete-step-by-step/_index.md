@@ -73,7 +73,7 @@ url: /ar/python/general/how-to-apply-aspose-license-in-python-complete-step-by-s
 قبل أن تتمكن من **تطبيق ترخيص Aspose**، يجب أن تكون المكتبة الأساسية موجودة. أسهل طريقة هي استخدام `pip` مع حزمة Aspose‑HTML التي تغلف تجميعات .NET.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة احترافية:** إذا كنت تعمل داخل بيئة افتراضية (مستحسن جدًا)، فعّلها أولًا. هذا يحافظ على عزل الاعتمادات ويتجنب تضارب الإصدارات مع مشاريع أخرى.

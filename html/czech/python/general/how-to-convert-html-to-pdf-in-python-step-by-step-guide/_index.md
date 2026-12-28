@@ -82,7 +82,7 @@ Předchozí zkušenost s Aspose není vyžadována; stačí základní znalost P
 Nejprve potřebujete samotnou knihovnu. Balíček se jmenuje `aspose-html`. Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Použijte virtuální prostředí (`python -m venv .venv`), aby závislost zůstala izolovaná od vašich globálních site‑packages.

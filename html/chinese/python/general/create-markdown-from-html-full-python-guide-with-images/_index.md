@@ -77,7 +77,7 @@ url: /zh/python/general/create-markdown-from-html-full-python-guide-with-images/
 - 包含待转换 HTML 的文件夹。  
 - 对 Python 的 import 机制有基本了解。
 
-如果上述任意一点不熟悉，请先暂停，使用 PyPI 安装库 (`pip install aspose-html`) 并从 Aspose 官网获取试用密钥。准备好后，继续下面的步骤。
+如果上述任意一点不熟悉，请先暂停，使用 PyPI 安装库 (`pip install aspose-html-net`) 并从 Aspose 官网获取试用密钥。准备好后，继续下面的步骤。
 
 ---
 
@@ -86,7 +86,7 @@ url: /zh/python/general/create-markdown-from-html-full-python-guide-with-images/
 在能够 **convert html with images** 之前，需要确保库已在你的环境中。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 安装完成后，创建一个小项目文件夹：

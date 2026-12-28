@@ -45,7 +45,7 @@ HTMLファイルの読み込み、変換オプションの設定、そして最�
 * `aspose.html` パッケージ（または `HTMLDocument`、`MarkdownSaveOptions`、`Converter` を提供する互換ライブラリ）。以下でインストールします。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * 変換したいHTMLファイル（例: `doc.html`）を、参照可能なフォルダーに配置しておくこと。

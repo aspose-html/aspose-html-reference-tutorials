@@ -89,7 +89,7 @@ Trước khi bắt đầu, hãy chắc chắn bạn có:
 | Một tệp HTML lớn (`big_document.html`) mà bạn muốn làm sạch | Minh họa giới hạn đệ quy trong thực tế |
 | Quyền ghi vào thư mục đầu ra | Cần thiết cho `doc.save(...)` |
 
-Nếu thiếu bất kỳ mục nào, hãy cài đặt thư viện bằng `pip install aspose.html` (hoặc gói tương ứng) và bạn sẽ sẵn sàng.
+Nếu thiếu bất kỳ mục nào, hãy cài đặt thư viện bằng `pip install aspose-html-net` (hoặc gói tương ứng) và bạn sẽ sẵn sàng.
 
 ---
 

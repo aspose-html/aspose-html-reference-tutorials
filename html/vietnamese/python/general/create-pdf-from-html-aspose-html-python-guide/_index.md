@@ -73,7 +73,7 @@ Nếu bạn đã từng nhìn vào một báo cáo HTML khổng lồ và tự h�
 Đầu tiên, lấy thư viện từ PyPI. Mở terminal và chạy:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Nếu bạn đang sử dụng môi trường ảo (được khuyến nghị mạnh mẽ), hãy kích hoạt nó trước khi cài đặt. Điều này đảm bảo dự án của bạn gọn gàng và không xung đột với các gói khác.

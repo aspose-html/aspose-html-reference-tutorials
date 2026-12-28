@@ -66,7 +66,7 @@ In this tutorial we’ll walk through the exact steps to **convert html to pdf**
 Először is—szerezzük be a könyvtárat a gépedre.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Most importáld a `Converter` osztályt a szkriptedbe.

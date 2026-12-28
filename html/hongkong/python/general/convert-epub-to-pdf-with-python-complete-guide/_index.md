@@ -65,7 +65,7 @@ url: /zh-hant/python/general/convert-epub-to-pdf-with-python-complete-guide/
 
 ```bash
 # Install the package from PyPI
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **小技巧：** 若你在虛擬環境中工作（強烈建議），請先啟動該環境。這樣可以讓專案相依性彼此隔離，未來升級也更輕鬆。

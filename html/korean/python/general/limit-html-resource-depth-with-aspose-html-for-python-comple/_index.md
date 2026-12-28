@@ -74,7 +74,7 @@ Python에서 웹 페이지를 변환하거나 처리할 때 **HTML 리소스 깊
 위 항목 중 익숙하지 않은 것이 있다면, 잠시 멈추고 공식 Aspose.HTML for Python 패키지를 받아 주세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## 1단계: Aspose.HTML 클래스 가져오기 및 문서 로드

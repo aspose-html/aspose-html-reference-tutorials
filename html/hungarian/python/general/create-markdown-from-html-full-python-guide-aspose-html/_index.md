@@ -41,7 +41,7 @@ schemas:
   type: HowTo
 - questions:
   - answer: Yes. Aspose.HTML is pure Python with native binaries for all major platforms.
-      Just ensure you have the correct wheel (`pip install aspose-html` handles it).
+      Just ensure you have the correct wheel (`pip install aspose-html-net` handles it).
     question: Does this work on Windows, macOS, and Linux?
   - answer: Aspose.HTML parses the static markup only; it doesn’t execute scripts.
       For dynamic content, render the page in a headless browser (e.g., Playwright)
@@ -93,7 +93,7 @@ Mielőtt elkezdenénk, győződj meg róla, hogy a következőkkel rendelkezel:
 A könyvtárat egyetlen pip paranccsal telepítheted:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tipp:** Ha virtuális környezetben dolgozol (erősen ajánlott), először aktiváld, hogy a függőségek rendezettek maradjanak.
@@ -259,7 +259,7 @@ Látnod kell a megerősítő üzenetet, és a `sample.md` fájlt a forrásfájl 
 ## Gyakran Ismételt Kérdések (GYIK)
 
 **Q: Működik ez Windows, macOS és Linux rendszereken?**  
-A: Igen. Az Aspose.HTML tiszta Python, natív binárisokkal minden főbb platformhoz. Csak győződj meg róla, hogy a megfelelő wheel‑t használod (`pip install aspose-html` kezeli).
+A: Igen. Az Aspose.HTML tiszta Python, natív binárisokkal minden főbb platformhoz. Csak győződj meg róla, hogy a megfelelő wheel‑t használod (`pip install aspose-html-net` kezeli).
 
 **Q: Mi van, ha a HTML‑em JavaScriptet tartalmaz, amely manipulálja a DOM‑ot?**  
 A: Az Aspose.HTML csak a statikus markup‑ot elemzi; nem hajtja végre a szkripteket. Dinamikus tartalom esetén először rendereld az oldalt egy headless böngészőben (pl. Playwright), majd add át a kapott HTML‑t a konverternek.

@@ -96,7 +96,7 @@ url: /zh-hant/python/general/how-to-convert-html-to-markdown-and-handle-large-ht
 使用以下指令安裝函式庫：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## 使用 Aspose.HTML 將 HTML 轉換為 Markdown

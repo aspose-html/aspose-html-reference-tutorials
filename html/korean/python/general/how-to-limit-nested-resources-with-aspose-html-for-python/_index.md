@@ -45,7 +45,7 @@ url: /ko/python/general/how-to-limit-nested-resources-with-aspose-html-for-pytho
 시작하기 전에 다음이 준비되어 있는지 확인하세요:
 
 * Python 3.8 이상 설치
-* **Aspose.HTML for Python via .NET** 패키지(`aspose.html`) 설치 (`pip install aspose-html`)
+* **Aspose.HTML for Python via .NET** 패키지(`aspose.html`) 설치 (`pip install aspose-html-net`)
 * 로드하려는 HTML 파일의 로컬 복사본(예: `large_page.html`)
 * Python 예외 처리에 대한 기본적인 이해
 
@@ -54,7 +54,7 @@ url: /ko/python/general/how-to-limit-nested-resources-with-aspose-html-for-pytho
 먼저, 아직 설치하지 않았다면 라이브러리를 설치합니다:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 그 다음 사용할 클래스를 import합니다. `ResourceHandlingOptions` 클래스는 **중첩된 리소스를 제한**하는 핵심이며, `HTMLDocument`는 실제 로딩을 수행합니다.

@@ -51,7 +51,7 @@ We’ll walk through every step, explain why each line matters, and cover common
 * `aspose.html` パッケージがインストールされていること：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Having these in place ensures the conversion runs without runtime errors.

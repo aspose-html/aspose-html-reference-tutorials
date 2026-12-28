@@ -45,7 +45,7 @@ Before you start, make sure you have:
 
 * Python 3.8 or newer installed.
 * An active Aspose.HTML for Python license (or a free trial) – you can obtain it from the Aspose website.
-* `aspose-html` package installed via `pip install aspose-html`.
+* `aspose-html` package installed via `pip install aspose-html-net`.
 * A folder containing an `input.html` file you want to process.
 
 These requirements are minimal; the tutorial works in any IDE or editor you prefer.

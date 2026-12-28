@@ -82,7 +82,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 * Các tệp HTML hoặc EPUB mẫu mà bạn muốn chuyển đổi.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Cài đặt gói trong một môi trường ảo để giữ các phụ thuộc được cô lập.

@@ -62,14 +62,14 @@ url: /ar/python/general/how-to-convert-html-file-to-pdf-in-python-using-aspose/
 - ملف HTML تريد تحويله (مثال: `input.html`).
 - ترخيص Aspose.HTML صالح (اختياري للإنتاج؛ النسخة التجريبية المجانية تعمل للاختبار).
 
-> **نصيحة احترافية:** إذا كنت تخطط لتشغيل هذا في خط أنابيب CI/CD، أضف `pip install aspose-html` إلى ملف `requirements.txt` بحيث يتم تتبع الاعتماد تلقائيًا.
+> **نصيحة احترافية:** إذا كنت تخطط لتشغيل هذا في خط أنابيب CI/CD، أضف `pip install aspose-html-net` إلى ملف `requirements.txt` بحيث يتم تتبع الاعتماد تلقائيًا.
 
 ## الخطوة 1: تثبيت حزمة Aspose.HTML لبايثون
 
 توفر Aspose حزمة بايثون صافية تُضمّ الملفات الثنائية الأصلية لأنظمة Windows و macOS و Linux. قم بتثبيتها باستخدام pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 يقوم الأمر بتنزيل حزمة `aspose-html` wheel وجميع ملفات DLL/so الأصلية المطلوبة. بعد التثبيت يمكنك استيراد المكتبة مباشرة في سكريبتك.

@@ -49,7 +49,7 @@ Kami akan membahas setiap langkah, menjelaskan mengapa setiap baris penting, dan
 * Paket `aspose.html` terinstal:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Memiliki semua ini memastikan konversi berjalan tanpa kesalahan runtime.

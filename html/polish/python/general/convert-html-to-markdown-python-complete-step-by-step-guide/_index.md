@@ -74,7 +74,7 @@ To wszystko. Bez dodatkowych pakietów pip, bez skomplikowanych flag wiersza pol
 Na początek: zainstaluj pakiet Aspose.HTML. Otwórz terminal i uruchom:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Instalator pobiera podstawowe binaria oraz wrapper Pythona, więc możesz od razu zaimportować bibliotekę w swoim skrypcie.

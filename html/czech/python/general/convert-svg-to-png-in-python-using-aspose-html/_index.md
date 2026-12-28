@@ -58,7 +58,7 @@ Tyto požadavky zajišťují, že kód běží bez další konfigurace.
 Spusťte následující příkaz ve vašem terminálu nebo virtuálním prostředí:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Balíček obsahuje třídy `Converter` a `SVGDocument`, které se používají v procesu převodu. Po instalaci je můžete importovat přímo z jmenného prostoru `aspose.html`.

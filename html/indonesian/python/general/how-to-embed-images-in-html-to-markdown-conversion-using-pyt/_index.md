@@ -67,7 +67,7 @@ Menyematkan gambar sebagai Base64 menghilangkan ketergantungan pada file ekstern
 
 > **Prasyarat**  
 > • Python 3.8+ terpasang  
-> • Paket `aspose.html` (`pip install aspose-html`)  
+> • Paket `aspose.html` (`pip install aspose-html-net`)  
 > • File HTML lokal (`sample.html`) yang berisi setidaknya satu tag `<img>`
 
 Pada akhir panduan ini Anda akan dapat menjalankan skrip yang menghasilkan `embedded_images.md`, sebuah file Markdown dengan setiap gambar sudah disematkan sebagai URI data Base64.

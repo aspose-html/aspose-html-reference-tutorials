@@ -52,7 +52,7 @@ Avere questi prerequisiti installati garantisce che il codice venga eseguito sen
 ## Passo 1: Installa il pacchetto Aspose.HTML
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Il pacchetto `aspose-html` fornisce le classi utilizzate per caricare, configurare e salvare i documenti. Installandolo una sola volta soddisfa tutte le importazioni successive.
@@ -135,7 +135,7 @@ Apri `big_page.pdf` in qualsiasi visualizzatore PDF. Dovresti vedere il layout o
 # -------------------------------------------------------------
 # Full example: limit resources while converting HTML to PDF
 # -------------------------------------------------------------
-# pip install aspose-html   # Run once before execution
+# pip install aspose-html-net   # Run once before execution
 # -------------------------------------------------------------
 
 from aspose.html import HTMLDocument

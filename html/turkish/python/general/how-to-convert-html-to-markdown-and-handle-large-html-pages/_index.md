@@ -100,7 +100,7 @@ Bu öğretici, Python 3.8+ yüklü olduğunu ve pip hakkında temel bir bilgin
 Kütüphaneyi şu şekilde kurun:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Aspose.HTML ile HTML'yi Markdown'a Dönüştürme

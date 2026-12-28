@@ -71,7 +71,7 @@ url: /ru/python/general/how-to-convert-html-to-markdown-with-gitlab-flavor/
 | Требование | Причина |
 |-------------|--------|
 | Python ≥ 3.8 | Требуется для пакета Aspose.HTML для Python. |
-| `aspose.html` пакет | Предоставляет `HTMLDocument`, `MarkdownSaveOptions` и `Converter`. Установите с помощью `pip install aspose-html`. |
+| `aspose.html` пакет | Предоставляет `HTMLDocument`, `MarkdownSaveOptions` и `Converter`. Установите с помощью `pip install aspose-html-net`. |
 | HTML‑исходный файл (например, `article.html`) | Файл, который вы хотите конвертировать. |
 | Права записи в каталог вывода | Скрипт создаст `article.md`. |
 
@@ -80,7 +80,7 @@ url: /ru/python/general/how-to-convert-html-to-markdown-with-gitlab-flavor/
 ## Установите пакет Aspose.HTML для Python
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Пакет включает нативные бинарные файлы для Windows, macOS и Linux, поэтому дополнительные системные библиотеки не требуются.

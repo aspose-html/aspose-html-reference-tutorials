@@ -51,7 +51,7 @@ Než začnete, ujistěte se, že máte:
 Jedinou externí závislostí je **Aspose.HTML for Python via .NET**. Nainstalujte ji pomocí:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Ověřte instalaci spuštěním `python -c "import aspose.html"`; pokud nedojde k chybě, balíček je připraven.

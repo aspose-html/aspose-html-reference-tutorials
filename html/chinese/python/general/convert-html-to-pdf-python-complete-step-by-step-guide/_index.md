@@ -66,7 +66,7 @@ url: /zh/python/general/convert-html-to-pdf-python-complete-step-by-step-guide/
 ## 前提条件
 
 - Python 3.8+（该库以 .NET 为基础的包形式提供，因此需要较新的解释器）。
-- 已安装 `aspose.html` 包（`pip install aspose-html`）。
+- 已安装 `aspose.html` 包（`pip install aspose-html-net`）。
 - 一个适度的 HTML 文件（本例中的 `bigpage.html`），您希望将其转换。
 - 对 Python 脚本有基本了解——无需高级技巧。
 

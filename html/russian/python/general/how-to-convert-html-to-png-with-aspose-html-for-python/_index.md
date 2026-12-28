@@ -74,7 +74,7 @@ url: /ru/python/general/how-to-convert-html-to-png-with-aspose-html-for-python/
 Выполните следующую команду в терминале или командной строке:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Пакет включает классы `Converter`, `RasterImageSaveOptions` и `ImageFormat`, которые вы будете использовать для **конвертации HTML в PNG**.

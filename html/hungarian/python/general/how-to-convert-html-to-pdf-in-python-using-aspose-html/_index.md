@@ -98,7 +98,7 @@ print(f"✅ Conversion complete: '{output_path}' has been created.")
 Nyiss egy terminált és futtasd:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *The package bundles native binaries, so the first install may take a few seconds.*  
@@ -178,7 +178,7 @@ Converter.convert(input_path, output_path, options)
 |----------|----|----------|
 | Képek nem jelennek meg | Relatív `src` útvonalak a munkakönyvtáron kívülre mutatnak | Használj abszolút útvonalakat, vagy másold az eszközöket ugyanabba a könyvtárba, ahol a HTML fájl található |
 | CSS stílusok hiányoznak | A külső stíluslap URL‑jét a tűzfal blokkolja | Töltsd le a stíluslapot helyileg, és hivatkozz rá relatív útvonallal |
-| A Converter `ImportError` hibát dob | Az Aspose.HTML nincs telepítve a jelenlegi környezetben | Futtasd újra a `pip install aspose-html` parancsot az aktív virtuális környezetben |
+| A Converter `ImportError` hibát dob | Az Aspose.HTML nincs telepítve a jelenlegi környezetben | Futtasd újra a `pip install aspose-html-net` parancsot az aktív virtuális környezetben |
 | A PDF nagyobb, mint várható | A beágyazott betűtípusok nincsenek részhalmazra bontva | Állítsd `options.embed_fonts = False`-ra, ha csak szabványos betűtípusokra van szükséged |
 
 **Pro tip:** Sok fájl kötegelt konvertálásakor a konverziós hívást `try / except` blokkba tedd, hogy a hibákat naplózd anélkül, hogy a teljes folyamat leállna.

@@ -74,7 +74,7 @@ Hepsi bu. Başka pip paketine, karmaşık komut‑satırı bayraklarına ihtiyac
 İlk iş: Aspose.HTML paketini kurmak. Bir terminal açın ve şu komutu çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Kurulum, çekirdek ikili dosyaları ve Python sarmalayıcısını indirir, böylece betiğinizde kütüphaneyi doğrudan içe aktarabilirsiniz.

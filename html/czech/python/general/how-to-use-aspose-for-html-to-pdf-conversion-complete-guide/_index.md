@@ -82,7 +82,7 @@ V tomto tutoriálu vás provedeme praktickým příkladem, který vám přesně 
 | Požadavek | Proč je to důležité |
 |-------------|----------------|
 | Python 3.8+ | Wheely Aspose.HTML cílí na verzi 3.8 a novější. |
-| `aspose.html` package (`pip install aspose-html`) | Jádrová knihovna, která provádí těžkou práci. |
+| `aspose.html` package (`pip install aspose-html-net`) | Jádrová knihovna, která provádí těžkou práci. |
 | Platný HTML soubor (`huge_report.html`) | Zdroj, který budete konvertovat. |
 | Oprávnění k zápisu do výstupní složky | Potřebné pro **save HTML as PDF**. |
 
@@ -93,7 +93,7 @@ Pokud už máte tyto položky zaškrtnuté, skvělé – pojďme na to.
 Nejprve potřebujete knihovnu ve svém virtuálním prostředí. Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Po instalaci importujte třídy, se kterými budete pracovat:

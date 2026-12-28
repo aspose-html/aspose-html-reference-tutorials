@@ -42,7 +42,7 @@ Att konvertera HTML till Markdown är vanligt när du vill lagra rikt innehåll 
 ## Vad du behöver
 
 - Python 3.8+ (Aspose.HTML‑paketet fungerar på alla stödjade versioner)
-- `aspose.html`‑biblioteket installerat via `pip install aspose-html`
+- `aspose.html`‑biblioteket installerat via `pip install aspose-html-net`
 - Grundläggande förståelse för Python‑funktioner och filsökvägar
 - (Valfritt) En virtuell miljö för att hålla beroenden isolerade
 

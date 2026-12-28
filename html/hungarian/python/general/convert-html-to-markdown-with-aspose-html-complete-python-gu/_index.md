@@ -62,7 +62,7 @@ Ebben az útmutatóban végigvezetünk a teljes folyamaton: egy HTML fájl betö
 
 > **Előfeltételek**  
 > • Python 3.8+ telepítve  
-> • `aspose.html` csomag (`pip install aspose-html`)  
+> • `aspose.html` csomag (`pip install aspose-html-net`)  
 > • Egy egyszerű HTML fájl, amelyet konvertálni szeretnél (ezt `input.html`‑nek hívjuk)
 
 Ha ezek az alapok rendben vannak, merüljünk el.

@@ -59,7 +59,7 @@ Bu rehberde **HTML Python tarzında PDF oluşturma** sürecinin tüm aşamaları
 Kodlamaya başlamadan önce aşağıdakilerin kurulu olduğundan emin olun:
 
 - **Python 3.8+** makinenizde yüklü (betik Windows, macOS ve Linux'ta çalışır).  
-- **Aspose.HTML for Python via .NET** – `pip install aspose-html` komutuyla kurabilirsiniz.  
+- **Aspose.HTML for Python via .NET** – `pip install aspose-html-net` komutuyla kurabilirsiniz.  
 - **Geçerli bir Aspose.HTML lisansı** ya da değerlendirme sürümü (su işaretleri görünecek).  
 - **Dönüştürmek istediğiniz bir HTML dosyası** (biz buna `input.html` diyeceğiz).  
 - Oluşturulan PDF (`output.pdf`) için yazma iznine sahip bir klasör.
@@ -71,7 +71,7 @@ Bu maddeler size yabancı geliyorsa endişelenmeyin—hepsini nasıl kuracağın
 İlk olarak bir terminal açın ve şu komutu çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Şuna benzer bir çıktı görmelisiniz:

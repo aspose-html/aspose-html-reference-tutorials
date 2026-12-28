@@ -65,7 +65,7 @@ V následujících sekcích pokryjeme vše od instalace knihovny po zpracování
 Balíček Aspose.HTML můžete nainstalovat pomocí pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Použijte virtuální prostředí (`python -m venv venv`), aby byly závislosti izolovány.

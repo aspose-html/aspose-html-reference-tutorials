@@ -40,7 +40,7 @@ schemas:
   type: HowTo
 - questions:
   - answer: Yes. Aspose.HTML is pure Python with native binaries for all major platforms.
-      Just ensure you have the correct wheel (`pip install aspose-html` handles it).
+      Just ensure you have the correct wheel (`pip install aspose-html-net` handles it).
     question: Does this work on Windows, macOS, and Linux?
   - answer: Aspose.HTML parses the static markup only; it doesn’t execute scripts.
       For dynamic content, render the page in a headless browser (e.g., Playwright)
@@ -92,7 +92,7 @@ Başlamadan önce şunların olduğundan emin olun:
 Kütüphaneyi tek bir pip komutuyla kurabilirsiniz:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro ipucu:** Sanal ortam içinde çalışıyorsanız (şiddetle tavsiye edilir), bağımlılıkları düzenli tutmak için önce ortamı etkinleştirin.
@@ -258,7 +258,7 @@ Onay mesajını görmeli ve `sample.md` dosyasını kaynak dosyanızın yanında
 ## Sık Sorulan Sorular (SSS)
 
 **S: Bu Windows, macOS ve Linux'ta çalışır mı?**  
-C: Evet. Aspose.HTML saf Python'dur ve tüm büyük platformlar için yerel ikili dosyalar içerir. Tek yapmanız gereken doğru tekerleği (`pip install aspose-html` bunu halleder) edinmek.
+C: Evet. Aspose.HTML saf Python'dur ve tüm büyük platformlar için yerel ikili dosyalar içerir. Tek yapmanız gereken doğru tekerleği (`pip install aspose-html-net` bunu halleder) edinmek.
 
 **S: HTML'im DOM'u manipüle eden JavaScript içeriyorsa ne olur?**  
 C: Aspose.HTML sadece statik işaretlemi ayrıştırır; script çalıştırmaz. Dinamik içerik için önce bir headless tarayıcıda (ör. Playwright) sayfayı render edip elde edilen HTML'i dönüştürücüye verin.

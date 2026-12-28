@@ -61,7 +61,7 @@ Bu **HTML to PDF tutorial**da ihtiyacınız olan her satırı adım adım incele
 > Pro ipucu: Windows kullanıyorsanız önce **pythonnet** paketini kurun; bu paket Python ile Aspose'un kullandığı .NET kütüphanesi arasında köprü görevi görür.
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 Şimdi ön koşullar halledildi, işe koyulalım.

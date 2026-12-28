@@ -60,7 +60,7 @@ Licensiering är den första barriären du måste passera innan du kan använda 
 
 * En giltig Aspose.HTML‑licensfil (`Aspose.HTML.Python.via.NET.lic`).  
 * Python 3.8 eller nyare installerad på en maskin som har .NET‑runtime (handledningen förutsätter .NET 6+).  
-* `aspose.html`‑paketet installerat via `pip install aspose-html`.  
+* `aspose.html`‑paketet installerat via `pip install aspose-html-net`.  
 * Grundläggande kunskap om Python‑importer och undantagshantering.
 
 > **Pro tip:** Förvara licensfilen utanför din källkods‑versionshanteringskatalog för att undvika oavsiktlig exponering av nyckeln.

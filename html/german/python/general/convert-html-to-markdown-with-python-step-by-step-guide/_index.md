@@ -75,7 +75,7 @@ Wir gehen die Installation der Bibliothek, die Konfiguration von Git‑flavored 
 Aspose.HTML stellt die im Beispiel verwendete `Converter`‑Klasse und `MarkdownSaveOptions` bereit.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Das Paket enthält alle nativen Binärdateien, sodass keine zusätzlichen Systembibliotheken erforderlich sind.

@@ -41,7 +41,7 @@ Ebben az útmutatóban megmutatjuk, hogyan alakítható egy HTML‑fájl PDF‑v
 
 - Python 3.8+ (a kód 3.10‑nél és újabb verzióknál is működik)  
 - Aktív Aspose.HTML for Python licenc vagy egy ingyenes értékelő kulcs  
-- `pip install aspose-html` a könyvtár letöltéséhez a PyPI‑ról  
+- `pip install aspose-html-net` a könyvtár letöltéséhez a PyPI‑ról  
 - Akár egy helyi HTML‑fájl, egy HTML‑karakterlánc, vagy egy URL, amelyet konvertálni szeretnél  
 
 Ennyi—nincsenek nehéz böngészők, nincs Selenium, csak tiszta Python.
@@ -51,7 +51,7 @@ Ennyi—nincsenek nehéz böngészők, nincs Selenium, csak tiszta Python.
 Mielőtt **create pdf from html**‑t tudnánk végrehajtani, a könyvtárat telepíteni és importálni kell. Nyiss egy terminált és futtasd:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ha van licencfájlod, helyezd el egy elérhető helyen (például a projekt gyökerében), és töltsd be korán:

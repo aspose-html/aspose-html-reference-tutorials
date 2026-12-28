@@ -51,7 +51,7 @@ url: /el/python/general/how-to-convert-html-to-pdf-in-python-with-aspose-html/
 * Το πακέτο `aspose.html` εγκατεστημένο:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Η ύπαρξη αυτών των στοιχείων εξασφαλίζει ότι η μετατροπή θα εκτελεστεί χωρίς σφάλματα χρόνου εκτέλεσης.

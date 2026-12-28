@@ -90,7 +90,7 @@ Prima di immergerci, assicurati di avere:
 2. Il pacchetto **Aspose.HTML for Python via .NET** installato. Puoi ottenerlo con:
 
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 
 3. Un file di licenza **Aspose.HTML valido** (`license.lic`). Se non ne possiedi ancora uno, richiedilo dal portale Aspose.

@@ -94,7 +94,7 @@ Wenn Sie das bereits haben, großartig – springen Sie zum ersten Schritt. Wenn
 ```bash
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro‑Tipp:** Halten Sie die virtuelle Umgebung isoliert; sie verhindert Versionskonflikte, wenn Sie später weitere PDF‑Bibliotheken hinzufügen.

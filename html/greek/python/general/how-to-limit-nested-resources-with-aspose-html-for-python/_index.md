@@ -47,7 +47,7 @@ url: /el/python/general/how-to-limit-nested-resources-with-aspose-html-for-pytho
 Πριν ξεκινήσετε, βεβαιωθείτε ότι έχετε:
 
 * Εγκατεστημένη Python 3.8 ή νεότερη.
-* Το πακέτο **Aspose.HTML for Python via .NET** (`aspose.html`) εγκατεστημένο (`pip install aspose-html`).
+* Το πακέτο **Aspose.HTML for Python via .NET** (`aspose.html`) εγκατεστημένο (`pip install aspose-html-net`).
 * Τοπικό αντίγραφο του αρχείου HTML που θέλετε να φορτώσετε (π.χ., `large_page.html`).
 * Βασική εξοικείωση με τη διαχείριση εξαιρέσεων στην Python.
 
@@ -56,7 +56,7 @@ url: /el/python/general/how-to-limit-nested-resources-with-aspose-html-for-pytho
 Πρώτα, εγκαταστήστε τη βιβλιοθήκη αν δεν το έχετε κάνει ήδη:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Στη συνέχεια, εισάγετε τις κλάσεις που θα χρησιμοποιήσετε. Η κλάση `ResourceHandlingOptions` είναι το κλειδί για **περιορισμό των ένθετων πόρων**, ενώ το `HTMLDocument` εκτελεί την πραγματική φόρτωση.

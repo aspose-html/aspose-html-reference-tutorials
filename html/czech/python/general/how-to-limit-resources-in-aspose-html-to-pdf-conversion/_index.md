@@ -75,7 +75,7 @@ Než se pustíme dál, ujistěte se, že máte:
 
 - Python 3.8+ nainstalovaný (kód používá oficiální knihovnu Aspose.HTML pro Python).
 - Licenci Aspose.HTML pro Python nebo platný evaluační klíč.
-- Balíček `aspose-html` nainstalovaný (`pip install aspose-html`).
+- Balíček `aspose-html` nainstalovaný (`pip install aspose-html-net`).
 - Ukázkový HTML soubor (`complex_page.html`), který odkazuje na externí CSS/JS/obrázky – něco, co by normálně způsobilo hlubokou rekurzi zdrojů.
 
 To je vše – žádné těžké frameworky, žádná Docker magie. Pouze čistý Python a Aspose.
@@ -85,7 +85,7 @@ To je vše – žádné těžké frameworky, žádná Docker magie. Pouze čist�
 Nejprve získáme knihovnu z PyPI. Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Použijte virtuální prostředí (`python -m venv venv`), aby závislosti vašeho projektu zůstaly přehledné.

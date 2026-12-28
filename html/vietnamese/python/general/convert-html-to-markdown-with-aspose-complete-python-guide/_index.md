@@ -86,7 +86,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 3. Gói **Aspose.HTML** được cài đặt qua `pip`.  
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Nếu bạn gặp bất kỳ lỗi quyền nào, hãy thử thêm `--user` hoặc sử dụng môi trường ảo.

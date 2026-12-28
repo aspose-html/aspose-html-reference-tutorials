@@ -85,7 +85,7 @@ Antes de mergulharmos, certifique‑se de que você tem:
 A maneira mais fácil de **criar markdown a partir de HTML** em Python é usar o pacote `aspose.html`, que inclui a confiável classe `MarkdownSaveOptions`. Execute o seguinte comando:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Dica profissional:** Se você estiver trabalhando dentro de um ambiente virtual (altamente recomendado), ative‑o primeiro; caso contrário o pacote será instalado globalmente e pode entrar em conflito com outros projetos.
@@ -223,7 +223,7 @@ Em resumo, o fluxo de **converter html para markdown** que demonstramos é robus
 
 ## Recapitulação Rápida
 
-- Instale `aspose-html` (`pip install aspose-html`).  
+- Instale `aspose-html` (`pip install aspose-html-net`).  
 - Carregue seu HTML com `HTMLDocument`.  
 - Opcionalmente ajuste `MarkdownSaveOptions`.  
 - Chame `Converter.convert_html` para obter um arquivo `.md`.  

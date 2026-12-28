@@ -63,7 +63,7 @@ HTML を **Markdown に変換** したい場合、この記事ではハイパー
 pip を使って Aspose.HTML パッケージをインストールできます。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** 仮想環境（`python -m venv venv`）を使用して依存関係を分離しましょう。

@@ -70,7 +70,7 @@ url: /el/python/general/how-to-convert-html-file-to-pdf-with-python-step-by-step
 Το πρώτο που χρειάζεστε είναι το επίσημο πακέτο Aspose.HTML. Εκτελέστε την ακόλουθη εντολή στο τερματικό σας:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Το πακέτο περιλαμβάνει την κλάση `Converter` που εκτελεί το βαρέως τύπου έργο της μετατροπής του HTML markup σε έγγραφο PDF.

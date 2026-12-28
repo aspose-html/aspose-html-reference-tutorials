@@ -76,7 +76,7 @@ V tomto tutoriálu vás provedeme vším, co potřebujete k tomu, aby vaše **li
 
 ## Požadavky
 
-- **Aspose.HTML for Python via .NET** nainstalováno (`pip install aspose-html`).
+- **Aspose.HTML for Python via .NET** nainstalováno (`pip install aspose-html-net`).
 - Platný **soubor licence Aspose.HTML .NET** (`Aspose.HTML.Python.via.NET.lic`).
 - .NET runtime kompatibilní s balíčkem (typicky .NET 6+ na Windows, macOS nebo Linux).
 - Základní znalost Pythonu a IDE nebo editor dle vašeho výběru.

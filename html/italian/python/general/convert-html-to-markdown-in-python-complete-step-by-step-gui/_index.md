@@ -71,7 +71,7 @@ Se hai già spuntato tutti questi punti, ottimo—iniziamo.
 La prima cosa di cui hai bisogno è il pacchetto ufficiale Aspose.HTML. Include tutto il lavoro pesante (parsing, gestione CSS, incorporamento immagini) così non devi reinventare la ruota.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Suggerimento professionale:** Usa un ambiente virtuale (`python -m venv venv`) per tenere le dipendenze isolate dai tuoi site‑packages globali. Questo evita conflitti di versione in seguito.

@@ -68,7 +68,7 @@ url: /ar/python/general/how-to-export-html-with-aspose-html-in-python/
 أولًا—لنقم بتثبيت المكتبة على جهازك.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 الآن استورد الفئة `Converter` في السكريبت الخاص بك.

@@ -99,7 +99,7 @@ url: /ar/python/general/create-pdf-from-html-in-python-complete-guide/
 أول شيء تحتاجه هو مكتبة Aspose.HTML. إنها منتج تجاري، لكنها توفر وضع **تقييم مجاني** يعمل بشكل مثالي للتعلم والنمذجة.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة احترافية:** إذا كنت تعمل داخل بيئة افتراضية (موصى بها بشدة)، فعّلها قبل تشغيل الأمر. هذا يحافظ على عزل الاعتمادات ويجنب تعارض الإصدارات.

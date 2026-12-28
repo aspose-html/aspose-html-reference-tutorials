@@ -76,7 +76,7 @@ Bu öğreticide **Aspose.HTML Python lisansınızı** çalışır hâle getirmek
 
 ## Önkoşullar
 
-- **Aspose.HTML for Python via .NET** yüklü olmalı (`pip install aspose-html`).
+- **Aspose.HTML for Python via .NET** yüklü olmalı (`pip install aspose-html-net`).
 - Geçerli bir **Aspose.HTML .NET lisans dosyası** (`Aspose.HTML.Python.via.NET.lic`).
 - Pakete uygun .NET çalışma zamanı (genellikle Windows, macOS veya Linux üzerinde .NET 6+).
 - Temel Python bilgisi ve tercih ettiğiniz bir IDE veya editör.

@@ -66,7 +66,7 @@ Mindezt az **Aspose.HTML for Python via .NET** könyvtár teszi lehetővé, amel
 ## Előfeltételek
 
 - Python 3.8+ (a könyvtár .NET‑alapú csomagként érkezik, ezért egy friss interpreter szükséges).
-- `aspose.html` csomag telepítve (`pip install aspose-html`).
+- `aspose.html` csomag telepítve (`pip install aspose-html-net`).
 - Egy egyszerű HTML fájl (`bigpage.html` ebben a példában), amelyet konvertálni szeretnél.
 - Alapvető ismeretek a Python szkriptekhez—semmi bonyolult.
 

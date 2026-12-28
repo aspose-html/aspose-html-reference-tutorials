@@ -75,7 +75,7 @@ Tento tutoriál vám ukáže, jak nakonfigurovat **resource handling options** p
 Knihovna je distribuována přes PyPI. Spusťte následující příkaz ve vašem terminálu:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Instalace stáhne nativní binární soubory jádra pro aktuální platformu, takže nejsou vyžadovány žádné další systémové balíčky.

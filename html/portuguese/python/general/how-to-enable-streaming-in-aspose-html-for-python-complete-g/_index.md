@@ -39,7 +39,7 @@ Neste tutorial vamos percorrer os passos exatos para **carregar documento HTML P
 ## Pré‑requisitos
 
 - Python 3.8+ (a série mais recente 3.x é preferida)  
-- Pacote `aspose.html` instalado (`pip install aspose-html`)  
+- Pacote `aspose.html` instalado (`pip install aspose-html-net`)  
 - Uma quantidade modesta de espaço em disco para os arquivos de entrada e saída  
 
 Se você tem tudo isso, vamos mergulhar.
@@ -51,7 +51,7 @@ Se você tem tudo isso, vamos mergulhar.
 Antes de qualquer código ser executado você precisa da biblioteca. Abra um terminal e digite:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Em seguida importe as classes que usaremos:

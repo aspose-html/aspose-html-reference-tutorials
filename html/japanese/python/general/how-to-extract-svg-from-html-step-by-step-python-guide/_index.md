@@ -67,7 +67,7 @@ HTML ページから **SVG を抽出** したいのに、手作業でマーク�
 ## 必要な環境
 
 - Python 3.8 以上（スクリプトは型ヒントを使用しているため、比較的新しいインタプリタが推奨されます）
-- `aspose.html` ライブラリ for Python（`pip install aspose-html`）
+- `aspose.html` ライブラリ for Python（`pip install aspose-html-net`）
 - `<svg>` タグを含むサンプル HTML ファイル（例: `page_with_svgs.html`）
 - 抽出した SVG を保存したいディレクトリへの書き込み権限
 
@@ -145,7 +145,7 @@ for index, svg_node in enumerate(svg_elements):
 # -*- coding: utf-8 -*-
 """
 How to extract SVG from HTML and save each graphic as a separate file.
-Requires: aspose-html (pip install aspose-html)
+Requires: aspose-html (pip install aspose-html-net)
 """
 
 from pathlib import Path

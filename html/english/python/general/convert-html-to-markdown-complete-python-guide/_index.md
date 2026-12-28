@@ -68,7 +68,7 @@ Before we dive into code, make sure you have:
 Aspose.HTML is a commercial library, but they offer a free‑tier NuGet/PyPI package that works perfectly for most conversion tasks.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 If you hit a permission error, prepend `--user` or run the command inside your virtual environment. Once installed, you can import the necessary classes directly from `aspose.html`.

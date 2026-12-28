@@ -58,7 +58,7 @@ Bạn sẽ:
 
 | Yêu cầu | Cách đáp ứng |
 |-------------|----------------|
-| Aspose.HTML for Python package | `pip install aspose-html` |
+| Aspose.HTML for Python package | `pip install aspose-html-net` |
 | Valid license file (optional for evaluation) | Đặt `Aspose.Total.lic` vào thư mục gốc dự án của bạn hoặc thiết lập giấy phép bằng cách lập trình. |
 | An HTML file to test | Lưu một tệp `input.html` đơn giản trong một thư mục bạn có thể tham chiếu, ví dụ: `./samples/input.html`. |
 | Basic Python knowledge | Tutorial này giả định bạn có thể chạy một script từ dòng lệnh. |

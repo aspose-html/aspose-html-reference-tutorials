@@ -77,7 +77,7 @@ V tomto průvodci se také naučíte, jak **načíst velký html dokument** pomo
 Než začnete, ujistěte se, že máte:
 
 * Python 3.8 nebo novější nainstalovaný.
-* Knihovnu Aspose.HTML pro Python (`aspose-html`) nainstalovanou pomocí `pip install aspose-html`.
+* Knihovnu Aspose.HTML pro Python (`aspose-html`) nainstalovanou pomocí `pip install aspose-html-net`.
 * Velký HTML soubor (např. `bigpage.html`), který obsahuje vnořené zdroje jako obrázky, CSS nebo iframy.
 
 Pokud některá z těchto položek chybí, nejprve je nainstalujte; níže uvedené kroky předpokládají, že prostředí je připravené.

@@ -78,7 +78,7 @@ Ever wondered how to **convert HTML to markdown** without losing any of those in
 이미 준비되어 있다면 좋습니다. 아직이라면 터미널을 열고 다음을 실행하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 해당 명령 하나로 **Aspose.HTML for Python via .NET** 라이브러리를 가져오게 되며, 이 라이브러리가 백그라운드에서 복잡한 작업을 수행합니다.

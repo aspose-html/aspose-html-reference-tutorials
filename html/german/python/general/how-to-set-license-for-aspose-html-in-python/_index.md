@@ -79,7 +79,7 @@ Diese Voraussetzungen gewährleisten, dass der **apply license aspose**‑Vorgan
 Die erste Aufgabe besteht darin, die offizielle Aspose.HTML‑Bibliothek für Python zu installieren. Das Paket wird als .NET‑basierter Wrapper bereitgestellt, sodass der Installationsbefehl die erforderlichen Binärdateien herunterlädt.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Durch Ausführen dieses Befehls wird das Modul `aspose.html` zu Ihrer Umgebung hinzugefügt, sodass die Lizenzklassen importierbar sind.
@@ -178,7 +178,7 @@ Alle Teile zusammengeführt, hier ein komplettes Skript, das Sie kopieren, einf�
 # -------------------------------------------------
 
 # Install the package first:
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import License, HtmlDocument, PdfSaveOptions
 import os

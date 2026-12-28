@@ -52,7 +52,7 @@ url: /hi/python/general/how-to-use-aspose-to-convert-html-to-markdown-in-python-
 ## What You’ll Need
 
 - Python 3.8 या नया (कोड 3.10+ के साथ भी काम करता है)  
-- `aspose.html` पैकेज – इसे `pip install aspose-html` के माध्यम से इंस्टॉल करें  
+- `aspose.html` पैकेज – इसे `pip install aspose-html-net` के माध्यम से इंस्टॉल करें  
 - एक साधारण HTML फ़ाइल जिसे आप बदलना चाहते हैं (हम इसे `sample.html` कहेंगे)  
 - एक IDE या टेक्स्ट एडिटर (VS Code, PyCharm, या यहाँ तक कि एक साधारण `.py` फ़ाइल)
 

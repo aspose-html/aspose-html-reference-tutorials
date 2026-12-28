@@ -80,7 +80,7 @@ Sebelum memulai, pastikan Anda memiliki:
 
 * Python 3.8 atau yang lebih baru terpasang.  
 * Lisensi Aspose.HTML untuk Python yang valid (versi percobaan gratis dapat digunakan untuk evaluasi).  
-* `pip install aspose-html` dijalankan di lingkungan virtual Anda.  
+* `pip install aspose-html-net` dijalankan di lingkungan virtual Anda.  
 * File HTML (`input.html`) yang mereferensikan gambar lokal atau remote.
 
 Jika ada yang belum ada, instal sekarang agar tidak terjadi error saat runtime.

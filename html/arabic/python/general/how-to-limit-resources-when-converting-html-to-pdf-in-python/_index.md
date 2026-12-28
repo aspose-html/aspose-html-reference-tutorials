@@ -51,7 +51,7 @@ url: /ar/python/general/how-to-limit-resources-when-converting-html-to-pdf-in-py
 ## الخطوة 1: تثبيت حزمة Aspose.HTML
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 حزمة `aspose-html` توفر الفئات المستخدمة في تحميل، تكوين، وحفظ المستندات. تثبيتها مرة واحدة يلبي جميع الاستيرادات اللاحقة.
@@ -134,7 +134,7 @@ doc.save("YOUR_DIRECTORY/big_page.pdf", pdf_opts)
 # -------------------------------------------------------------
 # Full example: limit resources while converting HTML to PDF
 # -------------------------------------------------------------
-# pip install aspose-html   # Run once before execution
+# pip install aspose-html-net   # Run once before execution
 # -------------------------------------------------------------
 
 from aspose.html import HTMLDocument

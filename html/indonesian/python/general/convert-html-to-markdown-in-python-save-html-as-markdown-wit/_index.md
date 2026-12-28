@@ -42,7 +42,7 @@ Mengonversi HTML ke Markdown umum dilakukan ketika Anda ingin menyimpan konten k
 ## Apa yang Anda perlukan
 
 - Python 3.8+ (paket Aspose.HTML berfungsi pada versi yang didukung)
-- Pustaka `aspose.html` yang dipasang via `pip install aspose-html`
+- Pustaka `aspose.html` yang dipasang via `pip install aspose-html-net`
 - Pemahaman dasar tentang fungsi Python dan jalur file
 - (Opsional) Lingkungan virtual untuk menjaga dependensi terisolasi
 

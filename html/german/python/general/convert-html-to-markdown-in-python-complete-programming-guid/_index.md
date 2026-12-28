@@ -66,7 +66,7 @@ Bevor Sie starten, stellen Sie sicher, dass Sie:
 * Das `aspose.html`‑Paket (oder eine Bibliothek, die `HTMLDocument`, `MarkdownSaveOptions` und `Converter` bereitstellt). Installieren Sie es mit:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * Eine Beispiel‑HTML‑Datei (`sample.html`) in einem Verzeichnis, das Sie referenzieren können, z. B. `YOUR_DIRECTORY/`.

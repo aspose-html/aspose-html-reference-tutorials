@@ -93,7 +93,7 @@ Más függőségek nem szükségesek; az Aspose.HTML mindent tartalmaz, amire sz
 Először is – szerezzük be a könyvtárat a rendszeredre. Nyiss egy terminált és futtasd:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ez az egyetlen parancs letölti a legújabb Aspose.HTML wheel‑t és a natív binárisokat. Ha virtuális környezetet használsz (erősen ajánlott), győződj meg róla, hogy aktiválva van a telepítés előtt.

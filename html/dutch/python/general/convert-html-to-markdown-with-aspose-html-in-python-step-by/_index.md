@@ -73,7 +73,7 @@ Ervaring met Aspose.HTML is niet vereist; een basisbegrip van Python en bestands
 
 1. Python 3.8 of nieuwer geïnstalleerd.
 2. Een actieve Aspose.HTML voor Python‑licentie (de gratis proefversie werkt voor de meeste experimenten).
-3. `pip install aspose-html` uitgevoerd in je virtuele omgeving.
+3. `pip install aspose-html-net` uitgevoerd in je virtuele omgeving.
 4. Een HTML‑bestand dat je wilt omzetten naar Markdown (we noemen het `article.html`).
 
 Als een van deze ontbreekt, pauzeer dan nu en zorg dat ze geïnstalleerd zijn—anders krijg je later import‑fouten.
@@ -83,7 +83,7 @@ Als een van deze ontbreekt, pauzeer dan nu en zorg dat ze geïnstalleerd zijn—
 Allereerst. Haal de bibliotheek van PyPI en haal de klassen die we nodig hebben.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

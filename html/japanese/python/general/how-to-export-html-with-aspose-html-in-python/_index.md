@@ -64,7 +64,7 @@ url: /ja/python/general/how-to-export-html-with-aspose-html-in-python/
 まずはじめに、ライブラリをマシンにインストールしましょう。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 次に、スクリプトで `Converter` クラスをインポートします。

@@ -93,7 +93,7 @@ Başka bir bağımlılık gerekmez; Aspose.HTML ihtiyacınız olan her şeyi iç
 İlk olarak, kütüphaneyi sisteminize alalım. Bir terminal açın ve şu komutu çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Bu tek komut, en yeni Aspose.HTML tekerleğini ve yerel ikili dosyalarını indirir. Sanal ortam (şiddetle tavsiye edilir) kullanıyorsanız, kurulumu çalıştırmadan önce ortamın etkin olduğundan emin olun.

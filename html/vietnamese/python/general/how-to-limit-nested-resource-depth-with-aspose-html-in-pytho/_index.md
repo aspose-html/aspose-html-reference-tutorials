@@ -74,7 +74,7 @@ Bạn cũng sẽ hiểu tại sao việc đặt giới hạn độ sâu lại qu
 Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 
 - Python 3.8 hoặc mới hơn đã được cài đặt  
-- Gói `aspose.html` (`pip install aspose-html`)  
+- Gói `aspose.html` (`pip install aspose-html-net`)  
 - Kiến thức cơ bản về quy trình chuyển đổi của Aspose.HTML  
 
 Các mục này là những phụ thuộc duy nhất cho các ví dụ dưới đây.

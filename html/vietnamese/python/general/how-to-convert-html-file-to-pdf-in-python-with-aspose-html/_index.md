@@ -54,7 +54,7 @@ Quá trình chuyển đổi được thực hiện bởi thư viện `Aspose.HTM
 Mở terminal và chạy:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Gói này chứa lớp `Converter` mà chúng ta sẽ sử dụng sau. Quá trình cài đặt chỉ mất vài giây và không yêu cầu runtime riêng.

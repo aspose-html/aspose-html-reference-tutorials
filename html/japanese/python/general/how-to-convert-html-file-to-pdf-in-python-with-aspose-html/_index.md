@@ -52,7 +52,7 @@ HTML から PDF を生成することは、レポート作成、請求書発行�
 ターミナルを開いて以下を実行します:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 このパッケージには後で使用する `Converter` クラスが含まれています。インストールは数秒で完了し、別途ランタイムを必要としません。

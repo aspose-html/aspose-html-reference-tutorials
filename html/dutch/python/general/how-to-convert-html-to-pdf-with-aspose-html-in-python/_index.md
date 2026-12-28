@@ -56,7 +56,7 @@ Deze items zorgen ervoor dat de conversie verloopt zonder permissie‑ of compat
 De eerste stap bereidt je omgeving voor. Voer het volgende commando uit in je terminal:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Het `aspose-html`‑wheel bevat de `Converter`‑klasse die de conversie uitvoert. Installeren globaal of binnen een virtuele omgeving werkt op dezelfde manier.

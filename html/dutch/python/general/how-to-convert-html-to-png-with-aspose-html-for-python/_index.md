@@ -75,7 +75,7 @@ Voordat je begint, zorg dat je het volgende hebt:
 Voer het volgende commando uit in je terminal of opdrachtprompt:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Het pakket bevat de klassen `Converter`, `RasterImageSaveOptions` en `ImageFormat` die je zult gebruiken om **HTML naar PNG te converteren**.

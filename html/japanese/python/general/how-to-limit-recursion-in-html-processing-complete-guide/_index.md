@@ -85,7 +85,7 @@ url: /ja/python/general/how-to-limit-recursion-in-html-processing-complete-guide
 | 再帰制限を実演したい大きなHTMLファイル（`big_document.html`） | 実際の動作を確認 |
 | 出力フォルダーへの書き込み権限 | `doc.save(...)` に必要 |
 
-これらが揃っていない場合は、`pip install aspose.html`（または該当パッケージ）でライブラリをインストールすれば完了です。
+これらが揃っていない場合は、`pip install aspose-html-net`（または該当パッケージ）でライブラリをインストールすれば完了です。
 
 ---
 

@@ -69,7 +69,7 @@ url: /ja/python/general/how-to-rasterize-svg-in-python-complete-guide/
 
 - Python 3.8 以上（ライブラリは3.6以降をサポート）
 - **Aspose.HTML for Python via .NET** の pip インストール可能なコピー  
-  (`pip install aspose-html`) – これが唯一の外部依存関係です。
+  (`pip install aspose-html-net`) – これが唯一の外部依存関係です。
 - ラスター化したい SVG ファイル（任意のベクターグラフィックで構いません）。
 
 以上です。重い画像処理スイートや外部CLIツールは不要です。Python と 1 つのパッケージだけで完結します。
@@ -82,7 +82,7 @@ url: /ja/python/general/how-to-rasterize-svg-in-python-complete-guide/
 
 ```python
 # Install via pip (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the necessary Aspose.HTML classes
 from aspose.html import SVGDocument, ImageSaveOptions

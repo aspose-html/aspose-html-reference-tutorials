@@ -69,7 +69,7 @@ Anda juga akan melihat bagaimana pendekatan yang sama bekerja untuk tugas yang l
 * File HTML input yang ingin Anda ubah (misalnya, `input.html`).
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Simpan file HTML Anda di folder `resources/` khusus untuk menghindari kejutan terkait path ketika skrip dijalankan dari direktori kerja yang berbeda.

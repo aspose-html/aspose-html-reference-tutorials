@@ -82,7 +82,7 @@ Také přidáme několik dalších tipů, jak zacházet s CSS, obrázky a velký
 Nejprve potřebujete samotnou knihovnu. Oficiální balíček je na PyPI, takže jednoduchý příkaz `pip` stačí:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Spusťte příkaz ve virtuálním prostředí, aby byly závislosti přehledné. Pokud zapomenete, později můžete narazit na konflikty verzí.

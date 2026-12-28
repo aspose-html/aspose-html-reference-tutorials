@@ -52,7 +52,7 @@ url: /th/python/general/how-to-convert-html-file-to-pdf-in-python-with-aspose-ht
 เปิดเทอร์มินัลและรัน:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 แพคเกจนี้มีคลาส `Converter` ที่เราจะใช้ในภายหลัง การติดตั้งใช้เวลาเพียงไม่กี่วินาทีและไม่ต้องการรันไทม์แยก

@@ -61,7 +61,7 @@ url: /el/python/general/how-to-load-html-in-python-with-aspose-html-step-by-step
 ## Προαπαιτούμενα
 
 * Python 3.8 ή νεότερη εγκατεστημένη.
-* `aspose.html` πακέτο (εγκατάσταση μέσω `pip install aspose-html`).
+* `aspose.html` πακέτο (εγκατάσταση μέσω `pip install aspose-html-net`).
 * Ένα δείγμα αρχείου HTML (π.χ., `index.html`) σε γνωστό φάκελο.
 * Βασική εξοικείωση με το σύστημα εισαγωγών του Python.
 
@@ -73,7 +73,7 @@ url: /el/python/general/how-to-load-html-in-python-with-aspose-html-step-by-step
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the core class that represents an HTML document
 from aspose.html import HTMLDocument

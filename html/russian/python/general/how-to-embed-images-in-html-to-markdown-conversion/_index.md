@@ -58,7 +58,7 @@ url: /ru/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 Before we dive in, make sure you have:
 
 - Установлен Python 3.8 или новее.
-- Действующая лицензия Aspose.HTML for Python (или бесплатная пробная версия). Пакет можно установить с помощью `pip install aspose-html`.
+- Действующая лицензия Aspose.HTML for Python (или бесплатная пробная версия). Пакет можно установить с помощью `pip install aspose-html-net`.
 - Пример HTML‑файла, содержащего хотя бы один тег `<img>` (назовём его `page-with-images.html`).
 - Базовые знания Python‑скриптов и виртуальных окружений.
 
@@ -81,7 +81,7 @@ Each step is broken down in its own section, complete with code and explanation.
 First, install the library if you haven’t already:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Совет профессионала:** используйте виртуальное окружение (`python -m venv .venv`), чтобы изолировать зависимости. Это предотвращает конфликты версий с другими проектами.

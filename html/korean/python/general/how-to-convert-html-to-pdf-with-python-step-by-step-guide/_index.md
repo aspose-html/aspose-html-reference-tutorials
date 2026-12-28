@@ -58,7 +58,7 @@ url: /ko/python/general/how-to-convert-html-to-pdf-with-python-step-by-step-guid
 코드 작성을 시작하기 전에 아래 항목들을 준비하세요:
 
 - **Python 3.8+** 가 설치되어 있어야 합니다(스크립트는 Windows, macOS, Linux 모두에서 동작합니다).  
-- **Aspose.HTML for Python via .NET** – `pip install aspose-html` 로 설치할 수 있습니다.  
+- **Aspose.HTML for Python via .NET** – `pip install aspose-html-net` 로 설치할 수 있습니다.  
 - **유효한 Aspose.HTML 라이선스** 또는 평가판(워터마크가 표시됩니다) 중 하나.  
 - 변환하고자 하는 **HTML 파일**(`input.html`이라고 부르겠습니다).  
 - 결과 PDF(`output.pdf`)를 쓸 수 있는 **쓰기 권한이 있는 폴더**.
@@ -70,7 +70,7 @@ url: /ko/python/general/how-to-convert-html-to-pdf-with-python-step-by-step-guid
 먼저 터미널을 열고 다음 명령을 실행합니다:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 아래와 같은 출력이 나타날 것입니다:

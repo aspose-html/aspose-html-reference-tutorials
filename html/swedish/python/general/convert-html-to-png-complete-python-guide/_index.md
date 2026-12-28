@@ -41,7 +41,7 @@ I den här handledningen går vi igenom ett rent, tre‑steg Python‑skript som
 Innan vi sätter igång, se till att du har:
 
 - Python 3.8+ installerat (koden fungerar på Windows, macOS och Linux)
-- `aspose.html`‑paketet – du kan installera det via `pip install aspose-html`
+- `aspose.html`‑paketet – du kan installera det via `pip install aspose-html-net`
 - En enkel HTML‑fil som du vill konvertera (vi kallar den `input.html`)
 
 Inga extra systemberoenden, inga headless‑webbläsare. Bara ren Python.

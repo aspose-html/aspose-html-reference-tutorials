@@ -77,7 +77,7 @@ Mielőtt elkezdenéd, győződj meg róla, hogy:
 Az Aspose.HTML biztosítja a példában használt `Converter` osztályt és a `MarkdownSaveOptions` beállítást.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A csomag tartalmazza az összes natív binárist, így nincs szükség további rendszerkönyvtárakra.

@@ -86,7 +86,7 @@ Aşağıdaki adımlar, Windows, macOS veya Linux üzerinde Python 3.9+ ile ça
 Bir terminal açın ve şu komutu çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paket, **load html document python** betiklerinde ihtiyaç duyulan `HTMLDocument` sınıfını ve `ResourceHandlingOptions` tipini içerir.
@@ -230,7 +230,7 @@ Konsolda başlık ve HTML kaynağının bir bölümü görüntülenir; bu da **l
 | **Bellek dışı hatalar** – HTML dosyası birkaç yüz megabaytı aştığında | Aspose.HTML tüm DOM'u belleğe yükler | Derin kaynak alımını durdurmak için `max_handling_depth` kullanın ve büyük varlıkları ayrı ayrı akış olarak işleyin |
 | **Dış görseller veya CSS eksik** | Derinlik sınırı çok düşük, kaynaklar yok sayılır | Görseller ve CSS'e ihtiyacınız varsa `max_handling_depth` değerini `2` veya `3` yapın |
 | **Yanlış dosya yolu** | Göreceli yollar mevcut çalışma dizinine göre çözülür | Mutlak yollar kullanın veya `os.path.abspath` ile normalleştirin |
-| **Desteklenmeyen HTML5 özellikleri** | Eski Aspose.HTML sürümleri en yeni spesifikasyonları tam desteklemeyebilir | En son SDK'yı yükseltin (`pip install --upgrade aspose-html`) |
+| **Desteklenmeyen HTML5 özellikleri** | Eski Aspose.HTML sürümleri en yeni spesifikasyonları tam desteklemeyebilir | En son SDK'yı yükseltin (`pip install --upgrade aspose-html-net`) |
 
 **Pro ipucu:** Çok sayıda büyük dosyayı toplu işleyince, tekrar tekrar tahsis edilmesini önlemek için tek bir `ResourceHandlingOptions` örneğini yeniden kullanın.
 

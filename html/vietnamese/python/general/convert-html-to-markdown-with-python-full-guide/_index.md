@@ -92,7 +92,7 @@ Nếu bạn đã có những thứ này, tuyệt vời—cùng bắt đầu. N�
 Đầu tiên—lấy thư viện. Mở terminal và chạy:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Lệnh một dòng này sẽ tải về tất cả các binary đã biên dịch mà bạn cần. Theo kinh nghiệm của tôi, việc cài đặt hoàn tất trong chưa tới một phút trên kết nối băng thông rộng thông thường.  

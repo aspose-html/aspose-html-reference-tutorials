@@ -74,7 +74,7 @@ Ennyi. Nincs nehéz keretrendszer, nincs Docker‑bonyolultság. Csak tiszta Pyt
 Ha még nem tetted, telepítsd a könyvtárat, amely biztosítja a `HTMLDocument` és `MarkdownSaveOptions` osztályokat. Futtasd egyszer a terminálodban:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Használj virtuális környezetet (`python -m venv .venv`), hogy a csomag elkülönüljön a globális site‑packages‑től.
@@ -189,7 +189,7 @@ A `markdownify` heurisztikus regex‑eken alapul, és előfordulhat, hogy komple
 
 ## Lépés‑ről‑lépésre összefoglaló
 
-1. **Telepítsd** `aspose-html` → `pip install aspose-html`.
+1. **Telepítsd** `aspose-html` → `pip install aspose-html-net`.
 2. **Töltsd be** a HTML dokumentum fájlt a `HTMLDocument`‑tal.
 3. **Állítsd be** a `MarkdownSaveOptions`‑t `git = True`‑val.
 4. **Konvertálj** és **mentsd** a `Converter.convert_html`‑szal.

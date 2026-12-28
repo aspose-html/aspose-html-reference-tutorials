@@ -71,7 +71,7 @@ Before we dive, make sure you have:
 
 - Python 3.8 nebo novější (knihovna podporuje 3.6+)
 - Instalovatelná kopie **Aspose.HTML for Python via .NET** pomocí pipu  
-  (`pip install aspose-html`) – jedná se o jedinou externí závislost.
+  (`pip install aspose-html-net`) – jedná se o jedinou externí závislost.
 - SVG soubor, který chcete rasterizovat (libovolná vektorová grafika stačí).
 
 To je vše. Žádné těžké balíky pro zpracování obrazu, žádné externí CLI nástroje. Pouze Python a jeden balíček.
@@ -84,7 +84,7 @@ Nejprve – nainstalujte knihovnu na svůj počítač a importujte třídy, kter
 
 ```python
 # Install via pip (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the necessary Aspose.HTML classes
 from aspose.html import SVGDocument, ImageSaveOptions

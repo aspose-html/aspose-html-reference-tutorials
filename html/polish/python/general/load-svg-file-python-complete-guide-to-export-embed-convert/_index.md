@@ -55,7 +55,7 @@ Po zakończeniu tego przewodnika będziesz mieć gotowy do uruchomienia fragment
 ### Wymagania wstępne
 
 - Python 3.8 lub nowszy.
-- Pakiet `aspose.html` (zainstaluj za pomocą `pip install aspose-html`).
+- Pakiet `aspose.html` (zainstaluj za pomocą `pip install aspose-html-net`).
 - Folder, do którego możesz zapisywać (zamień `YOUR_DIRECTORY` w kodzie na rzeczywistą ścieżkę).
 
 Jeśli masz te podstawy, zanurzmy się.

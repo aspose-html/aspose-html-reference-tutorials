@@ -55,7 +55,7 @@ url: /ja/python/general/create-svg-document-full-guide-to-embedding-saving-extra
 ## 前提条件
 
 - Python 3.8+ がインストール済み  
-- `aspose.html` パッケージ (`pip install aspose-html`)  
+- `aspose.html` パッケージ (`pip install aspose-html-net`)  
 - SVG マークアップの基本的な知識（矩形だけでも開始できます）  
 - 生成されたファイルを保存する空フォルダー（コード中の `YOUR_DIRECTORY` を置き換えて使用）
 

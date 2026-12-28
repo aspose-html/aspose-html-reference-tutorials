@@ -62,7 +62,7 @@ Licencjonowanie jest pierwszą bramą, którą musisz przejść, zanim będziesz
 
 * Poprawny plik licencji Aspose.HTML (`Aspose.HTML.Python.via.NET.lic`).  
 * Python 3.8 lub nowszy zainstalowany na maszynie z środowiskiem .NET (samouczek zakłada .NET 6+).  
-* Pakiet `aspose.html` zainstalowany przy pomocy `pip install aspose-html`.  
+* Pakiet `aspose.html` zainstalowany przy pomocy `pip install aspose-html-net`.  
 * Podstawowa znajomość importów w Pythonie oraz obsługi wyjątków.
 
 > **Wskazówka:** Przechowuj plik licencji poza katalogiem kontrolowanym przez system kontroli wersji, aby uniknąć przypadkowego ujawnienia klucza.

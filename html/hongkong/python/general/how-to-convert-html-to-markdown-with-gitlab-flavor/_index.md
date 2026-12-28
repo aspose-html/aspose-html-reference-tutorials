@@ -72,7 +72,7 @@ url: /zh-hant/python/general/how-to-convert-html-to-markdown-with-gitlab-flavor/
 | Requirement | Reason |
 |-------------|--------|
 | Python ≥ 3.8 | 需要 Aspose.HTML Python 套件的相容版本。 |
-| `aspose.html` 套件 | 提供 `HTMLDocument`、`MarkdownSaveOptions` 與 `Converter`。使用 `pip install aspose-html` 安裝。 |
+| `aspose.html` 套件 | 提供 `HTMLDocument`、`MarkdownSaveOptions` 與 `Converter`。使用 `pip install aspose-html-net` 安裝。 |
 | HTML 原始檔案（例如 `article.html`） | 您想要轉換的檔案。 |
 | 輸出目錄的寫入權限 | 腳本會建立 `article.md`。 |
 
@@ -81,7 +81,7 @@ url: /zh-hant/python/general/how-to-convert-html-to-markdown-with-gitlab-flavor/
 ## 安裝 Aspose.HTML Python 套件
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 此套件已將 Windows、macOS 與 Linux 的原生二進位檔案打包，無需額外的系統函式庫。

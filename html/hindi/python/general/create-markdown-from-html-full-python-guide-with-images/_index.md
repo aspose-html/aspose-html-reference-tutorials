@@ -77,7 +77,7 @@ url: /hi/python/general/create-markdown-from-html-full-python-guide-with-images/
 - वह फ़ोल्डर जिसमें वह HTML हो जिसे आप बदलना चाहते हैं।  
 - Python के import सिस्टम की बुनियादी जानकारी।
 
-यदि इनमें से कोई भी परिचित नहीं लग रहा है, तो यहाँ रुकें, लाइब्रेरी PyPI से (`pip install aspose-html`) प्राप्त करें और Aspose की वेबसाइट से ट्रायल की प्राप्त करें। एक बार सेट हो जाने पर, तुरंत आगे बढ़ें।
+यदि इनमें से कोई भी परिचित नहीं लग रहा है, तो यहाँ रुकें, लाइब्रेरी PyPI से (`pip install aspose-html-net`) प्राप्त करें और Aspose की वेबसाइट से ट्रायल की प्राप्त करें। एक बार सेट हो जाने पर, तुरंत आगे बढ़ें।
 
 ---
 
@@ -86,7 +86,7 @@ url: /hi/python/general/create-markdown-from-html-full-python-guide-with-images/
 इससे पहले कि आप **convert html with images** कर सकें, लाइब्रेरी आपके वातावरण में मौजूद होनी चाहिए।
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 इंस्टॉल करने के बाद, एक छोटा प्रोजेक्ट फ़ोल्डर बनाएँ:

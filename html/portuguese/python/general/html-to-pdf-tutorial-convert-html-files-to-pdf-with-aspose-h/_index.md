@@ -99,7 +99,7 @@ Antes de mergulharmos no código, certifique‑se de que você tem o seguinte:
 Você pode instalar a biblioteca com um único comando:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Dica profissional:** Se você trabalha dentro de um ambiente virtual (altamente recomendado), ative‑o primeiro para manter as dependências organizadas.

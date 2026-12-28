@@ -55,7 +55,7 @@ En este tutorial recorreremos el proceso de convertir un archivo HTML a un **arc
 ## Prerrequisitos
 
 - Python 3.8 o superior  
-- Paquete `aspose.html` (instalar vía `pip install aspose-html`)  
+- Paquete `aspose.html` (instalar vía `pip install aspose-html-net`)  
 - Un archivo HTML de entrada (`input.html`) que deseas procesar  
 - Permiso de escritura en el directorio de salida  
 
@@ -66,7 +66,7 @@ Ahora, pongámonos manos a la obra.
 Primero, necesitas la biblioteca Aspose.HTML. Es un producto comercial, pero una prueba gratuita funciona perfectamente para aprender.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Una vez instalado, importa las clases que utilizaremos:

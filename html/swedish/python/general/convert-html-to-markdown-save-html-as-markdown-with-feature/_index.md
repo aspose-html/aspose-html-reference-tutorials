@@ -59,7 +59,7 @@ I den här handledningen går vi igenom hela processen: läsa in en HTML‑fil, 
 Innan vi dyker ner, se till att du har:
 
 - Python 3.9+ (exemplet använder Aspose.HTML för Python‑biblioteket, men koncepten gäller för alla liknande API:er)
-- `aspose.html`‑paketet installerat (`pip install aspose-html`)
+- `aspose.html`‑paketet installerat (`pip install aspose-html-net`)
 - En exempel‑HTML‑fil (vi kallar den `sample.html`) placerad i en mapp du kan referera till
 - En textredigerare eller IDE du föredrar
 

@@ -72,7 +72,7 @@ Python에서 HTML을 다루는 경우 종종 문자열 파싱에 머무릅니다
 ## 단계 1: Python용 Aspose.HTML 설치
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 이 패키지는 이 가이드 전체에서 사용되는 `aspose.html` 네임스페이스를 포함합니다. 한 번 설치하면 **load html file python** 기능을 모든 프로젝트에서 사용할 수 있게 됩니다.

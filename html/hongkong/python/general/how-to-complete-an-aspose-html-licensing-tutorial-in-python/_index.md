@@ -54,7 +54,7 @@ url: /zh-hant/python/general/how-to-complete-an-aspose-html-licensing-tutorial-i
 
 - 已在開發機上安裝 Python 3.8 以上版本。
 - 已安裝 .NET 6.0（或更新）執行環境，因為 Aspose.HTML for Python 透過 .NET Core 橋接執行。
-- 已安裝 **Aspose.HTML for Python via .NET** 套件（`pip install aspose-html`）。
+- 已安裝 **Aspose.HTML for Python via .NET** 套件（`pip install aspose-html-net`）。
 - 已將有效的授權檔案 `Aspose.HTML.Python.via.NET.lic` 放置於已知目錄。
 - 具備從指定目錄讀取授權檔案的權限。
 
@@ -119,7 +119,7 @@ print("PDF generated successfully – license is active.")
 |-------|-------|-----|
 | `FileNotFoundError` | 路徑字串不正確或檔案遺失 | 使用原始字串 (`r"path"`)、雙反斜線，或 `os.path.abspath` 來建立絕對路徑。 |
 | `InvalidLicenseException` | 授權檔案損壞或已過期 | 確認授權檔案與從 Aspose 入口網站下載的檔案相符，且有效期限仍在有效範圍內。 |
-| `ImportError` | `aspose-html` 套件未安裝 | 執行 `pip install aspose-html`，並確保 .NET 執行環境可從 Python 環境存取。 |
+| `ImportError` | `aspose-html` 套件未安裝 | 執行 `pip install aspose-html-net`，並確保 .NET 執行環境可從 Python 環境存取。 |
 | License not applied to subsequent objects | 在建立 `HtmlDocument` 後才設定授權 | 在任何 Aspose.HTML 物件實例化之前先呼叫 `set_license`。 |
 
 **小技巧：** 將授權路徑存放於設定檔或環境變數中。這樣可保持程式碼整潔，且易於切換環境（開發、測試、正式）。

@@ -96,7 +96,7 @@ Koda girmeden önce, neden GitLab'in markdown çeşidini genel olanın yerine te
 İlk olarak, dönüşümü sağlayan **python html markdown library**'ye ihtiyacınız var. Paket `pip` aracılığıyla dağıtılır ve sağlam Aspose.HTML .NET motorunu sarar.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Bu adımın önemi:** Kütüphane olmadan kendi HTML ayrıştırıcınızı yazmanız gerekir, bu da hataya açık ve zaman alıcıdır. Aspose, iç içe tablolar, satır içi stiller ve hatalı etiketler gibi kenar durumlarını kutudan çıkar çıkmaz halleder.

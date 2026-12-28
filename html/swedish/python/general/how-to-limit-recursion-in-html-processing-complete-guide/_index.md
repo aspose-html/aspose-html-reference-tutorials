@@ -89,7 +89,7 @@ Innan vi dyker ner, se till att du har:
 | En stor HTML‑fil (`big_document.html`) som du vill rensa | Visar rekursionsgränsen i praktiken |
 | Skrivbehörighet till mål‑mappen | Behövs för `doc.save(...)` |
 
-Om någon av dessa saknas, installera biblioteket med `pip install aspose.html` (eller motsvarande paket) så är du redo att köra.
+Om någon av dessa saknas, installera biblioteket med `pip install aspose-html-net` (eller motsvarande paket) så är du redo att köra.
 
 ---
 

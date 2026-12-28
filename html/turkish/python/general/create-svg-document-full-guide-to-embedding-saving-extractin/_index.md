@@ -58,7 +58,7 @@ Ayrıca her adımın *neden* yapıldığını da ele alacağız, böylece kalıb
 ## Prerequisites
 
 - Python 3.8+ yüklü  
-- `aspose.html` paketi (`pip install aspose-html`)  
+- `aspose.html` paketi (`pip install aspose-html-net`)  
 - SVG işaretlemesi hakkında temel bilgi (başlamak için bir dikdörtgen yeterlidir)  
 - Oluşturulan dosyaların bulunacağı boş bir klasör (kodda `YOUR_DIRECTORY` ifadesini değiştirin)
 

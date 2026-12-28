@@ -73,7 +73,7 @@ Také se dozvíte, proč nastavení limitu hloubky má význam, uvidíte komplet
 Než začnete, ujistěte se, že máte:
 
 - Python 3.8 nebo novější nainstalovaný  
-- Balíček `aspose.html` (`pip install aspose-html`)  
+- Balíček `aspose.html` (`pip install aspose-html-net`)  
 - Základní znalost pracovního postupu konverze v Aspose.HTML  
 
 Tyto položky jsou jedinými závislostmi pro níže uvedené příklady.

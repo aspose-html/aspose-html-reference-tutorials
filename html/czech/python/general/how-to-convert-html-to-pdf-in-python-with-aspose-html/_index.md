@@ -50,7 +50,7 @@ Než začnete, ujistěte se, že máte:
 * Nainstalovaný balíček `aspose.html`:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Mít tyto komponenty zajišťuje, že konverze proběhne bez runtime chyb.

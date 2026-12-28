@@ -58,7 +58,7 @@ Các yêu cầu này đảm bảo mã chạy mà không cần cấu hình bổ s
 Chạy lệnh sau trong terminal hoặc môi trường ảo của bạn:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Gói này chứa các lớp `Converter` và `SVGDocument` được sử dụng trong quá trình chuyển đổi. Sau khi cài đặt, bạn có thể nhập chúng trực tiếp từ không gian tên `aspose.html`.

@@ -59,7 +59,7 @@ I den här handledningen kommer du att lära dig **how to load HTML document** f
 ## Vad du behöver
 
 - Python 3.8 eller nyare installerat.  
-- Paketet `aspose-html` (installera med `pip install aspose-html`).  
+- Paketet `aspose-html` (installera med `pip install aspose-html-net`).  
 - En lokal HTML-fil (t.ex. `big_page.html`) som du vill testa.  
 - Grundläggande kunskap om Python och HTML-resurshämtning.  
 

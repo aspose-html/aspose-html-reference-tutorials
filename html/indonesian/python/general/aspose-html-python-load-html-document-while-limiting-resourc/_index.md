@@ -58,7 +58,7 @@ Pada akhir artikel Anda akan:
 
 | Requirement | How to satisfy |
 |-------------|----------------|
-| Paket Aspose.HTML untuk Python | `pip install aspose-html` |
+| Paket Aspose.HTML untuk Python | `pip install aspose-html-net` |
 | File lisensi yang valid (opsional untuk evaluasi) | Tempatkan `Aspose.Total.lic` di root proyek Anda atau atur lisensi secara programatis. |
 | File HTML untuk diuji | Simpan `input.html` sederhana di folder yang dapat Anda referensikan, misalnya `./samples/input.html`. |
 | Pengetahuan dasar Python | Tutorial ini mengasumsikan Anda dapat menjalankan skrip dari baris perintah. |

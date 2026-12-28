@@ -58,7 +58,7 @@ Python에서 **aspose html licensing tutorial**을 실행해야 한다면, 이 �
 
 - 개발 머신에 Python 3.8+이 설치되어 있어야 합니다.
 - Aspose.HTML for Python이 .NET Core 브리지를 통해 실행되므로 .NET 6.0(또는 그 이후) 런타임이 필요합니다.
-- **Aspose.HTML for Python via .NET** 패키지가 설치되어 있어야 합니다(`pip install aspose-html`).
+- **Aspose.HTML for Python via .NET** 패키지가 설치되어 있어야 합니다(`pip install aspose-html-net`).
 - `Aspose.HTML.Python.via.NET.lic`이라는 이름의 유효한 라이선스 파일을 알려진 디렉터리에 배치합니다.
 - 지정한 디렉터리에서 라이선스 파일을 읽을 수 있는 권한이 있어야 합니다.
 
@@ -123,7 +123,7 @@ print("PDF generated successfully – license is active.")
 |-------|-------|-----|
 | `FileNotFoundError` | 경로 문자열 오류 또는 파일 누락 | 원시 문자열(`r"path"`), 이중 백슬래시, 혹은 `os.path.abspath`를 사용해 절대 경로를 구성합니다. |
 | `InvalidLicenseException` | 라이선스 파일 손상 또는 만료 | Aspose 포털에서 다운로드한 라이선스 파일과 일치하는지, 만료일이 아직 유효한지 확인합니다. |
-| `ImportError` | `aspose-html` 패키지 미설치 | `pip install aspose-html`을 실행하고 .NET 런타임이 Python 환경에서 접근 가능한지 확인합니다. |
+| `ImportError` | `aspose-html` 패키지 미설치 | `pip install aspose-html-net`을 실행하고 .NET 런타임이 Python 환경에서 접근 가능한지 확인합니다. |
 | License not applied to subsequent objects | `HtmlDocument` 객체를 만든 뒤에 라이선스를 설정 | **Aspose.HTML** 객체를 인스턴스화하기 **앞**에 `set_license`를 호출합니다. |
 
 **Pro tip:** 라이선스 경로를 설정 파일이나 환경 변수에 저장하세요. 이렇게 하면 코드가 깔끔해지고 개발, 스테이징, 프로덕션 등 다양한 환경을 쉽게 전환할 수 있습니다.

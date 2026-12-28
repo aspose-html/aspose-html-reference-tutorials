@@ -79,7 +79,7 @@ Sebelum kita mulai, pastikan Anda memiliki:
 Jika ada yang belum familiar, jeda sejenak dan dapatkan paket resmi Aspose.HTML untuk Python:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ---

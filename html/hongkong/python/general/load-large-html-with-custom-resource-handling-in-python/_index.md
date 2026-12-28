@@ -47,7 +47,7 @@ url: /zh-hant/python/general/load-large-html-with-custom-resource-handling-in-py
 
 * 已安裝 Python 3.8 或更新版本。  
 * 具備有效的 Aspose.HTML for Python 授權（或免費試用）。  
-* 已透過 `pip install aspose-html` 安裝 `aspose.html` 套件。  
+* 已透過 `pip install aspose-html-net` 安裝 `aspose.html` 套件。  
 * 一個您想測試的大型 HTML 檔案（例如 `big.html`）。  
 
 不需要額外的第三方函式庫。

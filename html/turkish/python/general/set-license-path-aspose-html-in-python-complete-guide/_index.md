@@ -59,7 +59,7 @@ Deneme veya tam lisansı, [Aspose HTML for Python product page](https://purchase
 SDK, PyPI üzerinden dağıtılır. Terminalinizde veya komut istemcinizde aşağıdaki komutu çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Bu komut, öğreticide daha sonra kullanılacak `License` sınıfını içeren en yeni **Aspose HTML SDK** sürümünü indirir.

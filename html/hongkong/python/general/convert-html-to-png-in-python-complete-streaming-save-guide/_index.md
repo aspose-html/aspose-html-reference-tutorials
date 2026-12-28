@@ -50,7 +50,7 @@ url: /zh-hant/python/general/convert-html-to-png-in-python-complete-streaming-sa
 在我們能 **將 HTML 轉換為 PNG** 之前，需要一個能理解 HTML 渲染並輸出點陣圖的函式庫。本範例使用 **Aspose.HTML for Python via .NET**，它提供內建串流支援的 `Converter` 類別。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **專業提示：** 若你在受限環境（例如 AWS Lambda）執行，建議使用已內含原生相依性的精簡 Docker 映像檔。這樣可以避免日後因執行時錯誤而浪費除錯時間。

@@ -56,7 +56,7 @@ Die gute Nachricht? Mit nur wenigen Code‑Zeilen können Sie auch **save markdo
 ## Voraussetzungen
 
 * Python 3.8 oder neuer installiert.
-* `aspose-html`‑Paket (`pip install aspose-html`) – das ist die Bibliothek, die die eigentliche Arbeit erledigt.
+* `aspose-html`‑Paket (`pip install aspose-html-net`) – das ist die Bibliothek, die die eigentliche Arbeit erledigt.
 * Ein beschreibbarer Ordner, in dem die erzeugte Markdown‑Datei abgelegt wird (wir nennen ihn `YOUR_DIRECTORY`).
 
 Wenn Sie das bereits haben, großartig – lassen Sie uns weitermachen.

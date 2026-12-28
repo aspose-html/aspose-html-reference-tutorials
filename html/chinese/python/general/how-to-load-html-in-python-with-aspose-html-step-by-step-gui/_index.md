@@ -60,7 +60,7 @@ url: /zh/python/general/how-to-load-html-in-python-with-aspose-html-step-by-step
 在开始之前，请确保你已具备：
 
 * 已安装 Python 3.8 或更高版本。
-* `aspose.html` 包（通过 `pip install aspose-html` 安装）。
+* `aspose.html` 包（通过 `pip install aspose-html-net` 安装）。
 * 一个示例 HTML 文件（例如 `index.html`），放在已知目录下。
 * 对 Python 导入系统有基本了解。
 
@@ -72,7 +72,7 @@ url: /zh/python/general/how-to-load-html-in-python-with-aspose-html-step-by-step
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the core class that represents an HTML document
 from aspose.html import HTMLDocument

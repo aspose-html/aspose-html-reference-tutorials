@@ -52,7 +52,7 @@ Er zijn geen extra bibliotheken nodig; Aspose.HTML behandelt codering, DOM‑par
 Voordat je **load html file python** kunt, installeer je het officiële pakket van PyPI:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Gebruik een virtuele omgeving (`python -m venv .venv`) om afhankelijkheden geïsoleerd te houden.

@@ -57,7 +57,7 @@ url: /el/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 - Το πακέτο `aspose.html` (ή οποιαδήποτε βιβλιοθήκη που παρέχει `HTMLSaveOptions`, `HTMLDocument` και `ResourceHandlingOptions`). Εγκαταστήστε το με:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - Ένα μεγάλο αρχείο HTML που θέλετε να επεξεργαστείτε (το παράδειγμα χρησιμοποιεί το `input.html` σε φάκελο που ονομάζεται `YOUR_DIRECTORY`).  

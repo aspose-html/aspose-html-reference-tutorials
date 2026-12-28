@@ -68,7 +68,7 @@ url: /zh/python/general/how-to-load-html-document-with-streaming-in-python/
 在开始之前，请确保你已具备：
 
 * 已安装 Python 3.8 或更高版本。
-* 已安装 `aspose.html` 库（`pip install aspose-html`）——该库提供 `HTMLDocument` 和 `HtmlSaveOptions`。
+* 已安装 `aspose.html` 库（`pip install aspose-html-net`）——该库提供 `HTMLDocument` 和 `HtmlSaveOptions`。
 * 包含待处理大型 HTML 文件的目录（例如 `large.html`）。
 
 这些要求极其简洁，便于你专注于高效加载 HTML 文档的核心逻辑。

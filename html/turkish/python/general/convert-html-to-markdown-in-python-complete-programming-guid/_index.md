@@ -64,7 +64,7 @@ Ayrıca **biçimlendiriciyi nasıl ayarlarsınız** seçeneklerini, bu ayarları
 * `aspose.html` paketi (veya `HTMLDocument`, `MarkdownSaveOptions` ve `Converter` sağlayan herhangi bir kütüphane). Şu komutla kurun:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * Referans alabileceğiniz bir dizine yerleştirilmiş örnek bir HTML dosyası (`sample.html`), ör. `YOUR_DIRECTORY/`.

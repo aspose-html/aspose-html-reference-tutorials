@@ -74,7 +74,7 @@ Tiefe Vorkenntnisse von Aspose sind nicht erforderlich — lediglich eine funk
 Bevor irgendein Code ausgeführt wird, benötigen Sie das Aspose HTML‑Paket. Der einfachste Weg ist über `pip`:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *Pro‑Tipp:* Wenn Sie in einer virtuellen Umgebung arbeiten (dringend empfohlen), aktivieren Sie diese zuerst — das hält Ihre Abhängigkeiten sauber und verhindert Versionskonflikte.

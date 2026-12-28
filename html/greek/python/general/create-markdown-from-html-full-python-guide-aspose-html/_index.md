@@ -41,7 +41,7 @@ schemas:
   type: HowTo
 - questions:
   - answer: Yes. Aspose.HTML is pure Python with native binaries for all major platforms.
-      Just ensure you have the correct wheel (`pip install aspose-html` handles it).
+      Just ensure you have the correct wheel (`pip install aspose-html-net` handles it).
     question: Does this work on Windows, macOS, and Linux?
   - answer: Aspose.HTML parses the static markup only; it doesn’t execute scripts.
       For dynamic content, render the page in a headless browser (e.g., Playwright)
@@ -93,7 +93,7 @@ url: /el/python/general/create-markdown-from-html-full-python-guide-aspose-html/
 Μπορείτε να εγκαταστήσετε τη βιβλιοθήκη με μια εντολή pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Αν εργάζεστε μέσα σε εικονικό περιβάλλον (συνιστάται έντονα), ενεργοποιήστε το πρώτα για να διατηρήσετε τις εξαρτήσεις οργανωμένες.
@@ -245,7 +245,7 @@ python convert.py
 ## Συχνές Ερωτήσεις (FAQs)
 
 **Q: Λειτουργεί αυτό σε Windows, macOS και Linux;**  
-A: Ναι. Το Aspose.HTML είναι καθαρό Python με εγγενή δυαδικά αρχεία για όλες τις κύριες πλατφόρμες. Απλώς βεβαιωθείτε ότι έχετε το σωστό wheel (`pip install aspose-html` το διαχειρίζεται).
+A: Ναι. Το Aspose.HTML είναι καθαρό Python με εγγενή δυαδικά αρχεία για όλες τις κύριες πλατφόρμες. Απλώς βεβαιωθείτε ότι έχετε το σωστό wheel (`pip install aspose-html-net` το διαχειρίζεται).
 
 **Q: Τι γίνεται αν το HTML μου περιέχει JavaScript που τροποποιεί το DOM;**  
 A: Το Aspose.HTML αναλύει μόνο το στατικό markup· δεν εκτελεί σενάρια. Για δυναμικό περιεχόμενο, αποδώστε τη σελίδα σε έναν headless browser (π.χ., Playwright) πρώτα, μετά δώστε το προκύπτον HTML στον μετατροπέα.

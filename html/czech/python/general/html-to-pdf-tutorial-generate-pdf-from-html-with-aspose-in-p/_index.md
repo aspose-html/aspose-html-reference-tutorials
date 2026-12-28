@@ -69,7 +69,7 @@ To je vše. Žádné těžkopádné PDF tiskárny, žádné externí služby –
 Nejprve to nejdůležitější. Pro **vytvoření pdf z html** potřebujete balíček Aspose.HTML. Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Pokud pracujete ve virtuálním prostředí (vysoce doporučeno), aktivujte jej před instalací. To udrží vaše závislosti přehledné a zabrání konfliktům verzí.

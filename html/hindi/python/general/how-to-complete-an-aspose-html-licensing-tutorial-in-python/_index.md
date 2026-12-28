@@ -59,7 +59,7 @@ url: /hi/python/general/how-to-complete-an-aspose-html-licensing-tutorial-in-pyt
 
 - आपके विकास मशीन पर Python 3.8+ स्थापित हो।
 - .NET 6.0 (या बाद का) रनटाइम क्योंकि Aspose.HTML for Python .NET Core ब्रिज पर चलता है।
-- **Aspose.HTML for Python via .NET** पैकेज स्थापित हो (`pip install aspose-html`)।
+- **Aspose.HTML for Python via .NET** पैकेज स्थापित हो (`pip install aspose-html-net`)।
 - एक वैध लाइसेंस फ़ाइल जिसका नाम `Aspose.HTML.Python.via.NET.lic` हो और वह ज्ञात डायरेक्टरी में रखी गई हो।
 - उस डायरेक्टरी से लाइसेंस फ़ाइल पढ़ने की अनुमति हो जिसे आप निर्दिष्ट करेंगे।
 
@@ -124,7 +124,7 @@ print("PDF generated successfully – license is active.")
 |-------|-------|-----|
 | `FileNotFoundError` | गलत पाथ स्ट्रिंग या फ़ाइल नहीं मिलना | रॉ स्ट्रिंग (`r"path"`), डबल बैकस्लैश, या `os.path.abspath` का उपयोग करके एब्सोल्यूट पाथ बनाएं। |
 | `InvalidLicenseException` | लाइसेंस फ़ाइल भ्रष्ट या समाप्त हो गई | लाइसेंस फ़ाइल को Aspose पोर्टल से डाउनलोड की गई फ़ाइल से मिलाएं और सुनिश्चित करें कि समाप्ति तिथि अभी भी वैध है। |
-| `ImportError` | `aspose-html` पैकेज स्थापित नहीं है | `pip install aspose-html` चलाएँ और सुनिश्चित करें कि .NET रनटाइम Python एनवायरनमेंट से एक्सेसिबल है। |
+| `ImportError` | `aspose-html` पैकेज स्थापित नहीं है | `pip install aspose-html-net` चलाएँ और सुनिश्चित करें कि .NET रनटाइम Python एनवायरनमेंट से एक्सेसिबल है। |
 | License not applied to subsequent objects | `HtmlDocument` बनाने के बाद लाइसेंस सेट किया गया | किसी भी Aspose.HTML ऑब्जेक्ट को इंस्टैंशिएट करने **से पहले** `set_license` कॉल करें। |
 
 **Pro tip:** लाइसेंस पाथ को कॉन्फ़िगरेशन फ़ाइल या एनवायरनमेंट वैरिएबल में रखें। इससे कोड साफ़ रहता है और विभिन्न एनवायरनमेंट (development, staging, production) में स्विच करना आसान हो जाता है।

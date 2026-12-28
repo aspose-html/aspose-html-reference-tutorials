@@ -60,7 +60,7 @@ url: /el/python/general/convert-html-to-markdown-save-html-as-markdown-with-feat
 Πριν ξεκινήσουμε, βεβαιωθείτε ότι έχετε:
 
 - Python 3.9+ (το παράδειγμα χρησιμοποιεί τη βιβλιοθήκη Aspose.HTML for Python, αλλά οι έννοιες ισχύουν για οποιοδήποτε παρόμοιο API)
-- Πακέτο `aspose.html` εγκατεστημένο (`pip install aspose-html`)
+- Πακέτο `aspose.html` εγκατεστημένο (`pip install aspose-html-net`)
 - Ένα δείγμα αρχείου HTML (θα το ονομάσουμε `sample.html`) τοποθετημένο σε φάκελο που μπορείτε να αναφέρετε
 - Έναν επεξεργαστή κειμένου ή IDE της επιλογής σας
 

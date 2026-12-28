@@ -62,7 +62,7 @@ url: /th/python/general/convert-html-to-markdown-in-python-complete-guide-with-a
 - มีลิขสิทธิ์ Aspose.HTML สำหรับ Python ที่ใช้งานได้ (หรือทดลองฟรี) ติดตั้งแพคเกจด้วย:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - ไฟล์ HTML ตัวอย่าง (`sample.html`) อยู่ในไดเรกทอรีที่ทราบ, เช่น `YOUR_DIRECTORY/`

@@ -77,7 +77,7 @@ Bu gereksinimler, **apply license aspose** sürecinin izin veya bağımlılık h
 İlk görev, Python için resmi Aspose.HTML kütüphanesini kurmaktır. Paket, .NET tabanlı bir sarmalayıcı olarak dağıtılır, bu yüzden kurulum komutu gerekli ikili dosyaları çeker.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Bu komutu çalıştırmak, ortamınıza `aspose.html` modülünü ekler ve lisans sınıflarının içe aktarılabilir olmasını sağlar.
@@ -176,7 +176,7 @@ Tüm parçaları bir araya getirerek, kopyalayıp yapıştırıp çalıştırabi
 # -------------------------------------------------
 
 # Install the package first:
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import License, HtmlDocument, PdfSaveOptions
 import os

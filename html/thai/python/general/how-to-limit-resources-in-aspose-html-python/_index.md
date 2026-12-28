@@ -68,7 +68,7 @@ url: /th/python/general/how-to-limit-resources-in-aspose-html-python/
 - แพ็กเกจ `aspose-html` ที่ติดตั้งแล้ว:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 หากคุณใช้ virtual environment (แนะนำอย่างยิ่ง) ให้เปิดใช้งานก่อน—ไม่มีปัญหา

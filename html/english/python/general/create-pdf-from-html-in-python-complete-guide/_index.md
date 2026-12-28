@@ -99,7 +99,7 @@ If any of these sound unfamiliar, just skim the first step – we’ll cover the
 The first thing you need is the Aspose.HTML library. It’s a commercial product, but it offers a free **evaluation mode** that works perfectly for learning and prototyping.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** If you’re working inside a virtual environment (highly recommended), activate it before running the command. This keeps your dependencies isolated and avoids version clashes.

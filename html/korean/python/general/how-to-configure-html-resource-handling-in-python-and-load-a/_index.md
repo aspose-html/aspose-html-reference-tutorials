@@ -42,7 +42,7 @@ HTML을 처리할 때는 이미지, CSS, JavaScript 파일과 같은 외부 리�
 시작하기 전에 다음이 설치되어 있는지 확인하세요:
 
 - Python 3.8 이상
-- `aspose.html` 패키지 (`pip install aspose-html` 로 설치)
+- `aspose.html` 패키지 (`pip install aspose-html-net` 로 설치)
 - 알려진 디렉터리에 위치한 입력 HTML 파일 (예: `YOUR_DIRECTORY/input.html`)
 
 이 전제 조건들은 추가 설정 없이 코드를 실행할 수 있게 해 줍니다.
@@ -165,7 +165,7 @@ python configure_html_resource_handling_example.py
 
 ## 문제 해결 체크리스트
 
-- **ImportError** – `aspose-html`이 설치되어 있는지 확인하세요 (`pip install aspose-html`).
+- **ImportError** – `aspose-html`이 설치되어 있는지 확인하세요 (`pip install aspose-html-net`).
 - **FileNotFoundError** – `input_path`가 실제 파일을 가리키는지 다시 확인하세요.
 - **Unexpected resource loss** – 리소스가 사라지는 경우 `max_handling_depth`를 늘리거나 특정 `handle_*` 플래그를 활성화하세요.
 - **Performance concerns** – 깊이를 낮추거나 불필요한 핸들러(예: JavaScript)를 비활성화하여 처리 속도를 높이세요.

@@ -73,7 +73,7 @@ Trong hướng dẫn này, bạn cũng sẽ học cách **tải các tệp html 
 ## Yêu cầu trước
 
 * Python 3.8 hoặc mới hơn đã được cài đặt.
-* Thư viện Aspose.HTML cho Python (`aspose-html`) được cài đặt qua `pip install aspose-html`.
+* Thư viện Aspose.HTML cho Python (`aspose-html`) được cài đặt qua `pip install aspose-html-net`.
 * Một tệp HTML có kích thước lớn (ví dụ, `bigpage.html`) chứa các tài nguyên lồng nhau như hình ảnh, CSS hoặc iframe.
 
 Nếu bất kỳ mục nào trong số này còn thiếu, hãy cài đặt chúng trước; các bước dưới đây giả định môi trường đã sẵn sàng.

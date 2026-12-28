@@ -47,7 +47,7 @@ Mielőtt elkezdenéd, győződj meg róla, hogy rendelkezel:
 
 * Python 3.8 vagy újabb telepítve.
 * Aktív Aspose.HTML for Python licenc (vagy ingyenes próba) – a licencet az Aspose weboldaláról szerezheted be.
-* `aspose-html` csomag telepítve a `pip install aspose-html` paranccsal.
+* `aspose-html` csomag telepítve a `pip install aspose-html-net` paranccsal.
 * Egy mappa, amely tartalmazza a feldolgozni kívánt `input.html` fájlt.
 
 Ezek a követelmények minimálisak; az útmutató bármely általad preferált IDE-ben vagy szerkesztőben működik.

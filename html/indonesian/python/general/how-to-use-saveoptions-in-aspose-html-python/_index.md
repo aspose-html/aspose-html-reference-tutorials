@@ -63,7 +63,7 @@ Dalam tutorial ini kami akan membahas skenario dunia nyata: mengambil halaman HT
 ## Apa yang Anda Butuhkan
 
 - **Python 3.8+** (kode menggunakan type hints tetapi dapat dijalankan pada versi terbaru apa pun)  
-- **Aspose.HTML untuk Python via .NET** – instal dengan `pip install aspose-html`  
+- **Aspose.HTML untuk Python via .NET** – instal dengan `pip install aspose-html-net`  
 - Sebuah **file HTML besar** yang ingin Anda perkecil atau ubah (contoh menggunakan `big_page.html`)  
 - Ruang disk yang cukup untuk file output  
 

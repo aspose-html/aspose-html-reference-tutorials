@@ -68,7 +68,7 @@ Vi kommer också att gå igenom **hur man ställer in djup** för resurshanterin
 - `aspose-html`‑paketet installerat:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Om du använder en virtuell miljö (starkt rekommenderat), aktivera den först—ingen fara.

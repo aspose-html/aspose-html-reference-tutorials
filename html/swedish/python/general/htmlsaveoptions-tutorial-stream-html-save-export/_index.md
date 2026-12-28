@@ -57,7 +57,7 @@ Innan vi dyker ner, se till att du har:
 - Paketet `aspose.html` (eller ett bibliotek som tillhandahåller `HTMLSaveOptions`, `HTMLDocument` och `ResourceHandlingOptions`). Installera det med:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - En stor HTML‑fil som du vill bearbeta (exemplet använder `input.html` i en mapp som heter `YOUR_DIRECTORY`).  

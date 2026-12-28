@@ -89,7 +89,7 @@ Sebelum kita mulai, pastikan Anda memiliki:
 | File HTML besar (`big_document.html`) yang ingin Anda bersihkan | Menunjukkan batas rekursi dalam aksi |
 | Izin menulis ke folder output | Diperlukan untuk `doc.save(...)` |
 
-Jika ada yang belum ada, instal pustaka dengan `pip install aspose.html` (atau paket yang sesuai) dan Anda siap melanjutkan.
+Jika ada yang belum ada, instal pustaka dengan `pip install aspose-html-net` (atau paket yang sesuai) dan Anda siap melanjutkan.
 
 ---
 

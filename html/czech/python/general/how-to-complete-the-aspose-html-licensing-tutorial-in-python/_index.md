@@ -70,7 +70,7 @@ Tutoriál také pokrývá běžné úskalí, jako chybějící licenční soubor
 Prvním krokem je přidat knihovnu Aspose.HTML do vašeho Python prostředí. Použijte `pip` k instalaci balíčku, který obaluje .NET sestavy:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Balíček `aspose-html` obsahuje třídy **Aspose.HTML Python license** a automaticky načítá požadovaný .NET runtime. Po instalaci můžete knihovnu importovat bez další konfigurace.

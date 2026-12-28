@@ -48,7 +48,7 @@ HTMLを**markdownに変換**する必要がある場合、このガイドではA
 前提条件:
 
 * Python 3.8 以上。  
-* Aspose.HTML for Python via .NET（`pip install aspose-html`でインストール）。  
+* Aspose.HTML for Python via .NET（`pip install aspose-html-net`でインストール）。  
 * 有効なAspose.HTMLライセンスファイル（オプションだが、本番環境では推奨）。  
 
 ---

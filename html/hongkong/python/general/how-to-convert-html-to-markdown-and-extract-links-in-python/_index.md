@@ -63,7 +63,7 @@ url: /zh-hant/python/general/how-to-convert-html-to-markdown-and-extract-links-i
 您可以使用以下指令安裝此函式庫：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **小技巧：** 使用虛擬環境以保持相依性隔離。

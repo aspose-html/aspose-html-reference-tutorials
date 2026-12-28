@@ -61,7 +61,7 @@ Neste tutorial percorreremos todo o processo: carregar um arquivo HTML, configur
 
 > **Pré-requisitos**  
 > • Python 3.8+ instalado  
-> • Pacote `aspose.html` (`pip install aspose-html`)  
+> • Pacote `aspose.html` (`pip install aspose-html-net`)  
 > • Um arquivo HTML simples que você deseja converter (vamos chamá‑lo de `input.html`)  
 
 Se você já tem esses requisitos, vamos mergulhar.

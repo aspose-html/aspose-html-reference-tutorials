@@ -69,7 +69,7 @@ Wir werden auch auf **change SVG dimensions** eingehen, diskutieren, warum Sie *
 ## Was Sie benötigen
 
 - Python 3.8 oder neuer (die Bibliothek unterstützt 3.6+)
-- Eine pip‑installierbare Kopie von **Aspose.HTML for Python via .NET** (`pip install aspose-html`) – dies ist die einzige externe Abhängigkeit.
+- Eine pip‑installierbare Kopie von **Aspose.HTML for Python via .NET** (`pip install aspose-html-net`) – dies ist die einzige externe Abhängigkeit.
 - Eine SVG‑Datei, die Sie rasterisieren möchten (jede Vektorgrafik ist geeignet).
 
 Das war's. Keine schweren Bildverarbeitungs‑Suites, keine externen CLI‑Tools. Nur Python und ein einziges Paket.
@@ -82,7 +82,7 @@ Zuerst das Wichtigste – wir holen die Bibliothek auf Ihren Rechner und importi
 
 ```python
 # Install via pip (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the necessary Aspose.HTML classes
 from aspose.html import SVGDocument, ImageSaveOptions

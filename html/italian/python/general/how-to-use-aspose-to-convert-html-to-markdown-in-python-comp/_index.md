@@ -52,7 +52,7 @@ In questo tutorial percorreremo un esempio pratico che mostra esattamente **come
 ## Cosa ti serve
 
 - Python 3.8 o superiore (il codice funziona anche con 3.10+)  
-- Pacchetto `aspose.html` – installalo con `pip install aspose-html`  
+- Pacchetto `aspose.html` – installalo con `pip install aspose-html-net`  
 - Un semplice file HTML da trasformare (lo chiameremo `sample.html`)  
 - Un IDE o editor di testo (VS Code, PyCharm, o anche un semplice file `.py`)
 

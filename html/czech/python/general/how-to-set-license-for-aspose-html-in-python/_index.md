@@ -79,7 +79,7 @@ Tyto požadavky zajišťují, že proces **apply license aspose** může proběh
 Prvním úkolem je nainstalovat oficiální knihovnu Aspose.HTML pro Python. Balíček je distribuován jako .NET‑založený wrapper, takže instalační příkaz stáhne potřebné binární soubory.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Spuštěním tohoto příkazu se do vašeho prostředí přidá modul `aspose.html`, což umožní importovat třídy pro licencování.
@@ -178,7 +178,7 @@ Spojením všech částí dohromady získáte kompletní skript, který můžete
 # -------------------------------------------------
 
 # Install the package first:
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import License, HtmlDocument, PdfSaveOptions
 import os

@@ -71,7 +71,7 @@ Om du är ny på Aspose.HTML för Python distribueras biblioteket via PyPI och k
 Kör följande kommando i din terminal:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paketet innehåller `Converter`‑klassen och `PdfSaveOptions`‑klassen som du kommer att använda för att **konvertera html till pdf**. Installationen slutförs vanligtvis på några sekunder och lägger till `aspose.html`‑modulen i dina site‑packages.

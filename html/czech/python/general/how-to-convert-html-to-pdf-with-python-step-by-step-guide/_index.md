@@ -58,7 +58,7 @@ V tomto průvodci projdeme vše, co potřebujete vědět k **vytvoření PDF z H
 Než se ponoříme do kódu, ujistěte se, že máte následující:
 
 - **Python 3.8+** nainstalovaný na vašem počítači (skript funguje na Windows, macOS i Linuxu).  
-- **Aspose.HTML for Python via .NET** – nainstalujete jej pomocí `pip install aspose-html`.  
+- **Aspose.HTML for Python via .NET** – nainstalujete jej pomocí `pip install aspose-html-net`.  
 - **Platná licence Aspose.HTML** nebo můžete pracovat s evaluační verzí (objeví se vodoznaky).  
 - **HTML soubor**, který chcete převést (budeme ho nazývat `input.html`).  
 - Složku, do které máte oprávnění zapisovat výsledné PDF (`output.pdf`).
@@ -70,7 +70,7 @@ Pokud vám některá z těchto položek není známá, nebojte se – ukážu v�
 Nejprve otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Měli byste vidět něco podobného:

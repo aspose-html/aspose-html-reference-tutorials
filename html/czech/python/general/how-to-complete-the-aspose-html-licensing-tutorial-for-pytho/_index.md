@@ -63,7 +63,7 @@ Než začnete **aspose html licensing tutorial**, ujistěte se, že máte:
 
 * Platný licenční soubor Aspose.HTML (`Aspose.HTML.Python.via.NET.lic`).  
 * Python 3.8 nebo novější nainstalovaný na stroji s .NET runtime (tutoriál předpokládá .NET 6+).  
-* Balíček `aspose.html` nainstalovaný pomocí `pip install aspose-html`.  
+* Balíček `aspose.html` nainstalovaný pomocí `pip install aspose-html-net`.  
 * Základní znalosti importů v Pythonu a zpracování výjimek.
 
 > **Tip:** Uložte licenční soubor mimo adresář se zdrojovým kódem, aby nedošlo k neúmyslnému zveřejnění klíče.

@@ -78,7 +78,7 @@ Không cần kinh nghiệm trước với Aspose.HTML—chỉ cần một môi t
 ## Yêu Cầu Trước
 
 1. Python 3.8 hoặc mới hơn được cài đặt trên máy của bạn.  
-2. Gói Aspose.HTML cho Python qua .NET (`aspose-html`) đã được cài đặt (`pip install aspose-html`).  
+2. Gói Aspose.HTML cho Python qua .NET (`aspose-html`) đã được cài đặt (`pip install aspose-html-net`).  
 3. Một tệp HTML mẫu (ví dụ: `big_page.html`) chứa các tài nguyên lồng nhau mà bạn muốn kiểm soát.  
 
 Nếu bạn đã có những thứ này, tuyệt vời—hãy bắt đầu.

@@ -58,7 +58,7 @@ Dotkneme se také *proč* jednotlivých kroků, abyste mohli vzor přizpůsobit 
 ## Předpoklady
 
 - Python 3.8+ nainstalovaný  
-- balíček `aspose.html` (`pip install aspose-html`)  
+- balíček `aspose.html` (`pip install aspose-html-net`)  
 - Základní znalost SVG značkování (stačí obdélník pro začátek)  
 - Prázdná složka, kde budou generované soubory uloženy (nahraďte `YOUR_DIRECTORY` v kódu)
 

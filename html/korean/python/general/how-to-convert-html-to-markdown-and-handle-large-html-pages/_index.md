@@ -98,7 +98,7 @@ HTML을 **Markdown으로 변환**해야 할 경우, 이 가이드는 Python용 A
 라이브러리를 설치하려면:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Convert HTML to Markdown with Aspose.HTML

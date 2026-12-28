@@ -60,7 +60,7 @@ Tin tốt là gì? Chỉ với vài dòng Python và thư viện phù hợp, b�
 - Thư viện **Aspose.HTML for Python via .NET** (hoặc bất kỳ thư viện tương tự nào cung cấp `HTMLDocument`, `MarkdownSaveOptions`, v.v.). Cài đặt bằng cách:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - Một tệp HTML bạn muốn chuyển đổi, ưu tiên có các tham chiếu CSS và hình ảnh bên ngoài, ví dụ `sample_with_images.html`.  

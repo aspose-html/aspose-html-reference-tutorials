@@ -54,7 +54,7 @@ url: /ar/python/general/aspose-html-python-load-html-document-while-limiting-res
 
 | المتطلب | كيفية الإيفاء |
 |-------------|----------------|
-| حزمة Aspose.HTML for Python | `pip install aspose-html` |
+| حزمة Aspose.HTML for Python | `pip install aspose-html-net` |
 | ملف ترخيص صالح (اختياري للتقييم) | Place `Aspose.Total.lic` in your project root or set the license programmatically. |
 | ملف HTML للاختبار | Save a simple `input.html` in a folder you can reference, e.g., `./samples/input.html`. |
 | معرفة أساسية بـ Python | This tutorial assumes you can run a script from the command line. |

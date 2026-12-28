@@ -69,7 +69,7 @@ Dans ce guide, vous apprendrez comment **convert HTML to PDF**, configurer la ge
 
 * Python 3.8 ou une version plus récente installé.
 * Une licence active d'Aspose.HTML pour Python (ou une clé d'évaluation temporaire).
-* Le package `aspose-html` installé via `pip install aspose-html`.
+* Le package `aspose-html` installé via `pip install aspose-html-net`.
 * Une copie locale du fichier HTML que vous souhaitez convertir (le tutoriel utilise `huge.html` comme espace réservé).
 
 > **Astuce :** Conservez le fichier HTML et le PDF de sortie dans le même répertoire pour simplifier la gestion des chemins, surtout lors du test de gros fichiers.

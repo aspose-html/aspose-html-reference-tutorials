@@ -72,7 +72,7 @@ Wenn Sie jemals einen HTML‑Snippet aus einer API‑Antwort oder einer Datei ko
 
 **Voraussetzungen**  
 - Python 3.8+ auf Ihrem Rechner installiert.  
-- Das `aspose-html`‑Paket (Installation via `pip install aspose-html`).  
+- Das `aspose-html`‑Paket (Installation via `pip install aspose-html-net`).  
 - Grundlegendes Verständnis der HTML‑Struktur – nichts Aufwändiges, nur Tags und IDs.
 
 Wenn Sie sich mit einem Terminal auskennen und `pip` ausführen können, sind Sie startklar. Lassen Sie uns loslegen.

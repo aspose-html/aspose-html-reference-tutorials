@@ -69,7 +69,7 @@ url: /th/python/general/how-to-apply-license-in-aspose-html-for-python/
 Aspose.HTML สำหรับ Python แจกจ่ายเป็นแพ็กเกจที่อิง .NET ซึ่งคุณติดตั้งผ่าน `pip` ให้เรียกใช้คำสั่งต่อไปนี้ในเทอร์มินัลหรือคอมมานด์พรอมต์ของคุณ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ตัวติดตั้งจะดึงส่วนประกอบ .NET runtime ที่จำเป็นและทำให้เนมสเปซ `aspose.html` พร้อมใช้งานในโค้ด Python ของคุณ การติดตั้งแพ็กเกจเป็นขั้นตอนเพียงครั้งเดียว; หลังจากนั้นคุณสามารถมุ่งเน้นที่ **วิธีการใช้ใบอนุญาต** ในสคริปต์ของคุณ

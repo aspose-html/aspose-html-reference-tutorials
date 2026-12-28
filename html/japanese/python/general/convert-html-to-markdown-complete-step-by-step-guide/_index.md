@@ -60,7 +60,7 @@ Before we dive in, make sure you have the following on your machine:
 - **Python 3.8+** – コードは型ヒントと f‑strings を使用しているため、最新のインタプリタを使用することを推奨します。
 - **Aspose.HTML for Python via .NET**（または `HTMLDocument`、`MarkdownSaveOptions`、`Converter` を提供する任意のライブラリ）。以下でインストールできます:
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 - 自分が管理できるフォルダーに置いた **sample HTML file**（`input.html`）。このファイルは、単一の `<h1>` タグだけのシンプルなものから、テーブルや画像を含むフルページまで、任意の複雑さにできます。
 - Python スクリプトとファイルパスに関する基本的な知識。

@@ -57,7 +57,7 @@ Ezek az elemek biztosítják, hogy a konverzió engedély- vagy kompatibilitási
 Az első lépés előkészíti a környezetet. Futtasd a következő parancsot a terminálodban:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A `aspose-html` wheel tartalmazza a `Converter` osztályt, amely a konverziót végzi. Globálisan vagy egy virtuális környezetben történő telepítés egyformán működik.

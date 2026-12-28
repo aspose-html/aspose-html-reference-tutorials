@@ -74,7 +74,7 @@ In questo tutorial passeremo in rassegna un esempio completo e eseguibile che mo
 
 - Python 3.8+ installato (il codice utilizza la libreria ufficiale Aspose.HTML per Python).
 - Una licenza Aspose.HTML per Python o una chiave di valutazione valida.
-- Il pacchetto `aspose-html` installato (`pip install aspose-html`).
+- Il pacchetto `aspose-html` installato (`pip install aspose-html-net`).
 - Un file HTML di esempio (`complex_page.html`) che fa riferimento a CSS/JS/immagini esterne—qualcosa che normalmente causerebbe una ricorsione profonda delle risorse.
 
 Questo è tutto—nessun framework pesante, nessuna magia Docker. Solo puro Python e Aspose.
@@ -84,7 +84,7 @@ Questo è tutto—nessun framework pesante, nessuna magia Docker. Solo puro Pyth
 Per prima cosa, scarica la libreria da PyPI. Apri un terminale ed esegui:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Usa un ambiente virtuale (`python -m venv venv`) così le dipendenze del tuo progetto rimangono ordinate.

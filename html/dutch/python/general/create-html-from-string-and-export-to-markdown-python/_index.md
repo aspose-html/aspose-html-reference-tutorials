@@ -71,7 +71,7 @@ Programmeren met HTML is gebruikelijk bij het scrapen van webinhoud, het generer
 Je kunt het Aspose.HTML‑pakket installeren met:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Verifieer de installatie door `python -c "import aspose.html"` uit te voeren; geen fout betekent dat het pakket klaar is.

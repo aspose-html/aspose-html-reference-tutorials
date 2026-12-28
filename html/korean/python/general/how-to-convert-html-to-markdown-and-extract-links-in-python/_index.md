@@ -64,7 +64,7 @@ HTML을 **Markdown으로 변환**해야 한다면, 이 튜토리얼은 완전하
 다음 명령으로 라이브러리를 설치할 수 있습니다:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 가상 환경을 사용하면 의존성을 격리할 수 있습니다.

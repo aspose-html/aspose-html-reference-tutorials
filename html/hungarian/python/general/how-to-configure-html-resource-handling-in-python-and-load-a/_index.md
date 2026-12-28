@@ -45,7 +45,7 @@ A HTML feldolgozása gyakran külső erőforrásokat igényel, például képeke
 Mielőtt elkezdenéd, győződj meg róla, hogy a következők telepítve vannak:
 
 - Python 3.8 vagy újabb.
-- `aspose.html` csomag (telepítsd a `pip install aspose-html` paranccsal).
+- `aspose.html` csomag (telepítsd a `pip install aspose-html-net` paranccsal).
 - Egy bemeneti HTML fájl, amely ismert könyvtárban található (például `YOUR_DIRECTORY/input.html`).
 
 Ezek az előfeltételek biztosítják, hogy a kód további beállítások nélkül fusson.
@@ -168,7 +168,7 @@ Ezek a változtatások lehetővé teszik, hogy a **configure html resource handl
 
 ## Hibaelhárítási ellenőrzőlista
 
-- **ImportError** – Ellenőrizd, hogy a `aspose-html` telepítve van (`pip install aspose-html`).
+- **ImportError** – Ellenőrizd, hogy a `aspose-html` telepítve van (`pip install aspose-html-net`).
 - **FileNotFoundError** – Győződj meg róla, hogy az `input_path` egy létező fájlra mutat.
 - **Váratlan erőforrás‑vesztés** – Ha erőforrások eltűnnek, növeld a `max_handling_depth` értékét vagy engedélyezd a specifikus `handle_*` zászlókat.
 - **Teljesítmény‑aggodalmak** – Csökkentsd a mélységet vagy tiltsd le a felesleges kezelőket (például JavaScript), hogy felgyorsítsd a feldolgozást.

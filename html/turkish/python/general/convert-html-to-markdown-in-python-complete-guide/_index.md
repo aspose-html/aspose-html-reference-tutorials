@@ -90,7 +90,7 @@ Sonuna geldiğinizde, gömülü resimler ve doğru kaynak yönetimiyle herhangi 
 ```bash
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Bağımlılıklarını `requirements.txt` içinde tutun, böylece ortamı daha sonra yeniden oluşturabilirsiniz:

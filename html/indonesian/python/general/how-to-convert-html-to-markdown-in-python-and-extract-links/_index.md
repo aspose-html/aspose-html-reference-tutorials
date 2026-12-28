@@ -47,13 +47,13 @@ Anda akan menyelesaikan panduan dengan skrip lengkap yang membaca file HTML, mem
 
 * Python 3.8 atau yang lebih baru terpasang.
 * Lisensi aktif Aspose.HTML untuk Python (versi percobaan gratis dapat digunakan untuk evaluasi).
-* `pip install aspose-html` untuk menginstal SDK.
+* `pip install aspose-html-net` untuk menginstal SDK.
 * File HTML contoh (`sample.html`) yang berada di folder yang dapat Anda referensikan.
 
 Jika Anda belum menginstal SDK, jalankan:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Langkah 1: Muat dokumen HTML yang ingin Anda konversi

@@ -45,7 +45,7 @@ HTML을 저장하는 작업은 수십 개의 이미지, 스크립트, 스타일�
 ### 사전 요구 사항
 
 * Python 3.8 이상.  
-* `aspose.html` 패키지(`pip install aspose-html` 로 설치).  
+* `aspose.html` 패키지(`pip install aspose-html-net` 로 설치).  
 * 쓰기 가능한 폴더에 위치한 샘플 HTML 파일(`bigpage.html`).  
 
 위 항목 중 하나라도 누락되었다면 지금 설치하세요—그렇지 않으면 코드 스니펫이 실행되지 않습니다.
@@ -57,7 +57,7 @@ HTML을 저장하는 작업은 수십 개의 이미지, 스크립트, 스타일�
 **HTML 문서 로드**를 시작하기 전에 올바른 도구가 필요합니다. Aspose.HTML for Python 라이브러리는 로드와 저장을 위한 깔끔한 API를 제공합니다.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

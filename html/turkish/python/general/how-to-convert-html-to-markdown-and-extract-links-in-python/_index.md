@@ -65,7 +65,7 @@ Kılavuz, ihtiyacınız olan her şeyi kapsar: gerekli paketler, HTML'nin farkl�
 Kütüphaneyi şu şekilde kurabilirsiniz:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro ipucu:** Bağımlılıkları izole tutmak için bir sanal ortam kullanın.

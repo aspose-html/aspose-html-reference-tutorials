@@ -97,7 +97,7 @@ print(f"✅ Conversion complete: '{output_path}' has been created.")
 เปิดเทอร์มินัลและรัน:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *แพคเกจนี้รวมไบนารีเนทีฟไว้ด้วย จึงอาจใช้เวลาติดตั้งสักครู่*  
@@ -176,7 +176,7 @@ Converter.convert(input_path, output_path, options)
 |-------|-------|-----|
 | Images not appearing | Relative `src` paths point outside the working folder | Use absolute paths or copy assets into the same directory as the HTML file |
 | CSS styles missing | External stylesheet URL blocked by firewall | Download the stylesheet locally and reference it with a relative path |
-| Converter throws `ImportError` | Aspose.HTML not installed in the current environment | Re‑run `pip install aspose-html` inside the active virtual environment |
+| Converter throws `ImportError` | Aspose.HTML not installed in the current environment | Re‑run `pip install aspose-html-net` inside the active virtual environment |
 | PDF is larger than expected | Embedded fonts are not subsetted | Set `options.embed_fonts = False` if you only need standard fonts |
 
 **Pro tip:** เมื่อแปลงหลายไฟล์เป็นชุด ให้ห่อการเรียกแปลงด้วยบล็อก `try / except` เพื่อบันทึกข้อผิดพลาดโดยไม่หยุดกระบวนการทั้งหมด

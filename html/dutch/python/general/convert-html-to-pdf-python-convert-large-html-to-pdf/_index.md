@@ -54,7 +54,7 @@ In de volgende secties zie je het volledige, uitvoerbare script, begrijp je waar
 
 - Python 3.8 of nieuwer geïnstalleerd  
 - Een actieve Aspose.HTML for Python‑licentie (of een gratis proefversie)  
-- Het `aspose-html`‑pakket geïnstalleerd (`pip install aspose-html`)  
+- Het `aspose-html`‑pakket geïnstalleerd (`pip install aspose-html-net`)  
 - Een map die het HTML‑bestand bevat dat je wilt converteren (bijv. `big.html`)  
 
 Deze vereisten zorgen ervoor dat de code draait op Windows, macOS of Linux zonder extra configuratie.
@@ -65,7 +65,7 @@ Installeer eerst de bibliotheek en importeer de klassen die de conversie en reso
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the essential Aspose.HTML classes
 from aspose.html import Converter, HTMLDocument, ResourceHandlingOptions

@@ -71,7 +71,7 @@ Python을 사용하여 **HTML에서 PDF 만들기**가 필요하셨나요? 이 �
 먼저 PyPI에서 라이브러리를 가져옵니다. 터미널을 열고 다음을 실행하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 가상 환경을 사용하고 있다면(강력히 권장) 설치하기 전에 활성화하세요. 이렇게 하면 프로젝트가 깔끔하게 유지되고 다른 패키지와 충돌하지 않습니다.

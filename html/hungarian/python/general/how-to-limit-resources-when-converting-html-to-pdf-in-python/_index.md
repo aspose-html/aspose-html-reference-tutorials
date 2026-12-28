@@ -52,7 +52,7 @@ Ezeknek a feltételeknek a telepítése biztosítja, hogy a kód további konfig
 ## 1. lépés: Az Aspose.HTML csomag telepítése
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Az `aspose-html` csomag biztosítja a dokumentumok betöltéséhez, konfigurálásához és mentéséhez használt osztályokat. Egyszeri telepítése kielégíti a későbbi importálásokat.
@@ -135,7 +135,7 @@ Nyissa meg a `big_page.pdf`‑et bármely PDF‑olvasóban. Látnia kell az ered
 # -------------------------------------------------------------
 # Full example: limit resources while converting HTML to PDF
 # -------------------------------------------------------------
-# pip install aspose-html   # Run once before execution
+# pip install aspose-html-net   # Run once before execution
 # -------------------------------------------------------------
 
 from aspose.html import HTMLDocument

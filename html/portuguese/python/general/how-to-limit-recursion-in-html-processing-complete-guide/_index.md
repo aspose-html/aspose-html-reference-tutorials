@@ -87,7 +87,7 @@ Nenhuma biblioteca externa é necessária além do pacote padrão de manipulaç�
 | Um grande arquivo HTML (`big_document.html`) que você deseja limpar | Demonstra o limite de recursão em ação |
 | Permissões de escrita na pasta de saída | Necessário para `doc.save(...)` |
 
-Se algum desses estiver ausente, instale a biblioteca com `pip install aspose.html` (ou o pacote apropriado) e você estará pronto para prosseguir.
+Se algum desses estiver ausente, instale a biblioteca com `pip install aspose-html-net` (ou o pacote apropriado) e você estará pronto para prosseguir.
 
 ---
 

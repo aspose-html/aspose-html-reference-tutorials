@@ -59,7 +59,7 @@ Nous aborderons également le *pourquoi* de chaque étape afin que vous puissiez
 ## Prérequis
 
 - Python 3.8+ installé  
-- paquet `aspose.html` (`pip install aspose-html`)  
+- paquet `aspose.html` (`pip install aspose-html-net`)  
 - Familiarité de base avec le balisage SVG (un rectangle suffit pour commencer)  
 - Un dossier vide où les fichiers générés seront stockés (remplacez `YOUR_DIRECTORY` dans le code)
 

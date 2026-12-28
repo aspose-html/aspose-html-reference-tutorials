@@ -56,7 +56,7 @@ url: /ru/python/general/how-to-perform-an-html-to-pdf-tutorial-using-python/
 Откройте терминал и выполните следующую команду:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 `aspose-html` wheel включает нативные библиотеки, необходимые для высококачественного рендеринга, поэтому дополнительные системные зависимости не требуются.

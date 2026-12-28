@@ -83,7 +83,7 @@ Không cần gói hệ thống bổ sung nào; Aspose.HTML đã bao gồm mọi 
 Trước hết, bạn cần thư viện này. Gói chính thức nằm trên PyPI, vì vậy một lệnh `pip` đơn giản là đủ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Chạy lệnh trong môi trường ảo để giữ các phụ thuộc gọn gàng. Nếu bạn quên, sẽ gặp xung đột phiên bản sau này.

@@ -37,7 +37,7 @@ url: /zh/python/general/convert-html-to-png-complete-python-guide/
 ## 先决条件
 
 - 已安装 Python 3.8+（代码在 Windows、macOS 和 Linux 上均可运行）
-- `aspose.html` 包 – 可通过 `pip install aspose-html` 安装
+- `aspose.html` 包 – 可通过 `pip install aspose-html-net` 安装
 - 一个你想要转换的简单 HTML 文件（我们将其称为 `input.html`）
 
 无需额外的系统依赖，也不需要无头浏览器。仅使用纯 Python。

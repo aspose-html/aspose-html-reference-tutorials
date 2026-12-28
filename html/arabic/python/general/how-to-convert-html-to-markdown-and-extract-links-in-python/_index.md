@@ -61,7 +61,7 @@ url: /ar/python/general/how-to-convert-html-to-markdown-and-extract-links-in-pyt
 - إلمام أساسي ببرمجيات Python وإدخال/إخراج الملفات
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة احترافية:** استخدم بيئة افتراضية للحفاظ على عزل الاعتمادات.

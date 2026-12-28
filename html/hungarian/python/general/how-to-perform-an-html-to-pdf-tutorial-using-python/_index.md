@@ -56,7 +56,7 @@ Ebben az oktatóanyagban megtanulod, hogyan állítsd be a környezetet, írd me
 Nyiss egy terminált, és futtasd a következő parancsot:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Az `aspose-html` wheel tartalmazza a magas minőségű rendereléshez szükséges natív könyvtárakat, így nincs szükség további rendszerfüggőségekre.

@@ -92,7 +92,7 @@ Na konci tohoto průvodce budete schopni odpovědět na otázku “**jak převé
 Nejprve – nainstalujte knihovnu do vašeho systému. Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Tento jediný příkaz stáhne nejnovější Aspose.HTML wheel a jeho nativní binární soubory. Pokud používáte virtuální prostředí (vysoce doporučeno), ujistěte se, že je aktivováno před instalací.

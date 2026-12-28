@@ -52,7 +52,7 @@ url: /hi/python/general/convert-html-to-png-in-python-complete-streaming-save-gu
 **HTML को PNG में बदलने** से पहले हमें एक ऐसी लाइब्रेरी चाहिए जो HTML रेंडरिंग को समझे और रास्टर इमेज आउटपुट दे सके। इस उदाहरण में हम **Aspose.HTML for Python via .NET** का उपयोग करेंगे, जो `Converter` क्लास के साथ बिल्ट‑इन streaming सपोर्ट प्रदान करता है।
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** यदि आप सीमित वातावरण (जैसे AWS Lambda) में हैं, तो एक हल्की Docker इमेज का उपयोग करने पर विचार करें जिसमें पहले से ही नेटिव डिपेंडेंसीज़ हों। यह बाद में रनटाइम एरर्स से बचाता है।

@@ -56,7 +56,7 @@ url: /ko/python/general/how-to-extract-svg-from-html-with-python-complete-guide/
 시작하기 전에 다음을 준비하세요:
 
 * Python 3.8+ (코드에서 f‑strings를 사용하므로 최소 3.6+ 이상)
-* `pip install aspose-html` – HTML 파싱을 담당하는 상용 라이브러리
+* `pip install aspose-html-net` – HTML 파싱을 담당하는 상용 라이브러리
 * SVG를 추출하려는 `input.html` 파일이 들어 있는 폴더
 * 출력 디렉터리에 대한 쓰기 권한 (`YOUR_DIRECTORY`라고 부릅니다)
 

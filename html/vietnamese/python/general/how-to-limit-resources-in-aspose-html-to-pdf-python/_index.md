@@ -74,7 +74,7 @@ Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ hoàn chỉnh
 Đầu tiên, nếu bạn chưa làm, hãy tải gói từ PyPI:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Sử dụng môi trường ảo (`python -m venv venv`) để cô lập các phụ thuộc. Điều này ngăn xung đột phiên bản, đặc biệt nếu bạn đang làm việc với nhiều thư viện PDF.

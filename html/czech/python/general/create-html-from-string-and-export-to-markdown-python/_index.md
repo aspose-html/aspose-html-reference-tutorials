@@ -71,7 +71,7 @@ Práce s HTML programově je běžná při získávání obsahu z webu, generov�
 Můžete nainstalovat balíček Aspose.HTML pomocí:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Ověřte instalaci spuštěním `python -c "import aspose.html"`; pokud nedojde k chybě, je balíček připraven.

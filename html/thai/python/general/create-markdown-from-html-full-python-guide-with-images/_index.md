@@ -77,7 +77,7 @@ url: /th/python/general/create-markdown-from-html-full-python-guide-with-images/
 - โฟลเดอร์ที่มีไฟล์ HTML ที่คุณต้องการแปลง  
 - ความคุ้นเคยพื้นฐานกับระบบ import ของ Python  
 
-หากส่วนใดส่วนหนึ่งยังไม่คุ้นเคย ให้หยุดที่นี่, ดาวน์โหลดไลบรารีจาก PyPI (`pip install aspose-html`) และรับคีย์ทดลองจากเว็บไซต์ของ Aspose เมื่อพร้อมแล้ว ให้ดำเนินการต่อ
+หากส่วนใดส่วนหนึ่งยังไม่คุ้นเคย ให้หยุดที่นี่, ดาวน์โหลดไลบรารีจาก PyPI (`pip install aspose-html-net`) และรับคีย์ทดลองจากเว็บไซต์ของ Aspose เมื่อพร้อมแล้ว ให้ดำเนินการต่อ
 
 ---
 
@@ -86,7 +86,7 @@ url: /th/python/general/create-markdown-from-html-full-python-guide-with-images/
 ก่อนที่คุณจะ **แปลง html พร้อมรูปภาพ**, ไลบรารีต้องถูกติดตั้งในสภาพแวดล้อมของคุณ
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 หลังจากติดตั้งแล้ว, สร้างโฟลเดอร์โปรเจกต์เล็ก ๆ:

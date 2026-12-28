@@ -46,13 +46,13 @@ Sie schließen die Anleitung mit einem vollständigen Skript ab, das eine HTML�
 
 * Python 3.8 oder neuer installiert.
 * Eine aktive Aspose.HTML for Python Lizenz (die kostenlose Testversion funktioniert für die Evaluierung).
-* `pip install aspose-html` zum Installieren des SDK.
+* `pip install aspose-html-net` zum Installieren des SDK.
 * Eine Beispiel‑HTML‑Datei (`sample.html`), die in einem Ordner liegt, den Sie referenzieren können.
 
 Wenn Sie das SDK noch nicht installiert haben, führen Sie aus:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Schritt 1: Laden Sie das HTML‑Dokument, das Sie konvertieren möchten

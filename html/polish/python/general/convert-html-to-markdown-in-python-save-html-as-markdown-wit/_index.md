@@ -43,7 +43,7 @@ Konwersja HTML na Markdown jest powszechna, gdy chcesz przechowywać bogatą tre
 ## Czego będziesz potrzebować
 
 - Python 3.8+ (pakiet Aspose.HTML działa na każdej obsługiwanej wersji)
-- `aspose.html` biblioteka zainstalowana za pomocą `pip install aspose-html`
+- `aspose.html` biblioteka zainstalowana za pomocą `pip install aspose-html-net`
 - Podstawowa znajomość funkcji Pythona i ścieżek plików
 - (Opcjonalnie) Środowisko wirtualne, aby utrzymać zależności w izolacji
 

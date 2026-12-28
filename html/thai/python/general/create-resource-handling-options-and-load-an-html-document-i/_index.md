@@ -61,7 +61,7 @@ url: /th/python/general/create-resource-handling-options-and-load-an-html-docume
 ก่อนเริ่มทำงาน, ตรวจสอบว่าคุณมี:
 
 - Python 3.8 หรือใหม่กว่า ที่ติดตั้งอยู่
-- แพ็กเกจ `aspose-html` (ติดตั้งด้วย `pip install aspose-html`)
+- แพ็กเกจ `aspose-html` (ติดตั้งด้วย `pip install aspose-html-net`)
 - ไฟล์ HTML ในเครื่อง (เช่น `big_page.html`) ที่คุณต้องการทดสอบ
 - ความรู้พื้นฐานเกี่ยวกับ Python และการโหลดทรัพยากร HTML
 

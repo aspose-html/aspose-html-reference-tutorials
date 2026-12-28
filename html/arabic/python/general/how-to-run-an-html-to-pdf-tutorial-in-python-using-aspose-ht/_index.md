@@ -55,7 +55,7 @@ url: /ar/python/general/how-to-run-an-html-to-pdf-tutorial-in-python-using-aspos
 
 ```bash
 # Install the Aspose.HTML package from PyPI
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 تشغيل الأمر أعلاه يضيف وحدة `aspose.html` إلى بيئة بايثون الخاصة بك. بعد التثبيت، يمكنك استيراد الفئة `Converter`، وهي جوهر **aspose html converter**.

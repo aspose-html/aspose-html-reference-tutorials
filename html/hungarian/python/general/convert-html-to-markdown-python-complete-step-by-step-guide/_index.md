@@ -74,7 +74,7 @@ Ennyi. Nincs extra pip csomag, nincs bonyolult parancssori kapcsoló. Kezdjünk 
 Először is telepítsd az Aspose.HTML csomagot. Nyiss egy terminált és futtasd:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A telepítő letölti a core binárisokat és a Python wrapper‑t, így már importálhatod a könyvtárat a szkriptedben.

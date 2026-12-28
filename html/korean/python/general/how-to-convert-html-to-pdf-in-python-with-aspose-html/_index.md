@@ -47,7 +47,7 @@ HTML을 PDF로 빠르게 변환해야 한다면, 이 가이드는 완전하고 �
 * `aspose.html` 패키지가 설치되어 있어야 합니다:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 이러한 준비가 갖춰져 있으면 변환 과정에서 런타임 오류가 발생하지 않습니다.

@@ -49,7 +49,7 @@ Voordat je begint, zorg dat je het volgende hebt:
 * Het `aspose.html`‑pakket (of een compatibele bibliotheek die `HTMLDocument`, `MarkdownSaveOptions` en `Converter` biedt). Installeer het met:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * Een HTML‑bestand dat je wilt transformeren, bijvoorbeeld `doc.html` geplaatst in een map die je kunt refereren.

@@ -74,7 +74,7 @@ Aspose.HTML 사용 경험은 필요 없습니다—기본적인 Python 환경만
 ## 사전 요구 사항
 
 1. Python 3.8 이상 설치되어 있어야 합니다.  
-2. Aspose.HTML for Python via .NET 패키지(`aspose-html`) 설치(`pip install aspose-html`).  
+2. Aspose.HTML for Python via .NET 패키지(`aspose-html`) 설치(`pip install aspose-html-net`).  
 3. 제어하고 싶은 중첩 리소스를 포함한 샘플 HTML 파일(예: `big_page.html`).  
 
 위 항목을 모두 갖추었다면, 시작해봅시다.

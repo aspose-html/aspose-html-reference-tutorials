@@ -70,7 +70,7 @@ Python에서 **convert html to docx**를 해야 할 필요를 느낀 적이 있�
 먼저 PyPI에서 패키지를 설치합니다. 터미널(또는 명령 프롬프트)을 열고 다음을 실행하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 의존성을 격리하기 위해 가상 환경(`python -m venv venv`)을 사용하세요. 이렇게 하면 다른 프로젝트와의 버전 충돌을 방지할 수 있습니다.

@@ -55,7 +55,7 @@ V tomto tutoriálu vás provedeme převodem HTML souboru na **markdown soubor**,
 ## Požadavky
 
 - Python 3.8 nebo novější  
-- balíček `aspose.html` (instalujte pomocí `pip install aspose-html`)  
+- balíček `aspose.html` (instalujte pomocí `pip install aspose-html-net`)  
 - vstupní HTML soubor (`input.html`), který chcete zpracovat  
 - oprávnění k zápisu do výstupního adresáře  
 
@@ -66,7 +66,7 @@ Teď si do toho pustíme ruce.
 Nejprve potřebujete knihovnu Aspose.HTML. Jedná se o komerční produkt, ale bezplatná zkušební verze stačí pro učení.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Po instalaci importujte třídy, které budeme používat:

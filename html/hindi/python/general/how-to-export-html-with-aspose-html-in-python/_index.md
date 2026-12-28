@@ -68,7 +68,7 @@ url: /hi/python/general/how-to-export-html-with-aspose-html-in-python/
 सबसे पहले—लाइब्रेरी को अपने मशीन पर लाएँ।
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 अब अपने स्क्रिप्ट में `Converter` क्लास को इम्पोर्ट करें।

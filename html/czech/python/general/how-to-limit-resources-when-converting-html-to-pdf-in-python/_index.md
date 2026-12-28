@@ -51,7 +51,7 @@ Mít tyto předpoklady nainstalované zajišťuje, že kód poběží bez dalš�
 ## Krok 1: Nainstalujte balíček Aspose.HTML
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Balíček `aspose-html` poskytuje třídy používané pro načítání, konfiguraci a ukládání dokumentů. Jednorázová instalace pokryje všechny následné importy.
@@ -134,7 +134,7 @@ Otevřete `big_page.pdf` v libovolném PDF prohlížeči. Měli byste vidět pů
 # -------------------------------------------------------------
 # Full example: limit resources while converting HTML to PDF
 # -------------------------------------------------------------
-# pip install aspose-html   # Run once before execution
+# pip install aspose-html-net   # Run once before execution
 # -------------------------------------------------------------
 
 from aspose.html import HTMLDocument

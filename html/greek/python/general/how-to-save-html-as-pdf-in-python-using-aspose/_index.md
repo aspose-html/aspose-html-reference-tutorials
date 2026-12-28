@@ -75,7 +75,7 @@ url: /el/python/general/how-to-save-html-as-pdf-in-python-using-aspose/
 Το Aspose.HTML διανέμεται ως pure‑Python wheel. Εγκαταστήστε το με pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Το πακέτο περιλαμβάνει όλα τα εγγενή δυαδικά αρχεία, οπότε δεν χρειάζεστε ξεχωριστό runtime.

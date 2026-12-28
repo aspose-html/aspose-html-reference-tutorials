@@ -64,14 +64,14 @@ SDKのインストール、数行のコード作成、出力の検証まで順�
 - 変換したいHTMLファイル（例：`input.html`）。
 - 有効なAspose.HTMLライセンス（本番環境ではオプション；無料評価版はテストに使用可能）。
 
-> **Pro tip:** CI/CD パイプラインで実行する場合は、`requirements.txt` に `pip install aspose-html` を追加して依存関係を自動的に管理できるようにしましょう。
+> **Pro tip:** CI/CD パイプラインで実行する場合は、`requirements.txt` に `pip install aspose-html-net` を追加して依存関係を自動的に管理できるようにしましょう。
 
 ## Step 1: Install the Aspose.HTML Python package
 
 Aspose は Windows、macOS、Linux 用のネイティブバイナリをバンドルした純粋な Python パッケージを提供しています。pip でインストールします。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 このコマンドは `aspose-html` の wheel と必要なネイティブ DLL/so ファイルをダウンロードします。インストール後はスクリプトで直接ライブラリをインポートできます。

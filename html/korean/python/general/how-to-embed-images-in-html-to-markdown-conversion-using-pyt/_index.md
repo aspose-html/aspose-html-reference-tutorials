@@ -65,7 +65,7 @@ HTML 파일을 Markdown으로 변환하면서 **이미지를 삽입하는 방법
 
 > **Prerequisites**  
 > • Python 3.8+ 설치  
-> • `aspose.html` 패키지 (`pip install aspose-html`)  
+> • `aspose.html` 패키지 (`pip install aspose-html-net`)  
 > • 하나 이상의 `<img>` 태그를 포함한 로컬 HTML 파일 (`sample.html`)  
 
 이 가이드를 끝까지 따라 하면 `embedded_images.md` 라는 파일을 생성할 수 있습니다. 이 파일은 모든 이미지가 이미 Base64 데이터 URI 형태로 삽입된 Markdown 파일입니다.

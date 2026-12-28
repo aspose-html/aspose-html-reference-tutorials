@@ -83,7 +83,7 @@ url: /ru/python/general/convert-html-to-pdf-in-python-using-aspose-html-converte
 * Пример HTML‑ или EPUB‑файлов, которые вы хотите конвертировать.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Устанавливайте пакет внутри виртуального окружения, чтобы изолировать зависимости.

@@ -55,7 +55,7 @@ Am Ende dieses Leitfadens haben Sie ein sofort einsatzbereites Python‑Snippet,
 ### Voraussetzungen
 
 - Python 3.8 oder neuer.
-- `aspose.html`‑Paket (Installation über `pip install aspose-html`).
+- `aspose.html`‑Paket (Installation über `pip install aspose-html-net`).
 - Ein Ordner, in den Sie schreiben können (ersetzen Sie `YOUR_DIRECTORY` im Code durch einen tatsächlichen Pfad).
 
 Wenn Sie diese Grundlagen haben, legen wir los.

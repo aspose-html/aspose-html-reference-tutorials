@@ -71,7 +71,7 @@ Nem szükséges további rendszerfüggőség, mivel a könyvtár tartalmazza a r
 Az Aspose.HTML for Python egy kerékként (wheel) kerül terjesztésre, amely a .NET futtatókörnyezetet csomagolja. Telepítse a `pip`‑el:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A parancs letölti a legújabb stabil verziót, amely támogatja a PDF, PNG, JPEG és egyéb kimeneti formátumokat. Telepítés után importálhatja a könyvtárat bármely Python szkriptben.
@@ -136,7 +136,7 @@ Az alábbiakban a teljes, futtatható program található. Mentse el `convert_ht
 # Complete example that converts a local HTML file to PDF using Aspose.HTML
 
 # Step 1: Install the library (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Step 2: Import required classes
 from aspose.html import Converter

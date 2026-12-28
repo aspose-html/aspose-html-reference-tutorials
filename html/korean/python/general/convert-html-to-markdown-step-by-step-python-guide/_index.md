@@ -93,7 +93,7 @@ Aspose 사용 경험이 없어도 괜찮습니다; 기본적인 Python 환경과
 위 항목 중 누락된 것이 있다면 터미널에서 다음을 실행하세요:
 
 ```bash
-python -m pip install aspose-html
+python -m pip install aspose-html-net
 ```
 
 > **Pro tip:** 가상 환경(`python -m venv venv`)을 사용하면 의존성을 격리할 수 있습니다.

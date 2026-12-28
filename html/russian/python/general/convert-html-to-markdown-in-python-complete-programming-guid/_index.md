@@ -64,7 +64,7 @@ url: /ru/python/general/convert-html-to-markdown-in-python-complete-programming-
 * Пакет `aspose.html` (или любая библиотека, предоставляющая `HTMLDocument`, `MarkdownSaveOptions` и `Converter`). Установите его с помощью:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * Пример HTML‑файла (`sample.html`), размещённого в директории, к которой вы можете обратиться, например, `YOUR_DIRECTORY/`.

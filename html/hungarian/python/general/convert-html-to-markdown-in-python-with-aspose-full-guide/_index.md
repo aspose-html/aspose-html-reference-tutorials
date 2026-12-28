@@ -74,7 +74,7 @@ Nincs szükség mély Aspose ismeretre – csak egy működő Python 3 környe
 Mielőtt bármilyen kód futna, szükséged van az Aspose HTML csomagra. A legegyszerűbb módja a `pip` használata:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *Pro tipp:* Ha virtuális környezetet használsz (erősen ajánlott), először aktiváld – ez rendezetten tartja a függőségeket és elkerüli a verzióütközéseket.

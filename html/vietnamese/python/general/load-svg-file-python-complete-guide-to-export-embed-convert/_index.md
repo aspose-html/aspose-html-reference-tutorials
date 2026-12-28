@@ -51,7 +51,7 @@ Kết thúc hướng dẫn này, bạn sẽ có một đoạn mã Python sẵn s
 ### Yêu cầu trước
 
 - Python 3.8 hoặc mới hơn.
-- Gói `aspose.html` (cài đặt qua `pip install aspose-html`).
+- Gói `aspose.html` (cài đặt qua `pip install aspose-html-net`).
 - Một thư mục bạn có thể ghi vào (thay `YOUR_DIRECTORY` trong mã bằng đường dẫn thực tế).
 
 Nếu bạn đã có những điều cơ bản này, hãy bắt đầu.

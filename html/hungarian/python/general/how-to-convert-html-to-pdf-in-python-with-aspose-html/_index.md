@@ -49,7 +49,7 @@ Végigvezetünk minden lépésen, elmagyarázzuk, miért fontos minden sor, és 
 * A `aspose.html` csomag telepítve:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ezek megléte biztosítja, hogy a konverzió futtatása ne okozzon futásidejű hibákat.

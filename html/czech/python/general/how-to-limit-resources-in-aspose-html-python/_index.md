@@ -68,7 +68,7 @@ Také se podíváme na **jak nastavit hloubku** pro zpracování zdrojů a uká�
 - Nainstalovaný balíček `aspose-html`:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Pokud používáte virtuální prostředí (vřele doporučeno), nejprve jej aktivujte – žádný problém.

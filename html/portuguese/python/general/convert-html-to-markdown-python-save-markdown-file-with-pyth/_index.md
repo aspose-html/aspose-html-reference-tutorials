@@ -56,7 +56,7 @@ A boa notícia? Com apenas algumas linhas de código você também pode **salvar
 Antes de mergulharmos, certifique‑se de que você tem:
 
 * Python 3.8 ou superior instalado.
-* Pacote `aspose-html` (`pip install aspose-html`) – esta é a biblioteca que realmente faz o trabalho pesado.
+* Pacote `aspose-html` (`pip install aspose-html-net`) – esta é a biblioteca que realmente faz o trabalho pesado.
 * Uma pasta gravável onde o arquivo Markdown gerado será salvo (vamos chamá‑la de `YOUR_DIRECTORY`).
 
 Se você já tem tudo isso, ótimo — vamos continuar.

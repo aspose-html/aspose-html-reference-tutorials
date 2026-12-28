@@ -76,7 +76,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-and-save-markdown-file-in-
 開始之前，請確保你已具備：
 
 * 已安裝 Python 3.8 或更新版本  
-* 可連網以下載 Aspose.HTML 套件（`pip install aspose-html`）  
+* 可連網以下載 Aspose.HTML 套件（`pip install aspose-html-net`）  
 * 一個想要轉換的 HTML 檔案（例如 `sample.html`）  
 
 如果你打算處理大量檔案，建議將程式碼包裝成函式或 CLI 腳本——本教學僅示範單一轉換以保持說明清晰。
@@ -88,7 +88,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-and-save-markdown-file-in-
 轉換 API 位於 `aspose.html` 套件。先安裝一次，然後匯入需要的類別。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

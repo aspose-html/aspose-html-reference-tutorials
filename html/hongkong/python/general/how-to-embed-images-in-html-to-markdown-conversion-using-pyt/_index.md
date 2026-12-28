@@ -65,7 +65,7 @@ url: /zh-hant/python/general/how-to-embed-images-in-html-to-markdown-conversion-
 
 > **先決條件**  
 > • 已安裝 Python 3.8+  
-> • `aspose.html` 套件（`pip install aspose-html`）  
+> • `aspose.html` 套件（`pip install aspose-html-net`）  
 > • 本機 HTML 檔案（`sample.html`），其中至少包含一個 `<img>` 標籤  
 
 完成本指南後，您將能執行腳本產生 `embedded_images.md`，這是一個已將所有圖片嵌入為 Base64 data URI 的 Markdown 檔案。

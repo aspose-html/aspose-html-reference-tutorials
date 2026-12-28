@@ -99,7 +99,7 @@ Nếu bất kỳ mục nào trên đây còn lạ, chỉ cần đọc nhanh bư�
 Điều đầu tiên bạn cần là thư viện Aspose.HTML. Đây là một sản phẩm thương mại, nhưng nó cung cấp **chế độ đánh giá miễn phí** hoạt động hoàn hảo cho việc học và tạo mẫu.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Nếu bạn đang làm việc trong một môi trường ảo (được khuyến nghị mạnh mẽ), hãy kích hoạt nó trước khi chạy lệnh. Điều này giúp các phụ thuộc của bạn được cô lập và tránh xung đột phiên bản.

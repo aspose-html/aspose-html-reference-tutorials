@@ -71,7 +71,7 @@ url: /zh-hant/python/general/how-to-apply-aspose-license-in-python-complete-step
 在 **套用 Aspose 授權** 之前，必須先安裝底層函式庫。最簡單的方式是使用 `pip` 安裝包含 .NET 組件的 Aspose‑HTML wheel。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **專業提示：** 若你在虛擬環境中工作（強烈建議），請先啟動該環境。這樣可讓相依套件彼此隔離，避免與其他專案的版本衝突。

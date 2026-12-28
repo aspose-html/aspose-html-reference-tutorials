@@ -73,7 +73,7 @@ W tym przewodniku przeprowadzimy Cię przez kompletny, gotowy do uruchomienia pr
 Na początek. Jeśli jeszcze tego nie zrobiłeś, pobierz pakiet z PyPI:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Wskazówka:** Użyj wirtualnego środowiska (`python -m venv venv`), aby izolować zależności. Zapobiega to konfliktom wersji, szczególnie gdy pracujesz z wieloma bibliotekami PDF.

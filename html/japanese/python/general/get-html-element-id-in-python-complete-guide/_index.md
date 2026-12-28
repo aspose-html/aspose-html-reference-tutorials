@@ -70,7 +70,7 @@ APIのレスポンスやファイルからHTMLのスニペットをコピーし�
 
 **前提条件**  
 - Python 3.8+ がインストールされていること  
-- `aspose-html` パッケージ（`pip install aspose-html` でインストール）  
+- `aspose-html` パッケージ（`pip install aspose-html-net` でインストール）  
 - HTML構造の基本的な理解（タグとIDが分かっていればOK）
 
 ターミナルで `pip` が使える環境さえあれば、すぐに始められます。さあ、始めましょう。

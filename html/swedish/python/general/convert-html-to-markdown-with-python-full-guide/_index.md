@@ -92,7 +92,7 @@ Om du redan har dessa, toppen—låt oss hoppa in. Om inte, så kommer steget �
 Först och främst—skaffa biblioteket. Öppna en terminal och kör:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Den där enradaren hämtar alla kompilerade binärer du behöver. Enligt min erfarenhet slutförs installationen på under en minut på en vanlig bredbandsanslutning.  

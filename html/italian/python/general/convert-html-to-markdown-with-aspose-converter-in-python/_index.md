@@ -57,7 +57,7 @@ Non sono richiesti framework aggiuntivi; la libreria Aspose gestisce tutto il la
 L'Aspose HTML Converter è distribuito tramite PyPI. Esegui il comando seguente nel tuo terminale o prompt dei comandi:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Questo installa il pacchetto `aspose.html`, che fornisce le classi `Converter`, `HTMLDocument`, `MarkdownSaveOptions` e `ResourceHandlingOptions` necessarie per gli script di **markdown conversion python**.

@@ -89,7 +89,7 @@ Než se pustíme dál, ujistěte se, že máte:
 | Velký HTML soubor (`big_document.html`), který chcete vyčistit | Ukazuje limit rekurze v praxi |
 | Oprávnění k zápisu do výstupní složky | Potřebné pro `doc.save(...)` |
 
-Pokud něco chybí, nainstalujte knihovnu pomocí `pip install aspose.html` (nebo příslušného balíčku) a budete připraveni.
+Pokud něco chybí, nainstalujte knihovnu pomocí `pip install aspose-html-net` (nebo příslušného balíčku) a budete připraveni.
 
 ---
 

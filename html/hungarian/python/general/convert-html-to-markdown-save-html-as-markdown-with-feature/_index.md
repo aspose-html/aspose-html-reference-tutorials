@@ -60,7 +60,7 @@ Ebben az útmutatóban végigvezetünk a teljes folyamaton: egy HTML fájl betö
 Mielőtt belevágnánk, ellenőrizd, hogy a következők rendelkezésedre állnak:
 
 - Python 3.9+ (a példa az Aspose.HTML for Python könyvtárat használja, de a koncepciók bármely hasonló API-ra alkalmazhatók)
-- `aspose.html` csomag telepítve (`pip install aspose-html`)
+- `aspose.html` csomag telepítve (`pip install aspose-html-net`)
 - Egy minta HTML fájl (nevezzük `sample.html`‑nek), amelyet egy elérhető mappában helyezel el
 - Egy szövegszerkesztő vagy IDE, amit kedvelsz
 

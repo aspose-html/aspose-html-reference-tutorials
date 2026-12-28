@@ -63,7 +63,7 @@ Ebben az útmutatóban egy valós példán keresztül mutatjuk be: egy nehéz HT
 ## Amire szükséged lesz
 
 - **Python 3.8+** (a kód típusjelöléseket használ, de bármely friss verzión működik)  
-- **Aspose.HTML for Python via .NET** – telepítés: `pip install aspose-html`  
+- **Aspose.HTML for Python via .NET** – telepítés: `pip install aspose-html-net`  
 - Egy **nagy HTML fájl**, amelyet le szeretnél kicsinyíteni vagy átalakítani (a példában `big_page.html`)  
 - Egy kis mennyiségű lemezhely a kimeneti fájl számára  
 

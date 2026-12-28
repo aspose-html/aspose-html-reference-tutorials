@@ -74,7 +74,7 @@ Nie wymagana jest dogłębna znajomość Aspose — wystarczy działające środ
 Zanim uruchomisz jakikolwiek kod, potrzebujesz pakietu Aspose HTML. Najprostszy sposób to użycie `pip`:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *Wskazówka:* Jeśli używasz wirtualnego środowiska (bardzo zalecane), najpierw je aktywuj — to utrzymuje zależności w porządku i zapobiega konfliktom wersji.

@@ -80,7 +80,7 @@ Innan du börjar, se till att du har:
 
 * Python 3.8 eller nyare installerat.  
 * En giltig Aspose.HTML för Python‑licens (gratis provversion fungerar för utvärdering).  
-* `pip install aspose-html` körd i din virtuella miljö.  
+* `pip install aspose-html-net` körd i din virtuella miljö.  
 * En HTML‑fil (`input.html`) som refererar till lokala eller fjärrbilder.
 
 Om någon av dessa saknas, installera dem nu för att undvika körfel.

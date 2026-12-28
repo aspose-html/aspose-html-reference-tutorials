@@ -55,7 +55,7 @@ url: /th/python/general/set-license-path-aspose-html-in-python-complete-guide/
 SDK นี้จัดจำหน่ายผ่าน PyPI ให้รันคำสั่งต่อไปนี้ในเทอร์มินัลหรือพรอมต์คำสั่งของคุณ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **เคล็ดลับ:** ใช้ virtual environment (`python -m venv venv`) เพื่อแยกการพึ่งพาออกจากโปรเจกต์อื่นๆ

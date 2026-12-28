@@ -76,7 +76,7 @@ Bu öğreticide **max handling depth** ayarlama, **resource handling options** k
 Eğer bunlardan herhangi biri size yabancı geliyorsa, durup resmi Aspose.HTML for Python paketini indirin:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ---

@@ -84,7 +84,7 @@ Aspose 사용 경험이 없어도 괜찮습니다; Python과 HTML에 대한 기�
 3. `pip` 로 **Aspose.HTML 패키지** 설치.  
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 권한 오류가 발생하면 `--user` 옵션을 추가하거나 가상 환경을 사용해 보세요.

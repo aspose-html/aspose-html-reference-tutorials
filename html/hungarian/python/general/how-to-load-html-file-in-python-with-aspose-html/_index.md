@@ -72,7 +72,7 @@ A HTML Pythonban való kezelése gyakran csak a karakterláncok elemzésénél �
 ## 1. lépés: Aspose.HTML telepítése Pythonhoz
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A csomag tartalmazza a `aspose.html` névteret, amelyet a teljes útmutatóban használunk. Egyszeri telepítése elérhetővé teszi a **load html file python** képességet bármely projektben.

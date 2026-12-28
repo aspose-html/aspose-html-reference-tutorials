@@ -53,7 +53,7 @@ Voor je begint, zorg dat je het volgende hebt:
 De enige externe afhankelijkheid is **Aspose.HTML for Python via .NET**. Installeer het met:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Verifieer de installatie door `python -c "import aspose.html"` uit te voeren; geen fout betekent dat het pakket klaar is.

@@ -57,7 +57,7 @@ Vous pouvez obtenir une licence d'essai ou complète depuis la [page produit Asp
 Le SDK est distribué via PyPI. Exécutez la commande suivante dans votre terminal ou invite de commandes :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Cette commande récupère la dernière version du **Aspose HTML SDK**, qui inclut la classe `License` utilisée plus tard dans le tutoriel.

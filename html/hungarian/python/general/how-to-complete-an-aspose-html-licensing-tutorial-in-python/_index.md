@@ -59,7 +59,7 @@ Mielőtt elkezdené, győződjön meg róla, hogy rendelkezik a következőkkel:
 
 - Python 3.8+ telepítve a fejlesztői gépén.
 - .NET 6.0 (vagy újabb) futtatókörnyezet, mivel az Aspose.HTML for Python a .NET Core hídon fut.
-- A **Aspose.HTML for Python via .NET** csomag telepítve (`pip install aspose-html`).
+- A **Aspose.HTML for Python via .NET** csomag telepítve (`pip install aspose-html-net`).
 - Egy érvényes licencfájl, amelynek neve `Aspose.HTML.Python.via.NET.lic`, és amely ismert könyvtárban van elhelyezve.
 - Jogosultság a licencfájl olvasásához a megadott könyvtárból.
 
@@ -124,7 +124,7 @@ Ha a szkript licenckivétel nélkül fut le, és a létrehozott PDF nem tartalma
 |----------|----|----------|
 | `FileNotFoundError` | Helytelen útvonal karakterlánc vagy hiányzó fájl | Használjon raw stringet (`r"path"`), dupla backslash‑t, vagy az `os.path.abspath`‑t abszolút útvonal építéséhez. |
 | `InvalidLicenseException` | Sérült vagy lejárt licencfájl | Ellenőrizze, hogy a licencfájl megegyezik a Aspose portálról letöltött verzióval, és hogy a lejárati dátum még érvényes. |
-| `ImportError` | `aspose-html` csomag nincs telepítve | Futtassa a `pip install aspose-html` parancsot, és győződjön meg róla, hogy a .NET futtatókörnyezet elérhető a Python környezetből. |
+| `ImportError` | `aspose-html` csomag nincs telepítve | Futtassa a `pip install aspose-html-net` parancsot, és győződjön meg róla, hogy a .NET futtatókörnyezet elérhető a Python környezetből. |
 | Licenc nem alkalmazódik a későbbi objektumokra | Licenc beállítása egy `HtmlDocument` létrehozása után | Hívja meg a `set_license` **mielőtt** bármilyen Aspose.HTML objektumot példányosítana. |
 
 **Pro tipp:** Tárolja a licenc útvonalát egy konfigurációs fájlban vagy környezeti változóban. Ez tisztán tartja a kódot, és könnyűvé teszi a környezetek (fejlesztés, teszt, éles) közti váltást.

@@ -70,7 +70,7 @@ Làm việc với HTML một cách lập trình là phổ biến khi thu thập 
 Bạn có thể cài đặt gói Aspose.HTML bằng:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Xác minh việc cài đặt bằng cách chạy `python -c "import aspose.html"`; không có lỗi nghĩa là gói đã sẵn sàng.

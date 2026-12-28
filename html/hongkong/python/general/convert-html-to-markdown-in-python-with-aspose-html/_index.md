@@ -43,7 +43,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-in-python-with-aspose-html
 ## 你需要的環境
 
 - Python 3.8+（此程式碼在 3.9、3.10 以及更新版本皆可執行）
-- `aspose.html` 套件 – 透過 `pip install aspose-html` 安裝
+- `aspose.html` 套件 – 透過 `pip install aspose-html-net` 安裝
 - 文字編輯器或 IDE（VS Code、PyCharm，或是傳統的記事本）
 
 就這樣。無需外部服務，亦不需要雜亂的正則表達式。讓我們直接進入程式碼。
@@ -53,7 +53,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-in-python-with-aspose-html
 首先，從 PyPI 取得此函式庫。開啟終端機並執行：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 安裝完成後，匯入我們需要的類別：

@@ -68,7 +68,7 @@ url: /ru/python/general/convert-html-to-pdf-python-complete-step-by-step-guide/
 ## Требования
 
 - Python 3.8+ (библиотека поставляется как .NET‑пакет, поэтому требуется современный интерпретатор).
-- Пакет `aspose.html`, установленный (`pip install aspose-html`).
+- Пакет `aspose.html`, установленный (`pip install aspose-html-net`).
 - Умеренный HTML‑файл (`bigpage.html` в этом примере), который вы хотите конвертировать.
 - Базовое знакомство с написанием скриптов на Python — ничего сложного.
 

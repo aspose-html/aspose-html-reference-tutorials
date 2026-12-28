@@ -71,7 +71,7 @@ url: /zh-hant/python/general/create-pdf-from-html-aspose-html-python-guide/
 首先，從 PyPI 取得套件。開啟終端機並執行：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 如果您使用虛擬環境（強烈建議），請在安裝前先啟動它。這樣可以讓專案保持整潔，且不會與其他套件衝突。

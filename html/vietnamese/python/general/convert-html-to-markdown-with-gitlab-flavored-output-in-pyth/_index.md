@@ -65,7 +65,7 @@ Bạn cũng sẽ học **cách chuyển đổi HTML** với kiểm soát chi ti�
 ## Những gì bạn cần
 
 - Python 3.9 hoặc mới hơn  
-- Gói `aspose-html` (`pip install aspose-html`)  
+- Gói `aspose-html` (`pip install aspose-html-net`)  
 - Một file HTML cục bộ (ví dụ: `large_page.html`) mà bạn muốn chuyển đổi  
 
 Không cần công cụ xây dựng bổ sung hay bộ chuyển đổi bên ngoài.

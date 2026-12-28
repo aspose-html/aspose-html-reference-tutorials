@@ -65,7 +65,7 @@ url: /th/python/general/how-to-convert-html-file-to-word-document-and-png-images
 คุณสามารถติดตั้งไลบรารีด้วย:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **เคล็ดลับระดับมืออาชีพ:** ติดตั้งแพ็กเกจภายใน virtual environment เพื่อแยกการพึ่งพาออกจากกัน

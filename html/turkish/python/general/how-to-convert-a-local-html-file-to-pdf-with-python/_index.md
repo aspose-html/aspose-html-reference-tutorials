@@ -56,7 +56,7 @@ Ek bir sistem‑seviyesi bağımlılığa ihtiyacınız yoktur; SDK PDF oluştur
 Aspose.HTML SDK'sı PyPI üzerinden dağıtılır. Sanal ortamınızda `pip` ile kurun:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Komutu çalıştırmak, kurulu sürümü yazdırır ve paketin içe aktarılabilir olduğunu doğrular.

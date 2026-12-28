@@ -81,7 +81,7 @@ Oprócz HTML, Aspose.HTML obsługuje także formaty e‑booków, więc zobaczysz
 * Przykładowe pliki HTML lub EPUB, które chcesz przekonwertować.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Wskazówka:** Zainstaluj pakiet w wirtualnym środowisku, aby utrzymać zależności odizolowane.

@@ -70,7 +70,7 @@ Na konci tohoto tutoriálu můžete spustit jednorázový skript, který vytvoř
 | Požadavek | Důvod |
 |-------------|--------|
 | Python ≥ 3.8 | Vyžadováno pro balíček Aspose.HTML pro Python. |
-| `aspose.html` package | Poskytuje `HTMLDocument`, `MarkdownSaveOptions` a `Converter`. Instalujte pomocí `pip install aspose-html`. |
+| `aspose.html` package | Poskytuje `HTMLDocument`, `MarkdownSaveOptions` a `Converter`. Instalujte pomocí `pip install aspose-html-net`. |
 | An HTML source file (e.g., `article.html`) | Zdrojový soubor HTML (např. `article.html`) |
 | Write permission to the output directory | Oprávnění k zápisu do výstupního adresáře – skript vytvoří `article.md`. |
 
@@ -79,7 +79,7 @@ Na konci tohoto tutoriálu můžete spustit jednorázový skript, který vytvoř
 ## Instalace balíčku Aspose.HTML pro Python
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Balíček obsahuje nativní binární soubory pro Windows, macOS a Linux, takže nejsou potřeba žádné další systémové knihovny.

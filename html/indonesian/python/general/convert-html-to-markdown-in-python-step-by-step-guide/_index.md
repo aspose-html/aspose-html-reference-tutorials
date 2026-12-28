@@ -48,7 +48,7 @@ Bekerja dengan sumber HTML yang sangat besar sering memicu kesalahan rekursi men
 Prasyarat:
 
 * Python 3.8 atau lebih baru.  
-* Aspose.HTML untuk Python via .NET (pasang dengan `pip install aspose-html`).  
+* Aspose.HTML untuk Python via .NET (pasang dengan `pip install aspose-html-net`).  
 * File lisensi Aspose.HTML yang valid (opsional tetapi disarankan untuk produksi).  
 
 ---

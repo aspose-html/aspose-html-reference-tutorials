@@ -85,7 +85,7 @@ Tek gereksinim bir Python 3 ortamı ve bir Aspose.HTML for Python lisans dosya
 SDK'yı pip ile kurabilirsiniz:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ---

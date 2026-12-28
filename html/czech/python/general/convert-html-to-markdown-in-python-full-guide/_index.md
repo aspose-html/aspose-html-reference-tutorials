@@ -68,7 +68,7 @@ Pokud už to máte, skvělé—jste připraveni začít. Pokud ne, stáhněte si
 Aspose.HTML je komerční knihovna, ale nabízí plně funkční bezplatnou zkušební verzi, která je ideální pro učení. Nainstalujte ji pomocí `pip`:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Použijte virtuální prostředí (`python -m venv venv && source venv/bin/activate` na macOS/Linux nebo `venv\Scripts\activate` na Windows), aby se balíček nekřížil s jinými projekty.

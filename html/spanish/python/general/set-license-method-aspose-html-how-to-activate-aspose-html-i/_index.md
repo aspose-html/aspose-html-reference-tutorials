@@ -79,7 +79,7 @@ brew install --cask dotnet-sdk   # macOS
 sudo apt-get install dotnet-sdk-6.0   # Ubuntu
 
 # Install the Python wrapper
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *¿Por qué este paso?* El contenedor depende del runtime de .NET; sin él, la clase `License` no puede instanciarse y recibirás una `PlatformNotSupportedException`.

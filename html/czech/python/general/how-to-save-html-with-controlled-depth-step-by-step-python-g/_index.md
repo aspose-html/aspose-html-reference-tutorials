@@ -45,7 +45,7 @@ Pokud jste někdy zírali na nafouknutý `bigpage.html` a přemýšleli, proč s
 ### Požadavky
 
 * Python 3.8 nebo novější.  
-* Balíček `aspose.html` (nainstalujte pomocí `pip install aspose-html`).  
+* Balíček `aspose.html` (nainstalujte pomocí `pip install aspose-html-net`).  
 * Ukázkový HTML soubor (`bigpage.html`) umístěný ve složce, do které můžete zapisovat.  
 
 Pokud vám něco chybí, nainstalujte to nyní — jinak kódové úryvky nebudou fungovat.
@@ -57,7 +57,7 @@ Pokud vám něco chybí, nainstalujte to nyní — jinak kódové úryvky ne
 Než budeme moci **load html document**, potřebujeme správné nástroje. Knihovna Aspose.HTML pro Python poskytuje čisté API jak pro načítání, tak pro ukládání.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

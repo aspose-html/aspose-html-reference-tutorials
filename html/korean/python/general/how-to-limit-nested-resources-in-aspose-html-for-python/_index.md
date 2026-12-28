@@ -27,7 +27,7 @@ schemas:
   steps:
   - name: Prerequisites
     text: '* Python 3.8 or newer. * Aspose.HTML for Python installed (`pip install
-      aspose-html`). * A local HTML file that includes multiple levels of linked resources
+      aspose-html-net`). * A local HTML file that includes multiple levels of linked resources
       (e.g., CSS → @import → more CSS).'
   - name: Common patterns that trigger recursion
     text: '| Pattern | Why it recurses | How the depth limit helps | |---------|----------------|---------------------------|
@@ -65,7 +65,7 @@ HTML 문서를 Aspose.HTML로 로드할 때 **중첩 리소스를 제한**해야
 ### 사전 요구 사항
 
 * Python 3.8 이상.
-* Aspose.HTML for Python 설치 (`pip install aspose-html`).
+* Aspose.HTML for Python 설치 (`pip install aspose-html-net`).
 * 여러 단계의 연결된 리소스를 포함하는 로컬 HTML 파일 (예: CSS → @import → 다른 CSS).
 
 ---

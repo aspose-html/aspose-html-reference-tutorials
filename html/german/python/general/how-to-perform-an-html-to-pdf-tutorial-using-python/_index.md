@@ -55,7 +55,7 @@ In diesem Tutorial lernen Sie, wie Sie die Umgebung einrichten, das Konvertierun
 Öffnen Sie ein Terminal und führen Sie den folgenden Befehl aus:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Das `aspose-html`‑Wheel enthält die nativen Bibliotheken, die für ein Rendering in hoher Qualität erforderlich sind, sodass keine zusätzlichen Systemabhängigkeiten nötig sind.

@@ -66,7 +66,7 @@ We’ll use the powerful Aspose.HTML for Python library, which gives you fine‑
 Aspose.HTML は商用ライブラリですが、ほとんどの変換タスクで完全に機能する無料ティアの NuGet/PyPI パッケージが提供されています。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 権限エラーが発生した場合は、`--user` を前に付けるか、仮想環境内でコマンドを実行してください。インストール後は、必要なクラスを `aspose.html` から直接インポートできます。

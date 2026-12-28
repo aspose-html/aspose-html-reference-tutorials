@@ -50,7 +50,7 @@ HTMLをMarkdownに**変換**する必要がある場合、このガイドでは�
 ## Step 1: Install the conversion library
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 このパッケージには、**HTMLからMarkdownを生成**するために必要なネイティブエンジンが同梱されており、迅速かつ高忠実度で変換できます。標準的なブロードバンド接続であれば、インストールは通常1分未満で完了します。

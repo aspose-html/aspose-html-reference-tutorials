@@ -61,7 +61,7 @@ url: /el/python/general/create-resource-handling-options-and-load-an-html-docume
 ## Τι θα χρειαστείτε
 
 - Python 3.8 ή νεότερη εγκατεστημένη.  
-- Το πακέτο `aspose-html` (εγκατάσταση με `pip install aspose-html`).  
+- Το πακέτο `aspose-html` (εγκατάσταση με `pip install aspose-html-net`).  
 - Ένα τοπικό αρχείο HTML (π.χ., `big_page.html`) που θέλετε να δοκιμάσετε.  
 - Βασικές γνώσεις Python και φόρτωσης πόρων HTML.  
 

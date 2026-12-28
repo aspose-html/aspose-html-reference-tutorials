@@ -73,7 +73,7 @@ Nie są wymagane dodatkowe zależności systemowe, ponieważ biblioteka zawiera 
 Aspose.HTML for Python jest dystrybuowany jako wheel, który opakowuje środowisko .NET. Zainstaluj go przy pomocy `pip`:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Polecenie pobiera najnowszą stabilną wersję, obsługującą PDF, PNG, JPEG i inne formaty wyjściowe. Po instalacji możesz importować bibliotekę w dowolnym skrypcie Pythona.
@@ -138,7 +138,7 @@ Poniżej znajduje się kompletny, gotowy do uruchomienia program. Zapisz go jako
 # Complete example that converts a local HTML file to PDF using Aspose.HTML
 
 # Step 1: Install the library (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Step 2: Import required classes
 from aspose.html import Converter

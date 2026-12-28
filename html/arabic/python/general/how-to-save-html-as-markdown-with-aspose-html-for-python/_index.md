@@ -63,7 +63,7 @@ url: /ar/python/general/how-to-save-html-as-markdown-with-aspose-html-for-python
 - حزمة `aspose-html` مثبتة عبر `pip`.  
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة احترافية:** قم بتثبيت الحزمة داخل بيئة افتراضية لتجنب تعارض الإصدارات مع المشاريع الأخرى.

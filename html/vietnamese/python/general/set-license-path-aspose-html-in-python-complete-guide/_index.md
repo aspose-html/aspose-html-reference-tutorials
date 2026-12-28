@@ -58,7 +58,7 @@ Bạn có thể lấy bản dùng thử hoặc giấy phép đầy đủ từ [t
 SDK được phân phối qua PyPI. Chạy lệnh sau trong terminal hoặc command prompt của bạn:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Lệnh này sẽ tải phiên bản **Aspose HTML SDK** mới nhất, bao gồm lớp `License` sẽ được dùng ở các bước sau.

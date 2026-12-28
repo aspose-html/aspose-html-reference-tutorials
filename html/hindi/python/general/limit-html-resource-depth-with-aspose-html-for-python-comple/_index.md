@@ -78,7 +78,7 @@ url: /hi/python/general/limit-html-resource-depth-with-aspose-html-for-python-co
 यदि इनमें से कोई भी परिचित नहीं लग रहा, तो आधिकारिक Aspose.HTML for Python पैकेज को डाउनलोड करें:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ---

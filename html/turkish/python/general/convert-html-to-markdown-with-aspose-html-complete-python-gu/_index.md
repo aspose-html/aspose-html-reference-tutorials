@@ -61,7 +61,7 @@ Bu öğreticide tüm süreci adım adım inceleyeceğiz: bir HTML dosyasını y�
 
 > **Prerequisites**  
 > • Python 3.8+ yüklü  
-> • `aspose.html` paketi (`pip install aspose-html`)  
+> • `aspose.html` paketi (`pip install aspose-html-net`)  
 > • Dönüştürmek istediğiniz basit bir HTML dosyası (biz ona `input.html` diyeceğiz)  
 
 Bu temelleri karşıladıysanız, hemen başlayalım.

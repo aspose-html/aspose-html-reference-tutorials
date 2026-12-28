@@ -86,7 +86,7 @@ Innan vi börjar, se till att du har:
 3. **Aspose.HTML‑paketet** installerat via `pip`.  
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Om du får några behörighetsfel, prova att lägga till `--user` eller använda en virtuell miljö.

@@ -51,7 +51,7 @@ In this tutorial we’ll walk through a practical example that shows exactly **h
 ## 필요 사항
 
 - Python 3.8 이상 (코드는 3.10+에서도 작동합니다)  
-- `aspose.html` 패키지 – `pip install aspose-html` 로 설치  
+- `aspose.html` 패키지 – `pip install aspose-html-net` 로 설치  
 - 변환하려는 간단한 HTML 파일 (`sample.html`이라고 부릅니다)  
 - IDE 또는 텍스트 편집기 (VS Code, PyCharm, 혹은 일반 `.py` 파일)
 

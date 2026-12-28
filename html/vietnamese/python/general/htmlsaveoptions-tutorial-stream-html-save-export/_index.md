@@ -56,7 +56,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 - Gói `aspose.html` (hoặc bất kỳ thư viện nào cung cấp `HTMLSaveOptions`, `HTMLDocument`, và `ResourceHandlingOptions`). Cài đặt bằng:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - Một tệp HTML lớn mà bạn muốn xử lý (ví dụ sử dụng `input.html` trong thư mục `YOUR_DIRECTORY`).  

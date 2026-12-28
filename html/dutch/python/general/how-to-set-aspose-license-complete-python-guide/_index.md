@@ -76,7 +76,7 @@ In deze tutorial lopen we alles door wat je nodig hebt om je **Aspose.HTML Pytho
 
 ## Vereisten
 
-- **Aspose.HTML for Python via .NET** geïnstalleerd (`pip install aspose-html`).
+- **Aspose.HTML for Python via .NET** geïnstalleerd (`pip install aspose-html-net`).
 - Een geldig **Aspose.HTML .NET licentiebestand** (`Aspose.HTML.Python.via.NET.lic`).
 - .NET‑runtime die compatibel is met het pakket (meestal .NET 6+ op Windows, macOS of Linux).
 - Basiskennis van Python en een IDE of editor naar keuze.

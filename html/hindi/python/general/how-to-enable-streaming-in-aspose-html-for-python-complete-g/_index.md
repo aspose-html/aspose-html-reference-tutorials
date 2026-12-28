@@ -39,7 +39,7 @@ url: /hi/python/general/how-to-enable-streaming-in-aspose-html-for-python-comple
 ## पूर्वापेक्षाएँ
 
 - Python 3.8+ (नवीनतम 3.x श्रृंखला पसंदीदा है)  
-- `aspose.html` पैकेज स्थापित (`pip install aspose-html`)  
+- `aspose.html` पैकेज स्थापित (`pip install aspose-html-net`)  
 - इनपुट और आउटपुट फ़ाइलों के लिए पर्याप्त डिस्क स्पेस  
 
 यदि आपके पास ये हैं, तो चलिए शुरू करते हैं।
@@ -51,7 +51,7 @@ url: /hi/python/general/how-to-enable-streaming-in-aspose-html-for-python-comple
 कोड चलाने से पहले आपको लाइब्रेरी की आवश्यकता है। टर्मिनल खोलें और टाइप करें:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 फिर उन क्लासेज़ को आयात करें जिनका हम उपयोग करेंगे:

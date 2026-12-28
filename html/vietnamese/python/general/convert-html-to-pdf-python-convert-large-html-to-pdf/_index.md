@@ -56,7 +56,7 @@ Trong các phần sau, bạn sẽ thấy toàn bộ script có thể chạy, hi�
 
 - Python 3.8 hoặc mới hơn đã được cài đặt  
 - Giấy phép Aspose.HTML for Python đang hoạt động (hoặc dùng bản dùng thử miễn phí)  
-- Gói `aspose-html` đã được cài đặt (`pip install aspose-html`)  
+- Gói `aspose-html` đã được cài đặt (`pip install aspose-html-net`)  
 - Thư mục chứa tệp HTML bạn muốn chuyển đổi (ví dụ, `big.html`)  
 
 Các yêu cầu này đảm bảo mã chạy trên Windows, macOS hoặc Linux mà không cần cấu hình bổ sung.
@@ -67,7 +67,7 @@ Các yêu cầu này đảm bảo mã chạy trên Windows, macOS hoặc Linux m
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the essential Aspose.HTML classes
 from aspose.html import Converter, HTMLDocument, ResourceHandlingOptions

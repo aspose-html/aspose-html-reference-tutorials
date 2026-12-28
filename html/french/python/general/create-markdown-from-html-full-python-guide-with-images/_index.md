@@ -79,7 +79,7 @@ Nous passerons en revue chaque étape de la **conversion html to markdown** :
 - Un dossier contenant le HTML que vous souhaitez transformer.  
 - Une connaissance de base du système d’importation de Python.
 
-Si l’un de ces points vous est inconnu, faites une pause ici, récupérez la bibliothèque depuis PyPI (`pip install aspose-html`) et obtenez une clé d’essai sur le site d’Aspose. Une fois prêt, reprenez immédiatement.
+Si l’un de ces points vous est inconnu, faites une pause ici, récupérez la bibliothèque depuis PyPI (`pip install aspose-html-net`) et obtenez une clé d’essai sur le site d’Aspose. Une fois prêt, reprenez immédiatement.
 
 ---
 
@@ -88,7 +88,7 @@ Si l’un de ces points vous est inconnu, faites une pause ici, récupérez la b
 Avant de pouvoir **convert html with images**, la bibliothèque doit être présente dans votre environnement.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Après l’installation, créez un petit dossier de projet :

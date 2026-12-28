@@ -55,7 +55,7 @@ In deze tutorial leer je hoe je de omgeving instelt, het conversiescript schrijf
 Open een terminal en voer het volgende commando uit:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Het `aspose-html`‑wheel bevat de native bibliotheken die nodig zijn voor rendering van hoge kwaliteit, dus er zijn geen extra systeemeisen nodig.

@@ -99,7 +99,7 @@ Tutorial ini mengasumsikan Anda telah menginstal Python 3.8+ dan memiliki pema
 Install the library with:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Convert HTML to Markdown with Aspose.HTML

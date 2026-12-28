@@ -81,7 +81,7 @@ To je vše – žádné těžké frameworky, žádné externí API. Pojďme zač
 Nejprve: potřebujete balíček Aspose.HTML. Je distribuován přes PyPI, takže jediný příkaz `pip` stačí.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Pokud používáte virtuální prostředí (vysoce doporučeno), aktivujte jej před spuštěním instalačního příkazu. Tím udržíte svůj globální Python v pořádku.

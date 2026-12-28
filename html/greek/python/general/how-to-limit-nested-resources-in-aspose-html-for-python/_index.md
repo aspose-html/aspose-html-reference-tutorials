@@ -30,7 +30,7 @@ schemas:
   steps:
   - name: Prerequisites
     text: '* Python 3.8 or newer. * Aspose.HTML for Python installed (`pip install
-      aspose-html`). * A local HTML file that includes multiple levels of linked resources
+      aspose-html-net`). * A local HTML file that includes multiple levels of linked resources
       (e.g., CSS → @import → more CSS).'
   - name: Common patterns that trigger recursion
     text: '| Pattern | Why it recurses | How the depth limit helps | |---------|----------------|---------------------------|
@@ -68,7 +68,7 @@ url: /el/python/general/how-to-limit-nested-resources-in-aspose-html-for-python/
 ### Προαπαιτούμενα
 
 * Python 3.8 ή νεότερη έκδοση.
-* Aspose.HTML για Python εγκατεστημένο (`pip install aspose-html`).
+* Aspose.HTML για Python εγκατεστημένο (`pip install aspose-html-net`).
 * Τοπικό αρχείο HTML που περιλαμβάνει πολλαπλά επίπεδα συνδεδεμένων πόρων (π.χ., CSS → @import → περισσότερο CSS).
 
 ---

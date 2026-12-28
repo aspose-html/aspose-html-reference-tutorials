@@ -75,7 +75,7 @@ Den enda externa beroendet är **Aspose.HTML for Python via .NET**, som du insta
 Aspose HTML Converter distribueras som ett NuGet‑paket som fungerar via `pythonnet`‑bron. Installera både `aspose.html` och `pythonnet` i ett enda kommando:
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 När du kör detta kommando hämtas biblioteket, .NET‑runtime registreras och `aspose.html`‑Python‑paketet blir tillgängligt. Om du får behörighetsfel, lägg till `--user` eller kör kommandot i en virtuell miljö.
@@ -191,7 +191,7 @@ Du kan injicera en sidfot genom att modifiera HTML‑koden före konvertering el
 * **Pro tip:** Använd alltid absoluta sökvägar när skriptet körs som ett schemalagt jobb. Relativa sökvägar kan gå sönder om arbetskatalogen ändras.  
 * **Pitfall:** Att försöka konvertera en HTML‑fil som refererar till externa resurser (typsnitt, bilder) som ligger på ett privat nätverk kommer att misslyckas om skriptet inte har nätverksåtkomst. För‑ladda dessa resurser eller bädda in dem som data‑URI:er.  
 * **Pro tip:** Sätt `pdf_options.optimize_output = True` för stora dokument för att minska filstorleken utan att kompromissa med kvaliteten.  
-* **Pitfall:** Att använda en föråldrad version av Aspose HTML kan orsaka renderingsskillnader. Håll biblioteket uppdaterat med `pip install -U aspose.html`.
+* **Pitfall:** Att använda en föråldrad version av Aspose HTML kan orsaka renderingsskillnader. Håll biblioteket uppdaterat med `pip install -U aspose-html-net`.
 
 ## Slutsats
 

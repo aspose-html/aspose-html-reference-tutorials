@@ -103,7 +103,7 @@ Before we dive in, make sure you have:
 먼저, 라이브러리를 머신에 설치합시다. 터미널을 열고 다음을 실행하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 가상 환경(`python -m venv venv`)을 사용하면 특히 여러 프로젝트를 동시에 다룰 때 의존성을 깔끔하게 관리할 수 있습니다.

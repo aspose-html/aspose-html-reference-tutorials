@@ -66,7 +66,7 @@ url: /zh-hant/python/general/convert-html-to-pdf-python-complete-step-by-step-gu
 ## 前置條件
 
 - Python 3.8 以上（此函式庫以 .NET 為基礎，需較新版本的直譯器）。
-- 已安裝 `aspose.html` 套件（`pip install aspose-html`）。
+- 已安裝 `aspose.html` 套件（`pip install aspose-html-net`）。
 - 一個適度大小的 HTML 檔案（本範例使用 `bigpage.html`）。
 - 具備基本的 Python 腳本撰寫經驗——不需要進階技巧。
 

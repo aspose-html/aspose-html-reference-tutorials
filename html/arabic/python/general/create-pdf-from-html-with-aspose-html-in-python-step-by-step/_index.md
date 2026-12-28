@@ -75,7 +75,7 @@ url: /ar/python/general/create-pdf-from-html-with-aspose-html-in-python-step-by-
 يتم توزيع Aspose.HTML عبر PyPI، لذا فإن التثبيت يتم بأمر `pip` واحد.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة احترافية:** شغّل الأمر داخل بيئة افتراضية للحفاظ على عزل الاعتمادات عن المشاريع الأخرى.

@@ -50,7 +50,7 @@ url: /zh/python/general/convert-html-to-png-in-python-complete-streaming-save-gu
 在我们能够 **将 HTML 转换为 PNG** 之前，需要一个能够理解 HTML 渲染并输出光栅图像的库。本例中我们使用 **Aspose.HTML for Python via .NET**，它提供了带有内置流式支持的 `Converter` 类。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **专业提示：** 如果你在受限环境（例如 AWS Lambda）中运行，考虑使用已经包含本机依赖的精简 Docker 镜像。这样可以避免后期与运行时错误的纠缠。

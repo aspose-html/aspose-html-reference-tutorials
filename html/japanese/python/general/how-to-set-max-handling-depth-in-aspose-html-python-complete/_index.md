@@ -72,7 +72,7 @@ Aspose.HTML の事前経験は不要です—基本的な Python 環境と、堅
 ## 前提条件
 
 1. Python 3.8 以上がマシンにインストールされていること。  
-2. .NET 経由の Aspose.HTML for Python パッケージ (`aspose-html`) がインストールされていること（`pip install aspose-html`）。  
+2. .NET 経由の Aspose.HTML for Python パッケージ (`aspose-html`) がインストールされていること（`pip install aspose-html-net`）。  
 3. 入れ子リソースを含むサンプル HTML ファイル（例: `big_page.html`）。
 
 これらが揃っていれば、素晴らしいです—さっそく始めましょう。

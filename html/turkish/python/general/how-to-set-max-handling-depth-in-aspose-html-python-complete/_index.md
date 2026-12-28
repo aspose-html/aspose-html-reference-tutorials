@@ -76,7 +76,7 @@ Aspose.HTML ile önceden deneyiminiz olmasa da sorun değil—sadece temel bir P
 ## Ön Koşullar
 
 1. Makinenizde Python 3.8 veya daha yeni bir sürüm kurulu.  
-2. .NET üzerinden Aspose.HTML for Python paketi (`aspose-html`) yüklü (`pip install aspose-html`).  
+2. .NET üzerinden Aspose.HTML for Python paketi (`aspose-html`) yüklü (`pip install aspose-html-net`).  
 3. Kontrol etmek istediğiniz iç içe kaynakları barındıran bir örnek HTML dosyası (ör. `big_page.html`).  
 
 Bu gereksinimlere sahipseniz, harika—hadi başlayalım.

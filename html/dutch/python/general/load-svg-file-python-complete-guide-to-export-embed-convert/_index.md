@@ -55,7 +55,7 @@ Aan het einde van deze gids heb je een kant‑klaar Python‑fragment dat elke s
 ### Vereisten
 
 - Python 3.8 of nieuwer.
-- `aspose.html` pakket (installeren via `pip install aspose-html`).
+- `aspose.html` pakket (installeren via `pip install aspose-html-net`).
 - Een map waar je naar kunt schrijven (vervang `YOUR_DIRECTORY` in de code door een daadwerkelijk pad).
 
 Als je deze basis hebt, laten we erin duiken.

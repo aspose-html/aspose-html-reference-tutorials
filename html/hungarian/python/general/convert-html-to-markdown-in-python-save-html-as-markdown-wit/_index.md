@@ -45,7 +45,7 @@ A HTML Markdown-re konvertálása gyakori, ha gazdag tartalmat szeretnél könny
 ## Amire szükséged lesz
 
 - Python 3.8+ (az Aspose.HTML csomag bármely támogatott verzión működik)
-- `aspose.html` könyvtár telepítve a `pip install aspose-html` paranccsal
+- `aspose.html` könyvtár telepítve a `pip install aspose-html-net` paranccsal
 - Alapvető ismeretek a Python függvényekről és fájlutakról
 - (Opcionális) Virtuális környezet a függőségek elszigeteléséhez
 

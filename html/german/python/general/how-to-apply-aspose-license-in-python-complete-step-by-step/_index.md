@@ -73,7 +73,7 @@ All das setzt voraus, dass Sie bereits eine gültige Aspose.HTML‑Lizenzdatei (
 Bevor Sie **die Aspose‑Lizenz anwenden** können, muss die zugrunde liegende Bibliothek vorhanden sein. Der einfachste Weg ist, `pip` mit dem Aspose‑HTML‑Wheel zu verwenden, das die .NET‑Assemblies einbindet.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro‑Tipp:** Wenn Sie in einer virtuellen Umgebung arbeiten (dringend empfohlen), aktivieren Sie diese zuerst. So bleiben Ihre Abhängigkeiten isoliert und Versionskonflikte mit anderen Projekten werden vermieden.

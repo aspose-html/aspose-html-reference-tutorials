@@ -71,7 +71,7 @@ HTML फ़ाइल से PDF उत्पन्न करना रिपो�
 Aspose.HTML for Python एक व्हील के रूप में वितरित किया जाता है जो .NET रनटाइम को रैप करता है। इसे `pip` के साथ स्थापित करें:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 यह कमांड नवीनतम स्थिर संस्करण को लाता है, जो PDF, PNG, JPEG, और अन्य आउटपुट फ़ॉर्मैट्स का समर्थन करता है। स्थापना के बाद, आप लाइब्रेरी को किसी भी Python स्क्रिप्ट में इम्पोर्ट कर सकते हैं।
@@ -136,7 +136,7 @@ else:
 # Complete example that converts a local HTML file to PDF using Aspose.HTML
 
 # Step 1: Install the library (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Step 2: Import required classes
 from aspose.html import Converter

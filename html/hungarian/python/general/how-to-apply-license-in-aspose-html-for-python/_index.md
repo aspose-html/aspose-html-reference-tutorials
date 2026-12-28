@@ -73,7 +73,7 @@ Ha már rendelkezik ezekkel az előfeltételekkel, egyenesen a megvalósításho
 Az Aspose.HTML for Python .NET‑alapú csomagként kerül terjesztésre, amelyet a `pip` segítségével telepíthet. Futtassa a következő parancsot a terminálban vagy a parancssorban:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A telepítő letölti a szükséges .NET futtatókörnyezet komponenseket, és elérhetővé teszi az `aspose.html` névteret a Python kódja számára. A csomag telepítése egyszeri lépés; ezt követően a **hogyan kell licencet alkalmazni** a szkriptjeiben koncentrálhat.

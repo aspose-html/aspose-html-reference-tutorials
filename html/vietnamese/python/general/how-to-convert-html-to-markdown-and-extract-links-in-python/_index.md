@@ -65,7 +65,7 @@ Hướng dẫn bao gồm mọi thứ bạn cần: các gói bắt buộc, tải 
 Bạn có thể cài đặt thư viện bằng:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Sử dụng môi trường ảo để giữ các phụ thuộc riêng biệt.

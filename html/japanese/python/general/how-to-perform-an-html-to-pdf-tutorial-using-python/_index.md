@@ -55,7 +55,7 @@ url: /ja/python/general/how-to-perform-an-html-to-pdf-tutorial-using-python/
 ターミナルを開き、次のコマンドを実行します。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 `aspose-html` のホイールには高品質なレンダリングに必要なネイティブライブラリが同梱されているため、追加のシステム依存関係は不要です。

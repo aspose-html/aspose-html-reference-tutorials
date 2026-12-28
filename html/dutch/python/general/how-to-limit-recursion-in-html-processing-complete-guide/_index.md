@@ -89,7 +89,7 @@ Voordat we beginnen, zorg dat je het volgende hebt:
 | Een groot HTML‑bestand (`big_document.html`) dat je wilt opschonen | Demonstreert de recursielimiet in actie |
 | Schrijfrechten voor de doelmap | Nodig voor `doc.save(...)` |
 
-Als een van deze ontbreekt, installeer de bibliotheek met `pip install aspose.html` (of het juiste pakket) en je bent klaar om te gaan.
+Als een van deze ontbreekt, installeer de bibliotheek met `pip install aspose-html-net` (of het juiste pakket) en je bent klaar om te gaan.
 
 ---
 

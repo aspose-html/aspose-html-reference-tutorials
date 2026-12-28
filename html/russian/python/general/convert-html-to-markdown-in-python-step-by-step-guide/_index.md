@@ -50,7 +50,7 @@ url: /ru/python/general/convert-html-to-markdown-in-python-step-by-step-guide/
 Требования:
 
 * Python 3.8 или новее.  
-* Aspose.HTML for Python via .NET (установите с помощью `pip install aspose-html`).  
+* Aspose.HTML for Python via .NET (установите с помощью `pip install aspose-html-net`).  
 * Действительный файл лицензии Aspose.HTML (необязательно, но рекомендуется для продакшн).  
 
 ---

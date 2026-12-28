@@ -63,7 +63,7 @@ Níže uvedený příklad demonstruje minimální, připravený na produkční n
 - Balíček `aspose-html` nainstalovaný pomocí `pip`.  
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Nainstalujte balíček do virtuálního prostředí, abyste se vyhnuli konfliktům verzí s jinými projekty.

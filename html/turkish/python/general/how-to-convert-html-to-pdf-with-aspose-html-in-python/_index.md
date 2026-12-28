@@ -57,7 +57,7 @@ Bu öğeler, dönüşümün izin veya uyumluluk hataları almadan çalışmasın
 İlk adım ortamınızı hazırlar. Terminalinizde aşağıdaki komutu çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 `aspose-html` tekerleği, dönüşümü gerçekleştiren `Converter` sınıfını içerir. Paketi global olarak ya da bir sanal ortam içinde kurmanız aynı şekilde çalışır.

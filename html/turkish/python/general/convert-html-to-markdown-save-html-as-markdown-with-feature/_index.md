@@ -60,7 +60,7 @@ Bu öğreticide tüm süreci adım adım inceleyeceğiz: bir HTML dosyasını y�
 Başlamadan önce şunlara sahip olduğunuzdan emin olun:
 
 - Python 3.9+ (örnek Aspose.HTML for Python kütüphanesini kullanıyor, ancak kavramlar benzer API'lere de uygulanabilir)
-- `aspose.html` paketi kurulu (`pip install aspose-html`)
+- `aspose.html` paketi kurulu (`pip install aspose-html-net`)
 - Bir örnek HTML dosyası (biz `sample.html` diye adlandıracağız) erişebileceğiniz bir klasörde
 - Tercih ettiğiniz bir metin editörü veya IDE
 

@@ -67,7 +67,7 @@ url: /zh/python/general/create-html-from-string-and-export-to-markdown-python/
 你可以使用以下命令安装 Aspose.HTML 包：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **专业提示：** 运行 `python -c "import aspose.html"` 验证安装；如果没有错误，则说明包已准备就绪。

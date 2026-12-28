@@ -70,7 +70,7 @@ Before we dive in, make sure you have:
 - `aspose-html` 패키지가 설치되어 있어야 합니다:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 가상 환경을 사용하고 있다면(강력히 권장) 먼저 활성화하세요—문제 없습니다.

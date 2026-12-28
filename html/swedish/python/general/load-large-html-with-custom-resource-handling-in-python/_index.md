@@ -50,7 +50,7 @@ Innan du börjar, se till att du har:
 
 * Python 3.8 eller nyare installerat.  
 * En aktiv Aspose.HTML för Python‑licens (eller en gratis provversion).  
-* `aspose.html`‑paketet installerat via `pip install aspose-html`.  
+* `aspose.html`‑paketet installerat via `pip install aspose-html-net`.  
 * En stor HTML‑fil (t.ex. `big.html`) som du vill testa.  
 
 Inga ytterligare tredjepartsbibliotek krävs.

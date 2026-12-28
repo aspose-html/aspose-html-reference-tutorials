@@ -61,7 +61,7 @@ I den här **HTML till PDF‑handledning** går vi igenom varje rad du behöver,
 > Pro tip: Om du kör Windows, installera **pythonnet**‑paketet först; det länkar Python och det underliggande .NET‑bibliotek som Aspose använder.
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 Nu när förutsättningarna är ur vägen, låt oss sätta igång.

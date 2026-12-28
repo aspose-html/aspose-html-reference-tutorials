@@ -49,7 +49,7 @@ url: /zh/python/general/how-to-limit-resources-when-converting-html-to-pdf-in-py
 ## 步骤 1：安装 Aspose.HTML 包
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 `aspose-html` 包提供用于加载、配置和保存文档的类。只需安装一次即可满足后续的所有导入需求。
@@ -132,7 +132,7 @@ doc.save("YOUR_DIRECTORY/big_page.pdf", pdf_opts)
 # -------------------------------------------------------------
 # Full example: limit resources while converting HTML to PDF
 # -------------------------------------------------------------
-# pip install aspose-html   # Run once before execution
+# pip install aspose-html-net   # Run once before execution
 # -------------------------------------------------------------
 
 from aspose.html import HTMLDocument

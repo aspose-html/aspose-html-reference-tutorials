@@ -43,7 +43,7 @@ Pada tutorial ini kami akan membahas skrip Python tiga langkah yang bersih yang 
 Sebelum kita mulai, pastikan Anda memiliki:
 
 - Python 3.8+ terinstal (kode ini bekerja di Windows, macOS, dan Linux)
-- Paket `aspose.html` – Anda dapat menginstalnya via `pip install aspose-html`
+- Paket `aspose.html` – Anda dapat menginstalnya via `pip install aspose-html-net`
 - File HTML sederhana yang ingin Anda konversi (kami akan menyebutnya `input.html`)
 
 Tidak ada dependensi sistem tambahan, tidak ada browser headless. Hanya Python murni.

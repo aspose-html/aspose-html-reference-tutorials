@@ -75,7 +75,7 @@ Chúng tôi sẽ hướng dẫn cài đặt thư viện, cấu hình Git‑flavo
 Aspose.HTML cung cấp lớp `Converter` và `MarkdownSaveOptions` được sử dụng trong ví dụ.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Gói này bao gồm tất cả các binary gốc, vì vậy không cần thư viện hệ thống bổ sung.

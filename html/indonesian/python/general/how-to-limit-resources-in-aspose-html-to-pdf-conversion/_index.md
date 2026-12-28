@@ -76,7 +76,7 @@ Sebelum kita mulai, pastikan Anda memiliki:
 
 - Python 3.8+ terpasang (kode menggunakan library resmi Aspose.HTML untuk Python).
 - Lisensi Aspose.HTML untuk Python atau kunci evaluasi yang valid.
-- Paket `aspose-html` terpasang (`pip install aspose-html`).
+- Paket `aspose-html` terpasang (`pip install aspose-html-net`).
 - File HTML contoh (`complex_page.html`) yang merujuk ke CSS/JS/gambar eksternal—sesuatu yang biasanya menyebabkan rekursi sumber daya yang dalam.
 
 Itu saja—tanpa kerangka kerja berat, tanpa keajaiban Docker. Hanya Python biasa dan Aspose.
@@ -86,7 +86,7 @@ Itu saja—tanpa kerangka kerja berat, tanpa keajaiban Docker. Hanya Python bias
 Pertama, dapatkan library dari PyPI. Buka terminal dan jalankan:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tips pro:** Gunakan lingkungan virtual (`python -m venv venv`) agar dependensi proyek Anda tetap rapi.

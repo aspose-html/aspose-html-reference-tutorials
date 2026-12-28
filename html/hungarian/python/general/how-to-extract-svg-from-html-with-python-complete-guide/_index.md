@@ -59,7 +59,7 @@ Ebben a tutorialban pontosan megmutatjuk, **hogyan lehet SVG-t kinyerni** az Asp
 Mielőtt belevágnánk, ellenőrizd, hogy rendelkezel-e:
 
 * Python 3.8+ (a kód f‑stringeket használ, így a 3.6+ a minimum)
-* `pip install aspose-html` – a kereskedelmi könyvtár, ami a HTML‑parszolást biztosítja
+* `pip install aspose-html-net` – a kereskedelmi könyvtár, ami a HTML‑parszolást biztosítja
 * Egy mappa, benne egy `input.html` fájllal, amely a kinyerni kívánt SVG‑ket tartalmazza
 * Írási jogosultság a kimeneti könyvtárhoz (ezt `YOUR_DIRECTORY`‑nek hívjuk)
 

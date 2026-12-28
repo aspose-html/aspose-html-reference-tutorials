@@ -83,7 +83,7 @@ Nessuna documentazione esterna necessaria—tutto ciò di cui hai bisogno è qui
 | Requisito | Perché è importante |
 |-------------|----------------|
 | Python 3.8+ | Le wheel di Aspose.HTML sono destinate a 3.8 e versioni successive. |
-| `aspose.html` package (`pip install aspose-html`) | La libreria core che esegue il lavoro pesante. |
+| `aspose.html` package (`pip install aspose-html-net`) | La libreria core che esegue il lavoro pesante. |
 | A valid HTML file (`huge_report.html`) | Il file sorgente che convertirai. |
 | Write permission to the output folder | Necessario per **save HTML as PDF**. |
 
@@ -94,7 +94,7 @@ Se hai già spuntato queste caselle, ottimo—tuffiamoci.
 Prima di tutto. Hai bisogno della libreria nel tuo ambiente virtuale. Apri un terminale ed esegui:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Una volta installata, importa le classi con cui lavorerai:

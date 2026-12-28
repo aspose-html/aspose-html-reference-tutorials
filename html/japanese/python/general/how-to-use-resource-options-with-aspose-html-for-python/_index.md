@@ -79,7 +79,7 @@ url: /ja/python/general/how-to-use-resource-options-with-aspose-html-for-python/
 ## 前提条件
 
 * Python 3.8 以降がインストールされていること。
-* Aspose.HTML for Python パッケージ（`aspose-html`）がインストールされていること（`pip install aspose-html`）。
+* Aspose.HTML for Python パッケージ（`aspose-html`）がインストールされていること（`pip install aspose-html-net`）。
 * 入れ子リソースを含むサンプル HTML ファイル（例：`bigpage.html`）。
 * Python の構文とオブジェクト指向プログラミングの基本的な知識。
 

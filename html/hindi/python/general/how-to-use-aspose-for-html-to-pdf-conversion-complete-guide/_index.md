@@ -83,7 +83,7 @@ url: /hi/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 | आवश्यकता | क्यों महत्वपूर्ण है |
 |-------------|----------------|
 | Python 3.8+ | Aspose.HTML के व्हील्स 3.8 और उसके बाद के संस्करणों को लक्षित करते हैं। |
-| `aspose.html` पैकेज (`pip install aspose-html`) | वह कोर लाइब्रेरी जो भारी काम करती है। |
+| `aspose.html` पैकेज (`pip install aspose-html-net`) | वह कोर लाइब्रेरी जो भारी काम करती है। |
 | एक वैध HTML फ़ाइल (`huge_report.html`) | वह स्रोत जिसे आप रूपांतरित करेंगे। |
 | आउटपुट फ़ोल्डर में लिखने की अनुमति | **HTML को PDF के रूप में सहेजने** के लिए आवश्यक। |
 
@@ -94,7 +94,7 @@ url: /hi/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 सबसे पहले, आपको अपने वर्चुअल एनवायरनमेंट में लाइब्रेरी चाहिए। टर्मिनल खोलें और चलाएँ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 इंस्टॉल हो जाने के बाद, उन क्लासेज़ को इम्पोर्ट करें जिनके साथ आप काम करेंगे:

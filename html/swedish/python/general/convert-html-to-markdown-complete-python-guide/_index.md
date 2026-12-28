@@ -67,7 +67,7 @@ Vi kommer att använda det kraftfulla Aspose.HTML for Python‑biblioteket, som 
 Aspose.HTML är ett kommersiellt bibliotek, men de erbjuder ett gratis‑nivå NuGet/PyPI‑paket som fungerar perfekt för de flesta konverteringsuppgifter.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Om du får ett behörighetsfel, lägg till `--user` eller kör kommandot i din virtuella miljö. När det är installerat kan du importera de nödvändiga klasserna direkt från `aspose.html`.

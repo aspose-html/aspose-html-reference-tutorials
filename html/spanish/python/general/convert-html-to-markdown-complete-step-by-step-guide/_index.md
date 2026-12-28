@@ -61,7 +61,7 @@ En este tutorial recorreremos una solución práctica que te permite **exportar 
 - **Aspose.HTML for Python via .NET** (o cualquier biblioteca que proporcione `HTMLDocument`, `MarkdownSaveOptions` y `Converter`). Puedes instalarlo con:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - Un **archivo HTML de muestra** (`input.html`) colocado en una carpeta que controles. El archivo puede ser tan simple como una única etiqueta `<h1>` o tan complejo como una página completa con tablas e imágenes.

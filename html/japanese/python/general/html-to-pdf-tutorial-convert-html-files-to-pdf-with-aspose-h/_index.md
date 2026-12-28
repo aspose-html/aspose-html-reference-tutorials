@@ -97,7 +97,7 @@ url: /ja/python/general/html-to-pdf-tutorial-convert-html-files-to-pdf-with-aspo
 以下のコマンドでライブラリをインストールできます。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 仮想環境内で作業すると（強く推奨）、依存関係をきれいに保てます。

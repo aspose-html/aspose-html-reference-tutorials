@@ -63,7 +63,7 @@ Sebelum kita mulai, pastikan Anda memiliki hal‑hal berikut di mesin Anda:
 - **Aspose.HTML for Python via .NET** (atau pustaka apa pun yang menyediakan `HTMLDocument`, `MarkdownSaveOptions`, dan `Converter`). Anda dapat menginstalnya dengan:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - **File HTML contoh** (`input.html`) yang ditempatkan di folder yang Anda kontrol. File tersebut dapat sesederhana satu tag `<h1>` atau serumit halaman lengkap dengan tabel dan gambar.

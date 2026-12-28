@@ -55,7 +55,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-save-html-as-markdown-with
 ## 需要的條件
 
 - Python 3.9+ (範例使用 Aspose.HTML for Python 函式庫，但概念適用於任何類似的 API)
-- `aspose.html` 套件已安裝 (`pip install aspose-html`)
+- `aspose.html` 套件已安裝 (`pip install aspose-html-net`)
 - 一個範例 HTML 檔案（我們稱之為 `sample.html`），放在可參考的資料夾中
 - 你喜好的文字編輯器或 IDE
 

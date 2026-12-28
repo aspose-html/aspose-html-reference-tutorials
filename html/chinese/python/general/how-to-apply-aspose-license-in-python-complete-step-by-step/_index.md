@@ -71,7 +71,7 @@ url: /zh/python/general/how-to-apply-aspose-license-in-python-complete-step-by-s
 在 **应用 Aspose 许可证** 之前，必须先安装底层库。最简便的方法是使用 `pip` 安装包装 .NET 程序集的 Aspose‑HTML wheel。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **专业提示：** 如果你在虚拟环境中工作（强烈推荐），请先激活它。这可以让依赖保持隔离，避免与其他项目的版本冲突。

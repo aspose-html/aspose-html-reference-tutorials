@@ -59,7 +59,7 @@ Pernah bertanya-tanya bagaimana cara **mengonversi HTML ke Markdown** tanpa menu
 
 > **Prerequisites**  
 > • Python 3.8+ terpasang  
-> • paket `aspose.html` (`pip install aspose-html`)  
+> • paket `aspose.html` (`pip install aspose-html-net`)  
 > • File HTML sederhana yang ingin Anda konversi (kami akan menyebutnya `input.html`)  
 
 Jika Anda sudah menyiapkan hal‑hal dasar tersebut, mari kita mulai.

@@ -97,7 +97,7 @@ Trước khi chúng ta bắt đầu với code, hãy chắc chắn bạn đã c�
 Bạn có thể cài đặt thư viện bằng một lệnh duy nhất:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Nếu bạn làm việc trong môi trường ảo (virtual environment) (được khuyến nghị mạnh), hãy kích hoạt nó trước để giữ các phụ thuộc gọn gàng.

@@ -62,7 +62,7 @@ V tomto tutoriálu projdeme reálný scénář: vezmeme objemnou HTML stránku, 
 ## Co budete potřebovat
 
 - **Python 3.8+** (kód používá typové nápovědy, ale běží na jakékoli aktuální verzi)  
-- **Aspose.HTML for Python via .NET** – nainstalujte pomocí `pip install aspose-html`  
+- **Aspose.HTML for Python via .NET** – nainstalujte pomocí `pip install aspose-html-net`  
 - **Velký HTML soubor**, který chcete zmenšit nebo transformovat (v příkladu se používá `big_page.html`)  
 - Přiměřené množství volného místa na disku pro výstupní soubor  
 

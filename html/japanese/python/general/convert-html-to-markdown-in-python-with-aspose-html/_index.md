@@ -43,7 +43,7 @@ HTML を **Markdown に変換**したいけど、細かい制御ができるラ�
 ## 必要な環境
 
 - Python 3.8+（コードは 3.9、3.10、以降でも動作します）
-- `aspose.html` パッケージ – `pip install aspose-html` でインストール
+- `aspose.html` パッケージ – `pip install aspose-html-net` でインストール
 - テキストエディタまたは IDE（VS Code、PyCharm、あるいは昔ながらのメモ帳でも可）
 
 以上です。外部サービスや複雑な正規表現は不要です。さっそくコードに入りましょう。
@@ -53,7 +53,7 @@ HTML を **Markdown に変換**したいけど、細かい制御ができるラ�
 まず、PyPI からライブラリを取得します。ターミナルで次のコマンドを実行してください。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 インストールが完了したら、必要なクラスをインポートします。

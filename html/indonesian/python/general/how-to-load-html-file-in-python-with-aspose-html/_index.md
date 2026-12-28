@@ -72,7 +72,7 @@ Bekerja dengan HTML di Python sering berhenti pada parsing string. Dengan menggu
 ## Langkah 1: Instal Aspose.HTML untuk Python
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Package ini mencakup namespace `aspose.html` yang digunakan sepanjang panduan ini. Menginstalnya sekali membuat kemampuan **load html file python** tersedia di proyek mana pun.

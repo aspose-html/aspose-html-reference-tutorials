@@ -71,7 +71,7 @@ Als je ooit naar een gigantisch HTML‑rapport hebt gekeken en je afvroeg hoe je
 Allereerst, haal de bibliotheek op van PyPI. Open een terminal en voer uit:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Als je een virtuele omgeving gebruikt (sterk aanbevolen), activeer deze dan vóór het installeren. Dit zorgt ervoor dat je project netjes blijft en je geen conflicten krijgt met andere pakketten.

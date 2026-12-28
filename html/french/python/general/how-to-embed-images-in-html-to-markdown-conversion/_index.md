@@ -58,7 +58,7 @@ Dans ce tutoriel, nous parcourrons une solution complète et exécutable qui **c
 Avant de plonger, assurez‑vous d'avoir :
 
 - Python 3.8 ou une version plus récente installé.
-- Une licence active d’Aspose.HTML for Python (ou un essai gratuit). Vous pouvez installer le package via `pip install aspose-html`.
+- Une licence active d’Aspose.HTML for Python (ou un essai gratuit). Vous pouvez installer le package via `pip install aspose-html-net`.
 - Un fichier HTML d'exemple contenant au moins une balise `<img>` (nous l'appellerons `page-with-images.html`).
 - Une connaissance de base des scripts Python et des environnements virtuels.
 
@@ -81,7 +81,7 @@ Chaque étape est détaillée dans sa propre section, avec le code et les explic
 Tout d'abord, installez la bibliothèque si ce n’est pas déjà fait :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Astuce :** Utilisez un environnement virtuel (`python -m venv .venv`) pour isoler vos dépendances. Cela évite les conflits de versions avec d’autres projets.

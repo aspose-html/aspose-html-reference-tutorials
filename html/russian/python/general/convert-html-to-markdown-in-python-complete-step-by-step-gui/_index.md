@@ -69,7 +69,7 @@ url: /ru/python/general/convert-html-to-markdown-in-python-complete-step-by-step
 Первое, что вам нужно, — официальный пакет Aspose.HTML. Он включает всю тяжёлую работу (парсинг, обработку CSS, встраивание изображений), так что вам не придётся изобретать колесо заново.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Используйте виртуальное окружение (`python -m venv venv`), чтобы изолировать зависимости от ваших глобальных site‑packages. Это предотвращает конфликты версий в дальнейшем.

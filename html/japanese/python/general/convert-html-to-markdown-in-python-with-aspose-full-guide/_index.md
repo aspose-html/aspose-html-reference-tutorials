@@ -74,7 +74,7 @@ Aspose の深い知識は不要です—Python 3 が動作する環境と HTML
 コードを実行する前に、Aspose HTML パッケージが必要です。最も簡単な方法は `pip` を使うことです：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *プロのヒント:* 仮想環境上で作業している場合（強く推奨）、まずそれを有効化してください—依存関係が整理され、バージョン衝突を防げます。

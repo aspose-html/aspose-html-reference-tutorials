@@ -64,14 +64,14 @@ SDK'yı kurma, birkaç satır kod yazma ve çıktıyı doğrulama adımlarını 
 - Dönüştürmek istediğiniz bir HTML dosyası (ör. `input.html`).
 - Geçerli bir Aspose.HTML lisansı (üretim için isteğe bağlı; ücretsiz değerlendirme testi için çalışır).
 
-> **Pro tip:** Bunu bir CI/CD boru hattında çalıştırmayı planlıyorsanız, bağımlılığın otomatik olarak izlenmesi için `pip install aspose-html` satırını `requirements.txt` dosyanıza ekleyin.
+> **Pro tip:** Bunu bir CI/CD boru hattında çalıştırmayı planlıyorsanız, bağımlılığın otomatik olarak izlenmesi için `pip install aspose-html-net` satırını `requirements.txt` dosyanıza ekleyin.
 
 ## Adım 1: Aspose.HTML Python paketini kurun
 
 Aspose, Windows, macOS ve Linux için yerel ikili dosyaları içeren saf‑Python bir paket sunar. Pip ile kurun:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Komut, `aspose-html` tekerleğini ve gerekli tüm yerel DLL/so dosyalarını indirir. Kurulumdan sonra kütüphaneyi doğrudan betiğinizde içe aktarabilirsiniz.

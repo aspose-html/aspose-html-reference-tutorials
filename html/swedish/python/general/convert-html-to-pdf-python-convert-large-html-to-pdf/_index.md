@@ -55,7 +55,7 @@ I de följande avsnitten kommer du att se det fullständiga, körbara skriptet, 
 
 - Python 3.8 eller nyare installerat  
 - En aktiv Aspose.HTML för Python-licens (eller en gratis provperiod)  
-- `aspose-html`‑paketet installerat (`pip install aspose-html`)  
+- `aspose-html`‑paketet installerat (`pip install aspose-html-net`)  
 - En mapp som innehåller HTML‑filen du vill konvertera (t.ex. `big.html`)  
 
 Dessa krav säkerställer att koden körs på Windows, macOS eller Linux utan ytterligare konfiguration.
@@ -66,7 +66,7 @@ Först, installera biblioteket och importera klasserna som utför konverteringen
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the essential Aspose.HTML classes
 from aspose.html import Converter, HTMLDocument, ResourceHandlingOptions

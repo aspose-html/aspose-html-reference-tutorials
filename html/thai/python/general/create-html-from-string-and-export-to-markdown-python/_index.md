@@ -68,7 +68,7 @@ url: /th/python/general/create-html-from-string-and-export-to-markdown-python/
 คุณสามารถติดตั้งแพคเกจ Aspose.HTML ด้วย:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **เคล็ดลับ:** ตรวจสอบการติดตั้งโดยรัน `python -c "import aspose.html"`; หากไม่มีข้อผิดพลาดหมายความว่าแพคเกจพร้อมใช้งาน.

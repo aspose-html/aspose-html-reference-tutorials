@@ -81,7 +81,7 @@ url: /hi/python/general/configure-aspose-html-licensing-in-python-complete-guide
 सबसे पहले आपको आधिकारिक Aspose.HTML रैपर चाहिए जो Python को अंतर्निहित .NET लाइब्रेरी से जोड़ता है। अपने वर्चुअल एनवायरनमेंट के अंदर नीचे दिया गया कमांड चलाएँ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Why this matters:** पैकेज स्वचालित रूप से नेटिव .NET असेंबली को खींचता है, जिसका मतलब है कि आप वही लाइसेंसिंग मैकेनिज़्म उपयोग कर सकते हैं जो आप C# प्रोजेक्ट में उपयोग करते हैं—सिर्फ Python से।

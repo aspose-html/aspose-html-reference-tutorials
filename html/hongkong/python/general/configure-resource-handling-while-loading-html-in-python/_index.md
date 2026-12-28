@@ -43,7 +43,7 @@ url: /zh-hant/python/general/configure-resource-handling-while-loading-html-in-p
 
 * 已安裝 Python 3.8 或更新版本。
 * 有效的 Aspose.HTML for Python 授權（或免費試用版）— 可從 Aspose 官方網站取得。
-* 透過 `pip install aspose-html` 安裝 `aspose-html` 套件。
+* 透過 `pip install aspose-html-net` 安裝 `aspose-html` 套件。
 * 一個資料夾內有您想處理的 `input.html` 檔案。
 
 這些需求相當簡易；本教學可在您偏好的任何 IDE 或編輯器中執行。

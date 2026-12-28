@@ -58,7 +58,7 @@ url: /el/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 Πριν ξεκινήσουμε, βεβαιωθείτε ότι έχετε:
 
 - Python 3.8 ή νεότερη εγκατεστημένη.
-- Ένα ενεργό άδεια Aspose.HTML for Python (ή δωρεάν δοκιμή). Μπορείτε να εγκαταστήσετε το πακέτο μέσω `pip install aspose-html`.
+- Ένα ενεργό άδεια Aspose.HTML for Python (ή δωρεάν δοκιμή). Μπορείτε να εγκαταστήσετε το πακέτο μέσω `pip install aspose-html-net`.
 - Ένα δείγμα αρχείου HTML που περιέχει τουλάχιστον μία ετικέτα `<img>` (θα το ονομάσουμε `page-with-images.html`).
 - Βασική εξοικείωση με scripts Python και εικονικά περιβάλλοντα.
 
@@ -85,7 +85,7 @@ url: /el/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 Πρώτα, εγκαταστήστε τη βιβλιοθήκη αν δεν το έχετε κάνει ήδη:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Συμβουλή:** Χρησιμοποιήστε ένα εικονικό περιβάλλον (`python -m venv .venv`) για να διατηρήσετε τις εξαρτήσεις σας απομονωμένες. Αποτρέπει συγκρούσεις εκδόσεων με άλλα έργα.
@@ -181,7 +181,7 @@ print(f"Conversion complete! Markdown saved to: {output_md_path}")
 Complete script: how to embed images during HTML‑to‑Markdown conversion (Python)
 
 Prerequisites:
-- pip install aspose-html
+- pip install aspose-html-net
 - Valid Aspose.HTML license (or use the free trial)
 """
 

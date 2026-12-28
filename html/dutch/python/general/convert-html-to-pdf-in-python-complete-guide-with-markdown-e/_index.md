@@ -46,7 +46,7 @@ We lopen stap voor stap alle vereiste handelingen door – van het licentiëren 
 Voordat je begint, zorg dat je het volgende hebt:
 
 * Python 3.8 of nieuwer geïnstalleerd.
-* Het `aspose.html`‑pakket (`pip install aspose-html`) – dit is de officiële Aspose.HTML SDK voor Python via .NET.
+* Het `aspose.html`‑pakket (`pip install aspose-html-net`) – dit is de officiële Aspose.HTML SDK voor Python via .NET.
 * Een geldig Aspose.HTML‑licentiebestand (optioneel voor evaluatiemodus).  
 * Een HTML‑bestand (`large_page.html`) dat je wilt converteren.
 
@@ -58,7 +58,7 @@ Eerst installeer je de SDK en importeer je de benodigde klassen. De import‑sta
 
 ```python
 # Install the SDK (run once in your terminal)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the Aspose.HTML namespace
 from aspose.html import License, HTMLDocument, ResourceHandlingOptions, PdfSaveOptions, MarkdownSaveOptions, Converter

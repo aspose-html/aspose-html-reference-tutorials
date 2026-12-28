@@ -57,7 +57,7 @@ Pythonスクリプトから直接 **HTMLをPDFに変換する方法** を疑問�
 コードに入る前に、以下が揃っていることを確認してください。
 
 - **Python 3.8+** がマシンにインストールされていること（スクリプトは Windows、macOS、Linux で動作します）。  
-- **Aspose.HTML for Python via .NET** – `pip install aspose-html` でインストールできます。  
+- **Aspose.HTML for Python via .NET** – `pip install aspose-html-net` でインストールできます。  
 - **有効な Aspose.HTML ライセンス**、または評価版（透かしが表示されます）で作業できます。  
 - 変換したい **HTML ファイル**（ここでは `input.html` と呼びます）。  
 - 生成された PDF（`output.pdf`）を書き込める書き込み権限のあるフォルダー。
@@ -69,7 +69,7 @@ Pythonスクリプトから直接 **HTMLをPDFに変換する方法** を疑問�
 まず、ターミナルを開いて次を実行します。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 以下のような出力が表示されるはずです。

@@ -69,7 +69,7 @@ Việc áp dụng giấy phép chỉ cần một dòng lệnh sau khi các lớp
 ## Yêu cầu trước
 
 * Cài đặt Python 3.8 hoặc mới hơn.  
-* Gói **Aspose.HTML for Python via .NET** (`aspose-html`) được cài đặt qua `pip install aspose-html`.  
+* Gói **Aspose.HTML for Python via .NET** (`aspose-html`) được cài đặt qua `pip install aspose-html-net`.  
 * Tệp giấy phép hợp lệ (`Aspose.HTML.Python.via.NET.lic`) được đặt ở vị trí mà mã của bạn có thể đọc được.  
 * .NET runtime phù hợp với phiên bản Aspose.HTML (trình cài đặt gói thường xử lý việc này).  
 

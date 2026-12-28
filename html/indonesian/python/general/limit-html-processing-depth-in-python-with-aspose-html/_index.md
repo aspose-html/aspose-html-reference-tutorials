@@ -77,7 +77,7 @@ Sebelum Anda memulai, pastikan Anda memiliki:
 Perpustakaan ini didistribusikan melalui PyPI. Jalankan perintah berikut di terminal Anda:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Instalasi ini mengambil biner native inti untuk platform saat ini, sehingga tidak diperlukan paket sistem tambahan.

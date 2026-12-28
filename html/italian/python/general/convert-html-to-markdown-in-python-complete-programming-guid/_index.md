@@ -63,7 +63,7 @@ Imparerai anche **come impostare le opzioni del formatter**, perché queste impo
 * Il pacchetto `aspose.html` (o qualsiasi libreria che fornisca `HTMLDocument`, `MarkdownSaveOptions` e `Converter`). Installalo con:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * Un file HTML di esempio (`sample.html`) posizionato in una directory a cui puoi fare riferimento, ad esempio `YOUR_DIRECTORY/`.

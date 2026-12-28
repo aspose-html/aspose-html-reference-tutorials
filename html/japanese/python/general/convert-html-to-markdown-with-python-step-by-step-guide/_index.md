@@ -74,7 +74,7 @@ HTMLを**Markdownに変換**する必要がある場合、このチュートリ�
 Aspose.HTML は、例で使用されている `Converter` クラスと `MarkdownSaveOptions` を提供します。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 このパッケージにはすべてのネイティブバイナリが含まれているため、追加のシステムライブラリは必要ありません。

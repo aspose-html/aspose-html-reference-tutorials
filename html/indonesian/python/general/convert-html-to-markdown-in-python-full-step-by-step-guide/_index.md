@@ -71,7 +71,7 @@ Itu saja. Tanpa kerangka kerja berat, tanpa harus berurusan dengan Docker. Hanya
 Jika belum, instal perpustakaan yang menyediakan `HTMLDocument` dan `MarkdownSaveOptions`. Jalankan ini sekali di terminal Anda:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Gunakan lingkungan virtual (`python -m venv .venv`) sehingga paket tetap terisolasi dari site‑packages global Anda.
@@ -186,7 +186,7 @@ Tentu saja. Ganti konstruktor berbasis file dengan `HTMLDocument.from_string(you
 
 ## Ringkasan Langkah‑per‑Langkah
 
-1. **Instal** `aspose-html` → `pip install aspose-html`.
+1. **Instal** `aspose-html` → `pip install aspose-html-net`.
 2. **Muat** file dokumen HTML Anda menggunakan `HTMLDocument`.
 3. **Konfigurasikan** `MarkdownSaveOptions` dengan `git = True`.
 4. **Konversi** dan **simpan** menggunakan `Converter.convert_html`.

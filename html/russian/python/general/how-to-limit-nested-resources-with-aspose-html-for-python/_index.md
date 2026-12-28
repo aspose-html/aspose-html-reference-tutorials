@@ -47,7 +47,7 @@ url: /ru/python/general/how-to-limit-nested-resources-with-aspose-html-for-pytho
 Перед началом убедитесь, что у вас есть:
 
 * Установлен Python 3.8 или новее.
-* Пакет **Aspose.HTML for Python via .NET** (`aspose.html`) установлен (`pip install aspose-html`).
+* Пакет **Aspose.HTML for Python via .NET** (`aspose.html`) установлен (`pip install aspose-html-net`).
 * Локальная копия HTML‑файла, который вы хотите загрузить (например, `large_page.html`).
 * Базовые знания обработки исключений в Python.
 
@@ -56,7 +56,7 @@ url: /ru/python/general/how-to-limit-nested-resources-with-aspose-html-for-pytho
 Сначала установите библиотеку, если вы ещё этого не сделали:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Затем импортируйте необходимые классы. Класс `ResourceHandlingOptions` является ключевым для **ограничения вложенных ресурсов**, а `HTMLDocument` отвечает за фактическую загрузку.

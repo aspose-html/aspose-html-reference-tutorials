@@ -61,7 +61,7 @@ V tomto tutoriálu vás provede praktickým řešením, které vám umožní **e
 - **Aspose.HTML for Python via .NET** (nebo jakoukoli knihovnu, která poskytuje `HTMLDocument`, `MarkdownSaveOptions` a `Converter`). Můžete ji nainstalovat pomocí:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - **Ukázkový HTML soubor** (`input.html`) umístěný ve složce, kterou ovládáte. Soubor může být tak jednoduchý jako jediný tag `<h1>` nebo tak složitý jako plnohodnotná stránka s tabulkami a obrázky.

@@ -63,7 +63,7 @@ Aspose.HTML for Python में SaveOptions का उपयोग कैसे
 ## आपको क्या चाहिए
 
 - **Python 3.8+** (कोड टाइप हिंट्स का उपयोग करता है लेकिन किसी भी हालिया संस्करण पर चलता है)  
-- **Aspose.HTML for Python via .NET** – `pip install aspose-html` के साथ इंस्टॉल करें  
+- **Aspose.HTML for Python via .NET** – `pip install aspose-html-net` के साथ इंस्टॉल करें  
 - एक **बड़ी HTML फ़ाइल** जिसे आप छोटा या रूपांतरित करना चाहते हैं (उदाहरण में `big_page.html` उपयोग किया गया है)  
 - आउटपुट फ़ाइल के लिए पर्याप्त डिस्क स्पेस  
 

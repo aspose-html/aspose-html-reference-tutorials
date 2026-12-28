@@ -61,7 +61,7 @@ HTML을 **Markdown으로 변환**하면서 머리를 싸매 본 적 있나요? �
 - **Aspose.HTML for Python via .NET** (또는 `HTMLDocument`, `MarkdownSaveOptions`, `Converter`를 제공하는 라이브러리) 다음 명령으로 설치할 수 있습니다:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - **샘플 HTML 파일** (`input.html`)을 직접 관리할 수 있는 폴더에 배치합니다. 파일은 단순히 `<h1>` 태그 하나일 수도 있고, 표와 이미지가 포함된 복잡한 페이지일 수도 있습니다.

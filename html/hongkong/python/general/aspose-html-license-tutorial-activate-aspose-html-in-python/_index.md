@@ -88,7 +88,7 @@ url: /zh-hant/python/general/aspose-html-license-tutorial-activate-aspose-html-i
 2. 已安裝 **Aspose.HTML for Python via .NET** 套件。可使用以下指令取得：
 
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 
 3. 有效的 **Aspose.HTML 授權檔**（`license.lic`）。若尚未取得，請至 Aspose 入口網站申請。

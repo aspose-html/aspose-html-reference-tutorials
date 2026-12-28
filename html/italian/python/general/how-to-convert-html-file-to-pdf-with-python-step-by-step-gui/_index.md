@@ -67,7 +67,7 @@ Convertire HTML in PDF è una necessità comune per report, fatturazione o archi
 La prima cosa di cui hai bisogno è il pacchetto ufficiale Aspose.HTML. Esegui il comando seguente nel tuo terminale:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Il pacchetto include la classe `Converter` che si occupa della parte più complessa di trasformare il markup HTML in un documento PDF.

@@ -57,7 +57,7 @@ url: /zh/python/general/how-to-complete-an-aspose-html-licensing-tutorial-in-pyt
 
 - 开发机器上已安装 Python 3.8+。
 - 已安装 .NET 6.0（或更高）运行时，因为 Aspose.HTML for Python 通过 .NET Core 桥接运行。
-- 已安装 **Aspose.HTML for Python via .NET** 包（`pip install aspose-html`）。
+- 已安装 **Aspose.HTML for Python via .NET** 包（`pip install aspose-html-net`）。
 - 有一个有效的许可证文件，文件名为 `Aspose.HTML.Python.via.NET.lic`，并放置在已知目录下。
 - 具备从指定目录读取许可证文件的权限。
 
@@ -122,7 +122,7 @@ print("PDF generated successfully – license is active.")
 |------|------|----------|
 | `FileNotFoundError` | 路径字符串错误或文件缺失 | 使用原始字符串 (`r"path"`)、双反斜杠，或 `os.path.abspath` 构建绝对路径。 |
 | `InvalidLicenseException` | 许可证文件损坏或已过期 | 确认许可证文件与 Aspose 门户下载的文件一致，且有效期仍在范围内。 |
-| `ImportError` | 未安装 `aspose-html` 包 | 运行 `pip install aspose-html` 并确保 .NET 运行时可从 Python 环境访问。 |
+| `ImportError` | 未安装 `aspose-html` 包 | 运行 `pip install aspose-html-net` 并确保 .NET 运行时可从 Python 环境访问。 |
 | 许可证未应用到后续对象 | 在创建 `HtmlDocument` 后才设置许可证 | 在实例化任何 Aspose.HTML 对象 **之前** 调用 `set_license`。 |
 
 **专业提示：** 将许可证路径存放在配置文件或环境变量中。这样代码更简洁，也便于在不同环境（开发、预发布、生产）之间切换。

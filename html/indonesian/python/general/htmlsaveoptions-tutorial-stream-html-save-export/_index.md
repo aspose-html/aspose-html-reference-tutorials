@@ -58,7 +58,7 @@ Sebelum kita melanjutkan, pastikan Anda memiliki:
 - Paket `aspose.html` (atau pustaka apa pun yang menyediakan `HTMLSaveOptions`, `HTMLDocument`, dan `ResourceHandlingOptions`). Instal dengan:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - File HTML besar yang ingin Anda proses (contoh menggunakan `input.html` dalam folder bernama `YOUR_DIRECTORY`).  

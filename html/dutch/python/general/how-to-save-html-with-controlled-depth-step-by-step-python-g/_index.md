@@ -45,7 +45,7 @@ Geen magie, alleen duidelijke code die je vandaag kunt kopiëren‑plakken en ui
 ### Vereisten
 
 * Python 3.8 of nieuwer.  
-* Het `aspose.html`‑pakket (installeren met `pip install aspose-html`).  
+* Het `aspose.html`‑pakket (installeren met `pip install aspose-html-net`).  
 * Een voorbeeld‑HTML‑bestand (`bigpage.html`) in een map waar je schrijfrechten hebt.  
 
 Als een van deze ontbreekt, installeer ze dan nu — anders zullen de code‑fragmenten niet werken.
@@ -57,7 +57,7 @@ Als een van deze ontbreekt, installeer ze dan nu — anders zullen de code‑fra
 Voordat we **html document kunnen laden**, hebben we de juiste tools nodig. De Aspose.HTML voor Python‑bibliotheek biedt een nette API voor zowel laden als opslaan.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

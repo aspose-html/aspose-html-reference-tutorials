@@ -54,7 +54,7 @@ Tyto položky zajišťují, že převod proběhne bez chyb oprávnění nebo kom
 První krok připraví vaše prostředí. Spusťte následující příkaz ve vašem terminálu:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Kolečko `aspose-html` obsahuje třídu `Converter`, která provádí převod. Instalace globálně nebo uvnitř virtuálního prostředí funguje stejným způsobem.

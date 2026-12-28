@@ -54,7 +54,7 @@ url: /el/python/general/how-to-convert-html-file-to-pdf-in-python-with-aspose-ht
 Ανοίξτε ένα τερματικό και εκτελέστε:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Το πακέτο περιλαμβάνει την κλάση `Converter` που θα χρησιμοποιήσουμε αργότερα. Η εγκατάσταση διαρκεί μόνο λίγα δευτερόλεπτα και δεν απαιτεί ξεχωριστό runtime.

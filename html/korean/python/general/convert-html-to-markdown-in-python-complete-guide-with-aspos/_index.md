@@ -62,7 +62,7 @@ HTML을 빠르게 **markdown**으로 변환해야 한다면, 이 튜토리얼에
 - 활성화된 Aspose.HTML for Python 라이선스(또는 무료 체험). 패키지는 다음 명령으로 설치합니다:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - 알려진 디렉터리에 배치된 샘플 HTML 파일(`sample.html`), 예: `YOUR_DIRECTORY/`

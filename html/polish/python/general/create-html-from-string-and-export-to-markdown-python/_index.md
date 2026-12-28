@@ -71,7 +71,7 @@ Praca z HTML programowo jest powszechna przy scrapowaniu treści internetowych, 
 Możesz zainstalować pakiet Aspose.HTML za pomocą:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Wskazówka:** Zweryfikuj instalację, uruchamiając `python -c "import aspose.html"`; brak błędów oznacza, że pakiet jest gotowy.

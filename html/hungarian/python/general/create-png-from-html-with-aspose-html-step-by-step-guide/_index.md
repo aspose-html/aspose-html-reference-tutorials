@@ -93,7 +93,7 @@ Mielőtt belevágnánk a konverziós kódba, győződj meg róla, hogy a követk
 Nyiss egy terminált és futtasd:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tipp:** Ha vállalati proxy mögött vagy, add hozzá a `--proxy http://your-proxy:port` kapcsolót a parancshoz.

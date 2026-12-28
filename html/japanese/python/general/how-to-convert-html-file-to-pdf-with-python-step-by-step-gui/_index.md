@@ -66,7 +66,7 @@ HTMLをPDFに変換することは、レポート作成、請求書発行、ま�
 最初に必要なのは公式のAspose.HTMLパッケージです。ターミナルで以下のコマンドを実行してください。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 このパッケージには、HTMLマークアップをPDFドキュメントに変換する重い処理を行う`Converter`クラスが含まれています。

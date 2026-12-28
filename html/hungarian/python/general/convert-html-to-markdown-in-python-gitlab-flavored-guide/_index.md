@@ -72,7 +72,7 @@ Ennyi – nincs nehéz keretrendszer, nincs Docker környezet. Csak tiszta Pytho
 Először is szükséged van arra a könyvtárra, amely ténylegesen tudja a HTML-t feldolgozni és markdown formátumba konvertálni. Az Aspose.HTML egy kereskedelmi szintű csomag, de ingyenes próbaidőszakot kínál, amely tökéletesen elegendő a tanuláshoz.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tipp:** Ha virtuális környezetben dolgozol (erősen ajánlott), aktiváld azt a `pip install` futtatása előtt. Így tisztán tartod a globális site‑packages mappákat.

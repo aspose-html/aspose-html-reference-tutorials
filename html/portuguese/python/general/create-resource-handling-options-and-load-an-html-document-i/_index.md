@@ -62,7 +62,7 @@ Neste tutorial você aprenderá **como carregar arquivos de documento HTML** com
 Antes de começar, certifique‑se de que você tem:
 
 - Python 3.8 ou mais recente instalado.
-- O pacote `aspose-html` (instale com `pip install aspose-html`).
+- O pacote `aspose-html` (instale com `pip install aspose-html-net`).
 - Um arquivo HTML local (por exemplo, `big_page.html`) que você deseja testar.
 - Conhecimento básico de Python e carregamento de recursos HTML.
 

@@ -77,7 +77,7 @@ Trong hướng dẫn này, chúng tôi sẽ đi qua mọi thứ bạn cần đ�
 
 ## Yêu Cầu Trước
 
-- **Aspose.HTML for Python via .NET** đã được cài đặt (`pip install aspose-html`).
+- **Aspose.HTML for Python via .NET** đã được cài đặt (`pip install aspose-html-net`).
 - Một **tệp giấy phép Aspose.HTML .NET** hợp lệ (`Aspose.HTML.Python.via.NET.lic`).
 - .NET runtime tương thích với gói (thường là .NET 6+ trên Windows, macOS hoặc Linux).
 - Kiến thức cơ bản về Python và một IDE hoặc trình soạn thảo mà bạn lựa chọn.

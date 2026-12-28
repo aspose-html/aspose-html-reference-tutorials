@@ -83,7 +83,7 @@ Dalam tutorial ini kami akan membahas solusi praktis end‑to‑end yang menunju
 ### Prasyarat
 
 - Python 3.8 atau yang lebih baru terpasang.  
-- Paket Aspose.HTML untuk Python (`pip install aspose-html`).  
+- Paket Aspose.HTML untuk Python (`pip install aspose-html-net`).  
 - Salinan lokal file HTML yang ingin Anda proses (misalnya, `big_site.html`).  
 - Familiaritas dasar dengan skrip Python (tidak memerlukan pengetahuan lanjutan).
 
@@ -226,7 +226,7 @@ Buka file yang dihasilkan di browser—Anda akan melihat bahwa CSS/JS eksternal 
 | **Impor melingkar** | CSS A mengimpor B, yang kembali mengimpor A, menyebabkan loop tak berujung. | Aspose.HTML mendeteksi siklus, tetapi mengatur `max_handling_depth` rendah (mis., 2) mencegah pemrosesan yang tidak terkendali. |
 | **Gambar tersemat yang besar** | Jika Anda kemudian mengaktifkan `opts.embed_images = True`, gambar besar akan memperbesar ukuran file. | Ubah ukuran atau kompres gambar sebelum menyematkan, atau tetap simpan secara eksternal. |
 | **Pemilih jalur yang salah** | Menggunakan backslash Windows (`\`) tanpa string mentah menyebabkan bug karakter escape. | Gunakan string mentah (`r"C:\path\file.html"`) atau garis miring (`/`). |
-| **Versi tidak cocok** | Versi Aspose.HTML yang lebih lama tidak memiliki `max_handling_depth`. | Upgrade melalui `pip install --upgrade aspose-html`. |
+| **Versi tidak cocok** | Versi Aspose.HTML yang lebih lama tidak memiliki `max_handling_depth`. | Upgrade melalui `pip install --upgrade aspose-html-net`. |
 
 ### Kapan Meningkatkan `max_handling_depth`
 

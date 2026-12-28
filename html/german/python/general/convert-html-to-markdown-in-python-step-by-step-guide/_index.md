@@ -50,7 +50,7 @@ Die Arbeit mit massiven HTML‑Quellen führt häufig zu Deep‑Recursion‑Fehl
 Voraussetzungen:
 
 * Python 3.8 oder neuer.  
-* Aspose.HTML für Python via .NET (Installation mit `pip install aspose-html`).  
+* Aspose.HTML für Python via .NET (Installation mit `pip install aspose-html-net`).  
 * Eine gültige Aspose.HTML‑Lizenzdatei (optional, aber für die Produktion empfohlen).  
 
 ---

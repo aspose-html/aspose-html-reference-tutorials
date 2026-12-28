@@ -53,7 +53,7 @@ Ao final deste guia você terá um trecho de código Python pronto‑para‑exec
 ### Pré‑requisitos
 
 - Python 3.8 ou superior.
-- Pacote `aspose.html` (instale via `pip install aspose-html`).
+- Pacote `aspose.html` (instale via `pip install aspose-html-net`).
 - Uma pasta onde você possa gravar (substitua `YOUR_DIRECTORY` no código por um caminho real).
 
 Se você tem esses requisitos, vamos mergulhar.

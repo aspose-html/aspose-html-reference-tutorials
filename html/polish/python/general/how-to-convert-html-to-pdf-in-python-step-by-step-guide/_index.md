@@ -83,7 +83,7 @@ Wcześniejsze doświadczenie z Aspose nie jest wymagane; wystarczy podstawowa zn
 Na początek potrzebujesz samej biblioteki. Pakiet nazywa się `aspose-html`. Otwórz terminal i uruchom:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Użyj wirtualnego środowiska (`python -m venv .venv`), aby zależność była odizolowana od globalnych site‑packages.

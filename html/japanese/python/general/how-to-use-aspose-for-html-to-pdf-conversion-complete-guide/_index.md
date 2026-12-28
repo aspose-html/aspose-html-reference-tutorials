@@ -80,7 +80,7 @@ url: /ja/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 | Requirement | Why it matters |
 |-------------|----------------|
 | Python 3.8+ | Aspose.HTML のホイールは 3.8 以降を対象としています。 |
-| `aspose.html` パッケージ (`pip install aspose-html`) | 重い処理を担うコアライブラリです。 |
+| `aspose.html` パッケージ (`pip install aspose-html-net`) | 重い処理を担うコアライブラリです。 |
 | 有効な HTML ファイル (`huge_report.html`) | 変換対象のソースです。 |
 | 出力フォルダーへの書き込み権限 | **HTML を PDF として保存**するために必要です。 |
 
@@ -91,7 +91,7 @@ url: /ja/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 まずはライブラリを仮想環境にインストールします。ターミナルを開いて次のコマンドを実行してください。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 インストールが完了したら、使用するクラスをインポートします。

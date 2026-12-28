@@ -65,7 +65,7 @@ Az útmutató minden szükséges lépésen végigvezet, a forrásdokumentum bet�
 - Aktív Aspose.HTML for Python licenc (vagy ingyenes próba). Telepítsd a csomagot a következővel:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - Egy minta HTML fájl (`sample.html`) egy ismert könyvtárban, pl. `YOUR_DIRECTORY/`.

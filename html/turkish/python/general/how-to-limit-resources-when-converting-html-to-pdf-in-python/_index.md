@@ -52,7 +52,7 @@ Bu önkoşulları kurmuş olmak, kodun ek yapılandırma olmadan çalışmasın�
 ## Adım 1: Aspose.HTML paketini kurun
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 `aspose-html` paketi, belgeleri yüklemek, yapılandırmak ve kaydetmek için kullanılan sınıfları sağlar. Tek sefer kurmak, sonraki tüm içe aktarmaları karşılar.
@@ -135,7 +135,7 @@ doc.save("YOUR_DIRECTORY/big_page.pdf", pdf_opts)
 # -------------------------------------------------------------
 # Full example: limit resources while converting HTML to PDF
 # -------------------------------------------------------------
-# pip install aspose-html   # Run once before execution
+# pip install aspose-html-net   # Run once before execution
 # -------------------------------------------------------------
 
 from aspose.html import HTMLDocument

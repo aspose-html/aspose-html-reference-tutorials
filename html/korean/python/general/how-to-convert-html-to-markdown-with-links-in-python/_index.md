@@ -64,7 +64,7 @@ HTML을 빠르게 **Markdown으로 변환**해야 한다면, 이 가이드는 �
 pip으로 Aspose.HTML 패키지를 설치할 수 있습니다:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 가상 환경(`python -m venv venv`)을 사용하여 종속성을 격리하세요.

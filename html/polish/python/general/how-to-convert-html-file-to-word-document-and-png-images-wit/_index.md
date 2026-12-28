@@ -64,7 +64,7 @@ Samouczek obejmuje kompletny przepływ pracy: instalację Aspose.HTML, przygotow
 Możesz zainstalować bibliotekę za pomocą:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Wskazówka:** Zainstaluj pakiet w wirtualnym środowisku, aby utrzymać zależności w izolacji.

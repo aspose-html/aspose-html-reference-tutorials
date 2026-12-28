@@ -48,7 +48,7 @@ url: /zh/python/general/convert-html-to-markdown-in-python-step-by-step-guide/
 先决条件：
 
 * Python 3.8 或更高版本。  
-* Aspose.HTML for Python via .NET（使用 `pip install aspose-html` 安装）。  
+* Aspose.HTML for Python via .NET（使用 `pip install aspose-html-net` 安装）。  
 * 有效的 Aspose.HTML 许可证文件（可选，但在生产环境中推荐）。  
 
 ---

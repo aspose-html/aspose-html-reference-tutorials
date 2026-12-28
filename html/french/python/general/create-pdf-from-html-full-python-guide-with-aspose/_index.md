@@ -41,7 +41,7 @@ Dans ce tutoriel, vous verrez comment transformer un fichier HTML en PDF, commen
 
 - Python 3.8+ (le code fonctionne également sur 3.10 et versions ultérieures)  
 - Une licence active d'Aspose.HTML for Python ou une clé d'évaluation gratuite  
-- `pip install aspose-html` pour récupérer la bibliothèque depuis PyPI  
+- `pip install aspose-html-net` pour récupérer la bibliothèque depuis PyPI  
 - Un fichier HTML local, une chaîne HTML ou une URL que vous souhaitez convertir  
 
 C’est tout — pas de navigateurs lourds, pas de Selenium, juste du pur Python.
@@ -51,7 +51,7 @@ C’est tout — pas de navigateurs lourds, pas de Selenium, juste du pur Pyth
 Avant de pouvoir **create pdf from html**, la bibliothèque doit être installée et importée. Ouvrez un terminal et exécutez :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Si vous avez un fichier de licence, placez‑le quelque part où il est accessible (par exemple, à la racine du projet) et chargez‑le dès le début :

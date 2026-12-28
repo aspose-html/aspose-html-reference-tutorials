@@ -61,7 +61,7 @@ url: /el/python/general/convert-html-to-markdown-complete-step-by-step-guide/
 - **Aspose.HTML for Python via .NET** (ή οποιαδήποτε βιβλιοθήκη που παρέχει `HTMLDocument`, `MarkdownSaveOptions` και `Converter`). Μπορείτε να το εγκαταστήσετε με:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - Ένα **sample HTML file** (`input.html`) τοποθετημένο σε φάκελο που ελέγχετε. Το αρχείο μπορεί να είναι τόσο απλό όσο μια μόνο ετικέτα `<h1>` ή τόσο σύνθετο όσο μια πλήρης σελίδα με πίνακες και εικόνες.

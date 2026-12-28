@@ -96,7 +96,7 @@ print(f"✅ Conversion complete: '{output_path}' has been created.")
 ターミナルを開き、以下を実行してください。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *パッケージにはネイティブバイナリが同梱されているため、初回インストールには数秒かかることがあります。*  
@@ -175,7 +175,7 @@ Converter.convert(input_path, output_path, options)
 |------|------|------|
 | 画像が表示されない | 相対 `src` パスが作業フォルダ外を指している | 絶対パスを使用するか、アセットを HTML と同じディレクトリにコピー |
 | CSS スタイルが欠落 | 外部スタイルシートの URL がファイアウォールでブロックされている | スタイルシートをローカルにダウンロードし、相対パスで参照 |
-| Converter が `ImportError` を投げる | 現在の環境に Aspose.HTML がインストールされていない | アクティブな仮想環境内で `pip install aspose-html` を再実行 |
+| Converter が `ImportError` を投げる | 現在の環境に Aspose.HTML がインストールされていない | アクティブな仮想環境内で `pip install aspose-html-net` を再実行 |
 | PDF が予想より大きい | 埋め込みフォントがサブセット化されていない | 標準フォントのみ必要な場合は `options.embed_fonts = False` を設定 |
 
 **プロのコツ:** バッチで多数のファイルを変換する場合は、`try / except` ブロックで変換呼び出しをラップし、失敗をログに残して全体の処理が止まらないようにします。

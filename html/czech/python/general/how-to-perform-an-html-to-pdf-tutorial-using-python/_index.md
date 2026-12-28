@@ -56,7 +56,7 @@ V tomto tutoriálu se naučíte, jak nastavit prostředí, napsat skript pro kon
 Otevřete terminál a spusťte následující příkaz:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 `aspose-html` wheel obsahuje nativní knihovny potřebné pro vysoce kvalitní vykreslování, takže nejsou vyžadovány žádné další systémové závislosti.

@@ -70,7 +70,7 @@ Naučíte se, jak nakonfigurovat `HtmlSaveOptions`, povolit streaming a uložit 
 Než začnete, ujistěte se, že máte:
 
 * Python 3.8 nebo novější nainstalovaný.  
-* Knihovnu `aspose.html` (`pip install aspose-html`) – poskytuje `HTMLDocument` a `HtmlSaveOptions`.  
+* Knihovnu `aspose.html` (`pip install aspose-html-net`) – poskytuje `HTMLDocument` a `HtmlSaveOptions`.  
 * Adresář, který obsahuje velký HTML soubor, se kterým chcete pracovat (např. `large.html`).
 
 Tyto požadavky jsou minimální, takže se můžete soustředit na jádro logiky efektivního načítání HTML dokumentu.

@@ -31,7 +31,7 @@ schemas:
     text: '- Python 3.8 or newer installed on your machine. - A modest amount of familiarity
       with the command line. - The `aspose.html` (or similar) package that provides
       `HTMLDocument`, `MarkdownSaveOptions`, and `MarkdownFeatures`. If you don’t
-      have it yet, you can install it with `pip install aspose-html`.'
+      have it yet, you can install it with `pip install aspose-html-net`.'
   - name: Missing Source File
     text: 'If the source HTML file is missing, `HTMLDocument` throws a `FileNotFoundError`.
       Wrap the load step in a `try/except` block to give a friendly message:'
@@ -82,7 +82,7 @@ url: /el/python/general/how-to-export-html-to-markdown-step-by-step-guide/
 
 - Python 3.8 ή νεότερη έκδοση εγκατεστημένη στο σύστημά σας.
 - Μια βασική εξοικείωση με τη γραμμή εντολών.
-- Το πακέτο `aspose.html` (ή παρόμοιο) που παρέχει `HTMLDocument`, `MarkdownSaveOptions` και `MarkdownFeatures`. Αν δεν το έχετε ακόμη, μπορείτε να το εγκαταστήσετε με `pip install aspose-html`.
+- Το πακέτο `aspose.html` (ή παρόμοιο) που παρέχει `HTMLDocument`, `MarkdownSaveOptions` και `MarkdownFeatures`. Αν δεν το έχετε ακόμη, μπορείτε να το εγκαταστήσετε με `pip install aspose-html-net`.
 
 > **Συμβουλή επαγγελματία:** Αν χρησιμοποιείτε εικονικό περιβάλλον (συνετά προτείνεται), ενεργοποιήστε το πριν εγκαταστήσετε το πακέτο για να διατηρήσετε τις εξαρτήσεις σας οργανωμένες.
 
@@ -94,7 +94,7 @@ url: /el/python/general/how-to-export-html-to-markdown-step-by-step-guide/
 
 ```python
 # Install the library (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, MarkdownFeatures
 ```
@@ -182,7 +182,7 @@ html_doc = HTMLDocument("YOUR_DIRECTORY/sample.html", encoding="utf-8")
 # how_to_export_html.py – Export HTML to Markdown
 # -------------------------------------------------
 
-# pip install aspose-html   # Uncomment if needed
+# pip install aspose-html-net   # Uncomment if needed
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, MarkdownFeatures
 import sys

@@ -74,7 +74,7 @@ Neste guia, percorreremos um exemplo completo e executável que mostra **como li
 Primeiro, se ainda não fez, obtenha o pacote do PyPI:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Dica profissional:** Use um ambiente virtual (`python -m venv venv`) para manter as dependências isoladas. Isso evita conflitos de versões, especialmente se você lidar com várias bibliotecas PDF.

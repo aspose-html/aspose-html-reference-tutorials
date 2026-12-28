@@ -93,7 +93,7 @@ Antes de sumergirnos en el código de conversión, asegúrate de contar con lo s
 Abre una terminal y ejecuta:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Consejo profesional:** Si estás detrás de un proxy corporativo, agrega `--proxy http://your-proxy:port` al comando.

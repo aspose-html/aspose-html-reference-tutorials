@@ -75,7 +75,7 @@ Geen voorafgaande ervaring met Aspose.HTML vereist — alleen een basis‑Python
 ## Vereisten
 
 1. Python 3.8 of nieuwer geïnstalleerd op je machine.  
-2. Het Aspose.HTML for Python via .NET‑pakket (`aspose-html`) geïnstalleerd (`pip install aspose-html`).  
+2. Het Aspose.HTML for Python via .NET‑pakket (`aspose-html`) geïnstalleerd (`pip install aspose-html-net`).  
 3. Een voorbeeld‑HTML‑bestand (bijv. `big_page.html`) dat geneste bronnen bevat die je wilt beheersen.  
 
 Als je deze al hebt, prima — laten we beginnen.

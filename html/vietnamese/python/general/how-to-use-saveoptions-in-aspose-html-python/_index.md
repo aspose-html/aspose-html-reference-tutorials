@@ -63,7 +63,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một kịch bản thực tế
 ## Những gì bạn cần
 
 - **Python 3.8+** (mã sử dụng type hints nhưng chạy trên bất kỳ phiên bản mới nào)  
-- **Aspose.HTML for Python via .NET** – cài đặt bằng `pip install aspose-html`  
+- **Aspose.HTML for Python via .NET** – cài đặt bằng `pip install aspose-html-net`  
 - Một **large HTML file** mà bạn muốn thu nhỏ hoặc chuyển đổi (ví dụ sử dụng `big_page.html`)  
 - Một lượng không gian đĩa vừa đủ cho tệp đầu ra  
 

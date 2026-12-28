@@ -70,7 +70,7 @@ Chỉ vậy thôi. Không cần gói pip bổ sung, không có cờ dòng lệnh
 Điều đầu tiên cần làm: cài đặt gói Aspose.HTML. Mở terminal và chạy:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Bước 1: Tạo một `HTMLDocument` từ một chuỗi

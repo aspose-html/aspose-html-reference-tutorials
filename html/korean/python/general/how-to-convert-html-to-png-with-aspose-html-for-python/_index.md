@@ -72,7 +72,7 @@ HTML을 PNG로 변환하는 것은 보고서에 웹 기반 차트를 삽입하�
 터미널 또는 명령 프롬프트에서 다음 명령을 실행하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 이 패키지에는 **HTML을 PNG로 변환**할 때 사용할 `Converter`, `RasterImageSaveOptions`, `ImageFormat` 클래스가 포함되어 있습니다.

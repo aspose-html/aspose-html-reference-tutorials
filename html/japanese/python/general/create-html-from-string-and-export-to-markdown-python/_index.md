@@ -66,7 +66,7 @@ HTMLをプログラムで操作することは、ウェブコンテンツのス�
 Aspose.HTML パッケージは以下でインストールできます:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** `python -c "import aspose.html"` を実行してインストールを確認してください。エラーが出なければパッケージは準備完了です。

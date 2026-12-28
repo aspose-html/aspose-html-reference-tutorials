@@ -50,7 +50,7 @@ EPUB を **PDF に変換** する必要がある場合、このチュートリ�
 * `aspose.html` パッケージ（pip でインストール）。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** 仮想環境（`python -m venv venv`）を使用して、依存関係を他のプロジェクトから分離してください。

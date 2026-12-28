@@ -88,7 +88,7 @@ Python 프로젝트에서 **HTML에서 PDF 생성**이 필요하다면, 이 가�
 먼저 PyPI에서 공식 Aspose.HTML 패키지를 추가합니다. 이 라이브러리에는 튜토리얼 전체에서 사용할 `Converter` 클래스가 포함되어 있습니다.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Why this step?** 패키지를 설치하면 **python convert HTML to PDF**를 고품질 CSS, SVG, JavaScript 렌더링과 함께 지원하는 최신 API를 사용할 수 있습니다.
@@ -192,7 +192,7 @@ Converter.convert(str(html_path), str(pdf_path), settings)
 Generate PDF from HTML in Python using Aspose.HTML.
 
 This script demonstrates a complete workflow:
-1. Install Aspose.HTML (`pip install aspose-html`).
+1. Install Aspose.HTML (`pip install aspose-html-net`).
 2. Load a local or remote HTML source.
 3. Convert the source to PDF with a single call.
 4. Verify the result and handle common edge cases.

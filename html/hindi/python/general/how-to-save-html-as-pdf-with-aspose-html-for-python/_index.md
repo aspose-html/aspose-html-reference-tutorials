@@ -68,7 +68,7 @@ url: /hi/python/general/how-to-save-html-as-pdf-with-aspose-html-for-python/
 
 * Python 3.8 या उससे नया स्थापित हो।
 * एक सक्रिय Aspose.HTML for Python लाइसेंस (या एक अस्थायी इवैल्यूएशन की)।
-* `aspose-html` पैकेज `pip install aspose-html` के माध्यम से स्थापित हो।
+* `aspose-html` पैकेज `pip install aspose-html-net` के माध्यम से स्थापित हो।
 * वह स्थानीय HTML फ़ाइल जिसकी आप रूपांतरण करना चाहते हैं (ट्यूटोरियल में `huge.html` को प्लेसहोल्डर के रूप में उपयोग किया गया है)।
 
 > **प्रो टिप:** पाथ हैंडलिंग को सरल बनाने के लिए HTML फ़ाइल और आउटपुट PDF को एक ही डायरेक्टरी में रखें, विशेषकर बड़े फ़ाइलों का परीक्षण करते समय।

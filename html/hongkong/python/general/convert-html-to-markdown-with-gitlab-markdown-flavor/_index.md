@@ -50,7 +50,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-with-gitlab-markdown-flavo
 唯一的外部相依性是 **Aspose.HTML for Python via .NET**。使用以下指令安裝：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **小技巧：** 執行 `python -c "import aspose.html"` 以驗證安裝；若無錯誤訊息即表示套件已就緒。

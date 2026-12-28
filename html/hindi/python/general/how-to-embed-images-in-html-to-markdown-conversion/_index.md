@@ -57,7 +57,7 @@ url: /hi/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 शुरू करने से पहले सुनिश्चित करें कि आपके पास हैं:
 
 - Python 3.8 या उससे नया स्थापित हो।  
-- एक सक्रिय Aspose.HTML for Python लाइसेंस (या मुफ्त ट्रायल)। आप पैकेज को `pip install aspose-html` के माध्यम से स्थापित कर सकते हैं।  
+- एक सक्रिय Aspose.HTML for Python लाइसेंस (या मुफ्त ट्रायल)। आप पैकेज को `pip install aspose-html-net` के माध्यम से स्थापित कर सकते हैं।  
 - एक नमूना HTML फ़ाइल जिसमें कम से कम एक `<img>` टैग हो (हम इसे `page-with-images.html` कहेंगे)।  
 - Python स्क्रिप्ट और वर्चुअल एन्वायरनमेंट की बुनियादी समझ।  
 
@@ -84,7 +84,7 @@ url: /hi/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 पहले, यदि अभी तक नहीं किया है तो लाइब्रेरी स्थापित करें:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** निर्भरताओं को अलग रखने के लिए एक वर्चुअल एन्वायरनमेंट (`python -m venv .venv`) का उपयोग करें। यह अन्य प्रोजेक्ट्स के साथ संस्करण टकराव को रोकता है।
@@ -180,7 +180,7 @@ print(f"Conversion complete! Markdown saved to: {output_md_path}")
 Complete script: how to embed images during HTML‑to‑Markdown conversion (Python)
 
 Prerequisites:
-- pip install aspose-html
+- pip install aspose-html-net
 - Valid Aspose.HTML license (or use the free trial)
 """
 

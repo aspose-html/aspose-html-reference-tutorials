@@ -31,7 +31,7 @@ schemas:
     text: '- Python 3.8 or newer installed on your machine. - A modest amount of familiarity
       with the command line. - The `aspose.html` (or similar) package that provides
       `HTMLDocument`, `MarkdownSaveOptions`, and `MarkdownFeatures`. If you don’t
-      have it yet, you can install it with `pip install aspose-html`.'
+      have it yet, you can install it with `pip install aspose-html-net`.'
   - name: Missing Source File
     text: 'If the source HTML file is missing, `HTMLDocument` throws a `FileNotFoundError`.
       Wrap the load step in a `try/except` block to give a friendly message:'
@@ -82,7 +82,7 @@ url: /ru/python/general/how-to-export-html-to-markdown-step-by-step-guide/
 
 - Python 3.8 или новее, установленный на вашем компьютере.
 - Небольшой опыт работы с командной строкой.
-- Пакет `aspose.html` (или аналогичный), который предоставляет `HTMLDocument`, `MarkdownSaveOptions` и `MarkdownFeatures`. Если у вас его ещё нет, вы можете установить его с помощью `pip install aspose-html`.
+- Пакет `aspose.html` (или аналогичный), который предоставляет `HTMLDocument`, `MarkdownSaveOptions` и `MarkdownFeatures`. Если у вас его ещё нет, вы можете установить его с помощью `pip install aspose-html-net`.
 
 > **Pro tip:** Если вы используете виртуальное окружение (настоятельно рекомендуется), активируйте его перед установкой пакета, чтобы ваши зависимости оставались упорядоченными.
 
@@ -94,7 +94,7 @@ url: /ru/python/general/how-to-export-html-to-markdown-step-by-step-guide/
 
 ```python
 # Install the library (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, MarkdownFeatures
 ```
@@ -182,7 +182,7 @@ html_doc = HTMLDocument("YOUR_DIRECTORY/sample.html", encoding="utf-8")
 # how_to_export_html.py – Export HTML to Markdown
 # -------------------------------------------------
 
-# pip install aspose-html   # Uncomment if needed
+# pip install aspose-html-net   # Uncomment if needed
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, MarkdownFeatures
 import sys

@@ -64,14 +64,14 @@ Vi går igenom installation av SDK, skriver några kodrader och verifierar resul
 - En HTML‑fil du vill konvertera (t.ex. `input.html`).
 - En giltig Aspose.HTML‑licens (valfritt för produktion; den fria utvärderingen fungerar för testning).
 
-> **Proffstips:** Om du planerar att köra detta i en CI/CD‑pipeline, lägg till `pip install aspose-html` i din `requirements.txt` så att beroendet spåras automatiskt.
+> **Proffstips:** Om du planerar att köra detta i en CI/CD‑pipeline, lägg till `pip install aspose-html-net` i din `requirements.txt` så att beroendet spåras automatiskt.
 
 ## Steg 1: Installera Aspose.HTML‑paketet för Python
 
 Aspose tillhandahåller ett rent Python‑paket som innehåller de inhemska binärerna för Windows, macOS och Linux. Installera det med pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Kommandot laddar ner `aspose-html`‑wheel och alla nödvändiga inhemska DLL‑/so‑filer. Efter installationen kan du importera biblioteket direkt i ditt skript.

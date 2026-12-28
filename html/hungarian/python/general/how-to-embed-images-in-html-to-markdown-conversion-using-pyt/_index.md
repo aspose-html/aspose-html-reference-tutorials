@@ -68,7 +68,7 @@ A képek Base64‑ként való beágyazása megszünteti a külső fájlfüggős�
 
 > **Előfeltételek**  
 > • Python 3.8+ telepítve  
-> • `aspose.html` csomag (`pip install aspose-html`)  
+> • `aspose.html` csomag (`pip install aspose-html-net`)  
 > • Egy helyi HTML fájl (`sample.html`), amely legalább egy `<img>` elemet tartalmaz  
 
 A útmutató végére képes leszel egy olyan szkriptet futtatni, amely `embedded_images.md` fájlt hoz létre, egy Markdown fájlt, amelyben minden kép már be van ágyazva Base64 adat‑URI‑ként.

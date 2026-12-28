@@ -41,7 +41,7 @@ url: /ru/python/general/create-pdf-from-html-full-python-guide-with-aspose/
 
 - Python 3.8+ (код также работает на 3.10 и новее)  
 - Действующая лицензия Aspose.HTML for Python или бесплатный ключ оценки  
-- `pip install aspose-html` для установки библиотеки из PyPI  
+- `pip install aspose-html-net` для установки библиотеки из PyPI  
 - Локальный HTML‑файл, строка HTML или URL, который нужно конвертировать  
 
 И всё — без тяжёлых браузеров, без Selenium, только чистый Python.
@@ -51,7 +51,7 @@ url: /ru/python/general/create-pdf-from-html-full-python-guide-with-aspose/
 Прежде чем мы сможем **create pdf from html**, библиотеку нужно установить и импортировать. Откройте терминал и выполните:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Если у вас есть файл лицензии, разместите его в доступном месте (например, в корне проекта) и загрузите его в начале:

@@ -45,7 +45,7 @@ url: /zh-hant/python/general/how-to-limit-nested-resources-with-aspose-html-for-
 在開始之前，請確保您已具備：
 
 * 已安裝 Python 3.8 或更新版本。
-* 已安裝 **Aspose.HTML for Python via .NET** 套件 (`aspose.html`)（`pip install aspose-html`）。
+* 已安裝 **Aspose.HTML for Python via .NET** 套件 (`aspose.html`)（`pip install aspose-html-net`）。
 * 本機上有您想載入的 HTML 檔案副本（例如 `large_page.html`）。
 * 具備 Python 例外處理的基本概念。
 
@@ -54,7 +54,7 @@ url: /zh-hant/python/general/how-to-limit-nested-resources-with-aspose-html-for-
 首先，若尚未安裝套件，請執行：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 然後匯入您將使用的類別。`ResourceHandlingOptions` 類別是 **限制嵌套資源** 的關鍵，而 `HTMLDocument` 則負責實際的載入。

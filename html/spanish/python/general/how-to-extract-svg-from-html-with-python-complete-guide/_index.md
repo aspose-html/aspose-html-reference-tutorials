@@ -55,7 +55,7 @@ En este tutorial te mostraremos exactamente **cómo extraer SVG** usando la bibl
 ## Lo que necesitarás
 
 * Python 3.8+ (el código usa f‑strings, así que 3.6+ es el mínimo absoluto)
-* `pip install aspose-html` – la biblioteca comercial que impulsa nuestro análisis HTML
+* `pip install aspose-html-net` – la biblioteca comercial que impulsa nuestro análisis HTML
 * Una carpeta con un archivo `input.html` que contiene los SVG que deseas extraer
 * Permiso de escritura en el directorio de salida (lo llamaremos `YOUR_DIRECTORY`)
 

@@ -44,7 +44,7 @@ Processen fungerar med vilken standard‑HTML‑fil som helst och producerar ren
 Innan du börjar, se till att du har:
 
 * Python 3.8+ installerat (skriptet använder paketet `aspose.html`, men vilket bibliotek som helst med ett liknande API fungerar).
-* Paketet `aspose.html` installerat: `pip install aspose-html`.
+* Paketet `aspose.html` installerat: `pip install aspose-html-net`.
 * En HTML‑fil du vill omvandla, t.ex. `article.html` i en mapp du kan referera till.
 
 > **Proffstips:** Om du föredrar en virtuell miljö, skapa en med `python -m venv venv` och aktivera den innan du installerar paketet.
@@ -58,7 +58,7 @@ mkdir markdown_converter
 cd markdown_converter
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Detta skapar en isolerad miljö så att **html‑till‑markdown‑skriptet** inte stör andra projekt. Efter installationen är du redo att skriva konverteringskoden.

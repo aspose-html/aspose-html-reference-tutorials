@@ -93,7 +93,7 @@ Wenn Sie das bereits haben, großartig — lassen Sie uns loslegen. Wenn nic
 Erstmal die Bibliothek holen. Öffnen Sie ein Terminal und führen Sie aus:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Dieser Einzeiler lädt alle kompilierten Binärdateien, die Sie benötigen. Nach meiner Erfahrung ist die Installation in weniger als einer Minute bei einer normalen Breitbandverbindung abgeschlossen.  

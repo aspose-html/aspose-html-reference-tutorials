@@ -86,7 +86,7 @@ Setiap langkah dijelaskan secara detail pada bagian berikut.
 Jalankan perintah berikut di terminal Anda:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paket ini berisi kelas `HTMLDocument` dan `SaveOptions` yang Anda perlukan. Setelah instalasi, Anda dapat memverifikasi versi dengan:

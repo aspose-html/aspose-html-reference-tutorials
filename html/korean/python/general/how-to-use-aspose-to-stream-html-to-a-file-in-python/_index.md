@@ -83,7 +83,7 @@ Aspose.HTML for Python을 사용한 완전하고 실행 가능한 예제를 단�
 터미널에서 다음 명령을 실행합니다:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 패키지에는 필요한 `HTMLDocument`와 `SaveOptions` 클래스가 포함되어 있습니다. 설치 후 다음 명령으로 버전을 확인할 수 있습니다:

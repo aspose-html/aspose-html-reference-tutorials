@@ -72,7 +72,7 @@ Chỉ vậy—không cần framework nặng, không cần Docker. Chỉ cần Py
 Đầu tiên, bạn cần thư viện thực sự biết cách phân tích HTML và tạo ra markdown. Aspose.HTML là một gói thương mại, nhưng nó cung cấp bản dùng thử miễn phí đủ cho việc học.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Nếu bạn đang làm việc trong một môi trường ảo (được khuyến nghị mạnh mẽ), hãy kích hoạt nó trước khi chạy `pip install`. Điều này giúp giữ sạch các gói site‑packages toàn cục của bạn.

@@ -46,7 +46,7 @@ Die Verarbeitung von HTML beinhaltet häufig externe Ressourcen wie Bilder, CSS�
 Bevor Sie beginnen, stellen Sie sicher, dass Sie Folgendes haben:
 
 - Python 3.8 oder neuer installiert.
-- `aspose.html`‑Paket (installieren Sie es mit `pip install aspose-html`).
+- `aspose.html`‑Paket (installieren Sie es mit `pip install aspose-html-net`).
 - Eine Eingabe‑HTML‑Datei, die sich in einem bekannten Verzeichnis befindet (z. B. `YOUR_DIRECTORY/input.html`).
 
 Diese Voraussetzungen stellen sicher, dass der Code ohne zusätzliche Einrichtung läuft.
@@ -169,7 +169,7 @@ Diese Variationen ermöglichen es Ihnen, **HTML‑Ressourcenverarbeitung zu konf
 
 ## Fehlerbehebung‑Checkliste
 
-- **ImportError** – Überprüfen Sie, dass `aspose-html` installiert ist (`pip install aspose-html`).
+- **ImportError** – Überprüfen Sie, dass `aspose-html` installiert ist (`pip install aspose-html-net`).
 - **FileNotFoundError** – Überprüfen Sie, dass `input_path` auf eine vorhandene Datei verweist.
 - **Unerwarteter Ressourcenverlust** – Wenn Ressourcen verschwinden, erhöhen Sie `max_handling_depth` oder aktivieren Sie bestimmte `handle_*`‑Flags.
 - **Leistungsbedenken** – Verringern Sie die Tiefe oder deaktivieren Sie unnötige Handler (z. B. JavaScript), um die Verarbeitung zu beschleunigen.

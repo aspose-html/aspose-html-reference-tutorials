@@ -98,7 +98,7 @@ The tutorial assumes you have Python 3.8+ installed and basic familiarity with
 Install the library with:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Convert HTML to Markdown with Aspose.HTML

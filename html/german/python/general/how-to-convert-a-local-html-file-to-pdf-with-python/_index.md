@@ -58,7 +58,7 @@ Sie benötigen keine zusätzlichen System‑Abhängigkeiten; das SDK enthält al
 Das Aspose.HTML‑SDK wird über PyPI bereitgestellt. Installieren Sie es mit `pip` in Ihrer virtuellen Umgebung:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Die Ausgabe des Befehls zeigt die installierte Version und bestätigt, dass das Paket importierbar ist.

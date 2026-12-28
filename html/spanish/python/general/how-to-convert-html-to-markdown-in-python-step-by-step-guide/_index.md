@@ -48,7 +48,7 @@ Antes de comenzar, asegúrate de tener:
 * El paquete `aspose.html` (o cualquier biblioteca compatible que proporcione `HTMLDocument`, `MarkdownSaveOptions` y `Converter`). Instálalo con:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * Un archivo HTML que deseas transformar, por ejemplo `doc.html` colocado en una carpeta a la que puedas referenciar.

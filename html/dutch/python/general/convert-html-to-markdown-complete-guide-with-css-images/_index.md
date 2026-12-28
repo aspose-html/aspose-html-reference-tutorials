@@ -59,7 +59,7 @@ Het goede nieuws? Met een paar regels Python en de juiste bibliotheek kun je **H
 - De **Aspose.HTML for Python via .NET** (of een vergelijkbare bibliotheek die `HTMLDocument`, `MarkdownSaveOptions`, etc. biedt). Installeer deze met:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - Een HTML‑bestand dat je wilt converteren, bij voorkeur met externe CSS‑ en afbeeldingsreferenties, bv. `sample_with_images.html`.  

@@ -60,7 +60,7 @@ A jó hír? Néhány Python sorral és a megfelelő könyvtárral **HTML konvert
 - Az **Aspose.HTML for Python via .NET** (vagy bármely hasonló könyvtár, amely biztosítja a `HTMLDocument`, `MarkdownSaveOptions`, stb.). Telepítsd a következővel:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - Egy HTML fájl, amelyet konvertálni szeretnél, lehetőleg külső CSS‑ és képhivatkozásokkal, például `sample_with_images.html`.  

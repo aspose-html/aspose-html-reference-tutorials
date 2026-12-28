@@ -61,7 +61,7 @@ W tym samouczku przeprowadzimy Cię przez cały proces: wczytanie pliku HTML, sk
 
 > **Wymagania wstępne**  
 > • Python 3.8+ zainstalowany  
-> • pakiet `aspose.html` (`pip install aspose-html`)  
+> • pakiet `aspose.html` (`pip install aspose-html-net`)  
 > • Prosty plik HTML, który chcesz przekonwertować (nazwijmy go `input.html`)  
 
 Jeśli masz już te podstawy, zanurzmy się w temat.

@@ -59,7 +59,7 @@ url: /zh-hant/python/general/how-to-complete-the-aspose-html-licensing-tutorial-
 
 * 有效的 Aspose.HTML 授權檔案（`Aspose.HTML.Python.via.NET.lic`）。  
 * 已在具備 .NET 執行環境的機器上安裝 Python 3.8 或更新版本（本教學假設使用 .NET 6 以上）。  
-* 透過 `pip install aspose-html` 安裝了 `aspose.html` 套件。  
+* 透過 `pip install aspose-html-net` 安裝了 `aspose.html` 套件。  
 * 具備 Python 匯入與例外處理的基本知識。
 
 > **專業提示：** 請將授權檔案放在來源控制目錄之外，以免不慎洩漏金鑰。

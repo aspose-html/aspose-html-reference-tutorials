@@ -65,7 +65,7 @@ Megtanulod, **hogyan konvertálj HTML‑t** finomhangolt erőforrás‑kezeléss
 ## Amire szükséged lesz
 
 - Python 3.9 vagy újabb  
-- `aspose-html` csomag (`pip install aspose-html`)  
+- `aspose-html` csomag (`pip install aspose-html-net`)  
 - Egy helyi HTML fájl (pl. `large_page.html`), amelyet konvertálni szeretnél  
 
 További build eszközök vagy külső konvertálók nem szükségesek.

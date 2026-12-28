@@ -66,7 +66,7 @@ Sebelum kita mulai, pastikan Anda memiliki:
 1. **Python 3.8+** terpasang (pustaka ini bekerja dengan interpreter modern apa pun).
 2. **Aspose.HTML for Python via .NET** terpasang. Anda dapat mengunduhnya dengan:
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 3. File HTML input (misalnya `input.html`) ditempatkan di folder yang dapat Anda referensikan.
 

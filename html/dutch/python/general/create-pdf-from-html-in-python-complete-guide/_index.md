@@ -99,7 +99,7 @@ Als een van deze je onbekend voorkomt, blader dan even door de eerste stap – w
 Het eerste dat je nodig hebt is de Aspose.HTML‑bibliotheek. Het is een commercieel product, maar het biedt een gratis **evaluatiemodus** die perfect werkt voor leren en prototypen.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Als je werkt binnen een virtuele omgeving (sterk aanbevolen), activeer deze dan voordat je het commando uitvoert. Dit houdt je afhankelijkheden geïsoleerd en voorkomt versieconflicten.

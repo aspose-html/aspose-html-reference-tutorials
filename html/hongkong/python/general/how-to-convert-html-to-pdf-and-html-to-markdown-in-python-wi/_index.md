@@ -83,7 +83,7 @@ url: /zh-hant/python/general/how-to-convert-html-to-pdf-and-html-to-markdown-in-
 您可以使用 pip 安裝 SDK：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ---

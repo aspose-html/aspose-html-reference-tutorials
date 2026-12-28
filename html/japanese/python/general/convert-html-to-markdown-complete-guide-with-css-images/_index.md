@@ -57,7 +57,7 @@ HTML を **Markdown に変換**したいけれど、CSS のスタイリングや
 - **Aspose.HTML for Python via .NET**（または `HTMLDocument`、`MarkdownSaveOptions` などを提供する類似ライブラリ）。以下でインストールします：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - 変換したい HTML ファイル（外部 CSS や画像参照があるものが望ましい）、例: `sample_with_images.html`。  

@@ -31,7 +31,7 @@ schemas:
     text: '- Python 3.8 or newer installed on your machine. - A modest amount of familiarity
       with the command line. - The `aspose.html` (or similar) package that provides
       `HTMLDocument`, `MarkdownSaveOptions`, and `MarkdownFeatures`. If you don’t
-      have it yet, you can install it with `pip install aspose-html`.'
+      have it yet, you can install it with `pip install aspose-html-net`.'
   - name: Missing Source File
     text: 'If the source HTML file is missing, `HTMLDocument` throws a `FileNotFoundError`.
       Wrap the load step in a `try/except` block to give a friendly message:'
@@ -82,7 +82,7 @@ Dans ce guide, nous vous montrerons une méthode pratique pour **convertir html 
 
 - Python 3.8 ou plus récent installé sur votre machine.  
 - Une connaissance modeste de la ligne de commande.  
-- Le package `aspose.html` (ou similaire) qui fournit `HTMLDocument`, `MarkdownSaveOptions` et `MarkdownFeatures`. Si vous ne l’avez pas encore, vous pouvez l’installer avec `pip install aspose-html`.
+- Le package `aspose.html` (ou similaire) qui fournit `HTMLDocument`, `MarkdownSaveOptions` et `MarkdownFeatures`. Si vous ne l’avez pas encore, vous pouvez l’installer avec `pip install aspose-html-net`.
 
 > **Astuce pro :** Si vous utilisez un environnement virtuel (fortement recommandé), activez‑le avant d’installer le package afin de garder vos dépendances propres.
 
@@ -94,7 +94,7 @@ Tout d’abord, ajoutons la bibliothèque. L’exemple de code ci‑dessous mont
 
 ```python
 # Install the library (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, MarkdownFeatures
 ```
@@ -182,7 +182,7 @@ En rassemblant tous les éléments, voici un script prêt à l’emploi qui couv
 # how_to_export_html.py – Export HTML to Markdown
 # -------------------------------------------------
 
-# pip install aspose-html   # Uncomment if needed
+# pip install aspose-html-net   # Uncomment if needed
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, MarkdownFeatures
 import sys

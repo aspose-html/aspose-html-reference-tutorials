@@ -72,7 +72,7 @@ Avant de commencer le processus de licence, assurez‑vous d’avoir :
 La première étape consiste à ajouter la bibliothèque Aspose.HTML à votre environnement Python. Utilisez `pip` pour installer le package qui encapsule les assemblages .NET :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Le package `aspose-html` contient les classes de licence **Aspose.HTML Python** et charge automatiquement le runtime .NET requis. Après l’installation, vous pouvez importer la bibliothèque sans configuration supplémentaire.

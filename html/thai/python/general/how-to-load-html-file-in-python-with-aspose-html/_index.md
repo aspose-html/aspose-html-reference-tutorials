@@ -72,7 +72,7 @@ url: /th/python/general/how-to-load-html-file-in-python-with-aspose-html/
 ## ขั้นตอนที่ 1: ติดตั้ง Aspose.HTML สำหรับ Python
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 แพ็กเกจนี้รวมเนมสเปซ `aspose.html` ที่ใช้ตลอดคู่มือนี้ การติดตั้งครั้งเดียวทำให้ความสามารถ **load html file python** พร้อมใช้งานในทุกโปรเจกต์

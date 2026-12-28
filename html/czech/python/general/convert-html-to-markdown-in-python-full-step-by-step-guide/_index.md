@@ -71,7 +71,7 @@ To je vše. Žádné těžké frameworky, žádné Dockerové triky. Pouze čist
 Pokud jste to ještě neudělali, nainstalujte knihovnu, která poskytuje `HTMLDocument` a `MarkdownSaveOptions`. Spusťte to jednou ve vašem terminálu:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Použijte virtuální prostředí (`python -m venv .venv`), aby byl balíček izolován od vašich globálních site‑packages.
@@ -186,7 +186,7 @@ Určitě. Nahraďte konstruktor založený na souboru metodou `HTMLDocument.from
 
 ## Shrnutí krok za krokem
 
-1. **Instalujte** `aspose-html` → `pip install aspose-html`.
+1. **Instalujte** `aspose-html` → `pip install aspose-html-net`.
 2. **Načtěte** svůj HTML dokument pomocí `HTMLDocument`.
 3. **Nastavte** `MarkdownSaveOptions` s `git = True`.
 4. **Převěďte** a **uložte** pomocí `Converter.convert_html`.

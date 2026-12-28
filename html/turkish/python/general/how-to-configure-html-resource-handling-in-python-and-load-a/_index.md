@@ -43,7 +43,7 @@ HTML işlemek genellikle resimler, CSS veya JavaScript dosyaları gibi harici ka
 ## Önkoşullar
 
 - Python 3.8 ve üzeri yüklü.
-- `aspose.html` paketi (`pip install aspose-html` ile kurun).
+- `aspose.html` paketi (`pip install aspose-html-net` ile kurun).
 - Bilinen bir dizinde bulunan bir giriş HTML dosyası (ör. `YOUR_DIRECTORY/input.html`).
 
 Bu önkoşullar, kodun ek bir kurulum olmadan çalışmasını sağlar.
@@ -166,7 +166,7 @@ Bu varyasyonlar, temel mantığı yeniden yazmadan farklı proje gereksinimleri 
 
 ## Sorun giderme kontrol listesi
 
-- **ImportError** – `aspose-html`'in kurulu olduğunu doğrulayın (`pip install aspose-html`).
+- **ImportError** – `aspose-html`'in kurulu olduğunu doğrulayın (`pip install aspose-html-net`).
 - **FileNotFoundError** – `input_path`'in mevcut bir dosyaya işaret ettiğinden emin olun.
 - **Unexpected resource loss** – Kaynaklar kaybolursa, `max_handling_depth`'i artırın veya belirli `handle_*` bayraklarını etkinleştirin.
 - **Performance concerns** – Derinliği azaltın veya gereksiz işleyicileri (ör. JavaScript) devre dışı bırakın, böylece işleme hızı artar.

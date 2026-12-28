@@ -98,7 +98,7 @@ Prima di immergerci nel codice, assicurati di avere quanto segue:
 Puoi installare la libreria con un unico comando:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Se lavori all'interno di un ambiente virtuale (altamente consigliato), attivalo prima per mantenere le dipendenze ordinate.

@@ -86,7 +86,7 @@ Az egyetlen előfeltétel egy Python 3 környezet és egy Aspose.HTML for Pyth
 A SDK telepíthető pip‑pel:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ---

@@ -82,7 +82,7 @@ HTML を **PDF にすばやく保存** したい場合、Aspose.HTML for Python 
 Aspose.HTML は純粋な Python 用ホイールとして配布されています。以下のコマンドで pip からインストールします。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 このパッケージにはすべてのネイティブバイナリが含まれているため、別途ランタイムを用意する必要はありません。

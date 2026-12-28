@@ -45,7 +45,7 @@ Le traitement du HTML implique souvent des ressources externes telles que des im
 Avant de commencer, assurez‑vous d’avoir :
 
 - Python 3.8 ou une version plus récente installé.
-- `aspose.html` package (install with `pip install aspose-html`).
+- `aspose.html` package (install with `pip install aspose-html-net`).
 - Un fichier HTML d'entrée situé dans un répertoire connu (par ex., `YOUR_DIRECTORY/input.html`).
 
 Ces prérequis garantissent que le code s'exécute sans configuration supplémentaire.
@@ -164,7 +164,7 @@ python configure_html_resource_handling_example.py
 
 ## Liste de vérification de dépannage
 
-- **ImportError** – Vérifiez que `aspose-html` est installé (`pip install aspose-html`).
+- **ImportError** – Vérifiez que `aspose-html` est installé (`pip install aspose-html-net`).
 - **FileNotFoundError** – Vérifiez que `input_path` pointe vers un fichier existant.
 - **Unexpected resource loss** – Si des ressources disparaissent, augmentez `max_handling_depth` ou activez les indicateurs `handle_*` spécifiques.
 - **Performance concerns** – Réduisez la profondeur ou désactivez les gestionnaires inutiles (par ex., JavaScript) pour accélérer le traitement.

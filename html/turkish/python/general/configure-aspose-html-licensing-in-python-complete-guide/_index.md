@@ -80,7 +80,7 @@ Hepsi bu kadar—ekstra araç, ağır IDE gereksinimi yok. Hazır mısınız? Ha
 İlk olarak, Python’un .NET kütüphanesiyle iletişim kurmasını sağlayan resmi Aspose.HTML sarmalayıcısına ihtiyacınız var. Sanal ortamınızın içinde aşağıdaki komutu çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Neden önemli:** Paket, yerel .NET derlemelerini otomatik olarak çeker; bu da C# projesinde kullandığınız aynı lisanslama mekanizmasını Python’dan da kullanabileceğiniz anlamına gelir.

@@ -70,7 +70,7 @@ Použití licence je jednorázová operace po importu požadovaných tříd, ale
 Než začnete, ujistěte se, že máte:
 
 * Python 3.8 nebo novější nainstalovaný.
-* Balíček **Aspose.HTML for Python via .NET** (`aspose-html`) nainstalovaný pomocí `pip install aspose-html`.
+* Balíček **Aspose.HTML for Python via .NET** (`aspose-html`) nainstalovaný pomocí `pip install aspose-html-net`.
 * Platný licenční soubor (`Aspose.HTML.Python.via.NET.lic`) umístěný na místě, kde ho kód může přečíst.
 * .NET runtime, který odpovídá verzi Aspose.HTML (instalátor balíčku to obvykle zařídí).
 

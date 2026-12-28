@@ -76,7 +76,7 @@ HTML을 **markdown으로 변환**해야 한다면, 이 튜토리얼에서는 Pyt
 Aspose.HTML은 예제에서 사용되는 `Converter` 클래스와 `MarkdownSaveOptions`를 제공합니다.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 패키지에는 모든 네이티브 바이너리가 포함되어 있어 추가 시스템 라이브러리가 필요하지 않습니다.

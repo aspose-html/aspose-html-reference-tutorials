@@ -58,7 +58,7 @@ Makalenin sonunda şunları yapabileceksiniz:
 
 | Gereksinim | Nasıl karşılanır |
 |-------------|----------------|
-| Aspose.HTML for Python paketi | `pip install aspose-html` |
+| Aspose.HTML for Python paketi | `pip install aspose-html-net` |
 | Geçerli lisans dosyası (değerlendirme için isteğe bağlı) | `Aspose.Total.lic` dosyasını proje kök dizininize yerleştirin veya lisansı programatik olarak ayarlayın. |
 | Test için bir HTML dosyası | Referans verebileceğiniz bir klasöre basit bir `input.html` kaydedin, ör. `./samples/input.html`. |
 | Temel Python bilgisi | Bu öğretici, komut satırından bir betik çalıştırabildiğinizi varsayar. |

@@ -69,7 +69,7 @@ url: /zh/python/general/how-to-complete-the-aspose-html-licensing-tutorial-in-py
 首先需要将 Aspose.HTML 库添加到您的 Python 环境中。使用 `pip` 安装封装了 .NET 程序集的包：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 `aspose-html` 包包含 **Aspose.HTML Python license** 类，并会自动加载所需的 .NET 运行时。安装完成后，您即可在无需额外配置的情况下导入该库。

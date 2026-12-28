@@ -65,7 +65,7 @@ Kod, Aspose.HTML paketi mevcut olduğu sürece Windows, macOS ve Linux'ta çalı
 Aspose.HTML, dönüşüm mantığını soyutlayan saf‑Python API'si sağlar. Bunu pip ile kurun:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Bu komutu çalıştırmak, ortamınıza `aspose.html` paketini ekler ve `HTMLDocument`, `MarkdownSaveOptions`, `ResourceHandlingOptions` ve `Converter` sınıflarını kullanılabilir hâle getirir.

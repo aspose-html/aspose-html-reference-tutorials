@@ -83,7 +83,7 @@ Nem szükséges külső eszköz a Aspose.HTML for Python könyvtár és egy szab
 ## Előfeltételek
 
 * Python 3.8 vagy újabb telepítve.
-* Aspose.HTML for Python csomag (`aspose-html`) telepítve (`pip install aspose-html`).
+* Aspose.HTML for Python csomag (`aspose-html`) telepítve (`pip install aspose-html-net`).
 * Egy minta HTML fájl (pl. `bigpage.html`), amely beágyazott erőforrásokat tartalmaz.
 * Alapvető ismeretek a Python szintaxisról és az objektum‑orientált programozásról.
 

@@ -42,7 +42,7 @@ Proces funguje s libovolným standardním souborem HTML a vytváří čistý Mar
 ## Požadavky
 
 * Python 3.8+ nainstalovaný (skript používá balíček `aspose.html`, ale funguje i jakákoli knihovna s podobným API).
-* Balíček `aspose.html` nainstalovaný: `pip install aspose-html`.
+* Balíček `aspose.html` nainstalovaný: `pip install aspose-html-net`.
 * HTML soubor, který chcete převést, např. `article.html` ve složce, na kterou můžete odkazovat.
 
 > **Tip:** Pokud dáváte přednost virtuálnímu prostředí, vytvořte ho pomocí `python -m venv venv` a aktivujte jej před instalací balíčku.
@@ -56,7 +56,7 @@ mkdir markdown_converter
 cd markdown_converter
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Tím se vytvoří izolované prostředí, takže **skript html na markdown** nebude kolidovat s ostatními projekty. Po instalaci jste připraveni napsat kód pro převod.

@@ -72,7 +72,7 @@ Antes de comenzar, asegúrate de tener:
 * Un archivo HTML de entrada que deseas transformar (p.ej., `input.html`).
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Consejo profesional:** Mantén tus archivos HTML en una carpeta dedicada `resources/` para evitar sorpresas relacionadas con rutas cuando el script se ejecuta desde diferentes directorios de trabajo.

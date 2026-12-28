@@ -45,7 +45,7 @@ Denna handledning täcker allt du behöver veta: de nödvändiga importerna, att
 ## Förutsättningar
 
 * Python 3.8 eller nyare installerat.
-* **Aspose.HTML for Python via .NET**‑paketet (`aspose.html`) installerat (`pip install aspose-html`).
+* **Aspose.HTML for Python via .NET**‑paketet (`aspose.html`) installerat (`pip install aspose-html-net`).
 * En lokal kopia av HTML‑filen du vill ladda (t.ex. `large_page.html`).
 * Grundläggande kunskap om Python‑undantagshantering.
 
@@ -54,7 +54,7 @@ Denna handledning täcker allt du behöver veta: de nödvändiga importerna, att
 Först, installera biblioteket om du inte redan gjort det:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Importera sedan klasserna du kommer att använda. Klassen `ResourceHandlingOptions` är nyckeln för att **begränsa nästlade resurser**, medan `HTMLDocument` utför den faktiska laddningen.

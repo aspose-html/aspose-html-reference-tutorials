@@ -69,7 +69,7 @@ Antes de comenzar, asegúrate de tener:
 
 * Python 3.8 o superior instalado.
 * Una licencia activa de Aspose.HTML para Python (o una clave de evaluación temporal).
-* El paquete `aspose-html` instalado mediante `pip install aspose-html`.
+* El paquete `aspose-html` instalado mediante `pip install aspose-html-net`.
 * Una copia local del archivo HTML que deseas convertir (el tutorial usa `huge.html` como marcador de posición).
 
 > **Consejo profesional:** Mantén el archivo HTML y el PDF de salida en el mismo directorio para simplificar el manejo de rutas, especialmente al probar archivos grandes.

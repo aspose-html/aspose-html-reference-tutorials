@@ -92,7 +92,7 @@ Before diving into code, make sure you have:
 これらが揃っていない場合は、ターミナルで以下を実行してください。
 
 ```bash
-python -m pip install aspose-html
+python -m pip install aspose-html-net
 ```
 
 > **Pro tip:** 仮想環境 (`python -m venv venv`) を使用して依存関係を分離してください。

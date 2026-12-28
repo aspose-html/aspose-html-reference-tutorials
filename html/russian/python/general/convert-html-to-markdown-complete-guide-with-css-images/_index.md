@@ -59,7 +59,7 @@ url: /ru/python/general/convert-html-to-markdown-complete-guide-with-css-images/
 - Библиотека **Aspose.HTML for Python via .NET** (или любая аналогичная, предоставляющая `HTMLDocument`, `MarkdownSaveOptions` и т.д.). Установите её с помощью:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - HTML‑файл, который вы хотите конвертировать, желательно с внешними ссылками на CSS и изображения, например `sample_with_images.html`.  

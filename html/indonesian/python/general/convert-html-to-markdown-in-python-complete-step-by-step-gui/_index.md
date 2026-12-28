@@ -69,7 +69,7 @@ Jika Anda sudah mencentang semua kotak ini, bagus—mari kita mulai.
 Hal pertama yang Anda butuhkan adalah paket resmi Aspose.HTML. Paket ini menyatukan semua pekerjaan berat (parsing, penanganan CSS, penyematan gambar) sehingga Anda tidak perlu menciptakan kembali roda.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Gunakan lingkungan virtual (`python -m venv venv`) untuk menjaga dependensi terisolasi dari site‑packages global Anda. Ini menghindari benturan versi di kemudian hari.

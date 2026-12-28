@@ -52,7 +52,7 @@ url: /th/python/general/how-to-load-html-in-python-using-aspose-html/
 ก่อนที่คุณจะสามารถ **load html file python** ได้, ให้ติดตั้งแพคเกจอย่างเป็นทางการจาก PyPI:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **เคล็ดลับ:** ใช้ virtual environment (`python -m venv .venv`) เพื่อแยกการพึ่งพาออกจากกัน

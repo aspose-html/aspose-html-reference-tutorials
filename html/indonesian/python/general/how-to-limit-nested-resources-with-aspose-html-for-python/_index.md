@@ -48,7 +48,7 @@ Tutorial ini mencakup semua yang perlu Anda ketahui: impor yang diperlukan, memb
 Sebelum memulai, pastikan Anda memiliki:
 
 * Python 3.8 atau yang lebih baru terpasang.
-* Paket **Aspose.HTML for Python via .NET** (`aspose.html`) terinstal (`pip install aspose-html`).
+* Paket **Aspose.HTML for Python via .NET** (`aspose.html`) terinstal (`pip install aspose-html-net`).
 * Salinan lokal file HTML yang ingin Anda muat (misalnya, `large_page.html`).
 * Familiaritas dasar dengan penanganan pengecualian di Python.
 
@@ -57,7 +57,7 @@ Sebelum memulai, pastikan Anda memiliki:
 Pertama, instal pustaka jika belum:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Kemudian impor kelas‑kelas yang akan Anda gunakan. Kelas `ResourceHandlingOptions` adalah kunci untuk **membatasi sumber daya bersarang**, sementara `HTMLDocument` melakukan pemuatan sebenarnya.

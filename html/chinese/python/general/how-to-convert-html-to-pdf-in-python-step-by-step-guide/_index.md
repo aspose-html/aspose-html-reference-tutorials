@@ -81,7 +81,7 @@ url: /zh/python/general/how-to-convert-html-to-pdf-in-python-step-by-step-guide/
 首先，需要安装库本身。包名为 `aspose-html`。打开终端并运行：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **专业提示：** 使用虚拟环境（`python -m venv .venv`）可以让依赖与全局 site‑packages 隔离。

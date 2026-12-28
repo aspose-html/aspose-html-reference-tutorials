@@ -47,7 +47,7 @@ url: /th/python/general/how-to-convert-html-to-pdf-in-python-with-aspose-html/
 * ติดตั้งแพคเกจ `aspose.html`:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 การมีสิ่งเหล่านี้พร้อมจะทำให้การแปลงทำงานได้โดยไม่มีข้อผิดพลาดระหว่างรัน.

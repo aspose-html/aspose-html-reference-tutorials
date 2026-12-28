@@ -93,7 +93,7 @@ Aspose का कोई पूर्व अनुभव आवश्यक न�
 यदि इनमें से कोई भी कमी है, तो अपने टर्मिनल में नीचे दिया गया कमांड चलाएँ:
 
 ```bash
-python -m pip install aspose-html
+python -m pip install aspose-html-net
 ```
 
 > **Pro tip:** निर्भरताओं को अलग रखने के लिए एक वर्चुअल एनवायरनमेंट (`python -m venv venv`) उपयोग करें।

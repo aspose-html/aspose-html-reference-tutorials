@@ -56,7 +56,7 @@ url: /ko/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/
 
 - Python 3.8 이상 설치  
 - 활성화된 Aspose.HTML for Python 라이선스(또는 무료 체험)  
-- `aspose-html` 패키지 설치 (`pip install aspose-html`)  
+- `aspose-html` 패키지 설치 (`pip install aspose-html-net`)  
 - 변환하려는 HTML 파일이 들어 있는 폴더(예: `big.html`)  
 
 이 요구 사항은 코드가 Windows, macOS, Linux에서 추가 설정 없이 실행되도록 보장합니다.
@@ -67,7 +67,7 @@ url: /ko/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the essential Aspose.HTML classes
 from aspose.html import Converter, HTMLDocument, ResourceHandlingOptions

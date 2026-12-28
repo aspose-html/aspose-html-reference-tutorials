@@ -49,7 +49,7 @@ SVG ファイルを **load SVG file python** して、何か有用なことを�
 ### Prerequisites
 
 - Python 3.8 以上。
-- `aspose.html` パッケージ（`pip install aspose-html` でインストール）。
+- `aspose.html` パッケージ（`pip install aspose-html-net` でインストール）。
 - 書き込み可能なフォルダー（コード中の `YOUR_DIRECTORY` を実際のパスに置き換えてください）。
 
 これらが揃っていれば、さっそく始めましょう。

@@ -75,7 +75,7 @@ Passeremo in rassegna l'installazione della libreria, la configurazione del mark
 Aspose.HTML fornisce la classe `Converter` e `MarkdownSaveOptions` utilizzate nell'esempio.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Il pacchetto include tutti i binari nativi, quindi non sono necessarie librerie di sistema aggiuntive.

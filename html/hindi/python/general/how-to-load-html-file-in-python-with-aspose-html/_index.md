@@ -72,7 +72,7 @@ Python में HTML के साथ काम करना अक्सर �
 ## Step 1: Install Aspose.HTML for Python
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 यह पैकेज `aspose.html` नेमस्पेस शामिल करता है जिसका उपयोग इस गाइड में पूरे समय किया गया है। इसे एक बार इंस्टॉल करने से **load html file python** क्षमता किसी भी प्रोजेक्ट में उपलब्ध हो जाती है।

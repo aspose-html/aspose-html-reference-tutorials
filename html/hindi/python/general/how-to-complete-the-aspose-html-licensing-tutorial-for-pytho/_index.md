@@ -64,7 +64,7 @@ url: /hi/python/general/how-to-complete-the-aspose-html-licensing-tutorial-for-p
 
 * एक वैध Aspose.HTML लाइसेंस फ़ाइल (`Aspose.HTML.Python.via.NET.lic`)।  
 * Python 3.8 या उससे नया, जो .NET रनटाइम वाले मशीन पर स्थापित हो (ट्यूटोरियल .NET 6+ मानता है)।  
-* `aspose.html` पैकेज `pip install aspose-html` के माध्यम से स्थापित हो।  
+* `aspose.html` पैकेज `pip install aspose-html-net` के माध्यम से स्थापित हो।  
 * Python इम्पोर्ट और एक्सेप्शन हैंडलिंग का बुनियादी ज्ञान।
 
 > **Pro tip:** लाइसेंस फ़ाइल को अपने सोर्स‑कंट्रोल डायरेक्टरी के बाहर रखें ताकि कुंजी की आकस्मिक एक्सपोज़र से बचा जा सके।

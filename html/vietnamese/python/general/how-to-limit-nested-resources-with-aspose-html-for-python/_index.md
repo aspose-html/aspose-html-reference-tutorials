@@ -48,7 +48,7 @@ Bài học này bao gồm mọi thứ bạn cần biết: các import cần thi�
 Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 * Python 3.8 hoặc mới hơn đã được cài đặt.
-* Gói **Aspose.HTML for Python via .NET** (`aspose.html`) đã được cài (`pip install aspose-html`).
+* Gói **Aspose.HTML for Python via .NET** (`aspose.html`) đã được cài (`pip install aspose-html-net`).
 * Một bản sao cục bộ của tệp HTML bạn muốn tải (ví dụ: `large_page.html`).
 * Kiến thức cơ bản về xử lý ngoại lệ trong Python.
 
@@ -57,7 +57,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 Đầu tiên, cài đặt thư viện nếu bạn chưa làm:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Sau đó import các lớp bạn sẽ dùng. Lớp `ResourceHandlingOptions` là chìa khóa để **giới hạn tài nguyên lồng nhau**, trong khi `HTMLDocument` thực hiện việc tải thực tế.

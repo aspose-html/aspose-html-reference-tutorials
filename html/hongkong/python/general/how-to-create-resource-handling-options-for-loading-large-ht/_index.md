@@ -71,7 +71,7 @@ url: /zh-hant/python/general/how-to-create-resource-handling-options-for-loading
 ## 前置條件
 
 * Python 3.8 或更新版本已安裝。
-* 透過 `pip install aspose-html` 安裝 Aspose.HTML for Python 套件 (`aspose-html`)。
+* 透過 `pip install aspose-html-net` 安裝 Aspose.HTML for Python 套件 (`aspose-html`)。
 * 一個大型的 HTML 檔案（例如 `bigpage.html`），其中包含如圖片、CSS 或 iframe 等巢狀資源。
 
 如果缺少上述任何項目，請先安裝；以下步驟假設環境已就緒。

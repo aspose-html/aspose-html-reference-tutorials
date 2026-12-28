@@ -50,13 +50,13 @@ Innan vi dyker ner, se till att du har:
 
 * Python 3.8+ installerat (koden använder typ‑hints men fungerar även på tidigare 3.x‑versioner).  
 * En aktiv Aspose.HTML‑licens för Python (du kan börja med en gratis provversion).  
-* Aspose.HTML‑paketet installerat via `pip install aspose-html`.  
+* Aspose.HTML‑paketet installerat via `pip install aspose-html-net`.  
 * En lokal HTML‑fil som du vill konvertera (exemplet använder `huge_page.html`).  
 
 Om du ännu inte har installerat paketet, kör:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Det är allt – inget mer behövs.

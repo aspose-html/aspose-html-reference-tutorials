@@ -71,7 +71,7 @@ Before you start, make sure you have:
 * An input HTML file you want to transform (e.g., `input.html`).
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Keep your HTML files in a dedicated `resources/` folder to avoid path‑related surprises when the script runs from different working directories.

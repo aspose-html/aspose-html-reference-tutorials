@@ -59,7 +59,7 @@ HTMLインポート用に **リソース処理オプションを作成** する�
 開始する前に、以下が揃っていることを確認してください。
 
 - Python 3.8 以上がインストールされていること。  
-- `aspose-html` パッケージ（`pip install aspose-html` でインストール）。  
+- `aspose-html` パッケージ（`pip install aspose-html-net` でインストール）。  
 - テストしたいローカルHTMLファイル（例: `big_page.html`）。  
 - Python と HTML のリソース読み込みに関する基本的な知識。
 

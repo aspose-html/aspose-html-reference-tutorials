@@ -65,7 +65,7 @@ You’ll also learn **how to convert HTML** with fine‑grained control over res
 ## What you’ll need
 
 - Python 3.9 or newer  
-- `aspose-html` package (`pip install aspose-html`)  
+- `aspose-html` package (`pip install aspose-html-net`)  
 - A local HTML file (e.g., `large_page.html`) you want to transform  
 
 No additional build tools or external converters are required.

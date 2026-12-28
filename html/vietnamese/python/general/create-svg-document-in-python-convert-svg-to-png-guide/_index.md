@@ -51,7 +51,7 @@ source venv/bin/activate   # on Windows use `venv\Scripts\activate`
 Sau đó cài đặt gói Aspose.HTML:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Gói `aspose-html` chứa tất cả các binary gốc, vì vậy bạn sẽ không cần bất kỳ thư viện hệ thống nào thêm.

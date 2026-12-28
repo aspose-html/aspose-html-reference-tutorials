@@ -83,7 +83,7 @@ Sebelum memulai, pastikan Anda memiliki:
 * File HTML atau EPUB contoh yang ingin Anda konversi.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Instal paket di dalam lingkungan virtual untuk menjaga ketergantungan tetap terisolasi.

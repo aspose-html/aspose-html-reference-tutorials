@@ -79,7 +79,7 @@ Dobre wieści? Kilka linijek Pythona i Aspose.HTML pozwala przekształcić dowol
 Jeśli już je masz, świetnie. Jeśli nie, otwórz terminal i uruchom:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 To polecenie pobiera bibliotekę **Aspose.HTML for Python via .NET**, która wykonuje ciężką pracę w tle.

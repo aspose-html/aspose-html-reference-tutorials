@@ -70,7 +70,7 @@ url: /zh/python/general/get-html-element-id-in-python-complete-guide/
 
 **先决条件**  
 - 已在机器上安装 Python 3.8+。  
-- 已安装 `aspose-html` 包（通过 `pip install aspose-html` 安装）。  
+- 已安装 `aspose-html` 包（通过 `pip install aspose-html-net` 安装）。  
 - 对 HTML 结构有基本了解——只需了解标签和 ID。
 
 只要你能使用终端并运行 `pip`，就可以开始了。让我们深入探索。

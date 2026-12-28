@@ -80,7 +80,7 @@ Başlamadan önce şunların yüklü olduğundan emin olun:
 
 * Python 3.8 veya daha yeni bir sürüm.  
 * Geçerli bir Aspose.HTML for Python lisansı (ücretsiz deneme sürümü değerlendirme için yeterlidir).  
-* Sanal ortamınızda `pip install aspose-html` komutunu çalıştırmış olun.  
+* Sanal ortamınızda `pip install aspose-html-net` komutunu çalıştırmış olun.  
 * Yerel veya uzak görüntülere referans veren bir HTML dosyası (`input.html`).
 
 Bu öğelerden herhangi biri eksikse, çalışma zamanı hatalarını önlemek için şimdi kurun.

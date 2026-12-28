@@ -80,7 +80,7 @@ python -m venv venv
 source venv/bin/activate   # On Windows: venv\Scripts\activate
 
 # Install the Aspose.HTML package
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 `aspose-html` पैकेज वह नेटिव बाइनरीज़ बंडल करता है जो **html to pdf python** कनवर्ज़न के लिए आवश्यक हैं, इसलिए अतिरिक्त सिस्टम लाइब्रेरीज़ की ज़रूरत नहीं है।

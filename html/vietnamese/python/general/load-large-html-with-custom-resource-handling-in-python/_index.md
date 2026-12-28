@@ -50,7 +50,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 
 * Python 3.8 hoặc mới hơn được cài đặt.  
 * Giấy phép Aspose.HTML for Python đang hoạt động (hoặc bản dùng thử miễn phí).  
-* Gói `aspose.html` đã được cài đặt qua `pip install aspose-html`.  
+* Gói `aspose.html` đã được cài đặt qua `pip install aspose-html-net`.  
 * Một tệp HTML lớn (ví dụ: `big.html`) mà bạn muốn thử nghiệm.  
 
 Không cần thư viện bên thứ ba nào khác.

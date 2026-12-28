@@ -79,7 +79,7 @@ url: /ru/python/general/convert-html-to-markdown-complete-programming-guide/
 Если у вас уже есть всё это, отлично. Если нет, откройте терминал и выполните:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Эта единственная команда загружает библиотеку **Aspose.HTML for Python via .NET**, которая выполняет всю тяжелую работу за кулисами.

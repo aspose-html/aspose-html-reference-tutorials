@@ -80,7 +80,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 * Python 3.8 hoặc mới hơn đã được cài đặt.  
 * Giấy phép Aspose.HTML cho Python hợp lệ (bản dùng thử miễn phí hoạt động cho việc đánh giá).  
-* Lệnh `pip install aspose-html` đã được thực thi trong môi trường ảo của bạn.  
+* Lệnh `pip install aspose-html-net` đã được thực thi trong môi trường ảo của bạn.  
 * Một tệp HTML (`input.html`) tham chiếu đến các hình ảnh cục bộ hoặc từ xa.
 
 Nếu bất kỳ mục nào trong số này còn thiếu, hãy cài đặt chúng ngay để tránh lỗi thời gian chạy.

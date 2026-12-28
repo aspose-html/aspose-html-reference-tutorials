@@ -71,7 +71,7 @@ Voordat we beginnen, zorg dat je het volgende hebt:
 
 - Python 3.8 of nieuwer (de bibliotheek ondersteunt 3.6+)
 - Een via pip installeerbare kopie van **Aspose.HTML for Python via .NET**  
-  (`pip install aspose-html`) – dit is de enige externe afhankelijkheid.
+  (`pip install aspose-html-net`) – dit is de enige externe afhankelijkheid.
 - Een SVG‑bestand dat je wilt rasteriseren (elke vectorafbeelding volstaat).
 
 Dat is alles. Geen zware beeldverwerkingspakketten, geen externe CLI‑tools. Alleen Python en één pakket.
@@ -84,7 +84,7 @@ Allereerst — laten we de bibliotheek op je machine krijgen en de klassen impor
 
 ```python
 # Install via pip (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the necessary Aspose.HTML classes
 from aspose.html import SVGDocument, ImageSaveOptions

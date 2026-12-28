@@ -64,7 +64,7 @@ Before diving in, ensure you have:
 * The `aspose.html` package (or any library that provides `HTMLDocument`, `MarkdownSaveOptions`, and `Converter`). Install it with:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * A sample HTML file (`sample.html`) placed in a directory you can reference, e.g., `YOUR_DIRECTORY/`.

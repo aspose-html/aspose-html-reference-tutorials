@@ -70,7 +70,7 @@ HTML ile programatik olarak çalışmak, web içeriği kazıma, rapor oluşturma
 Aspose.HTML paketini şu şekilde kurabilirsiniz:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro ipucu:** Kurulumu doğrulamak için `python -c "import aspose.html"` komutunu çalıştırın; hata almıyorsanız paket hazır demektir.

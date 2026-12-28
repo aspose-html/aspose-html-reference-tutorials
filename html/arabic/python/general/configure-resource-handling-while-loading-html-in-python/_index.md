@@ -45,7 +45,7 @@ url: /ar/python/general/configure-resource-handling-while-loading-html-in-python
 
 * Python 3.8 أو أحدث مثبت.
 * ترخيص نشط لـ Aspose.HTML for Python (أو نسخة تجريبية مجانية) – يمكنك الحصول عليه من موقع Aspose.
-* حزمة `aspose-html` مثبتة عبر `pip install aspose-html`.
+* حزمة `aspose-html` مثبتة عبر `pip install aspose-html-net`.
 * مجلد يحتوي على ملف `input.html` تريد معالجته.
 
 هذه المتطلبات قليلة؛ الدليل يعمل في أي بيئة تطوير متكاملة أو محرر تفضله.

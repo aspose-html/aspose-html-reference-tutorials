@@ -54,7 +54,7 @@ url: /ar/python/general/how-to-perform-an-html-to-pdf-tutorial-using-python/
 افتح الطرفية (Terminal) وشغّل الأمر التالي:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 حزمة `aspose-html` wheel تتضمن المكتبات الأصلية اللازمة للتصيير عالي الجودة، لذا لا توجد تبعيات نظام إضافية مطلوبة.

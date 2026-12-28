@@ -104,7 +104,7 @@ Om någon av dessa saknas, kommer stegen nedan att visa exakt hur du åtgärdar 
 Först och främst – låt oss få biblioteket på din maskin. Öppna en terminal och kör:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Proffstips:** Använd en virtuell miljö (`python -m venv venv`) för att hålla beroenden organiserade, särskilt om du jonglerar flera projekt.

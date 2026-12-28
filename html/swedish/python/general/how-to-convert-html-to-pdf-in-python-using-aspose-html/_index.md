@@ -96,7 +96,7 @@ print(f"✅ Conversion complete: '{output_path}' has been created.")
 Öppna en terminal och kör:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *Paketet innehåller inbyggda binärer, så den första installationen kan ta några sekunder.*  
@@ -175,7 +175,7 @@ Converter.convert(input_path, output_path, options)
 |-------|-------|-----|
 | Bilder visas inte | Relativa `src`‑vägar pekar utanför arbetsmappen | Använd absoluta vägar eller kopiera resurser till samma katalog som HTML‑filen |
 | CSS‑stilar saknas | Extern stylesheet‑URL blockeras av brandväggen | Ladda ner stylesheet lokalt och referera till den med en relativ sökväg |
-| Converter kastar `ImportError` | Aspose.HTML är inte installerat i den aktuella miljön | Kör `pip install aspose-html` igen i den aktiva virtuella miljön |
+| Converter kastar `ImportError` | Aspose.HTML är inte installerat i den aktuella miljön | Kör `pip install aspose-html-net` igen i den aktiva virtuella miljön |
 | PDF är större än förväntat | Inbäddade typsnitt är inte delmängda | Sätt `options.embed_fonts = False` om du bara behöver standardtypsnitt |
 
 **Proffstips:** När du konverterar många filer i en batch, omge konverteringsanropet med ett `try / except`‑block för att logga fel utan att stoppa hela processen.

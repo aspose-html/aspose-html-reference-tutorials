@@ -83,7 +83,7 @@ url: /zh/python/general/aspose-html-pdf-conversion-in-python-step-by-step-guide/
 首先，需要获取库本身。官方包托管在 PyPI，只需一条简单的 `pip` 命令即可：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 在虚拟环境中运行该命令可以保持依赖整洁。如果忘记使用虚拟环境，后期可能会出现版本冲突。

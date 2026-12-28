@@ -57,7 +57,7 @@ Também abordaremos o *porquê* de cada etapa para que você possa adaptar o pad
 ## Pré‑requisitos
 
 - Python 3.8+ instalado  
-- Pacote `aspose.html` (`pip install aspose-html`)  
+- Pacote `aspose.html` (`pip install aspose-html-net`)  
 - Familiaridade básica com marcação SVG (um retângulo basta para começar)  
 - Uma pasta vazia onde os arquivos gerados serão armazenados (substitua `YOUR_DIRECTORY` no código)
 

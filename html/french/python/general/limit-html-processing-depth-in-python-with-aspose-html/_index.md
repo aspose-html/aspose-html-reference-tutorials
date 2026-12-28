@@ -77,7 +77,7 @@ Avant de commencer, assurez‑vous d’avoir :
 La bibliothèque est distribuée via PyPI. Exécutez la commande suivante dans votre terminal :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 L’installation récupère les binaires natifs principaux pour la plateforme actuelle, aucune dépendance système supplémentaire n’est requise.

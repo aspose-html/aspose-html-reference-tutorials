@@ -83,7 +83,7 @@ url: /zh-hant/python/general/how-to-load-large-html-file-in-python-with-aspose-h
 在終端機執行：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 此套件包含 `HTMLDocument` 類別與 `ResourceHandlingOptions` 型別，能協助 **load html document python** 程式碼執行。
@@ -227,7 +227,7 @@ python load_large_html_file.py
 | **記憶體不足錯誤**：HTML 檔案超過數百 MB 時 | Aspose.HTML 會將整個 DOM 載入記憶體 | 使用 `max_handling_depth` 停止深層資源擷取，並考慮將大型資產以串流方式處理 |
 | **外部圖片或 CSS 缺失** | 深度限制過低，資源被忽略 | 若需要這些資源，將 `max_handling_depth` 提升至 `2` 或 `3` |
 | **檔案路徑錯誤** | 相對路徑會以當前工作目錄為基準解析 | 使用絕對路徑或 `os.path.abspath` 正規化 |
-| **不支援的 HTML5 功能** | 舊版 Aspose.HTML 可能未完整支援最新規範 | 升級至最新 SDK（`pip install --upgrade aspose-html`） |
+| **不支援的 HTML5 功能** | 舊版 Aspose.HTML 可能未完整支援最新規範 | 升級至最新 SDK（`pip install --upgrade aspose-html-net`） |
 
 **專業提示：** 批次處理大量大型檔案時，重複使用同一個 `ResourceHandlingOptions` 實例，可避免重複分配。
 

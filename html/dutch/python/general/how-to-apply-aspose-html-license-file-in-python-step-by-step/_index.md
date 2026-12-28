@@ -69,7 +69,7 @@ Het toepassen van de licentie is een één‑regelige bewerking zodra de benodig
 ## Vereisten
 
 * Python 3.8 of nieuwer geïnstalleerd.
-* Het **Aspose.HTML for Python via .NET** pakket (`aspose-html`) geïnstalleerd via `pip install aspose-html`.
+* Het **Aspose.HTML for Python via .NET** pakket (`aspose-html`) geïnstalleerd via `pip install aspose-html-net`.
 * Een geldig licentiebestand (`Aspose.HTML.Python.via.NET.lic`) geplaatst op een locatie die je code kan lezen.
 * De .NET runtime die overeenkomt met de Aspose.HTML‑versie (de pakket‑installatie regelt dit meestal).
 

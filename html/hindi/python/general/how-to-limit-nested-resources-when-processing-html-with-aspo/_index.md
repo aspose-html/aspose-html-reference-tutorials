@@ -95,7 +95,7 @@ Aspose.HTML `ResourceHandlingOptions` क्लास प्रदान कर�
 # ---------------------------------------------------------
 # Step 0: Install the Aspose.HTML package (if not already)
 # ---------------------------------------------------------
-# pip install aspose-html
+# pip install aspose-html-net
 
 # ---------------------------------------------------------
 # Step 1: Import the required classes

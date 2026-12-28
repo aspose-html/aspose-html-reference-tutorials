@@ -51,7 +51,7 @@ source venv/bin/activate   # on Windows use `venv\Scripts\activate`
 ثم قم بتثبيت حزمة Aspose.HTML:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة احترافية:** حزمة `aspose-html` wheel تجلب جميع الثنائيات الأصلية، لذا لن تحتاج إلى أي مكتبات نظام إضافية.

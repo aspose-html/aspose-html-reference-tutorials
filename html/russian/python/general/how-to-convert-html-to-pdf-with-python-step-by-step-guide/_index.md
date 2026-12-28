@@ -57,7 +57,7 @@ url: /ru/python/general/how-to-convert-html-to-pdf-with-python-step-by-step-guid
 ## Требования – Что вам понадобится
 
 - **Python 3.8+** установлен на вашем компьютере (скрипт работает на Windows, macOS и Linux).  
-- **Aspose.HTML for Python via .NET** – вы можете установить его с помощью `pip install aspose-html`.  
+- **Aspose.HTML for Python via .NET** – вы можете установить его с помощью `pip install aspose-html-net`.  
 - **Действительная лицензия Aspose.HTML** или вы можете работать с оценочной версией (будут отображаться водяные знаки).  
 - **HTML‑файл**, который вы хотите конвертировать (мы будем называть его `input.html`).  
 - Папка, в которой у вас есть права записи для результирующего PDF (`output.pdf`).
@@ -69,7 +69,7 @@ url: /ru/python/general/how-to-convert-html-to-pdf-with-python-step-by-step-guid
 Сначала откройте терминал и выполните:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Вы должны увидеть что‑то вроде:

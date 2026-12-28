@@ -47,7 +47,7 @@ Nincs varázslat, csak tiszta kód, amit ma másol‑beilleszthet és futtathat.
 ### Előfeltételek
 
 * Python 3.8 vagy újabb.  
-* Az `aspose.html` csomag (telepítés: `pip install aspose-html`).  
+* Az `aspose.html` csomag (telepítés: `pip install aspose-html-net`).  
 * Egy minta HTML fájl (`bigpage.html`) egy olyan mappában, ahová írni tud.  
 
 Ha valamelyik hiányzik, telepítse most – különben a kódrészletek nem fognak futni.
@@ -59,7 +59,7 @@ Ha valamelyik hiányzik, telepítse most – különben a kódrészletek nem fog
 Mielőtt **load html document**‑ot végezhetünk, szükségünk van a megfelelő eszközökre. Az Aspose.HTML for Python könyvtár tiszta API‑t biztosít a betöltéshez és a mentéshez.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

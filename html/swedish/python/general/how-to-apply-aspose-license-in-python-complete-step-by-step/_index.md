@@ -73,7 +73,7 @@ Allt detta förutsätter att du redan har en giltig Aspose.HTML‑licensfil (`As
 Innan du kan **tillämpa Aspose‑licens** måste det underliggande biblioteket finnas. Det enklaste sättet är att använda `pip` med Aspose‑HTML‑hjulet som omsluter .NET‑assemblyn.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Proffstips:** Om du arbetar i en virtuell miljö (starkt rekommenderat), aktivera den först. Detta håller dina beroenden isolerade och undviker versionskonflikter med andra projekt.

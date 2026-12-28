@@ -55,7 +55,7 @@ Průvodce pokrývá vše od instalace knihovny až po nastavení hloubky rekurze
 Aspose HTML Converter je distribuován přes PyPI. Spusťte následující příkaz ve vašem terminálu nebo příkazovém řádku:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Tím se nainstaluje balíček `aspose.html`, který poskytuje třídy `Converter`, `HTMLDocument`, `MarkdownSaveOptions` a `ResourceHandlingOptions` potřebné pro **markdown conversion python** skripty.

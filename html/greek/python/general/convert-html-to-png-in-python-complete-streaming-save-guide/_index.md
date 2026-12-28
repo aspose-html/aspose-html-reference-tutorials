@@ -52,7 +52,7 @@ url: /el/python/general/convert-html-to-png-in-python-complete-streaming-save-gu
 Πριν μπορέσουμε να **μετατρέψουμε HTML σε PNG**, χρειαζόμαστε μια βιβλιοθήκη που κατανοεί την απόδοση HTML και μπορεί να παράγει raster εικόνες. Σε αυτό το παράδειγμα θα χρησιμοποιήσουμε το **Aspose.HTML for Python via .NET**, το οποίο παρέχει μια κλάση `Converter` με ενσωματωμένη υποστήριξη streaming.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Αν βρίσκεστε σε περιορισμένο περιβάλλον (π.χ., AWS Lambda), σκεφτείτε να χρησιμοποιήσετε μια ελαφριά Docker εικόνα που ήδη περιέχει τις εγγενείς εξαρτήσεις. Σας εξοικονομεί τον αγώνα με σφάλματα χρόνου εκτέλεσης αργότερα.

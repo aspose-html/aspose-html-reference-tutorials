@@ -68,7 +68,7 @@ Semua ini didukung oleh pustaka **Aspose.HTML for Python via .NET**, yang menang
 ## Prasyarat
 
 - Python 3.8+ (pustaka ini didistribusikan sebagai paket berbasis .NET, jadi interpreter terbaru diperlukan).
-- Paket `aspose.html` terpasang (`pip install aspose-html`).
+- Paket `aspose.html` terpasang (`pip install aspose-html-net`).
 - File HTML sederhana (`bigpage.html` dalam contoh ini) yang ingin Anda konversi.
 - Pemahaman dasar tentang scripting Python—tidak perlu hal yang rumit.
 

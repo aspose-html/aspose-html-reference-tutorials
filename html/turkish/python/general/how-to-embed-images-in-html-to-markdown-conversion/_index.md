@@ -56,7 +56,7 @@ Bu öğreticide, **bir HTML sayfasını Markdown'a dönüştüren** ve her dış
 ## Önkoşullar
 
 - Python 3.8 veya daha yeni bir sürüm yüklü.
-- Aktif bir Aspose.HTML for Python lisansı (veya ücretsiz deneme). Paketi `pip install aspose-html` komutuyla kurabilirsiniz.
+- Aktif bir Aspose.HTML for Python lisansı (veya ücretsiz deneme). Paketi `pip install aspose-html-net` komutuyla kurabilirsiniz.
 - `<img>` etiketi içeren bir örnek HTML dosyası (dosya adını `page-with-images.html` olarak adlandıracağız).
 - Python betikleri ve sanal ortamlar konusunda temel bilgi.
 
@@ -79,7 +79,7 @@ Her adım, kendi bölümünde kod ve açıklama ile birlikte ayrıntılı olarak
 İlk olarak, kütüphane henüz kurulu değilse kurun:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro ipucu:** Bağımlılıkları izole tutmak için bir sanal ortam kullanın (`python -m venv .venv`). Bu, diğer projelerle sürüm çakışmalarını önler.

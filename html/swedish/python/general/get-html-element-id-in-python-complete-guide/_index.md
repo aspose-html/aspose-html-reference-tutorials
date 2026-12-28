@@ -71,7 +71,7 @@ Om du någonsin har kopierat ett HTML‑snutt från ett API‑svar eller en fil 
 
 **Förutsättningar**  
 - Python 3.8+ installerat på din maskin.  
-- `aspose-html`‑paketet (installera via `pip install aspose-html`).  
+- `aspose-html`‑paketet (installera via `pip install aspose-html-net`).  
 - En grundläggande förståelse för HTML‑struktur — inget avancerat, bara taggar och ID:n.
 
 Om du är bekväm med en terminal och kan köra `pip`, är du redo att köra. Låt oss dyka ner.

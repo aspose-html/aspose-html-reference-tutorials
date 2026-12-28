@@ -80,7 +80,7 @@ url: /ar/python/general/configure-aspose-html-licensing-in-python-complete-guide
 أول شيء تحتاجه هو الغلاف الرسمي لـ Aspose.HTML الذي يسمح للبايثون بالتواصل مع مكتبة .NET الأساسية. نفّذ الأمر التالي داخل بيئتك الافتراضية:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **لماذا هذا مهم:** الحزمة تجلب التجميعات الأصلية لـ .NET تلقائيًا، مما يعني أنه يمكنك استخدام نفس آلية الترخيص التي تستخدمها في مشروع C# — فقط من بايثون.

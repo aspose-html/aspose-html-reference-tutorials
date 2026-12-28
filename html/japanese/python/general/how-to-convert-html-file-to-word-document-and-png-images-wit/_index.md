@@ -63,7 +63,7 @@ HTMLファイルを**Word文書に迅速に変換**したい場合、このガ�
 ライブラリは次のコマンドでインストールできます。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** 仮想環境内にパッケージをインストールして、依存関係を分離しておくと安全です。

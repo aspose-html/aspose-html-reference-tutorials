@@ -78,7 +78,7 @@ Než začnete, ujistěte se, že máte:
 Aspose.HTML je distribuováno přes PyPI, takže instalace je jediný příkaz `pip`.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Spusťte příkaz ve virtuálním prostředí, aby byly závislosti izolovány od ostatních projektů.

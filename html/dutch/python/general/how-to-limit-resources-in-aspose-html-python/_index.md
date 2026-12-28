@@ -69,7 +69,7 @@ We behandelen ook **hoe je diepte instelt** voor resource‑afhandeling en demon
 - Het `aspose-html`‑pakket geïnstalleerd:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Als je een virtuele omgeving gebruikt (sterk aanbevolen), activeer deze eerst—geen probleem.

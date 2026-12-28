@@ -39,7 +39,7 @@ HTML에서 PDF를 만드는 것은 웹 스타일의 콘텐츠를 인쇄 가능�
 
 - Python 3.8+ (코드는 3.10 및 최신 버전에서도 작동합니다)  
 - 활성화된 Aspose.HTML for Python 라이선스 또는 무료 평가 키  
-- `pip install aspose-html` 로 PyPI에서 라이브러리를 설치  
+- `pip install aspose-html-net` 로 PyPI에서 라이브러리를 설치  
 - 변환하려는 로컬 HTML 파일, HTML 문자열, 혹은 URL 중 하나  
 
 이것만 있으면 됩니다—무거운 브라우저도, Selenium도 필요 없으며, 순수 Python만 사용합니다.
@@ -49,7 +49,7 @@ HTML에서 PDF를 만드는 것은 웹 스타일의 콘텐츠를 인쇄 가능�
 **HTML에서 PDF 만들기**를 하기 전에, 라이브러리를 설치하고 임포트해야 합니다. 터미널을 열고 다음을 실행하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 라이선스 파일이 있다면 접근 가능한 위치(예: 프로젝트 루트)에 두고, 초기에 로드하세요:

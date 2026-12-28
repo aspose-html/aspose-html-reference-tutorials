@@ -72,7 +72,7 @@ Als je ooit een fragment HTML uit een API‑respons of een bestand hebt gekopiee
 
 **Prerequisites**  
 - Python 3.8+ geïnstalleerd op je machine.  
-- Het `aspose-html`‑pakket (installeren via `pip install aspose-html`).  
+- Het `aspose-html`‑pakket (installeren via `pip install aspose-html-net`).  
 - Een basisbegrip van HTML‑structuur—niets ingewikkeld, alleen tags en ID’s.
 
 Als je vertrouwd bent met een terminal en `pip` kunt uitvoeren, ben je klaar om te beginnen. Laten we erin duiken.

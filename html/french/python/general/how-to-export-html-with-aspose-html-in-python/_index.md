@@ -66,7 +66,7 @@ Dans ce tutoriel, nous parcourrons les étapes exactes pour **convert html to pd
 Première chose à faire — installons la bibliothèque sur votre machine.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ensuite, importez la classe `Converter` dans votre script.

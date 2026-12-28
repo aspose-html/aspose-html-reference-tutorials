@@ -58,7 +58,7 @@ In deze tutorial lopen we het volledige proces stap voor stap door: een HTML‑b
 ## Wat je nodig hebt
 
 - Python 3.9+ (het voorbeeld gebruikt de Aspose.HTML for Python‑bibliotheek, maar de concepten zijn toepasbaar op elke vergelijkbare API)
-- `aspose.html`‑pakket geïnstalleerd (`pip install aspose-html`)
+- `aspose.html`‑pakket geïnstalleerd (`pip install aspose-html-net`)
 - Een voorbeeld‑HTML‑bestand (we noemen het `sample.html`) geplaatst in een map die je kunt refereren
 - Een teksteditor of IDE naar keuze
 

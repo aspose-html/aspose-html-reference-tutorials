@@ -41,7 +41,7 @@ V tomto tutoriálu projdeme vše, co potřebujete: načtení HTML stránky, vyhl
 Než se pustíme dál, ujistěte se, že máte:
 
 - Python 3.8+ nainstalovaný (jakákoli recentní verze funguje).
-- `aspose.html` balíček. Nainstalujte jej pomocí `pip install aspose-html`.
+- `aspose.html` balíček. Nainstalujte jej pomocí `pip install aspose-html-net`.
 - Lokální kopii HTML souboru, který obsahuje SVG grafiku, kterou chcete extrahovat.
 - Základní znalost Pythonu – nic složitého, jen schopnost spustit skript.
 

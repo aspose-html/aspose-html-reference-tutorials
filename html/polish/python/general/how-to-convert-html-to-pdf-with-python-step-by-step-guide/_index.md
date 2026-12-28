@@ -58,7 +58,7 @@ W tym przewodniku przeprowadzimy Cię przez wszystko, co musisz wiedzieć, aby *
 Before we dive into the code, make sure you have the following:
 
 - **Python 3.8+** zainstalowany na Twoim komputerze (skrypt działa na Windows, macOS i Linux).  
-- **Aspose.HTML for Python via .NET** – możesz go zainstalować za pomocą `pip install aspose-html`.  
+- **Aspose.HTML for Python via .NET** – możesz go zainstalować za pomocą `pip install aspose-html-net`.  
 - Ważna **licencja Aspose.HTML** lub możesz pracować z wersją ewaluacyjną (pojawią się znaki wodne).  
 - **Plik HTML**, który chcesz skonwertować (nazwijmy go `input.html`).  
 - Folder, w którym masz uprawnienia do zapisu dla wynikowego PDF (`output.pdf`).
@@ -70,7 +70,7 @@ Jeśli coś z tego jest Ci nieznane, nie martw się — pokażę Ci dokładnie, 
 First, open a terminal and run:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 You should see something like:

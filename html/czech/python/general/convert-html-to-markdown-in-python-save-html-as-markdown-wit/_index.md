@@ -42,7 +42,7 @@ Převod HTML na Markdown je běžný, když chcete uložit bohatý obsah v lehk�
 ## Co budete potřebovat
 
 - Python 3.8+ (balíček Aspose.HTML funguje na jakékoli podporované verzi)
-- knihovnu `aspose.html` nainstalovanou pomocí `pip install aspose-html`
+- knihovnu `aspose.html` nainstalovanou pomocí `pip install aspose-html-net`
 - Základní pochopení Python funkcí a souborových cest
 - (Volitelně) Virtuální prostředí pro izolaci závislostí
 

@@ -81,7 +81,7 @@ To je vše – žádné další nástroje, žádné těžké IDE. Připravení? 
 Prvním, co potřebujete, je oficiální wrapper Aspose.HTML, který umožní Pythonu komunikovat s podkladovou .NET knihovnou. Spusťte následující příkaz ve svém virtuálním prostředí:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Proč je to důležité:** Balíček automaticky načte nativní .NET sestavy, což znamená, že můžete použít stejný licenční mechanismus jako v C# projektu – přímo z Pythonu.

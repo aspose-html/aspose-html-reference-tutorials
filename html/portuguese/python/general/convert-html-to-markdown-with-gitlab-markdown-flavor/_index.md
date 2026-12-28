@@ -51,7 +51,7 @@ O tutorial cobre tudo o que você precisa: instalar a biblioteca necessária, co
 A única dependência externa é **Aspose.HTML for Python via .NET**. Instale-a com:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Dica:** Verifique a instalação executando `python -c "import aspose.html"`; nenhum erro significa que o pacote está pronto.

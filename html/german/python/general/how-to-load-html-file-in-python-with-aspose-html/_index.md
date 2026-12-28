@@ -73,7 +73,7 @@ Die Arbeit mit HTML in Python endet oft beim Parsen von Zeichenketten. Durch die
 ## Schritt 1: Aspose.HTML für Python installieren
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Das Paket enthält den `aspose.html`-Namespace, der in diesem Leitfaden durchgehend verwendet wird. Durch die einmalige Installation wird die **load html file python**‑Funktionalität in jedem Projekt verfügbar.

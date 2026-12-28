@@ -42,7 +42,7 @@ url: /ru/python/general/convert-html-to-png-complete-python-guide/
 Перед тем как начать, убедитесь, что у вас есть:
 
 - Python 3.8+ установлен (код работает на Windows, macOS и Linux)
-- пакет `aspose.html` — его можно установить с помощью `pip install aspose-html`
+- пакет `aspose.html` — его можно установить с помощью `pip install aspose-html-net`
 - Простой HTML‑файл, который вы хотите преобразовать (мы назовём его `input.html`)
 
 Никаких дополнительных системных зависимостей, никаких безголовых браузеров. Только чистый Python.

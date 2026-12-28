@@ -66,7 +66,7 @@ url: /ko/python/general/how-to-save-html-as-pdf-with-aspose-html-for-python/
 
 * Python 3.8 이상 설치됨.
 * 활성 Aspose.HTML for Python 라이선스(또는 임시 평가 키) 보유.
-* `pip install aspose-html` 로 설치된 `aspose-html` 패키지.
+* `pip install aspose-html-net` 로 설치된 `aspose-html` 패키지.
 * 변환하려는 HTML 파일의 로컬 복사본(튜토리얼에서는 `huge.html`을 예시로 사용).
 
 > **팁:** 특히 큰 파일을 테스트할 때 경로 처리를 간소화하려면 HTML 파일과 출력 PDF를 동일한 디렉터리에 보관하세요.

@@ -56,7 +56,7 @@ Az alábbi szakaszokban láthatod a teljes, futtatható szkriptet, megértheted,
 
 - Python 3.8 vagy újabb telepítve  
 - Aktív Aspose.HTML for Python licenc (vagy ingyenes próba)  
-- Az `aspose-html` csomag telepítve (`pip install aspose-html`)  
+- Az `aspose-html` csomag telepítve (`pip install aspose-html-net`)  
 - Egy mappa, amely tartalmazza a konvertálni kívánt HTML fájlt (pl. `big.html`)  
 
 Ezek a követelmények biztosítják, hogy a kód Windows, macOS vagy Linux rendszeren extra konfiguráció nélkül fusson.
@@ -67,7 +67,7 @@ Először telepítsd a könyvtárat, és importáld azokat az osztályokat, amel
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the essential Aspose.HTML classes
 from aspose.html import Converter, HTMLDocument, ResourceHandlingOptions

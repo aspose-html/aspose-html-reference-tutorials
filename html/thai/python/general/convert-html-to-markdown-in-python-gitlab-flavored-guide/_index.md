@@ -68,7 +68,7 @@ url: /th/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide
 ## ขั้นตอนที่ 1: ติดตั้ง Aspose.HTML for Python
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **เคล็ดลับ:** หากคุณทำงานภายใน virtual environment (แนะนำอย่างยิ่ง), ให้เปิดใช้งานก่อนรัน `pip install`. จะช่วยให้แพคเกจของคุณแยกจาก site‑packages ระดับระบบ

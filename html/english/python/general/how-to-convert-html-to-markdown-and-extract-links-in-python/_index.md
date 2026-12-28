@@ -64,7 +64,7 @@ The guide covers everything you need: required packages, loading HTML from diffe
 You can install the library with:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Use a virtual environment to keep dependencies isolated.

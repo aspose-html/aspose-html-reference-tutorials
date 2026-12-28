@@ -67,7 +67,7 @@ url: /zh/python/general/convert-html-to-pdf-export-html-as-pdf-with-a-complete-p
 在 Python 中最简便的 *convert html to pdf* 方法是使用 **Aspose.HTML for Python via .NET** 包。它能够处理 CSS、JavaScript，甚至外部资源如图片。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **小技巧：** 如果你在公司代理后面，向命令添加 `--proxy http://your-proxy:port`。

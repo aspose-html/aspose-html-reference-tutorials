@@ -69,7 +69,7 @@ Python プロジェクトで **Aspose HTML ライセンスを適用** する必�
 ## 前提条件
 
 - Python 3.8 以上がインストールされていること。
-- `pip install aspose-html` で **Aspose.HTML for .NET** パッケージがインストールされていること。
+- `pip install aspose-html-net` で **Aspose.HTML for .NET** パッケージがインストールされていること。
 - 有効な Aspose.HTML ライセンスファイル (`Aspose.HTML.Python.via.NET.lic`) があること。
 - Python のインポートシステムに関する基本的な知識があること。
 

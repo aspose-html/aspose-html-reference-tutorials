@@ -57,7 +57,7 @@ url: /ar/python/general/create-svg-document-full-guide-to-embedding-saving-extra
 ## المتطلبات المسبقة
 
 - Python 3.8+ مثبت  
-- حزمة `aspose.html` (`pip install aspose-html`)  
+- حزمة `aspose.html` (`pip install aspose-html-net`)  
 - إلمام أساسي بترميز SVG (مستطيل بسيط يكفي للبدء)  
 - مجلد فارغ سيحفظ فيه الملفات المُولدة (استبدل `YOUR_DIRECTORY` في الشيفرة)
 

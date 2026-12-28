@@ -53,7 +53,7 @@ Alla fine di questa guida avrai uno snippet Python pronto‑all'uso che gestisce
 ### Prerequisiti
 
 - Python 3.8 o versioni successive.
-- Pacchetto `aspose.html` (installalo tramite `pip install aspose-html`).
+- Pacchetto `aspose.html` (installalo tramite `pip install aspose-html-net`).
 - Una cartella in cui puoi scrivere (sostituisci `YOUR_DIRECTORY` nel codice con un percorso reale).
 
 Se hai questi requisiti, immergiamoci.

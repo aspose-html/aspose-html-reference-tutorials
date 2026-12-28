@@ -80,7 +80,7 @@ url: /zh/python/general/how-to-save-html-document-with-resource-limits-complete-
 ### 前置条件
 
 - 已安装 Python 3.8 或更高版本。  
-- Aspose.HTML for Python 包（`pip install aspose-html`）。  
+- Aspose.HTML for Python 包（`pip install aspose-html-net`）。  
 - 本地已有待处理的 HTML 文件（例如 `big_site.html`）。  
 - 基本的 Python 脚本编写经验（不需要高级知识）。
 
@@ -223,7 +223,7 @@ Saved limited HTML to 'YOUR_DIRECTORY/big_site_limited.html' with max depth 3.
 | **循环导入** | CSS A 导入 B，B 又导入 A，导致无限循环。 | Aspose.HTML 能检测循环，但将 `max_handling_depth` 设低（如 2）可防止无限处理。 |
 | **嵌入的图片体积过大** | 若后续开启 `opts.embed_images = True`，大图片会膨胀文件大小。 | 在嵌入前先压缩或缩小图片，或保持外部引用。 |
 | **路径分隔符错误** | 在 Windows 上使用反斜杠 (`\`) 而未加原始字符串导致转义错误。 | 使用原始字符串 (`r"C:\path\file.html"`) 或正斜杠 (`/`)。 |
-| **版本不匹配** | 旧版 Aspose.HTML 不支持 `max_handling_depth`。 | 通过 `pip install --upgrade aspose-html` 升级。 |
+| **版本不匹配** | 旧版 Aspose.HTML 不支持 `max_handling_depth`。 | 通过 `pip install --upgrade aspose-html-net` 升级。 |
 
 ### 何时提升 `max_handling_depth`
 

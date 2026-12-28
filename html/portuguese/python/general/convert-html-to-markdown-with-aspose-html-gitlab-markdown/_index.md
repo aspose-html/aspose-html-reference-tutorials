@@ -47,7 +47,7 @@ Muitos desenvolvedores automatizam a geração de relatórios, pipelines de docu
 Antes de começar, certifique‑se de que você tem:
 
 * Python 3.8 ou mais recente instalado.  
-* O pacote `aspose.html` (`pip install aspose-html`).  
+* O pacote `aspose.html` (`pip install aspose-html-net`).  
 * Acesso ao arquivo HTML que você deseja processar.  
 * Familiaridade básica com Python e manipulação do DOM HTML.
 

@@ -71,7 +71,7 @@ HTMLを**DOCXに変換**したいけど、Pythonでのやり方が分からな�
 まずは PyPI からパッケージをインストールします。ターミナル（またはコマンドプロンプト）を開き、以下を実行してください。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** `python -m venv venv` で仮想環境を作成すると、依存関係をプロジェクトごとに分離できます。他のプロジェクトとのバージョン衝突を防げます。

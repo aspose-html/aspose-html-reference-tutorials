@@ -59,7 +59,7 @@ HTML을 **Markdown으로 변환**하면서 불필요한 태그를 모두 가져�
 시작하기 전에 다음이 준비되어 있어야 합니다:
 
 - Python 3.9+ (예제는 Aspose.HTML for Python 라이브러리를 사용하지만, 개념은 유사한 API에 모두 적용됩니다)
-- `aspose.html` 패키지 설치 (`pip install aspose-html`)
+- `aspose.html` 패키지 설치 (`pip install aspose-html-net`)
 - 샘플 HTML 파일(`sample.html`이라고 부르겠습니다)을 참조 가능한 폴더에 배치
 - 원하는 텍스트 편집기 또는 IDE
 

@@ -71,7 +71,7 @@ Aan het einde van deze tutorial kun je een één‑regelige script uitvoeren dat
 | Vereiste | Reden |
 |----------|-------|
 | Python ≥ 3.8 | Vereist voor het Aspose.HTML Python‑pakket. |
-| `aspose.html` package | Biedt `HTMLDocument`, `MarkdownSaveOptions` en `Converter`. Installeer met `pip install aspose-html`. |
+| `aspose.html` package | Biedt `HTMLDocument`, `MarkdownSaveOptions` en `Converter`. Installeer met `pip install aspose-html-net`. |
 | Een HTML‑bronbestand (bijv. `article.html`) | Het bestand dat je wilt converteren. |
 | Schrijfrechten voor de doelmap | Het script maakt `article.md` aan. |
 
@@ -80,7 +80,7 @@ Aan het einde van deze tutorial kun je een één‑regelige script uitvoeren dat
 ## Installeer het Aspose.HTML Python‑pakket
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Het pakket bevat de native binaries voor Windows, macOS en Linux, dus er zijn geen extra systeem‑bibliotheken nodig.

@@ -87,7 +87,7 @@ Jedynymi wymaganiami wstępnymi są środowisko Python 3 oraz plik licencji As
 Możesz zainstalować SDK przy pomocy pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ---

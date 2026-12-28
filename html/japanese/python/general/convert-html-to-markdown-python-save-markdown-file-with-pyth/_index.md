@@ -54,7 +54,7 @@ url: /ja/python/general/convert-html-to-markdown-python-save-markdown-file-with-
 始める前に、以下が揃っていることを確認してください。
 
 * Python 3.8 以上がインストールされていること。
-* `aspose-html` パッケージ（`pip install aspose-html`） – 実際に変換処理を行うライブラリです。
+* `aspose-html` パッケージ（`pip install aspose-html-net`） – 実際に変換処理を行うライブラリです。
 * 生成された Markdown ファイルを保存する書き込み可能なフォルダー（ここでは `YOUR_DIRECTORY` と呼びます）。
 
 これらがすでに揃っているなら、続行しましょう。

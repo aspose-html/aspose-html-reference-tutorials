@@ -66,7 +66,7 @@ url: /el/python/general/how-to-convert-html-to-markdown-and-extract-links-in-pyt
 Μπορείτε να εγκαταστήσετε τη βιβλιοθήκη με:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Συμβουλή:** Χρησιμοποιήστε ένα εικονικό περιβάλλον για να διατηρήσετε τις εξαρτήσεις απομονωμένες.

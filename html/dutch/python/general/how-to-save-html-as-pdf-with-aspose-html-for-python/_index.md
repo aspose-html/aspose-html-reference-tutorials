@@ -68,7 +68,7 @@ In deze gids leer je hoe je **HTML naar PDF converteert**, resource handling con
 
 * Python 3.8 of nieuwer geïnstalleerd.
 * Een actieve Aspose.HTML voor Python‑licentie (of een tijdelijke evaluatiesleutel).
-* Het `aspose-html`‑pakket geïnstalleerd via `pip install aspose-html`.
+* Het `aspose-html`‑pakket geïnstalleerd via `pip install aspose-html-net`.
 * Een lokale kopie van het HTML‑bestand dat je wilt converteren (de tutorial gebruikt `huge.html` als placeholder).
 
 > **Pro tip:** Houd het HTML‑bestand en de output‑PDF in dezelfde map om pad‑beheer te vereenvoudigen, vooral bij het testen van grote bestanden.

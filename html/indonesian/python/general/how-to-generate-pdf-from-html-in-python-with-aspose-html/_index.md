@@ -72,7 +72,7 @@ Sebelum memulai, pastikan Anda memiliki:
 Aspose.HTML untuk Python didistribusikan melalui PyPI. Instal dengan `pip`:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paket ini menyertakan modul `aspose.html` dan semua binari native yang diperlukan untuk rendering. Menginstalnya sekali sudah cukup untuk setiap proyek yang menargetkan interpreter Python yang sama.

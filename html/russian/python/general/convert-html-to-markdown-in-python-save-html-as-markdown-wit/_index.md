@@ -43,7 +43,7 @@ url: /ru/python/general/convert-html-to-markdown-in-python-save-html-as-markdown
 ## Что понадобится
 
 - Python 3.8+ (пакет Aspose.HTML работает на любой поддерживаемой версии)
-- библиотека `aspose.html`, установленная командой `pip install aspose-html`
+- библиотека `aspose.html`, установленная командой `pip install aspose-html-net`
 - базовое понимание функций Python и файловых путей
 - (Опционально) виртуальное окружение для изоляции зависимостей
 

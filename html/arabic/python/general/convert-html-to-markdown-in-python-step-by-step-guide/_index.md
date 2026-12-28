@@ -48,7 +48,7 @@ url: /ar/python/general/convert-html-to-markdown-in-python-step-by-step-guide/
 المتطلبات المسبقة:
 
 * Python 3.8 أو أحدث.  
-* Aspose.HTML للبايثون عبر .NET (تثبيت باستخدام `pip install aspose-html`).  
+* Aspose.HTML للبايثون عبر .NET (تثبيت باستخدام `pip install aspose-html-net`).  
 * ملف ترخيص Aspose.HTML صالح (اختياري لكن يُنصح به للإنتاج).  
 
 ---

@@ -48,7 +48,7 @@ Než začnete, ujistěte se, že máte:
 * Balíček `aspose.html` (nebo jakákoli kompatibilní knihovna, která poskytuje `HTMLDocument`, `MarkdownSaveOptions` a `Converter`). Nainstalujte jej pomocí:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * HTML soubor, který chcete převést, např. `doc.html` umístěný ve složce, na kterou můžete odkazovat.

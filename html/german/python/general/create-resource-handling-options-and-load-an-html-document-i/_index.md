@@ -63,7 +63,7 @@ In diesem Tutorial lernen Sie **wie man HTML‑Dokumentdateien** mit Aspose.HTML
 Bevor Sie beginnen, stellen Sie sicher, dass Sie Folgendes haben:
 
 - Python 3.8 oder neuer installiert.
-- Das `aspose-html`‑Paket (Installation mit `pip install aspose-html`).
+- Das `aspose-html`‑Paket (Installation mit `pip install aspose-html-net`).
 - Eine lokale HTML‑Datei (z. B. `big_page.html`), die Sie testen möchten.
 - Grundlegende Kenntnisse in Python und HTML‑Ressourcen‑Laden.
 

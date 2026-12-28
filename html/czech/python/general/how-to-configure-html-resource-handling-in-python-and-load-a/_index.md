@@ -44,7 +44,7 @@ Zpracování HTML často zahrnuje externí zdroje, jako jsou obrázky, CSS nebo 
 Než začnete, ujistěte se, že máte:
 
 - Python 3.8 nebo novější nainstalovaný.
-- Balíček `aspose.html` (nainstalujete pomocí `pip install aspose-html`).
+- Balíček `aspose.html` (nainstalujete pomocí `pip install aspose-html-net`).
 - Vstupní HTML soubor umístěný v známém adresáři (např. `YOUR_DIRECTORY/input.html`).
 
 Tyto předpoklady zajišťují, že kód poběží bez dalšího nastavení.
@@ -167,7 +167,7 @@ Tyto varianty vám umožní jemně doladit **configure html resource handling** 
 
 ## Kontrolní seznam řešení problémů
 
-- **ImportError** – Ověřte, že je `aspose-html` nainstalováno (`pip install aspose-html`).
+- **ImportError** – Ověřte, že je `aspose-html` nainstalováno (`pip install aspose-html-net`).
 - **FileNotFoundError** – Zkontrolujte, že `input_path` ukazuje na existující soubor.
 - **Neočekávaná ztráta zdrojů** – Pokud zdroje zmizí, zvyšte `max_handling_depth` nebo povolte konkrétní příznaky `handle_*`.
 - **Obavy o výkon** – Snižte hloubku nebo vypněte zbytečné zpracovatele (např. JavaScript) pro zrychlení zpracování.

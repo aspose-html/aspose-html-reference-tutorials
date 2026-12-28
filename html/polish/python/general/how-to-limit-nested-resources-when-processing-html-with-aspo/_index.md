@@ -95,7 +95,7 @@ Poniżej znajduje się kompletny, gotowy do uruchomienia przykład, który demon
 # ---------------------------------------------------------
 # Step 0: Install the Aspose.HTML package (if not already)
 # ---------------------------------------------------------
-# pip install aspose-html
+# pip install aspose-html-net
 
 # ---------------------------------------------------------
 # Step 1: Import the required classes

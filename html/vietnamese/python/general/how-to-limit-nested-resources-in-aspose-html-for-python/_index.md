@@ -29,7 +29,7 @@ schemas:
   steps:
   - name: Prerequisites
     text: '* Python 3.8 or newer. * Aspose.HTML for Python installed (`pip install
-      aspose-html`). * A local HTML file that includes multiple levels of linked resources
+      aspose-html-net`). * A local HTML file that includes multiple levels of linked resources
       (e.g., CSS → @import → more CSS).'
   - name: Common patterns that trigger recursion
     text: '| Pattern | Why it recurses | How the depth limit helps | |---------|----------------|---------------------------|
@@ -67,7 +67,7 @@ Trong các phần sau, bạn sẽ hiểu tại sao việc giới hạn tài nguy
 ### Yêu cầu trước
 
 * Python 3.8 hoặc mới hơn.
-* Aspose.HTML cho Python đã được cài đặt (`pip install aspose-html`).
+* Aspose.HTML cho Python đã được cài đặt (`pip install aspose-html-net`).
 * Một tệp HTML cục bộ có chứa nhiều cấp độ tài nguyên liên kết (ví dụ: CSS → @import → CSS khác).
 
 ---

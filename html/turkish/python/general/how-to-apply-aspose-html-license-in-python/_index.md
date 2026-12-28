@@ -72,7 +72,7 @@ Lisansı uygulamak, HTML'den PDF'ye dönüşüm veya DOM manipülasyonu gibi Asp
 Başlamadan önce şunların yüklü olduğundan emin olun:
 
 - Python 3.8 veya daha yeni bir sürüm.
-- `pip install aspose-html` komutuyla **Aspose.HTML for .NET** paketinin kurulmuş olması.
+- `pip install aspose-html-net` komutuyla **Aspose.HTML for .NET** paketinin kurulmuş olması.
 - Geçerli bir Aspose.HTML lisans dosyası (`Aspose.HTML.Python.via.NET.lic`).
 - Python'un içe aktarma sistemine temel aşinalık.
 

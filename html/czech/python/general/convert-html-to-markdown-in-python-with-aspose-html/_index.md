@@ -45,7 +45,7 @@ V tomto tutoriálu projdeme kompletním, spustitelným příkladem, který ukazu
 ## Co budete potřebovat
 
 - Python 3.8+ (kód funguje na 3.9, 3.10 a novějších)
-- balíček `aspose.html` – nainstalujte jej pomocí `pip install aspose-html`
+- balíček `aspose.html` – nainstalujte jej pomocí `pip install aspose-html-net`
 - Textový editor nebo IDE (VS Code, PyCharm nebo i dobrý staromódní poznámkový blok)
 
 To je vše. Žádné externí služby, žádné nečisté regulární výrazy. Pojďme rovnou kód.
@@ -55,7 +55,7 @@ To je vše. Žádné externí služby, žádné nečisté regulární výrazy. P
 Nejprve si stáhněte knihovnu z PyPI. Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Po instalaci importujte třídy, které budeme potřebovat:

@@ -72,7 +72,7 @@ Devasa bir HTML raporuna bakıp bunun nasıl düzenli bir PDF'e dönüşeceğini
 İlk olarak, kütüphaneyi PyPI'dan alın. Bir terminal açın ve çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Sanal ortam (virtual environment) kullanıyorsanız (şiddetle tavsiye edilir), kurulumdan önce onu etkinleştirin. Bu, projenizin düzenli kalmasını sağlar ve diğer paketlerle çakışmayı önler.

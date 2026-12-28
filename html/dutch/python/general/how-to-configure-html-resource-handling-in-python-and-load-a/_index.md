@@ -45,7 +45,7 @@ Het verwerken van HTML omvat vaak externe resources zoals afbeeldingen, CSS‑ o
 Zorg ervoor dat je het volgende hebt voordat je begint:
 
 - Python 3.8 of nieuwer geïnstalleerd.
-- `aspose.html`‑pakket (installeren met `pip install aspose-html`).
+- `aspose.html`‑pakket (installeren met `pip install aspose-html-net`).
 - Een invoer‑HTML‑bestand in een bekende map (bijv. `YOUR_DIRECTORY/input.html`).
 
 Deze voorvereisten zorgen ervoor dat de code zonder extra configuratie draait.
@@ -168,7 +168,7 @@ Deze variaties laten je **configure html resource handling** fijn afstemmen voor
 
 ## Checklist voor probleemoplossing
 
-- **ImportError** – Controleer of `aspose-html` is geïnstalleerd (`pip install aspose-html`).
+- **ImportError** – Controleer of `aspose-html` is geïnstalleerd (`pip install aspose-html-net`).
 - **FileNotFoundError** – Controleer of `input_path` naar een bestaand bestand wijst.
 - **Onverwacht verlies van resources** – Als resources verdwijnen, verhoog `max_handling_depth` of schakel specifieke `handle_*`‑vlaggen in.
 - **Prestatie‑zorgen** – Verlaag de diepte of schakel onnodige handlers uit (bijv. JavaScript) om de verwerking te versnellen.

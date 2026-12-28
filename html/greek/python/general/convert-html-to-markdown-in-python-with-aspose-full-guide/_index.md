@@ -74,7 +74,7 @@ url: /el/python/general/convert-html-to-markdown-in-python-with-aspose-full-guid
 Πριν τρέξει οποιοσδήποτε κώδικας, χρειάζεστε το πακέτο Aspose HTML. Ο πιο απλός τρόπος είναι μέσω `pip`:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *Συμβουλή:* Αν εργάζεστε σε εικονικό περιβάλλον (συνιστάται έντονα), ενεργοποιήστε το πρώτα—αυτό διατηρεί τις εξαρτήσεις σας τακτοποιημένες και αποτρέπει συγκρούσεις εκδόσεων.

@@ -98,7 +98,7 @@ Hướng dẫn giả định bạn đã cài đặt Python 3.8+ và có kiến
 Cài đặt thư viện bằng:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Chuyển đổi HTML sang Markdown với Aspose.HTML

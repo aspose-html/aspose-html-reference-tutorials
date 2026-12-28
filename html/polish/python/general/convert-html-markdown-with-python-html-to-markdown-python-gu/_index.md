@@ -57,12 +57,12 @@ Konwertowanie HTML do Markdown jest powszechnym zadaniem, gdy potrzebujesz lekki
 | Wymaganie | Dlaczego jest ważne |
 |-------------|----------------|
 | Python 3.8+ | Aspose.HTML SDK jest przeznaczony dla nowoczesnych środowisk Python. |
-| `aspose-html` package | Dostarcza `HTMLDocument`, `Converter` i `MarkdownSaveOptions`. Zainstaluj go poleceniem `pip install aspose-html`. |
+| `aspose-html` package | Dostarcza `HTMLDocument`, `Converter` i `MarkdownSaveOptions`. Zainstaluj go poleceniem `pip install aspose-html-net`. |
 | Plik HTML do konwersji | Źródłowa treść, którą przekształcisz w Markdown. |
 | Uprawnienia zapisu do folderu wyjściowego | Wymagane do zapisania wygenerowanego pliku `.md`. |
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Użyj wirtualnego środowiska (`python -m venv venv`), aby utrzymać zależności w izolacji.

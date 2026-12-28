@@ -66,7 +66,7 @@ Mielőtt belevágnál, győződj meg róla, hogy:
 * Az `aspose.html` csomag (vagy bármely könyvtár, amely biztosítja a `HTMLDocument`, `MarkdownSaveOptions` és `Converter` osztályokat). Telepítsd a következővel:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * Egy minta HTML fájl (`sample.html`) egy olyan könyvtárban, amelyre hivatkozhatsz, például `YOUR_DIRECTORY/`.

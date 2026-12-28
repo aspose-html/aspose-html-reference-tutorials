@@ -65,7 +65,7 @@ Anda juga akan belajar **cara mengonversi HTML** dengan kontrol detail atas pena
 ## Apa yang Anda butuhkan
 
 - Python 3.9 atau lebih baru  
-- `aspose-html` package (`pip install aspose-html`)  
+- `aspose-html` package (`pip install aspose-html-net`)  
 - File HTML lokal (misalnya, `large_page.html`) yang ingin Anda ubah  
 
 Tidak diperlukan alat build tambahan atau konverter eksternal.

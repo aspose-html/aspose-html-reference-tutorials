@@ -29,7 +29,7 @@ schemas:
   steps:
   - name: Prerequisites
     text: '- Python 3.6+ (the code works on 3.8, 3.10, and even 3.11). - The `aspose.html`
-      package installed (`pip install aspose-html`). - A valid `license.lic` file
+      package installed (`pip install aspose-html-net`). - A valid `license.lic` file
       placed under `your_package/resources/`. - Basic familiarity with packaging a
       Python module (i.e., `setup.py` or `pyproject.toml`).'
   - name: Why `pkgutil.get_data`?
@@ -91,7 +91,7 @@ In questo tutorial percorreremo un esempio concreto: caricare una licenza Aspose
 ### Prerequisiti
 
 - Python 3.6+ (il codice funziona su 3.8, 3.10 e anche 3.11).
-- Il pacchetto `aspose.html` installato (`pip install aspose-html`).
+- Il pacchetto `aspose.html` installato (`pip install aspose-html-net`).
 - Un file `license.lic` valido posizionato in `your_package/resources/`.
 - Familiarità di base con il packaging di un modulo Python (cioè `setup.py` o `pyproject.toml`).
 

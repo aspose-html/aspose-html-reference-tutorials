@@ -68,7 +68,7 @@ url: /zh/python/general/how-to-rasterize-svg-in-python-complete-guide/
 
 - Python 3.8 或更高版本（该库支持 3.6+）
 - 可通过 pip 安装的 **Aspose.HTML for Python via .NET** 副本  
-  (`pip install aspose-html`) —— 这是唯一的外部依赖。
+  (`pip install aspose-html-net`) —— 这是唯一的外部依赖。
 - 你想要光栅化的 SVG 文件（任何矢量图形均可）。
 
 就是这么简单。无需大型图像处理套件，也不需要外部 CLI 工具。只需 Python 和一个包。
@@ -81,7 +81,7 @@ url: /zh/python/general/how-to-rasterize-svg-in-python-complete-guide/
 
 ```python
 # Install via pip (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the necessary Aspose.HTML classes
 from aspose.html import SVGDocument, ImageSaveOptions

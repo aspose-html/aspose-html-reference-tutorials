@@ -68,7 +68,7 @@ HTML을 프로그래밍 방식으로 다루는 것은 웹 콘텐츠를 스크래
 Aspose.HTML 패키지는 다음과 같이 설치할 수 있습니다:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **팁:** `python -c "import aspose.html"` 명령을 실행하여 설치를 확인하세요; 오류가 없으면 패키지가 준비된 것입니다.

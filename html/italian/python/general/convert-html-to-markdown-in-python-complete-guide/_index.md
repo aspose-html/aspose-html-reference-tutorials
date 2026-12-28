@@ -89,7 +89,7 @@ Prima di tutto. Abbiamo bisogno della libreria Aspose.HTML che alimenta il motor
 ```bash
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Mantieni le dipendenze in un `requirements.txt` così potrai ricreare l’ambiente in seguito:

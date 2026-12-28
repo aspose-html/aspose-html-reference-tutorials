@@ -45,7 +45,7 @@ url: /ar/python/general/how-to-limit-nested-resources-with-aspose-html-for-pytho
 قبل أن تبدأ، تأكد من وجود ما يلي:
 
 * Python 3.8 أو أحدث مثبت.
-* حزمة **Aspose.HTML للبايثون عبر .NET** (`aspose.html`) مثبتة (`pip install aspose-html`).
+* حزمة **Aspose.HTML للبايثون عبر .NET** (`aspose.html`) مثبتة (`pip install aspose-html-net`).
 * نسخة محلية من ملف HTML الذي تريد تحميله (مثال: `large_page.html`).
 * إلمام أساسي بمعالجة الاستثناءات في بايثون.
 
@@ -54,7 +54,7 @@ url: /ar/python/general/how-to-limit-nested-resources-with-aspose-html-for-pytho
 أولاً، قم بتثبيت المكتبة إذا لم تكن قد فعلت ذلك بالفعل:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ثم استورد الفئات التي ستستخدمها. فئة `ResourceHandlingOptions` هي المفتاح لـ **تحديد حد للموارد المتداخلة**، بينما تقوم `HTMLDocument` بعملية التحميل الفعلية.

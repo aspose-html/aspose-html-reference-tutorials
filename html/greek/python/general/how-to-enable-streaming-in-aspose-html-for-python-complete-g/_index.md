@@ -39,7 +39,7 @@ url: /el/python/general/how-to-enable-streaming-in-aspose-html-for-python-comple
 ## Προαπαιτούμενα
 
 - Python 3.8+ (η τελευταία σειρά 3.x προτιμάται)  
-- `aspose.html` package installed (`pip install aspose-html`)  
+- `aspose.html` package installed (`pip install aspose-html-net`)  
 - Μια μέτρια ποσότητα χώρου στο δίσκο για τα αρχεία εισόδου και εξόδου  
 
 Αν τα έχετε, ας βουτήξουμε.
@@ -51,7 +51,7 @@ url: /el/python/general/how-to-enable-streaming-in-aspose-html-for-python-comple
 Πριν τρέξει οποιοσδήποτε κώδικας, χρειάζεστε τη βιβλιοθήκη. Ανοίξτε ένα τερματικό και πληκτρολογήστε:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Στη συνέχεια εισάγετε τις κλάσεις που θα χρησιμοποιήσουμε:

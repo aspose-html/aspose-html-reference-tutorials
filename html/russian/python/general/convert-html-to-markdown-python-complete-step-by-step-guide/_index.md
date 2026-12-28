@@ -72,7 +72,7 @@ url: /ru/python/general/convert-html-to-markdown-python-complete-step-by-step-gu
 Первым делом: установить пакет Aspose.HTML. Откройте терминал и выполните:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Установщик загрузит основные бинарные файлы и обёртку для Python, так что вы сможете импортировать библиотеку в свой скрипт.

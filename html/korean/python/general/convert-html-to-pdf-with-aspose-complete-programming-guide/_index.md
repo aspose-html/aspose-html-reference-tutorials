@@ -92,7 +92,7 @@ HTML 페이지에 포함된 이미지를 잃지 않고 **HTML을 PDF로 변환**
 ```bash
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 가상 환경을 격리된 상태로 유지하면 이후 다른 PDF 라이브러리를 추가할 때 버전 충돌을 방지할 수 있습니다.

@@ -54,7 +54,7 @@ url: /ru/python/general/load-svg-file-python-complete-guide-to-export-embed-conv
 ### Prerequisites
 
 - Python 3.8 или новее.
-- Пакет `aspose.html` (устанавливается через `pip install aspose-html`).
+- Пакет `aspose.html` (устанавливается через `pip install aspose-html-net`).
 - Папка, в которую можно записывать файлы (замените `YOUR_DIRECTORY` в коде на реальный путь).
 
 Если у вас есть всё перечисленное, приступим.

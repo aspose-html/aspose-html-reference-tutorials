@@ -45,7 +45,7 @@ Trong tutorial này chúng ta sẽ đi qua một ví dụ hoàn chỉnh, có th�
 ## Những gì bạn cần
 
 - Python 3.8+ (mã chạy trên 3.9, 3.10 và các phiên bản mới hơn)
-- Gói `aspose.html` – cài đặt bằng `pip install aspose-html`
+- Gói `aspose.html` – cài đặt bằng `pip install aspose-html-net`
 - Một trình soạn thảo văn bản hoặc IDE (VS Code, PyCharm, hoặc thậm chí là notepad truyền thống)
 
 Đó là tất cả. Không có dịch vụ bên ngoài, không có regex rối rắm. Hãy bắt đầu ngay vào mã.
@@ -55,7 +55,7 @@ Trong tutorial này chúng ta sẽ đi qua một ví dụ hoàn chỉnh, có th�
 Đầu tiên, tải thư viện từ PyPI. Mở terminal và chạy:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Sau khi cài đặt xong, import các lớp chúng ta sẽ cần:

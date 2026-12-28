@@ -57,7 +57,7 @@ url: /ko/python/general/create-svg-document-full-guide-to-embedding-saving-extra
 ## Prerequisites
 
 - Python 3.8+ 설치  
-- `aspose.html` 패키지 (`pip install aspose-html`)  
+- `aspose.html` 패키지 (`pip install aspose-html-net`)  
 - SVG 마크업에 대한 기본 이해 (사각형 하나만 있으면 시작 가능)  
 - 생성된 파일이 저장될 빈 폴더 (`코드`에서 `YOUR_DIRECTORY`를 교체)
 

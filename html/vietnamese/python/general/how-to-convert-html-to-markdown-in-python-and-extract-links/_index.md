@@ -46,13 +46,13 @@ Nếu bạn cần **convert HTML to markdown** trong Python, hướng dẫn này
 
 * Python 3.8 hoặc mới hơn đã được cài đặt.  
 * Một giấy phép Aspose.HTML for Python đang hoạt động (bản dùng thử miễn phí hoạt động cho việc đánh giá).  
-* `pip install aspose-html` để cài đặt SDK.  
+* `pip install aspose-html-net` để cài đặt SDK.  
 * Một tệp HTML mẫu (`sample.html`) nằm trong thư mục bạn có thể tham chiếu.  
 
 Nếu bạn chưa cài đặt SDK, hãy chạy:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Bước 1: Tải tài liệu HTML bạn muốn chuyển đổi

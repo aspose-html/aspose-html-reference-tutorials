@@ -57,7 +57,7 @@ Zanim rozpoczniesz, upewnij się, że masz:
 Otwórz terminal i uruchom następujące polecenie:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Pakiet `aspose-html` zawiera wszystkie natywne biblioteki potrzebne do renderowania wysokiej jakości, więc nie są wymagane dodatkowe zależności systemowe.

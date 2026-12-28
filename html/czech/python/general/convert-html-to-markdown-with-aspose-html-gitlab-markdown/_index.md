@@ -45,7 +45,7 @@ Mnoho vývojářů automatizuje generování reportů, dokumentační pipeline n
 ## Požadavky
 
 * Nainstalovaný Python 3.8 nebo novější.
-* Balíček `aspose.html` (`pip install aspose-html`).
+* Balíček `aspose.html` (`pip install aspose-html-net`).
 * Přístup k HTML souboru, který chcete zpracovat.
 * Základní znalost Pythonu a manipulace s HTML DOM.
 

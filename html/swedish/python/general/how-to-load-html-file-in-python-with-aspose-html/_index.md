@@ -72,7 +72,7 @@ Att arbeta med HTML i Python stannar ofta vid att parsra strängar. Genom att an
 ## Steg 1: Installera Aspose.HTML för Python
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paketet innehåller namnutrymmet `aspose.html` som används genom hela guiden. Att installera det en gång gör **load html file python**‑funktionen tillgänglig i alla projekt.

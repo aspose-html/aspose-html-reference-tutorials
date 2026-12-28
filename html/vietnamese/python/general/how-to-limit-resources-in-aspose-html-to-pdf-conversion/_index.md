@@ -76,7 +76,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 
 - Python 3.8+ được cài đặt (mã sử dụng thư viện chính thức Aspose.HTML cho Python).
 - Giấy phép Aspose.HTML cho Python hoặc một key đánh giá hợp lệ.
-- Gói `aspose-html` đã được cài (`pip install aspose-html`).
+- Gói `aspose-html` đã được cài (`pip install aspose-html-net`).
 - Một file HTML mẫu (`complex_page.html`) tham chiếu tới CSS/JS/hình ảnh bên ngoài—điều mà thường gây ra đệ quy tài nguyên sâu.
 
 Đó là tất cả—không cần framework nặng, không cần Docker. Chỉ cần Python thuần và Aspose.
@@ -86,7 +86,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 Đầu tiên, lấy thư viện từ PyPI. Mở terminal và chạy:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Sử dụng môi trường ảo (`python -m venv venv`) để các phụ thuộc của dự án luôn gọn gàng.

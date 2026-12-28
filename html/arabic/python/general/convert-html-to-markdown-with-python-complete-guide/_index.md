@@ -97,7 +97,7 @@ url: /ar/python/general/convert-html-to-markdown-with-python-complete-guide/
 أولًا، تحتاج إلى **مكتبة python html markdown** التي تقوم بعملية التحويل. الحزمة موزعة عبر `pip` وتغلف محرك Aspose.HTML القوي على .NET.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **لماذا هذه الخطوة مهمة:** بدون المكتبة، سيتعين عليك كتابة محلل HTML خاص بك، وهو أمر عرضة للأخطاء ويستغرق وقتًا طويلاً. Aspose يتعامل مع الحالات الخاصة مثل الجداول المتداخلة، الأنماط المضمنة، والعلامات غير الصحيحة مباشرةً.

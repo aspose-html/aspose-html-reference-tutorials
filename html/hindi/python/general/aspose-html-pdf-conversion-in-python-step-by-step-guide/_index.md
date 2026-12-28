@@ -84,7 +84,7 @@ url: /hi/python/general/aspose-html-pdf-conversion-in-python-step-by-step-guide/
 सबसे पहले, आपको लाइब्रेरी चाहिए। आधिकारिक पैकेज PyPI पर उपलब्ध है, इसलिए एक साधा `pip` कमांड काम कर देगा:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **प्रो टिप:** वर्चुअल एन्वायरनमेंट के अंदर कमांड चलाएँ ताकि डिपेंडेंसीज़ साफ़ रहें। अगर आप इसे भूल जाते हैं, तो बाद में संस्करण टकराव हो सकता है।

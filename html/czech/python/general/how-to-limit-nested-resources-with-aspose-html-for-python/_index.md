@@ -47,7 +47,7 @@ Tento tutoriál pokrývá vše, co potřebujete vědět: požadované importy, v
 Než začnete, ujistěte se, že máte:
 
 * Python 3.8 nebo novější nainstalovaný.
-* Balíček **Aspose.HTML for Python via .NET** (`aspose.html`) nainstalovaný (`pip install aspose-html`).
+* Balíček **Aspose.HTML for Python via .NET** (`aspose.html`) nainstalovaný (`pip install aspose-html-net`).
 * Lokální kopii HTML souboru, který chcete načíst (např. `large_page.html`).
 * Základní znalost zpracování výjimek v Pythonu.
 
@@ -56,7 +56,7 @@ Než začnete, ujistěte se, že máte:
 Nejprve nainstalujte knihovnu, pokud jste tak ještě neučinili:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Poté importujte třídy, které budete používat. Třída `ResourceHandlingOptions` je klíčová pro **omezení vnořených zdrojů**, zatímco `HTMLDocument` provádí samotné načtení.

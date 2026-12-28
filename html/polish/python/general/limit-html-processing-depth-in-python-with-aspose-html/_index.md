@@ -75,7 +75,7 @@ Ten samouczek pokazuje, jak skonfigurować **resource handling options**, aby og
 Biblioteka jest dystrybuowana przez PyPI. Uruchom następujące polecenie w terminalu:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Instalacja pobiera natywne pliki binarne dla bieżącej platformy, więc nie są wymagane dodatkowe pakiety systemowe.

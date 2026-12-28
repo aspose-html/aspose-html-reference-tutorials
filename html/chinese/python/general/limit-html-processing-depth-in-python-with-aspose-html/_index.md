@@ -74,7 +74,7 @@ url: /zh/python/general/limit-html-processing-depth-in-python-with-aspose-html/
 该库通过 PyPI 分发。在终端运行以下命令：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 安装过程会为当前平台拉取核心本机二进制文件，无需额外的系统依赖。

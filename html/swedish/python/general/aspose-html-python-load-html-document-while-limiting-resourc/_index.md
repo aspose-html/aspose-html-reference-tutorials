@@ -57,7 +57,7 @@ I slutet av artikeln kommer du att:
 
 | Krav | Hur man uppfyller |
 |------|-------------------|
-| Aspose.HTML för Python‑paket | `pip install aspose-html` |
+| Aspose.HTML för Python‑paket | `pip install aspose-html-net` |
 | Giltig licensfil (valfritt för utvärdering) | Placera `Aspose.Total.lic` i projektets rot eller ställ in licensen programatiskt. |
 | En HTML‑fil att testa | Spara en enkel `input.html` i en mapp du kan referera till, t.ex. `./samples/input.html`. |
 | Grundläggande Python‑kunskaper | Denna tutorial förutsätter att du kan köra ett skript från kommandoraden. |

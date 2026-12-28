@@ -58,7 +58,7 @@ Do końca artykułu będziesz w stanie:
 
 | Wymaganie | Jak spełnić |
 |-----------|-------------|
-| Pakiet Aspose.HTML dla Pythona | `pip install aspose-html` |
+| Pakiet Aspose.HTML dla Pythona | `pip install aspose-html-net` |
 | Poprawny plik licencyjny (opcjonalnie do oceny) | Umieść `Aspose.Total.lic` w katalogu głównym projektu lub ustaw licencję programowo. |
 | Plik HTML do testów | Zapisz prosty `input.html` w folderze, do którego możesz odwołać się, np. `./samples/input.html`. |
 | Podstawowa znajomość Pythona | Ten samouczek zakłada, że potrafisz uruchomić skrypt z wiersza poleceń. |

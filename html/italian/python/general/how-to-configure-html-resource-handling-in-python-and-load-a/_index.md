@@ -45,7 +45,7 @@ L'elaborazione di HTML spesso coinvolge risorse esterne come immagini, CSS o fil
 Prima di iniziare, assicurati di avere:
 
 - Python 3.8 o versioni successive installate.
-- Pacchetto `aspose.html` (installalo con `pip install aspose-html`).
+- Pacchetto `aspose.html` (installalo con `pip install aspose-html-net`).
 - Un file HTML di input situato in una directory nota (ad es., `YOUR_DIRECTORY/input.html`).
 
 Questi prerequisiti garantiscono che il codice venga eseguito senza ulteriori configurazioni.
@@ -168,7 +168,7 @@ Queste varianti ti consentono di perfezionare **configure html resource handling
 
 ## Checklist di risoluzione dei problemi
 
-- **ImportError** – Verifica che `aspose-html` sia installato (`pip install aspose-html`).
+- **ImportError** – Verifica che `aspose-html` sia installato (`pip install aspose-html-net`).
 - **FileNotFoundError** – Controlla che `input_path` punti a un file esistente.
 - **Perdita inattesa di risorse** – Se le risorse scompaiono, aumenta `max_handling_depth` o abilita i flag `handle_*` specifici.
 - **Problemi di prestazioni** – Riduci la profondità o disabilita gestori non necessari (ad es., JavaScript) per velocizzare l'elaborazione.

@@ -82,7 +82,7 @@ Başlamadan önce şunların yüklü olduğundan emin olun:
 * Dönüştürmek istediğiniz örnek HTML veya EPUB dosyaları.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **İpucu:** Bağımlılıkları izole tutmak için paketi bir sanal ortam içinde kurun.

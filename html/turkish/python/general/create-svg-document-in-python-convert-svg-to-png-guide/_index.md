@@ -51,7 +51,7 @@ source venv/bin/activate   # on Windows use `venv\Scripts\activate`
 Ardından Aspose.HTML paketini kurun:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** `aspose-html` tekerleği (wheel) tüm yerel ikili dosyaları içerir, bu yüzden ekstra sistem kütüphanelerine ihtiyacınız olmayacak.

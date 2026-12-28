@@ -71,7 +71,7 @@ Pokud máte všechny tyto položky zaškrtnuté, skvělé – pojďme na to.
 První věc, kterou potřebujete, je oficiální balíček Aspose.HTML. Ten obsahuje veškeré těžké zpracování (parsování, manipulace s CSS, vkládání obrázků), takže nemusíte znovu vymýšlet kolo.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Použijte virtuální prostředí (`python -m venv venv`), abyste udrželi závislosti oddělené od vašich globálních site‑packages. Tím se vyhnete pozdějším konfliktům verzí.

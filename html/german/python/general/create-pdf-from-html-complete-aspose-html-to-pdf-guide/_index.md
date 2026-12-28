@@ -62,7 +62,7 @@ In diesem **HTML‑zu‑PDF‑Tutorial** gehen wir jede Zeile durch, die Sie ben
 > Pro‑Tipp: Wenn Sie Windows verwenden, installieren Sie zuerst das **pythonnet**‑Paket; es verbindet Python mit der zugrunde liegenden .NET‑Bibliothek, die Aspose nutzt.
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 Jetzt, wo die Voraussetzungen erledigt sind, machen wir uns an die Arbeit.

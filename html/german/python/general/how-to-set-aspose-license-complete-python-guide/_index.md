@@ -78,7 +78,7 @@ In diesem Tutorial führen wir Sie durch alles, was Sie benötigen, um Ihre **As
 
 Bevor wir loslegen, stellen Sie sicher, dass Sie Folgendes haben:
 
-- **Aspose.HTML for Python via .NET** installiert (`pip install aspose-html`).
+- **Aspose.HTML for Python via .NET** installiert (`pip install aspose-html-net`).
 - Eine gültige **Aspose.HTML .NET Lizenzdatei** (`Aspose.HTML.Python.via.NET.lic`).
 - .NET‑Runtime, die mit dem Paket kompatibel ist (typischerweise .NET 6+ auf Windows, macOS oder Linux).
 - Grundlegende Python‑Kenntnisse und eine IDE oder einen Editor Ihrer Wahl.

@@ -67,7 +67,7 @@ url: /zh/python/general/how-to-export-html-with-aspose-html-in-python/
 首先——把库装到你的机器上。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 随后在脚本中导入 `Converter` 类。

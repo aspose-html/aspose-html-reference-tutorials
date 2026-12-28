@@ -83,7 +83,7 @@ url: /zh-hant/python/general/aspose-html-pdf-conversion-in-python-step-by-step-g
 首先，需要取得函式庫本身。官方套件已上傳至 PyPI，只要執行以下 `pip` 指令即可：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **小技巧：** 建議在虛擬環境中執行此指令，以保持相依性整潔。若忘記使用虛擬環境，之後可能會遇到版本衝突。

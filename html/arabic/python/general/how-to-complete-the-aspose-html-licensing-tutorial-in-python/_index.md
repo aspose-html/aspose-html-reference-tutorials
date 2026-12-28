@@ -70,7 +70,7 @@ url: /ar/python/general/how-to-complete-the-aspose-html-licensing-tutorial-in-py
 الخطوة الأولى هي إضافة مكتبة Aspose.HTML إلى بيئة بايثون الخاصة بك. استخدم `pip` لتثبيت الحزمة التي تغلف تجميعات .NET:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 حزمة `aspose-html` تحتوي على فئات **ترخيص Aspose.HTML لبايثون** وتقوم بتحميل بيئة تشغيل .NET المطلوبة تلقائيًا. بعد التثبيت يمكنك استيراد المكتبة دون أي إعداد إضافي.

@@ -63,7 +63,7 @@ url: /ja/python/general/convert-html-to-markdown-complete-guide-for-developers/
 1. **Python 3.8+** がインストールされていること（ライブラリは最新のインタプリタで動作します）。
 2. **Aspose.HTML for Python via .NET** がインストールされていること。以下で取得できます:
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 3. 入力用 HTML ファイル（例: `input.html`）を参照できるフォルダに配置します。
 

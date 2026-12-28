@@ -62,7 +62,7 @@ Open a terminal and run:
 터미널을 열고 다음을 실행합니다:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## 단계 2: 변환 클래스 가져오기

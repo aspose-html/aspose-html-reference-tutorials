@@ -57,7 +57,7 @@ Trong tutorial này, chúng tôi sẽ chỉ cho bạn **cách trích xuất SVG*
 Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 * Python 3.8+ (code sử dụng f‑strings, vì vậy 3.6+ là mức tối thiểu tuyệt đối)
-* `pip install aspose-html` – thư viện thương mại hỗ trợ việc phân tích HTML của chúng ta
+* `pip install aspose-html-net` – thư viện thương mại hỗ trợ việc phân tích HTML của chúng ta
 * Một thư mục chứa tệp `input.html` có các SVG bạn muốn lấy ra
 * Quyền ghi vào thư mục đầu ra (chúng tôi sẽ gọi nó là `YOUR_DIRECTORY`)
 

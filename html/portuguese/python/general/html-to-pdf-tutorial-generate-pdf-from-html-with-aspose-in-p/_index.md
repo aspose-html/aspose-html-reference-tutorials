@@ -69,7 +69,7 @@ Começaremos configurando o ambiente, depois mergulharemos no código real de co
 Primeiro de tudo. Para **generate pdf from html** você precisa do pacote Aspose.HTML. Abra um terminal e execute:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Dica profissional:** Se você estiver trabalhando dentro de um ambiente virtual (altamente recomendado), ative-o antes de instalar. Isso mantém suas dependências organizadas e evita conflitos de versão.

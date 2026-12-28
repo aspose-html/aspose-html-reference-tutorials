@@ -76,7 +76,7 @@ url: /zh/python/general/convert-html-to-markdown-and-save-markdown-file-in-pytho
 开始之前，请确保你具备：
 
 * 已安装 Python 3.8 或更高版本  
-* 能够访问互联网以下载 Aspose.HTML 包（`pip install aspose-html`）  
+* 能够访问互联网以下载 Aspose.HTML 包（`pip install aspose-html-net`）  
 * 一个待转换的 HTML 文件（例如 `sample.html`）  
 
 如果你计划处理大量文件，建议将代码封装为函数或 CLI 脚本——本教程为清晰起见，仅演示单个文件的转换。
@@ -88,7 +88,7 @@ url: /zh/python/general/convert-html-to-markdown-and-save-markdown-file-in-pytho
 转换 API 位于 `aspose.html` 包中。先安装一次，然后导入后续会使用的类。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

@@ -72,7 +72,7 @@ Antes de começarmos, certifique‑se de que você tem:
 Primeiro de tudo: você precisa da biblioteca que realmente sabe analisar HTML e gerar markdown. Aspose.HTML é um pacote de nível comercial, mas oferece um trial gratuito que é perfeitamente adequado para aprendizado.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Dica de especialista:** Se você estiver trabalhando dentro de um ambiente virtual (altamente recomendado), ative‑o antes de executar o `pip install`. Isso mantém seus pacotes globais limpos.

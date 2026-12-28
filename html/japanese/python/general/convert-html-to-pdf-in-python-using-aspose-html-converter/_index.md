@@ -80,7 +80,7 @@ HTML に加えて、Aspose.HTML は電子書籍フォーマットも扱えるた
 * 変換したいサンプルの HTML または EPUB ファイル。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** 依存関係を分離するために、仮想環境内でパッケージをインストールしてください。

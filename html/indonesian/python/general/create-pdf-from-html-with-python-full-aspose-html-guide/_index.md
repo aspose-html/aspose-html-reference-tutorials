@@ -105,7 +105,7 @@ Jika ada yang belum ada, langkah‑langkah di bawah ini akan memberi tahu cara m
 Langkah pertama—pasang pustaka ke mesin Anda. Buka terminal dan jalankan:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip profesional:** Gunakan lingkungan virtual (`python -m venv venv`) untuk menjaga ketergantungan tetap rapi, terutama bila Anda mengerjakan beberapa proyek sekaligus.

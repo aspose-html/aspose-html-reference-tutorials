@@ -94,7 +94,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-with-python-complete-guide
 首先，你需要驅動轉換的 **python html markdown library**。此套件透過 `pip` 發佈，封裝了強大的 Aspose.HTML .NET 引擎。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **此步驟的重要性：** 若沒有此函式庫，你必須自行編寫 HTML 解析器，既容易出錯又耗時。Aspose 內建處理嵌套表格、內嵌樣式與不完整標籤等邊緣案例。

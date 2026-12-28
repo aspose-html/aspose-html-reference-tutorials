@@ -99,7 +99,7 @@ Samouczek zakłada, że masz zainstalowany Python 3.8+ oraz podstawową znajom
 Install the library with:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Konwertowanie HTML na Markdown przy użyciu Aspose.HTML

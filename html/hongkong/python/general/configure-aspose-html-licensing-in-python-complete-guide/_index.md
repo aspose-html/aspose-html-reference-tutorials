@@ -76,7 +76,7 @@ url: /zh-hant/python/general/configure-aspose-html-licensing-in-python-complete-
 首先，你需要官方的 Aspose.HTML 包裝器，讓 Python 能與底層 .NET 函式庫溝通。請在虛擬環境內執行以下指令：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Why this matters:** 此套件會自動下載原生 .NET 組件，意味著你可以使用與 C# 專案相同的授權機制——只要在 Python 中呼叫即可。

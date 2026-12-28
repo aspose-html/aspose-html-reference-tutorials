@@ -57,7 +57,7 @@ Tin tốt là gì? Chỉ với vài dòng code, bạn cũng có thể **save mar
 Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 
 * Python 3.8 hoặc mới hơn đã được cài đặt.
-* Gói `aspose-html` (`pip install aspose-html`) – đây là thư viện thực hiện phần lớn công việc.
+* Gói `aspose-html` (`pip install aspose-html-net`) – đây là thư viện thực hiện phần lớn công việc.
 * Một thư mục có quyền ghi mà file Markdown được tạo ra sẽ được lưu vào (chúng tôi sẽ gọi nó là `YOUR_DIRECTORY`).
 
 Nếu bạn đã có những thứ trên, tuyệt vời—tiếp tục nhé.

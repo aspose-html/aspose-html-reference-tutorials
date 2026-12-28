@@ -55,7 +55,7 @@ In diesem Tutorial zeigen wir Ihnen genau **wie man SVG extrahiert** mit der Asp
 ## Was Sie benötigen
 
 * Python 3.8+ (der Code verwendet f‑Strings, daher ist 3.6+ das absolute Minimum)
-* `pip install aspose-html` – die kommerzielle Bibliothek, die unser HTML‑Parsing ermöglicht
+* `pip install aspose-html-net` – die kommerzielle Bibliothek, die unser HTML‑Parsing ermöglicht
 * Ein Ordner mit einer `input.html`‑Datei, die die SVGs enthält, die Sie extrahieren möchten
 * Schreibberechtigung für das Ausgabeverzeichnis (wir nennen es `YOUR_DIRECTORY`)
 

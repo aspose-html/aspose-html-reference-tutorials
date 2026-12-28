@@ -52,7 +52,7 @@ Ek bir kütüphane gerekmez; Aspose.HTML kodlama, DOM ayrıştırma ve render i�
 **load html file python** yapabilmek için resmi paketi PyPI'dan kurun:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **İpucu:** Bağımlılıkları izole tutmak için bir sanal ortam (`python -m venv .venv`) kullanın.

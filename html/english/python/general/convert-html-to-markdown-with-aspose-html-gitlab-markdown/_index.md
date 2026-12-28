@@ -47,7 +47,7 @@ Many developers automate report generation, documentation pipelines, or staticâ€
 Before you start, make sure you have:
 
 * Pythonâ€¯3.8 or newer installed.
-* The `aspose.html` package (`pip install aspose-html`).
+* The `aspose.html` package (`pip install aspose-html-net`).
 * Access to the HTML file you want to process.
 * Basic familiarity with Python and HTML DOM manipulation.
 

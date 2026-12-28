@@ -78,7 +78,7 @@ url: /zh/python/general/how-to-use-resource-options-with-aspose-html-for-python/
 ## 前提条件
 
 * 已安装 Python 3.8 或更高版本。
-* 已安装 Aspose.HTML for Python 包（`aspose-html`），使用 `pip install aspose-html`。
+* 已安装 Aspose.HTML for Python 包（`aspose-html`），使用 `pip install aspose-html-net`。
 * 一个示例 HTML 文件（例如 `bigpage.html`），其中包含嵌套资源。
 * 对 Python 语法和面向对象编程有基本了解。
 

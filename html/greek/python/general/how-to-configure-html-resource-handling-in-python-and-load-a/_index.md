@@ -45,7 +45,7 @@ url: /el/python/general/how-to-configure-html-resource-handling-in-python-and-lo
 Πριν ξεκινήσετε, βεβαιωθείτε ότι έχετε:
 
 - Python 3.8 ή νεότερη έκδοση εγκατεστημένη.
-- Πακέτο `aspose.html` (εγκαταστήστε το με `pip install aspose-html`).
+- Πακέτο `aspose.html` (εγκαταστήστε το με `pip install aspose-html-net`).
 - Ένα αρχείο HTML εισόδου τοποθετημένο σε γνωστό φάκελο (π.χ., `YOUR_DIRECTORY/input.html`).
 
 Αυτά τα προαπαιτούμενα εξασφαλίζουν ότι ο κώδικας θα εκτελεστεί χωρίς πρόσθετες ρυθμίσεις.
@@ -168,7 +168,7 @@ python configure_html_resource_handling_example.py
 
 ## Λίστα ελέγχου αντιμετώπισης προβλημάτων
 
-- **ImportError** – Βεβαιωθείτε ότι το `aspose-html` είναι εγκατεστημένο (`pip install aspose-html`).
+- **ImportError** – Βεβαιωθείτε ότι το `aspose-html` είναι εγκατεστημένο (`pip install aspose-html-net`).
 - **FileNotFoundError** – Ελέγξτε ξανά ότι το `input_path` δείχνει σε υπάρχον αρχείο.
 - **Απροσδόκητη απώλεια πόρων** – Αν λείπουν πόροι, αυξήστε το `max_handling_depth` ή ενεργοποιήστε συγκεκριμένες σημαίες `handle_*`.
 - **Ανησυχίες για απόδοση** – Μειώστε το βάθος ή απενεργοποιήστε περιττούς χειριστές (π.χ., JavaScript) για να επιταχύνετε την επεξεργασία.

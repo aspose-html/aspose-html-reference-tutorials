@@ -75,7 +75,7 @@ Kütüphaneyi kurmayı, Git‑flavored markdown'ı yapılandırmayı ve dönüş
 Aspose.HTML, örnekte kullanılan `Converter` sınıfı ve `MarkdownSaveOptions` sağlar.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paket, tüm yerel ikili dosyaları içerdiği için ek sistem kütüphanelerine ihtiyaç yoktur.

@@ -90,7 +90,7 @@ url: /el/python/general/aspose-html-license-tutorial-activate-aspose-html-in-pyt
 2. Το πακέτο **Aspose.HTML for Python via .NET** εγκατεστημένο. Μπορείτε να το αποκτήσετε με:
 
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 
 3. Ένα έγκυρο **Aspose.HTML license file** (`license.lic`). Αν δεν έχετε ακόμη, ζητήστε το από το portal της Aspose.

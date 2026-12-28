@@ -88,7 +88,7 @@ url: /ar/python/general/convert-html-to-markdown-in-python-complete-guide/
 ```bash
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة احترافية:** احتفظ بالاعتمادات في ملف `requirements.txt` حتى تتمكن من إعادة إنشاء البيئة لاحقًا:

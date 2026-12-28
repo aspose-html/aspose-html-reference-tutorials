@@ -57,7 +57,7 @@ Próbaverziót vagy teljes licencet szerezhet a [Aspose HTML for Python terméko
 Az SDK a PyPI-n keresztül érhető el. Futtassa a következő parancsot a terminálban vagy a parancssorban:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A parancs letölti a legújabb **Aspose HTML SDK** verziót, amely tartalmazza a később a tutorialban használt `License` osztályt.

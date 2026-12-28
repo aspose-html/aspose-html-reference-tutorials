@@ -72,7 +72,7 @@ Aspose.HTML에 대한 사전 경험은 필요하지 않습니다; Python과 파�
 
 1. Python 3.8 이상이 설치되어 있어야 합니다.  
 2. 활성화된 Aspose.HTML for Python 라이선스(무료 체험판으로 대부분의 실험이 가능합니다).  
-3. `pip install aspose-html`를 가상 환경에서 실행했습니다.  
+3. `pip install aspose-html-net`를 가상 환경에서 실행했습니다.  
 4. Markdown으로 변환하려는 HTML 파일(`article.html`이라고 부르겠습니다).
 
 위 항목 중 하나라도 누락되었다면, 지금 바로 중단하고 설정해 주세요—그렇지 않으면 나중에 import 오류가 발생합니다.
@@ -82,7 +82,7 @@ Aspose.HTML에 대한 사전 경험은 필요하지 않습니다; Python과 파�
 먼저 PyPI에서 라이브러리를 받아 필요한 클래스를 가져옵니다.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

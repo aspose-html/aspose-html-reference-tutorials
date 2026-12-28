@@ -80,7 +80,7 @@ url: /ar/python/general/read-markdown-file-in-python-full-guide-with-aspose-html
 أولاً: تحتاج إلى حزمة Aspose.HTML. يتم توزيعها عبر PyPI، لذا أمر `pip` واحد يكفي.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة احترافية:** إذا كنت تستخدم بيئة افتراضية (مُوصى بها بشدة)، فعّلها قبل تشغيل أمر التثبيت. هذا يحافظ على نظافة تثبيت Python العالمي لديك.

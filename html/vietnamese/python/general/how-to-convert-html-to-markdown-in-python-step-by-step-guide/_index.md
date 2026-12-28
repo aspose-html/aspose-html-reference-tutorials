@@ -48,7 +48,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 * Gói `aspose.html` (hoặc bất kỳ thư viện tương thích nào cung cấp `HTMLDocument`, `MarkdownSaveOptions`, và `Converter`). Cài đặt bằng cách:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * Một tệp HTML mà bạn muốn chuyển đổi, ví dụ `doc.html` đặt trong một thư mục bạn có thể tham chiếu.

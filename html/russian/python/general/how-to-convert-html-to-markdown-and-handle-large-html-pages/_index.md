@@ -100,7 +100,7 @@ url: /ru/python/general/how-to-convert-html-to-markdown-and-handle-large-html-pa
 Install the library with:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Convert HTML to Markdown with Aspose.HTML

@@ -41,7 +41,7 @@ schemas:
   type: HowTo
 - questions:
   - answer: Yes. Aspose.HTML is pure Python with native binaries for all major platforms.
-      Just ensure you have the correct wheel (`pip install aspose-html` handles it).
+      Just ensure you have the correct wheel (`pip install aspose-html-net` handles it).
     question: Does this work on Windows, macOS, and Linux?
   - answer: Aspose.HTML parses the static markup only; it doesn’t execute scripts.
       For dynamic content, render the page in a headless browser (e.g., Playwright)
@@ -93,7 +93,7 @@ Voordat we starten, zorg dat je het volgende hebt:
 Je kunt de bibliotheek installeren met één pip‑opdracht:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Als je binnen een virtuele omgeving werkt (sterk aanbevolen), activeer deze eerst om afhankelijkheden netjes te houden.
@@ -259,7 +259,7 @@ Je zou een bevestigingsbericht moeten zien en `sample.md` naast je bronbestand v
 ## Veelgestelde vragen (FAQ's)
 
 **V: Werkt dit op Windows, macOS en Linux?**  
-A: Ja. Aspose.HTML is pure Python met native binaries voor alle belangrijke platforms. Zorg er alleen voor dat je het juiste wheel hebt (`pip install aspose-html` regelt dit).
+A: Ja. Aspose.HTML is pure Python met native binaries voor alle belangrijke platforms. Zorg er alleen voor dat je het juiste wheel hebt (`pip install aspose-html-net` regelt dit).
 
 **V: Wat als mijn HTML JavaScript bevat dat de DOM manipuleert?**  
 A: Aspose.HTML parseert alleen de statische markup; het voert geen scripts uit. Voor dynamische inhoud, render de pagina eerst in een headless browser (bijv. Playwright) en geef vervolgens de resulterende HTML aan de converter.

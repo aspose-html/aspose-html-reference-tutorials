@@ -71,7 +71,7 @@ If you’ve ever stared at a giant HTML report and wondered how to turn it into 
 First things first, get the library from PyPI. Open a terminal and run:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 If you’re using a virtual environment (highly recommended), activate it before installing. This ensures your project stays tidy and you won’t clash with other packages.

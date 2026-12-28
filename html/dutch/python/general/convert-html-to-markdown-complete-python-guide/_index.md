@@ -67,7 +67,7 @@ We gebruiken de krachtige Aspose.HTML for Python bibliotheek, die je fijne contr
 Aspose.HTML is een commerciële bibliotheek, maar ze bieden een gratis‑tier NuGet/PyPI‑pakket dat perfect werkt voor de meeste conversietaken.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Als je een permissiefout krijgt, voeg dan `--user` toe of voer het commando uit binnen je virtuele omgeving. Na installatie kun je de benodigde klassen direct importeren vanuit `aspose.html`.

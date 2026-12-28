@@ -45,7 +45,7 @@ url: /ar/python/general/how-to-convert-html-to-markdown-in-python-step-by-step-g
 * حزمة `aspose.html` (أو أي مكتبة متوافقة توفر `HTMLDocument`، `MarkdownSaveOptions`، و`Converter`). قم بتثبيتها باستخدام:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * ملف HTML تريد تحويله، مثال: `doc.html` موجود في مجلد يمكنك الإشارة إليه.

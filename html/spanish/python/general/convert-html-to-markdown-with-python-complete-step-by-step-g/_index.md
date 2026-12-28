@@ -76,7 +76,7 @@ Sin relleno, sin redirecciones de “ver la documentación”—solo un ejemplo 
 Instala el paquete con pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Consejo profesional:** Si estás detrás de un proxy, establece la variable de entorno `HTTPS_PROXY` antes de ejecutar pip.

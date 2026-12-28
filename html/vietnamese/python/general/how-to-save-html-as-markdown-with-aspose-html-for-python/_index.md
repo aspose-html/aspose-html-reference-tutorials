@@ -64,7 +64,7 @@ Ví dụ dưới đây minh họa một quy trình tối thiểu, sẵn sàng ch
 - Gói `aspose-html` được cài đặt qua `pip`.  
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Cài đặt gói vào môi trường ảo để tránh xung đột phiên bản với các dự án khác.

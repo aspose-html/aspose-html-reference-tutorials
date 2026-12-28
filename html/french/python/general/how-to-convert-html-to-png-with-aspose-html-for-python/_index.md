@@ -73,7 +73,7 @@ Convertir du HTML en PNG est une exigence courante lorsque vous souhaitez intég
 Exécutez la commande suivante dans votre terminal ou invite de commandes :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Le package inclut les classes `Converter`, `RasterImageSaveOptions` et `ImageFormat` que vous utiliserez pour **convertir du HTML en PNG**.

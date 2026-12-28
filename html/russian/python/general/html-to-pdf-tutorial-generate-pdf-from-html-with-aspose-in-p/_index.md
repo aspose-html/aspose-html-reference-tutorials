@@ -72,7 +72,7 @@ url: /ru/python/general/html-to-pdf-tutorial-generate-pdf-from-html-with-aspose-
 Первое дело. Чтобы **generate pdf from html** вам нужен пакет Aspose.HTML. Откройте терминал и выполните:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Если вы работаете внутри виртуального окружения (настоятельно рекомендуется), активируйте его перед установкой. Это поможет держать зависимости в порядке и избежать конфликтов версий.

@@ -46,7 +46,7 @@ Sihir yok, sadece bugün kopyalayıp yapıştırıp çalıştırabileceğiniz ne
 ### Önkoşullar
 
 * Python 3.8 veya daha yeni bir sürüm.  
-* `aspose.html` paketi (`pip install aspose-html` ile kurun).  
+* `aspose.html` paketi (`pip install aspose-html-net` ile kurun).  
 * Yazma izniniz olan bir klasöre yerleştirilmiş örnek bir HTML dosyası (`bigpage.html`).  
 
 Eğer bunlardan herhangi birine sahip değilseniz, şimdi kurun—aksi takdirde kod parçacıkları çalışmayacaktır.
@@ -58,7 +58,7 @@ Eğer bunlardan herhangi birine sahip değilseniz, şimdi kurun—aksi takdirde 
 **html belgesini yüklemeden** önce doğru araçlara ihtiyacımız var. Aspose.HTML for Python kütüphanesi, yükleme ve kaydetme için temiz bir API sunar.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

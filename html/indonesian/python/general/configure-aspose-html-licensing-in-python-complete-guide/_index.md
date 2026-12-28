@@ -81,7 +81,7 @@ Itu saja—tanpa alat tambahan, tanpa kebutuhan IDE berat. Siap? Mari mulai.
 Hal pertama yang Anda butuhkan adalah wrapper resmi Aspose.HTML yang memungkinkan Python berkomunikasi dengan pustaka .NET di bawahnya. Jalankan perintah berikut di dalam lingkungan virtual Anda:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mengapa ini penting:** Paket ini secara otomatis mengambil assembly .NET native, yang berarti Anda dapat menggunakan mekanisme lisensi yang sama seperti pada proyek C#—hanya dari Python.

@@ -80,7 +80,7 @@ Aspose.HTML for Python 라이브러리와 표준 Python 3 환경만 있으면 
 ## Prerequisites
 
 * Python 3.8 이상이 설치되어 있어야 합니다.
-* Aspose.HTML for Python 패키지(`aspose-html`)가 설치되어 있어야 합니다(`pip install aspose-html`).
+* Aspose.HTML for Python 패키지(`aspose-html`)가 설치되어 있어야 합니다(`pip install aspose-html-net`).
 * 중첩 리소스를 포함하고 있는 샘플 HTML 파일(예: `bigpage.html`)이 필요합니다.
 * Python 문법 및 객체 지향 프로그래밍에 대한 기본적인 이해가 있어야 합니다.
 

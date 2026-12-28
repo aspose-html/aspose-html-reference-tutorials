@@ -61,7 +61,7 @@ HTML 가져오기를 위해 **리소스 처리 옵션을 생성**해야 하는 �
 시작하기 전에 다음이 준비되어 있는지 확인하세요:
 
 - Python 3.8 이상 설치
-- `aspose-html` 패키지 (`pip install aspose-html` 로 설치)
+- `aspose-html` 패키지 (`pip install aspose-html-net` 로 설치)
 - 테스트할 로컬 HTML 파일 (예: `big_page.html`)
 - Python 및 HTML 리소스 로딩에 대한 기본 지식
 

@@ -65,7 +65,7 @@ Mã hoạt động trên Windows, macOS và Linux miễn là gói Aspose.HTML c�
 Aspose.HTML cung cấp một API thuần Python giúp trừu tượng hoá logic chuyển đổi. Cài đặt nó bằng pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Chạy lệnh này sẽ thêm gói `aspose.html` vào môi trường của bạn, cho phép sử dụng các lớp `HTMLDocument`, `MarkdownSaveOptions`, `ResourceHandlingOptions` và `Converter`.

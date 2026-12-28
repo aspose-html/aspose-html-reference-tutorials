@@ -72,7 +72,7 @@ Itu saja—tidak ada kerangka kerja berat, tidak ada Docker. Hanya Python murni 
 First things first: you need the library that actually knows how to parse HTML and spit out markdown. Aspose.HTML is a commercial‑grade package, but it offers a free trial that’s perfectly adequate for learning.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Jika Anda bekerja di dalam lingkungan virtual (sangat disarankan), aktifkan terlebih dahulu sebelum menjalankan `pip install`. Ini menjaga paket‑paket global Anda tetap bersih.

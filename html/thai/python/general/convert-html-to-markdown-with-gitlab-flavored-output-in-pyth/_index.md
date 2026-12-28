@@ -64,7 +64,7 @@ url: /th/python/general/convert-html-to-markdown-with-gitlab-flavored-output-in-
 ## สิ่งที่คุณต้องมี
 
 - Python 3.9 หรือใหม่กว่า  
-- แพคเกจ `aspose-html` (`pip install aspose-html`)  
+- แพคเกจ `aspose-html` (`pip install aspose-html-net`)  
 - ไฟล์ HTML ภายในเครื่อง (เช่น `large_page.html`) ที่คุณต้องการแปลง  
 
 ไม่ต้องใช้เครื่องมือสร้างเพิ่มเติมหรือคอนเวอร์เตอร์ภายนอกใด ๆ

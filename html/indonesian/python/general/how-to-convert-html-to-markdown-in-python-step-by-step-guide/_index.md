@@ -46,7 +46,7 @@ Kami akan menjelaskan cara memuat file HTML, mengonfigurasi opsi konversi, dan a
 * Paket `aspose.html` (atau perpustakaan kompatibel lain yang menyediakan `HTMLDocument`, `MarkdownSaveOptions`, dan `Converter`). Instal dengan:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * File HTML yang ingin Anda ubah, misalnya `doc.html` yang ditempatkan di folder yang dapat Anda referensikan.

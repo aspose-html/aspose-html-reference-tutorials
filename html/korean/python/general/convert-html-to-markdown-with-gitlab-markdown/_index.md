@@ -53,7 +53,7 @@ HTML을 **markdown으로 변환**해야 하는데 GitLab‑flavored 구문을 �
 먼저 PyPI에서 패키지를 가져옵니다:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 가상 환경(`python -m venv venv`)을 사용해 의존성을 격리하세요. 나중에 발생할 수 있는 많은 문제를 예방할 수 있습니다.
@@ -123,7 +123,7 @@ options.bullet_list_marker = "*"      # use * instead of -
 #!/usr/bin/env python3
 """
 Convert HTML to Markdown with GitLab flavored markdown support.
-Requires: aspose-html (pip install aspose-html)
+Requires: aspose-html (pip install aspose-html-net)
 """
 
 import sys

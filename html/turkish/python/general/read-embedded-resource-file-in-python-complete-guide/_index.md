@@ -29,7 +29,7 @@ schemas:
   steps:
   - name: Prerequisites
     text: '- Python 3.6+ (the code works on 3.8, 3.10, and even 3.11). - The `aspose.html`
-      package installed (`pip install aspose-html`). - A valid `license.lic` file
+      package installed (`pip install aspose-html-net`). - A valid `license.lic` file
       placed under `your_package/resources/`. - Basic familiarity with packaging a
       Python module (i.e., `setup.py` or `pyproject.toml`).'
   - name: Why `pkgutil.get_data`?
@@ -91,7 +91,7 @@ Bu öğreticide somut bir örnek üzerinden ilerleyeceğiz: gömülü bir kaynak
 ### Önkoşullar
 
 - Python 3.6+ (kod 3.8, 3.10 ve hatta 3.11'de çalışır).
-- `aspose.html` paketinin kurulmuş olması (`pip install aspose-html`).
+- `aspose.html` paketinin kurulmuş olması (`pip install aspose-html-net`).
 - `your_package/resources/` altında yer alan geçerli bir `license.lic` dosyası.
 - Python modülü paketlemeye (ör. `setup.py` veya `pyproject.toml`) temel aşinalık.
 

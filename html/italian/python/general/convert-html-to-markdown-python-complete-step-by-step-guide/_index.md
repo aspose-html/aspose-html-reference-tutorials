@@ -71,7 +71,7 @@ Tutto qui. Nessun pacchetto pip extra, nessuna opzione complicata da riga di com
 Prima di tutto: installa il pacchetto Aspose.HTML. Apri un terminale ed esegui:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 L'installer scarica i binari core e il wrapper Python, così sei pronto a importare la libreria nel tuo script.

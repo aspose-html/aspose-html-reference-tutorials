@@ -58,7 +58,7 @@ In questa guida percorreremo tutto ciò che devi sapere per **creare PDF da HTML
 Prima di immergerci nel codice, assicurati di avere quanto segue:
 
 - **Python 3.8+** installato sulla tua macchina (lo script funziona su Windows, macOS e Linux).  
-- **Aspose.HTML for Python via .NET** – puoi installarlo con `pip install aspose-html`.  
+- **Aspose.HTML for Python via .NET** – puoi installarlo con `pip install aspose-html-net`.  
 - Una **licenza valida di Aspose.HTML** oppure puoi lavorare con la versione di valutazione (appariranno filigrane).  
 - Un **file HTML** che desideri convertire (lo chiameremo `input.html`).  
 - Una cartella in cui hai i permessi di scrittura per il PDF risultante (`output.pdf`).
@@ -70,7 +70,7 @@ Se qualcuno di questi ti è sconosciuto, non preoccuparti—ti mostrerò esattam
 Per prima cosa, apri un terminale ed esegui:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Dovresti vedere qualcosa di simile:

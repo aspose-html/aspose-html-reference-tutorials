@@ -50,7 +50,7 @@ Mielőtt elkezdené, győződjön meg róla, hogy rendelkezik:
 
 * Python 3.8 vagy újabb telepítve.  
 * Aktív Aspose.HTML for Python licenccel (vagy ingyenes próbaverzióval).  
-* A `aspose.html` csomag telepítve a `pip install aspose-html` paranccsal.  
+* A `aspose.html` csomag telepítve a `pip install aspose-html-net` paranccsal.  
 * Egy nagy HTML fájl (pl. `big.html`), amelyet tesztelni szeretne.  
 
 Nem szükséges további harmadik féltől származó könyvtár.

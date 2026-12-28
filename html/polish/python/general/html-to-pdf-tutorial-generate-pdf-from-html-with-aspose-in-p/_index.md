@@ -71,7 +71,7 @@ To wszystko. Bez ciężkich drukarek PDF, bez zewnętrznych usług – tylko czy
 Najpierw. Aby **generate pdf from html** potrzebujesz pakietu Aspose.HTML. Otwórz terminal i uruchom:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Jeśli pracujesz w wirtualnym środowisku (bardzo zalecane), aktywuj je przed instalacją. Dzięki temu zależności będą uporządkowane i unikniesz konfliktów wersji.

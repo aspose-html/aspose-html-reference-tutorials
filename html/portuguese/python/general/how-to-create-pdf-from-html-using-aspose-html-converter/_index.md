@@ -73,7 +73,7 @@ A única dependência externa é **Aspose.HTML for Python via .NET**, que você 
 O Conversor Aspose HTML é distribuído como um pacote NuGet que funciona através da ponte `pythonnet`. Instale tanto `aspose.html` quanto `pythonnet` em um único comando:
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 Executar este comando baixa a biblioteca, registra o runtime .NET e torna o pacote Python `aspose.html` disponível. Se você encontrar erros de permissão, adicione `--user` ou execute o comando em um ambiente virtual.
@@ -195,7 +195,7 @@ Inclua este CSS no seu arquivo HTML, então execute as mesmas etapas de convers�
 * **Dica profissional:** Sempre use caminhos absolutos quando o script for executado como tarefa agendada. Caminhos relativos podem falhar se o diretório de trabalho mudar.  
 * **Armadilha:** Tentar converter um arquivo HTML que referencia recursos externos (fontes, imagens) hospedados em uma rede privada falhará a menos que o script tenha acesso à rede. Pré‑baixe esses recursos ou incorpore-os como data URIs.  
 * **Dica profissional:** Defina `pdf_options.optimize_output = True` para documentos grandes a fim de reduzir o tamanho do arquivo sem sacrificar a qualidade.  
-* **Armadilha:** Usar uma versão desatualizada do Aspose HTML pode causar diferenças de renderização. Mantenha a biblioteca atualizada com `pip install -U aspose.html`.
+* **Armadilha:** Usar uma versão desatualizada do Aspose HTML pode causar diferenças de renderização. Mantenha a biblioteca atualizada com `pip install -U aspose-html-net`.
 
 ## Conclusão
 

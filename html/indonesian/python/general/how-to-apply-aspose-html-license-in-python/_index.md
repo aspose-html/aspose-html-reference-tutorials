@@ -72,7 +72,7 @@ Menerapkan lisensi adalah langkah pertama sebelum Anda dapat menggunakan fitur A
 Sebelum memulai, pastikan Anda memiliki:
 
 - Python 3.8 atau yang lebih baru terpasang.
-- Paket **Aspose.HTML for .NET** terinstal melalui `pip install aspose-html`.
+- Paket **Aspose.HTML for .NET** terinstal melalui `pip install aspose-html-net`.
 - File lisensi Aspose.HTML yang valid (`Aspose.HTML.Python.via.NET.lic`).
 - Familiaritas dasar dengan sistem impor Python.
 

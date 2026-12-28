@@ -50,7 +50,7 @@ Başlamadan önce şunların kurulu olduğundan emin olun:
 
 * Python 3.8 veya daha yeni bir sürüm.  
 * Aktif bir Aspose.HTML for Python lisansı (veya ücretsiz deneme).  
-* `pip install aspose-html` komutuyla yüklenmiş `aspose.html` paketi.  
+* `pip install aspose-html-net` komutuyla yüklenmiş `aspose.html` paketi.  
 * Test etmek istediğiniz büyük bir HTML dosyası (ör. `big.html`).  
 
 Ek üçüncü‑taraf kütüphanelerine ihtiyaç yoktur.

@@ -56,7 +56,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-complete-guide-with-css-im
 - **Aspose.HTML for Python via .NET**（或任何提供 `HTMLDocument`、`MarkdownSaveOptions` 等功能的類似函式庫）。使用以下指令安裝：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - 想要轉換的 HTML 檔案，最好包含外部 CSS 與圖片參考，例如 `sample_with_images.html`。  

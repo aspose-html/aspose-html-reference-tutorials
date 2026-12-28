@@ -67,7 +67,7 @@ Başlamadan önce, şunların yüklü olduğundan emin olun:
 1. **Python 3.8+** yüklü (kütüphane herhangi bir modern yorumlayıcıyla çalışır).
 2. **Aspose.HTML for Python via .NET** yüklü. Şu komutla edinebilirsiniz:
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 3. Referans alabileceğiniz bir klasöre yerleştirilmiş bir giriş HTML dosyası (ör. `input.html`).
 

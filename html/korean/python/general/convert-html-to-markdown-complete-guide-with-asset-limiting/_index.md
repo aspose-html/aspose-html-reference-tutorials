@@ -71,7 +71,7 @@ url: /ko/python/general/convert-html-to-markdown-complete-guide-with-asset-limit
 
 필수 사항부터 엣지 케이스 처리까지 모든 것을 다룹니다:
 
-- **Prerequisites** – Python 3.9+, `pip install aspose-html` (또는 유사 변환기).  
+- **Prerequisites** – Python 3.9+, `pip install aspose-html-net` (또는 유사 변환기).  
 - **Step‑by‑step code** – `html_to_md.py` 파일에 넣을 수 있는 코드.  
 - **각 설정이 중요한 이유** – 특히 **에셋을 제한하는 방법**을 답하는 `max_handling_depth` 옵션.  
 - **일반적인 함정** – 파일 누락, 지원되지 않는 태그, 과도한 에셋 복사 등.  
@@ -86,7 +86,7 @@ url: /ko/python/general/convert-html-to-markdown-complete-guide-with-asset-limit
 먼저 **HTML 문서를 로드**하기 위해 HTML과 Markdown을 모두 이해할 수 있는 라이브러리가 필요합니다. 예제에서는 **Aspose.HTML for Python via .NET**을 사용하지만, `html2text`, `pandoc` 등 유사 API를 제공하는 라이브러리라면 어느 것이든 동작합니다.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 순수 Python 솔루션을 선호한다면 다음 섹션의 import 문을 `import html2text` 로 교체하면 됩니다. 핵심 개념은 동일합니다.

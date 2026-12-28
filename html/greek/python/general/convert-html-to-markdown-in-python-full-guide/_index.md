@@ -69,7 +69,7 @@ url: /el/python/general/convert-html-to-markdown-in-python-full-guide/
 Το Aspose.HTML είναι εμπορική βιβλιοθήκη, αλλά προσφέρει μια πλήρως λειτουργική δωρεάν δοκιμή που είναι ιδανική για εκμάθηση. Εγκαταστήστε το μέσω `pip`:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Συμβουλή:** Χρησιμοποιήστε ένα εικονικό περιβάλλον (`python -m venv venv && source venv/bin/activate` σε macOS/Linux ή `venv\Scripts\activate` στα Windows) ώστε το πακέτο να μην συγκρούεται με άλλα έργα.

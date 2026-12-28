@@ -81,7 +81,7 @@ url: /th/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 | Requirement | Why it matters |
 |-------------|----------------|
 | Python 3.8+ | Aspose.HTML มี wheel ที่รองรับ Python 3.8 ขึ้นไป |
-| `aspose.html` package (`pip install aspose-html`) | ไลบรารีหลักที่ทำงานหนัก |
+| `aspose.html` package (`pip install aspose-html-net`) | ไลบรารีหลักที่ทำงานหนัก |
 | A valid HTML file (`huge_report.html`) | ไฟล์ต้นทางที่คุณจะทำการแปลง |
 | Write permission to the output folder | จำเป็นสำหรับ **save HTML as PDF** |
 
@@ -92,7 +92,7 @@ url: /th/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 เริ่มต้นกันก่อน คุณต้องมีไลบรารีนี้ในสภาพแวดล้อมเสมือนของคุณ เปิดเทอร์มินัลและรัน:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 เมื่อติดตั้งเสร็จแล้ว ให้นำเข้าคลาสที่คุณจะใช้งาน:

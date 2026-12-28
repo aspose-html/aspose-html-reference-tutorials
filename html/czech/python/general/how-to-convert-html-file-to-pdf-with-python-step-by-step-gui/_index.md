@@ -67,7 +67,7 @@ Převod HTML do PDF je běžná potřeba pro reportování, fakturaci nebo archi
 První věc, kterou potřebujete, je oficiální balíček Aspose.HTML. Spusťte následující příkaz ve vašem terminálu:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Balíček obsahuje třídu `Converter`, která provádí těžkou práci převodu HTML značky do PDF dokumentu.

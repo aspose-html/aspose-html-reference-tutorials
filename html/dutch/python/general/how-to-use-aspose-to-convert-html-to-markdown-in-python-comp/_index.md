@@ -53,7 +53,7 @@ In deze tutorial lopen we een praktisch voorbeeld door dat precies laat zien **h
 ## Wat je nodig hebt
 
 - Python 3.8 of nieuwer (de code werkt ook met 3.10+)  
-- `aspose.html`‑package – installeer deze via `pip install aspose-html`  
+- `aspose.html`‑package – installeer deze via `pip install aspose-html-net`  
 - Een simpel HTML‑bestand dat je wilt transformeren (we noemen het `sample.html`)  
 - Een IDE of teksteditor (VS Code, PyCharm, of zelfs een gewoon `.py`‑bestand)
 

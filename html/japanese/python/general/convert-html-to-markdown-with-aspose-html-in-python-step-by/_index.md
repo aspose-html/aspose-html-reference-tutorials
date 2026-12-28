@@ -74,7 +74,7 @@ Aspose.HTML の事前知識は不要です。Python とファイルパスの基�
 
 1. Python 3.8 以上がインストールされていること
 2. 有効な Aspose.HTML for Python ライセンス（無料トライアルでほとんどの実験は可能です）
-3. 仮想環境で `pip install aspose-html` を実行済みであること
+3. 仮想環境で `pip install aspose-html-net` を実行済みであること
 4. Markdown に変換したい HTML ファイル（ここでは `article.html` と呼びます）
 
 上記のいずれかが不足している場合は、先に準備を整えてから続行してください。そうしないとインポートエラーが発生します。
@@ -84,7 +84,7 @@ Aspose.HTML の事前知識は不要です。Python とファイルパスの基�
 まずは PyPI からライブラリを取得し、使用するクラスをインポートします。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

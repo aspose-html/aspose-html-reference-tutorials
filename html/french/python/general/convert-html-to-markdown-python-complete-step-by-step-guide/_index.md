@@ -72,7 +72,7 @@ C'est tout. Aucun paquet pip supplémentaire, aucune option de ligne de commande
 Première chose à faire : installer le package Aspose.HTML. Ouvrez un terminal et exécutez :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Étape 1 : Créer un `HTMLDocument` à partir d'une chaîne

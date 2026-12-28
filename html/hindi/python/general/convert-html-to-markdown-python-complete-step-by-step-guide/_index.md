@@ -72,7 +72,7 @@ url: /hi/python/general/convert-html-to-markdown-python-complete-step-by-step-gu
 सबसे पहले: Aspose.HTML पैकेज इंस्टॉल करें। टर्मिनल खोलें और चलाएँ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## चरण 1: एक स्ट्रिंग से `HTMLDocument` बनाएं

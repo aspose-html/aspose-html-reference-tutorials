@@ -56,7 +56,7 @@ url: /el/python/general/convert-html-to-markdown-python-save-markdown-file-with-
 Πριν βουτήξουμε, βεβαιωθείτε ότι έχετε:
 
 * Python 3.8 ή νεότερο εγκατεστημένο.  
-* Πακέτο `aspose-html` (`pip install aspose-html`) – αυτή είναι η βιβλιοθήκη που κάνει το πραγματικό βάρος.  
+* Πακέτο `aspose-html` (`pip install aspose-html-net`) – αυτή είναι η βιβλιοθήκη που κάνει το πραγματικό βάρος.  
 * Έναν εγγράψιμο φάκελο όπου θα ζει το παραγόμενο αρχείο Markdown (θα τον ονομάσουμε `YOUR_DIRECTORY`).
 
 Αν έχετε ήδη αυτά, υπέροχα—ας προχωρήσουμε.

@@ -68,7 +68,7 @@ url: /ru/python/general/how-to-load-html-document-with-streaming-in-python/
 ## Предварительные требования
 
 * Установлен Python 3.8 или новее.  
-* Библиотека `aspose.html` (`pip install aspose-html`) — она предоставляет `HTMLDocument` и `HtmlSaveOptions`.  
+* Библиотека `aspose.html` (`pip install aspose-html-net`) — она предоставляет `HTMLDocument` и `HtmlSaveOptions`.  
 * Каталог, содержащий большой HTML‑файл, с которым вы хотите работать (например, `large.html`).
 
 Эти требования минимальны, поэтому вы можете сосредоточиться на основной логике эффективной загрузки HTML‑документа.

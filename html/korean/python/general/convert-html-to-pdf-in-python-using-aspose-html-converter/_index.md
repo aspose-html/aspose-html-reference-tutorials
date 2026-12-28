@@ -78,7 +78,7 @@ HTML 외에도 Aspose.HTML는 전자책 포맷을 처리하므로, Python을 떠
 * 변환하려는 샘플 HTML 또는 EPUB 파일.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 가상 환경 안에 패키지를 설치하면 의존성을 격리할 수 있습니다.

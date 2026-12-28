@@ -78,7 +78,7 @@ HTML‑to‑Markdown 변환 중에 **이미지를 삽입하는 방법**이 필�
 
 * Python 3.8 이상  
 * 유효한 Aspose.HTML for Python 라이선스 (무료 체험판으로 평가 가능)  
-* 가상 환경에서 `pip install aspose-html` 실행  
+* 가상 환경에서 `pip install aspose-html-net` 실행  
 * 로컬 또는 원격 이미지를 참조하는 HTML 파일 (`input.html`)
 
 위 항목 중 하나라도 누락되었다면, 런타임 오류를 방지하기 위해 지금 설치하세요.

@@ -69,7 +69,7 @@ Zobaczysz również, jak to samo podejście działa dla szerszego zadania **how 
 * Plik HTML wejściowy, który chcesz przekształcić (np. `input.html`).
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Przechowuj pliki HTML w dedykowanym folderze `resources/`, aby uniknąć niespodzianek związanych ze ścieżkami, gdy skrypt uruchamiany jest z różnych katalogów roboczych.

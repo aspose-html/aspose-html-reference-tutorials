@@ -56,7 +56,7 @@ Az oktatóanyag mindent lefed a szükséges könyvtár telepítésétől a beág
 Először telepítsd a könyvtárat, amely biztosítja a `HTMLDocument`, `MarkdownSaveOptions` és `Converter` osztályokat. Futtasd a következő parancsot:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A csomag tartalmazza a natív motorot, amely a **markdown generálásához html‑ből** gyorsan és nagy pontossággal szükséges. A telepítés általában egy percnél kevesebb idő alatt befejeződik egy átlagos széles sávú kapcsolaton.

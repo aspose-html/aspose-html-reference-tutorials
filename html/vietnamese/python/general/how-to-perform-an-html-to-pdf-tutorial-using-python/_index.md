@@ -57,7 +57,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 Mở terminal và chạy lệnh sau:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Gói `aspose-html` wheel đã bao gồm các thư viện gốc cần thiết cho việc render chất lượng cao, vì vậy không cần thêm bất kỳ phụ thuộc hệ thống nào.

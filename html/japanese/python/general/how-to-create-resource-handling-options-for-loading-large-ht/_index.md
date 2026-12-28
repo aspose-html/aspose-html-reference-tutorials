@@ -73,7 +73,7 @@ url: /ja/python/general/how-to-create-resource-handling-options-for-loading-larg
 開始する前に、以下が揃っていることを確認してください。
 
 * Python 3.8 以上がインストールされていること。
-* `pip install aspose-html` で Aspose.HTML for Python ライブラリ（`aspose-html`）をインストールしていること。
+* `pip install aspose-html-net` で Aspose.HTML for Python ライブラリ（`aspose-html`）をインストールしていること。
 * 画像、CSS、iframe などの入れ子リソースを含む大容量 HTML ファイル（例: `bigpage.html`）が用意されていること。
 
 これらが不足している場合は先にインストールしてください。以下の手順は環境が整っていることを前提としています。

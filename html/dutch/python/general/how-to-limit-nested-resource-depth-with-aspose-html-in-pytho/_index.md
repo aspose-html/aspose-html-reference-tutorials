@@ -73,7 +73,7 @@ Je leert ook waarom het instellen van een dieptelimiet belangrijk is, ziet het v
 Voordat je begint, zorg dat je het volgende hebt:
 
 - Python 3.8 of nieuwer geïnstalleerd  
-- Het `aspose.html`‑pakket (`pip install aspose-html`)  
+- Het `aspose.html`‑pakket (`pip install aspose-html-net`)  
 - Basiskennis van de conversieworkflow van Aspose.HTML  
 
 Dit zijn de enige afhankelijkheden voor de voorbeelden hieronder.

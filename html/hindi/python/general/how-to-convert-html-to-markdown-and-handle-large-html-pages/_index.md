@@ -100,7 +100,7 @@ url: /hi/python/general/how-to-convert-html-to-markdown-and-handle-large-html-pa
 लाइब्रेरी स्थापित करने के लिए:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Aspose.HTML के साथ HTML को Markdown में बदलें

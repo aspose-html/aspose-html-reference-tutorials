@@ -82,7 +82,7 @@ Aspose에 대한 사전 경험은 필요 없으며, 기본적인 Python 지식�
 먼저 라이브러리를 설치해야 합니다. 패키지 이름은 `aspose-html`입니다. 터미널을 열고 다음을 실행하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **프로 팁:** 가상 환경(`python -m venv .venv`)을 사용하면 의존성을 전역 site‑packages와 분리할 수 있습니다.

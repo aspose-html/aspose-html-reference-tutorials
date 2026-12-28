@@ -74,7 +74,7 @@ V tomto tutoriálu projdeme celý proces, od načtení HTML souboru až po jeho 
 Než se spustí jakýkoli kód, potřebujete balíček Aspose HTML. Nejjednodušší způsob je přes `pip`:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *Pro tip:* Pokud používáte virtuální prostředí (vysoce doporučeno), nejprve jej aktivujte – tím udržíte své závislosti přehledné a vyhnete se konfliktům verzí.

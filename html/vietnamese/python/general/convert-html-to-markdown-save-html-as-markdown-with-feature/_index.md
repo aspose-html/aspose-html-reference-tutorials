@@ -60,7 +60,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quy trình: tải m
 Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 - Python 3.9+ (ví dụ sử dụng thư viện Aspose.HTML for Python, nhưng các khái niệm áp dụng cho bất kỳ API tương tự nào)
-- Gói `aspose.html` đã được cài đặt (`pip install aspose-html`)
+- Gói `aspose.html` đã được cài đặt (`pip install aspose-html-net`)
 - Một tệp HTML mẫu (chúng ta sẽ gọi là `sample.html`) đặt trong thư mục bạn có thể tham chiếu
 - Trình soạn thảo văn bản hoặc IDE mà bạn thích
 

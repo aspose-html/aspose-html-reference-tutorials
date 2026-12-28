@@ -82,7 +82,7 @@ No external documentation required—everything you need is right here.
 | Requirement | Why it matters |
 |-------------|----------------|
 | Python 3.8+ | Aspose.HTML’s wheels target 3.8 and newer. |
-| `aspose.html` package (`pip install aspose-html`) | The core library that does the heavy lifting. |
+| `aspose.html` package (`pip install aspose-html-net`) | The core library that does the heavy lifting. |
 | A valid HTML file (`huge_report.html`) | The source you’ll convert. |
 | Write permission to the output folder | Needed for **save HTML as PDF**. |
 
@@ -93,7 +93,7 @@ If you already have these boxes checked, great—let’s dive in.
 First things first. You need the library in your virtual environment. Open a terminal and run:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Once installed, import the classes you’ll be working with:

@@ -65,7 +65,7 @@ La guía cubre todo lo que necesitas: paquetes requeridos, carga de HTML desde d
 Puedes instalar la biblioteca con:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Usa un entorno virtual para mantener las dependencias aisladas.

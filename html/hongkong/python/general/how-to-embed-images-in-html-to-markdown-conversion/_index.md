@@ -56,7 +56,7 @@ url: /zh-hant/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 在深入之前，請確保你已具備：
 
 - 已安裝 Python 3.8 或更新版本。
-- 有效的 Aspose.HTML for Python 授權（或免費試用）。可透過 `pip install aspose-html` 安裝套件。
+- 有效的 Aspose.HTML for Python 授權（或免費試用）。可透過 `pip install aspose-html-net` 安裝套件。
 - 一個包含至少一個 `<img>` 標籤的範例 HTML 檔案（我們稱之為 `page-with-images.html`）。
 - 具備 Python 腳本與虛擬環境的基本認識。
 
@@ -83,7 +83,7 @@ url: /zh-hant/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 首先，若尚未安裝此函式庫，請先安裝：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **專業提示：** 使用虛擬環境 (`python -m venv .venv`) 以保持相依套件的隔離。可避免與其他專案的版本衝突。

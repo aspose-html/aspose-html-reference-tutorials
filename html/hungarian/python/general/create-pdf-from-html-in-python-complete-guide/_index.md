@@ -100,7 +100,7 @@ Ha bármelyik pont ismeretlennek tűnik, csak ugorj a következő lépésre – 
 Az első dolog, amire szükséged van, az Aspose.HTML könyvtár. Ez egy kereskedelmi termék, de ingyenes **értékelő módot** kínál, amely tökéletes tanuláshoz és prototípusokhoz.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tipp:** Ha virtuális környezetben dolgozol (erősen ajánlott), aktiváld azt a parancs futtatása előtt. Így a függőségek izoláltak maradnak, és elkerülheted a verzióütközéseket.

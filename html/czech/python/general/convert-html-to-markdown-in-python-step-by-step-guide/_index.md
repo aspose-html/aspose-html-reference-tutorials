@@ -48,7 +48,7 @@ Práce s masivními HTML zdroji často vyvolává chyby hluboké rekurze nebo na
 Předpoklady:
 
 * Python 3.8 nebo novější.  
-* Aspose.HTML pro Python přes .NET (nainstalujte pomocí `pip install aspose-html`).  
+* Aspose.HTML pro Python přes .NET (nainstalujte pomocí `pip install aspose-html-net`).  
 * Platný licenční soubor Aspose.HTML (volitelný, ale doporučený pro produkci).  
 
 ---

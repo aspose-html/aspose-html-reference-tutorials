@@ -44,13 +44,13 @@ Antes de comenzar, asegúrate de tener:
 
 * Python 3.8 o superior instalado.
 * Una licencia activa de Aspose.HTML para Python (la prueba gratuita sirve para evaluación).
-* `pip install aspose-html` para instalar el SDK.
+* `pip install aspose-html-net` para instalar el SDK.
 * Un archivo HTML de muestra (`sample.html`) que se encuentre en una carpeta a la que puedas hacer referencia.
 
 Si aún no has instalado el SDK, ejecuta:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Paso 1: Cargar el documento HTML que deseas convertir

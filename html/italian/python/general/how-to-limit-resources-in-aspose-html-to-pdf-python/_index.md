@@ -74,7 +74,7 @@ In questa guida percorreremo un esempio completo e eseguibile che mostra **come 
 Prima di tutto. Se non l'hai già fatto, scarica il pacchetto da PyPI:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Consiglio professionale:** Usa un ambiente virtuale (`python -m venv venv`) per mantenere le dipendenze isolate. Previene conflitti di versione, specialmente se gestisci più librerie PDF.

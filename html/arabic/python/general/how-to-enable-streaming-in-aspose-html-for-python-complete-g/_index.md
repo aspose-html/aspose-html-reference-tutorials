@@ -37,7 +37,7 @@ url: /ar/python/general/how-to-enable-streaming-in-aspose-html-for-python-comple
 ## المتطلبات المسبقة
 
 - Python 3.8+ (يفضل أحدث إصدارات السلسلة 3.x)  
-- حزمة `aspose.html` مثبتة (`pip install aspose-html`)  
+- حزمة `aspose.html` مثبتة (`pip install aspose-html-net`)  
 - مساحة قرص معتدلة للملفات المدخلية والمخرجة  
 
 إذا كان لديك هذه المتطلبات، لنبدأ.
@@ -49,7 +49,7 @@ url: /ar/python/general/how-to-enable-streaming-in-aspose-html-for-python-comple
 قبل تشغيل أي كود تحتاج إلى المكتبة. افتح الطرفية واكتب:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ثم استورد الفئات التي سنستخدمها:

@@ -56,7 +56,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua quá trình chuyển đổi m�
 ## Các Yêu Cầu Trước
 
 - Python 3.8 trở lên  
-- Gói `aspose.html` (cài đặt bằng `pip install aspose-html`)  
+- Gói `aspose.html` (cài đặt bằng `pip install aspose-html-net`)  
 - Một tệp HTML đầu vào (`input.html`) mà bạn muốn xử lý  
 - Quyền ghi vào thư mục đầu ra  
 
@@ -67,7 +67,7 @@ Bây giờ, hãy bắt tay vào thực hành.
 Trước tiên, bạn cần thư viện Aspose.HTML. Đây là một sản phẩm thương mại, nhưng bản dùng thử miễn phí vẫn đủ cho việc học.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Sau khi cài đặt, nhập các lớp sẽ dùng:

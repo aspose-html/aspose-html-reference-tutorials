@@ -76,7 +76,7 @@ If you haven’t already, install the library that gives us `HTMLDocument` and `
 まだインストールしていない場合は、`HTMLDocument` と `MarkdownSaveOptions` を提供するライブラリをインストールしてください。ターミナルで以下を一度実行します。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 仮想環境（`python -m venv .venv`）を使用すると、パッケージがグローバルの site‑packages から分離されます。
@@ -205,7 +205,7 @@ Absolutely. Replace the file‑based constructor with `HTMLDocument.from_string(
 
 ## ステップバイステップまとめ
 
-1. **Install** `aspose-html` → `pip install aspose-html`.
+1. **Install** `aspose-html` → `pip install aspose-html-net`.
 2. **Load** `HTMLDocument` を使用して HTML ドキュメントファイルをロード。
 3. **Configure** `git = True` を設定した `MarkdownSaveOptions`。
 4. **Convert** と **save** を `Converter.convert_html` で実行。

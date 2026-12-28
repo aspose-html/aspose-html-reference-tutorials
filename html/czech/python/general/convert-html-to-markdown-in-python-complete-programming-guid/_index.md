@@ -65,7 +65,7 @@ Než se ponoříte dál, ujistěte se, že máte:
 * Balíček `aspose.html` (nebo libovolná knihovna, která poskytuje `HTMLDocument`, `MarkdownSaveOptions` a `Converter`). Nainstalujte jej pomocí:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 * Ukázkový HTML soubor (`sample.html`) umístěný v adresáři, na který můžete odkazovat, např. `YOUR_DIRECTORY/`.

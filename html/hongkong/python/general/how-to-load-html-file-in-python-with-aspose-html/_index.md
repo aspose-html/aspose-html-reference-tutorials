@@ -70,7 +70,7 @@ url: /zh-hant/python/general/how-to-load-html-file-in-python-with-aspose-html/
 ## 步驟 1：安裝 Aspose.HTML for Python
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 此套件包含本指南中會使用的 `aspose.html` 命名空間。只要安裝一次，即可在任何專案中使用 **load html file python** 功能。

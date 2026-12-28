@@ -73,14 +73,14 @@ HTML에서 마크다운을 **만들어야** 했지만 이미지들을 유지하�
 - 변환하려는 HTML이 들어 있는 폴더.  
 - Python의 import 시스템에 대한 기본적인 이해.
 
-위 항목 중 익숙하지 않은 것이 있다면 여기서 잠시 멈추고 PyPI에서 라이브러리를 가져오세요(`pip install aspose-html`) 그리고 Aspose 웹사이트에서 체험 키를 받으세요. 준비가 되면 바로 다시 진행하세요.
+위 항목 중 익숙하지 않은 것이 있다면 여기서 잠시 멈추고 PyPI에서 라이브러리를 가져오세요(`pip install aspose-html-net`) 그리고 Aspose 웹사이트에서 체험 키를 받으세요. 준비가 되면 바로 다시 진행하세요.
 
 ## 단계 1: Aspose.HTML 설치 및 프로젝트 준비
 
 이미지가 포함된 **html 변환**을 수행하려면 먼저 라이브러리를 환경에 설치해야 합니다.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 설치 후, 작은 프로젝트 폴더를 만듭니다:

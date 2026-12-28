@@ -68,7 +68,7 @@ Bunun tümü, CSS, JavaScript, yazı tipleri ve görselleri kutudan çıkar çı
 ## Önkoşullar
 
 - Python 3.8+ (kütüphane .NET‑tabanlı bir paket olarak gelir, bu yüzden güncel bir yorumlayıcı gereklidir).
-- `aspose.html` paketi kurulu (`pip install aspose-html`).
+- `aspose.html` paketi kurulu (`pip install aspose-html-net`).
 - Dönüştürmek istediğiniz mütevazı bir HTML dosyası (`bigpage.html` bu örnekte).
 - Python betikleme konusunda temel bilgi—karmaşık bir şey değil.
 

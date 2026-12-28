@@ -53,7 +53,7 @@ Bu öğreticide, bir HTML dosyasını yüklemek, dönüşüm seçeneklerini yap�
 ## İhtiyacınız Olanlar
 
 - Python 3.8 veya daha yeni (kod 3.10+ ile de çalışır)  
-- `aspose.html` paketi – `pip install aspose-html` ile kurun  
+- `aspose.html` paketi – `pip install aspose-html-net` ile kurun  
 - Dönüştürmek istediğiniz basit bir HTML dosyası (biz ona `sample.html` diyeceğiz)  
 - Bir IDE veya metin düzenleyici (VS Code, PyCharm veya düz bir `.py` dosyası)
 

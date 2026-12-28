@@ -66,7 +66,7 @@ Att bädda in bilder som Base64 eliminerar externa filberoenden, vilket är sär
 
 > **Förutsättningar**  
 > • Python 3.8+ installerat  
-> • `aspose.html` paket (`pip install aspose-html`)  
+> • `aspose.html` paket (`pip install aspose-html-net`)  
 > • En lokal HTML‑fil (`sample.html`) som innehåller minst en `<img>`‑tagg  
 
 I slutet av den här guiden kommer du att kunna köra ett skript som producerar `embedded_images.md`, en Markdown‑fil där varje bild redan är inbäddad som en Base64‑data‑URI.

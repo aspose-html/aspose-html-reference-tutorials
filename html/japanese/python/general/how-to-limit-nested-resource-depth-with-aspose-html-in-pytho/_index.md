@@ -72,7 +72,7 @@ HTML を Aspose.HTML で変換する際に **ネストされたリソースの�
 開始する前に、以下がインストールされていることを確認してください。
 
 - Python 3.8 以上  
-- `aspose.html` パッケージ（`pip install aspose-html`）  
+- `aspose.html` パッケージ（`pip install aspose-html-net`）  
 - Aspose.HTML の変換フローに関する基本的な知識  
 
 これらがサンプルで使用する唯一の依存関係です。

@@ -69,7 +69,7 @@ Sebelum kita menyelam ke kode, pastikan Anda memiliki:
 Aspose.HTML adalah pustaka komersial, tetapi mereka menawarkan paket NuGet/PyPI tier gratis yang berfungsi sempurna untuk sebagian besar tugas konversi.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Jika Anda mengalami error izin, tambahkan `--user` di depan atau jalankan perintah di dalam lingkungan virtual Anda. Setelah terinstal, Anda dapat mengimpor kelas yang diperlukan langsung dari `aspose.html`.

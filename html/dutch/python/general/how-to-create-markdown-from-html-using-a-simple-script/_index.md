@@ -45,7 +45,7 @@ Het proces werkt met elk standaard HTML‑bestand en levert schone Markdown op d
 Voordat je begint, zorg dat je het volgende hebt:
 
 * Python 3.8+ geïnstalleerd (het script gebruikt het `aspose.html`‑pakket, maar elke bibliotheek met een vergelijkbare API werkt).
-* Het `aspose.html`‑pakket geïnstalleerd: `pip install aspose-html`.
+* Het `aspose.html`‑pakket geïnstalleerd: `pip install aspose-html-net`.
 * Een HTML‑bestand dat je wilt transformeren, bijvoorbeeld `article.html` in een map die je kunt refereren.
 
 > **Pro tip:** Als je een virtuele omgeving verkiest, maak er één met `python -m venv venv` en activeer deze voordat je het pakket installeert.
@@ -59,7 +59,7 @@ mkdir markdown_converter
 cd markdown_converter
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Dit creëert een geïsoleerde omgeving zodat het **html‑naar‑markdown‑script** geen interferentie veroorzaakt met andere projecten. Na de installatie ben je klaar om de conversiecode te schrijven.

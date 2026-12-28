@@ -69,7 +69,7 @@ url: /zh/python/general/how-to-apply-aspose-html-license-file-in-python-step-by-
 开始之前，请确保您已具备：
 
 * 已安装 Python 3.8 或更高版本。
-* 通过 `pip install aspose-html` 安装了 **Aspose.HTML for Python via .NET** 包（`aspose-html`）。
+* 通过 `pip install aspose-html-net` 安装了 **Aspose.HTML for Python via .NET** 包（`aspose-html`）。
 * 将有效的许可证文件（`Aspose.HTML.Python.via.NET.lic`）放置在代码可读取的位置。
 * 与 Aspose.HTML 版本匹配的 .NET 运行时（通常由包安装程序自动处理）。
 

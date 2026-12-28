@@ -65,7 +65,7 @@ Embedding images as Base64 eliminates external file dependencies, which is espec
 
 > **Prerequisites**  
 > • Python 3.8+ installed  
-> • `aspose.html` package (`pip install aspose-html`)  
+> • `aspose.html` package (`pip install aspose-html-net`)  
 > • A local HTML file (`sample.html`) that contains at least one `<img>` tag  
 
 By the end of this guide you will be able to run a script that produces `embedded_images.md`, a Markdown file with every image already embedded as a Base64 data URI.

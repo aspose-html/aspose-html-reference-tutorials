@@ -74,7 +74,7 @@ Aspose.HTML ile ilgili önceden bir deneyime ihtiyacınız yok; sadece Python ve
 
 1. Python 3.8 veya daha yeni bir sürümünün kurulu olması.  
 2. Aktif bir Aspose.HTML for Python lisansı (ücretsiz deneme çoğu deney için çalışır).  
-3. `pip install aspose-html` komutunun sanal ortamınızda çalıştırılması.  
+3. `pip install aspose-html-net` komutunun sanal ortamınızda çalıştırılması.  
 4. Markdown'a dönüştürmek istediğiniz bir HTML dosyası (biz buna `article.html` diyeceğiz).
 
 Eğer bunlardan biri eksikse, şimdi durup kurulumunu yapın—aksi takdirde daha sonra import hataları alırsınız.
@@ -84,7 +84,7 @@ Eğer bunlardan biri eksikse, şimdi durup kurulumunu yapın—aksi takdirde dah
 İlk iş olarak. Kütüphaneyi PyPI'dan alın ve ihtiyacımız olan sınıfları içe aktarın.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

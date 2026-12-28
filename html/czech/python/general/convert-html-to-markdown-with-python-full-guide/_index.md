@@ -91,7 +91,7 @@ Pokud již máte vše připravené, skvělé — přeskočíme na to. Pokud 
 Nejprve získáme knihovnu. Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Tento jednorázový příkaz stáhne všechny potřebné zkompilované binárky. Podle mé zkušenosti instalace skončí za méně než minutu na typickém širokopásmovém připojení.  

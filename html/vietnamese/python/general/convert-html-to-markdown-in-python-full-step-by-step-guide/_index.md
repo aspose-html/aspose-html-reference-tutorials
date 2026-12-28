@@ -73,7 +73,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 Nếu bạn chưa cài, hãy cài thư viện cung cấp `HTMLDocument` và `MarkdownSaveOptions`. Chạy lệnh này một lần trong terminal:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Sử dụng môi trường ảo (`python -m venv .venv`) để package được cô lập khỏi các site‑packages toàn cục của bạn.
@@ -188,7 +188,7 @@ Chắc chắn rồi. Thay thế constructor dựa trên file bằng `HTMLDocumen
 
 ## Tóm tắt từng bước
 
-1. **Cài đặt** `aspose-html` → `pip install aspose-html`.
+1. **Cài đặt** `aspose-html` → `pip install aspose-html-net`.
 2. **Tải** file tài liệu HTML của bạn bằng `HTMLDocument`.
 3. **Cấu hình** `MarkdownSaveOptions` với `git = True`.
 4. **Chuyển đổi** và **lưu** bằng `Converter.convert_html`.

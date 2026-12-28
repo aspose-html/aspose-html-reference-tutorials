@@ -71,7 +71,7 @@ Om du redan har dessa rutor ikryssade, bra—låt oss börja.
 Det första du behöver är det officiella Aspose.HTML‑paketet. Det samlar allt tungt arbete (parsing, CSS‑hantering, bild‑inbäddning) så att du slipper uppfinna hjulet på nytt.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Använd en virtuell miljö (`python -m venv venv`) för att hålla beroendet isolerat från dina globala site‑packages. Detta undviker versionskonflikter senare.

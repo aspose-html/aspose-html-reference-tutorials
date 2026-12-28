@@ -67,7 +67,7 @@ url: /ru/python/general/convert-html-to-markdown-complete-guide-for-developers/
 1. **Python 3.8+** установлен (библиотека работает с любым современным интерпретатором).
 2. **Aspose.HTML for Python via .NET** установлен. Вы можете получить его с помощью:
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 3. HTML‑файл ввода (например, `input.html`), размещённый в папке, к которой вы можете обратиться.
 

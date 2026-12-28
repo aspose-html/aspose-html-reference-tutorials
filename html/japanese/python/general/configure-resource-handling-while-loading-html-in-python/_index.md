@@ -44,7 +44,7 @@ HTML変換パイプラインのために**リソースハンドリングを構�
 
 * Python 3.8以上がインストールされていること。
 * 有効な Aspose.HTML for Python ライセンス（または無料トライアル）— Aspose のウェブサイトから取得できます。
-* `aspose-html` パッケージが `pip install aspose-html` でインストールされていること。
+* `aspose-html` パッケージが `pip install aspose-html-net` でインストールされていること。
 * 処理したい `input.html` ファイルが入っているフォルダー。
 
 これらの要件は最小限です。チュートリアルはお好みのIDEやエディタで動作します。

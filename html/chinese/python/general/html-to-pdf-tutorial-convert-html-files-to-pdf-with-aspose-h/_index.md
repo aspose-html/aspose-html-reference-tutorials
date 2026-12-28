@@ -97,7 +97,7 @@ url: /zh/python/general/html-to-pdf-tutorial-convert-html-files-to-pdf-with-aspo
 您可以使用以下单行命令安装库：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **专业提示：** 如果您在虚拟环境中工作（强烈推荐），请先激活它，以保持依赖整洁。

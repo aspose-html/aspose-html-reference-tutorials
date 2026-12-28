@@ -68,7 +68,7 @@ url: /ko/python/general/how-to-export-html-with-aspose-html-in-python/
 먼저 라이브러리를 머신에 설치합니다.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 그 다음 스크립트에서 `Converter` 클래스를 임포트합니다.

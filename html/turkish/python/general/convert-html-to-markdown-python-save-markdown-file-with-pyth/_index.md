@@ -57,7 +57,7 @@ Hiç **html'i markdown python'a nasıl dönüştüreceğinizi** merak ettiniz mi
 İlerlemeye başlamadan önce şunların yüklü olduğundan emin olun:
 
 * Python 3.8 veya daha yeni bir sürüm.
-* `aspose-html` paketi (`pip install aspose-html`) – bu, asıl işi yapan kütüphane.
+* `aspose-html` paketi (`pip install aspose-html-net`) – bu, asıl işi yapan kütüphane.
 * Oluşturulan Markdown dosyasının bulunacağı yazılabilir bir klasör (biz buna `YOUR_DIRECTORY` diyeceğiz).
 
 Eğer bunlara sahipseniz, harika—devam edelim.

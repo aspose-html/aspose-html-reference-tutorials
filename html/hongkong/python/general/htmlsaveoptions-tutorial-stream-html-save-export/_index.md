@@ -55,7 +55,7 @@ url: /zh-hant/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 - `aspose.html` 套件（或任何提供 `HTMLSaveOptions`、`HTMLDocument` 與 `ResourceHandlingOptions` 的函式庫）。使用以下指令安裝：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - 一個你想處理的大型 HTML 檔案（範例使用位於 `YOUR_DIRECTORY` 資料夾下的 `input.html`）。  

@@ -38,7 +38,7 @@ V tomto tutoriálu projdeme přesné kroky, jak **načíst HTML dokument v Pytho
 ## Požadavky
 
 - Python 3.8+ (preferovaná je nejnovější verze 3.x)  
-- balíček `aspose.html` nainstalovaný (`pip install aspose-html`)  
+- balíček `aspose.html` nainstalovaný (`pip install aspose-html-net`)  
 - Dostatek volného místa na disku pro vstupní a výstupní soubory  
 
 Pokud máte vše připravené, pojďme na to.
@@ -50,7 +50,7 @@ Pokud máte vše připravené, pojďme na to.
 Než spustíte jakýkoli kód, potřebujete knihovnu. Otevřete terminál a zadejte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Pak importujte třídy, které budeme používat:

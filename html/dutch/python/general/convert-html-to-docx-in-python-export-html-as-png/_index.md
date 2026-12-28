@@ -73,7 +73,7 @@ Als een van deze je onbekend voorkomt, pauzeer dan hier en stel ze in; de rest v
 Allereerst—installeer het pakket van PyPI. Open je terminal (of opdrachtprompt) en voer uit:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Gebruik een virtuele omgeving (`python -m venv venv`) om afhankelijkheden geïsoleerd te houden. Dit voorkomt versieconflicten met andere projecten.

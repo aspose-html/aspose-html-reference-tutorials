@@ -61,7 +61,7 @@ Ebben az útmutatóban egy gyakorlati megoldáson keresztül vezetünk végig, a
 - **Aspose.HTML for Python via .NET** (vagy bármely könyvtár, amely biztosítja a `HTMLDocument`, `MarkdownSaveOptions` és `Converter` osztályokat). Telepítheted a következővel:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - Egy **példa HTML fájl** (`input.html`) egy általad irányított mappában. A fájl lehet egyszerű, egyetlen `<h1>` címke, vagy olyan összetett, mint egy teljes oldal táblázatokkal és képekkel.

@@ -66,7 +66,7 @@ Vše je poháněno knihovnou **Aspose.HTML for Python via .NET**, která zajiš�
 ## Požadavky
 
 - Python 3.8+ (knihovna je distribuována jako .NET‑based balíček, takže je vyžadován aktuální interpreter).
-- `aspose.html` balíček nainstalován (`pip install aspose-html`).
+- `aspose.html` balíček nainstalován (`pip install aspose-html-net`).
 - Středně velký HTML soubor (`bigpage.html` v tomto příkladu), který chcete převést.
 - Základní znalost Python skriptování – nic složitého.
 

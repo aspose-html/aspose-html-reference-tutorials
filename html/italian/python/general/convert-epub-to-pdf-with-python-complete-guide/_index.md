@@ -67,7 +67,7 @@ La prima cosa di cui hai bisogno è il pacchetto Aspose.HTML. Include tutto il n
 
 ```bash
 # Install the package from PyPI
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Suggerimento:** Se lavori all'interno di un ambiente virtuale (altamente consigliato), attivalo prima. Questo mantiene le dipendenze del progetto isolate e rende gli aggiornamenti futuri indolori.

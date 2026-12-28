@@ -70,7 +70,7 @@ url: /ar/python/general/how-to-generate-pdf-from-html-in-python-with-aspose-html
 يتم توزيع Aspose.HTML للبايثون عبر PyPI. قم بتثبيتها باستخدام `pip`:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 تتضمن الحزمة الوحدة `aspose.html` وجميع الثنائيات الأصلية المطلوبة للعرض. تثبيتها مرة واحدة يكفي لكل مشروع يستخدم نفس مفسر بايثون.

@@ -39,7 +39,7 @@ schemas:
   type: HowTo
 - questions:
   - answer: Yes. Aspose.HTML is pure Python with native binaries for all major platforms.
-      Just ensure you have the correct wheel (`pip install aspose-html` handles it).
+      Just ensure you have the correct wheel (`pip install aspose-html-net` handles it).
     question: Does this work on Windows, macOS, and Linux?
   - answer: Aspose.HTML parses the static markup only; it doesn’t execute scripts.
       For dynamic content, render the page in a headless browser (e.g., Playwright)
@@ -91,7 +91,7 @@ url: /zh/python/general/create-markdown-from-html-full-python-guide-aspose-html/
 你可以使用一条 pip 命令安装该库：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **小贴士：** 如果你在虚拟环境中工作（强烈推荐），请先激活它，以保持依赖整洁。
@@ -257,7 +257,7 @@ python convert.py
 ## 常见问题 (FAQs)
 
 **Q: 这在 Windows、macOS 和 Linux 上都能工作吗？**  
-A: 能。Aspose.HTML 纯 Python 实现，提供所有主流平台的本地二进制。只需确保安装了正确的 wheel（`pip install aspose-html` 会自动处理）。
+A: 能。Aspose.HTML 纯 Python 实现，提供所有主流平台的本地二进制。只需确保安装了正确的 wheel（`pip install aspose-html-net` 会自动处理）。
 
 **Q: 如果我的 HTML 包含会操作 DOM 的 JavaScript，怎么办？**  
 A: Aspose.HTML 只解析静态标记，不会执行脚本。对于动态内容，建议先在无头浏览器（如 Playwright）中渲染页面，然后将生成的 HTML 交给转换器。

@@ -63,7 +63,7 @@ Python में HTML के साथ काम करना अक्सर �
 शुरू करने से पहले सुनिश्चित करें कि आपके पास है:
 
 * Python 3.8 या नया स्थापित हो।
-* `aspose.html` पैकेज (इंस्टॉल करने के लिए `pip install aspose-html`)।
+* `aspose.html` पैकेज (इंस्टॉल करने के लिए `pip install aspose-html-net`)।
 * एक नमूना HTML फ़ाइल (जैसे, `index.html`) एक ज्ञात डायरेक्टरी में।
 * Python के import सिस्टम की बुनियादी समझ।
 
@@ -75,7 +75,7 @@ Python में HTML के साथ काम करना अक्सर �
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the core class that represents an HTML document
 from aspose.html import HTMLDocument

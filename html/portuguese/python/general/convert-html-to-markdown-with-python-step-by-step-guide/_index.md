@@ -75,7 +75,7 @@ Vamos percorrer a instalação da biblioteca, a configuração do markdown com s
 Aspose.HTML fornece a classe `Converter` e `MarkdownSaveOptions` usadas no exemplo.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 O pacote inclui todos os binários nativos, portanto nenhuma biblioteca de sistema adicional é necessária.

@@ -55,7 +55,7 @@ Hướng dẫn bao gồm mọi thứ từ cài đặt thư viện cần thiết 
 Đầu tiên, cài đặt thư viện cung cấp `HTMLDocument`, `MarkdownSaveOptions`, và `Converter`. Chạy lệnh sau:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Gói này bao gồm engine gốc cần thiết để **generate markdown from html** nhanh chóng và với độ chính xác cao. Quá trình cài đặt thường hoàn thành trong vòng chưa tới một phút trên kết nối băng thông rộng tiêu chuẩn.

@@ -68,7 +68,7 @@ Innan vi dyker ner, se till att du har:
 1. **Python 3.8+** installerat (biblioteket fungerar med alla moderna tolkar).
 2. **Aspose.HTML for Python via .NET** installerat. Du kan hämta det med:
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 3. En inmatnings‑HTML‑fil (t.ex. `input.html`) placerad i en mapp du kan referera till.
 

@@ -72,7 +72,7 @@ Wenn Sie schon einmal auf einen riesigen HTML‑Report gestarrt haben und sich g
 Zuerst das Paket von PyPI holen. Öffnen Sie ein Terminal und führen Sie aus:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Falls Sie eine virtuelle Umgebung verwenden (dringend empfohlen), aktivieren Sie diese vor der Installation. So bleibt Ihr Projekt übersichtlich und Sie geraten nicht mit anderen Paketen in Konflikt.

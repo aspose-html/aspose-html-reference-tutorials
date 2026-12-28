@@ -57,7 +57,7 @@ Kabar baik? Dengan hanya beberapa baris kode Anda juga dapat **save markdown fil
 Sebelum kita mulai, pastikan Anda memiliki:
 
 * Python 3.8 atau yang lebih baru terpasang.
-* Paket `aspose-html` (`pip install aspose-html`) – ini adalah pustaka yang melakukan pekerjaan berat.
+* Paket `aspose-html` (`pip install aspose-html-net`) – ini adalah pustaka yang melakukan pekerjaan berat.
 * Folder yang dapat ditulisi tempat file Markdown yang dihasilkan akan disimpan (kami akan menyebutnya `YOUR_DIRECTORY`).
 
 Jika semua sudah ada, bagus—mari lanjut.

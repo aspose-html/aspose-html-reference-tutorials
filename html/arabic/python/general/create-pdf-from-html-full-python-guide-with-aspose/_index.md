@@ -40,7 +40,7 @@ url: /ar/python/general/create-pdf-from-html-full-python-guide-with-aspose/
 
 - Python 3.8+ (الكود يعمل على 3.10 وما بعده أيضًا)  
 - ترخيص فعال لـ Aspose.HTML for Python أو مفتاح تقييم مجاني  
-- `pip install aspose-html` لجلب المكتبة من PyPI  
+- `pip install aspose-html-net` لجلب المكتبة من PyPI  
 - إما ملف HTML محلي، أو سلسلة HTML، أو عنوان URL تريد تحويله  
 
 هذا كل شيء—بدون متصفحات ثقيلة، بدون Selenium، فقط بايثون نقي.
@@ -50,7 +50,7 @@ url: /ar/python/general/create-pdf-from-html-full-python-guide-with-aspose/
 قبل أن نتمكن من **إنشاء pdf من html**، يجب تثبيت المكتبة واستيرادها. افتح الطرفية ونفّذ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 إذا كان لديك ملف ترخيص، ضعّه في مكان يمكن الوصول إليه (مثلاً جذر المشروع) وحمّله مبكرًا:

@@ -89,7 +89,7 @@ Prima di immergerci, assicurati di avere:
 | Un grande file HTML (`big_document.html`) da pulire | Dimostra il limite di ricorsione in azione |
 | Permessi di scrittura sulla cartella di output | Necessario per `doc.save(...)` |
 
-Se manca qualcuno di questi, installa la libreria con `pip install aspose.html` (o il pacchetto appropriato) e sarai pronto.
+Se manca qualcuno di questi, installa la libreria con `pip install aspose-html-net` (o il pacchetto appropriato) e sarai pronto.
 
 ---
 

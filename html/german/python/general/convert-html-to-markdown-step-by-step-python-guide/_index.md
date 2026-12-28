@@ -91,7 +91,7 @@ Vorkenntnisse mit Aspose sind nicht erforderlich; Sie benötigen lediglich ein e
 If you’re missing any of these, run the following in your terminal:
 
 ```bash
-python -m pip install aspose-html
+python -m pip install aspose-html-net
 ```
 
 > **Pro‑Tipp:** Verwenden Sie eine virtuelle Umgebung (`python -m venv venv`), um Abhängigkeiten zu isolieren.

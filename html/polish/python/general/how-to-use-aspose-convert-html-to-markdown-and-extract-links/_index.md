@@ -55,7 +55,7 @@ W tym tutorialu przeprowadzimy konwersję pliku HTML do **pliku markdown**, jedn
 ## Wymagania wstępne
 
 - Python 3.8 lub nowszy  
-- pakiet `aspose.html` (instalacja przez `pip install aspose-html`)  
+- pakiet `aspose.html` (instalacja przez `pip install aspose-html-net`)  
 - plik wejściowy HTML (`input.html`), który chcesz przetworzyć  
 - uprawnienia do zapisu w katalogu wyjściowym  
 
@@ -66,7 +66,7 @@ Teraz zabierzmy się do pracy.
 Na początek potrzebujesz biblioteki Aspose.HTML. To produkt komercyjny, ale darmowa wersja próbna wystarczy do nauki.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Po zainstalowaniu zaimportuj klasy, których będziemy używać:

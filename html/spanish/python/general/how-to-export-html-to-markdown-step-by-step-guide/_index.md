@@ -31,7 +31,7 @@ schemas:
     text: '- Python 3.8 or newer installed on your machine. - A modest amount of familiarity
       with the command line. - The `aspose.html` (or similar) package that provides
       `HTMLDocument`, `MarkdownSaveOptions`, and `MarkdownFeatures`. If you don’t
-      have it yet, you can install it with `pip install aspose-html`.'
+      have it yet, you can install it with `pip install aspose-html-net`.'
   - name: Missing Source File
     text: 'If the source HTML file is missing, `HTMLDocument` throws a `FileNotFoundError`.
       Wrap the load step in a `try/except` block to give a friendly message:'
@@ -82,7 +82,7 @@ En esta guía te mostraremos una forma práctica de **convertir html a markdown*
 
 - Python 3.8 o superior instalado en tu máquina.  
 - Un conocimiento básico de la línea de comandos.  
-- El paquete `aspose.html` (o similar) que proporciona `HTMLDocument`, `MarkdownSaveOptions` y `MarkdownFeatures`. Si aún no lo tienes, puedes instalarlo con `pip install aspose-html`.
+- El paquete `aspose.html` (o similar) que proporciona `HTMLDocument`, `MarkdownSaveOptions` y `MarkdownFeatures`. Si aún no lo tienes, puedes instalarlo con `pip install aspose-html-net`.
 
 > **Consejo profesional:** Si utilizas un entorno virtual (altamente recomendado), actívalo antes de instalar el paquete para mantener tus dependencias ordenadas.
 
@@ -94,7 +94,7 @@ Primero, añadamos la biblioteca. El ejemplo de código a continuación muestra 
 
 ```python
 # Install the library (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, MarkdownFeatures
 ```
@@ -182,7 +182,7 @@ Juntando todo, aquí tienes un script listo para ejecutar que cubre la instalaci
 # how_to_export_html.py – Export HTML to Markdown
 # -------------------------------------------------
 
-# pip install aspose-html   # Uncomment if needed
+# pip install aspose-html-net   # Uncomment if needed
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, MarkdownFeatures
 import sys

@@ -65,7 +65,7 @@ Nếu bất kỳ mục nào còn thiếu, hãy dừng lại một chút và chu�
 
 ```bash
 # Install the package from PyPI
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Nếu bạn đang làm việc trong một môi trường ảo (được khuyến nghị mạnh mẽ), hãy kích hoạt nó trước. Điều này giữ các phụ thuộc dự án của bạn riêng biệt và giúp việc nâng cấp trong tương lai trở nên dễ dàng.

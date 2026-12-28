@@ -80,7 +80,7 @@ Aspose の事前経験は不要です；基本的な Python の知識と、PDF �
 まずはライブラリ自体が必要です。パッケージ名は `aspose-html` です。ターミナルで次のコマンドを実行してください。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 仮想環境（`python -m venv .venv`）を使用すると、依存関係がグローバルの site‑packages から分離されます。

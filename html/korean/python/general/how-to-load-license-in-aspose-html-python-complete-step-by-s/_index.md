@@ -53,7 +53,7 @@ Aspose.HTML for Python에서 **라이선스를 로드하는 방법**을 무한�
 
 ## 준비 사항
 
-- **Aspose.HTML for Python via .NET**가 설치되어 있어야 합니다 (`pip install aspose-html-python-via-net`).  
+- **Aspose.HTML for Python via .NET**가 설치되어 있어야 합니다 (`pip install aspose-html-net`).  
 - 유효한 **Aspose.HTML 라이선스 파일** (`Aspose.HTML.Python.via.NET.lic`).  
 - Python 3.8+ (프로젝트에서 사용하는 버전).  
 - OS(Windows, macOS, Linux)에서 환경 변수를 설정할 수 있는 권한.  

@@ -72,7 +72,7 @@ Si alguna vez has mirado un enorme informe HTML y te has preguntado cómo conver
 Lo primero, obtener la biblioteca desde PyPI. Abre una terminal y ejecuta:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Si utilizas un entorno virtual (altamente recomendado), actívalo antes de instalar. Así tu proyecto se mantiene ordenado y no habrá conflictos con otros paquetes.

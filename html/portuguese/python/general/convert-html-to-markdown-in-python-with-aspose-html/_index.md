@@ -45,7 +45,7 @@ Neste tutorial vamos percorrer um exemplo completo e executável que mostra como
 ## O que você vai precisar
 
 - Python 3.8+ (o código funciona em 3.9, 3.10 e versões mais recentes)
-- Pacote `aspose.html` – instale-o via `pip install aspose-html`
+- Pacote `aspose.html` – instale-o via `pip install aspose-html-net`
 - Um editor de texto ou IDE (VS Code, PyCharm ou até um bom e antigo bloco de notas)
 
 É só isso. Nenhum serviço externo, nenhuma regex bagunçada. Vamos direto ao código.
@@ -55,7 +55,7 @@ Neste tutorial vamos percorrer um exemplo completo e executável que mostra como
 Primeiro, obtenha a biblioteca do PyPI. Abra um terminal e execute:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Depois de instalada, importe as classes que vamos precisar:

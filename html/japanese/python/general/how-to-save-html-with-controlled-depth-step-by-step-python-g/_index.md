@@ -43,7 +43,7 @@ HTML を保存するのは、大量の画像、スクリプト、スタイルシ
 ### 前提条件
 
 * Python 3.8 以上。  
-* `aspose.html` パッケージ（`pip install aspose-html` でインストール）。  
+* `aspose.html` パッケージ（`pip install aspose-html-net` でインストール）。  
 * 書き込み可能なフォルダーに配置したサンプル HTML ファイル（`bigpage.html`）。
 
 これらが不足している場合は今すぐインストールしてください。そうしないとコードスニペットが実行できません。
@@ -55,7 +55,7 @@ HTML を保存するのは、大量の画像、スクリプト、スタイルシ
 **HTML ドキュメントをロード** する前に、適切なツールが必要です。Aspose.HTML for Python ライブラリは、ロードと保存の両方に対してクリーンな API を提供します。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

@@ -74,7 +74,7 @@ url: /ar/python/general/convert-html-to-markdown-in-python-with-aspose-full-guid
 قبل تشغيل أي شيفرة، تحتاج إلى حزمة Aspose HTML. أبسط طريقة هي عبر `pip`:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *نصيحة:* إذا كنت تستخدم بيئة افتراضية (مستحسن جدًا)، فعّلها أولًا—هذا يحافظ على نظافة الاعتمادات ويتجنب تضارب الإصدارات.

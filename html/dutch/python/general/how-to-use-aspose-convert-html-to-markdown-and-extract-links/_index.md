@@ -55,7 +55,7 @@ In deze tutorial lopen we stap voor stap door het converteren van een HTML‑bes
 ## Vereisten
 
 - Python 3.8 of nieuwer  
-- `aspose.html`‑pakket (installeren via `pip install aspose-html`)  
+- `aspose.html`‑pakket (installeren via `pip install aspose-html-net`)  
 - Een invoer‑HTML‑bestand (`input.html`) dat je wilt verwerken  
 - Schrijfrechten voor de doelmap  
 
@@ -66,7 +66,7 @@ Laten we nu de handen uit de mouwen steken.
 Allereerst heb je de Aspose.HTML‑bibliotheek nodig. Het is een commercieel product, maar een gratis proefversie werkt prima voor leerdoeleinden.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Na installatie importeer je de klassen die we gaan gebruiken:

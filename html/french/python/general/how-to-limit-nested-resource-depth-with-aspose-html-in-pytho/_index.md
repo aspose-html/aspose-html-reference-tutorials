@@ -75,7 +75,7 @@ Vous apprendrez également pourquoi définir une limite de profondeur est import
 ## Prérequis
 
 - Python 3.8 ou une version plus récente installé  
-- Le package `aspose.html` (`pip install aspose-html`)  
+- Le package `aspose.html` (`pip install aspose-html-net`)  
 - Familiarité de base avec le flux de travail de conversion d’Aspose.HTML  
 
 Ces éléments sont les seules dépendances pour les exemples ci‑dessous.

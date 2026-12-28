@@ -39,7 +39,7 @@ url: /zh/python/general/create-pdf-from-html-full-python-guide-with-aspose/
 
 - Python 3.8+（代码在 3.10 及更高版本也可运行）  
 - 有效的 Aspose.HTML for Python 许可证或免费评估密钥  
-- 使用 `pip install aspose-html` 从 PyPI 安装库  
+- 使用 `pip install aspose-html-net` 从 PyPI 安装库  
 - 本地 HTML 文件、HTML 字符串或要转换的 URL 任意一种  
 
 就这些——不需要沉重的浏览器，不需要 Selenium，纯 Python 即可。
@@ -49,7 +49,7 @@ url: /zh/python/general/create-pdf-from-html-full-python-guide-with-aspose/
 在 **create pdf from html** 之前，需要先安装并导入库。打开终端并运行：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 如果你有许可证文件，请将其放在可访问的位置（例如项目根目录），并在代码最前面加载：

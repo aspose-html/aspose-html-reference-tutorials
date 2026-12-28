@@ -61,7 +61,7 @@ In diesem Tutorial gehen wir den gesamten Prozess durch: Laden einer HTML‑Date
 
 > **Voraussetzungen**  
 > • Python 3.8+ installiert  
-> • `aspose.html`‑Paket (`pip install aspose-html`)  
+> • `aspose.html`‑Paket (`pip install aspose-html-net`)  
 > • Eine einfache HTML‑Datei, die Sie konvertieren möchten (wir nennen sie `input.html`)  
 
 Wenn Sie diese Grundlagen abgedeckt haben, lassen Sie uns loslegen.

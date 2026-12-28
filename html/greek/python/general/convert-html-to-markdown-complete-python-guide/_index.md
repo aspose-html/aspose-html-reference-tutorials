@@ -69,7 +69,7 @@ url: /el/python/general/convert-html-to-markdown-complete-python-guide/
 Το Aspose.HTML είναι εμπορική βιβλιοθήκη, αλλά προσφέρει ένα δωρεάν‑tier πακέτο NuGet/PyPI που λειτουργεί τέλεια για τις περισσότερες εργασίες μετατροπής.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Αν αντιμετωπίσετε σφάλμα δικαιωμάτων, προσθέστε `--user` ή εκτελέστε την εντολή μέσα στο εικονικό σας περιβάλλον. Μόλις εγκατασταθεί, μπορείτε να εισάγετε τις απαραίτητες κλάσεις απευθείας από `aspose.html`.

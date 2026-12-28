@@ -70,7 +70,7 @@ Samouczek obejmuje także typowe pułapki, takie jak brakujące pliki licencji, 
 Pierwszym krokiem jest dodanie biblioteki Aspose.HTML do Twojego środowiska Python. Użyj `pip`, aby zainstalować pakiet, który opakowuje zestawy .NET:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Pakiet `aspose-html` zawiera **Aspose.HTML Python license** klasy i automatycznie ładuje wymaganą środowisko .NET. Po instalacji możesz importować bibliotekę bez dodatkowej konfiguracji.

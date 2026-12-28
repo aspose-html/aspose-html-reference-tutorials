@@ -52,7 +52,7 @@ Diese Voraussetzungen stellen sicher, dass der Code ohne zusätzliche Konfigurat
 ## Schritt 1: Installieren Sie das Aspose.HTML‑Paket
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Das `aspose-html`‑Paket liefert die Klassen, die zum Laden, Konfigurieren und Speichern von Dokumenten verwendet werden. Einmal installiert, deckt es alle späteren Importe ab.
@@ -135,7 +135,7 @@ Der Aufruf von `save` schreibt das PDF auf die Festplatte. Diese Zeile demonstri
 # -------------------------------------------------------------
 # Full example: limit resources while converting HTML to PDF
 # -------------------------------------------------------------
-# pip install aspose-html   # Run once before execution
+# pip install aspose-html-net   # Run once before execution
 # -------------------------------------------------------------
 
 from aspose.html import HTMLDocument

@@ -72,7 +72,7 @@ url: /th/python/general/how-to-apply-aspose-html-license-in-python/
 ก่อนเริ่มทำตามขั้นตอน โปรดตรวจสอบว่าคุณมี:
 
 - Python 3.8 หรือใหม่กว่า
-- แพ็กเกจ **Aspose.HTML for .NET** ที่ติดตั้งผ่าน `pip install aspose-html`
+- แพ็กเกจ **Aspose.HTML for .NET** ที่ติดตั้งผ่าน `pip install aspose-html-net`
 - ไฟล์ลิขสิทธิ์ Aspose.HTML ที่ถูกต้อง (`Aspose.HTML.Python.via.NET.lic`)
 - ความคุ้นเคยพื้นฐานกับระบบ import ของ Python
 

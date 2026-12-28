@@ -85,7 +85,7 @@ Python에서 **대용량 HTML 파일을 로드**해야 할 경우, Aspose.HTML�
 터미널을 열고 다음을 실행합니다:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 이 패키지에는 **load html document python** 스크립트에 필요한 `HTMLDocument` 클래스와 `ResourceHandlingOptions` 타입이 포함되어 있습니다.
@@ -229,7 +229,7 @@ python load_large_html_file.py
 | **Out‑of‑memory errors** when the HTML file exceeds several hundred megabytes | Aspose.HTML loads the entire DOM into memory | `max_handling_depth`를 사용해 깊은 리소스 가져오기를 중단하고, 큰 자산은 별도로 스트리밍하는 것을 고려 |
 | **Missing external images or CSS** | Depth limit is too low, so resources are ignored | 필요한 경우 `max_handling_depth`를 `2` 또는 `3`으로 증가 |
 | **Incorrect file path** | Relative paths are resolved against the current working directory | 절대 경로나 `os.path.abspath`를 사용해 정규화 |
-| **Unsupported HTML5 features** | Older Aspose.HTML versions may not fully support the latest specs | 최신 SDK로 업그레이드 (`pip install --upgrade aspose-html`) |
+| **Unsupported HTML5 features** | Older Aspose.HTML versions may not fully support the latest specs | 최신 SDK로 업그레이드 (`pip install --upgrade aspose-html-net`) |
 
 **Pro tip:** 배치로 많은 대용량 파일을 처리할 때는 `ResourceHandlingOptions` 인스턴스를 하나만 재사용하여 반복 할당을 피하세요.
 

@@ -40,7 +40,7 @@ url: /ar/python/general/extract-svg-from-html-with-python-complete-guide/
 قبل أن نبدأ، تأكد من وجود ما يلي:
 
 - تثبيت Python 3.8+ (أي نسخة حديثة تعمل).
-- حزمة `aspose.html`. قم بتثبيتها عبر `pip install aspose-html`.
+- حزمة `aspose.html`. قم بتثبيتها عبر `pip install aspose-html-net`.
 - نسخة محلية من ملف HTML الذي يحتوي على رسومات SVG التي تريد استخراجها.
 - إلمام أساسي بـ Python—لا شيء معقد، فقط القدرة على تشغيل سكربت.
 

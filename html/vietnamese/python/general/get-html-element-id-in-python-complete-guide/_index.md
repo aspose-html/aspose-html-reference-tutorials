@@ -72,7 +72,7 @@ Nếu bạn từng sao chép một đoạn HTML từ phản hồi API hoặc m�
 
 **Yêu cầu trước**  
 - Python 3.8+ đã được cài đặt trên máy của bạn.  
-- Gói `aspose-html` (cài đặt qua `pip install aspose-html`).  
+- Gói `aspose-html` (cài đặt qua `pip install aspose-html-net`).  
 - Hiểu biết cơ bản về cấu trúc HTML—không cần gì phức tạp, chỉ cần các thẻ và ID.
 
 Nếu bạn đã quen với terminal và có thể chạy `pip`, bạn đã sẵn sàng. Hãy bắt đầu.

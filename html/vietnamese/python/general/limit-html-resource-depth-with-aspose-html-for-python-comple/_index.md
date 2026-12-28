@@ -79,7 +79,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 Nếu bất kỳ mục nào trên còn lạ, hãy tạm dừng và tải gói Aspose.HTML cho Python chính thức:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ---

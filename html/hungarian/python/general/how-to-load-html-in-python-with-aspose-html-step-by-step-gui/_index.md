@@ -61,7 +61,7 @@ A HTML‑el való munka Pythonban gyakran több könyvtár egyidejű használat�
 ## Előfeltételek
 
 * Python 3.8 vagy újabb telepítve.
-* `aspose.html` csomag (telepítés: `pip install aspose-html`).
+* `aspose.html` csomag (telepítés: `pip install aspose-html-net`).
 * Egy minta HTML‑fájl (pl. `index.html`) egy ismert könyvtárban.
 * Alapvető ismeretek a Python import rendszeréről.
 
@@ -73,7 +73,7 @@ Az első dolog, amit meg kell tenned, hogy elérhetővé tedd az Aspose.HTML osz
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the core class that represents an HTML document
 from aspose.html import HTMLDocument

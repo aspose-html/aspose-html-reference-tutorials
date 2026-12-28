@@ -45,7 +45,7 @@ url: /th/python/general/how-to-save-html-with-controlled-depth-step-by-step-pyth
 ### ข้อกำหนดเบื้องต้น
 
 * Python 3.8 หรือใหม่กว่า  
-* แพคเกจ `aspose.html` (ติดตั้งด้วย `pip install aspose-html`)  
+* แพคเกจ `aspose.html` (ติดตั้งด้วย `pip install aspose-html-net`)  
 * ไฟล์ HTML ตัวอย่าง (`bigpage.html`) ที่วางไว้ในโฟลเดอร์ที่คุณสามารถเขียนได้  
 
 หากคุณขาดสิ่งใดสิ่งหนึ่งเหล่านี้ ให้ติดตั้งตอนนี้—ไม่เช่นนั้นโค้ดสแนปเพลตจะไม่ทำงาน
@@ -57,7 +57,7 @@ url: /th/python/general/how-to-save-html-with-controlled-depth-step-by-step-pyth
 ก่อนที่เราจะ **load html document** เราต้องมีเครื่องมือที่เหมาะสม ไลบรารี Aspose.HTML for Python ให้ API ที่สะอาดสำหรับการโหลดและการบันทึกทั้งสองอย่าง
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

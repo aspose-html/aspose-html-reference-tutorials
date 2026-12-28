@@ -62,7 +62,7 @@ Làm việc với HTML trong Python thường đồng nghĩa với việc phải
 Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 * Python 3.8 hoặc mới hơn đã được cài đặt.
-* Gói `aspose.html` (cài đặt bằng `pip install aspose-html`).
+* Gói `aspose.html` (cài đặt bằng `pip install aspose-html-net`).
 * Một sample HTML file (ví dụ: `index.html`) trong một thư mục đã biết.
 * Kiến thức cơ bản về hệ thống import của Python.
 
@@ -74,7 +74,7 @@ Không cần bất kỳ bộ phân tích bên thứ ba nào.
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the core class that represents an HTML document
 from aspose.html import HTMLDocument

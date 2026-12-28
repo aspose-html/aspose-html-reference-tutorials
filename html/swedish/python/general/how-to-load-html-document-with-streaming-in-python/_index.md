@@ -67,7 +67,7 @@ Du kommer att lära dig hur du konfigurerar `HtmlSaveOptions`, aktiverar streami
 ## Förutsättningar
 
 * Python 3.8 eller nyare installerat.
-* `aspose.html`‑biblioteket (`pip install aspose-html`) – detta tillhandahåller `HTMLDocument` och `HtmlSaveOptions`.
+* `aspose.html`‑biblioteket (`pip install aspose-html-net`) – detta tillhandahåller `HTMLDocument` och `HtmlSaveOptions`.
 * En katalog som innehåller den stora HTML‑filen du vill arbeta med (t.ex. `large.html`).
 
 Dessa krav är minimala, så du kan fokusera på kärnlogiken för att ladda ett HTML‑dokument effektivt.

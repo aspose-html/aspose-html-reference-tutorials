@@ -69,7 +69,7 @@ Tratteremo anche **come impostare la profondità** per la gestione delle risorse
 - Il pacchetto `aspose-html` installato:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Se stai usando un ambiente virtuale (altamente consigliato), attivalo prima—senza problemi.

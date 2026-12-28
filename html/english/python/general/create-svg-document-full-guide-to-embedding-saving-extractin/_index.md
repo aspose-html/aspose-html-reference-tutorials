@@ -57,7 +57,7 @@ We'll also touch on the *why* behind each step so you can adapt the pattern to y
 ## Prerequisites
 
 - Python 3.8+ installed  
-- `aspose.html` package (`pip install aspose-html`)  
+- `aspose.html` package (`pip install aspose-html-net`)  
 - Basic familiarity with SVG markup (a rectangle is enough to get started)  
 - An empty folder where the generated files will live (replace `YOUR_DIRECTORY` in the code)
 

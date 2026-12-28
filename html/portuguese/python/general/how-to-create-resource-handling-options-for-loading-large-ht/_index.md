@@ -78,7 +78,7 @@ Neste guia você também aprenderá como **carregar documentos HTML grandes** co
 Antes de começar, certifique‑se de que você tem:
 
 * Python 3.8 ou superior instalado.
-* A biblioteca Aspose.HTML para Python (`aspose-html`) instalada via `pip install aspose-html`.
+* A biblioteca Aspose.HTML para Python (`aspose-html`) instalada via `pip install aspose-html-net`.
 * Um arquivo HTML de tamanho considerável (por exemplo, `bigpage.html`) que contém recursos aninhados como imagens, CSS ou iframes.
 
 Se algum desses itens estiver faltando, instale‑o primeiro; os passos abaixo assumem que o ambiente está pronto.

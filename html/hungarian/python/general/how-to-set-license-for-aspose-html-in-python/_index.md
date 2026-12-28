@@ -77,7 +77,7 @@ Ezek a követelmények biztosítják, hogy a **az aspose licenc alkalmazása** f
 Az első feladat az hivatalos Aspose.HTML könyvtár telepítése Pythonhoz. A csomag .NET‑alapú wrapperként van terjesztve, ezért a telepítési parancs letölti a szükséges bináris fájlokat.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A parancs futtatása hozzáadja az `aspose.html` modult a környezetedhez, így a licencelési osztályok importálhatók.
@@ -179,7 +179,7 @@ Az összes részt összevonva, itt egy teljes szkript, amelyet másolhatsz, beil
 # -------------------------------------------------
 
 # Install the package first:
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import License, HtmlDocument, PdfSaveOptions
 import os

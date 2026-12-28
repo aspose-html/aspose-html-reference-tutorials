@@ -99,7 +99,7 @@ Pokud vám některý z těchto bodů není známý, prostě přejděte k prvním
 Prvním, co potřebujete, je knihovna Aspose.HTML. Jedná se o komerční produkt, ale nabízí bezplatný **evaluační režim**, který funguje perfektně pro učení a prototypování.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Pokud pracujete ve virtuálním prostředí (vysoce doporučeno), aktivujte jej před spuštěním příkazu. Tím udržíte závislosti izolované a vyhnete se konfliktům verzí.

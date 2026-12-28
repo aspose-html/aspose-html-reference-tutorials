@@ -70,7 +70,7 @@ Látni fogod, hogyan működik ugyanaz a megközelítés a **how to convert html
 * Egy bemeneti HTML fájl, amelyet konvertálni szeretnél (pl. `input.html`).
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tipp:** Tartsd a HTML fájljaidat egy dedikált `resources/` mappában, hogy elkerüld az útvonal‑kapcsolatos meglepetéseket, amikor a szkript különböző munkakönyvtárakból fut.

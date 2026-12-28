@@ -90,7 +90,7 @@ Mielőtt belevágnánk, győződj meg róla, hogy a következők rendelkezésre 
 | Egy nagy HTML fájl (`big_document.html`), amelyet tisztítani szeretnél | Bemutatja a rekurziókorlát működését |
 | Írási jogosultság a kimeneti mappához | Szükséges a `doc.save(...)` híváshoz |
 
-Ha valamelyik hiányzik, telepítsd a könyvtárat a `pip install aspose.html` (vagy a megfelelő csomagot) paranccsal, és már indulhatsz is.
+Ha valamelyik hiányzik, telepítsd a könyvtárat a `pip install aspose-html-net` (vagy a megfelelő csomagot) paranccsal, és már indulhatsz is.
 
 ---
 

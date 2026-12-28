@@ -80,7 +80,7 @@ HTML के अलावा, Aspose.HTML ई‑बुक फ़ॉर्मे�
 * नमूना HTML या EPUB फ़ाइलें जिन्हें आप बदलना चाहते हैं।
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** निर्भरताओं को अलग रखने के लिए पैकेज को एक वर्चुअल एनवायरनमेंट के अंदर स्थापित करें।

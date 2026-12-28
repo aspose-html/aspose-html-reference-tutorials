@@ -67,7 +67,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-in-python-gitlab-flavored-
 首先，你需要一個能夠解析 HTML 並輸出 markdown 的函式庫。Aspose.HTML 是商業等級的套件，但它提供免費試用版，足以用於學習。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **小技巧：** 若您在虛擬環境中工作（強烈建議），請在執行 `pip install` 前先啟動該環境。這樣可以保持全域 site‑packages 的整潔。

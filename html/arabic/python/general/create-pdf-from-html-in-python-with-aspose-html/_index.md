@@ -79,7 +79,7 @@ python -m venv venv
 source venv/bin/activate   # On Windows: venv\Scripts\activate
 
 # Install the Aspose.HTML package
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 حزمة `aspose-html` تضم الثنائيات الأصلية المطلوبة لتحويل **html إلى pdf بايثون**، لذا لا تحتاج إلى مكتبات نظام إضافية.

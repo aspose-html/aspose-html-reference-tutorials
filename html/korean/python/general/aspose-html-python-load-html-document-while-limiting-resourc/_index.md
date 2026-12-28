@@ -55,7 +55,7 @@ HTML 파일 로드는 PDF 생성, 텍스트 추출, 서버‑사이드 페이지
 
 | Requirement | How to satisfy |
 |-------------|----------------|
-| Aspose.HTML for Python package | `pip install aspose-html` |
+| Aspose.HTML for Python package | `pip install aspose-html-net` |
 | Valid license file (optional for evaluation) | 프로젝트 루트에 `Aspose.Total.lic` 파일을 두거나 프로그래밍 방식으로 라이선스를 설정합니다. |
 | An HTML file to test | `./samples/input.html` 와 같이 참조할 수 있는 폴더에 간단한 `input.html` 파일을 저장합니다. |
 | Basic Python knowledge | 이 튜토리얼은 명령줄에서 스크립트를 실행할 수 있다고 가정합니다. |

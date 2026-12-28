@@ -29,7 +29,7 @@ schemas:
     text: '- Python 3.8 or newer installed on your machine. - A modest amount of familiarity
       with the command line. - The `aspose.html` (or similar) package that provides
       `HTMLDocument`, `MarkdownSaveOptions`, and `MarkdownFeatures`. If you don’t
-      have it yet, you can install it with `pip install aspose-html`.'
+      have it yet, you can install it with `pip install aspose-html-net`.'
   - name: Missing Source File
     text: 'If the source HTML file is missing, `HTMLDocument` throws a `FileNotFoundError`.
       Wrap the load step in a `try/except` block to give a friendly message:'
@@ -80,7 +80,7 @@ url: /th/python/general/how-to-export-html-to-markdown-step-by-step-guide/
 
 - Python 3.8 หรือใหม่กว่า ติดตั้งบนเครื่องของคุณ.
 - ความคุ้นเคยพื้นฐานกับ command line.
-- แพคเกจ `aspose.html` (หรือที่คล้ายกัน) ที่ให้ `HTMLDocument`, `MarkdownSaveOptions`, และ `MarkdownFeatures`. หากคุณยังไม่มี, สามารถติดตั้งด้วย `pip install aspose-html`.
+- แพคเกจ `aspose.html` (หรือที่คล้ายกัน) ที่ให้ `HTMLDocument`, `MarkdownSaveOptions`, และ `MarkdownFeatures`. หากคุณยังไม่มี, สามารถติดตั้งด้วย `pip install aspose-html-net`.
 
 > **Pro tip:** หากคุณใช้ virtual environment (แนะนำอย่างยิ่ง), ให้เปิดใช้งานก่อนติดตั้งแพคเกจเพื่อให้การจัดการ dependencies ของคุณเป็นระเบียบ.
 
@@ -92,7 +92,7 @@ url: /th/python/general/how-to-export-html-to-markdown-step-by-step-guide/
 
 ```python
 # Install the library (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, MarkdownFeatures
 ```
@@ -180,7 +180,7 @@ html_doc = HTMLDocument("YOUR_DIRECTORY/sample.html", encoding="utf-8")
 # how_to_export_html.py – Export HTML to Markdown
 # -------------------------------------------------
 
-# pip install aspose-html   # Uncomment if needed
+# pip install aspose-html-net   # Uncomment if needed
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, MarkdownFeatures
 import sys

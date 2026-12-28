@@ -68,7 +68,7 @@ url: /ja/python/general/how-to-limit-resources-in-aspose-html-python/
 - `aspose-html` パッケージがインストール済み：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 仮想環境を使用している場合（強く推奨）、まずそれをアクティブにしてください—問題ありません。

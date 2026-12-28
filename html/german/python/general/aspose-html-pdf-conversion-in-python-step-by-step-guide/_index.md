@@ -86,7 +86,7 @@ Keine zusätzlichen Systempakete sind erforderlich; Aspose.HTML enthält alles, 
 Zuerst benötigen Sie die Bibliothek selbst. Das offizielle Paket befindet sich auf PyPI, sodass ein einfacher `pip`‑Befehl ausreicht:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro‑Tipp:** Führen Sie den Befehl in einer virtuellen Umgebung aus, um Abhängigkeiten sauber zu halten. Wenn Sie das vergessen, entstehen später Versionskonflikte.

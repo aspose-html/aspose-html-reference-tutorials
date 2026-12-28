@@ -68,7 +68,7 @@ Também abordaremos **como definir profundidade** para o tratamento de recursos 
 - O pacote `aspose-html` instalado:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Se você estiver usando um ambiente virtual (altamente recomendado), ative‑o primeiro — sem problemas.

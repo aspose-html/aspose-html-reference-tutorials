@@ -97,7 +97,7 @@ Trước khi đi vào code, hãy làm rõ tại sao bạn có thể muốn chọ
 Đầu tiên, bạn cần **python html markdown library** hỗ trợ quá trình chuyển đổi. Gói này được phân phối qua `pip` và bao bọc engine mạnh mẽ Aspose.HTML .NET.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tại sao bước này quan trọng:** Không có thư viện này, bạn sẽ phải tự viết parser HTML, điều này dễ gây lỗi và tốn thời gian. Aspose xử lý các trường hợp đặc biệt như bảng lồng nhau, style nội tuyến, và thẻ không hợp lệ ngay từ đầu.

@@ -66,7 +66,7 @@ url: /el/python/general/convert-html-to-markdown-in-python-complete-guide-with-a
 - Ένα ενεργό license του Aspose.HTML for Python (ή δοκιμαστική έκδοση). Εγκαταστήστε το πακέτο με:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - Ένα δείγμα αρχείου HTML (`sample.html`) τοποθετημένο σε γνωστό φάκελο, π.χ. `YOUR_DIRECTORY/`.

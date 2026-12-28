@@ -51,7 +51,7 @@ source venv/bin/activate   # on Windows use `venv\Scripts\activate`
 จากนั้นติดตั้งแพคเกจ Aspose.HTML:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** wheel `aspose-html` จะดึงไบนารีเนทีฟทั้งหมดมาให้ ดังนั้นคุณจะไม่ต้องการไลบรารีระบบเพิ่มเติม

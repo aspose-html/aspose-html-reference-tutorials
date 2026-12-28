@@ -89,7 +89,7 @@ url: /ja/python/general/create-png-from-html-with-aspose-html-step-by-step-guide
 ターミナルを開いて次のコマンドを実行してください。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** 社内プロキシの背後にいる場合は、コマンドに `--proxy http://your-proxy:port` を追加します。

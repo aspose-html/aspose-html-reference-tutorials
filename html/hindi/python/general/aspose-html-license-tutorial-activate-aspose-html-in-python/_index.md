@@ -90,7 +90,7 @@ Aspose के Python API का कोई पूर्व अनुभव आव
 2. **Aspose.HTML for Python via .NET** पैकेज स्थापित हो। आप इसे इस प्रकार प्राप्त कर सकते हैं:
 
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 
 3. एक वैध **Aspose.HTML लाइसेंस फ़ाइल** (`license.lic`)। यदि आपके पास अभी तक नहीं है, तो Aspose पोर्टल से अनुरोध करें।

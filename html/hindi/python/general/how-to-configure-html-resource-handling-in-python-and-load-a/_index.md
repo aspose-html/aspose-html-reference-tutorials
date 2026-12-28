@@ -45,7 +45,7 @@ HTML को प्रोसेस करते समय अक्सर बा�
 शुरू करने से पहले सुनिश्चित करें कि आपके पास हैं:
 
 - Python 3.8 या उससे नया स्थापित हो।
-- `aspose.html` पैकेज (इंस्टॉल करने के लिए `pip install aspose-html` चलाएँ)।
+- `aspose.html` पैकेज (इंस्टॉल करने के लिए `pip install aspose-html-net` चलाएँ)।
 - एक इनपुट HTML फ़ाइल जो ज्ञात डायरेक्टरी में स्थित हो (उदाहरण के लिए, `YOUR_DIRECTORY/input.html`)।
 
 ये पूर्वापेक्षाएँ सुनिश्चित करती हैं कि कोड अतिरिक्त सेटअप के बिना चल सके।
@@ -166,7 +166,7 @@ python configure_html_resource_handling_example.py
 
 ## समस्या निवारण चेकलिस्ट
 
-- **ImportError** – यह सुनिश्चित करें कि `aspose-html` इंस्टॉल है (`pip install aspose-html`)।
+- **ImportError** – यह सुनिश्चित करें कि `aspose-html` इंस्टॉल है (`pip install aspose-html-net`)।
 - **FileNotFoundError** – दोबारा जांचें कि `input_path` मौजूदा फ़ाइल की ओर इशारा कर रहा है।
 - **Unexpected resource loss** – यदि संसाधन गायब हो रहे हैं, तो `max_handling_depth` बढ़ाएँ या विशिष्ट `handle_*` फ़्लैग्स सक्षम करें।
 - **Performance concerns** – डिप्थ कम करें या अनावश्यक हैंडलर्स (जैसे, JavaScript) को डिसेबल करें ताकि प्रोसेसिंग तेज़ हो सके।

@@ -58,7 +58,7 @@ Bu gereksinimler, kodun ek yapılandırma olmadan çalışmasını sağlar.
 Terminalinizde veya sanal ortamınızda aşağıdaki komutu çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paket, dönüşüm sürecinde kullanılan `Converter` ve `SVGDocument` sınıflarını içerir. Kurulumdan sonra bu sınıfları doğrudan `aspose.html` ad alanından içe aktarabilirsiniz.

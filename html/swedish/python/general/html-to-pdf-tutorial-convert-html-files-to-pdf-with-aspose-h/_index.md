@@ -98,7 +98,7 @@ Innan vi dyker ner i koden, se till att du har följande:
 Du kan installera biblioteket med ett enda kommando:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Om du arbetar i en virtuell miljö (starkt rekommenderat), aktivera den först för att hålla beroenden organiserade.

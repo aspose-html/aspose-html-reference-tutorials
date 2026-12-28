@@ -62,7 +62,7 @@ url: /ru/python/general/create-resource-handling-options-and-load-an-html-docume
 Прежде чем начать, убедитесь, что у вас есть:
 
 - Python 3.8 или новее.
-- Пакет `aspose-html` (устанавливается командой `pip install aspose-html`).
+- Пакет `aspose-html` (устанавливается командой `pip install aspose-html-net`).
 - Локальный HTML‑файл (например, `big_page.html`), который вы хотите протестировать.
 - Базовые знания Python и загрузки ресурсов в HTML.
 

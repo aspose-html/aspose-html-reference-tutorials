@@ -43,13 +43,13 @@ url: /zh-hant/python/general/how-to-convert-html-to-markdown-in-python-and-extra
 
 * 已安裝 Python 3.8 或更新版本。
 * 擁有有效的 Aspose.HTML for Python 授權（免費試用版可用於評估）。
-* `pip install aspose-html` 以安裝 SDK。
+* `pip install aspose-html-net` 以安裝 SDK。
 * 一個位於可參考資料夾中的範例 HTML 檔案 (`sample.html`)。
 
 如果您尚未安裝 SDK，請執行以下指令：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## 步驟 1：載入要轉換的 HTML 文件

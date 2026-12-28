@@ -88,7 +88,7 @@ url: /th/python/general/how-to-generate-pdf-from-html-in-python-using-aspose-htm
 ขั้นแรกให้เพิ่มแพคเกจ Aspose.HTML อย่างเป็นทางการจาก PyPI ไลบรารีนี้รวมคลาส `Converter` ที่ใช้ตลอดบทเรียน
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **ทำไมต้องทำขั้นตอนนี้?** การติดตั้งแพคเกจทำให้คุณได้ API ล่าสุดที่เต็มคุณสมบัติ รองรับ **python convert HTML to PDF** ด้วยการเรนเดอร์ CSS, SVG, และ JavaScript อย่างแม่นยำ
@@ -192,7 +192,7 @@ Converter.convert(str(html_path), str(pdf_path), settings)
 Generate PDF from HTML in Python using Aspose.HTML.
 
 This script demonstrates a complete workflow:
-1. Install Aspose.HTML (`pip install aspose-html`).
+1. Install Aspose.HTML (`pip install aspose-html-net`).
 2. Load a local or remote HTML source.
 3. Convert the source to PDF with a single call.
 4. Verify the result and handle common edge cases.

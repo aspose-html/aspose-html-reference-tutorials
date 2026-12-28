@@ -74,7 +74,7 @@ url: /ar/python/general/convert-html-to-markdown-with-python-step-by-step-guide/
 توفر Aspose.HTML الفئة `Converter` و `MarkdownSaveOptions` المستخدمة في المثال.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 تتضمن الحزمة جميع الثنائيات الأصلية، لذا لا تحتاج إلى مكتبات نظام إضافية.

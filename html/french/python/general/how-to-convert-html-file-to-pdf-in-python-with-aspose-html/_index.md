@@ -54,7 +54,7 @@ La conversion est gérée par la bibliothèque `Aspose.HTML`, qui analyse le HTM
 Ouvrez un terminal et exécutez :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Le paquet contient la classe `Converter` que nous utiliserons plus tard. L'installation ne prend que quelques secondes et ne nécessite pas d'environnement d'exécution séparé.

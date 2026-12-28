@@ -72,7 +72,7 @@ url: /hi/python/general/convert-html-to-markdown-in-python-full-step-by-step-gui
 यदि आपने अभी तक नहीं किया है, तो वह लाइब्रेरी इंस्टॉल करें जो हमें `HTMLDocument` और `MarkdownSaveOptions` देती है। इसे अपने टर्मिनल में एक बार चलाएँ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** एक वर्चुअल एनवायरनमेंट (`python -m venv .venv`) का उपयोग करें ताकि पैकेज आपके ग्लोबल site‑packages से अलग रहे।
@@ -187,7 +187,7 @@ This is a paragraph extracted from the original HTML file.
 
 ## चरण‑दर‑चरण सारांश
 
-1. **इंस्टॉल** `aspose-html` → `pip install aspose-html`।
+1. **इंस्टॉल** `aspose-html` → `pip install aspose-html-net`।
 2. **लोड** अपने HTML दस्तावेज़ फ़ाइल को `HTMLDocument` का उपयोग करके।
 3. **कॉन्फ़िगर** `MarkdownSaveOptions` को `git = True` के साथ।
 4. **कन्वर्ट** और **सेव** `Converter.convert_html` का उपयोग करके।

@@ -53,7 +53,7 @@ Pokud potřebujete **how to load html** v Python aplikaci, tento průvodce vám 
 Než budete moci **load html file python**, nainstalujte oficiální balíček z PyPI:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Použijte virtuální prostředí (`python -m venv .venv`), aby byly závislosti izolovány.

@@ -83,7 +83,7 @@ HTMLを**PDFに変換**したい場合、このガイドではAspose.HTML for Py
 SDK は pip でインストールできます：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ---

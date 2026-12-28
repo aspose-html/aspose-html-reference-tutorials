@@ -54,7 +54,7 @@ A konverziót az `Aspose.HTML` könyvtár kezeli, amely feldolgozza a HTML-t, al
 Nyiss egy terminált és futtasd:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A csomag tartalmazza a később használandó `Converter` osztályt. A telepítés csak néhány másodpercet vesz igénybe, és nem igényel külön futtatókörnyezetet.

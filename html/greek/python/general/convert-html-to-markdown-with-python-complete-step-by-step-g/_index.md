@@ -79,7 +79,7 @@ url: /el/python/general/convert-html-to-markdown-with-python-complete-step-by-st
 Εγκαταστήστε το πακέτο με pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Συμβουλή:** Αν βρίσκεστε πίσω από proxy, ορίστε τη μεταβλητή περιβάλλοντος `HTTPS_PROXY` πριν τρέξετε το pip.

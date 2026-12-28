@@ -45,7 +45,7 @@ url: /zh-hant/python/general/convert-html-to-pdf-in-python-complete-guide-with-m
 開始之前，請確保你已具備：
 
 * 已安裝 Python 3.8 或更新版本。
-* `aspose.html` 套件（`pip install aspose-html`）——這是官方的 Aspose.HTML SDK for Python via .NET。
+* `aspose.html` 套件（`pip install aspose-html-net`）——這是官方的 Aspose.HTML SDK for Python via .NET。
 * 有效的 Aspose.HTML 授權檔（評估模式可省略）。  
 * 一個欲轉換的 HTML 檔案（`large_page.html`）。
 
@@ -57,7 +57,7 @@ url: /zh-hant/python/general/convert-html-to-pdf-in-python-complete-guide-with-m
 
 ```python
 # Install the SDK (run once in your terminal)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the Aspose.HTML namespace
 from aspose.html import License, HTMLDocument, ResourceHandlingOptions, PdfSaveOptions, MarkdownSaveOptions, Converter

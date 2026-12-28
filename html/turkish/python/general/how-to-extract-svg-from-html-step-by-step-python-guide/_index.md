@@ -69,7 +69,7 @@ Bu öğreticide, her `<svg>` öğesini çıkarmayı, **SVG'yi dosyaya kaydetmeyi
 ## Gereksinimler
 
 - Python 3.8 ve üzeri (betik tip ipuçları kullandığı için yeni bir yorumlayıcı en iyisidir)
-- Python için `aspose.html` kütüphanesi (`pip install aspose-html`)
+- Python için `aspose.html` kütüphanesi (`pip install aspose-html-net`)
 - Bir veya daha fazla `<svg>` etiketi içeren örnek bir HTML dosyası (biz buna `page_with_svgs.html` diyeceğiz)
 - Çıkarılan SVG'lerin kaydedileceği dizine yazma izni
 
@@ -147,7 +147,7 @@ Her şeyi bir araya getirdiğinizde, kompakt ve üretime hazır bir betik elde e
 # -*- coding: utf-8 -*-
 """
 How to extract SVG from HTML and save each graphic as a separate file.
-Requires: aspose-html (pip install aspose-html)
+Requires: aspose-html (pip install aspose-html-net)
 """
 
 from pathlib import Path

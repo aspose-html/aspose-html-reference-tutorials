@@ -46,7 +46,7 @@ Percorreremo tutti i passaggi necessari—dalla licenza della libreria alla conf
 Prima di iniziare, assicurati di avere:
 
 * Python 3.8 o versioni successive installato.
-* Il pacchetto `aspose.html` (`pip install aspose-html`) – è l'SDK ufficiale Aspose.HTML per Python via .NET.
+* Il pacchetto `aspose.html` (`pip install aspose-html-net`) – è l'SDK ufficiale Aspose.HTML per Python via .NET.
 * Un file di licenza Aspose.HTML valido (opzionale per la modalità di valutazione).  
 * Un file HTML (`large_page.html`) che desideri convertire.
 
@@ -58,7 +58,7 @@ Per prima cosa, installa l'SDK e importa le classi necessarie. L'istruzione di i
 
 ```python
 # Install the SDK (run once in your terminal)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the Aspose.HTML namespace
 from aspose.html import License, HTMLDocument, ResourceHandlingOptions, PdfSaveOptions, MarkdownSaveOptions, Converter

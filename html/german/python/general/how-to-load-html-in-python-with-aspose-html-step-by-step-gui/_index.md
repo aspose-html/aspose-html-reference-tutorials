@@ -63,7 +63,7 @@ Die Arbeit mit HTML in Python bedeutet oft, mehrere Bibliotheken zu jonglieren o
 Bevor Sie beginnen, stellen Sie sicher, dass Sie Folgendes haben:
 
 * Python 3.8 oder neuer installiert.
-* `aspose.html`‑Paket (Installation über `pip install aspose-html`).
+* `aspose.html`‑Paket (Installation über `pip install aspose-html-net`).
 * Eine Beispiel‑HTML‑Datei (z. B. `index.html`) in einem bekannten Verzeichnis.
 * Grundlegende Kenntnisse des Python‑Importsystems.
 
@@ -75,7 +75,7 @@ Das Erste, was Sie tun müssen, ist, die Aspose.HTML‑Klassen in Ihrem Skript v
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the core class that represents an HTML document
 from aspose.html import HTMLDocument

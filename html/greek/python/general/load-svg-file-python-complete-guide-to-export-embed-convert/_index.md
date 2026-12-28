@@ -53,7 +53,7 @@ url: /el/python/general/load-svg-file-python-complete-guide-to-export-embed-conv
 ### Προαπαιτούμενα
 
 - Python 3.8 ή νεότερο.
-- Πακέτο `aspose.html` (εγκατάσταση μέσω `pip install aspose-html`).
+- Πακέτο `aspose.html` (εγκατάσταση μέσω `pip install aspose-html-net`).
 - Ένας φάκελος στον οποίο μπορείτε να γράψετε (αντικαταστήστε το `YOUR_DIRECTORY` στον κώδικα με μια πραγματική διαδρομή).
 
 Αν έχετε αυτά τα βασικά, ας βουτήξουμε.

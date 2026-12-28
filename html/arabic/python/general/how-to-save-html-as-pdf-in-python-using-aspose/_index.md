@@ -83,7 +83,7 @@ url: /ar/python/general/how-to-save-html-as-pdf-in-python-using-aspose/
 يتم توزيع Aspose.HTML كحزمة wheel صافية للبايثون. قم بتثبيتها باستخدام pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 تتضمن الحزمة جميع الثنائيات الأصلية، لذا لا تحتاج إلى بيئة تشغيل منفصلة.

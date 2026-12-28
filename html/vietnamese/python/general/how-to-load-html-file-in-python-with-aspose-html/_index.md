@@ -72,7 +72,7 @@ Làm việc với HTML trong Python thường chỉ dừng lại ở việc phâ
 ## Bước 1: Cài đặt Aspose.HTML cho Python
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Gói này bao gồm không gian tên `aspose.html` được sử dụng xuyên suốt hướng dẫn này. Cài đặt một lần sẽ làm cho khả năng **load html file python** có sẵn trong bất kỳ dự án nào.

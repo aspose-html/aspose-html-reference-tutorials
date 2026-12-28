@@ -82,7 +82,7 @@ Geen externe documentatie nodig—alles wat je nodig hebt staat hier.
 | Vereiste | Waarom het belangrijk is |
 |----------|--------------------------|
 | Python 3.8+ | De wheels van Aspose.HTML richten zich op 3.8 en nieuwer. |
-| `aspose.html` package (`pip install aspose-html`) | De kernbibliotheek die het zware werk doet. |
+| `aspose.html` package (`pip install aspose-html-net`) | De kernbibliotheek die het zware werk doet. |
 | Een geldig HTML‑bestand (`huge_report.html`) | De bron die je gaat converteren. |
 | Schrijfrechten voor de doelmap | Nodig voor **save HTML as PDF**. |
 
@@ -93,7 +93,7 @@ Als je deze punten al hebt afgevinkt, prima—laten we beginnen.
 Allereerst moet je de bibliotheek in je virtuele omgeving hebben. Open een terminal en voer uit:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Na installatie importeer je de klassen waarmee je gaat werken:

@@ -67,7 +67,7 @@ HTML を **Markdown に変換** する方法で、髪の毛が抜けるほど悩
 まず最初に、HTML を解析して Markdown に変換できるライブラリが必要です。Aspose.HTML は商用グレードのパッケージですが、学習に十分な無料トライアルが提供されています。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** 仮想環境内で作業している場合（強く推奨）、`pip install` を実行する前に環境をアクティブにしてください。グローバルの site‑packages が汚染されるのを防げます。

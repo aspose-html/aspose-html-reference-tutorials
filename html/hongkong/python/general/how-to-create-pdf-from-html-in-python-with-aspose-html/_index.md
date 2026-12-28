@@ -72,7 +72,7 @@ url: /zh-hant/python/general/how-to-create-pdf-from-html-in-python-with-aspose-h
 在終端機中執行以下指令：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 此套件包含您將用來 **將 html 轉換為 pdf** 的 `Converter` 類別與 `PdfSaveOptions` 類別。安裝通常在數秒內完成，並會將 `aspose.html` 模組加入您的 site‑packages。

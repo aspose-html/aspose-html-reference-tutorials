@@ -63,7 +63,7 @@ Dalam **HTML to PDF tutorial** ini kami akan membahas setiap baris yang Anda per
 > Pro tip: Jika Anda menggunakan Windows, instal paket **pythonnet** terlebih dahulu; paket ini menjembatani Python dengan perpustakaan .NET yang mendasari yang digunakan Aspose.
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 Setelah prasyarat selesai, mari kita mulai.

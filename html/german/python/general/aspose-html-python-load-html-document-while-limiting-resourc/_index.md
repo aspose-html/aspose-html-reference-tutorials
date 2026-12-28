@@ -57,7 +57,7 @@ Am Ende des Artikels können Sie:
 
 | Anforderung | Wie zu erfüllen |
 |-------------|----------------|
-| Aspose.HTML for Python‑Paket | `pip install aspose-html` |
+| Aspose.HTML for Python‑Paket | `pip install aspose-html-net` |
 | Gültige Lizenzdatei (optional für Evaluation) | Legen Sie `Aspose.Total.lic` im Projekt‑Root ab oder setzen Sie die Lizenz programmgesteuert. |
 | Eine HTML‑Datei zum Testen | Speichern Sie ein einfaches `input.html` in einem Ordner, den Sie referenzieren können, z. B. `./samples/input.html`. |
 | Grundkenntnisse in Python | Dieses Tutorial geht davon aus, dass Sie ein Skript über die Befehlszeile ausführen können. |

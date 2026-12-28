@@ -41,7 +41,7 @@ V tomto tutoriálu projdeme čistý, tříkrokový Python skript, který **ulož
 Než se pustíme dál, ujistěte se, že máte:
 
 - Python 3.8+ nainstalovaný (kód funguje na Windows, macOS a Linuxu)
-- `aspose.html` balíček – můžete jej nainstalovat pomocí `pip install aspose-html`
+- `aspose.html` balíček – můžete jej nainstalovat pomocí `pip install aspose-html-net`
 - Jednoduchý HTML soubor, který chcete převést (nazveme jej `input.html`)
 
 Žádné další systémové závislosti, žádné headless prohlížeče. Pouze čistý Python.

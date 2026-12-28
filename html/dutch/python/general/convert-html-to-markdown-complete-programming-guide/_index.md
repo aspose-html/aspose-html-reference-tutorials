@@ -79,7 +79,7 @@ Het goede nieuws? Met een paar regels Python en Aspose.HTML kun je elke HTML‑p
 Als je deze al hebt, prima. Zo niet, open dan je terminal en voer uit:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Dat enkele commando haalt de **Aspose.HTML for Python via .NET**‑bibliotheek op, die het zware werk achter de schermen doet.

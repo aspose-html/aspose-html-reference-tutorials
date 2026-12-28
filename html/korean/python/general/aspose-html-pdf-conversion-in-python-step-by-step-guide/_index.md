@@ -82,7 +82,7 @@ Python을 사용하여 **HTML을 변환**해 깔끔한 PDF를 만들고 싶으�
 먼저, 라이브러리 자체가 필요합니다. 공식 패키지는 PyPI에 있으며, 간단한 `pip` 명령으로 설치할 수 있습니다:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **팁:** 가상 환경 내에서 명령을 실행하면 의존성을 깔끔하게 관리할 수 있습니다. 이를 잊으면 나중에 버전 충돌이 발생할 수 있습니다.

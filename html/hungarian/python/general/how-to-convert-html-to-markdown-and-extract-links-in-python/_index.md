@@ -66,7 +66,7 @@ Az útmutató mindent lefed, amire szükséged van: a szükséges csomagokat, a 
 A könyvtár telepíthető a következővel:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tipp:** Használj virtuális környezetet a függőségek elkülönítéséhez.

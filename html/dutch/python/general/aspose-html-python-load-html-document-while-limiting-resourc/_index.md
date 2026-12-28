@@ -57,7 +57,7 @@ By the end of the article you will:
 
 | Vereiste | Hoe te voldoen |
 |----------|----------------|
-| Aspose.HTML voor Python pakket | `pip install aspose-html` |
+| Aspose.HTML voor Python pakket | `pip install aspose-html-net` |
 | Geldig licentiebestand (optioneel voor evaluatie) | Plaats `Aspose.Total.lic` in de hoofdmap van je project of stel de licentie programmatisch in. |
 | Een HTML-bestand om te testen | Sla een eenvoudig `input.html` op in een map die je kunt refereren, bijv. `./samples/input.html`. |
 | Basiskennis van Python | Deze tutorial gaat ervan uit dat je een script vanuit de opdrachtregel kunt uitvoeren. |

@@ -80,7 +80,7 @@ Mielőtt elkezdené, győződjön meg róla, hogy rendelkezik:
 
 * Python 3.8 vagy újabb verzióval.  
 * Érvényes Aspose.HTML for Python licenccel (az ingyenes próba a kiértékeléshez elegendő).  
-* `pip install aspose-html` telepítve a virtuális környezetében.  
+* `pip install aspose-html-net` telepítve a virtuális környezetében.  
 * Egy HTML‑fájllal (`input.html`), amely helyi vagy távoli képeket hivatkozik.
 
 Ha bármelyik elem hiányzik, telepítse most, hogy elkerülje a futásidejű hibákat.

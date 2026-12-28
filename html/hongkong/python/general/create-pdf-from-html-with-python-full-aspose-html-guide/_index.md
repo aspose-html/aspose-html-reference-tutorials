@@ -102,7 +102,7 @@ url: /zh-hant/python/general/create-pdf-from-html-with-python-full-aspose-html-g
 首先，先把函式庫安裝到你的機器上。打開終端機並執行以下指令：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 使用虛擬環境 (`python -m venv venv`) 以保持相依套件整潔，特別是當你同時處理多個專案時。

@@ -56,7 +56,7 @@ url: /th/python/general/aspose-html-python-load-html-document-while-limiting-res
 
 | Requirement | How to satisfy |
 |-------------|----------------|
-| Aspose.HTML for Python package | `pip install aspose-html` |
+| Aspose.HTML for Python package | `pip install aspose-html-net` |
 | Valid license file (optional for evaluation) | วางไฟล์ `Aspose.Total.lic` ไว้ที่โฟลเดอร์รากของโปรเจกต์หรือกำหนดใบอนุญาตผ่านโค้ด |
 | An HTML file to test | สร้างไฟล์ `input.html` ง่าย ๆ ในโฟลเดอร์ที่อ้างอิงได้ เช่น `./samples/input.html` |
 | Basic Python knowledge | คู่มือนี้สมมติว่าคุณสามารถรันสคริปต์จากบรรทัดคำสั่งได้ |

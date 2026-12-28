@@ -50,7 +50,7 @@ Před začátkem se ujistěte, že máte:
 
 * Nainstalovaný Python 3.8 nebo novější.  
 * Aktivní licence Aspose.HTML pro Python (nebo bezplatná zkušební verze).  
-* Balíček `aspose.html` nainstalovaný pomocí `pip install aspose-html`.  
+* Balíček `aspose.html` nainstalovaný pomocí `pip install aspose-html-net`.  
 * Velký HTML soubor (např. `big.html`), který chcete otestovat.
 
 Není vyžadována žádná další knihovna třetích stran.

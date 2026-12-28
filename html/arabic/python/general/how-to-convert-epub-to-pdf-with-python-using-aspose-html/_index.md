@@ -49,7 +49,7 @@ url: /ar/python/general/how-to-convert-epub-to-pdf-with-python-using-aspose-html
 * حزمة `aspose.html`، التي تقوم بتثبيتها باستخدام pip.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة احترافية:** استخدم بيئة افتراضية (`python -m venv venv`) للحفاظ على عزل الاعتمادات عن المشاريع الأخرى.

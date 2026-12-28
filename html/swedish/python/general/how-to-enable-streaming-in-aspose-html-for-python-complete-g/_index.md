@@ -39,7 +39,7 @@ I den här handledningen går vi igenom de exakta stegen för att **ladda HTML�
 ## Förutsättningar
 
 - Python 3.8+ (den senaste 3.x‑serien föredras)  
-- `aspose.html`‑paketet installerat (`pip install aspose-html`)  
+- `aspose.html`‑paketet installerat (`pip install aspose-html-net`)  
 - Tillräckligt med diskutrymme för in‑ och utdatafilerna  
 
 Om du har det, låt oss dyka in.
@@ -51,7 +51,7 @@ Om du har det, låt oss dyka in.
 Innan någon kod körs behöver du biblioteket. Öppna en terminal och skriv:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Importera sedan klasserna vi ska använda:

@@ -76,7 +76,7 @@ Before you start, make sure you have:
 Aspose.HTML provides the `Converter` class and `MarkdownSaveOptions` used in the example.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 The package includes all native binaries, so no additional system libraries are required.

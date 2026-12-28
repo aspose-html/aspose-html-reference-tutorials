@@ -77,7 +77,7 @@ Mielőtt belevágnánk, győződj meg róla, hogy a következők rendelkezésre 
 
 1. Python 3.8 vagy újabb telepítve.
 2. Aktív Aspose.HTML for Python licenc (a ingyenes próba a legtöbb kísérlethez elegendő).
-3. `pip install aspose-html` lefuttatva a virtuális környezetedben.
+3. `pip install aspose-html-net` lefuttatva a virtuális környezetedben.
 4. Egy HTML‑fájl, amelyet markdownra szeretnél alakítani (nevezzük `article.html`‑nek).
 
 Ha bármelyik hiányzik, állj meg most, és állítsd be őket – különben importálási hibákkal fogsz szembesülni később.
@@ -87,7 +87,7 @@ Ha bármelyik hiányzik, állj meg most, és állítsd be őket – különben i
 Először is. Szerezd be a könyvtárat a PyPI‑ról, és importáld a szükséges osztályokat.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

@@ -55,7 +55,7 @@ Ebben az útmutatóban végigvezetünk egy teljes, futtatható példán, amely p
 - Az `aspose.html` csomag (vagy bármely könyvtár, amely biztosítja a `HTMLSaveOptions`, `HTMLDocument` és `ResourceHandlingOptions` osztályokat). Telepítsd a következővel:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - Egy nagy HTML fájl, amelyet feldolgozni szeretnél (a példa a `input.html` fájlt használja egy `YOUR_DIRECTORY` nevű mappában).  

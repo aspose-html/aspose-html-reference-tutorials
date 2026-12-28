@@ -61,7 +61,7 @@ In this tutorial you will learn **how to load HTML document** files with Aspose.
 Before you start, make sure you have:
 
 - Python 3.8 or newer installed.
-- The `aspose-html` package (install with `pip install aspose-html`).
+- The `aspose-html` package (install with `pip install aspose-html-net`).
 - A local HTML file (e.g., `big_page.html`) that you want to test.
 - Basic knowledge of Python and HTML resource loading.
 

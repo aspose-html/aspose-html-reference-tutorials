@@ -41,7 +41,7 @@ I den här handledningen går vi igenom allt du behöver: läsa in en HTML‑sid
 Innan vi dyker ner, se till att du har:
 
 - Python 3.8+ installerat (vilken som helst nyare version fungerar).
-- `aspose.html`‑paketet. Installera det via `pip install aspose-html`.
+- `aspose.html`‑paketet. Installera det via `pip install aspose-html-net`.
 - En lokal kopia av HTML‑filen som innehåller de SVG‑grafiker du vill extrahera.
 - Grundläggande kunskaper i Python – inget avancerat, bara förmågan att köra ett skript.
 

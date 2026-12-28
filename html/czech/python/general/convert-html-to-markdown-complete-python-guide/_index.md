@@ -68,7 +68,7 @@ Než se pustíme do kódu, ujistěte se, že máte:
 Aspose.HTML je komerční knihovna, ale nabízí bezplatnou NuGet/PyPI verzi, která funguje perfektně pro většinu úloh převodu.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Pokud narazíte na chybu oprávnění, přidejte před příkaz `--user` nebo spusťte příkaz ve vašem virtuálním prostředí. Po instalaci můžete importovat potřebné třídy přímo z `aspose.html`.

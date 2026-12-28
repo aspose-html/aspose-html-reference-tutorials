@@ -55,7 +55,7 @@ Những mục này đảm bảo quá trình chuyển đổi chạy mà không g�
 Bước đầu tiên chuẩn bị môi trường của bạn. Chạy lệnh sau trong terminal:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Gói `aspose-html` wheel chứa lớp `Converter` thực hiện việc chuyển đổi. Cài đặt nó toàn cục hoặc trong môi trường ảo đều hoạt động tương tự.

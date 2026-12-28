@@ -78,7 +78,7 @@ Na konci budete schopni **exportovat html jako markdown** se všemi externími z
 - Složka obsahující HTML, které chcete převést.  
 - Základní znalost import systému v Pythonu.
 
-Pokud vám některá z těchto položek není známá, zastavte se zde, stáhněte knihovnu z PyPI (`pip install aspose-html`) a získejte zkušební klíč na webu Aspose. Jakmile budete připraveni, pokračujte dál.
+Pokud vám některá z těchto položek není známá, zastavte se zde, stáhněte knihovnu z PyPI (`pip install aspose-html-net`) a získejte zkušební klíč na webu Aspose. Jakmile budete připraveni, pokračujte dál.
 
 ---
 
@@ -87,7 +87,7 @@ Pokud vám některá z těchto položek není známá, zastavte se zde, stáhně
 Než budete moci **převést html s obrázky**, musí být knihovna nainstalována ve vašem prostředí.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Po instalaci vytvořte malou projektovou složku:

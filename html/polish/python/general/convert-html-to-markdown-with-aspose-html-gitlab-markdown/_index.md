@@ -47,7 +47,7 @@ Wielu programistów automatyzuje generowanie raportów, potoki dokumentacji lub 
 Przed rozpoczęciem upewnij się, że masz:
 
 * Python 3.8 lub nowszy zainstalowany.
-* Pakiet `aspose.html` (`pip install aspose-html`).
+* Pakiet `aspose.html` (`pip install aspose-html-net`).
 * Dostęp do pliku HTML, który chcesz przetworzyć.
 * Podstawową znajomość Pythona i manipulacji DOM HTML.
 

@@ -54,7 +54,7 @@ HTML'den PDF oluşturmak, raporlama, faturalama veya web içeriğini arşivleme 
 Bir terminal açın ve şu komutu çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paket, daha sonra kullanacağımız `Converter` sınıfını içerir. Kurulum sadece birkaç saniye sürer ve ayrı bir çalışma zamanı gerektirmez.

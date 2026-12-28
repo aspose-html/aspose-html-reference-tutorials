@@ -104,7 +104,7 @@ Bu maddelerden biri eksikse, aşağıdaki adımlar tam olarak nasıl düzeltece�
 İlk iş olarak, kütüphaneyi makinenize getirelim. Bir terminal açın ve şu komutu çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro ipucu:** Bağımlılıkları düzenli tutmak için sanal ortam (`python -m venv venv`) kullanın, özellikle birden fazla projeyle uğraşıyorsanız.

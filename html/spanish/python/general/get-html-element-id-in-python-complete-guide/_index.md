@@ -72,7 +72,7 @@ Si alguna vez copiaste un fragmento de HTML de la respuesta de una API o de un a
 
 **Requisitos previos**  
 - Python 3.8+ instalado en tu máquina.  
-- El paquete `aspose-html` (instálalo mediante `pip install aspose-html`).  
+- El paquete `aspose-html` (instálalo mediante `pip install aspose-html-net`).  
 - Un entendimiento básico de la estructura HTML—nada sofisticado, solo etiquetas e IDs.
 
 Si te sientes cómodo con una terminal y puedes ejecutar `pip`, estás listo para comenzar. Vamos a sumergirnos.

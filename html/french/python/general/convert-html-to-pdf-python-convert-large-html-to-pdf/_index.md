@@ -59,7 +59,7 @@ Avant de commencer, assurez‑vous d’avoir :
 
 - Python 3.8 ou une version plus récente installé  
 - Une licence active d’Aspose.HTML for Python (ou un essai gratuit)  
-- Le package `aspose-html` installé (`pip install aspose-html`)  
+- Le package `aspose-html` installé (`pip install aspose-html-net`)  
 - Un dossier contenant le fichier HTML que vous souhaitez convertir (par ex., `big.html`)  
 
 Ces exigences garantissent que le code s’exécute sous Windows, macOS ou Linux sans configuration supplémentaire.
@@ -70,7 +70,7 @@ Tout d’abord, installez la bibliothèque et importez les classes qui effectuen
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the essential Aspose.HTML classes
 from aspose.html import Converter, HTMLDocument, ResourceHandlingOptions

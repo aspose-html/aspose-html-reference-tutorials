@@ -72,7 +72,7 @@ url: /zh-hant/python/general/limit-html-resource-depth-with-aspose-html-for-pyth
 如果上述任一項你不熟悉，請先暫停，並取得官方的 Aspose.HTML for Python 套件：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## 步驟 1：匯入 Aspose.HTML 類別並載入文件

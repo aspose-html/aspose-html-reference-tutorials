@@ -85,7 +85,7 @@ Stegen nedan fungerar med Python 3.9+ på Windows, macOS eller Linux. Inga ytt
 Öppna en terminal och kör:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paketet innehåller klassen `HTMLDocument` och typen `ResourceHandlingOptions` som behövs för **load html document python**‑skript.
@@ -229,7 +229,7 @@ Du bör se titeln och ett utdrag av HTML‑källan skrivet till konsolen, vilket
 | **Out‑of‑memory errors** när HTML-filen överstiger flera hundra megabyte | Aspose.HTML laddar hela DOM‑trädet i minnet | Använd `max_handling_depth` för att stoppa djup resurshämtning, och överväg att strömma stora tillgångar separat |
 | **Missing external images or CSS** | Djupgränsen är för låg, så resurser ignoreras | Öka `max_handling_depth` till `2` eller `3` om du behöver dessa resurser |
 | **Incorrect file path** | Relativa sökvägar löses mot den aktuella arbetskatalogen | Använd absoluta sökvägar eller `os.path.abspath` för att normalisera |
-| **Unsupported HTML5 features** | Äldre Aspose.HTML-versioner kanske inte fullt stödjer de senaste specifikationerna | Uppgradera till den senaste SDK:n (`pip install --upgrade aspose-html`) |
+| **Unsupported HTML5 features** | Äldre Aspose.HTML-versioner kanske inte fullt stödjer de senaste specifikationerna | Uppgradera till den senaste SDK:n (`pip install --upgrade aspose-html-net`) |
 
 **Pro‑tips:** När du bearbetar många stora filer i ett batch‑läge, återanvänd en enda `ResourceHandlingOptions`‑instans för att undvika upprepade allokeringar.
 

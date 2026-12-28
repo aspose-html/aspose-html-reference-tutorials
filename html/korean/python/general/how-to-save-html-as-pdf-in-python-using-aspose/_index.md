@@ -82,7 +82,7 @@ HTML을 빠르게 **PDF로 저장**해야 한다면, Aspose.HTML for Python은 �
 Aspose.HTML은 순수 Python 휠 형태로 배포됩니다. pip로 설치합니다:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 이 패키지는 모든 네이티브 바이너리를 포함하므로 별도의 런타임이 필요하지 않습니다.

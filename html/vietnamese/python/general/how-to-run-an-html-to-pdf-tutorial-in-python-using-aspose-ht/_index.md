@@ -55,7 +55,7 @@ Bước đầu tiên là cài đặt gói Aspose.HTML chính thức. Gói này �
 
 ```bash
 # Install the Aspose.HTML package from PyPI
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Chạy lệnh trên sẽ thêm mô-đun `aspose.html` vào môi trường Python của bạn. Sau khi cài đặt, bạn có thể import lớp `Converter`, là trung tâm của **aspose html converter**.

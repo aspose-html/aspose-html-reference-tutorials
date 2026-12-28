@@ -50,7 +50,7 @@ E‑kitapları dönüştürmek, okuma uygulamaları, içerik hatları veya arşi
 * `aspose.html` paketini, pip ile kurabilirsiniz.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro ipucu:** Bağımlılıkları diğer projelerden izole tutmak için bir sanal ortam (`python -m venv venv`) kullanın.

@@ -76,7 +76,7 @@ HTML を **Markdown に変換**したいけど、メモリを大量に消費せ�
 pip でパッケージをインストールします：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** プロキシ環境下では、pip 実行前に `HTTPS_PROXY` 環境変数を設定してください。

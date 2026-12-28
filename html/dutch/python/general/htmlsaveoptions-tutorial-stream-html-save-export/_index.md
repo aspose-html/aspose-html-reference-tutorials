@@ -56,7 +56,7 @@ Voordat we beginnen, zorg dat je het volgende hebt:
 - Het `aspose.html`‑pakket (of een bibliotheek die `HTMLSaveOptions`, `HTMLDocument` en `ResourceHandlingOptions` levert). Installeer het met:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - Een groot HTML‑bestand dat je wilt verwerken (het voorbeeld gebruikt `input.html` in een map genaamd `YOUR_DIRECTORY`).  

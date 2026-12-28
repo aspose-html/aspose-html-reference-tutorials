@@ -67,7 +67,7 @@ url: /th/python/general/how-to-extract-svg-from-html-step-by-step-python-guide/
 ## สิ่งที่คุณต้องเตรียม
 
 - Python 3.8 หรือใหม่กว่า (สคริปต์ใช้ type hints จึงแนะนำให้ใช้ interpreter เวอร์ชันล่าสุด)
-- ไลบรารี `aspose.html` สำหรับ Python (`pip install aspose-html`)
+- ไลบรารี `aspose.html` สำหรับ Python (`pip install aspose-html-net`)
 - ไฟล์ HTML ตัวอย่างที่มีแท็ก `<svg>` หนึ่งหรือหลายแท็ก (เราจะเรียกมันว่า `page_with_svgs.html`)
 - สิทธิ์การเขียนในไดเรกทอรีที่คุณต้องการบันทึก SVG ที่ดึงออกมา
 
@@ -145,7 +145,7 @@ for index, svg_node in enumerate(svg_elements):
 # -*- coding: utf-8 -*-
 """
 How to extract SVG from HTML and save each graphic as a separate file.
-Requires: aspose-html (pip install aspose-html)
+Requires: aspose-html (pip install aspose-html-net)
 """
 
 from pathlib import Path

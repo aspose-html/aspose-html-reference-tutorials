@@ -91,7 +91,7 @@ Dönüştürme koduna girmeden önce aşağıdakilere sahip olduğunuzdan emin o
 Bir terminal açın ve çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro ipucu:** Kurumsal bir proxy'nin arkasındaysanız komuta `--proxy http://your-proxy:port` ekleyin.

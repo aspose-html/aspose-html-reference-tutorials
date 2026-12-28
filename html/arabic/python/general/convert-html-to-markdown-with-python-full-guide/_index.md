@@ -91,7 +91,7 @@ url: /ar/python/general/convert-html-to-markdown-with-python-full-guide/
 أول شيء أولًا—احصل على المكتبة. افتح الطرفية ونفّذ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 هذا السطر الواحد يجلب جميع الثنائيات المجمعة التي تحتاجها. حسب تجربتي، يكتمل التثبيت في أقل من دقيقة على اتصال إنترنت عادي.  

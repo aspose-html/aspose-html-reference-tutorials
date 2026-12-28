@@ -52,7 +52,7 @@ Avant de commencer, assurez‑vous d’avoir :
 
 * Python 3.8 ou une version plus récente installé.  
 * Une licence active d’Aspose.HTML pour Python (ou un essai gratuit).  
-* Le package `aspose.html` installé via `pip install aspose-html`.  
+* Le package `aspose.html` installé via `pip install aspose-html-net`.  
 * Un gros fichier HTML (par ex., `big.html`) que vous souhaitez tester.  
 
 Aucune bibliothèque tierce supplémentaire n’est requise.

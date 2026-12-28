@@ -81,7 +81,7 @@ Před začátkem se ujistěte, že máte:
 * Vzorkové soubory HTML nebo EPUB, které chcete převést.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Nainstalujte balíček uvnitř virtuálního prostředí, aby byly závislosti izolovány.

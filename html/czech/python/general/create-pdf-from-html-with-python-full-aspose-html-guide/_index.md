@@ -104,7 +104,7 @@ Pokud některý z těchto požadavků chybí, níže uvedené kroky vám přesn�
 Nejprve – nainstalujme knihovnu na váš počítač. Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Použijte virtuální prostředí (`python -m venv venv`), aby byly závislosti přehledné, zejména pokud pracujete na více projektech.

@@ -78,7 +78,7 @@ Neste tutorial vamos percorrer tudo o que você precisa para colocar sua **licen
 
 Antes de mergulharmos, certifique‑se de que você tem:
 
-- **Aspose.HTML for Python via .NET** instalado (`pip install aspose-html`).
+- **Aspose.HTML for Python via .NET** instalado (`pip install aspose-html-net`).
 - Um **arquivo de licença Aspose.HTML .NET** válido (`Aspose.HTML.Python.via.NET.lic`).
 - Runtime .NET compatível com o pacote (geralmente .NET 6+ no Windows, macOS ou Linux).
 - Conhecimento básico de Python e um IDE ou editor de sua escolha.

@@ -83,7 +83,7 @@ Külső dokumentációra nincs szükség – minden, amire szükséged van, itt 
 | Követelmény | Miért fontos |
 |-------------|----------------|
 | Python 3.8+ | Az Aspose.HTML csomagjai a 3.8-as és újabb verziókat célozzák. |
-| `aspose.html` package (`pip install aspose-html`) | A főkönyvtár, amely a nehéz munkát végzi. |
+| `aspose.html` package (`pip install aspose-html-net`) | A főkönyvtár, amely a nehéz munkát végzi. |
 | A valid HTML file (`huge_report.html`) | A forrás, amelyet konvertálni fogsz. |
 | Write permission to the output folder | Szükséges a **save HTML as PDF** művelethez. |
 
@@ -94,7 +94,7 @@ Ha már mindezek megvannak, nagyszerű – merüljünk el.
 Először is. A könyvtárra szükséged van a virtuális környezetedben. Nyiss egy terminált és futtasd:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A telepítés után importáld a használandó osztályokat:

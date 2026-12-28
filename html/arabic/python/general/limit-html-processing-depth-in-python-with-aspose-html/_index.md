@@ -76,7 +76,7 @@ url: /ar/python/general/limit-html-processing-depth-in-python-with-aspose-html/
 المكتبة موزعة عبر PyPI. نفّذ الأمر التالي في الطرفية الخاصة بك:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 تقوم عملية التثبيت بجلب الثنائيات الأصلية الأساسية للمنصة الحالية، لذا لا تحتاج إلى حزم نظام إضافية.

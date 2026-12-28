@@ -84,7 +84,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-with-aspose-complete-pytho
 3. 透過 `pip` 安裝 **Aspose.HTML 套件**。  
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 若遇到權限錯誤，請嘗試加上 `--user` 或改用虛擬環境。

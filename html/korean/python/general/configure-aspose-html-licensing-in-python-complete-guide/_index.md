@@ -80,7 +80,7 @@ Aspose HTML 라이선스를 **Python 프로젝트**에서 .NET 런타임으로 �
 먼저 Python이 기본 .NET 라이브러리와 통신할 수 있게 해주는 공식 Aspose.HTML 래퍼가 필요합니다. 가상 환경 안에서 다음 명령을 실행하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Why this matters:** 이 패키지는 네이티브 .NET 어셈블리를 자동으로 가져오므로, C# 프로젝트에서 사용하는 동일한 라이선스 메커니즘을 Python에서도 그대로 사용할 수 있습니다.

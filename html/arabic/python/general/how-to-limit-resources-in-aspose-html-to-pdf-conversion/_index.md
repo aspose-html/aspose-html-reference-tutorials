@@ -74,7 +74,7 @@ url: /ar/python/general/how-to-limit-resources-in-aspose-html-to-pdf-conversion/
 
 - Python 3.8+ مثبت (تستخدم الشيفرة مكتبة Aspose.HTML الرسمية للـ Python).
 - رخصة Aspose.HTML للـ Python أو مفتاح تقييم صالح.
-- حزمة `aspose-html` مُثبتة (`pip install aspose-html`).
+- حزمة `aspose-html` مُثبتة (`pip install aspose-html-net`).
 - ملف HTML تجريبي (`complex_page.html`) يحتوي على مراجع إلى CSS/JS/صور خارجية—شيء قد يتسبب عادةً في تكرار عميق للموارد.
 
 هذا كل شيء—بدون أطر عمل ثقيلة، بدون سحر Docker. مجرد Python عادي وAspose.
@@ -84,7 +84,7 @@ url: /ar/python/general/how-to-limit-resources-in-aspose-html-to-pdf-conversion/
 أولًا، احصل على المكتبة من PyPI. افتح الطرفية ونفّذ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة احترافية:** استخدم بيئة افتراضية (`python -m venv venv`) لتبقى تبعيات مشروعك منظمة.

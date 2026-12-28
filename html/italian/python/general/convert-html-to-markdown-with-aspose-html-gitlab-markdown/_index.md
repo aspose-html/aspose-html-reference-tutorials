@@ -45,7 +45,7 @@ Molti sviluppatori automatizzano la generazione di report, le pipeline di docume
 ## Prerequisiti
 
 * Python 3.8 o versioni successive installato.
-* Il pacchetto `aspose.html` (`pip install aspose-html`).
+* Il pacchetto `aspose.html` (`pip install aspose-html-net`).
 * Accesso al file HTML che desideri elaborare.
 * Familiarità di base con Python e la manipolazione del DOM HTML.
 

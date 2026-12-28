@@ -92,7 +92,7 @@ Als je deze al hebt, prima—laten we beginnen. Zo niet, dan leidt de stap “In
 Allereerst de bibliotheek. Open een terminal en voer uit:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Die één‑regel haalt alle gecompileerde binaries op die je nodig hebt. In mijn ervaring duurt de installatie minder dan een minuut op een normale breedbandverbinding.  

@@ -57,7 +57,7 @@ Başlamadan önce şunların kurulu olduğundan emin olun:
 `HTMLDocument`, `MarkdownSaveOptions` ve `Converter` sınıflarını sağlayan kütüphaneyi önce kurun. Aşağıdaki komutu çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paket, **html'den markdown üretmek** için gerekli yerel motoru hızlı ve yüksek doğrulukla içerir. Kurulum, standart bir geniş bant bağlantısında genellikle bir dakikadan kısa sürer.

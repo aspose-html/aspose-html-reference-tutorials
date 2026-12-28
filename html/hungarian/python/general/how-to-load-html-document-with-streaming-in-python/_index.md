@@ -68,7 +68,7 @@ Megtanulod, hogyan konfiguráld a `HtmlSaveOptions`-t, engedélyezd a streaminge
 ## Előfeltételek
 
 * Python 3.8 vagy újabb telepítve.  
-* Az `aspose.html` könyvtár (`pip install aspose-html`) – ez biztosítja a `HTMLDocument` és `HtmlSaveOptions` osztályokat.  
+* Az `aspose.html` könyvtár (`pip install aspose-html-net`) – ez biztosítja a `HTMLDocument` és `HtmlSaveOptions` osztályokat.  
 * Egy könyvtár, amely tartalmazza a nagy HTML fájlt, amellyel dolgozni szeretnél (például `large.html`).
 
 Ezek a követelmények minimálisak, így a HTML dokumentum betöltésének alaplogikájára koncentrálhatsz.

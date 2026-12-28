@@ -52,7 +52,7 @@ url: /ar/python/general/how-to-use-aspose-to-convert-html-to-markdown-in-python-
 ## ما ستحتاجه
 
 - بايثون 3.8 أو أحدث (الكود يعمل مع 3.10+ أيضًا)  
-- حزمة `aspose.html` – ثبّتها عبر `pip install aspose-html`  
+- حزمة `aspose.html` – ثبّتها عبر `pip install aspose-html-net`  
 - ملف HTML بسيط تريد تحويله (سنسميه `sample.html`)  
 - بيئة تطوير أو محرر نصوص (VS Code، PyCharm، أو حتى ملف `.py` عادي)
 

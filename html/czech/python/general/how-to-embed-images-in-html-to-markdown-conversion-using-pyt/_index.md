@@ -65,7 +65,7 @@ Vkládání obrázků jako Base64 odstraňuje závislosti na externích souborec
 
 > **Požadavky**  
 > • Python 3.8+ nainstalovaný  
-> • balíček `aspose.html` (`pip install aspose-html`)  
+> • balíček `aspose.html` (`pip install aspose-html-net`)  
 > • Lokální HTML soubor (`sample.html`) obsahující alespoň jeden `<img>` tag  
 
 Na konci tohoto průvodce budete schopni spustit skript, který vytvoří `embedded_images.md`, Markdown soubor, ve kterém je každý obrázek již vložen jako Base64 data URI.

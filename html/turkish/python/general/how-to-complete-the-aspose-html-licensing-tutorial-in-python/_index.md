@@ -69,7 +69,7 @@ Bu öğretici ayrıca eksik lisans dosyaları, hatalı yollar ve sürüm uyumsuz
 İlk adım, Aspose.HTML kütüphanesini Python ortamınıza eklemektir. .NET derlemelerini saran paketi kurmak için `pip` kullanın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 `aspose-html` paketi **Aspose.HTML Python lisans** sınıflarını içerir ve gerekli .NET runtime'ı otomatik olarak yükler. Kurulumdan sonra kütüphaneyi ek bir yapılandırma yapmadan içe aktarabilirsiniz.

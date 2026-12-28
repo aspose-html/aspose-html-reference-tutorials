@@ -78,7 +78,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 Cài đặt gói bằng pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Nếu bạn đang ở sau proxy, hãy đặt biến môi trường `HTTPS_PROXY` trước khi chạy pip.

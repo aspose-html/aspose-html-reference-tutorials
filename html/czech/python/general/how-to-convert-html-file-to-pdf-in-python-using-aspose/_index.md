@@ -65,14 +65,14 @@ Než začnete, ujistěte se, že máte:
 - Soubor HTML, který chcete převést (např. `input.html`).
 - Platnou licenci Aspose.HTML (volitelné pro produkci; zdarma vyhodnocení funguje pro testování).
 
-> **Tip:** Pokud plánujete spouštět tento skript v CI/CD pipeline, přidejte `pip install aspose-html` do souboru `requirements.txt`, aby byla závislost automaticky sledována.
+> **Tip:** Pokud plánujete spouštět tento skript v CI/CD pipeline, přidejte `pip install aspose-html-net` do souboru `requirements.txt`, aby byla závislost automaticky sledována.
 
 ## Krok 1: Instalace balíčku Aspose.HTML pro Python
 
 Aspose poskytuje čistě Python balíček, který obsahuje nativní binárky pro Windows, macOS a Linux. Nainstalujte jej pomocí pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Příkaz stáhne `aspose-html` wheel a všechny potřebné nativní DLL/so soubory. Po instalaci můžete knihovnu importovat přímo ve svém skriptu.

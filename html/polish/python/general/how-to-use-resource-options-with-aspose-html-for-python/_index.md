@@ -81,7 +81,7 @@ Do działania nie są potrzebne żadne zewnętrzne narzędzia poza biblioteką A
 ## Wymagania wstępne
 
 * Zainstalowany Python 3.8 lub nowszy.
-* Pakiet Aspose.HTML dla Pythona (`aspose-html`) zainstalowany (`pip install aspose-html`).
+* Pakiet Aspose.HTML dla Pythona (`aspose-html`) zainstalowany (`pip install aspose-html-net`).
 * Przykładowy plik HTML (np. `bigpage.html`) zawierający zagnieżdżone zasoby.
 * Podstawowa znajomość składni Pythona i programowania obiektowego.
 

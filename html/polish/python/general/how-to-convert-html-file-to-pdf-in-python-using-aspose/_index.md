@@ -66,14 +66,14 @@ Zanim zaczniesz, upewnij się, że masz:
 - Plik HTML, który chcesz przekonwertować (np. `input.html`).
 - Ważną licencję Aspose.HTML (opcjonalnie w środowisku produkcyjnym; darmowa wersja ewaluacyjna wystarczy do testów).
 
-> **Pro tip:** Jeśli planujesz uruchamiać to w pipeline CI/CD, dodaj `pip install aspose-html` do swojego `requirements.txt`, aby zależność była automatycznie śledzona.
+> **Pro tip:** Jeśli planujesz uruchamiać to w pipeline CI/CD, dodaj `pip install aspose-html-net` do swojego `requirements.txt`, aby zależność była automatycznie śledzona.
 
 ## Krok 1: Zainstaluj pakiet Aspose.HTML dla Pythona
 
 Aspose udostępnia czysty pakiet Python, który zawiera natywne binaria dla Windows, macOS i Linux. Zainstaluj go przy pomocy pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Polecenie pobiera pakiet `aspose-html` oraz wszystkie wymagane natywne pliki DLL/so. Po instalacji możesz od razu zaimportować bibliotekę w swoim skrypcie.

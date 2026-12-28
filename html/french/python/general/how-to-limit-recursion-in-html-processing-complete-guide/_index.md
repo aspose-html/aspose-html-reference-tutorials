@@ -87,7 +87,7 @@ Aucune bibliothèque externe n’est requise au-delà du paquet standard de gest
 | Un gros fichier HTML (`big_document.html`) que vous souhaitez nettoyer | Illustre la limite de récursion en pratique |
 | Permissions d’écriture sur le dossier de sortie | Nécessaire pour `doc.save(...)` |
 
-Si l’une de ces exigences manque, installez la bibliothèque avec `pip install aspose.html` (ou le paquet approprié) et vous serez prêt à partir.
+Si l’une de ces exigences manque, installez la bibliothèque avec `pip install aspose-html-net` (ou le paquet approprié) et vous serez prêt à partir.
 
 ---
 

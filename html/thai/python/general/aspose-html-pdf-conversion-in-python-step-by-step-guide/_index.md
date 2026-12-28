@@ -84,7 +84,7 @@ url: /th/python/general/aspose-html-pdf-conversion-in-python-step-by-step-guide/
 สิ่งแรกที่ต้องทำคือการติดตั้งไลบรารีเอง แพคเกจอย่างเป็นทางการอยู่บน PyPI ดังนั้นคำสั่ง `pip` ง่าย ๆ นี้ก็เพียงพอ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** รันคำสั่งภายใน virtual environment เพื่อให้การจัดการ dependencies เป็นระเบียบ หากลืมทำเช่นนี้ คุณอาจเจอปัญหา version clash ในภายหลัง

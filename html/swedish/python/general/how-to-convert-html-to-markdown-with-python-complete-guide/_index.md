@@ -69,7 +69,7 @@ Du kommer också att se hur samma metod fungerar för den bredare uppgiften **ho
 * En inmatnings‑HTML‑fil som du vill omvandla (t.ex. `input.html`).
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Förvara dina HTML‑filer i en dedikerad `resources/`‑mapp för att undvika sökvägsrelaterade överraskningar när skriptet körs från olika arbetskataloger.

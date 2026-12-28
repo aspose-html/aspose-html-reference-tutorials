@@ -67,7 +67,7 @@ HTML'yi PDF'ye dönüştürmek, raporlama, faturalama veya web içeriğini arşi
 İlk olarak resmi Aspose.HTML paketine ihtiyacınız var. Terminalinizde aşağıdaki komutu çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paket, HTML işaretlemesini PDF belgesine dönüştürme işini yapan `Converter` sınıfını içerir.

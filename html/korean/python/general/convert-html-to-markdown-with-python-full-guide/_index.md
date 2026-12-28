@@ -91,7 +91,7 @@ Aspose 사용 경험이 없어도 괜찮습니다. Python 3 환경만 있으�
 먼저 라이브러리를 설치합니다. 터미널을 열고 다음을 실행하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 위 한 줄 명령으로 필요한 모든 바이너리를 받아옵니다. 일반적인 광대역 환경에서는 1분 이내에 설치가 완료됩니다.  

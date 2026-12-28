@@ -65,7 +65,7 @@ La guida copre tutto ciò che ti serve: pacchetti richiesti, caricamento dell'HT
 Puoi installare la libreria con:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Suggerimento:** Usa un ambiente virtuale per mantenere le dipendenze isolate.

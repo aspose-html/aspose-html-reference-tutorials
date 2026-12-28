@@ -79,7 +79,7 @@ Dobrá zpráva? S několika řádky Pythonu a Aspose.HTML můžete převést lib
 Pokud je už máte, skvělé. Pokud ne, otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ten jediný příkaz stáhne knihovnu **Aspose.HTML for Python via .NET**, která provádí těžkou práci na pozadí.

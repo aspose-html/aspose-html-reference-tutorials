@@ -64,7 +64,7 @@ Dans ce tutoriel, vous apprendrez **comment charger des fichiers de document HTM
 Avant de commencer, assurez‑vous d’avoir :
 
 - Python 3.8 ou une version plus récente installé.
-- Le package `aspose-html` (installez‑le avec `pip install aspose-html`).
+- Le package `aspose-html` (installez‑le avec `pip install aspose-html-net`).
 - Un fichier HTML local (par ex., `big_page.html`) que vous souhaitez tester.
 - Des connaissances de base en Python et en chargement de ressources HTML.
 

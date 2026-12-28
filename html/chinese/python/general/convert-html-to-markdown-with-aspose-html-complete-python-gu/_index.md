@@ -59,7 +59,7 @@ url: /zh/python/general/convert-html-to-markdown-with-aspose-html-complete-pytho
 
 > **Prerequisites**  
 > • 已安装 Python 3.8+  
-> • `aspose.html` 包 (`pip install aspose-html`)  
+> • `aspose.html` 包 (`pip install aspose-html-net`)  
 > • 一个你想要转换的简单 HTML 文件（我们称之为 `input.html`）  
 
 如果你已经准备好这些基础，让我们开始吧。

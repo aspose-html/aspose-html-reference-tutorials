@@ -56,7 +56,7 @@ Tutorial ini mencakup semua hal mulai dari menginstal pustaka yang diperlukan hi
 Pertama, instal pustaka yang menyediakan `HTMLDocument`, `MarkdownSaveOptions`, dan `Converter`. Jalankan perintah berikut:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paket ini menyertakan mesin native yang diperlukan untuk **menghasilkan markdown dari html** dengan cepat dan akurasi tinggi. Instalasi biasanya selesai dalam kurang dari satu menit pada koneksi broadband standar.

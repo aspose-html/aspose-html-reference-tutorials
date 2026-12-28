@@ -82,7 +82,7 @@ Không cần công cụ bên ngoài nào ngoài thư viện Aspose.HTML cho Pyth
 ## Yêu cầu trước
 
 * Python 3.8 hoặc mới hơn đã được cài đặt.
-* Gói Aspose.HTML cho Python (`aspose-html`) đã được cài đặt (`pip install aspose-html`).
+* Gói Aspose.HTML cho Python (`aspose-html`) đã được cài đặt (`pip install aspose-html-net`).
 * Một tệp HTML mẫu (ví dụ: `bigpage.html`) chứa các tài nguyên lồng nhau.
 * Kiến thức cơ bản về cú pháp Python và lập trình hướng đối tượng.
 

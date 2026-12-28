@@ -97,7 +97,7 @@ Innan vi dyker ner i koden, låt oss klargöra varför du kanske föredrar GitLa
 Först och främst behöver du **python html markdown library** som driver konverteringen. Paketet distribueras via `pip` och omsluter den robusta Aspose.HTML .NET‑motorn.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Varför detta steg är viktigt:** Utan biblioteket skulle du behöva skriva din egen HTML‑parser, vilket är felbenäget och tidskrävande. Aspose hanterar kantfall som nästlade tabeller, inbäddade stilar och felaktiga taggar direkt ur lådan.

@@ -70,7 +70,7 @@ url: /zh-hant/python/general/how-to-rasterize-svg-in-python-complete-guide/
 
 - Python 3.8 或更新版本（此函式庫支援 3.6 以上）
 - 可透過 pip 安裝的 **Aspose.HTML for Python via .NET**  
-  (`pip install aspose-html`) – 這是唯一的外部相依套件。
+  (`pip install aspose-html-net`) – 這是唯一的外部相依套件。
 - 一個想要光柵化的 SVG 檔案（任何向量圖形皆可）。
 
 就這麼簡單。無需大型影像處理套件，亦不需要外部 CLI 工具。只要 Python 加上一個套件即可。
@@ -83,7 +83,7 @@ url: /zh-hant/python/general/how-to-rasterize-svg-in-python-complete-guide/
 
 ```python
 # Install via pip (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the necessary Aspose.HTML classes
 from aspose.html import SVGDocument, ImageSaveOptions

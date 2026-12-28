@@ -44,7 +44,7 @@ HTML에서 **markdown을 만들** 필요가 있다면, 이 가이드는 완전�
 시작하기 전에 다음이 준비되어 있는지 확인하세요:
 
 * Python 3.8+이 설치되어 있음 (스크립트는 `aspose.html` 패키지를 사용하지만, 유사한 API를 가진 다른 라이브러리도 작동합니다).
-* `aspose.html` 패키지가 설치됨: `pip install aspose-html`.
+* `aspose.html` 패키지가 설치됨: `pip install aspose-html-net`.
 * 변환하려는 HTML 파일, 예: 참조 가능한 폴더에 있는 `article.html`.
 
 > **Pro tip:** 가상 환경을 선호한다면 `python -m venv venv` 로 환경을 만들고 패키지를 설치하기 전에 활성화하세요.
@@ -58,7 +58,7 @@ mkdir markdown_converter
 cd markdown_converter
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 이렇게 하면 **html to markdown script**가 다른 프로젝트와 충돌하지 않도록 격리된 환경이 생성됩니다. 설치가 완료되면 변환 코드를 작성할 준비가 된 것입니다.

@@ -71,7 +71,7 @@ Eğer bunlardan herhangi biri size yabancı geliyorsa, burada durun ve kurulumla
 İlk olarak—paketi PyPI'dan kurun. Terminalinizi (veya komut istemcinizi) açın ve şu komutu çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro ipucu:** Bağımlılıkları izole tutmak için bir sanal ortam kullanın (`python -m venv venv`). Bu, diğer projelerle sürüm çakışmalarını önler.

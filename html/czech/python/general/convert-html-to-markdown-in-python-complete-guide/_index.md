@@ -88,7 +88,7 @@ Nejprve potřebujeme knihovnu Aspose.HTML, která pohání převodní motor. Ote
 ```bash
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Uložte své závislosti do souboru `requirements.txt`, abyste mohli později snadno obnovit prostředí:

@@ -70,7 +70,7 @@ API 응답이나 파일에서 HTML 조각을 복사한 뒤 그 바이트 문자�
 
 **전제 조건**  
 - Python 3.8+이 머신에 설치되어 있음.  
-- `aspose-html` 패키지(`pip install aspose-html`로 설치).  
+- `aspose-html` 패키지(`pip install aspose-html-net`로 설치).  
 - HTML 구조에 대한 기본 이해—특별한 것이 아니라 태그와 ID만 알면 됩니다.
 
 터미널 사용에 익숙하고 `pip`를 실행할 수 있다면 바로 시작할 수 있습니다. 바로 들어가 보겠습니다.

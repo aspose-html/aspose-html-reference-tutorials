@@ -73,7 +73,7 @@ url: /zh-hant/python/general/how-to-set-license-for-aspose-html-in-python/
 第一步是安裝官方的 Aspose.HTML Python 函式庫。此套件以 .NET 為基礎的封裝方式發佈，安裝指令會下載所需的二進位檔。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 執行此指令後，`aspose.html` 模組會加入您的環境，讓授權類別可供匯入使用。
@@ -172,7 +172,7 @@ def render_pdf(html_content, output_path):
 # -------------------------------------------------
 
 # Install the package first:
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import License, HtmlDocument, PdfSaveOptions
 import os

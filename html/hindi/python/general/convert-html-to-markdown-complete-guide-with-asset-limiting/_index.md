@@ -72,7 +72,7 @@ url: /hi/python/general/convert-html-to-markdown-complete-guide-with-asset-limit
 
 हम सब कुछ कवर करेंगे जो आपको जानना चाहिए, प्री‑रिक्विज़िट्स से लेकर एज‑केस हैंडलिंग तक:
 
-- **Prerequisites** – Python 3.9+, `pip install aspose-html` (या कोई समान कन्वर्टर)।  
+- **Prerequisites** – Python 3.9+, `pip install aspose-html-net` (या कोई समान कन्वर्टर)।  
 - **Step‑by‑step code** जिसे आप `html_to_md.py` नाम की फ़ाइल में डाल सकते हैं।  
 - **Why each setting matters**—विशेषकर `max_handling_depth` विकल्प जो **एसेट्स को कैसे लिमिट करें** का उत्तर देता है।  
 - **Common pitfalls** जैसे कि गायब फ़ाइलें, असमर्थित टैग्स, या अनजाने में बहुत सारे एसेट्स खींचना।  
@@ -87,7 +87,7 @@ url: /hi/python/general/convert-html-to-markdown-complete-guide-with-asset-limit
 HTML दस्तावेज़ को **लोड करने** से पहले, हमें ऐसी लाइब्रेरी चाहिए जो HTML और Markdown दोनों को समझे। इस उदाहरण में **Aspose.HTML for Python via .NET** का उपयोग किया गया है, लेकिन कोई भी लाइब्रेरी जो समान API प्रदान करती है (जैसे `html2text`, `pandoc`) काम करेगी।
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** यदि आप शुद्ध‑पायथन समाधान पसंद करते हैं, तो अगले सेक्शनों में इम्पोर्ट स्टेटमेंट्स को `import html2text` से बदल दें। मुख्य अवधारणाएँ समान रहती हैं।

@@ -55,7 +55,7 @@ I den här handledningen går vi igenom hur du konverterar en HTML‑fil till en
 ## Förutsättningar
 
 - Python 3.8 eller nyare  
-- `aspose.html`‑paketet (installera via `pip install aspose-html`)  
+- `aspose.html`‑paketet (installera via `pip install aspose-html-net`)  
 - En inmatnings‑HTML‑fil (`input.html`) som du vill bearbeta  
 - Skrivbehörighet till mål‑katalogen  
 
@@ -66,7 +66,7 @@ Nu ska vi sätta igång.
 Först och främst behöver du Aspose.HTML‑biblioteket. Det är en kommersiell produkt, men en gratis provperiod fungerar bra för lärande.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 När det är installerat, importera klasserna vi ska använda:

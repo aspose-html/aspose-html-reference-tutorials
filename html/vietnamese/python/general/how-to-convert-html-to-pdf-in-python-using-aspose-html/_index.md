@@ -96,7 +96,7 @@ print(f"✅ Conversion complete: '{output_path}' has been created.")
 Mở terminal và chạy:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *Gói này bao gồm các binary gốc, vì vậy lần cài đặt đầu tiên có thể mất vài giây.*  
@@ -176,7 +176,7 @@ Converter.convert(input_path, output_path, options)
 |-------|-------------|----------------|
 | Hình ảnh không hiển thị | Đường dẫn `src` tương đối trỏ ra ngoài thư mục làm việc | Sử dụng đường dẫn tuyệt đối hoặc sao chép tài nguyên vào cùng thư mục với tệp HTML |
 | CSS bị thiếu | URL stylesheet bên ngoài bị tường lửa chặn | Tải stylesheet về máy và tham chiếu bằng đường dẫn tương đối |
-| Converter gây ra `ImportError` | Aspose.HTML chưa được cài đặt trong môi trường hiện tại | Chạy lại `pip install aspose-html` trong môi trường ảo đang hoạt động |
+| Converter gây ra `ImportError` | Aspose.HTML chưa được cài đặt trong môi trường hiện tại | Chạy lại `pip install aspose-html-net` trong môi trường ảo đang hoạt động |
 | PDF lớn hơn mong đợi | Phông chữ được nhúng không được subset | Đặt `options.embed_fonts = False` nếu bạn chỉ cần các phông chữ tiêu chuẩn |
 
 **Mẹo chuyên nghiệp:** Khi chuyển đổi nhiều tệp trong một lô, bao quanh lời gọi chuyển đổi bằng khối `try / except` để ghi lại lỗi mà không dừng toàn bộ quá trình.

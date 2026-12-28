@@ -64,7 +64,7 @@ url: /ru/python/general/how-to-complete-the-aspose-html-licensing-tutorial-for-p
 
 * Действительный файл лицензии Aspose.HTML (`Aspose.HTML.Python.via.NET.lic`).  
 * Python 3.8 или новее, установленный на машине с .NET runtime (в руководстве предполагается .NET 6+).  
-* Пакет `aspose.html`, установленный через `pip install aspose-html`.  
+* Пакет `aspose.html`, установленный через `pip install aspose-html-net`.  
 * Базовые знания импорта модулей в Python и обработки исключений.
 
 > **Pro tip:** Храните файл лицензии вне каталога контроля версий, чтобы избежать случайного раскрытия ключа.

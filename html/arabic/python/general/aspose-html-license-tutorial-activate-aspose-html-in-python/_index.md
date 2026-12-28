@@ -86,7 +86,7 @@ url: /ar/python/general/aspose-html-license-tutorial-activate-aspose-html-in-pyt
 2. حزمة **Aspose.HTML for Python via .NET** مثبتة. يمكنك الحصول عليها باستخدام:
 
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 
 3. ملف ترخيص **Aspose.HTML** صالح (`license.lic`). إذا لم يكن لديك بعد، اطلبه من بوابة Aspose.

@@ -65,7 +65,7 @@ Avant de commencer, assurez‑vous d’avoir :
 > Astuce : si vous êtes sous Windows, installez d’abord le paquet **pythonnet** ; il assure la liaison entre Python et la bibliothèque .NET sous‑jacente utilisée par Aspose.
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 Maintenant que les prérequis sont réglés, passons à la pratique.

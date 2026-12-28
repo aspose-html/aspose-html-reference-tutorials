@@ -49,7 +49,7 @@ Her adımı adım adım inceleyecek, her satırın neden önemli olduğunu açı
 * `aspose.html` paketinin kurulu olması:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Bunların hazır olması, dönüşümün çalışma zamanı hataları olmadan gerçekleşmesini sağlar.

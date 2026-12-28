@@ -70,7 +70,7 @@ Itu saja. Tanpa printer PDF berat, tanpa layanan eksternal—hanya kode Python m
 Hal pertama yang harus dilakukan. Untuk **generate pdf from html** Anda memerlukan paket Aspose.HTML. Buka terminal dan jalankan:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Jika Anda bekerja di dalam lingkungan virtual (sangat disarankan), aktifkan terlebih dahulu sebelum menginstal. Ini menjaga ketergantungan Anda tetap rapi dan menghindari benturan versi.

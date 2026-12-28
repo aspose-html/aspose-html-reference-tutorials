@@ -70,7 +70,7 @@ HTML을 **convert html markdown** 해야 할 때, 이 튜토리얼이 정확히 
 * 변환하려는 입력 HTML 파일(예: `input.html`)
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 스크립트를 다양한 작업 디렉터리에서 실행할 때 경로 문제를 피하려면 HTML 파일을 전용 `resources/` 폴더에 보관하세요.

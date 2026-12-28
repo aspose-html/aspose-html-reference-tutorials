@@ -53,7 +53,7 @@ url: /zh-hant/python/general/how-to-use-aspose-convert-html-to-markdown-and-extr
 ## 前置條件
 
 - Python 3.8 或更新版本  
-- `aspose.html` 套件（使用 `pip install aspose-html` 安裝）  
+- `aspose.html` 套件（使用 `pip install aspose-html-net` 安裝）  
 - 一個欲處理的輸入 HTML 檔案（`input.html`）  
 - 對輸出目錄的寫入權限  
 
@@ -64,7 +64,7 @@ url: /zh-hant/python/general/how-to-use-aspose-convert-html-to-markdown-and-extr
 首先，你需要 Aspose.HTML 函式庫。這是商業產品，但免費試用版足以學習使用。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 安裝完成後，匯入我們將使用的類別：

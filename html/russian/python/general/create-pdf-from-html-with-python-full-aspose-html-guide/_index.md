@@ -105,7 +105,7 @@ url: /ru/python/general/create-pdf-from-html-with-python-full-aspose-html-guide/
 Во‑первых, давайте получим библиотеку на ваш компьютер. Откройте терминал и выполните:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Совет:** Используйте виртуальное окружение (`python -m venv venv`), чтобы держать зависимости в порядке, особенно если вы работаете с несколькими проектами.

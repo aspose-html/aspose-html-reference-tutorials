@@ -62,7 +62,7 @@ Aspose.HTML for Python에서 SaveOptions를 사용하는 방법은 대용량 HTM
 ## What You’ll Need
 
 - **Python 3.8+** (코드에 타입 힌트가 포함되어 있지만 최신 버전이면 모두 동작합니다)  
-- **Aspose.HTML for Python via .NET** – `pip install aspose-html` 로 설치  
+- **Aspose.HTML for Python via .NET** – `pip install aspose-html-net` 로 설치  
 - **축소하거나 변환하고 싶은 대용량 HTML 파일** (예시에서는 `big_page.html` 사용)  
 - 출력 파일을 저장할 **약간의 디스크 공간**
 

@@ -73,7 +73,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-with-aspose-html-in-python
 
 1. 已安裝 Python 3.8 或更新版本。
 2. 有效的 Aspose.HTML for Python 授權（免費試用版已足以進行大多數實驗）。
-3. 在虛擬環境中執行過 `pip install aspose-html`。
+3. 在虛擬環境中執行過 `pip install aspose-html-net`。
 4. 一個想要轉換成 Markdown 的 HTML 檔案（以下稱為 `article.html`）。
 
 如果缺少上述任一項，請先暫停並完成設定——否則稍後會遇到匯入錯誤。
@@ -83,7 +83,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-with-aspose-html-in-python
 首先，從 PyPI 取得函式庫，並匯入我們需要的類別。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

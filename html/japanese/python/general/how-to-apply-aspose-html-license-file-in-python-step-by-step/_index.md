@@ -70,7 +70,7 @@ Pythonプロジェクトで **Aspose.HTML ライセンスファイルを適用**
 開始する前に、以下が揃っていることを確認してください。
 
 * Python 3.8 以上がインストールされていること。
-* **Aspose.HTML for Python via .NET** パッケージ（`aspose-html`）が `pip install aspose-html` でインストールされていること。
+* **Aspose.HTML for Python via .NET** パッケージ（`aspose-html`）が `pip install aspose-html-net` でインストールされていること。
 * 有効なライセンスファイル（`Aspose.HTML.Python.via.NET.lic`）がコードから読み取れる場所に配置されていること。
 * Aspose.HTML のバージョンに一致する .NET ランタイムがインストールされていること（パッケージインストーラが通常これを処理します）。
 

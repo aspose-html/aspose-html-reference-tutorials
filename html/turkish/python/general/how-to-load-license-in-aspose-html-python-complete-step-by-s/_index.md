@@ -55,7 +55,7 @@ Bu öğreticide, Aspose.HTML'yi bir *ortam değişkeni lisansı* dosyasına yön
 
 ## Gereksinimler
 
-- **Aspose.HTML for Python via .NET** yüklü (`pip install aspose-html-python-via-net`).  
+- **Aspose.HTML for Python via .NET** yüklü (`pip install aspose-html-net`).  
 - Geçerli bir **Aspose.HTML lisans dosyası** (`Aspose.HTML.Python.via.NET.lic`).  
 - Python 3.8+ (projenizde kullandığınız aynı sürüm).  
 - İşletim sisteminizde ortam değişkenleri ayarlama erişimi (Windows, macOS veya Linux).  

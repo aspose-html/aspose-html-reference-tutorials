@@ -54,7 +54,7 @@ Dobre wieści? Wystarczy kilka linii kodu, aby również **zapisać plik markdow
 ## Wymagania wstępne
 
 * Python 3.8 lub nowszy zainstalowany.
-* `aspose-html` package (`pip install aspose-html`) – to biblioteka, która faktycznie wykonuje ciężką pracę.
+* `aspose-html` package (`pip install aspose-html-net`) – to biblioteka, która faktycznie wykonuje ciężką pracę.
 * Folder, do którego można zapisywać, w którym będzie znajdować się wygenerowany plik Markdown (nazwijmy go `YOUR_DIRECTORY`).
 
 Jeśli już je masz, świetnie — przejdźmy dalej.

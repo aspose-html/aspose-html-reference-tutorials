@@ -71,7 +71,7 @@ Bu maddeleri zaten işaretlediyseniz, harika—başlayalım.
 İhtiyacınız olan ilk şey resmi Aspose.HTML paketidir. Tüm ağır işleri (parsing, CSS handling, image embedding) içinde barındırır, böylece tekerleği yeniden icat etmeniz gerekmez.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Bağımlılığı global site‑packages'tan izole tutmak için bir sanal ortam (`python -m venv venv`) kullanın. Bu, ileride sürüm çakışmalarını önler.

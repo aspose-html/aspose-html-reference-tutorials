@@ -74,7 +74,7 @@ url: /hi/python/general/how-to-create-resource-handling-options-for-loading-larg
 ## आवश्यकताएँ
 
 * Python 3.8 या उससे नया स्थापित हो।
-* Aspose.HTML for Python लाइब्रेरी (`aspose-html`) `pip install aspose-html` के माध्यम से स्थापित हो।
+* Aspose.HTML for Python लाइब्रेरी (`aspose-html`) `pip install aspose-html-net` के माध्यम से स्थापित हो।
 * एक बड़ी HTML फ़ाइल (जैसे, `bigpage.html`) जिसमें इमेज, CSS, या iframes जैसी नेस्टेड रिसोर्सेज़ हों।
 
 यदि इनमें से कोई भी आइटम गायब है, तो पहले उसे स्थापित करें; नीचे दिए गए चरण यह मानते हैं कि वातावरण तैयार है।

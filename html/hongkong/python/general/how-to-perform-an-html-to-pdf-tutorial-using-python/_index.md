@@ -55,7 +55,7 @@ url: /zh-hant/python/general/how-to-perform-an-html-to-pdf-tutorial-using-python
 在終端機執行以下指令：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 `aspose-html` wheel 內含高品質渲染所需的原生函式庫，無需額外的系統相依性。

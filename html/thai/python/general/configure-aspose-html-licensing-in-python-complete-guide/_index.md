@@ -78,7 +78,7 @@ url: /th/python/general/configure-aspose-html-licensing-in-python-complete-guide
 สิ่งแรกที่คุณต้องการคือ wrapper อย่างเป็นทางการของ Aspose.HTML ที่ทำให้ Python สามารถสื่อสารกับไลบรารี .NET ด้านล่างได้ รันคำสั่งต่อไปนี้ภายใน virtual environment ของคุณ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **ทำไมเรื่องนี้สำคัญ:** แพ็กเกจจะดึง .NET assemblies แบบเนทีฟมาโดยอัตโนมัติ ซึ่งหมายความว่าคุณสามารถใช้กลไกการกำหนดใบอนุญาตเดียวกับที่ใช้ในโครงการ C#—แต่ทำจาก Python

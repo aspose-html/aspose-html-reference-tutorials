@@ -70,7 +70,7 @@ Ennyi. Nincs nehéz PDF nyomtató, nincs külső szolgáltatás – csak tiszta 
 Először is. A **generate pdf from html**-hez szükséged van az Aspose.HTML csomagra. Nyiss egy terminált, és futtasd:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tipp:** Ha virtuális környezetben dolgozol (erősen ajánlott), aktiváld azt a telepítés előtt. Ez rendezetten tartja a függőségeket, és elkerüli a verzióütközéseket.

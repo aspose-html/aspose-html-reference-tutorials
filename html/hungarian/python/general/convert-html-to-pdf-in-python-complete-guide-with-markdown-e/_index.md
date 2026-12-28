@@ -44,7 +44,7 @@ Végigvezetünk minden szükséges lépésen – a könyvtár licencelésétől 
 ## Előfeltételek
 
 * Python 3.8 vagy újabb telepítve.
-* A `aspose.html` csomag (`pip install aspose-html`) – ez a hivatalos Aspose.HTML SDK Pythonhoz a .NET-en keresztül.
+* A `aspose.html` csomag (`pip install aspose-html-net`) – ez a hivatalos Aspose.HTML SDK Pythonhoz a .NET-en keresztül.
 * Egy érvényes Aspose.HTML licencfájl (opcionális értékelő módban).
 * Egy HTML fájl (`large_page.html`), amelyet konvertálni szeretnél.
 
@@ -56,7 +56,7 @@ Először telepítsd az SDK-t és importáld a szükséges osztályokat. Az impo
 
 ```python
 # Install the SDK (run once in your terminal)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the Aspose.HTML namespace
 from aspose.html import License, HTMLDocument, ResourceHandlingOptions, PdfSaveOptions, MarkdownSaveOptions, Converter

@@ -83,7 +83,7 @@ Každý krok je podrobně vysvětlen v následujících sekcích.
 Spusťte následující příkaz ve vašem terminálu:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Balíček obsahuje třídy `HTMLDocument` a `SaveOptions`, které budete potřebovat. Po instalaci můžete ověřit verzi pomocí:

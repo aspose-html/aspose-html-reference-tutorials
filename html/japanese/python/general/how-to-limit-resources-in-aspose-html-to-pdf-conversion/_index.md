@@ -73,7 +73,7 @@ Before we dive in, make sure you have:
 
 - Python 3.8+ がインストールされていること（コードは公式の Aspose.HTML for Python ライブラリを使用します）。
 - Aspose.HTML for Python のライセンスまたは有効な評価キーを取得していること。
-- `aspose-html` パッケージがインストールされていること（`pip install aspose-html`）。
+- `aspose-html` パッケージがインストールされていること（`pip install aspose-html-net`）。
 - 外部 CSS/JS/画像を参照するサンプル HTML ファイル（`complex_page.html`）—通常は深いリソース再帰を引き起こすもの。
 
 以上です—重いフレームワークや Docker の魔法は不要です。純粋な Python と Aspose だけです。
@@ -83,7 +83,7 @@ Before we dive in, make sure you have:
 まずは PyPI からライブラリを取得します。ターミナルを開いて次のコマンドを実行してください：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** 仮想環境（`python -m venv venv`）を使用すると、プロジェクトの依存関係が整理された状態を保てます。

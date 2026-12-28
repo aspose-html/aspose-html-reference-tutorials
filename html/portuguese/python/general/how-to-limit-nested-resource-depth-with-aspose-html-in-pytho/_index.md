@@ -75,7 +75,7 @@ Você também aprenderá por que definir um limite de profundidade é importante
 Antes de começar, certifique‑se de que você tem:
 
 - Python 3.8 ou mais recente instalado  
-- O pacote `aspose.html` (`pip install aspose-html`)  
+- O pacote `aspose.html` (`pip install aspose-html-net`)  
 - Familiaridade básica com o fluxo de trabalho de conversão do Aspose.HTML  
 
 Estes itens são as únicas dependências para os exemplos abaixo.

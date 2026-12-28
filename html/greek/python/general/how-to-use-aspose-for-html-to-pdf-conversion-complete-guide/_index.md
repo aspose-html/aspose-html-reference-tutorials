@@ -83,7 +83,7 @@ url: /el/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 | Απαίτηση | Γιατί είναι σημαντικό |
 |-------------|----------------|
 | Python 3.8+ | Τα wheels του Aspose.HTML στοχεύουν στην έκδοση 3.8 και νεότερες. |
-| `aspose.html` package (`pip install aspose-html`) | Η βασική βιβλιοθήκη που εκτελεί τη βαριά δουλειά. |
+| `aspose.html` package (`pip install aspose-html-net`) | Η βασική βιβλιοθήκη που εκτελεί τη βαριά δουλειά. |
 | Ένα έγκυρο αρχείο HTML (`huge_report.html`) | Η πηγή που θα μετατρέψετε. |
 | Δικαίωμα εγγραφής στο φάκελο εξόδου | Απαιτείται για **αποθήκευση HTML ως PDF**. |
 
@@ -94,7 +94,7 @@ url: /el/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 Πρώτα απ' όλα. Χρειάζεστε τη βιβλιοθήκη στο εικονικό σας περιβάλλον. Ανοίξτε ένα τερματικό και εκτελέστε:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Μόλις εγκατασταθεί, εισάγετε τις κλάσεις με τις οποίες θα δουλέψετε:

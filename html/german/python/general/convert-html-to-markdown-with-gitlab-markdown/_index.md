@@ -55,7 +55,7 @@ In diesem Leitfaden gehen wir Schritt für Schritt durch eine vollständige **HT
 Erster Schritt: Das Paket von PyPI holen:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Profi‑Tipp:** Verwenden Sie eine virtuelle Umgebung (`python -m venv venv`), um Abhängigkeiten isoliert zu halten. Das erspart Ihnen später viel Kopfzerbrechen.
@@ -125,7 +125,7 @@ Nachfolgend finden Sie das komplette, eigenständige Skript, das Sie in jedes Pr
 #!/usr/bin/env python3
 """
 Convert HTML to Markdown with GitLab flavored markdown support.
-Requires: aspose-html (pip install aspose-html)
+Requires: aspose-html (pip install aspose-html-net)
 """
 
 import sys

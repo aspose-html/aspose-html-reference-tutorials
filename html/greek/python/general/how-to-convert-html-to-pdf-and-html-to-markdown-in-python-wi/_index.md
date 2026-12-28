@@ -84,7 +84,7 @@ url: /el/python/general/how-to-convert-html-to-pdf-and-html-to-markdown-in-pytho
 Μπορείτε να εγκαταστήσετε το SDK με pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Βήμα 1: Εφαρμόστε την άδεια Aspose.HTML (αφαιρέστε το υδατογράφημα Aspose)

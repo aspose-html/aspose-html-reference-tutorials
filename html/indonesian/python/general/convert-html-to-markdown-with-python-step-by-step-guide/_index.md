@@ -75,7 +75,7 @@ Kami akan melangkah melalui pemasangan pustaka, mengonfigurasi markdown ala Git,
 Aspose.HTML menyediakan kelas `Converter` dan `MarkdownSaveOptions` yang digunakan dalam contoh.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paket ini menyertakan semua binary native, sehingga tidak diperlukan pustaka sistem tambahan.

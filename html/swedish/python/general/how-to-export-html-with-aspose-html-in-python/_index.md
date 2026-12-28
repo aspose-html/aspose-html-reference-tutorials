@@ -66,7 +66,7 @@ I den här handledningen går vi igenom de exakta stegen för att **convert html
 Först och främst—låt oss få biblioteket på din maskin.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Importera nu `Converter`‑klassen i ditt skript.

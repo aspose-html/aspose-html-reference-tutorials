@@ -70,7 +70,7 @@ Ayrıca **derinliği nasıl ayarlayacağınızı** ele alacağız ve **büyük h
 - `aspose-html` paketi kurulmuş olmalı:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Sanal bir ortam (virtual environment) kullanıyorsanız (şiddetle tavsiye edilir), önce onu etkinleştirin—hiç sorun yok.

@@ -39,7 +39,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một script Python gọn gàn
 ## Yêu cầu trước
 
 - Python 3.8+ đã được cài đặt (mã chạy trên Windows, macOS và Linux)
-- Gói `aspose.html` – bạn có thể cài đặt bằng `pip install aspose-html`
+- Gói `aspose.html` – bạn có thể cài đặt bằng `pip install aspose-html-net`
 - Một tệp HTML đơn giản mà bạn muốn chuyển đổi (chúng tôi sẽ gọi nó là `input.html`)
 
 Không cần phụ thuộc hệ thống bổ sung, không cần trình duyệt không giao diện. Chỉ cần Python thuần.

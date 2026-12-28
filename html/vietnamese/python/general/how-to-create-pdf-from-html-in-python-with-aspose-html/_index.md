@@ -73,7 +73,7 @@ Nếu bạn mới dùng Aspose.HTML cho Python, thư viện được phân phố
 Chạy lệnh sau trong terminal của bạn:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Gói này bao gồm lớp `Converter` và lớp `PdfSaveOptions` mà bạn sẽ dùng để **chuyển đổi html sang pdf**. Quá trình cài đặt thường hoàn thành trong vài giây và thêm mô-đun `aspose.html` vào thư mục site‑packages của bạn.

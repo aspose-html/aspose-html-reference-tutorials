@@ -72,7 +72,7 @@ Sie erfahren außerdem, warum das Festlegen einer Tiefenbegrenzung wichtig ist, 
 ## Voraussetzungen
 
 - Python 3.8 oder neuer installiert  
-- Das `aspose.html`‑Paket (`pip install aspose-html`)  
+- Das `aspose.html`‑Paket (`pip install aspose-html-net`)  
 - Grundlegende Vertrautheit mit dem Konvertierungs‑Workflow von Aspose.HTML  
 
 Diese Punkte sind die einzigen Abhängigkeiten für die nachfolgenden Beispiele.

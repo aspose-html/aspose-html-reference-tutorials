@@ -63,7 +63,7 @@ url: /el/python/general/how-to-use-saveoptions-in-aspose-html-python/
 ## Τι Θα Χρειαστείτε
 
 - **Python 3.8+** (ο κώδικας χρησιμοποιεί type hints αλλά εκτελείται σε οποιαδήποτε πρόσφατη έκδοση)  
-- **Aspose.HTML for Python via .NET** – εγκαταστήστε το με `pip install aspose-html`  
+- **Aspose.HTML for Python via .NET** – εγκαταστήστε το με `pip install aspose-html-net`  
 - Ένα **μεγάλο αρχείο HTML** που θέλετε να μειώσετε ή να μετασχηματίσετε (το παράδειγμα χρησιμοποιεί το `big_page.html`)  
 - Μια μέτρια ποσότητα χώρου στο δίσκο για το αρχείο εξόδου  
 

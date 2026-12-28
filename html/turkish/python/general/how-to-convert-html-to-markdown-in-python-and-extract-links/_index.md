@@ -46,13 +46,13 @@ Kılavuzu, bir HTML dosyasını okuyan, yalnızca ilgilendiğiniz öğeleri seç
 
 * Python 3.8 veya daha yeni bir sürüm yüklü.
 * Aktif bir Aspose.HTML for Python lisansı (ücretsiz deneme değerlendirme için çalışır).
-* SDK'yı kurmak için `pip install aspose-html`.
+* SDK'yı kurmak için `pip install aspose-html-net`.
 * Referans alabileceğiniz bir klasörde bulunan örnek bir HTML dosyası (`sample.html`).
 
 SDK'yı henüz kurmadıysanız, şu komutu çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Adım 1: Dönüştürmek istediğiniz HTML belgesini yükleyin

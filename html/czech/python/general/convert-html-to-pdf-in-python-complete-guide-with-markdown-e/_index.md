@@ -44,7 +44,7 @@ Provedeme vás všemi potřebnými kroky – od licencování knihovny po nastav
 ## Požadavky
 
 * Nainstalovaný Python 3.8 nebo novější.
-* Balíček `aspose.html` (`pip install aspose-html`) – oficiální Aspose.HTML SDK pro Python přes .NET.
+* Balíček `aspose.html` (`pip install aspose-html-net`) – oficiální Aspose.HTML SDK pro Python přes .NET.
 * Platný licenční soubor Aspose.HTML (volitelně pro evaluační režim).  
 * HTML soubor (`large_page.html`), který chcete převést.
 
@@ -56,7 +56,7 @@ Nejprve nainstalujte SDK a importujte požadované třídy. Importní příkaz n
 
 ```python
 # Install the SDK (run once in your terminal)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the Aspose.HTML namespace
 from aspose.html import License, HTMLDocument, ResourceHandlingOptions, PdfSaveOptions, MarkdownSaveOptions, Converter

@@ -48,7 +48,7 @@ Banyak pengembang mengotomatisasi pembuatan laporan, pipeline dokumentasi, atau 
 Sebelum memulai, pastikan Anda memiliki:
 
 * Python 3.8 atau yang lebih baru terpasang.
-* Paket `aspose.html` (`pip install aspose-html`).
+* Paket `aspose.html` (`pip install aspose-html-net`).
 * Akses ke file HTML yang ingin Anda proses.
 * Familiaritas dasar dengan Python dan manipulasi DOM HTML.
 

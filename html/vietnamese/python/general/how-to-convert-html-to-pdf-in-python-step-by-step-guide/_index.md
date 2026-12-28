@@ -82,7 +82,7 @@ Bạn không cần kinh nghiệm trước với Aspose; chỉ cần kiến thứ
 Đầu tiên, bạn cần thư viện. Gói được gọi là `aspose-html`. Mở terminal và chạy:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Sử dụng môi trường ảo (`python -m venv .venv`) để phụ thuộc được cô lập khỏi các site‑packages toàn cục của bạn.

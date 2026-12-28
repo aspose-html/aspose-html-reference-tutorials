@@ -70,7 +70,7 @@ url: /ar/python/general/how-to-apply-aspose-html-license-file-in-python-step-by-
 قبل أن تبدأ، تأكد من أن لديك:
 
 * Python 3.8 أو أحدث مثبت.
-* حزمة **Aspose.HTML for Python via .NET** (`aspose-html`) مثبتة عبر `pip install aspose-html`.
+* حزمة **Aspose.HTML for Python via .NET** (`aspose-html`) مثبتة عبر `pip install aspose-html-net`.
 * ملف ترخيص صالح (`Aspose.HTML.Python.via.NET.lic`) موضوع في مكان يمكن لكودك قراءته.
 * بيئة تشغيل .NET التي تتطابق مع نسخة Aspose.HTML (عادةً ما يتعامل معها مثبت الحزمة).
 

@@ -69,7 +69,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-complete-guide-with-asset-
 
 我們將涵蓋你需要了解的所有內容，從前置條件到邊緣案例的處理：
 
-- **Prerequisites** – Python 3.9+，`pip install aspose-html`（或任何類似的轉換器）。  
+- **Prerequisites** – Python 3.9+，`pip install aspose-html-net`（或任何類似的轉換器）。  
 - **Step‑by‑step code**，可直接放入名為 `html_to_md.py` 的檔案中。  
 - **Why each setting matters**——特別是 `max_handling_depth` 選項，可回答 **how to limit assets**。  
 - **Common pitfalls** 如檔案遺失、不支援的標籤，或不小心抓取過多資產。  
@@ -84,7 +84,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-complete-guide-with-asset-
 在我們能夠 **load HTML document** 之前，需要先安裝能同時理解 HTML 與 Markdown 的函式庫。範例使用 **Aspose.HTML for Python via .NET**，但任何具備類似 API 的函式庫（例如 `html2text`、`pandoc`）皆可使用。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 若你偏好純 Python 解決方案，請將下一節的 import 陳述改為 `import html2text`。核心概念保持不變。

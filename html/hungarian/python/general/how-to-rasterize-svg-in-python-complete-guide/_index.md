@@ -70,7 +70,7 @@ Gondolkodtál már azon, **hogyan rasterizáljunk SVG-t Pythonban**, amikor egy 
 
 - Python 3.8 vagy újabb (a könyvtár támogatja a 3.6+ verziókat)
 - A pip‑installálható példány a **Aspose.HTML for Python via .NET**‑ből  
-  (`pip install aspose-html`) – ez az egyetlen külső függőség.
+  (`pip install aspose-html-net`) – ez az egyetlen külső függőség.
 - Egy SVG fájl, amelyet rasterizálni szeretnél (bármilyen vektorgrafika megfelel).
 
 Ennyi. Nincs nehéz képfeldolgozó csomag, nincs külső CLI eszköz. Csak Python és egyetlen csomag.
@@ -83,7 +83,7 @@ Először is—szerezzük be a könyvtárat a gépedre, és importáljuk a szük
 
 ```python
 # Install via pip (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the necessary Aspose.HTML classes
 from aspose.html import SVGDocument, ImageSaveOptions

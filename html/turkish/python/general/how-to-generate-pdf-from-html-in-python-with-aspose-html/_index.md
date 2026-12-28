@@ -70,7 +70,7 @@ HTML'den PDF oluşturma, raporlama, faturalama ve arşivleme için yaygın bir g
 Aspose.HTML for Python, PyPI üzerinden dağıtılır. `pip` ile kurun:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paket, `aspose.html` modülünü ve render için gerekli tüm yerel ikili dosyaları içerir. Bir kez kurmak, aynı Python yorumlayıcısını hedefleyen tüm projeler için yeterlidir.

@@ -50,13 +50,13 @@ url: /el/python/general/how-to-use-converter-convert-html-to-pdf-with-aspose-htm
 
 * Python 3.8+ εγκατεστημένο (ο κώδικας χρησιμοποιεί type hints αλλά λειτουργεί και σε παλαιότερες εκδόσεις 3.x).  
 * Ένα ενεργό license του Aspose.HTML for Python (μπορείτε να ξεκινήσετε με δωρεάν δοκιμή).  
-* Το πακέτο Aspose.HTML εγκατεστημένο μέσω `pip install aspose-html`.  
+* Το πακέτο Aspose.HTML εγκατεστημένο μέσω `pip install aspose-html-net`.  
 * Ένα τοπικό αρχείο HTML που θέλετε να μετατρέψετε (το παράδειγμα χρησιμοποιεί `huge_page.html`).  
 
 Αν δεν έχετε εγκαταστήσει ακόμη το πακέτο, εκτελέστε:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Αυτό είναι όλο — δεν απαιτείται τίποτα άλλο.

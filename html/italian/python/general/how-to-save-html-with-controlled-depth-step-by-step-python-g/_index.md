@@ -47,7 +47,7 @@ Niente magia, solo codice chiaro che potete copiare‑incollare ed eseguire subi
 ### Prerequisiti
 
 * Python 3.8 o versioni successive.  
-* Il pacchetto `aspose.html` (installabile con `pip install aspose-html`).  
+* Il pacchetto `aspose.html` (installabile con `pip install aspose-html-net`).  
 * Un file HTML di esempio (`bigpage.html`) collocato in una cartella su cui potete scrivere.  
 
 Se vi manca qualcosa, installatelo ora—altrimenti gli snippet di codice non funzioneranno.
@@ -59,7 +59,7 @@ Se vi manca qualcosa, installatelo ora—altrimenti gli snippet di codice non fu
 Prima di poter **caricare un documento html**, ci servono gli strumenti giusti. La libreria Aspose.HTML per Python fornisce un’API pulita sia per il caricamento sia per il salvataggio.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

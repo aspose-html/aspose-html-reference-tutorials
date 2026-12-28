@@ -54,7 +54,7 @@ url: /ja/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 - `aspose.html` パッケージ（または `HTMLSaveOptions`、`HTMLDocument`、`ResourceHandlingOptions` を提供する任意のライブラリ）。以下でインストールします：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - 処理したい大きなHTMLファイル（例では `YOUR_DIRECTORY` フォルダー内の `input.html` を使用）

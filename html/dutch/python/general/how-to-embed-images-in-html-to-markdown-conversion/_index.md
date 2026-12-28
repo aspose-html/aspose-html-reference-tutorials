@@ -57,7 +57,7 @@ In deze tutorial lopen we een volledige, uitvoerbare oplossing door die **een HT
 Before we dive in, make sure you have:
 
 - Python 3.8 of nieuwer geïnstalleerd.
-- Een actieve Aspose.HTML for Python‑licentie (of een gratis proefversie). Je kunt het pakket installeren via `pip install aspose-html`.
+- Een actieve Aspose.HTML for Python‑licentie (of een gratis proefversie). Je kunt het pakket installeren via `pip install aspose-html-net`.
 - Een voorbeeld‑HTML‑bestand dat minstens één `<img>`‑tag bevat (we noemen het `page-with-images.html`).
 - Basiskennis van Python‑scripts en virtuele omgevingen.
 
@@ -80,7 +80,7 @@ Elke stap wordt uitgewerkt in een eigen sectie, compleet met code en uitleg.
 First, install the library if you haven’t already:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Gebruik een virtuele omgeving (`python -m venv .venv`) om je afhankelijkheden geïsoleerd te houden. Het voorkomt versieconflicten met andere projecten.

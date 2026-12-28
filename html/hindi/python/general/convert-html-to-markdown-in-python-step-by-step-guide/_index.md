@@ -50,7 +50,7 @@ url: /hi/python/general/convert-html-to-markdown-in-python-step-by-step-guide/
 पूर्वापेक्षाएँ:
 
 * Python 3.8 या नया।  
-* Aspose.HTML for Python via .NET (`pip install aspose-html` के साथ स्थापित करें)।  
+* Aspose.HTML for Python via .NET (`pip install aspose-html-net` के साथ स्थापित करें)।  
 * एक वैध Aspose.HTML लाइसेंस फ़ाइल (वैकल्पिक लेकिन उत्पादन के लिए अनुशंसित)।  
 
 ---

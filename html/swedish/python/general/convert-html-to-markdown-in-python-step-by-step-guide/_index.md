@@ -49,7 +49,7 @@ Att arbeta med massiva HTML‑källor leder ofta till djupa rekursionsfel eller 
 Förutsättningar:
 
 * Python 3.8 eller nyare.  
-* Aspose.HTML för Python via .NET (installera med `pip install aspose-html`).  
+* Aspose.HTML för Python via .NET (installera med `pip install aspose-html-net`).  
 * En giltig Aspose.HTML‑licensfil (valfri men rekommenderas för produktion).  
 
 ---

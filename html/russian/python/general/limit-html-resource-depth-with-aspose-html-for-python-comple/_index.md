@@ -80,7 +80,7 @@ url: /ru/python/general/limit-html-resource-depth-with-aspose-html-for-python-co
 Если что‑то из перечисленного вам незнакомо, сделайте паузу и скачайте официальный пакет Aspose.HTML for Python:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ---

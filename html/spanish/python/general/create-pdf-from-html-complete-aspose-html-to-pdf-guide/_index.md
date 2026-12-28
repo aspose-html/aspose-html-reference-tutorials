@@ -61,7 +61,7 @@ En este **tutorial de HTML a PDF** recorreremos cada línea que necesitas, expli
 > Consejo profesional: Si estás en Windows, instala primero el paquete **pythonnet**; actúa como puente entre Python y la biblioteca .NET subyacente que usa Aspose.
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 Ahora que los requisitos previos están fuera del camino, pongámonos manos a la obra.

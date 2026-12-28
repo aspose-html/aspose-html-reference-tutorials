@@ -45,7 +45,7 @@ url: /hi/python/general/convert-html-to-markdown-in-python-with-aspose-html/
 ## आपको क्या चाहिए
 
 - Python 3.8+ (कोड 3.9, 3.10 और नए संस्करणों पर काम करता है)
-- `aspose.html` पैकेज – इसे `pip install aspose-html` के माध्यम से स्थापित करें
+- `aspose.html` पैकेज – इसे `pip install aspose-html-net` के माध्यम से स्थापित करें
 - एक टेक्स्ट एडिटर या IDE (VS Code, PyCharm, या यहाँ तक कि एक पुराना नोटपैड)
 
 बस इतना ही। कोई बाहरी सेवाएँ नहीं, कोई गंदा रेगेक्स नहीं। चलिए सीधे कोड में कूदते हैं।
@@ -55,7 +55,7 @@ url: /hi/python/general/convert-html-to-markdown-in-python-with-aspose-html/
 पहले, PyPI से लाइब्रेरी प्राप्त करें। टर्मिनल खोलें और चलाएँ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 इंस्टॉल हो जाने के बाद, उन क्लासेज़ को इम्पोर्ट करें जिनकी हमें ज़रूरत होगी:

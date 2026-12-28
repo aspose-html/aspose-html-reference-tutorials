@@ -41,7 +41,7 @@ url: /ko/python/general/convert-html-to-png-complete-python-guide/
 시작하기 전에 다음이 준비되어 있는지 확인하세요:
 
 - Python 3.8+ 설치 (코드는 Windows, macOS, Linux 모두에서 동작합니다)
-- `aspose.html` 패키지 – `pip install aspose-html` 로 설치할 수 있습니다
+- `aspose.html` 패키지 – `pip install aspose-html-net` 로 설치할 수 있습니다
 - 변환하고 싶은 간단한 HTML 파일 (`input.html`이라고 부르겠습니다)
 
 추가 시스템 의존성이나 헤드리스 브라우저가 필요 없습니다. 순수 Python만 있으면 됩니다.

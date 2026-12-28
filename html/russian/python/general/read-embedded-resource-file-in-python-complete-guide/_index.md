@@ -27,7 +27,7 @@ schemas:
   steps:
   - name: Prerequisites
     text: '- Python 3.6+ (the code works on 3.8, 3.10, and even 3.11). - The `aspose.html`
-      package installed (`pip install aspose-html`). - A valid `license.lic` file
+      package installed (`pip install aspose-html-net`). - A valid `license.lic` file
       placed under `your_package/resources/`. - Basic familiarity with packaging a
       Python module (i.e., `setup.py` or `pyproject.toml`).'
   - name: Why `pkgutil.get_data`?
@@ -89,7 +89,7 @@ url: /ru/python/general/read-embedded-resource-file-in-python-complete-guide/
 ### Требования
 
 - Python 3.6+ (код работает на 3.8, 3.10 и даже 3.11).
-- Пакет `aspose.html`, установленный (`pip install aspose-html`).
+- Пакет `aspose.html`, установленный (`pip install aspose-html-net`).
 - Действительный файл `license.lic`, размещённый в `your_package/resources/`.
 - Базовое знакомство с упаковкой модуля Python (т.е. `setup.py` или `pyproject.toml`).
 

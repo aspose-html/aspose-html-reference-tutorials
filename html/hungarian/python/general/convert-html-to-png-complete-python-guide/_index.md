@@ -41,7 +41,7 @@ Ebben az útmutatóban egy letisztult, háromlépéses Python‑szkriptet mutatu
 ## Előfeltételek
 
 - Python 3.8+ telepítve (a kód Windows, macOS és Linux rendszereken működik)
-- `aspose.html` csomag – telepíthető a `pip install aspose-html` paranccsal
+- `aspose.html` csomag – telepíthető a `pip install aspose-html-net` paranccsal
 - Egy egyszerű HTML‑fájl, amelyet konvertálni szeretnél (nevezzük `input.html`‑nek)
 
 Nincsenek extra rendszerfüggőségek, nincs headless böngésző. Csak tiszta Python.

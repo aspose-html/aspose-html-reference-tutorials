@@ -89,7 +89,7 @@ Standart HTML işleme paketinin (aşağıdaki snippet, birçok SDK’nın sundu�
 | Temizlemek istediğiniz büyük bir HTML dosyası (`big_document.html`) | Rekürsiyon sınırının etkisini gösterir |
 | Çıktı klasörüne yazma izni | `doc.save(...)` için gereklidir |
 
-Bu öğelerden biri eksikse, `pip install aspose.html` (veya uygun paketi) komutuyla kütüphaneyi kurun ve devam edin.
+Bu öğelerden biri eksikse, `pip install aspose-html-net` (veya uygun paketi) komutuyla kütüphaneyi kurun ve devam edin.
 
 ---
 

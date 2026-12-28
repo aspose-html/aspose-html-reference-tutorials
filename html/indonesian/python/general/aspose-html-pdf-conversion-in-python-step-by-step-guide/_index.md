@@ -85,7 +85,7 @@ Tidak ada paket sistem tambahan yang diperlukan; Aspose.HTML sudah menyertakan s
 Hal pertama yang harus dilakukan adalah menginstal pustaka itu sendiri. Paket resmi tersedia di PyPI, jadi perintah `pip` sederhana sudah cukup:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Jalankan perintah di dalam lingkungan virtual untuk menjaga ketergantungan tetap rapi. Jika Anda lupa, nanti akan muncul konflik versi.

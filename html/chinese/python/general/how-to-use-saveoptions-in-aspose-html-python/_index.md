@@ -60,7 +60,7 @@ url: /zh/python/general/how-to-use-saveoptions-in-aspose-html-python/
 ## 你需要准备的环境
 
 - **Python 3.8+**（代码使用类型提示，但在任何近期版本上均可运行）  
-- **Aspose.HTML for Python via .NET** – 通过 `pip install aspose-html` 安装  
+- **Aspose.HTML for Python via .NET** – 通过 `pip install aspose-html-net` 安装  
 - 一个你想要压缩或转换的 **大型 HTML 文件**（示例使用 `big_page.html`）  
 - 用于输出文件的适量磁盘空间  
 

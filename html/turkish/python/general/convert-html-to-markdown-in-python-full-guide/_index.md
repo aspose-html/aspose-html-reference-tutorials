@@ -70,7 +70,7 @@ Bunlar zaten kuruluysa, harika—hazırsınız. Değilse, python.org’dan en so
 Aspose.HTML ticari bir kütüphane, ancak öğrenmek için mükemmel bir ücretsiz deneme sürümü sunar. `pip` ile kurun:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **İpucu:** Paketin diğer projelerle çakışmaması için bir sanal ortam (`python -m venv venv && source venv/bin/activate` macOS/Linux’da veya `venv\Scripts\activate` Windows’da) kullanın.

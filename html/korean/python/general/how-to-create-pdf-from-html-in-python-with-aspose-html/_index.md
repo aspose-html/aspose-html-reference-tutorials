@@ -73,7 +73,7 @@ Aspose.HTML for Python은 PyPI를 통해 배포되며 별도의 런타임 설치
 터미널에서 다음 명령을 실행하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 패키지에는 **HTML을 PDF로 변환**하는 데 사용할 `Converter` 클래스와 `PdfSaveOptions` 클래스가 포함됩니다. 설치는 몇 초면 완료되며 `aspose.html` 모듈이 site‑packages에 추가됩니다.

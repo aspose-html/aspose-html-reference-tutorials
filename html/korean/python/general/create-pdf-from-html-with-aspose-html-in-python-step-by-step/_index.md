@@ -79,7 +79,7 @@ We’ll cover everything you need to know: installing the SDK, writing the conve
 Aspose.HTML은 PyPI를 통해 배포되므로 설치는 단일 `pip` 명령으로 이루어집니다.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 가상 환경 내에서 명령을 실행하여 종속성을 다른 프로젝트와 격리하세요.

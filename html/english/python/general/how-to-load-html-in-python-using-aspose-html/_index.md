@@ -52,7 +52,7 @@ No additional libraries are required; Aspose.HTML handles encoding, DOM parsing,
 Before you can **load html file python**, install the official package from PyPI:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Use a virtual environment (`python -m venv .venv`) to keep dependencies isolated.

@@ -66,7 +66,7 @@ url: /ja/python/general/convert-html-to-pdf-python-complete-step-by-step-guide/
 ## 前提条件
 
 - Python 3.8+（このライブラリは .NET ベースのパッケージとして提供されるため、比較的新しいインタプリタが必要です）。
-- `aspose.html` パッケージがインストール済み（`pip install aspose-html`）。
+- `aspose.html` パッケージがインストール済み（`pip install aspose-html-net`）。
 - 変換したい適度なサイズの HTML ファイル（この例では `bigpage.html`）。
 - Python スクリプトの基本的な知識—特別な知識は不要です。
 

@@ -91,7 +91,7 @@ HTML에서 **create PNG from HTML**을(를) 만들어야 했지만 어떤 라이
 터미널을 열고 다음을 실행하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 기업 프록시 뒤에 있을 경우 `--proxy http://your-proxy:port` 옵션을 추가하세요.

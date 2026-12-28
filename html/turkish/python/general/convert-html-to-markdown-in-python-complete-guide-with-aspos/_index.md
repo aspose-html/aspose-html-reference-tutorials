@@ -64,7 +64,7 @@ Kılavuz, kaynak belgeyi yüklemekten çıktıda hangi öğelerin görüneceğin
 - Aktif bir Aspose.HTML for Python lisansı (veya ücretsiz deneme). Paketi şu şekilde kurun:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - Bilinen bir dizine yerleştirilmiş örnek bir HTML dosyası (`sample.html`), örn. `YOUR_DIRECTORY/`.

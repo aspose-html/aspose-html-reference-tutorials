@@ -72,7 +72,7 @@ url: /ko/python/general/how-to-limit-resources-in-aspose-html-to-pdf-python/
 먼저 기본적인 작업부터. 아직 설치하지 않았다면 PyPI에서 패키지를 받아옵니다:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** `python -m venv venv`와 같은 가상 환경을 사용해 의존성을 격리하세요. 특히 여러 PDF 라이브러리를 동시에 다룰 때 버전 충돌을 방지할 수 있습니다.

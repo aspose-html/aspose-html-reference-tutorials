@@ -100,7 +100,7 @@ Si l'un de ces points vous est inconnu, parcourez simplement la première étape
 La première chose dont vous avez besoin est la bibliothèque Aspose.HTML. C’est un produit commercial, mais il propose un **mode d'évaluation** gratuit qui fonctionne parfaitement pour l'apprentissage et le prototypage.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Astuce :** Si vous travaillez dans un environnement virtuel (fortement recommandé), activez‑le avant d'exécuter la commande. Cela garde vos dépendances isolées et évite les conflits de versions.

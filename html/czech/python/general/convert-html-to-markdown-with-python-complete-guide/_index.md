@@ -97,7 +97,7 @@ Než se ponoříme do kódu, upřesněme, proč byste mohli upřednostnit markdo
 Nejprve potřebujete **python html markdown library**, která pohání konverzi. Balíček je distribuován přes `pip` a obaluje výkonný Aspose.HTML .NET engine.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Proč je tento krok důležitý:** Bez knihovny byste museli psát vlastní HTML parser, což je náchylné k chybám a časově náročné. Aspose zvládá okrajové případy jako vnořené tabulky, inline styly a špatně formátované tagy přímo z krabice.

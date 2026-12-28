@@ -87,7 +87,7 @@ Na początek potrzebujemy biblioteki Aspose.HTML, która napędza silnik konwers
 ```bash
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Wskazówka:** Trzymaj zależności w pliku `requirements.txt`, aby móc później odtworzyć środowisko:

@@ -46,7 +46,7 @@ url: /el/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdo
 Πριν ξεκινήσετε, βεβαιωθείτε ότι έχετε:
 
 * Python 3.8 ή νεότερη έκδοση εγκατεστημένη.
-* Το πακέτο `aspose.html` (`pip install aspose-html`) – αυτό είναι το επίσημο Aspose.HTML SDK για Python μέσω .NET.
+* Το πακέτο `aspose.html` (`pip install aspose-html-net`) – αυτό είναι το επίσημο Aspose.HTML SDK για Python μέσω .NET.
 * Ένα έγκυρο αρχείο άδειας Aspose.HTML (προαιρετικό για λειτουργία αξιολόγησης).  
 * Ένα αρχείο HTML (`large_page.html`) που θέλετε να μετατρέψετε.
 
@@ -58,7 +58,7 @@ url: /el/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdo
 
 ```python
 # Install the SDK (run once in your terminal)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the Aspose.HTML namespace
 from aspose.html import License, HTMLDocument, ResourceHandlingOptions, PdfSaveOptions, MarkdownSaveOptions, Converter

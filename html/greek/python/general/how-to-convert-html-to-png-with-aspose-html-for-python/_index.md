@@ -73,7 +73,7 @@ url: /el/python/general/how-to-convert-html-to-png-with-aspose-html-for-python/
 Εκτελέστε την παρακάτω εντολή στο τερματικό ή το command prompt σας:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Το πακέτο περιλαμβάνει τις κλάσεις `Converter`, `RasterImageSaveOptions` και `ImageFormat` που θα χρησιμοποιήσετε για να **μετατρέψετε HTML σε PNG**.

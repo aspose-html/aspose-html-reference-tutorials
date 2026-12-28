@@ -51,7 +51,7 @@ HTML‑to‑PDF 변환 중에 **리소스를 제한하는 방법**이 필요하�
 ## 단계 1: Aspose.HTML 패키지 설치
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 `aspose-html` 패키지는 문서를 로드하고, 구성하며, 저장하는 데 사용되는 클래스를 제공합니다. 한 번 설치하면 이후 모든 import를 만족합니다.
@@ -134,7 +134,7 @@ PDF 뷰어에서 `big_page.pdf`를 열어 보세요. 원본 페이지 레이아�
 # -------------------------------------------------------------
 # Full example: limit resources while converting HTML to PDF
 # -------------------------------------------------------------
-# pip install aspose-html   # Run once before execution
+# pip install aspose-html-net   # Run once before execution
 # -------------------------------------------------------------
 
 from aspose.html import HTMLDocument

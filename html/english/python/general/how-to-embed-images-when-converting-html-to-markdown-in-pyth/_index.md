@@ -78,7 +78,7 @@ Before you start, make sure you have:
 
 * Python 3.8 or newer installed.  
 * A valid Aspose.HTML for Python license (the free trial works for evaluation).  
-* `pip install aspose-html` executed in your virtual environment.  
+* `pip install aspose-html-net` executed in your virtual environment.  
 * An HTML file (`input.html`) that references local or remote images.
 
 If any of these items are missing, install them now to avoid runtime errors.

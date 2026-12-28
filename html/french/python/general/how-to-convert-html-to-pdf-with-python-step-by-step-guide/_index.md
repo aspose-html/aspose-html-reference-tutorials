@@ -56,7 +56,7 @@ Dans ce guide, nous passerons en revue tout ce que vous devez savoir pour **cré
 ## Prérequis – Ce dont vous avez besoin
 
 - **Python 3.8+** installé sur votre machine (le script fonctionne sous Windows, macOS et Linux).  
-- **Aspose.HTML for Python via .NET** – vous pouvez l'installer avec `pip install aspose-html`.  
+- **Aspose.HTML for Python via .NET** – vous pouvez l'installer avec `pip install aspose-html-net`.  
 - Une **licence valide Aspose.HTML** ou vous pouvez travailler avec la version d'évaluation (des filigranes apparaîtront).  
 - Un **fichier HTML** que vous souhaitez convertir (nous l'appellerons `input.html`).  
 - Un dossier où vous avez les permissions d'écriture pour le PDF résultant (`output.pdf`).
@@ -68,7 +68,7 @@ Si l'un de ces éléments vous est inconnu, ne vous inquiétez pas — je vous m
 Tout d'abord, ouvrez un terminal et exécutez :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Vous devriez voir quelque chose comme :

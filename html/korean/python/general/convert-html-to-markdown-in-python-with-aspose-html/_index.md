@@ -43,7 +43,7 @@ HTML을 **Markdown으로 변환**해야 할 때가 있었지만, 어느 라이�
 ## 필요 사항
 
 - Python 3.8+ (코드는 3.9, 3.10 및 최신 버전에서도 작동합니다)
-- `aspose.html` 패키지 – `pip install aspose-html` 명령으로 설치합니다
+- `aspose.html` 패키지 – `pip install aspose-html-net` 명령으로 설치합니다
 - 텍스트 편집기 또는 IDE(VS Code, PyCharm, 혹은 오래된 메모장 등)
 
 그게 전부입니다. 외부 서비스도 없고 복잡한 정규식도 없습니다. 바로 코드로 들어가 보겠습니다.
@@ -53,7 +53,7 @@ HTML을 **Markdown으로 변환**해야 할 때가 있었지만, 어느 라이�
 먼저, PyPI에서 라이브러리를 가져옵니다. 터미널을 열고 다음을 실행하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 설치가 완료되면, 필요한 클래스를 가져옵니다:

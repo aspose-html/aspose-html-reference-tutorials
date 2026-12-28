@@ -93,7 +93,7 @@ url: /ru/python/general/generate-pdf-from-html-in-python-full-aspose-html-guide/
 Сначала — получим библиотеку на вашу систему. Откройте терминал и выполните:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Эта единственная команда загрузит последнюю wheel‑пакет Aspose.HTML и его нативные бинарные файлы. Если вы используете виртуальное окружение (настоятельно рекомендуется), убедитесь, что оно активировано перед установкой.

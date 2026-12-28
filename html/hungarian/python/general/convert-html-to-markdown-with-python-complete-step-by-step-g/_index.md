@@ -80,7 +80,7 @@ Mielőtt belevágunk, győződj meg róla, hogy rendelkezel:
 Telepítsd a csomagot pip‑pel:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Ha proxy mögött vagy, állítsd be a `HTTPS_PROXY` környezeti változót a pip futtatása előtt.

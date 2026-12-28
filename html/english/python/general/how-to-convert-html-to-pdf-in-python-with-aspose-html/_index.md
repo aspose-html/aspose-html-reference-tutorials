@@ -50,7 +50,7 @@ Before you start, make sure you have:
 * The `aspose.html` package installed:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Having these in place ensures the conversion runs without runtime errors.

@@ -39,7 +39,7 @@ In diesem Tutorial führen wir Sie Schritt für Schritt durch das **Laden eines 
 ## Voraussetzungen
 
 - Python 3.8+ (die aktuelle 3.x‑Serie wird bevorzugt)  
-- `aspose.html`‑Paket installiert (`pip install aspose-html`)  
+- `aspose.html`‑Paket installiert (`pip install aspose-html-net`)  
 - Ein wenig Festplattenspeicher für die Eingabe‑ und Ausgabedateien  
 
 Wenn Sie das haben, legen wir los.
@@ -51,7 +51,7 @@ Wenn Sie das haben, legen wir los.
 Bevor irgendein Code ausgeführt wird, benötigen Sie die Bibliothek. Öffnen Sie ein Terminal und geben Sie ein:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Importieren Sie dann die Klassen, die wir verwenden werden:

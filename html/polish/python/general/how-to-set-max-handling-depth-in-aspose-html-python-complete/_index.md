@@ -76,7 +76,7 @@ Nie wymagana jest wcześniejsza znajomość Aspose.HTML — wystarczy podstawowa
 ## Wymagania wstępne
 
 1. Python 3.8 lub nowszy zainstalowany na Twoim komputerze.  
-2. Pakiet Aspose.HTML for Python via .NET (`aspose-html`) zainstalowany (`pip install aspose-html`).  
+2. Pakiet Aspose.HTML for Python via .NET (`aspose-html`) zainstalowany (`pip install aspose-html-net`).  
 3. Przykładowy plik HTML (np. `big_page.html`) zawierający zagnieżdżone zasoby, które chcesz kontrolować.  
 
 Jeśli już je masz, świetnie — zanurzmy się.

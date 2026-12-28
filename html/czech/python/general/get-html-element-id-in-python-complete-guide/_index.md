@@ -71,7 +71,7 @@ Pokud jste někdy zkopírovali úryvek HTML z odpovědi API nebo ze souboru a p�
 
 **Předpoklady**  
 - Python 3.8+ nainstalovaný ve vašem počítači.  
-- Balíček `aspose-html` (nainstalujte pomocí `pip install aspose-html`).  
+- Balíček `aspose-html` (nainstalujte pomocí `pip install aspose-html-net`).  
 - Základní pochopení struktury HTML – nic složitého, jen značky a ID.
 
 Pokud vám nevadí pracovat v terminálu a umíte spustit `pip`, jste připraveni. Pojďme na to.

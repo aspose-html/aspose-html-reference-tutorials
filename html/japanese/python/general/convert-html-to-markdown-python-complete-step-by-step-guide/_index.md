@@ -72,7 +72,7 @@ HTML を **convert html to markdown python** したいけど、依存関係が�
 まずは Aspose.HTML パッケージをインストールします。ターミナルを開いて次のコマンドを実行してください。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 インストーラがコアバイナリと Python ラッパーを取得するので、スクリプトでライブラリをインポートできる状態になります。

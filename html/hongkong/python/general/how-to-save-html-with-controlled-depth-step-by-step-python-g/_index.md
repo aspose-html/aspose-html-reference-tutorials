@@ -43,7 +43,7 @@ url: /zh-hant/python/general/how-to-save-html-with-controlled-depth-step-by-step
 ### 前置條件
 
 * Python 3.8 或更新版本。  
-* `aspose.html` 套件（使用 `pip install aspose-html` 安裝）。  
+* `aspose.html` 套件（使用 `pip install aspose-html-net` 安裝）。  
 * 一個範例 HTML 檔案（`bigpage.html`），放在可寫入的資料夾中。  
 
 如果缺少上述任一項，請立即安裝——否則程式碼片段將無法執行。
@@ -55,7 +55,7 @@ url: /zh-hant/python/general/how-to-save-html-with-controlled-depth-step-by-step
 在我們能夠 **載入 HTML 文件** 之前，需要先備好工具。Aspose.HTML for Python 函式庫提供了乾淨的 API，讓載入與儲存都變得簡單。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

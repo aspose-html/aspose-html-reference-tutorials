@@ -83,7 +83,7 @@ Tidak ada alat eksternal yang diperlukan selain pustaka Aspose.HTML untuk Python
 ## Prasyarat
 
 * Python 3.8 atau lebih baru terpasang.
-* Paket Aspose.HTML untuk Python (`aspose-html`) terinstal (`pip install aspose-html`).
+* Paket Aspose.HTML untuk Python (`aspose-html`) terinstal (`pip install aspose-html-net`).
 * File HTML contoh (misalnya `bigpage.html`) yang berisi sumber daya bersarang.
 * Familiaritas dasar dengan sintaks Python dan pemrograman berorientasi objek.
 

@@ -80,7 +80,7 @@ url: /zh-hant/python/general/how-to-use-aspose-for-html-to-pdf-conversion-comple
 | 需求 | 為何重要 |
 |------|----------|
 | Python 3.8+ | Aspose.HTML 的 wheel 目標為 3.8 及以上版本。 |
-| `aspose.html` package (`pip install aspose-html`) | 執行繁重任務的核心函式庫。 |
+| `aspose.html` package (`pip install aspose-html-net`) | 執行繁重任務的核心函式庫。 |
 | A valid HTML file (`huge_report.html`) | 你將要轉換的來源檔案。 |
 | Write permission to the output folder | 需要 **save HTML as PDF**。 |
 
@@ -91,7 +91,7 @@ url: /zh-hant/python/general/how-to-use-aspose-for-html-to-pdf-conversion-comple
 首先，你需要在虛擬環境中安裝此函式庫。打開終端機並執行：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 安裝完成後，匯入你將使用的類別：

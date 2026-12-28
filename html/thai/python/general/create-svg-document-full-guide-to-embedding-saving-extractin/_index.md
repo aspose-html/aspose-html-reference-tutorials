@@ -57,7 +57,7 @@ url: /th/python/general/create-svg-document-full-guide-to-embedding-saving-extra
 ## ข้อกำหนดเบื้องต้น
 
 - Python 3.8+ ติดตั้งแล้ว  
-- แพคเกจ `aspose.html` (`pip install aspose-html`)  
+- แพคเกจ `aspose.html` (`pip install aspose-html-net`)  
 - ความคุ้นเคยพื้นฐานกับ markup ของ SVG (รูปสี่เหลี่ยมผืนผ้าก็พอเริ่ม)  
 - โฟลเดอร์ว่างที่ไฟล์ที่สร้างขึ้นจะถูกเก็บไว้ (แทนที่ `YOUR_DIRECTORY` ในโค้ด)
 

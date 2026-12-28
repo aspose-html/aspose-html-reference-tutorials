@@ -55,7 +55,7 @@ Te elementy zapewniają, że konwersja przebiega bez błędów uprawnień lub ko
 Pierwszy krok przygotowuje Twoje środowisko. Uruchom następujące polecenie w terminalu:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 `Koło` `aspose-html` zawiera klasę `Converter`, która wykonuje konwersję. Instalacja globalna lub w wirtualnym środowisku działa tak samo.

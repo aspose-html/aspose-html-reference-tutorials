@@ -91,7 +91,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-with-python-full-guide/
 首先當然是取得函式庫。開啟終端機並執行：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 這一行指令會一次安裝所有必需的編譯二進位檔。依我的經驗，在一般寬頻環境下安裝時間不會超過一分鐘。  

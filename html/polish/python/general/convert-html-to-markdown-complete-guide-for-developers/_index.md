@@ -67,7 +67,7 @@ Zanim zaczniemy, upewnij się, że masz:
 1. **Python 3.8+** zainstalowany (biblioteka działa z dowolnym nowoczesnym interpreterem).
 2. **Aspose.HTML for Python via .NET** zainstalowany. Możesz go pobrać za pomocą:
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 3. Plik wejściowy HTML (np. `input.html`) umieszczony w folderze, do którego możesz odwołać się w kodzie.
 

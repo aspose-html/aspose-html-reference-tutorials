@@ -55,7 +55,7 @@ In deze tutorial lopen we stap voor stap **hoe je een licentie laadt** door Aspo
 
 ## Wat je nodig hebt
 
-- **Aspose.HTML for Python via .NET** geïnstalleerd (`pip install aspose-html-python-via-net`).  
+- **Aspose.HTML for Python via .NET** geïnstalleerd (`pip install aspose-html-net`).  
 - Een geldig **Aspose.HTML licentiebestand** (`Aspose.HTML.Python.via.NET.lic`).  
 - Python 3.8+ (dezelfde versie die je voor je project gebruikt).  
 - Toegang om omgevingsvariabelen in te stellen op je besturingssysteem (Windows, macOS, of Linux).  

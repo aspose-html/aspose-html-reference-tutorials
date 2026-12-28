@@ -74,7 +74,7 @@ url: /ar/python/general/how-to-create-resource-handling-options-for-loading-larg
 قبل أن تبدأ، تأكد من أن لديك:
 
 * Python 3.8 أو أحدث مثبت.
-* مكتبة Aspose.HTML للبايثون (`aspose-html`) مثبتة عبر `pip install aspose-html`.
+* مكتبة Aspose.HTML للبايثون (`aspose-html`) مثبتة عبر `pip install aspose-html-net`.
 * ملف HTML كبير (مثلاً `bigpage.html`) يحتوي على موارد متداخلة مثل الصور، CSS، أو iframes.
 
 إذا كان أي من هذه العناصر مفقودًا، قم بتثبيته أولاً؛ الخطوات أدناه تفترض أن البيئة جاهزة.

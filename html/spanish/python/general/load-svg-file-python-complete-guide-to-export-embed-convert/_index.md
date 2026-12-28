@@ -53,7 +53,7 @@ Al final de esta guía tendrás un fragmento de Python listo‑para‑ejecutar q
 ### Requisitos previos
 
 - Python 3.8 o superior.
-- Paquete `aspose.html` (instalar vía `pip install aspose-html`).
+- Paquete `aspose.html` (instalar vía `pip install aspose-html-net`).
 - Una carpeta donde puedas escribir (reemplaza `YOUR_DIRECTORY` en el código por una ruta real).
 
 Si ya tienes esos elementos, vamos a sumergirnos.

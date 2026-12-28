@@ -53,7 +53,7 @@ In this tutorial we’ll walk through **how to load license** by pointing Aspose
 
 ## What You’ll Need
 
-- **Aspose.HTML for Python via .NET** installed (`pip install aspose-html-python-via-net`).  
+- **Aspose.HTML for Python via .NET** installed (`pip install aspose-html-net`).  
 - A valid **Aspose.HTML license file** (`Aspose.HTML.Python.via.NET.lic`).  
 - Python 3.8+ (the same version you use for your project).  
 - Access to set environment variables on your OS (Windows, macOS, or Linux).  

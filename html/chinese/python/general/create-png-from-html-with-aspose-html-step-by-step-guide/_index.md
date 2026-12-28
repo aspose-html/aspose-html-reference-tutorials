@@ -90,7 +90,7 @@ url: /zh/python/general/create-png-from-html-with-aspose-html-step-by-step-guide
 打开终端并运行：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 如果你在公司代理后面，需在命令后添加 `--proxy http://your-proxy:port`。

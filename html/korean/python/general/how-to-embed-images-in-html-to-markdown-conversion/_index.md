@@ -56,7 +56,7 @@ url: /ko/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 시작하기 전에 다음이 준비되어 있는지 확인하세요:
 
 - Python 3.8 이상 설치
-- 활성화된 Aspose.HTML for Python 라이선스(또는 무료 체험). `pip install aspose-html` 로 패키지를 설치할 수 있습니다.
+- 활성화된 Aspose.HTML for Python 라이선스(또는 무료 체험). `pip install aspose-html-net` 로 패키지를 설치할 수 있습니다.
 - 최소 하나의 `<img>` 태그를 포함한 샘플 HTML 파일(`page-with-images.html`이라고 부르겠습니다)
 - Python 스크립트와 가상 환경에 대한 기본적인 이해
 
@@ -83,7 +83,7 @@ url: /ko/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 아직 설치하지 않았다면 먼저 라이브러리를 설치하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 가상 환경(`python -m venv .venv`)을 사용하면 의존성을 격리할 수 있어 다른 프로젝트와의 버전 충돌을 방지할 수 있습니다.
@@ -179,7 +179,7 @@ print(f"Conversion complete! Markdown saved to: {output_md_path}")
 Complete script: how to embed images during HTML‑to‑Markdown conversion (Python)
 
 Prerequisites:
-- pip install aspose-html
+- pip install aspose-html-net
 - Valid Aspose.HTML license (or use the free trial)
 """
 

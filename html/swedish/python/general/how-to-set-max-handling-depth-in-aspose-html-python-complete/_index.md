@@ -75,7 +75,7 @@ Ingen tidigare erfarenhet av Aspose.HTML krävs—bara en grundläggande Python�
 ## Förutsättningar
 
 1. Python 3.8 eller nyare installerat på din maskin.  
-2. Aspose.HTML för Python via .NET‑paketet (`aspose-html`) installerat (`pip install aspose-html`).  
+2. Aspose.HTML för Python via .NET‑paketet (`aspose-html`) installerat (`pip install aspose-html-net`).  
 3. En exempel‑HTML‑fil (t.ex. `big_page.html`) som innehåller nästlade resurser du vill kontrollera.  
 
 Om du redan har detta, bra—låt oss dyka ner.

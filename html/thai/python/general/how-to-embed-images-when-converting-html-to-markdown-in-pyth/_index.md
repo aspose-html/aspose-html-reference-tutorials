@@ -78,7 +78,7 @@ url: /th/python/general/how-to-embed-images-when-converting-html-to-markdown-in-
 
 * Python 3.8 หรือใหม่กว่า  
 * ไลเซนส์ Aspose.HTML for Python ที่ถูกต้อง (รุ่นทดลองฟรีใช้สำหรับการประเมิน)  
-* คำสั่ง `pip install aspose-html` ติดตั้งในสภาพแวดล้อมเสมือนของคุณ  
+* คำสั่ง `pip install aspose-html-net` ติดตั้งในสภาพแวดล้อมเสมือนของคุณ  
 * ไฟล์ HTML (`input.html`) ที่อ้างอิงรูปภาพแบบโลคัลหรือรีโมท
 
 หากขาดรายการใดรายการหนึ่ง ให้ติดตั้งตอนนี้เพื่อหลีกเลี่ยงข้อผิดพลาดขณะรัน

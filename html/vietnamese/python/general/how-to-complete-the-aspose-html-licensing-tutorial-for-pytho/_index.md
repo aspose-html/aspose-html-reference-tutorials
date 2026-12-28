@@ -64,7 +64,7 @@ Trước khi bắt đầu **aspose html licensing tutorial**, hãy chắc chắn
 
 * Một file giấy phép Aspose.HTML hợp lệ (`Aspose.HTML.Python.via.NET.lic`).  
 * Python 3.8 hoặc mới hơn đã được cài đặt trên máy có runtime .NET (hướng dẫn giả định .NET 6+).  
-* Gói `aspose.html` đã được cài đặt qua `pip install aspose-html`.  
+* Gói `aspose.html` đã được cài đặt qua `pip install aspose-html-net`.  
 * Kiến thức cơ bản về import trong Python và xử lý ngoại lệ.
 
 > **Pro tip:** Giữ file giấy phép ở ngoài thư mục kiểm soát nguồn để tránh việc lộ khóa một cách vô tình.

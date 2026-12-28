@@ -92,7 +92,7 @@ Trước khi chúng ta đi vào mã chuyển đổi, hãy chắc chắn bạn c�
 Mở terminal và chạy:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Nếu bạn đang ở sau proxy doanh nghiệp, thêm `--proxy http://your-proxy:port` vào lệnh.

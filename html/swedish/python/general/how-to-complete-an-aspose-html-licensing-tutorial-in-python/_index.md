@@ -56,7 +56,7 @@ Handledningen täcker allt som krävs för en lyckad licensaktivering, inklusive
 
 - Python 3.8+ installerat på din utvecklingsmaskin.
 - .NET 6.0 (eller senare) runtime eftersom Aspose.HTML för Python körs på .NET Core-bryggan.
-- Paketet **Aspose.HTML for Python via .NET** installerat (`pip install aspose-html`).
+- Paketet **Aspose.HTML for Python via .NET** installerat (`pip install aspose-html-net`).
 - En giltig licensfil med namnet `Aspose.HTML.Python.via.NET.lic` placerad i en känd katalog.
 - Behörighet att läsa licensfilen från den katalog du anger.
 
@@ -121,7 +121,7 @@ Om skriptet körs utan att kasta ett licens‑exception och den resulterande PDF
 |-------|-------|-----|
 | `FileNotFoundError` | Felaktig sökvägssträng eller saknad fil | Använd en rå sträng (`r"path"`), dubbla bakåtsnedstreck, eller `os.path.abspath` för att bygga en absolut sökväg. |
 | `InvalidLicenseException` | Korrupt eller utgången licensfil | Verifiera att licensfilen matchar den som hämtats från Aspose‑portalen och att utgångsdatumet fortfarande är giltigt. |
-| `ImportError` | `aspose-html`‑paketet är inte installerat | Kör `pip install aspose-html` och säkerställ att .NET‑runtime är åtkomlig från Python‑miljön. |
+| `ImportError` | `aspose-html`‑paketet är inte installerat | Kör `pip install aspose-html-net` och säkerställ att .NET‑runtime är åtkomlig från Python‑miljön. |
 | Licensen tillämpas inte på efterföljande objekt | Licensen sätts efter att ett `HtmlDocument` skapats | Anropa `set_license` **innan** några Aspose.HTML‑objekt instansieras. |
 
 **Proffstips:** Spara licenssökvägen i en konfigurationsfil eller miljövariabel. Detta håller koden ren och gör det enkelt att byta miljöer (utveckling, test, produktion).

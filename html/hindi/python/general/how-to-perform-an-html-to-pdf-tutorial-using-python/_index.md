@@ -55,7 +55,7 @@ url: /hi/python/general/how-to-perform-an-html-to-pdf-tutorial-using-python/
 एक टर्मिनल खोलें और निम्न कमांड चलाएँ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 `aspose-html` व्हील में उच्च‑गुणवत्ता रेंडरिंग के लिए आवश्यक नेटिव लाइब्रेरीज़ शामिल हैं, इसलिए अतिरिक्त सिस्टम डिपेंडेंसीज़ की आवश्यकता नहीं है।

@@ -39,7 +39,7 @@ In deze tutorial lopen we alles door wat je nodig hebt: een HTML-pagina laden, e
 ## Vereisten
 
 - Python 3.8+ geïnstalleerd (elke recente versie werkt).
-- Het `aspose.html`-pakket. Installeer het via `pip install aspose-html`.
+- Het `aspose.html`-pakket. Installeer het via `pip install aspose-html-net`.
 - Een lokale kopie van het HTML‑bestand dat de SVG‑grafieken bevat die je wilt extraheren.
 - Basiskennis van Python—niets ingewikkeld, alleen het vermogen om een script uit te voeren.
 

@@ -82,7 +82,7 @@ Hepsi bu—ağır çerçeveler yok, harici API'ler yok. Hadi başlayalım.
 İlk olarak: Aspose.HTML paketine ihtiyacınız var. PyPI üzerinden dağıtıldığı için tek bir `pip` komutu işinizi görecektir.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro ipucu:** Sanal ortam (virtual environment) kullanıyorsanız (şiddetle tavsiye edilir), kurulum komutunu çalıştırmadan önce etkinleştirin. Bu, global Python ortamınızı düzenli tutar.

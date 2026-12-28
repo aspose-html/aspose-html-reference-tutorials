@@ -66,7 +66,7 @@ url: /zh-hant/python/general/how-to-extract-svg-from-html-step-by-step-python-gu
 ## 你需要的環境
 
 - Python 3.8 或更新版本（腳本使用型別提示，建議使用較新的直譯器）
-- `aspose.html` 套件（`pip install aspose-html`）
+- `aspose.html` 套件（`pip install aspose-html-net`）
 - 一個包含一個或多個 `<svg>` 標籤的範例 HTML 檔（我們稱之為 `page_with_svgs.html`）
 - 目標儲存資料夾的寫入權限
 
@@ -144,7 +144,7 @@ for index, svg_node in enumerate(svg_elements):
 # -*- coding: utf-8 -*-
 """
 How to extract SVG from HTML and save each graphic as a separate file.
-Requires: aspose-html (pip install aspose-html)
+Requires: aspose-html (pip install aspose-html-net)
 """
 
 from pathlib import Path

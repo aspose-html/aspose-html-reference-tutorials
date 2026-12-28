@@ -98,7 +98,7 @@ Prima di immergerci nel codice, chiarifichiamo perché potresti preferire il fla
 Prima di tutto, ti serve la **python html markdown library** che alimenta la conversione. Il pacchetto è distribuito tramite `pip` e avvolge il robusto motore Aspose.HTML .NET.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Perché questo passo è importante:** Senza la libreria, dovresti scrivere il tuo parser HTML, il che è soggetto a errori e richiede molto tempo. Aspose gestisce i casi limite come tabelle nidificate, stili inline e tag malformati fin da subito.

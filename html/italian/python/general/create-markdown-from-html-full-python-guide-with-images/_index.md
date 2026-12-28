@@ -76,7 +76,7 @@ Alla fine, sarai in grado di **esportare html come markdown** con tutte le risor
 - Una cartella contenente l'HTML che desideri trasformare.  
 - Familiarità di base con il sistema di import di Python.
 
-Se qualcuno di questi ti è sconosciuto, fermati qui, scarica la libreria da PyPI (`pip install aspose-html`) e ottieni una chiave di prova dal sito di Aspose. Una volta pronto, riprendi subito.
+Se qualcuno di questi ti è sconosciuto, fermati qui, scarica la libreria da PyPI (`pip install aspose-html-net`) e ottieni una chiave di prova dal sito di Aspose. Una volta pronto, riprendi subito.
 
 ---
 
@@ -85,7 +85,7 @@ Se qualcuno di questi ti è sconosciuto, fermati qui, scarica la libreria da PyP
 Prima di poter **convertire html con immagini**, la libreria deve essere presente nel tuo ambiente.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Dopo l'installazione, crea una piccola cartella di progetto:

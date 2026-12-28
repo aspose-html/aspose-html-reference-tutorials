@@ -45,7 +45,7 @@ No magic, just clear code you can copy‑paste and run today.
 ### Prerequisites
 
 * Python 3.8 or newer.  
-* The `aspose.html` package (install with `pip install aspose-html`).  
+* The `aspose.html` package (install with `pip install aspose-html-net`).  
 * A sample HTML file (`bigpage.html`) placed in a folder you can write to.  
 
 If you’re missing any of these, install them now—otherwise the code snippets won’t run.
@@ -57,7 +57,7 @@ If you’re missing any of these, install them now—otherwise the code snippets
 Before we can **load html document**, we need the right tools. The Aspose.HTML for Python library gives us a clean API for both loading and saving.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

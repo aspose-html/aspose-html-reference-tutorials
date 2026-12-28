@@ -56,7 +56,7 @@ W tym samouczku pokażemy dokładnie **jak wyodrębnić SVG** przy użyciu bibli
 ## Czego będziesz potrzebować
 
 * Python 3.8+ (kod używa f‑strings, więc minimalna wersja to 3.6+)
-* `pip install aspose-html` – komercyjna biblioteka napędzająca nasze parsowanie HTML
+* `pip install aspose-html-net` – komercyjna biblioteka napędzająca nasze parsowanie HTML
 * Folder zawierający plik `input.html` z SVG, które chcesz wyodrębnić
 * Uprawnienia do zapisu w katalogu wyjściowym (nazwijmy go `YOUR_DIRECTORY`)
 

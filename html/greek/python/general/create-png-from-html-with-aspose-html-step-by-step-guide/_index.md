@@ -93,7 +93,7 @@ url: /el/python/general/create-png-from-html-with-aspose-html-step-by-step-guide
 Ανοίξτε ένα τερματικό και εκτελέστε:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Αν βρίσκεστε πίσω από εταιρικό proxy, προσθέστε `--proxy http://your-proxy:port` στην εντολή.

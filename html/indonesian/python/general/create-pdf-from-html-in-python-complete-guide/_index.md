@@ -100,7 +100,7 @@ Jika ada yang terdengar tidak familiar, cukup lewati langkah pertama – kami ak
 Hal pertama yang Anda butuhkan adalah library Aspose.HTML. Ini adalah produk komersial, tetapi menyediakan **mode evaluasi** gratis yang berfungsi sempurna untuk belajar dan membuat prototipe.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Jika Anda bekerja di dalam lingkungan virtual (sangat disarankan), aktifkan sebelum menjalankan perintah. Ini menjaga dependensi Anda terisolasi dan menghindari bentrok versi.

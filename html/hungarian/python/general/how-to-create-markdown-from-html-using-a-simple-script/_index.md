@@ -45,7 +45,7 @@ A folyamat bármely szabványos HTML‑fájllal működik, és tiszta Markdown�
 Mielőtt elkezdenéd, győződj meg róla, hogy:
 
 * Python 3.8+ telepítve van (a szkript a `aspose.html` csomagot használja, de bármely hasonló API‑val rendelkező könyvtár működik).
-* A `aspose.html` csomag telepítve van: `pip install aspose-html`.
+* A `aspose.html` csomag telepítve van: `pip install aspose-html-net`.
 * Van egy HTML‑fájlod, amelyet át szeretnél alakítani, például egy `article.html` egy olyan mappában, amelyre hivatkozhatsz.
 
 > **Pro tipp:** Ha virtuális környezetet részesítesz előnyben, hozd létre a `python -m venv venv` paranccsal, és aktiváld a csomag telepítése előtt.
@@ -59,7 +59,7 @@ mkdir markdown_converter
 cd markdown_converter
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ez egy izolált környezetet hoz létre, így a **html to markdown script** nem ütközik más projektekbe. A telepítés után készen állsz a konverziós kód megírására.

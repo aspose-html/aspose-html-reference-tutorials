@@ -44,7 +44,7 @@ Att bearbeta HTML‑filer som refererar till bilder, stilmallar eller skript kan
 
 * Python 3.8 eller nyare installerat.
 * En aktiv Aspose.HTML för Python‑licens (eller en gratis provperiod) – du kan skaffa den från Aspose‑webbplatsen.
-* `aspose-html`‑paketet installerat via `pip install aspose-html`.
+* `aspose-html`‑paketet installerat via `pip install aspose-html-net`.
 * En mapp som innehåller en `input.html`‑fil du vill bearbeta.
 
 Dessa krav är minimala; handledningen fungerar i vilken IDE eller redigerare du föredrar.

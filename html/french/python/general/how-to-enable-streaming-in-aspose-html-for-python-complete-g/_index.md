@@ -39,7 +39,7 @@ Dans ce tutoriel, nous parcourrons les étapes exactes pour **charger un documen
 ## Prérequis
 
 - Python 3.8+ (la dernière série 3.x est préférée)  
-- paquet `aspose.html` installé (`pip install aspose-html`)  
+- paquet `aspose.html` installé (`pip install aspose-html-net`)  
 - Un espace disque modeste pour les fichiers d’entrée et de sortie  
 
 Si vous avez tout cela, plongeons‑y.
@@ -51,7 +51,7 @@ Si vous avez tout cela, plongeons‑y.
 Avant d’exécuter du code, vous avez besoin de la bibliothèque. Ouvrez un terminal et tapez :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ensuite, importez les classes que nous allons utiliser :

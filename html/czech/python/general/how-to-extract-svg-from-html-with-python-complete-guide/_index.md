@@ -56,7 +56,7 @@ V tomto tutoriálu vám ukážeme přesně **jak extrahovat SVG** pomocí knihov
 ## Co budete potřebovat
 
 * Python 3.8+ (kód používá f‑stringy, takže 3.6+ je absolutní minimum)
-* `pip install aspose-html` – komerční knihovna, která pohání naše parsování HTML
+* `pip install aspose-html-net` – komerční knihovna, která pohání naše parsování HTML
 * Složka s souborem `input.html`, který obsahuje SVG, jež chcete vytáhnout
 * Oprávnění k zápisu do výstupního adresáře (nazveme ho `YOUR_DIRECTORY`)
 

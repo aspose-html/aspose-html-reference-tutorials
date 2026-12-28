@@ -74,7 +74,7 @@ In deze gids lopen we stap voor stap door een volledig, uitvoerbaar voorbeeld da
 Allereerst. Als je het nog niet hebt gedaan, haal je het pakket van PyPI:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Gebruik een virtuele omgeving (`python -m venv venv`) om afhankelijkheden geïsoleerd te houden. Dit voorkomt versieconflicten, vooral als je met meerdere PDF‑bibliotheken werkt.

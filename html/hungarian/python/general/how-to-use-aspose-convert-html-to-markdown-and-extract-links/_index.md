@@ -57,7 +57,7 @@ Ebben az útmutatóban végigvezetünk egy HTML fájl **markdown fájlra** való
 ## Előfeltételek
 
 - Python 3.8 vagy újabb  
-- `aspose.html` csomag (telepítés: `pip install aspose-html`)  
+- `aspose.html` csomag (telepítés: `pip install aspose-html-net`)  
 - Egy bemeneti HTML fájl (`input.html`), amelyet feldolgozni szeretnél  
 - Írási jogosultság a kimeneti könyvtárban  
 
@@ -68,7 +68,7 @@ Most pedig vágjunk bele.
 Először is szükséged van az Aspose.HTML könyvtárra. Ez egy kereskedelmi termék, de egy ingyenes próba megfelelő a tanuláshoz.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A telepítés után importáld a használandó osztályokat:

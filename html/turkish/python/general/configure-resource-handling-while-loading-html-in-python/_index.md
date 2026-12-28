@@ -45,7 +45,7 @@ Başlamadan önce şunların yüklü olduğundan emin olun:
 
 * Python 3.8 veya daha yeni bir sürüm.
 * Aktif bir Aspose.HTML for Python lisansı (veya ücretsiz deneme) – lisansı Aspose web sitesinden alabilirsiniz.
-* `pip install aspose-html` komutuyla kurulmuş `aspose-html` paketi.
+* `pip install aspose-html-net` komutuyla kurulmuş `aspose-html` paketi.
 * İşlemek istediğiniz `input.html` dosyasını içeren bir klasör.
 
 Bu gereksinimler minimum düzeydedir; kılavuz herhangi bir IDE veya editörde çalışır.

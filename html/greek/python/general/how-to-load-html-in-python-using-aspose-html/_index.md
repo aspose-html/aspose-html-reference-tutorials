@@ -54,7 +54,7 @@ url: /el/python/general/how-to-load-html-in-python-using-aspose-html/
 Πριν μπορέσετε να **load html file python**, εγκαταστήστε το επίσημο πακέτο από το PyPI:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Συμβουλή:** Χρησιμοποιήστε ένα εικονικό περιβάλλον (`python -m venv .venv`) για να διατηρήσετε τις εξαρτήσεις απομονωμένες.

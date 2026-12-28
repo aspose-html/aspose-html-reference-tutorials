@@ -29,7 +29,7 @@ schemas:
   steps:
   - name: Prerequisites
     text: '* Python 3.8 or newer. * Aspose.HTML for Python installed (`pip install
-      aspose-html`). * A local HTML file that includes multiple levels of linked resources
+      aspose-html-net`). * A local HTML file that includes multiple levels of linked resources
       (e.g., CSS → @import → more CSS).'
   - name: Common patterns that trigger recursion
     text: '| Pattern | Why it recurses | How the depth limit helps | |---------|----------------|---------------------------|
@@ -67,7 +67,7 @@ Di bagian berikut Anda akan mempelajari mengapa membatasi sumber daya bersarang 
 ### Prasyarat
 
 * Python 3.8 atau lebih baru.
-* Aspose.HTML untuk Python terpasang (`pip install aspose-html`).
+* Aspose.HTML untuk Python terpasang (`pip install aspose-html-net`).
 * File HTML lokal yang mencakup beberapa tingkat sumber daya tertaut (misalnya, CSS → @import → CSS lainnya).
 
 ---

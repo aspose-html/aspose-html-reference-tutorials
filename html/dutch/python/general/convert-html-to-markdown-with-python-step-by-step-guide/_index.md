@@ -75,7 +75,7 @@ We lopen stap voor stap door het installeren van de bibliotheek, het configurere
 Aspose.HTML levert de `Converter`‑klasse en `MarkdownSaveOptions` die in het voorbeeld worden gebruikt.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Het pakket bevat alle native binaries, dus er zijn geen extra systeem‑bibliotheken nodig.

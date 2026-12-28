@@ -45,7 +45,7 @@ Ebben az útmutatóban egy teljes, futtatható példán keresztül mutatjuk be, 
 ## Amit szükséged lesz
 
 - Python 3.8+ (a kód működik 3.9, 3.10 és újabb verziókon)
-- `aspose.html` csomag – telepítsd a `pip install aspose-html` paranccsal
+- `aspose.html` csomag – telepítsd a `pip install aspose-html-net` paranccsal
 - Egy szövegszerkesztő vagy IDE (VS Code, PyCharm, vagy akár egy jó öreg jegyzettömb)
 
 Ennyi. Nincs külső szolgáltatás, nincs bonyolult regex. Lépjünk közvetlenül a kódba.
@@ -55,7 +55,7 @@ Ennyi. Nincs külső szolgáltatás, nincs bonyolult regex. Lépjünk közvetlen
 Először szerezd be a könyvtárat a PyPI‑ról. Nyiss egy terminált és futtasd:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Miután települt, importáld a szükséges osztályokat:

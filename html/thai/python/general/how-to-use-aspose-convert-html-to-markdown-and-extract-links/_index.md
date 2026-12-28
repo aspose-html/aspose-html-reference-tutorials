@@ -54,7 +54,7 @@ url: /th/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-l
 ## ข้อกำหนดเบื้องต้น
 
 - Python 3.8 หรือใหม่กว่า  
-- แพคเกจ `aspose.html` (ติดตั้งโดยใช้ `pip install aspose-html`)  
+- แพคเกจ `aspose.html` (ติดตั้งโดยใช้ `pip install aspose-html-net`)  
 - ไฟล์ HTML เข้า (`input.html`) ที่คุณต้องการประมวลผล  
 - สิทธิ์การเขียนในไดเรกทอรีผลลัพธ์  
 
@@ -65,7 +65,7 @@ url: /th/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-l
 ก่อนอื่นคุณต้องมีไลบรารี Aspose.HTML ซึ่งเป็นผลิตภัณฑ์เชิงพาณิชย์ แต่การทดลองใช้ฟรีก็เพียงพอสำหรับการเรียนรู้
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 เมื่อติดตั้งเสร็จแล้ว ให้นำเข้าคลาสที่เราจะใช้:

@@ -53,7 +53,7 @@ The conversion is handled by the `Aspose.HTML` library, which parses HTML, appli
 Open a terminal and run:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 The package contains the `Converter` class we’ll use later. Installation takes only a few seconds and does not require a separate runtime.

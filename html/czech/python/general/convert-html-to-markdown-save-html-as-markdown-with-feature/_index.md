@@ -57,7 +57,7 @@ V tomto tutoriálu projdeme celý proces: načtení HTML souboru, konfiguraci *f
 ## Co budete potřebovat
 
 - Python 3.9+ (příklad používá knihovnu Aspose.HTML pro Python, ale koncepty platí pro jakékoli podobné API)
-- `aspose.html` balíček nainstalovaný (`pip install aspose-html`)
+- `aspose.html` balíček nainstalovaný (`pip install aspose-html-net`)
 - Ukázkový HTML soubor (nazveme ho `sample.html`) umístěný ve složce, na kterou můžete odkazovat
 - Textový editor nebo IDE dle vašeho výběru
 

@@ -59,7 +59,7 @@ url: /ar/python/general/create-resource-handling-options-and-load-an-html-docume
 ## ما ستحتاجه
 
 - تثبيت Python 3.8 أو أحدث.
-- حزمة `aspose-html` (تثبيت باستخدام `pip install aspose-html`).
+- حزمة `aspose-html` (تثبيت باستخدام `pip install aspose-html-net`).
 - ملف HTML محلي (مثال: `big_page.html`) تريد اختباره.
 - معرفة أساسية بـ Python وتحميل موارد HTML.
 

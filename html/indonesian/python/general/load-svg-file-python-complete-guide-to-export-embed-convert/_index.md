@@ -53,7 +53,7 @@ Pada akhir panduan ini Anda akan memiliki potongan kode Python yang siap dijalan
 ### Prasyarat
 
 - Python 3.8 atau lebih baru.
-- Paket `aspose.html` (pasang lewat `pip install aspose-html`).
+- Paket `aspose.html` (pasang lewat `pip install aspose-html-net`).
 - Sebuah folder yang dapat Anda tulis (ganti `YOUR_DIRECTORY` dalam kode dengan jalur yang sebenarnya).
 
 Jika Anda sudah memiliki hal‑hal dasar tersebut, mari kita mulai.

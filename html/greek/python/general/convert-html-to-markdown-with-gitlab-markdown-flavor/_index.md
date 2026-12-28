@@ -52,7 +52,7 @@ url: /el/python/general/convert-html-to-markdown-with-gitlab-markdown-flavor/
 Η μόνη εξωτερική εξάρτηση είναι **Aspose.HTML for Python via .NET**. Εγκαταστήστε την με:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Επαληθεύστε την εγκατάσταση εκτελώντας `python -c "import aspose.html"`· αν δεν εμφανιστεί σφάλμα, το πακέτο είναι έτοιμο.

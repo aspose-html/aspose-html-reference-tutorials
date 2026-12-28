@@ -98,7 +98,7 @@ Bevor wir in den Code eintauchen, klären wir, warum Sie möglicherweise GitLabs
 Zuerst benötigen Sie die **python html markdown library**, die die Konvertierung antreibt. Das Paket wird über `pip` verteilt und umschließt die robuste Aspose.HTML .NET‑Engine.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Warum dieser Schritt wichtig ist:** Ohne die Bibliothek müssten Sie Ihren eigenen HTML‑Parser schreiben, was fehleranfällig und zeitaufwendig ist. Aspose behandelt Sonderfälle wie verschachtelte Tabellen, Inline‑Styles und fehlerhafte Tags von Haus aus.

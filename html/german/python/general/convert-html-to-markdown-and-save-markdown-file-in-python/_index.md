@@ -77,7 +77,7 @@ Vorkenntnisse in Aspose.HTML sind nicht erforderlich – es reicht eine funktion
 Bevor Sie beginnen, stellen Sie sicher, dass Sie Folgendes haben:
 
 * Python 3.8 oder neuer installiert  
-* Internetzugang, um das Aspose.HTML‑Paket herunterzuladen (`pip install aspose-html`)  
+* Internetzugang, um das Aspose.HTML‑Paket herunterzuladen (`pip install aspose-html-net`)  
 * Eine HTML‑Datei, die Sie konvertieren möchten (z. B. `sample.html`)  
 
 Wenn Sie planen, viele Dateien zu verarbeiten, sollten Sie den Code in eine Funktion oder ein CLI‑Skript einbetten – dieser Leitfaden konzentriert sich aus Gründen der Übersichtlichkeit auf eine einzelne Konvertierung.
@@ -89,7 +89,7 @@ Wenn Sie planen, viele Dateien zu verarbeiten, sollten Sie den Code in eine Funk
 Die Konvertierungs‑API befindet sich im Paket `aspose.html`. Installieren Sie es einmalig und importieren Sie anschließend die Klassen, die Sie verwenden werden.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

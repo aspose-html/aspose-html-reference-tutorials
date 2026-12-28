@@ -94,7 +94,7 @@ Sebelum menyelam ke kode, pastikan Anda memiliki:
 Jika Anda kekurangan salah satu dari ini, jalankan perintah berikut di terminal Anda:
 
 ```bash
-python -m pip install aspose-html
+python -m pip install aspose-html-net
 ```
 
 > **Pro tip:** Gunakan lingkungan virtual (`python -m venv venv`) untuk menjaga ketergantungan tetap terisolasi.

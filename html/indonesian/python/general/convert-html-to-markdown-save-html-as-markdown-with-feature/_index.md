@@ -60,7 +60,7 @@ Dalam tutorial ini kita akan membahas seluruh proses: memuat file HTML, mengonfi
 Sebelum kita mulai, pastikan Anda memiliki:
 
 - Python 3.9+ (contoh ini menggunakan pustaka Aspose.HTML untuk Python, tetapi konsepnya berlaku untuk API serupa apa pun)
-- paket `aspose.html` terpasang (`pip install aspose-html`)
+- paket `aspose.html` terpasang (`pip install aspose-html-net`)
 - Sebuah file HTML contoh (kita akan menyebutnya `sample.html`) yang ditempatkan di folder yang dapat Anda referensikan
 - Editor teks atau IDE pilihan Anda
 

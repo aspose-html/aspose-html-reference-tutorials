@@ -50,7 +50,7 @@ A hatalmas HTML forrásokkal való munka gyakran mély‑rekurzió hibákat vagy
 Előfeltételek:
 
 * Python 3.8 vagy újabb.  
-* Aspose.HTML for Python via .NET (telepítés: `pip install aspose-html`).  
+* Aspose.HTML for Python via .NET (telepítés: `pip install aspose-html-net`).  
 * Érvényes Aspose.HTML licencfájl (opcionális, de ajánlott éles környezetben).  
 
 ---

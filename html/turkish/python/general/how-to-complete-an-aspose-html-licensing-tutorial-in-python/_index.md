@@ -57,7 +57,7 @@ Bu öğretici, önkoşullar, tam çalıştırılabilir bir betik ve sorun giderm
 
 - Geliştirme makinenizde Python 3.8+ yüklü.
 - .NET 6.0 (veya daha yeni) çalışma zamanı, çünkü Aspose.HTML for Python .NET Core köprüsü üzerinde çalışır.
-- **Aspose.HTML for Python via .NET** paketinin yüklü (`pip install aspose-html`).
+- **Aspose.HTML for Python via .NET** paketinin yüklü (`pip install aspose-html-net`).
 - `Aspose.HTML.Python.via.NET.lic` adlı geçerli bir lisans dosyasının bilinen bir dizine yerleştirilmiş olması.
 - Belirttiğiniz dizinden lisans dosyasını okuma izinleri.
 
@@ -122,7 +122,7 @@ Eğer betik bir lisans istisnası fırlatmadan çalışır ve ortaya çıkan PDF
 |-------|-------|-----|
 | `FileNotFoundError` | Yanlış yol dizesi veya eksik dosya | Ham bir dize (`r"path"`), çift ters eğik çizgi veya `os.path.abspath` kullanarak mutlak bir yol oluşturun. |
 | `InvalidLicenseException` | Bozuk veya süresi dolmuş lisans dosyası | Lisans dosyasının Aspose portalından indirilen dosyayla eşleştiğini ve son kullanım tarihinin hâlâ geçerli olduğunu doğrulayın. |
-| `ImportError` | `aspose-html` paketi yüklü değil | `pip install aspose-html` komutunu çalıştırın ve .NET çalışma zamanının Python ortamından erişilebilir olduğundan emin olun. |
+| `ImportError` | `aspose-html` paketi yüklü değil | `pip install aspose-html-net` komutunu çalıştırın ve .NET çalışma zamanının Python ortamından erişilebilir olduğundan emin olun. |
 | License not applied to subsequent objects | Lisans, bir `HtmlDocument` oluşturulduktan sonra ayarlandı | `set_license` metodunu **herhangi bir** Aspose.HTML nesnesi örneklenmeden **önce** çağırın. |
 
 **Pro ipucu:** Lisans yolunu bir yapılandırma dosyasında veya ortam değişkeninde saklayın. Bu, kodun temiz kalmasını sağlar ve ortamları (geliştirme, test, üretim) değiştirmeyi kolaylaştırır.

@@ -72,7 +72,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 | Yêu cầu | Lý do |
 |---------|-------|
 | Python ≥ 3.8 | Cần thiết cho gói Aspose.HTML Python. |
-| Gói `aspose.html` | Cung cấp `HTMLDocument`, `MarkdownSaveOptions` và `Converter`. Cài đặt bằng `pip install aspose-html`. |
+| Gói `aspose.html` | Cung cấp `HTMLDocument`, `MarkdownSaveOptions` và `Converter`. Cài đặt bằng `pip install aspose-html-net`. |
 | Tệp nguồn HTML (ví dụ: `article.html`) | Tệp bạn muốn chuyển đổi. |
 | Quyền ghi vào thư mục đầu ra | Script sẽ tạo `article.md`. |
 
@@ -81,7 +81,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 ## Cài đặt gói Aspose.HTML cho Python
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Gói này đã bao gồm các binary gốc cho Windows, macOS và Linux, vì vậy không cần thư viện hệ thống bổ sung.

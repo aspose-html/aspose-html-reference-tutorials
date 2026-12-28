@@ -54,7 +54,7 @@ V následujících sekcích uvidíte kompletní spustitelný skript, pochopíte,
 
 - Nainstalovaný Python 3.8 nebo novější  
 - Aktivní licence Aspose.HTML pro Python (nebo zkušební verze)  
-- Nainstalovaný balíček `aspose-html` (`pip install aspose-html`)  
+- Nainstalovaný balíček `aspose-html` (`pip install aspose-html-net`)  
 - Složka, která obsahuje HTML soubor, který chcete převést (např. `big.html`)  
 
 Tyto požadavky zajišťují, že kód běží na Windows, macOS nebo Linuxu bez další konfigurace.
@@ -65,7 +65,7 @@ Nejprve nainstalujte knihovnu a importujte třídy, které provádějí konverzi
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the essential Aspose.HTML classes
 from aspose.html import Converter, HTMLDocument, ResourceHandlingOptions

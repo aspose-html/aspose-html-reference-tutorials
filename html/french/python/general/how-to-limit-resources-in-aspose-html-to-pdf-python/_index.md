@@ -74,7 +74,7 @@ Dans ce guide, nous parcourrons un exemple complet et exécutable qui montre **c
 Première chose à faire. Si vous ne l’avez pas encore fait, récupérez le paquet depuis PyPI :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Astuce :** Utilisez un environnement virtuel (`python -m venv venv`) pour isoler les dépendances. Cela évite les conflits de versions, surtout si vous jonglez avec plusieurs bibliothèques PDF.

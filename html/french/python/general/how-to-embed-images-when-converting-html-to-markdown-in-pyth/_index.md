@@ -82,7 +82,7 @@ Avant de commencer, assurez‑vous d’avoir :
 
 * Python 3.8 ou une version plus récente installé.  
 * Une licence valide d’Aspose.HTML for Python (l’essai gratuit suffit pour l’évaluation).  
-* `pip install aspose-html` exécuté dans votre environnement virtuel.  
+* `pip install aspose-html-net` exécuté dans votre environnement virtuel.  
 * Un fichier HTML (`input.html`) qui référence des images locales ou distantes.
 
 Si l’un de ces éléments manque, installez‑le maintenant afin d’éviter les erreurs d’exécution.

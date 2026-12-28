@@ -72,7 +72,7 @@ A tutorial végére egy egy‑soros szkriptet futtathatsz, amely egy **html‑r�
 | Követelmény | Indoklás |
 |-------------|----------|
 | Python ≥ 3.8 | A Aspose.HTML Python csomaghoz szükséges. |
-| `aspose.html` package | `aspose.html` csomag biztosítja a `HTMLDocument`, `MarkdownSaveOptions` és `Converter` osztályokat. Telepítsd a `pip install aspose-html` paranccsal. |
+| `aspose.html` package | `aspose.html` csomag biztosítja a `HTMLDocument`, `MarkdownSaveOptions` és `Converter` osztályokat. Telepítsd a `pip install aspose-html-net` paranccsal. |
 | An HTML source file (e.g., `article.html`) | Az a HTML forrásfájl (pl. `article.html`), amelyet konvertálni szeretnél. |
 | Write permission to the output directory | Írási jogosultság a kimeneti könyvtárban, a szkript létrehozza a `article.md` fájlt. |
 
@@ -81,7 +81,7 @@ A tutorial végére egy egy‑soros szkriptet futtathatsz, amely egy **html‑r�
 ## Az Aspose.HTML Python csomag telepítése
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A csomag tartalmazza a natív binárisokat Windows, macOS és Linux számára, így nincs szükség további rendszerkönyvtárakra.

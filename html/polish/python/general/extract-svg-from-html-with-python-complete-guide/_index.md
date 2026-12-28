@@ -42,7 +42,7 @@ W tym tutorialu przejdziemy krok po kroku przez wszystko, co potrzebne: wczytani
 Zanim zaczniemy, upewnij się, że masz:
 
 - Zainstalowanego Pythona 3.8+ (dowolną nowszą wersję).
-- Pakiet `aspose.html`. Zainstaluj go poleceniem `pip install aspose-html`.
+- Pakiet `aspose.html`. Zainstaluj go poleceniem `pip install aspose-html-net`.
 - Lokalną kopię pliku HTML zawierającego grafiki SVG, które chcesz wyodrębnić.
 - Podstawową znajomość Pythona — nic skomplikowanego, po prostu umiejętność uruchomienia skryptu.
 

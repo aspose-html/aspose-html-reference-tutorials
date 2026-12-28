@@ -46,7 +46,7 @@ Le processus fonctionne avec n’importe quel fichier HTML standard et produit u
 Avant de commencer, assurez‑vous d’avoir :
 
 * Python 3.8+ installé (le script utilise le package `aspose.html`, mais toute bibliothèque avec une API similaire fonctionne).
-* Le package `aspose.html` installé : `pip install aspose-html`.
+* Le package `aspose.html` installé : `pip install aspose-html-net`.
 * Un fichier HTML que vous souhaitez transformer, par ex. `article.html` dans un dossier que vous pouvez référencer.
 
 > **Astuce :** Si vous préférez un environnement virtuel, créez‑en un avec `python -m venv venv` et activez‑le avant d’installer le package.
@@ -60,7 +60,7 @@ mkdir markdown_converter
 cd markdown_converter
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Cela crée un environnement isolé afin que le **script de conversion HTML en markdown** n’interfère pas avec d’autres projets. Après l’installation, vous êtes prêt à écrire le code de conversion.

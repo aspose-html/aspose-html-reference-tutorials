@@ -59,7 +59,7 @@ HTML फ़ाइलों को लोड करना एक सामान�
 
 | Requirement | How to satisfy |
 |-------------|----------------|
-| Aspose.HTML for Python package | `pip install aspose-html` |
+| Aspose.HTML for Python package | `pip install aspose-html-net` |
 | Valid license file (optional for evaluation) | `Aspose.Total.lic` को अपने प्रोजेक्ट रूट में रखें या लाइसेंस को प्रोग्रामेटिकली सेट करें। |
 | An HTML file to test | एक साधारण `input.html` को किसी फ़ोल्डर में सेव करें, उदाहरण के लिए `./samples/input.html`। |
 | Basic Python knowledge | यह ट्यूटोरियल मानता है कि आप कमांड लाइन से स्क्रिप्ट चला सकते हैं। |

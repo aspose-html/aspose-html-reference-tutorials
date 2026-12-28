@@ -57,7 +57,7 @@ También abordaremos el *por qué* de cada paso para que puedas adaptar el patr�
 ## Requisitos previos
 
 - Python 3.8+ instalado  
-- Paquete `aspose.html` (`pip install aspose-html`)  
+- Paquete `aspose.html` (`pip install aspose-html-net`)  
 - Familiaridad básica con el marcado SVG (un rectángulo es suficiente para comenzar)  
 - Una carpeta vacía donde vivirán los archivos generados (reemplaza `YOUR_DIRECTORY` en el código)
 

@@ -78,7 +78,7 @@ Tin tốt? Chỉ với vài dòng Python và Aspose.HTML, bạn có thể biến
 Nếu bạn đã có những thứ này, tuyệt vời. Nếu chưa, mở terminal và chạy:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Sử dụng môi trường ảo (`python -m venv venv`) để giữ các phụ thuộc gọn gàng.

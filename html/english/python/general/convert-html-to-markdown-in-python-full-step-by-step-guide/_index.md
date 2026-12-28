@@ -72,7 +72,7 @@ That’s it. No heavy frameworks, no Docker juggling. Just plain Python.
 If you haven’t already, install the library that gives us `HTMLDocument` and `MarkdownSaveOptions`. Run this once in your terminal:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Use a virtual environment (`python -m venv .venv`) so the package stays isolated from your global site‑packages.
@@ -187,7 +187,7 @@ Absolutely. Replace the file‑based constructor with `HTMLDocument.from_string(
 
 ## Step‑by‑Step Recap
 
-1. **Install** `aspose-html` → `pip install aspose-html`.
+1. **Install** `aspose-html` → `pip install aspose-html-net`.
 2. **Load** your HTML document file using `HTMLDocument`.
 3. **Configure** `MarkdownSaveOptions` with `git = True`.
 4. **Convert** and **save** using `Converter.convert_html`.

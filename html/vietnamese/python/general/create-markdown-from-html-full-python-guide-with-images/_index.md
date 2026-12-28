@@ -74,14 +74,14 @@ Khi kết thúc, bạn sẽ có thể **export html as markdown** với tất c�
 - Một thư mục chứa HTML bạn muốn chuyển đổi.  
 - Kiến thức cơ bản về hệ thống import của Python.
 
-Nếu bất kỳ mục nào trên còn lạ, hãy tạm dừng ở đây, tải thư viện từ PyPI (`pip install aspose-html`) và lấy khóa dùng thử từ trang web của Aspose. Khi đã sẵn sàng, quay lại tiếp tục.
+Nếu bất kỳ mục nào trên còn lạ, hãy tạm dừng ở đây, tải thư viện từ PyPI (`pip install aspose-html-net`) và lấy khóa dùng thử từ trang web của Aspose. Khi đã sẵn sàng, quay lại tiếp tục.
 
 ## Bước 1: Cài đặt Aspose.HTML và chuẩn bị dự án của bạn
 
 Trước khi bạn có thể **convert html with images**, thư viện phải được cài đặt trong môi trường của bạn.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Sau khi cài đặt, tạo một thư mục dự án nhỏ:

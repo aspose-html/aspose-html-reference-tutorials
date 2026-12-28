@@ -46,13 +46,13 @@ HTML을 **markdown으로 변환**해야 한다면, 이 튜토리얼은 바로 �
 
 * Python 3.8 이상이 설치되어 있어야 합니다.
 * 활성화된 Aspose.HTML for Python 라이선스(무료 체험판으로 평가 가능).
-* SDK 설치를 위해 `pip install aspose-html` 실행.
+* SDK 설치를 위해 `pip install aspose-html-net` 실행.
 * 참조할 수 있는 폴더에 위치한 샘플 HTML 파일(`sample.html`).
 
 SDK를 아직 설치하지 않았다면 다음을 실행하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## 단계 1: 변환하려는 HTML 문서 로드하기

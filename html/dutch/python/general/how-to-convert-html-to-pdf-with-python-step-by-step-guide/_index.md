@@ -56,7 +56,7 @@ In deze gids lopen we alles door wat je moet weten om **PDF van HTML in Python**
 ## Vereisten – Wat je nodig hebt
 
 - **Python 3.8+** geïnstalleerd op je machine (het script werkt op Windows, macOS en Linux).  
-- **Aspose.HTML for Python via .NET** – je kunt het installeren met `pip install aspose-html`.  
+- **Aspose.HTML for Python via .NET** – je kunt het installeren met `pip install aspose-html-net`.  
 - Een **geldige Aspose.HTML‑licentie** of je kunt werken met de evaluatie‑versie (watermerken worden weergegeven).  
 - Een **HTML‑bestand** dat je wilt converteren (we noemen het `input.html`).  
 - Een map waarin je schrijfrechten hebt voor de resulterende PDF (`output.pdf`).
@@ -68,7 +68,7 @@ Als een van deze je onbekend voorkomt, maak je geen zorgen—ik laat je precies 
 Open eerst een terminal en voer uit:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Je zou iets dergelijks moeten zien:

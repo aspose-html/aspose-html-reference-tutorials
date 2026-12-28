@@ -71,7 +71,7 @@ Lisansı uygulamak, gerekli sınıflar içe aktarıldıktan sonra tek satırlık
 Başlamadan önce şunların yüklü olduğundan emin olun:
 
 * Python 3.8 veya daha yeni bir sürüm yüklü.
-* **Aspose.HTML for Python via .NET** paketi (`aspose-html`) `pip install aspose-html` ile yüklü.
+* **Aspose.HTML for Python via .NET** paketi (`aspose-html`) `pip install aspose-html-net` ile yüklü.
 * Kodunuzun okuyabileceği bir yerde geçerli bir lisans dosyası (`Aspose.HTML.Python.via.NET.lic`) bulunması.
 * .NET çalışma zamanı, Aspose.HTML sürümüyle eşleşmeli (paket yükleyicisi genellikle bunu halleder).
 

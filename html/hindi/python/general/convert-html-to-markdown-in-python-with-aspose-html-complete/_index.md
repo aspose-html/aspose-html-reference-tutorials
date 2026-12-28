@@ -65,7 +65,7 @@ url: /hi/python/general/convert-html-to-markdown-in-python-with-aspose-html-comp
 Aspose.HTML एक शुद्ध‑Python API प्रदान करता है जो रूपांतरण लॉजिक को एब्स्ट्रैक्ट करता है। इसे pip के साथ स्थापित करें:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 यह कमांड `aspose.html` पैकेज को आपके पर्यावरण में जोड़ता है, जिससे `HTMLDocument`, `MarkdownSaveOptions`, `ResourceHandlingOptions`, और `Converter` क्लास उपलब्ध हो जाती हैं।

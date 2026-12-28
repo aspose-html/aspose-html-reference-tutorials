@@ -71,7 +71,7 @@ Trabajar con HTML de forma programática es común al extraer contenido web, gen
 Puedes instalar el paquete Aspose.HTML con:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Consejo profesional:** Verifica la instalación ejecutando `python -c "import aspose.html"`; si no hay error, el paquete está listo.

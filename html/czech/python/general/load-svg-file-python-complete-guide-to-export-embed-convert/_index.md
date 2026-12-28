@@ -54,7 +54,7 @@ Na konci tohoto průvodce budete mít připravený útržek kódu v Pythonu, kte
 ### Požadavky
 
 - Python 3.8 nebo novější.
-- Balíček `aspose.html` (instalace pomocí `pip install aspose-html`).
+- Balíček `aspose.html` (instalace pomocí `pip install aspose-html-net`).
 - Složka, do které můžete zapisovat (nahraďte `YOUR_DIRECTORY` ve kódu skutečnou cestou).
 
 Pokud máte tyto základy, pojďme na to.

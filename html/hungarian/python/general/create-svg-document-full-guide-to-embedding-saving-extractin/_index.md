@@ -60,7 +60,7 @@ Megérintjük a *miért* kérdést is minden lépésnél, hogy a mintát saját 
 ## Előfeltételek
 
 - Python 3.8+ telepítve  
-- `aspose.html` csomag (`pip install aspose-html`)  
+- `aspose.html` csomag (`pip install aspose-html-net`)  
 - Alapvető ismeretek az SVG jelölésről (egy téglalap már elegendő a kezdéshez)  
 - Egy üres mappa, ahol a generált fájlok lesznek (cseréld le a kódban a `YOUR_DIRECTORY` értéket)
 

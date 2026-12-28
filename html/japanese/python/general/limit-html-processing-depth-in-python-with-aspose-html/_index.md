@@ -74,7 +74,7 @@ Pythonで**HTML処理の深度を制限**する必要がある場合、Aspose.HT
 このライブラリは PyPI 経由で配布されています。ターミナルで以下のコマンドを実行してください。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 インストール時に現在のプラットフォーム用のコアネイティブバイナリが取得されるため、追加のシステムパッケージは不要です。

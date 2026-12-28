@@ -69,7 +69,7 @@ Ayrıca aynı yaklaşımın Aspose.HTML kütüphanesini kullanarak **how to conv
 * Dönüştürmek istediğiniz bir giriş HTML dosyası (ör. `input.html`).
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro ipucu:** HTML dosyalarınızı, betik farklı çalışma dizinlerinden çalıştığında yol‑ile ilgili sürprizlerden kaçınmak için ayrı bir `resources/` klasöründe tutun.

@@ -54,7 +54,7 @@ In deze gids lopen we stap voor stap een volledige **html to markdown conversion
 Allereerst. Haal het pakket op van PyPI:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Gebruik een virtuele omgeving (`python -m venv venv`) om afhankelijkheden geïsoleerd te houden. Het bespaart je later veel hoofdpijn.
@@ -124,7 +124,7 @@ Hieronder vind je het complete, zelfstandige script dat je in elk project kunt p
 #!/usr/bin/env python3
 """
 Convert HTML to Markdown with GitLab flavored markdown support.
-Requires: aspose-html (pip install aspose-html)
+Requires: aspose-html (pip install aspose-html-net)
 """
 
 import sys

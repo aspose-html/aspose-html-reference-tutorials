@@ -48,7 +48,7 @@ url: /zh-hant/python/general/how-to-convert-epub-to-pdf-with-python-using-aspose
 * `aspose.html` 套件，可透過 pip 安裝。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **專業提示：** 使用虛擬環境（`python -m venv venv`）以將相依套件與其他專案隔離。

@@ -62,7 +62,7 @@ I den här handledningen går vi igenom ett verkligt scenario: att ta en skrymma
 ## Vad du behöver
 
 - **Python 3.8+** (koden använder typindikatorer men körs på vilken recent version som helst)  
-- **Aspose.HTML for Python via .NET** – installera med `pip install aspose-html`  
+- **Aspose.HTML for Python via .NET** – installera med `pip install aspose-html-net`  
 - En **large HTML file** du vill krympa eller transformera (exemplet använder `big_page.html`)  
 - En måttlig mängd diskutrymme för utdatafilen  
 

@@ -105,7 +105,7 @@ Ha bármelyik hiányzik, az alábbi lépések pontosan megmutatják, hogyan jav�
 Először is – telepítsük a könyvtárat a gépedre. Nyiss egy terminált és futtasd:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tipp:** Használj virtuális környezetet (`python -m venv venv`), hogy a függőségek rendezettek maradjanak, különösen, ha több projektet kezelsz egyszerre.

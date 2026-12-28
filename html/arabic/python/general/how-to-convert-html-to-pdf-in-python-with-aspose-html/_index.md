@@ -50,7 +50,7 @@ url: /ar/python/general/how-to-convert-html-to-pdf-in-python-with-aspose-html/
 * حزمة `aspose.html` مثبتة:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 وجود هذه المتطلبات يضمن أن عملية التحويل ستعمل دون أخطاء وقت التشغيل.

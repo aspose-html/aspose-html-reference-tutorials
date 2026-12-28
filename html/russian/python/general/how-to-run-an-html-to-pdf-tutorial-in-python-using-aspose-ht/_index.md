@@ -57,7 +57,7 @@ url: /ru/python/general/how-to-run-an-html-to-pdf-tutorial-in-python-using-aspos
 
 ```bash
 # Install the Aspose.HTML package from PyPI
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Выполнение команды выше добавит модуль `aspose.html` в ваше Python‑окружение. После установки вы сможете импортировать класс `Converter`, который является ядром **aspose html converter**.

@@ -72,7 +72,7 @@ Tidak diperlukan dokumentasi eksternal—cukup salin, tempel, dan jalankan.
 
 Kami akan membahas semua yang Anda perlukan, mulai dari prasyarat hingga penanganan kasus tepi:
 
-- **Prasyarat** – Python 3.9+, `pip install aspose-html` (atau konverter serupa lainnya).  
+- **Prasyarat** – Python 3.9+, `pip install aspose-html-net` (atau konverter serupa lainnya).  
 - **Kode langkah‑demi‑langkah** yang dapat Anda letakkan dalam file bernama `html_to_md.py`.  
 - **Mengapa setiap pengaturan penting**—terutama opsi `max_handling_depth` yang menjawab **cara membatasi aset**.  
 - **Jebakan umum** seperti file yang hilang, tag yang tidak didukung, atau secara tidak sengaja menyalin terlalu banyak aset.  
@@ -87,7 +87,7 @@ Siap? Mari kita mulai.
 Sebelum kita dapat **memuat dokumen HTML**, kita memerlukan library yang memahami baik HTML maupun Markdown. Contoh ini menggunakan **Aspose.HTML for Python via .NET**, tetapi library apa pun dengan API serupa (misalnya `html2text`, `pandoc`) akan berfungsi.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Jika Anda lebih suka solusi murni‑Python, ganti pernyataan impor di bagian berikut dengan `import html2text`. Konsep inti tetap sama.

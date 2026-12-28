@@ -58,7 +58,7 @@ url: /ko/python/general/convert-html-to-markdown-complete-guide-with-css-images/
 - **Aspose.HTML for Python via .NET**(또는 `HTMLDocument`, `MarkdownSaveOptions` 등을 제공하는 유사 라이브러리). 다음 명령으로 설치:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - 외부 CSS와 이미지 참조가 포함된 변환 대상 HTML 파일, 예: `sample_with_images.html`.  

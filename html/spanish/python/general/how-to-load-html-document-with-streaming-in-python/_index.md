@@ -70,7 +70,7 @@ Aprenderás a configurar `HtmlSaveOptions`, habilitar el streaming y guardar el 
 Antes de comenzar, asegúrate de tener:
 
 * Python 3.8 o superior instalado.
-* La biblioteca `aspose.html` (`pip install aspose-html`) – esta proporciona `HTMLDocument` y `HtmlSaveOptions`.
+* La biblioteca `aspose.html` (`pip install aspose-html-net`) – esta proporciona `HTMLDocument` y `HtmlSaveOptions`.
 * Un directorio que contiene el archivo HTML grande con el que deseas trabajar (p. ej., `large.html`).
 
 Estos requisitos son mínimos, por lo que puedes centrarte en la lógica principal de cargar un documento HTML de manera eficiente.

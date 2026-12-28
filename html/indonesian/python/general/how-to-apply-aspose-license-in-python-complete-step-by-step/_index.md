@@ -73,7 +73,7 @@ Semua ini mengasumsikan Anda sudah memiliki file lisensi Aspose.HTML yang valid 
 Sebelum Anda dapat **menerapkan lisensi Aspose**, pustaka dasar harus ada. Cara termudah adalah menggunakan `pip` dengan wheel Aspose‑HTML yang membungkus assembly .NET.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tips Pro:** Jika Anda bekerja di dalam lingkungan virtual (sangat disarankan), aktifkan terlebih dahulu. Ini menjaga dependensi Anda terisolasi dan menghindari benturan versi dengan proyek lain.

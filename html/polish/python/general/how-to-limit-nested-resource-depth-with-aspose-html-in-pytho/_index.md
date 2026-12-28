@@ -72,7 +72,7 @@ Dowiesz się również, dlaczego ustawienie limitu głębokości ma znaczenie, z
 ## Wymagania wstępne
 
 - Zainstalowany Python 3.8 lub nowszy  
-- Pakiet `aspose.html` (`pip install aspose-html`)  
+- Pakiet `aspose.html` (`pip install aspose-html-net`)  
 - Podstawowa znajomość przepływu konwersji w Aspose.HTML  
 
 Te elementy są jedynymi zależnościami dla poniższych przykładów.

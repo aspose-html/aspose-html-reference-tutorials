@@ -63,7 +63,7 @@ Aspose.HTML 패키지가 설치되어 있는 한, 코드는 Windows, macOS, Linu
 Aspose.HTML은 변환 로직을 추상화한 순수 Python API를 제공합니다. pip으로 설치합니다:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 이 명령을 실행하면 `aspose.html` 패키지가 환경에 추가되어 `HTMLDocument`, `MarkdownSaveOptions`, `ResourceHandlingOptions`, `Converter` 클래스를 사용할 수 있게 됩니다.

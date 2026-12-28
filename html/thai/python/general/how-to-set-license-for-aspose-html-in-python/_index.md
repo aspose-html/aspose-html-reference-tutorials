@@ -77,7 +77,7 @@ url: /th/python/general/how-to-set-license-for-aspose-html-in-python/
 งานแรกคือการติดตั้งไลบรารี Aspose.HTML อย่างเป็นทางการสำหรับ Python แพคเกจนี้จัดจำหน่ายเป็น wrapper ที่อิง .NET ดังนั้นคำสั่งติดตั้งจะดึงไบนารีที่จำเป็นมาให้
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 การรันคำสั่งนี้จะเพิ่มโมดูล `aspose.html` ลงในสภาพแวดล้อมของคุณ ทำให้คลาสไลเซนส์พร้อมสำหรับการนำเข้า
@@ -176,7 +176,7 @@ def render_pdf(html_content, output_path):
 # -------------------------------------------------
 
 # Install the package first:
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import License, HtmlDocument, PdfSaveOptions
 import os

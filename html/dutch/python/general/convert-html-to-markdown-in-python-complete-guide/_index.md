@@ -89,7 +89,7 @@ Allereerst hebben we de Aspose.HTML‑bibliotheek nodig die de conversie‑engin
 ```bash
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Houd je afhankelijkheden in een `requirements.txt` zodat je de omgeving later kunt reproduceren:

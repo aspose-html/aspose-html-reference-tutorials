@@ -68,7 +68,7 @@ Eğer birkaç yüz megabayt ya da daha büyük **html belgesini yükleme** dosya
 ## Önkoşullar
 
 * Python 3.8 veya daha yeni bir sürüm yüklü.
-* `aspose.html` kütüphanesi (`pip install aspose-html`) – bu, `HTMLDocument` ve `HtmlSaveOptions` sağlar.
+* `aspose.html` kütüphanesi (`pip install aspose-html-net`) – bu, `HTMLDocument` ve `HtmlSaveOptions` sağlar.
 * Çalışmak istediğiniz büyük HTML dosyasını içeren bir dizin (örnek: `large.html`).
 
 Bu gereksinimler minimaldir, böylece bir HTML belgesini verimli bir şekilde yüklemenin temel mantığına odaklanabilirsiniz.

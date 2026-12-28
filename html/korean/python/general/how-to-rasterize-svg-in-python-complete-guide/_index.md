@@ -70,7 +70,7 @@ url: /ko/python/general/how-to-rasterize-svg-in-python-complete-guide/
 시작하기 전에 다음이 준비되어 있는지 확인하세요:
 
 - Python 3.8 이상 (라이브러리는 3.6+을 지원합니다)
-- **Aspose.HTML for Python via .NET** 패키지 (`pip install aspose-html`) – 이것이 유일한 외부 종속성입니다.
+- **Aspose.HTML for Python via .NET** 패키지 (`pip install aspose-html-net`) – 이것이 유일한 외부 종속성입니다.
 - 래스터화하려는 SVG 파일 (어떤 벡터 그래픽이든 상관없습니다).
 
 그게 전부입니다. 무거운 이미지 처리 스위트도, 외부 CLI 도구도 필요 없습니다. Python과 하나의 패키지만 있으면 됩니다.
@@ -83,7 +83,7 @@ url: /ko/python/general/how-to-rasterize-svg-in-python-complete-guide/
 
 ```python
 # Install via pip (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the necessary Aspose.HTML classes
 from aspose.html import SVGDocument, ImageSaveOptions

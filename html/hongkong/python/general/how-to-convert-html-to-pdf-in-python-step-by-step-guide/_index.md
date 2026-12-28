@@ -81,7 +81,7 @@ url: /zh-hant/python/general/how-to-convert-html-to-pdf-in-python-step-by-step-g
 首先，你需要安裝此函式庫。套件名稱為 `aspose-html`。打開終端機並執行以下指令：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **專業提示：** 使用虛擬環境（`python -m venv .venv`）以確保相依性與全域 site‑packages 隔離。

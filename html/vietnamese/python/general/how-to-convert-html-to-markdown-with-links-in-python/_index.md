@@ -65,7 +65,7 @@ Trong các phần sau, chúng tôi sẽ bao phủ mọi thứ từ cài đặt t
 Bạn có thể cài đặt gói Aspose.HTML bằng pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Sử dụng môi trường ảo (`python -m venv venv`) để giữ các phụ thuộc riêng biệt.

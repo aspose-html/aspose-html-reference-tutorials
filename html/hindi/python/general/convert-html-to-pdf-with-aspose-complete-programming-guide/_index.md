@@ -94,7 +94,7 @@ url: /hi/python/general/convert-html-to-pdf-with-aspose-complete-programming-gui
 ```bash
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** वर्चुअल एनवायरनमेंट को अलग रखें; यह बाद में अन्य PDF लाइब्रेरी जोड़ने पर संस्करण टकराव को रोकता है।

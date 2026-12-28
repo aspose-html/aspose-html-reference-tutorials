@@ -76,7 +76,7 @@ No se requiere experiencia previa con Aspose.HTML—solo una configuración bás
 ## Requisitos previos
 
 1. Python 3.8 o superior instalado en tu máquina.  
-2. El paquete Aspose.HTML para Python vía .NET (`aspose-html`) instalado (`pip install aspose-html`).  
+2. El paquete Aspose.HTML para Python vía .NET (`aspose-html`) instalado (`pip install aspose-html-net`).  
 3. Un archivo HTML de ejemplo (p. ej., `big_page.html`) que contenga recursos anidados que deseas controlar.  
 
 Si ya tienes todo esto, genial—¡vamos a sumergirnos!

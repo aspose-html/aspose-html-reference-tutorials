@@ -65,7 +65,7 @@ Ayrıca **HTML'yi dönüştürmenin** kaynak yönetimi üzerinde ince ayar yapma
 ## Gereksinimler
 
 - Python 3.9 ve üzeri  
-- `aspose-html` paketi (`pip install aspose-html`)  
+- `aspose-html` paketi (`pip install aspose-html-net`)  
 - Dönüştürmek istediğiniz yerel HTML dosyası (ör. `large_page.html`)  
 
 Ek yapı araçları veya harici dönüştürücüler gerekmez.

@@ -49,7 +49,7 @@ Chúng tôi sẽ hướng dẫn từng bước, giải thích lý do mỗi dòng
 * Gói `aspose.html` đã được cài đặt:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Có đầy đủ các mục trên sẽ đảm bảo quá trình chuyển đổi chạy mà không gặp lỗi thời gian chạy.

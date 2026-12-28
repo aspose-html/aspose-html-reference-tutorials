@@ -53,7 +53,7 @@ url: /zh/python/general/how-to-convert-html-to-pdf-with-aspose-html-in-python/
 第一步准备您的环境。在终端中运行以下命令：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 `aspose-html` wheel 包含执行转换的 `Converter` 类。无论全局安装还是在虚拟环境中安装，效果相同。

@@ -85,7 +85,7 @@ url: /ko/python/general/how-to-limit-recursion-in-html-processing-complete-guide
 | 정리하려는 대형 HTML 파일 (`big_document.html`) | 재귀 제한이 실제로 작동하는 모습을 보여줍니다 |
 | 출력 폴더에 대한 쓰기 권한 | `doc.save(...)`에 필요 |
 
-위 항목 중 하나라도 누락되었다면 `pip install aspose.html`(또는 해당 패키지)으로 라이브러리를 설치하고 진행하세요.
+위 항목 중 하나라도 누락되었다면 `pip install aspose-html-net`(또는 해당 패키지)으로 라이브러리를 설치하고 진행하세요.
 
 ---
 

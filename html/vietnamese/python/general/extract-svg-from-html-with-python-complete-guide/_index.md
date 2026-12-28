@@ -39,7 +39,7 @@ Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn mọi thứ c�
 ## Yêu cầu trước
 
 - Python 3.8+ đã được cài đặt (bất kỳ phiên bản mới nào cũng hoạt động).
-- Gói `aspose.html`. Cài đặt bằng `pip install aspose-html`.
+- Gói `aspose.html`. Cài đặt bằng `pip install aspose-html-net`.
 - Một bản sao cục bộ của tệp HTML chứa các đồ họa SVG mà bạn muốn trích xuất.
 - Kiến thức cơ bản về Python—không cần phức tạp, chỉ cần khả năng chạy script.
 

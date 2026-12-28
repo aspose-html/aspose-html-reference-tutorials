@@ -75,7 +75,7 @@ Aucune connaissance approfondie d’Aspose n’est requise—seulement un enviro
 Avant que le code ne s’exécute, vous avez besoin du package Aspose HTML. La façon la plus simple est via `pip` :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *Astuce :* Si vous travaillez dans un environnement virtuel (fortement recommandé), activez‑le d’abord—cela garde vos dépendances propres et évite les conflits de version.

@@ -59,7 +59,7 @@ url: /zh-hant/python/general/create-resource-handling-options-and-load-an-html-d
 在開始之前，請確保您已具備：
 
 - 已安裝 Python 3.8 或更新版本。  
-- `aspose-html` 套件（使用 `pip install aspose-html` 安裝）。  
+- `aspose-html` 套件（使用 `pip install aspose-html-net` 安裝）。  
 - 一個本機 HTML 檔案（例如 `big_page.html`），用於測試。  
 - 具備 Python 與 HTML 資源載入的基本知識。
 

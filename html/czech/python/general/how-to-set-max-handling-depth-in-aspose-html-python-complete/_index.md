@@ -75,7 +75,7 @@ Předchozí zkušenosti s Aspose.HTML nejsou vyžadovány – stačí zákla
 ## Požadavky
 
 1. Python 3.8 nebo novější nainstalovaný na vašem počítači.  
-2. Balíček Aspose.HTML pro Python via .NET (`aspose-html`) nainstalovaný (`pip install aspose-html`).  
+2. Balíček Aspose.HTML pro Python via .NET (`aspose-html`) nainstalovaný (`pip install aspose-html-net`).  
 3. Ukázkový HTML soubor (např. `big_page.html`), který obsahuje vnořené zdroje, jež chcete kontrolovat.  
 
 Pokud už máte vše připravené, skvělé – ponořme se do toho.

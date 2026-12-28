@@ -78,7 +78,7 @@ Aspose.HTML hakkında önceden bilgi sahibi olmanız gerekmez—sadece çalışa
 Başlamadan önce şunların yüklü olduğundan emin olun:
 
 * Python 3.8 veya daha yeni bir sürüm  
-* Aspose.HTML paketini indirmek için internet erişimi (`pip install aspose-html`)  
+* Aspose.HTML paketini indirmek için internet erişimi (`pip install aspose-html-net`)  
 * Dönüştürmek istediğiniz bir HTML dosyası (ör. `sample.html`)  
 
 Birçok dosyayı işleme planlıyorsanız, kodu bir fonksiyon ya da CLI betiği içinde sarmayı düşünün—bu öğretici açıklık sağlamak için tek bir dönüşüme odaklanmaktadır.
@@ -90,7 +90,7 @@ Birçok dosyayı işleme planlıyorsanız, kodu bir fonksiyon ya da CLI betiği 
 Dönüşüm API'si `aspose.html` paketinde bulunur. Paketi bir kez kurun, ardından kullanacağınız sınıfları içe aktarın.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

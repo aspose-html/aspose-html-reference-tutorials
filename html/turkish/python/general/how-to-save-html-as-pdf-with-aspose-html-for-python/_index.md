@@ -68,7 +68,7 @@ Bu rehberde **HTML'yi PDF'ye dönüştürmeyi**, kaynak yönetimini sınırsız 
 
 * Python 3.8 veya daha yeni bir sürüm yüklü.  
 * Aktif bir Aspose.HTML for Python lisansı (veya geçici bir değerlendirme anahtarı).  
-* `aspose-html` paketini `pip install aspose-html` ile kurmuş.  
+* `aspose-html` paketini `pip install aspose-html-net` ile kurmuş.  
 * Dönüştürmek istediğiniz HTML dosyasının yerel bir kopyası (öğreticide `huge.html` bir yer tutucu olarak kullanılıyor).
 
 > **Pro ipucu:** HTML dosyasını ve çıktı PDF'yi aynı dizinde tutarak yol yönetimini basitleştirin, özellikle büyük dosyaları test ederken.

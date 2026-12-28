@@ -40,7 +40,7 @@ Ebben az útmutatóban lépésről‑lépésre végigvezetünk a **HTML dokument
 ## Előfeltételek
 
 - Python 3.8+ (az aktuális 3.x sorozat ajánlott)  
-- `aspose.html` csomag telepítve (`pip install aspose-html`)  
+- `aspose.html` csomag telepítve (`pip install aspose-html-net`)  
 - Mérsékelt mennyiségű lemezterület a bemeneti és kimeneti fájlokhoz  
 
 Ha ezek megvannak, vágjunk bele.
@@ -52,7 +52,7 @@ Ha ezek megvannak, vágjunk bele.
 Mielőtt bármilyen kód futna, szükséged van a könyvtárra. Nyiss egy terminált és írd be:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ezután importáld a használandó osztályokat:

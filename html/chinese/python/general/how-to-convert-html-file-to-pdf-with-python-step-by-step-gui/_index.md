@@ -68,7 +68,7 @@ url: /zh/python/general/how-to-convert-html-file-to-pdf-with-python-step-by-step
 您首先需要官方的 Aspose.HTML 包。在终端中运行以下命令：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 该包包含 `Converter` 类，负责将 HTML 标记转换为 PDF 文档的繁重工作。

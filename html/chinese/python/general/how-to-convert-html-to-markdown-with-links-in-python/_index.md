@@ -65,7 +65,7 @@ url: /zh/python/general/how-to-convert-html-to-markdown-with-links-in-python/
 您可以使用 pip 安装 Aspose.HTML 包：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **技巧提示：** 使用虚拟环境（`python -m venv venv`）来保持依赖隔离。

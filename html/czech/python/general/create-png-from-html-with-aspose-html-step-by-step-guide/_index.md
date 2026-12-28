@@ -91,7 +91,7 @@ Než se ponoříme do kódu pro převod, ujistěte se, že máte následující:
 Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Pokud jste za firemním proxy, přidejte `--proxy http://your-proxy:port` do příkazu.

@@ -52,7 +52,7 @@ Ingen tidigare erfarenhet av bildkonverteringsbibliotek krävs – bara en grund
 Innan vi kan **konvertera HTML till PNG** behöver vi ett bibliotek som förstår HTML‑rendering och kan producera rasterbilder. I det här exemplet använder vi **Aspose.HTML for Python via .NET**, som erbjuder en `Converter`‑klass med inbyggt streaming‑stöd.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Proffstips:** Om du befinner dig i en begränsad miljö (t.ex. AWS Lambda), överväg att använda en slimmad Docker‑image som redan innehåller de inhemska beroendena. Det sparar dig från att kämpa med körningsfel senare.

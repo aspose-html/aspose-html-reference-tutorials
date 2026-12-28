@@ -63,7 +63,7 @@ HTML を **マークダウンに変換** したい場合、このガイドはす
 ## 必要な環境
 
 - Python 3.9 以上  
-- `aspose-html` パッケージ（`pip install aspose-html`）  
+- `aspose-html` パッケージ（`pip install aspose-html-net`）  
 - 変換したいローカル HTML ファイル（例: `large_page.html`）  
 
 追加のビルドツールや外部コンバータは不要です。

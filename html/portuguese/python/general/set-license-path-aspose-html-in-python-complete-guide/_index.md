@@ -58,7 +58,7 @@ Você pode obter uma licença de avaliação ou completa na [página do produto 
 O SDK é distribuído via PyPI. Execute o comando a seguir no seu terminal ou prompt de comando:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 O comando obtém a versão mais recente do **Aspose HTML SDK**, que inclui a classe `License` usada mais adiante no tutorial.

@@ -65,7 +65,7 @@ Průvodce pokrývá vše, co potřebujete: požadované balíčky, načítání 
 Knihovnu můžete nainstalovat pomocí:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Použijte virtuální prostředí, aby byly závislosti izolovány.

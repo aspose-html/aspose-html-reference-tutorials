@@ -65,7 +65,7 @@ Guiden täcker allt du behöver: nödvändiga paket, inläsning av HTML från ol
 Du kan installera biblioteket med:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Använd en virtuell miljö för att hålla beroenden isolerade.

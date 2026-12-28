@@ -95,7 +95,7 @@ Voordat we in de code duiken, laten we verduidelijken waarom je de GitLab‑mark
 Eerst en vooral heb je de **python html markdown library** nodig die de conversie aandrijft. Het pakket wordt gedistribueerd via `pip` en omsluit de robuuste Aspose.HTML .NET‑engine.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Waarom deze stap belangrijk is:** Zonder de bibliotheek zou je je eigen HTML‑parser moeten schrijven, wat foutgevoelig en tijdrovend is. Aspose behandelt randgevallen zoals geneste tabellen, inline‑stijlen en slecht gevormde tags direct uit de doos.

@@ -45,7 +45,7 @@ Dalam tutorial ini kami akan menelusuri contoh lengkap yang dapat dijalankan yan
 ## Apa yang Anda Butuhkan
 
 - Python 3.8+ (kode ini bekerja pada 3.9, 3.10, dan yang lebih baru)
-- Paket `aspose.html` – instal dengan `pip install aspose-html`
+- Paket `aspose.html` – instal dengan `pip install aspose-html-net`
 - Editor teks atau IDE (VS Code, PyCharm, atau bahkan notepad klasik)
 
 Itu saja. Tanpa layanan eksternal, tanpa regex yang berantakan. Mari langsung ke kode.
@@ -55,7 +55,7 @@ Itu saja. Tanpa layanan eksternal, tanpa regex yang berantakan. Mari langsung ke
 Pertama, dapatkan pustaka dari PyPI. Buka terminal dan jalankan:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Setelah terpasang, impor kelas‑kelas yang diperlukan:

@@ -82,7 +82,7 @@ Voordat je begint, zorg dat je het volgende hebt:
 
 * Python 3.8 of nieuwer geïnstalleerd.  
 * Een geldige Aspose.HTML for Python‑licentie (de gratis proefversie werkt voor evaluatie).  
-* `pip install aspose-html` uitgevoerd in je virtuele omgeving.  
+* `pip install aspose-html-net` uitgevoerd in je virtuele omgeving.  
 * Een HTML‑bestand (`input.html`) dat verwijst naar lokale of externe afbeeldingen.
 
 Als een van deze items ontbreekt, installeer ze dan nu om runtime‑fouten te voorkomen.

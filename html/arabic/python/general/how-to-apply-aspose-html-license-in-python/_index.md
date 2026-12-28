@@ -70,7 +70,7 @@ url: /ar/python/general/how-to-apply-aspose-html-license-in-python/
 ## المتطلبات المسبقة
 
 - تثبيت Python 3.8 أو أحدث.
-- تثبيت حزمة **Aspose.HTML for .NET** عبر `pip install aspose-html`.
+- تثبيت حزمة **Aspose.HTML for .NET** عبر `pip install aspose-html-net`.
 - ملف ترخيص Aspose.HTML صالح (`Aspose.HTML.Python.via.NET.lic`).
 - إلمام أساسي بنظام استيراد بايثون.
 

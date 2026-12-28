@@ -48,7 +48,7 @@ url: /hi/python/general/convert-html-to-markdown-with-aspose-html-gitlab-markdow
 शुरू करने से पहले सुनिश्चित करें कि आपके पास है:
 
 * Python 3.8 या उससे नया स्थापित हो।
-* `aspose.html` पैकेज (`pip install aspose-html`)।
+* `aspose.html` पैकेज (`pip install aspose-html-net`)।
 * वह HTML फ़ाइल जिसका आप प्रोसेस करना चाहते हैं।
 * Python और HTML DOM मैनिपुलेशन की बुनियादी जानकारी।
 

@@ -71,7 +71,7 @@ Die programmgesteuerte Arbeit mit HTML ist üblich beim Scraping von Webinhalten
 Sie können das Aspose.HTML‑Paket installieren mit:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro Tipp:** Überprüfen Sie die Installation, indem Sie `python -c "import aspose.html"` ausführen; kein Fehler bedeutet, dass das Paket bereit ist.

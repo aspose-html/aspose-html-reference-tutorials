@@ -45,7 +45,7 @@ Bez magii, tylko przejrzysty kod, który możesz skopiować‑wkleić i uruchomi
 ### Wymagania wstępne
 
 * Python 3.8 lub nowszy.  
-* Pakiet `aspose.html` (instaluj za pomocą `pip install aspose-html`).  
+* Pakiet `aspose.html` (instaluj za pomocą `pip install aspose-html-net`).  
 * Przykładowy plik HTML (`bigpage.html`) umieszczony w folderze, do którego możesz zapisywać.  
 
 Jeśli brakuje Ci któregoś z nich, zainstaluj go teraz — w przeciwnym razie fragmenty kodu nie będą działać.
@@ -57,7 +57,7 @@ Jeśli brakuje Ci któregoś z nich, zainstaluj go teraz — w przeciwnym razie 
 Zanim będziemy mogli **załadować dokument html**, potrzebujemy odpowiednich narzędzi. Biblioteka Aspose.HTML dla Pythona zapewnia nam przejrzyste API zarówno do ładowania, jak i zapisywania.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

@@ -58,12 +58,12 @@ Before you start, make sure you have:
 | Requisito | Perché è importante |
 |-----------|----------------------|
 | Python 3.8+ | L'SDK Aspose.HTML è destinato a runtime Python moderni. |
-| `aspose-html` package | Fornisce `HTMLDocument`, `Converter` e `MarkdownSaveOptions`. Installalo con `pip install aspose-html`. |
+| `aspose-html` package | Fornisce `HTMLDocument`, `Converter` e `MarkdownSaveOptions`. Installalo con `pip install aspose-html-net`. |
 | An HTML file to convert | Il contenuto sorgente che trasformerai in Markdown. |
 | Write permission to the output folder | Necessario per salvare il file `.md` generato. |
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Consiglio professionale:** Usa un ambiente virtuale (`python -m venv venv`) per mantenere le dipendenze isolate.

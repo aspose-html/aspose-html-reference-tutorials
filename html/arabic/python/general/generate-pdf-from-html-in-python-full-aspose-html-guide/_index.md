@@ -91,7 +91,7 @@ url: /ar/python/general/generate-pdf-from-html-in-python-full-aspose-html-guide/
 أولًا، لنحصل على المكتبة على نظامك. افتح الطرفية ونفّذ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 هذا الأمر الواحد يجلب أحدث حزمة Aspose.HTML wheel والملفات الثنائية الأصلية. إذا كنت تستخدم بيئة افتراضية (مستحسن جدًا)، تأكد من تفعيلها قبل تشغيل التثبيت.

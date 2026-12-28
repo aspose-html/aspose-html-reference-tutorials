@@ -72,7 +72,7 @@ Bir API yanıtından veya bir dosyadan HTML parçacığı kopyalayıp bu bayt di
 
 **Önkoşullar**  
 - Makinenizde Python 3.8+ yüklü.  
-- `aspose-html` paketi (`pip install aspose-html` ile kurulur).  
+- `aspose-html` paketi (`pip install aspose-html-net` ile kurulur).  
 - HTML yapısının temel bir anlayışı — sadece etiketler ve ID’ler, başka bir şey gerekmez.
 
 Terminal kullanabiliyor ve `pip` çalıştırabiliyorsanız hazırsınız. Hadi başlayalım.

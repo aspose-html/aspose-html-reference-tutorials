@@ -53,7 +53,7 @@ HTML 문서를 PDF로 변환하는 것은 보고서, 청구서, 아카이빙 등
 첫 번째 단계는 환경을 준비하는 것입니다. 터미널에서 다음 명령을 실행하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 `aspose-html` 휠에는 변환을 수행하는 `Converter` 클래스가 포함되어 있습니다. 전역이나 가상 환경에 설치하는 방식은 동일하게 작동합니다.

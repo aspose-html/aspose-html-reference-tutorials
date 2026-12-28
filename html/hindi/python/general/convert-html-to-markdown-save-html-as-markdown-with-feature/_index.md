@@ -61,7 +61,7 @@ url: /hi/python/general/convert-html-to-markdown-save-html-as-markdown-with-feat
 शुरू करने से पहले सुनिश्चित करें कि आपके पास हैं:
 
 - Python 3.9+ (उदाहरण में Aspose.HTML for Python लाइब्रेरी का उपयोग किया गया है, लेकिन अवधारणा किसी भी समान API पर लागू होती है)
-- `aspose.html` पैकेज स्थापित (`pip install aspose-html`)
+- `aspose.html` पैकेज स्थापित (`pip install aspose-html-net`)
 - एक नमूना HTML फ़ाइल (हम इसे `sample.html` कहेंगे) जिसे आप किसी फ़ोल्डर में रख सकते हैं
 - आपका पसंदीदा टेक्स्ट एडिटर या IDE
 

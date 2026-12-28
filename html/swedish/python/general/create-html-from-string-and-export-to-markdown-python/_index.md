@@ -71,7 +71,7 @@ Att arbeta med HTML programmässigt är vanligt när man skrapar webb‑innehål
 Du kan installera Aspose.HTML‑paketet med:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Verifiera installationen genom att köra `python -c "import aspose.html"`; inget fel betyder att paketet är redo.

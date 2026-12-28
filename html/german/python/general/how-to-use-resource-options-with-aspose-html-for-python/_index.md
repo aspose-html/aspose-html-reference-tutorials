@@ -83,7 +83,7 @@ Keine externen Werkzeuge sind erforderlich, außer der Aspose.HTML für Python B
 ## Voraussetzungen
 
 * Python 3.8 oder höher installiert.
-* Aspose.HTML für Python Paket (`aspose-html`) installiert (`pip install aspose-html`).
+* Aspose.HTML für Python Paket (`aspose-html`) installiert (`pip install aspose-html-net`).
 * Eine Beispiel‑HTML‑Datei (z. B. `bigpage.html`), die verschachtelte Ressourcen enthält.
 * Grundlegende Kenntnisse der Python‑Syntax und objektorientierten Programmierung.
 

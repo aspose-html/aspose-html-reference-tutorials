@@ -52,7 +52,7 @@ Có đầy đủ các yêu cầu này sẽ đảm bảo mã chạy mà không c�
 ## Bước 1: Cài đặt gói Aspose.HTML
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Gói `aspose-html` cung cấp các lớp dùng để tải, cấu hình và lưu tài liệu. Cài đặt một lần sẽ đáp ứng mọi import sau này.
@@ -135,7 +135,7 @@ Mở `big_page.pdf` bằng bất kỳ trình xem PDF nào. Bạn sẽ thấy b�
 # -------------------------------------------------------------
 # Full example: limit resources while converting HTML to PDF
 # -------------------------------------------------------------
-# pip install aspose-html   # Run once before execution
+# pip install aspose-html-net   # Run once before execution
 # -------------------------------------------------------------
 
 from aspose.html import HTMLDocument

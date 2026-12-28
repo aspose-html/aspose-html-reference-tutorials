@@ -61,7 +61,7 @@ V tomto tutoriálu projdeme celý proces: načtení HTML souboru, nastavení kon
 
 > **Předpoklady**  
 > • Python 3.8+ nainstalovaný  
-> • balíček `aspose.html` (`pip install aspose-html`)  
+> • balíček `aspose.html` (`pip install aspose-html-net`)  
 > • Jednoduchý HTML soubor, který chcete převést (pojmenujeme ho `input.html`)  
 
 Pokud máte tyto základy pokryté, pojďme na to.

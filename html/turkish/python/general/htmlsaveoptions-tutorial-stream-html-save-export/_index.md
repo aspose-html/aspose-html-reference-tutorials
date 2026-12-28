@@ -55,7 +55,7 @@ Bu rehberde, `HTMLSaveOptions` sınıfını kullanarak *stream html save* ve *ex
 - `aspose.html` paketi (veya `HTMLSaveOptions`, `HTMLDocument` ve `ResourceHandlingOptions` sağlayan herhangi bir kütüphane). Şu komutla kurun:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - İşlemek istediğiniz büyük bir HTML dosyası (örnek `YOUR_DIRECTORY` adlı klasördeki `input.html` dosyasını kullanır).  

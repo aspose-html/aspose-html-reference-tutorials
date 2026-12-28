@@ -47,7 +47,7 @@ Ce tutoriel couvre tout ce que vous devez savoir : les imports requis, la cré
 Avant de commencer, assurez‑vous d’avoir :
 
 * Python 3.8 ou une version plus récente installé.
-* Le package **Aspose.HTML for Python via .NET** (`aspose.html`) installé (`pip install aspose-html`).
+* Le package **Aspose.HTML for Python via .NET** (`aspose.html`) installé (`pip install aspose-html-net`).
 * Une copie locale du fichier HTML que vous souhaitez charger (par ex., `large_page.html`).
 * Une connaissance de base de la gestion des exceptions en Python.
 
@@ -56,7 +56,7 @@ Avant de commencer, assurez‑vous d’avoir :
 Tout d’abord, installez la bibliothèque si ce n’est pas déjà fait :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Puis importez les classes que vous utiliserez. La classe `ResourceHandlingOptions` est la clé pour **limiter les ressources imbriquées**, tandis que `HTMLDocument` effectue le chargement proprement dit.

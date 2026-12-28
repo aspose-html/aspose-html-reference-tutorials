@@ -89,7 +89,7 @@ url: /th/python/general/aspose-html-license-tutorial-activate-aspose-html-in-pyt
 2. แพคเกจ **Aspose.HTML for Python via .NET** ติดตั้งแล้ว คุณสามารถติดตั้งได้ด้วย:
 
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 
 3. ไฟล์ลิขสิทธิ์ **Aspose.HTML** ที่ถูกต้อง (`license.lic`). หากยังไม่มี, ขอรับจากพอร์ทัลของ Aspose

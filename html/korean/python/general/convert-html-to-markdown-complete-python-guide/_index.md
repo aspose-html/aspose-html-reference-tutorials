@@ -64,7 +64,7 @@ HTML을 **어떻게 변환**하는지 궁금해 본 적 있나요? 중요한 링
 Aspose.HTML는 상용 라이브러리이지만, 대부분의 변환 작업에 완벽히 작동하는 무료 티어 NuGet/PyPI 패키지를 제공합니다.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 권한 오류가 발생하면 `--user`를 앞에 붙이거나 가상 환경 내에서 명령을 실행하세요. 설치가 완료되면 `aspose.html`에서 필요한 클래스를 직접 임포트할 수 있습니다.

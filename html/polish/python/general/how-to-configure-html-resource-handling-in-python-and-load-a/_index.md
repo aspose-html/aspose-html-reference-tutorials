@@ -44,7 +44,7 @@ Przetwarzanie HTML często wymaga zewnętrznych zasobów, takich jak obrazy, CSS
 Zanim rozpoczniesz, upewnij się, że masz:
 
 - Python 3.8 lub nowszy zainstalowany.
-- Pakiet `aspose.html` (instalacja za pomocą `pip install aspose-html`).
+- Pakiet `aspose.html` (instalacja za pomocą `pip install aspose-html-net`).
 - Plik wejściowy HTML znajdujący się w znanej lokalizacji (np. `YOUR_DIRECTORY/input.html`).
 
 Te wymagania zapewniają, że kod będzie działał bez dodatkowej konfiguracji.
@@ -167,7 +167,7 @@ Te warianty pozwalają precyzyjnie dostroić **konfigurację obsługi zasobów H
 
 ## Lista kontrolna rozwiązywania problemów
 
-- **ImportError** – Sprawdź, czy `aspose-html` jest zainstalowany (`pip install aspose-html`).
+- **ImportError** – Sprawdź, czy `aspose-html` jest zainstalowany (`pip install aspose-html-net`).
 - **FileNotFoundError** – Upewnij się, że `input_path` wskazuje istniejący plik.
 - **Nieoczekiwana utrata zasobów** – Jeśli zasoby znikają, zwiększ `max_handling_depth` lub włącz konkretne flagi `handle_*`.
 - **Obawy o wydajność** – Obniż głębokość lub wyłącz niepotrzebne obsługi (np. JavaScript), aby przyspieszyć przetwarzanie.

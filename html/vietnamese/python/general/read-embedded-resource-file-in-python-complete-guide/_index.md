@@ -27,7 +27,7 @@ schemas:
   steps:
   - name: Prerequisites
     text: '- Python 3.6+ (the code works on 3.8, 3.10, and even 3.11). - The `aspose.html`
-      package installed (`pip install aspose-html`). - A valid `license.lic` file
+      package installed (`pip install aspose-html-net`). - A valid `license.lic` file
       placed under `your_package/resources/`. - Basic familiarity with packaging a
       Python module (i.e., `setup.py` or `pyproject.toml`).'
   - name: Why `pkgutil.get_data`?
@@ -89,7 +89,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ cụ thể: t�
 ### Yêu Cầu Trước
 
 - Python 3.6+ (mã chạy trên 3.8, 3.10, và thậm chí 3.11).
-- Gói `aspose.html` đã được cài đặt (`pip install aspose-html`).
+- Gói `aspose.html` đã được cài đặt (`pip install aspose-html-net`).
 - Một tệp `license.lic` hợp lệ được đặt dưới `your_package/resources/`.
 - Kiến thức cơ bản về đóng gói một module Python (ví dụ, `setup.py` hoặc `pyproject.toml`).
 

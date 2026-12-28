@@ -39,7 +39,7 @@ HTML から PDF を作成する必要は、ウェブスタイルのコンテン�
 
 - Python 3.8+（コードは 3.10 以降でも動作します）  
 - 有効な Aspose.HTML for Python ライセンス、または無料評価キー  
-- `pip install aspose-html` で PyPI からライブラリを取得  
+- `pip install aspose-html-net` で PyPI からライブラリを取得  
 - 変換したいローカル HTML ファイル、HTML 文字列、または URL のいずれか  
 
 以上です—重いブラウザや Selenium は不要、純粋な Python だけで完結します。
@@ -49,7 +49,7 @@ HTML から PDF を作成する必要は、ウェブスタイルのコンテン�
 **create pdf from html** を実行する前に、ライブラリをインストールしてインポートする必要があります。ターミナルで次のコマンドを実行してください。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ライセンスファイルを持っている場合は、（例: プロジェクトのルート）アクセス可能な場所に配置し、早い段階で読み込んでおきます。

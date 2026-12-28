@@ -78,7 +78,7 @@ The good news? With a few lines of Python and Aspose.HTML you can transform any 
 If you already have those, great. If not, open your terminal and run:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 That single command fetches the **Aspose.HTML for Python via .NET** library, which does the heavy lifting behind the scenes.

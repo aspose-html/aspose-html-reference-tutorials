@@ -62,7 +62,7 @@ Licenciamento é a primeira barreira que você deve superar antes de usar os rec
 
 * Um arquivo de licença Aspose.HTML válido (`Aspose.HTML.Python.via.NET.lic`).  
 * Python 3.8 ou superior instalado em uma máquina que possua o runtime .NET (o tutorial assume .NET 6+).  
-* O pacote `aspose.html` instalado via `pip install aspose-html`.  
+* O pacote `aspose.html` instalado via `pip install aspose-html-net`.  
 * Familiaridade básica com importações em Python e tratamento de exceções.
 
 > **Dica profissional:** Mantenha o arquivo de licença fora do diretório de controle de versão para evitar a exposição acidental da chave.

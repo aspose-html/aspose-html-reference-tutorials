@@ -56,7 +56,7 @@ In questa guida percorreremo un esempio completo e eseguibile che mostra esattam
 - Il pacchetto `aspose.html` (o qualsiasi libreria che fornisce `HTMLSaveOptions`, `HTMLDocument` e `ResourceHandlingOptions`). Installalo con:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - Un file HTML di grandi dimensioni che desideri elaborare (l'esempio utilizza `input.html` in una cartella chiamata `YOUR_DIRECTORY`).  

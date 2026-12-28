@@ -72,7 +72,7 @@ url: /el/python/general/get-html-element-id-in-python-complete-guide/
 
 **Προαπαιτούμενα**  
 - Python 3.8+ εγκατεστημένο στον υπολογιστή σας.  
-- Το πακέτο `aspose-html` (εγκατάσταση μέσω `pip install aspose-html`).  
+- Το πακέτο `aspose-html` (εγκατάσταση μέσω `pip install aspose-html-net`).  
 - Βασική κατανόηση της δομής HTML—τίποτα περίπλοκο, μόνο ετικέτες και IDs.
 
 Αν είστε άνετοι με ένα τερματικό και μπορείτε να εκτελέσετε `pip`, είστε έτοιμοι. Ας βουτήξουμε.

@@ -83,7 +83,7 @@ Aspose ile ilgili önceden bir deneyim gerekmez; sadece temel Python bilgisi ve 
 İlk olarak, kütüphaneye ihtiyacınız var. Paket adı `aspose-html`. Bir terminal açın ve şu komutu çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro ipucu:** Bağımlılığın global site‑paketlerinizden izole kalması için bir sanal ortam (`python -m venv .venv`) kullanın.

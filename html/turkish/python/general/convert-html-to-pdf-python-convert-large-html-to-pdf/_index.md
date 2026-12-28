@@ -58,7 +58,7 @@ Başlamadan önce şunların yüklü olduğundan emin olun:
 
 - Python 3.8 veya daha yeni bir sürüm  
 - Aktif bir Aspose.HTML for Python lisansı (veya ücretsiz deneme)  
-- `aspose-html` paketi yüklü (`pip install aspose-html`)  
+- `aspose-html` paketi yüklü (`pip install aspose-html-net`)  
 - Dönüştürmek istediğiniz HTML dosyasını içeren bir klasör (ör. `big.html`)  
 
 Bu gereksinimler, kodun Windows, macOS veya Linux üzerinde ek yapılandırma olmadan çalışmasını sağlar.
@@ -69,7 +69,7 @@ Bu gereksinimler, kodun Windows, macOS veya Linux üzerinde ek yapılandırma ol
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the essential Aspose.HTML classes
 from aspose.html import Converter, HTMLDocument, ResourceHandlingOptions

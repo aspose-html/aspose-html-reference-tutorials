@@ -49,7 +49,7 @@ Praca z masywnymi źródłami HTML często wywołuje błędy głębokiej rekuren
 Wymagania wstępne:
 
 * Python 3.8 lub nowszy.  
-* Aspose.HTML dla Pythona via .NET (zainstaluj przy pomocy `pip install aspose-html`).  
+* Aspose.HTML dla Pythona via .NET (zainstaluj przy pomocy `pip install aspose-html-net`).  
 * Ważny plik licencji Aspose.HTML (opcjonalny, ale zalecany w produkcji).  
 
 ---

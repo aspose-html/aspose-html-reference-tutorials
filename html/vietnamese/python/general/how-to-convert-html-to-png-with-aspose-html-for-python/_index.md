@@ -75,7 +75,7 @@ Trước khi bắt đầu, hãy đảm bảo bạn có:
 Chạy lệnh sau trong terminal hoặc command prompt của bạn:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Gói này bao gồm các lớp `Converter`, `RasterImageSaveOptions` và `ImageFormat` mà bạn sẽ dùng để **chuyển đổi HTML sang PNG**.

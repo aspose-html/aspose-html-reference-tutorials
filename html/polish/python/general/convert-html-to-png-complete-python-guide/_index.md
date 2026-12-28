@@ -41,7 +41,7 @@ W tym samouczku przeprowadzimy Cię przez czysty, trzy‑krokowy skrypt w Python
 Zanim zaczniemy, upewnij się, że masz:
 
 - Python 3.8+ zainstalowany (kod działa na Windows, macOS i Linux)
-- pakiet `aspose.html` – możesz go zainstalować poleceniem `pip install aspose-html`
+- pakiet `aspose.html` – możesz go zainstalować poleceniem `pip install aspose-html-net`
 - prosty plik HTML, który chcesz przekonwertować (nazwijmy go `input.html`)
 
 Bez dodatkowych zależności systemowych, bez przeglądarek w trybie headless. Tylko czysty Python.

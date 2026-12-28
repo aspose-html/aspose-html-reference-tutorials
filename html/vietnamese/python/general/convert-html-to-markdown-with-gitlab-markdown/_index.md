@@ -55,7 +55,7 @@ Trong hướng dẫn này, chúng ta sẽ thực hiện một **quá trình chuy
 Đầu tiên, hãy lấy gói từ PyPI:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Sử dụng môi trường ảo (`python -m venv venv`) để cô lập các phụ thuộc. Điều này sẽ tiết kiệm rất nhiều rắc rối sau này.
@@ -125,7 +125,7 @@ Dưới đây là script hoàn chỉnh, tự chứa, bạn có thể đưa vào 
 #!/usr/bin/env python3
 """
 Convert HTML to Markdown with GitLab flavored markdown support.
-Requires: aspose-html (pip install aspose-html)
+Requires: aspose-html (pip install aspose-html-net)
 """
 
 import sys

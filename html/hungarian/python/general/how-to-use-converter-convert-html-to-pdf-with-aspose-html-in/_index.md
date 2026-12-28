@@ -50,13 +50,13 @@ Mielőtt belemerülnénk, győződj meg róla, hogy rendelkezel:
 
 * Python 3.8+ telepítve (a kód típusjelöléseket használ, de korábbi 3.x verziókon is működik).  
 * Aktív Aspose.HTML for Python licenc (elindíthatod egy ingyenes próbaidőszakkal).  
-* Az Aspose.HTML csomag telepítve a `pip install aspose-html` paranccsal.  
+* Az Aspose.HTML csomag telepítve a `pip install aspose-html-net` paranccsal.  
 * Egy helyi HTML fájl, amelyet konvertálni szeretnél (a példa a `huge_page.html`-t használja).  
 
 Ha még nem telepítetted a csomagot, futtasd:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ennyi—további semmi nem szükséges.

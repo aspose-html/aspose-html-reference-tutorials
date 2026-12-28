@@ -78,7 +78,7 @@ En este tutorial repasaremos todo lo que necesitas para poner en marcha tu **lic
 
 ## Requisitos previos
 
-- **Aspose.HTML for Python via .NET** instalado (`pip install aspose-html`).
+- **Aspose.HTML for Python via .NET** instalado (`pip install aspose-html-net`).
 - Un archivo de licencia **Aspose.HTML .NET** válido (`Aspose.HTML.Python.via.NET.lic`).
 - Tiempo de ejecución .NET compatible con el paquete (normalmente .NET 6+ en Windows, macOS o Linux).
 - Conocimientos básicos de Python y un IDE o editor de tu elección.

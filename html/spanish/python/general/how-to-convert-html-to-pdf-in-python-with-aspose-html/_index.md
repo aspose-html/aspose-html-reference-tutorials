@@ -51,7 +51,7 @@ Antes de comenzar, asegúrate de tener:
 * El paquete `aspose.html` instalado:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Tener todo esto garantiza que la conversión se ejecute sin errores en tiempo de ejecución.

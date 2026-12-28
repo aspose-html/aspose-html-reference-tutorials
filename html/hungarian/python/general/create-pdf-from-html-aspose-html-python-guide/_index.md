@@ -72,7 +72,7 @@ Ha egy hatalmas HTML‑jelentésre néztél, és azon tűnődtél, hogyan lehet 
 Először is szerezd be a könyvtárat a PyPI‑ról. Nyiss egy terminált és futtasd:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ha virtuális környezetet használsz (erősen ajánlott), aktiváld azt a telepítés előtt. Ez biztosítja, hogy a projekted rendezett maradjon, és ne ütközzön más csomagokkal.

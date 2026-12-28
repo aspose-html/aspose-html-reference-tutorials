@@ -77,7 +77,7 @@ Mielőtt elkezdené, győződjön meg róla, hogy rendelkezik a következőkkel:
 A könyvtár a PyPI‑n keresztül érhető el. Futtassa a következő parancsot a terminálban:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A telepítés letölti a platformhoz tartozó natív binárisokat, így nincs szükség további rendszer‑csomagokra.

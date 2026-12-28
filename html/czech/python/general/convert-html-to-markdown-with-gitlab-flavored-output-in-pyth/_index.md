@@ -65,7 +65,7 @@ Také se naučíte **jak převést HTML** s jemnou kontrolou nad zpracováním z
 ## Co budete potřebovat
 
 - Python 3.9 nebo novější  
-- `aspose-html` package (`pip install aspose-html`)  
+- `aspose-html` package (`pip install aspose-html-net`)  
 - Lokální soubor HTML (např. `large_page.html`), který chcete převést  
 
 Žádné další nástroje pro sestavení ani externí konvertory nejsou vyžadovány.

@@ -73,7 +73,7 @@ url: /th/python/general/limit-html-processing-depth-in-python-with-aspose-html/
 ไลบรารีนี้จัดจำหน่ายผ่าน PyPI ให้รันคำสั่งต่อไปนี้ในเทอร์มินัลของคุณ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 การติดตั้งจะดึงไบนารีเนทีฟหลักสำหรับแพลตฟอร์มปัจจุบัน ดังนั้นไม่จำเป็นต้องติดตั้งแพคเกจระบบเพิ่มเติม

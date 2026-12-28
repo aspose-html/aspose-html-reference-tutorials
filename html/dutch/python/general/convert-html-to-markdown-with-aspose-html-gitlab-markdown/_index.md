@@ -45,7 +45,7 @@ Veel ontwikkelaars automatiseren rapportgeneratie, documentatie‑pipelines of s
 ## Vereisten
 
 * Python 3.8 of nieuwer geïnstalleerd.
-* Het `aspose.html`‑pakket (`pip install aspose-html`).
+* Het `aspose.html`‑pakket (`pip install aspose-html-net`).
 * Toegang tot het HTML‑bestand dat je wilt verwerken.
 * Basiskennis van Python en HTML‑DOM‑manipulatie.
 

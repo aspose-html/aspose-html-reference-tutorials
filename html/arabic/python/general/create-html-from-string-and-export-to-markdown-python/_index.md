@@ -68,7 +68,7 @@ url: /ar/python/general/create-html-from-string-and-export-to-markdown-python/
 يمكنك تثبيت حزمة Aspose.HTML باستخدام:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة احترافية:** تحقق من التثبيت بتشغيل `python -c "import aspose.html"`؛ إذا لم يظهر أي خطأ فالحزمة جاهزة.

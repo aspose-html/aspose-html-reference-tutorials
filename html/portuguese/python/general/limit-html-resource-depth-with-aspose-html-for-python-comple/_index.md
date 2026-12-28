@@ -77,7 +77,7 @@ Neste tutorial, percorreremos os passos exatos para definir um **max handling de
 Se algum desses itens lhe for desconhecido, pause e obtenha o pacote oficial do Aspose.HTML para Python:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ---

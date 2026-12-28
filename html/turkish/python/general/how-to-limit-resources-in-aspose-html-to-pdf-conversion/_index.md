@@ -74,7 +74,7 @@ Bu öğreticide, **aspose html to pdf** dönüşümü gerçekleştirirken **kayn
 
 - Python 3.8+ yüklü (kod resmi Aspose.HTML for Python kütüphanesini kullanır).
 - Bir Aspose.HTML for Python lisansı veya geçerli bir değerlendirme anahtarı.
-- `aspose-html` paketi yüklü (`pip install aspose-html`).
+- `aspose-html` paketi yüklü (`pip install aspose-html-net`).
 - Dış CSS/JS/resimler referans eden bir örnek HTML dosyası (`complex_page.html`)—normalde derin kaynak yinelemesine neden olacak bir şey.
 
 Hepsi bu—ağır çerçeveler yok, Docker sihri yok. Sadece saf Python ve Aspose.
@@ -84,7 +84,7 @@ Hepsi bu—ağır çerçeveler yok, Docker sihri yok. Sadece saf Python ve Aspos
 İlk olarak, kütüphaneyi PyPI'dan alın. Bir terminal açın ve çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro ipucu:** Proje bağımlılıklarının düzenli kalması için sanal ortam (`python -m venv venv`) kullanın.

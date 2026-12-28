@@ -57,7 +57,7 @@ Prima di iniziare, assicurati di avere:
 Apri un terminale ed esegui il comando seguente:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Il wheel `aspose-html` include le librerie native necessarie per il rendering ad alta qualità, quindi non sono richieste dipendenze di sistema aggiuntive.

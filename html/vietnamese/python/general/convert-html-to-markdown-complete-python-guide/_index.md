@@ -64,7 +64,7 @@ Chúng tôi sẽ sử dụng thư viện mạnh mẽ Aspose.HTML for Python, cun
 Aspose.HTML là một thư viện thương mại, nhưng họ cung cấp gói NuGet/PyPI miễn phí phù hợp cho hầu hết các nhiệm vụ chuyển đổi.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Nếu bạn gặp lỗi quyền, hãy thêm `--user` vào trước hoặc chạy lệnh trong môi trường ảo của bạn. Sau khi cài đặt, bạn có thể nhập các lớp cần thiết trực tiếp từ `aspose.html`.

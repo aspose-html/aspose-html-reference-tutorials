@@ -82,7 +82,7 @@ Aspose के साथ कोई पूर्व अनुभव आवश्�
 सबसे पहले, आपको लाइब्रेरी चाहिए। पैकेज का नाम `aspose-html` है। टर्मिनल खोलें और चलाएँ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** एक वर्चुअल एनवायरनमेंट (`python -m venv .venv`) उपयोग करें ताकि निर्भरता आपके ग्लोबल site‑packages से अलग रहे।

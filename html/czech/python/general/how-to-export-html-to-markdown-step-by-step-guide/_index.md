@@ -30,7 +30,7 @@ schemas:
     text: '- Python 3.8 or newer installed on your machine. - A modest amount of familiarity
       with the command line. - The `aspose.html` (or similar) package that provides
       `HTMLDocument`, `MarkdownSaveOptions`, and `MarkdownFeatures`. If you don’t
-      have it yet, you can install it with `pip install aspose-html`.'
+      have it yet, you can install it with `pip install aspose-html-net`.'
   - name: Missing Source File
     text: 'If the source HTML file is missing, `HTMLDocument` throws a `FileNotFoundError`.
       Wrap the load step in a `try/except` block to give a friendly message:'
@@ -81,7 +81,7 @@ V tomto průvodci vám ukážeme praktický způsob, jak **převést html na mar
 
 - Python 3.8 nebo novější nainstalovaný na vašem počítači.
 - Základní znalost příkazové řádky.
-- Balíček `aspose.html` (nebo podobný), který poskytuje `HTMLDocument`, `MarkdownSaveOptions` a `MarkdownFeatures`. Pokud jej ještě nemáte, můžete jej nainstalovat pomocí `pip install aspose-html`.
+- Balíček `aspose.html` (nebo podobný), který poskytuje `HTMLDocument`, `MarkdownSaveOptions` a `MarkdownFeatures`. Pokud jej ještě nemáte, můžete jej nainstalovat pomocí `pip install aspose-html-net`.
 
 > **Pro tip:** Pokud používáte virtuální prostředí (vysoce doporučeno), aktivujte jej před instalací balíčku, aby byly vaše závislosti přehledné.
 
@@ -93,7 +93,7 @@ Nejprve si přidejme knihovnu. Níže uvedený příklad kódu ukazuje přesné 
 
 ```python
 # Install the library (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, MarkdownFeatures
 ```
@@ -181,7 +181,7 @@ Spojením všech částí získáte připravený skript, který zahrnuje instala
 # how_to_export_html.py – Export HTML to Markdown
 # -------------------------------------------------
 
-# pip install aspose-html   # Uncomment if needed
+# pip install aspose-html-net   # Uncomment if needed
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, MarkdownFeatures
 import sys

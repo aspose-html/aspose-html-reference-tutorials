@@ -64,7 +64,7 @@ Ebben a tutorialban megtanulja, **hogyan töltsön be HTML dokumentumfájlokat**
 Mielőtt elkezdené, győződjön meg róla, hogy rendelkezik a következőkkel:
 
 - Python 3.8 vagy újabb telepítve.
-- Az `aspose-html` csomag (telepítés: `pip install aspose-html`).
+- Az `aspose-html` csomag (telepítés: `pip install aspose-html-net`).
 - Egy helyi HTML fájl (például `big_page.html`), amelyet tesztelni szeretne.
 - Alapvető ismeretek Pythonról és a HTML erőforrás‑betöltésről.
 

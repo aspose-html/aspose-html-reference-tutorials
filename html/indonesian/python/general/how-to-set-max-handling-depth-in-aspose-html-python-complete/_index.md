@@ -76,7 +76,7 @@ Tidak diperlukan pengalaman sebelumnya dengan Aspose.HTML—hanya pengaturan Pyt
 ## Prasyarat
 
 1. Python 3.8 atau lebih baru terpasang di mesin Anda.  
-2. Paket Aspose.HTML untuk Python via .NET (`aspose-html`) terinstal (`pip install aspose-html`).  
+2. Paket Aspose.HTML untuk Python via .NET (`aspose-html`) terinstal (`pip install aspose-html-net`).  
 3. File HTML contoh (misalnya `big_page.html`) yang berisi sumber daya bersarang yang ingin Anda kendalikan.  
 
 Jika Anda sudah memiliki semua ini, bagus—mari kita mulai.

@@ -71,7 +71,7 @@ url: /el/python/general/how-to-limit-resources-in-aspose-html-python/
 - Το πακέτο `aspose-html` εγκατεστημένο:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Αν χρησιμοποιείτε εικονικό περιβάλλον (συνιστάται έντονα), ενεργοποιήστε το πρώτα—χωρίς προβλήματα.

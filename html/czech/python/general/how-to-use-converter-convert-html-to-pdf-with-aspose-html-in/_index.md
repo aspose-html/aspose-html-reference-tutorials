@@ -48,13 +48,13 @@ Než se ponoříme, ujistěte se, že máte:
 
 * Python 3.8+ nainstalovaný (kód používá typové nápovědy, ale funguje i na starších verzích 3.x).  
 * Aktivní licence Aspose.HTML pro Python (můžete začít s bezplatnou zkušební verzí).  
-* Balíček Aspose.HTML nainstalovaný pomocí `pip install aspose-html`.  
+* Balíček Aspose.HTML nainstalovaný pomocí `pip install aspose-html-net`.  
 * Lokální HTML soubor, který chcete převést (příklad používá `huge_page.html`).  
 
 Pokud jste ještě balíček nenainstalovali, spusťte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 To je vše—není potřeba nic dalšího.

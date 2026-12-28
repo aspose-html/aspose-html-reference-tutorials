@@ -68,7 +68,7 @@ url: /zh-hant/python/general/how-to-convert-html-to-markdown-with-python-complet
 * 需要轉換的輸入 HTML 檔案（例如 `input.html`）。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 將你的 HTML 檔案放在專屬的 `resources/` 資料夾中，以避免腳本在不同工作目錄執行時產生路徑相關的意外。

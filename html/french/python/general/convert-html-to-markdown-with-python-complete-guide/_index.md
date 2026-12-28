@@ -98,7 +98,7 @@ Avant de plonger dans le code, clarifions pourquoi vous pourriez préférer la v
 Tout d’abord, vous avez besoin de la **python html markdown library** qui alimente la conversion. Le paquet est distribué via `pip` et encapsule le moteur robuste Aspose.HTML .NET.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pourquoi cette étape est importante :** Sans la bibliothèque, vous devriez écrire votre propre analyseur HTML, ce qui est sujet aux erreurs et chronophage. Aspose gère les cas limites comme les tableaux imbriqués, les styles en ligne et les balises mal formées dès le départ.

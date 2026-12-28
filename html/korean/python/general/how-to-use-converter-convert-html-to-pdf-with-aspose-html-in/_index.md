@@ -48,13 +48,13 @@ url: /ko/python/general/how-to-use-converter-convert-html-to-pdf-with-aspose-htm
 
 * Python 3.8+ 설치 (코드에 타입 힌트가 사용되지만 이전 3.x 버전에서도 동작합니다).  
 * 활성화된 Aspose.HTML for Python 라이선스 (무료 체험판으로 시작할 수 있습니다).  
-* `pip install aspose-html` 명령으로 Aspose.HTML 패키지 설치.  
+* `pip install aspose-html-net` 명령으로 Aspose.HTML 패키지 설치.  
 * 변환하려는 로컬 HTML 파일 (`huge_page.html` 예시 사용).  
 
 아직 패키지를 설치하지 않으셨다면 다음을 실행하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 그게 전부—다른 준비물은 필요 없습니다.

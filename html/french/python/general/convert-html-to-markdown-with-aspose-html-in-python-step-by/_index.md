@@ -77,7 +77,7 @@ Avant de commencer, assurez‑vous d’avoir :
 
 1. Python 3.8 ou une version plus récente installé.  
 2. Une licence active d’Aspose.HTML pour Python (l’essai gratuit suffit pour la plupart des expériences).  
-3. `pip install aspose-html` exécuté dans votre environnement virtuel.  
+3. `pip install aspose-html-net` exécuté dans votre environnement virtuel.  
 4. Un fichier HTML que vous souhaitez transformer en Markdown (nous l’appellerons `article.html`).
 
 Si l’un de ces éléments manque, faites une pause maintenant et configurez‑le — sinon vous rencontrerez des erreurs d’importation plus tard.
@@ -87,7 +87,7 @@ Si l’un de ces éléments manque, faites une pause maintenant et configurez‑
 Première chose à faire. Récupérez la bibliothèque depuis PyPI et importez les classes dont nous aurons besoin.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

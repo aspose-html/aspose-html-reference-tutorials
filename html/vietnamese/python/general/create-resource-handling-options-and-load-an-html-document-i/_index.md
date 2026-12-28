@@ -61,7 +61,7 @@ Trong tutorial này bạn sẽ học **cách tải các tệp tài liệu HTML**
 Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 
 - Python 3.8 hoặc mới hơn được cài đặt.
-- Gói `aspose-html` (cài đặt bằng `pip install aspose-html`).
+- Gói `aspose-html` (cài đặt bằng `pip install aspose-html-net`).
 - Một tệp HTML cục bộ (ví dụ, `big_page.html`) mà bạn muốn thử nghiệm.
 - Kiến thức cơ bản về Python và việc tải tài nguyên HTML.
 

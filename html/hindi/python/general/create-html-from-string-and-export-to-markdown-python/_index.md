@@ -70,7 +70,7 @@ HTML के साथ प्रोग्रामेटिक रूप से �
 आप Aspose.HTML पैकेज को इस प्रकार इंस्टॉल कर सकते हैं:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** इंस्टॉलेशन की पुष्टि `python -c "import aspose.html"` चलाकर करें; यदि कोई त्रुटि नहीं आती तो पैकेज तैयार है।

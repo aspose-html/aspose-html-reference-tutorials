@@ -76,7 +76,7 @@ Aspose.HTML에 대한 사전 지식은 필요하지 않으며, Python 3이 설
 시작하기 전에 다음이 준비되어 있는지 확인하세요:
 
 * Python 3.8 이상 설치  
-* Aspose.HTML 패키지를 다운로드할 인터넷 연결 (`pip install aspose-html`)  
+* Aspose.HTML 패키지를 다운로드할 인터넷 연결 (`pip install aspose-html-net`)  
 * 변환하려는 HTML 파일 (예: `sample.html`)  
 
 많은 파일을 처리할 계획이라면 코드를 함수나 CLI 스크립트로 감싸는 것을 고려하세요—이 튜토리얼은 이해를 돕기 위해 단일 변환에 초점을 맞춥니다.
@@ -88,7 +88,7 @@ Aspose.HTML에 대한 사전 지식은 필요하지 않으며, Python 3이 설
 변환 API는 `aspose.html` 패키지에 포함되어 있습니다. 한 번 설치한 뒤 사용할 클래스를 import 합니다.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python

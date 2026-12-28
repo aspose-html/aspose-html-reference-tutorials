@@ -70,7 +70,7 @@ Bekerja dengan HTML secara programatik umum saat melakukan scraping konten web, 
 Anda dapat menginstal paket Aspose.HTML dengan:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Verifikasi instalasi dengan menjalankan `python -c "import aspose.html"`; tidak ada error berarti paket siap.

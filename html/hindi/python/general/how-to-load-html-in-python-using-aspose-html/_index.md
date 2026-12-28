@@ -52,7 +52,7 @@ HTML फ़ाइलों को पढ़ना डेटा‑स्क्र
 इससे पहले कि आप **load html file python** कर सकें, PyPI से आधिकारिक पैकेज स्थापित करें:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** निर्भरताओं को अलग रखने के लिए एक वर्चुअल एनवायरनमेंट (`python -m venv .venv`) का उपयोग करें।

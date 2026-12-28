@@ -70,7 +70,7 @@ url: /el/python/general/how-to-generate-pdf-from-html-in-python-with-aspose-html
 Το Aspose.HTML για Python διανέμεται μέσω PyPI. Εγκαταστήστε το με `pip`:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Το πακέτο περιλαμβάνει το module `aspose.html` και όλα τα εγγενή δυαδικά αρχεία που απαιτούνται για την απόδοση. Η εγκατάσταση μία φορά αρκεί για κάθε έργο που στοχεύει στον ίδιο διερμηνέα Python.

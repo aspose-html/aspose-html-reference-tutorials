@@ -54,7 +54,7 @@ url: /hi/python/general/how-to-load-license-in-aspose-html-python-complete-step-
 
 ## आपको क्या चाहिए
 
-- **Aspose.HTML for Python via .NET** स्थापित हो (`pip install aspose-html-python-via-net`)।  
+- **Aspose.HTML for Python via .NET** स्थापित हो (`pip install aspose-html-net`)।  
 - एक वैध **Aspose.HTML लाइसेंस फ़ाइल** (`Aspose.HTML.Python.via.NET.lic`)।  
 - Python 3.8+ (आपके प्रोजेक्ट के समान संस्करण)।  
 - आपके OS (Windows, macOS, या Linux) पर पर्यावरण चर सेट करने की पहुँच।  

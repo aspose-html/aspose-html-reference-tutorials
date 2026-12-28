@@ -94,7 +94,7 @@ Mielőtt a kódba merülnél, győződj meg róla, hogy a következők rendelkez
 Ha valamelyik hiányzik, futtasd a következőt a terminálodban:
 
 ```bash
-python -m pip install aspose-html
+python -m pip install aspose-html-net
 ```
 
 > **Pro tipp:** Használj virtuális környezetet (`python -m venv venv`), hogy a függőségek izoláltak maradjanak.

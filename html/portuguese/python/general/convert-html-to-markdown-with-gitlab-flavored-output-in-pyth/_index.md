@@ -66,7 +66,7 @@ Você também aprenderá **como converter HTML** com controle granular sobre o t
 ## O que você precisará
 
 - Python 3.9 ou superior  
-- Pacote `aspose-html` (`pip install aspose-html`)  
+- Pacote `aspose-html` (`pip install aspose-html-net`)  
 - Um arquivo HTML local (por exemplo, `large_page.html`) que você deseja transformar  
 
 Nenhuma ferramenta de compilação adicional ou conversor externo é necessário.

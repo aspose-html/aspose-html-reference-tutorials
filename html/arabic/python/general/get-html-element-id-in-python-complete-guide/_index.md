@@ -70,7 +70,7 @@ url: /ar/python/general/get-html-element-id-in-python-complete-guide/
 
 **المتطلبات المسبقة**  
 - Python 3.8+ مثبت على جهازك.  
-- حزمة `aspose-html` (تثبيت عبر `pip install aspose-html`).  
+- حزمة `aspose-html` (تثبيت عبر `pip install aspose-html-net`).  
 - فهم أساسي لبنية HTML — لا شيء معقد، مجرد وسوم ومعرفات.
 
 إذا كنت مرتاحًا مع الطرفية وتستطيع تشغيل `pip`, فأنت جاهز. لنبدأ.

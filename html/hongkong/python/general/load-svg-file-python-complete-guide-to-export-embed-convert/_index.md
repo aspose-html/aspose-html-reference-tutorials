@@ -51,7 +51,7 @@ url: /zh-hant/python/general/load-svg-file-python-complete-guide-to-export-embed
 ### 前置條件
 
 - Python 3.8 或更新版本。
-- `aspose.html` 套件（透過 `pip install aspose-html` 安裝）。
+- `aspose.html` 套件（透過 `pip install aspose-html-net` 安裝）。
 - 可寫入的資料夾（在程式碼中將 `YOUR_DIRECTORY` 替換為實際路徑）。
 
 如果你已具備上述條件，讓我們開始吧。

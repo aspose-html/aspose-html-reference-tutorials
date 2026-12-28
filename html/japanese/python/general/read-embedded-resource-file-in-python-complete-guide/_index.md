@@ -27,7 +27,7 @@ schemas:
   steps:
   - name: Prerequisites
     text: '- Python 3.6+ (the code works on 3.8, 3.10, and even 3.11). - The `aspose.html`
-      package installed (`pip install aspose-html`). - A valid `license.lic` file
+      package installed (`pip install aspose-html-net`). - A valid `license.lic` file
       placed under `your_package/resources/`. - Basic familiarity with packaging a
       Python module (i.e., `setup.py` or `pyproject.toml`).'
   - name: Why `pkgutil.get_data`?
@@ -89,7 +89,7 @@ Pythonで **埋め込みリソースファイルを読む** 必要があった�
 ### 前提条件
 
 - Python 3.6+（コードは 3.8、3.10、さらには 3.11 でも動作します）
-- `aspose.html` パッケージがインストール済み（`pip install aspose-html`）
+- `aspose.html` パッケージがインストール済み（`pip install aspose-html-net`）
 - 有効な `license.lic` ファイルを `your_package/resources/` 配下に配置
 - `setup.py` または `pyproject.toml` を用いた Python モジュールのパッケージ化に関する基本的な知識
 

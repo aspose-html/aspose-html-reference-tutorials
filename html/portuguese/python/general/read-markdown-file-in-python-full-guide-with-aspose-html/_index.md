@@ -82,7 +82,7 @@ Ao final, você terá um trecho reutilizável que pode inserir em qualquer proje
 Primeiro de tudo: você precisa do pacote Aspose.HTML. Ele é distribuído via PyPI, então um único comando `pip` resolve.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Dica profissional:** Se você estiver usando um ambiente virtual (altamente recomendado), ative‑o antes de executar o comando de instalação. Isso mantém seu Python global organizado.

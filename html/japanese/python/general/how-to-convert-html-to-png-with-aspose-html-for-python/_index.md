@@ -72,7 +72,7 @@ HTML を PNG に変換することは、Web ベースのチャートをレポー
 ターミナルまたはコマンドプロンプトで以下のコマンドを実行します。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 このパッケージには、**HTML を PNG に変換** するために使用する `Converter`、`RasterImageSaveOptions`、`ImageFormat` クラスが含まれています。

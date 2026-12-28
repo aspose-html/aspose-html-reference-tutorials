@@ -88,7 +88,7 @@ HTML을 **Markdown으로 변환**하면서 이미지나 스타일이 손실되�
 ```bash
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** `requirements.txt`에 의존성을 기록해 두면 나중에 환경을 쉽게 재현할 수 있습니다:

@@ -74,7 +74,7 @@ Ebben az útmutatóban egy teljes, futtatható példán keresztül mutatjuk be, 
 Először is. Ha még nem tetted, szerezd be a csomagot a PyPI‑ról:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 **Pro tipp:** Használj virtuális környezetet (`python -m venv venv`), hogy a függőségek izoláltak maradjanak. Ez megakadályozza a verzióütközéseket, különösen ha több PDF‑könyvtárat is használsz.

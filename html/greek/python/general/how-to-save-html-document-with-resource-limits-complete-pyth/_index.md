@@ -84,7 +84,7 @@ url: /el/python/general/how-to-save-html-document-with-resource-limits-complete-
 ### Προαπαιτούμενα
 
 - Python 3.8 ή νεότερη έκδοση εγκατεστημένη.  
-- Πακέτο Aspose.HTML για Python (`pip install aspose-html`).  
+- Πακέτο Aspose.HTML για Python (`pip install aspose-html-net`).  
 - Τοπικό αντίγραφο του HTML αρχείου που θέλετε να επεξεργαστείτε (π.χ., `big_site.html`).  
 - Βασική εξοικείωση με scripting σε Python (δεν απαιτείται προχωρημένη γνώση).
 
@@ -227,7 +227,7 @@ Saved limited HTML to 'YOUR_DIRECTORY/big_site_limited.html' with max depth 3.
 | **Κυκλικές εισαγωγές** | Το CSS A εισάγει το B, το οποίο ξανά εισάγει το A, δημιουργώντας άπειρο βρόχο. | Το Aspose.HTML ανιχνεύει κύκλους, αλλά ο ορισμός χαμηλού `max_handling_depth` (π.χ., 2) αποτρέπει την ατέρμονη επεξεργασία. |
 | **Τεράστιες ενσωματωμένες εικόνες** | Αν ενεργοποιήσετε `opts.embed_images = True`, μεγάλες εικόνες αυξάνουν το μέγεθος του αρχείου. | Σμικρύνετε ή συμπιέστε τις εικόνες πριν τις ενσωματώσετε, ή κρατήστε τις εξωτερικές. |
 | **Λανθασμένοι διαχωριστές διαδρομής** | Χρήση των backslashes των Windows (`\`) χωρίς raw strings προκαλεί σφάλματα χαρακτήρων διαφυγής. | Χρησιμοποιήστε raw strings (`r"C:\path\file.html"`) ή μπροστινά slash (`/`). |
-| **Ασυμφωνία εκδόσεων** | Παλαιότερες εκδόσεις του Aspose.HTML δεν διαθέτουν το `max_handling_depth`. | Αναβαθμίστε με `pip install --upgrade aspose-html`. |
+| **Ασυμφωνία εκδόσεων** | Παλαιότερες εκδόσεις του Aspose.HTML δεν διαθέτουν το `max_handling_depth`. | Αναβαθμίστε με `pip install --upgrade aspose-html-net`. |
 
 ### Πότε να Αυξήσετε το `max_handling_depth`
 

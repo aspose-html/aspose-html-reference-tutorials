@@ -99,7 +99,7 @@ Om någon av dessa låter obekant, skumma bara igenom första steget – vi täc
 Det första du behöver är Aspose.HTML‑biblioteket. Det är en kommersiell produkt, men den erbjuder ett gratis **utvärderingsläge** som fungerar perfekt för lärande och prototypframtagning.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Proffstips:** Om du arbetar i ett virtuellt miljö (starkt rekommenderat), aktivera den innan du kör kommandot. Detta håller dina beroenden isolerade och undviker versionskonflikter.

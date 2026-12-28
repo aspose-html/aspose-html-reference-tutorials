@@ -68,7 +68,7 @@ Sebelum kita mulai, pastikan Anda memiliki:
 Hal pertama yang harus dilakukan—mari pasang perpustakaan di mesin Anda.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Sekarang impor kelas `Converter` dalam skrip Anda.

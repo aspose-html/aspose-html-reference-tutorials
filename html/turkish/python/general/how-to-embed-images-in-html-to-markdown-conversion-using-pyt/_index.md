@@ -67,7 +67,7 @@ Görüntüleri Base64 olarak gömmek, dış dosya bağımlılıklarını ortadan
 
 > **Önkoşullar**  
 > • Python 3.8+ yüklü  
-> • `aspose.html` paketi (`pip install aspose-html`)  
+> • `aspose.html` paketi (`pip install aspose-html-net`)  
 > • En az bir `<img>` etiketi içeren yerel bir HTML dosyası (`sample.html`)  
 
 Bu rehberin sonunda `embedded_images.md` adlı bir dosya üreten bir betiği çalıştırabilecek durumdasınız; bu Markdown dosyası, her görüntüyü zaten Base64 veri URI'si olarak gömülü şekilde içerir.

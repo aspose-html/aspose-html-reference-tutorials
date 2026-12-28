@@ -74,7 +74,7 @@ Provedeme instalaci knihovny, nastavení Git‑flavored markdown a spuštění p
 Aspose.HTML poskytuje třídu `Converter` a `MarkdownSaveOptions`, které jsou použity v příkladu.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Balíček obsahuje všechny nativní binární soubory, takže nejsou vyžadovány žádné další systémové knihovny.

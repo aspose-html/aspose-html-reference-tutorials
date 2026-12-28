@@ -88,7 +88,7 @@ Först och främst. Vi behöver Aspose.HTML‑biblioteket som driver konverterin
 ```bash
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Behåll dina beroenden i en `requirements.txt` så att du kan återskapa miljön senare:

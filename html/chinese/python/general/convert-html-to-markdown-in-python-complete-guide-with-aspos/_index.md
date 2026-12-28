@@ -62,7 +62,7 @@ url: /zh/python/general/convert-html-to-markdown-in-python-complete-guide-with-a
 - 有效的 Aspose.HTML for Python 许可证（或免费试用）。使用以下方式安装包：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - 一个示例 HTML 文件（`sample.html`），放置在已知目录中，例如 `YOUR_DIRECTORY/`。

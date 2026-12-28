@@ -79,7 +79,7 @@ Berita baiknya? Dengan beberapa baris Python dan Aspose.HTML Anda dapat mengubah
 Jika Anda sudah memiliki semua itu, bagus. Jika belum, buka terminal Anda dan jalankan:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Perintah tunggal itu mengunduh perpustakaan **Aspose.HTML for Python via .NET**, yang melakukan pekerjaan berat di balik layar.
