@@ -125,8 +125,7 @@ Att ange en virtuell skärmstorlek möjliggör att media‑queries (t.ex. `@medi
 `HtmlLoadOptions`‑klassen är Aspose.HTML:s konfigurationsobjekt som specificerar virtuella skärmdimensioner, enhets‑DPI och andra laddningsbeteenden.  
 `Size` representerar bredd och höjd i CSS‑pixlar för den virtuella skärmen.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -141,7 +140,6 @@ public class SandboxDemo {
         // setDeviceDpi – typical desktop DPI (96 is the default for most monitors)
         loadOptions.setDeviceDpi(96);
 ```
-```
 
 **Varför detta är viktigt:**  
 En virtuell skärmstorlek på 1280 × 720 px emulerar en typisk laptop‑display, vilket säkerställer att responsiva layouter renderas korrekt. Att sätta `deviceDpi` till 300 dpi ger högupplöst output som är lämplig för utskriftsklara PDF‑filer.
@@ -150,11 +148,9 @@ En virtuell skärmstorlek på 1280 × 720 px emulerar en typisk laptop‑d
 
 `Document`‑klassen representerar ett enskilt HTML‑dokument i minnet.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 2️⃣ Load the HTML file with the options we just set.
         Document document = new Document("YOUR_DIRECTORY/responsive.html", loadOptions);
-```
 ```
 
 Om filen inte kan hittas kastar Aspose `FileNotFoundException`. I produktionskod bör du fånga detta undantag och eventuellt falla tillbaka på en inbäddad HTML‑sträng.
@@ -163,13 +159,11 @@ Om filen inte kan hittas kastar Aspose `FileNotFoundException`. I produktionskod
 
 Du kan ändra DPI eller skärmstorlek före den första renderingen, men alla ändringar efter att `Document` har skapats kräver att dokumentet laddas om eftersom inställningarna blir oföränderliga.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 3️⃣ Adjust DPI for a high‑resolution render (optional).
         loadOptions.setDeviceDpi(300);   // 300 DPI is common for print‑ready images
         // 4️⃣ Change screen size for a mobile layout test.
         loadOptions.setScreenSize(new Size(375, 667)); // iPhone X viewport
-```
 ```
 
 För ultra‑höguppslösta PDF‑filer, öka DPI till 600 dpi; för web‑förhandsgranskningsbilder räcker 96 dpi.
@@ -179,8 +173,7 @@ För ultra‑höguppslösta PDF‑filer, öka DPI till 600 dpi; för web‑fö
 `Element.getComputedStyle()` returnerar ett `ComputedStyle`‑objekt som innehåller de slutgiltiga, kaskad‑upplösta CSS‑värdena för elementet.  
 `Element` representerar ett HTML‑element i DOM och tillhandahåller metoder för att komma åt dess beräknade stil.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 5️⃣ Retrieve the <body> element.
         Element bodyElement = document.getBody();
 
@@ -190,22 +183,18 @@ För ultra‑höguppslösta PDF‑filer, öka DPI till 600 dpi; för web‑fö
     }
 }
 ```
-```
 
 När `responsive.html` innehåller `body { background: #ff5722; }` kommer konsolen att skriva ut RGBA‑representationen av den färgen.
 
 ```text
-// Placeholder for code block – original tutorial uses ```
 Computed background color: rgba(255,87,34,1)
-```
 ```
 
 ### Steg 5: rendera dokumentet till PDF
 
 Slutligen konverteras det in‑memory HTML‑dokumentet till PDF med hjälp av `PdfSaveOptions`‑klassen.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -233,7 +222,6 @@ public class SandboxDemo {
                 bodyElement.getComputedStyle().getBackgroundColor());
     }
 }
-```
 ```
 
 Den genererade PDF‑filen kommer att bevara den exakta bakgrundsfärgen, layouten och högupplösta grafik som definieras av DPI‑inställningen.

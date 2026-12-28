@@ -121,8 +121,7 @@ url: /zh/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-col
 `HtmlLoadOptions` 类是 Aspose.HTML 的配置对象，用于指定虚拟屏幕尺寸、设备 DPI 以及其他加载行为。  
 `Size` 表示虚拟屏幕的宽度和高度（单位为 CSS 像素）。
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -137,7 +136,6 @@ public class SandboxDemo {
         // setDeviceDpi – typical desktop DPI (96 is the default for most monitors)
         loadOptions.setDeviceDpi(96);
 ```
-```
 
 **为什么这很重要：**  
 1280 × 720 px 的虚拟屏幕尺寸模拟了典型的笔记本显示器，确保响应式布局能够正确渲染。将 `deviceDpi` 设置为 300 dpi 可生成适合打印的高清输出。
@@ -146,11 +144,9 @@ public class SandboxDemo {
 
 `Document` 类表示内存中的单个 HTML 文档。
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 2️⃣ 使用刚才设置的选项加载 HTML 文件。
         Document document = new Document("YOUR_DIRECTORY/responsive.html", loadOptions);
-```
 ```
 
 如果找不到文件，Aspose 会抛出 `FileNotFoundException`。在生产代码中应捕获此异常，并可选择回退到内联 HTML 字符串。
@@ -159,13 +155,11 @@ public class SandboxDemo {
 
 您可以在首次渲染前修改 DPI 或屏幕尺寸，但在 `Document` 创建后任何更改都需要重新加载文档，因为设置此时已不可变。
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 3️⃣ 为高分辨率渲染调整 DPI（可选）。
         loadOptions.setDeviceDpi(300);   // 300 DPI 是打印就绪图像的常用值
         // 4️⃣ 更改屏幕尺寸以测试移动布局。
         loadOptions.setScreenSize(new Size(375, 667)); // iPhone X 视口
-```
 ```
 
 对于超高分辨率 PDF，可将 DPI 提升至 600 dpi；对于网页预览图像，96 dpi 已足够。
@@ -175,8 +169,7 @@ public class SandboxDemo {
 `Element.getComputedStyle()` 返回一个 `ComputedStyle` 对象，包含该元素最终的、层叠解析后的 CSS 值。  
 `Element` 代表 DOM 中的 HTML 元素，并提供访问其计算样式的方法。
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 5️⃣ 获取 <body> 元素。
         Element bodyElement = document.getBody();
 
@@ -186,22 +179,18 @@ public class SandboxDemo {
     }
 }
 ```
-```
 
 当 `responsive.html` 包含 `body { background: #ff5722; }` 时，控制台将输出该颜色的 RGBA 表示。
 
 ```text
-// Placeholder for code block – original tutorial uses ```
 Computed background color: rgba(255,87,34,1)
-```
 ```
 
 ### 步骤 5：将文档渲染为 PDF
 
 最后，使用 `PdfSaveOptions` 类将内存中的 HTML 文档转换为 PDF。
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -229,7 +218,6 @@ public class SandboxDemo {
                 bodyElement.getComputedStyle().getBackgroundColor());
     }
 }
-```
 ```
 
 输出的 PDF 将保留精确的背景颜色、布局以及由 DPI 设置决定的高分辨率图形。

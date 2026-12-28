@@ -123,8 +123,7 @@ Setting a virtual screen size enables media queries (e.g., `@media (max-width: 6
 The `HtmlLoadOptions` class is Aspose.HTML’s configuration object that specifies virtual screen dimensions, device DPI, and other loading behaviors.  
 `Size` represents the width and height in CSS pixels for the virtual screen.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -139,7 +138,6 @@ public class SandboxDemo {
         // setDeviceDpi – typical desktop DPI (96 is the default for most monitors)
         loadOptions.setDeviceDpi(96);
 ```
-```
 
 **ทำไมเรื่องนี้สำคัญ:**  
 A virtual screen size of 1280 × 720 px emulates a typical laptop display, ensuring responsive layouts render correctly. Setting `deviceDpi` to 300 dpi yields high‑definition output suitable for print‑ready PDFs.
@@ -148,11 +146,9 @@ A virtual screen size of 1280 × 720 px emulates a typical laptop display,
 
 The `Document` class represents a single HTML document in memory.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 2️⃣ Load the HTML file with the options we just set.
         Document document = new Document("YOUR_DIRECTORY/responsive.html", loadOptions);
-```
 ```
 
 If the file cannot be located, Aspose throws `FileNotFoundException`. In production code you should catch this exception and optionally fall back to an inline HTML string.
@@ -161,13 +157,11 @@ If the file cannot be located, Aspose throws `FileNotFoundException`. In product
 
 You can modify DPI or screen size before the first render, but any change after the `Document` is created requires re‑loading the document because the settings become immutable.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 3️⃣ Adjust DPI for a high‑resolution render (optional).
         loadOptions.setDeviceDpi(300);   // 300 DPI is common for print‑ready images
         // 4️⃣ Change screen size for a mobile layout test.
         loadOptions.setScreenSize(new Size(375, 667)); // iPhone X viewport
-```
 ```
 
 For ultra‑high‑resolution PDFs, increase DPI to 600 dpi; for web‑preview images, 96 dpi is sufficient.
@@ -177,8 +171,7 @@ For ultra‑high‑resolution PDFs, increase DPI to 600 dpi; for web‑preview
 `Element.getComputedStyle()` returns a `ComputedStyle` object that contains the final, cascade‑resolved CSS values for the element.  
 `Element` represents an HTML element in the DOM and provides methods to access its computed style.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 5️⃣ Retrieve the <body> element.
         Element bodyElement = document.getBody();
 
@@ -188,22 +181,18 @@ For ultra‑high‑resolution PDFs, increase DPI to 600 dpi; for web‑preview
     }
 }
 ```
-```
 
 When `responsive.html` contains `body { background: #ff5722; }`, the console will output the RGBA representation of that color.
 
 ```text
-// Placeholder for code block – original tutorial uses ```
 Computed background color: rgba(255,87,34,1)
-```
 ```
 
 ### ขั้นตอน 5: แปลงเอกสารเป็น PDF
 
 Finally, convert the in‑memory HTML document to PDF using the `PdfSaveOptions` class.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -231,7 +220,6 @@ public class SandboxDemo {
                 bodyElement.getComputedStyle().getBackgroundColor());
     }
 }
-```
 ```
 
 The output PDF will preserve the exact background color, layout, and high‑resolution graphics defined by the DPI setting.

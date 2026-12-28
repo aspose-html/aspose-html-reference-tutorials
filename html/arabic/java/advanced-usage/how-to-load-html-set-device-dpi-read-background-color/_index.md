@@ -120,8 +120,7 @@ url: /ar/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-col
 فئة `HtmlLoadOptions` هي كائن التكوين الخاص بـ Aspose.HTML الذي يحدد أبعاد الشاشة الافتراضية، DPI الجهاز، وسلوكيات التحميل الأخرى.  
 `Size` تمثل العرض والارتفاع بوحدات بكسل CSS للشاشة الافتراضية.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -136,7 +135,6 @@ public class SandboxDemo {
         // setDeviceDpi – DPI سطح المكتب النموذجي (96 هو الافتراضي لمعظم الشاشات)
         loadOptions.setDeviceDpi(96);
 ```
-```
 
 **لماذا هذا مهم:**  
 حجم شاشة افتراضية 1280 × 720 px يحاكي شاشة لابتوب نموذجية، مما يضمن عرض تخطيطات الاستجابة بشكل صحيح. تعيين `deviceDpi` إلى 300 dpi ينتج مخرجات عالية الدقة مناسبة لملفات PDF الجاهزة للطباعة.
@@ -145,11 +143,9 @@ public class SandboxDemo {
 
 فئة `Document` تمثل مستند HTML واحد في الذاكرة.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 2️⃣ تحميل ملف HTML باستخدام الخيارات التي تم تعيينها للتو.
         Document document = new Document("YOUR_DIRECTORY/responsive.html", loadOptions);
-```
 ```
 
 إذا تعذر العثور على الملف، تقوم Aspose بإلقاء استثناء `FileNotFoundException`. في كود الإنتاج يجب عليك التقاط هذا الاستثناء واللجوء اختياريًا إلى سلسلة HTML داخلية.
@@ -158,13 +154,11 @@ public class SandboxDemo {
 
 يمكنك تعديل DPI أو حجم الشاشة قبل العرض الأول، لكن أي تغيير بعد إنشاء `Document` يتطلب إعادة تحميل المستند لأن الإعدادات تصبح غير قابلة للتغيير.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 3️⃣ تعديل DPI لتصوير عالي الدقة (اختياري).
         loadOptions.setDeviceDpi(300);   // 300 DPI شائع للصور الجاهزة للطباعة
         // 4️⃣ تغيير حجم الشاشة لاختبار تخطيط الجوال.
         loadOptions.setScreenSize(new Size(375, 667)); // iPhone X viewport
-```
 ```
 
 لملفات PDF ذات الدقة الفائقة، زد DPI إلى 600 dpi؛ ولصور معاينة الويب، 96 dpi كافية.
@@ -174,8 +168,7 @@ public class SandboxDemo {
 `Element.getComputedStyle()` تُعيد كائن `ComputedStyle` الذي يحتوي على قيم CSS النهائية التي تم حلها وفقًا للانحدار للعنصر.  
 `Element` يمثل عنصر HTML في DOM ويوفر طرقًا للوصول إلى نمطه المحسوب.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 5️⃣ استرجاع عنصر <body>.
         Element bodyElement = document.getBody();
 
@@ -185,22 +178,18 @@ public class SandboxDemo {
     }
 }
 ```
-```
 
 عندما يحتوي `responsive.html` على `body { background: #ff5722; }`، سيطبع الطرفية تمثيل RGBA لهذا اللون.
 
 ```text
-// Placeholder for code block – original tutorial uses ```
 لون الخلفية المحسوب: rgba(255,87,34,1)
-```
 ```
 
 ### الخطوة 5: تحويل المستند إلى PDF
 
 أخيرًا، قم بتحويل مستند HTML الموجود في الذاكرة إلى PDF باستخدام فئة `PdfSaveOptions`.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -228,7 +217,6 @@ public class SandboxDemo {
                 bodyElement.getComputedStyle().getBackgroundColor());
     }
 }
-```
 ```
 
 سيحافظ ملف PDF الناتج على لون الخلفية الدقيق، التخطيط، والرسومات عالية الدقة المحددة بإعداد DPI.

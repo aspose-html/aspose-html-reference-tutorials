@@ -123,8 +123,7 @@ url: /el/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-col
 Η κλάση `HtmlLoadOptions` είναι το αντικείμενο διαμόρφωσης του Aspose.HTML που καθορίζει τις διαστάσεις του εικονικού screen, το DPI της συσκευής και άλλες συμπεριφορές φόρτωσης.  
 `Size` αντιπροσωπεύει το πλάτος και το ύψος σε CSS pixel για τον εικονικό screen.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -139,7 +138,6 @@ public class SandboxDemo {
         // setDeviceDpi – typical desktop DPI (96 is the default for most monitors)
         loadOptions.setDeviceDpi(96);
 ```
-```
 
 **Γιατί είναι σημαντικό:**  
 Ένα εικονικό μέγεθος οθόνης 1280 × 720 px προσομοιώνει μια τυπική οθόνη laptop, εξασφαλίζοντας ότι οι responsive διατάξεις αποδίδονται σωστά. Ο ορισμός `deviceDpi` σε 300 dpi παράγει υψηλής ανάλυσης έξοδο κατάλληλη για εκτυπώσεις PDF.
@@ -148,11 +146,9 @@ public class SandboxDemo {
 
 Η κλάση `Document` αντιπροσωπεύει ένα μοναδικό έγγραφο HTML στη μνήμη.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 2️⃣ Load the HTML file with the options we just set.
         Document document = new Document("YOUR_DIRECTORY/responsive.html", loadOptions);
-```
 ```
 
 Αν το αρχείο δεν μπορεί να βρεθεί, το Aspose ρίχνει `FileNotFoundException`. Σε κώδικα παραγωγής θα πρέπει να πιάσετε αυτήν την εξαίρεση και ενδεχομένως να επιστρέψετε σε μια ενσωματωμένη συμβολοσειρά HTML.
@@ -161,13 +157,11 @@ public class SandboxDemo {
 
 Μπορείτε να τροποποιήσετε DPI ή μέγεθος οθόνης πριν από την πρώτη απόδοση, αλλά οποιαδήποτε αλλαγή μετά τη δημιουργία του `Document` απαιτεί επαναφόρτωση του εγγράφου επειδή οι ρυθμίσεις γίνονται αμετάβλητες.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 3️⃣ Adjust DPI for a high‑resolution render (optional).
         loadOptions.setDeviceDpi(300);   // 300 DPI is common for print‑ready images
         // 4️⃣ Change screen size for a mobile layout test.
         loadOptions.setScreenSize(new Size(375, 667)); // iPhone X viewport
-```
 ```
 
 Για ultra‑high‑resolution PDFs, αυξήστε το DPI σε 600 dpi· για εικόνες προεπισκόπησης web, 96 dpi είναι επαρκές.
@@ -177,8 +171,7 @@ public class SandboxDemo {
 `Element.getComputedStyle()` επιστρέφει ένα αντικείμενο `ComputedStyle` που περιέχει τις τελικές, cascade‑επιλυμένες τιμές CSS για το στοιχείο.  
 `Element` αντιπροσωπεύει ένα στοιχείο HTML στο DOM και παρέχει μεθόδους πρόσβασης στο υπολογισμένο στυλ του.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 5️⃣ Retrieve the <body> element.
         Element bodyElement = document.getBody();
 
@@ -188,22 +181,18 @@ public class SandboxDemo {
     }
 }
 ```
-```
 
 Όταν το `responsive.html` περιέχει `body { background: #ff5722; }`, η κονσόλα θα εμφανίσει την αναπαράσταση RGBA εκείνου του χρώματος.
 
 ```text
-// Placeholder for code block – original tutorial uses ```
 Computed background color: rgba(255,87,34,1)
-```
 ```
 
 ### Βήμα 5: απόδοση του εγγράφου σε PDF
 
 Τέλος, μετατρέψτε το HTML έγγραφο στη μνήμη σε PDF χρησιμοποιώντας την κλάση `PdfSaveOptions`.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -231,7 +220,6 @@ public class SandboxDemo {
                 bodyElement.getComputedStyle().getBackgroundColor());
     }
 }
-```
 ```
 
 Το παραγόμενο PDF θα διατηρήσει το ακριβές χρώμα φόντου, τη διάταξη και τα γραφικά υψηλής ανάλυσης που ορίζονται από τη ρύθμιση DPI.

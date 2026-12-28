@@ -125,8 +125,7 @@ Ustawienie wirtualnego rozmiaru ekranu umożliwia działanie zapytań medialnych
 Klasa `HtmlLoadOptions` jest obiektem konfiguracyjnym Aspose.HTML, który określa wirtualne wymiary ekranu, DPI urządzenia oraz inne zachowania ładowania.  
 `Size` reprezentuje szerokość i wysokość w pikselach CSS dla wirtualnego ekranu.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -141,7 +140,6 @@ public class SandboxDemo {
         // setDeviceDpi – typical desktop DPI (96 is the default for most monitors)
         loadOptions.setDeviceDpi(96);
 ```
-```
 
 **Dlaczego to ma znaczenie:**  
 Wirtualny rozmiar ekranu 1280 × 720 px emuluje typowy wyświetlacz laptopa, zapewniając prawidłowe renderowanie responsywnych układów. Ustawienie `deviceDpi` na 300 dpi daje wyjście w wysokiej rozdzielczości, odpowiednie do PDF‑ów gotowych do druku.
@@ -150,11 +148,9 @@ Wirtualny rozmiar ekranu 1280 × 720 px emuluje typowy wyświetlacz laptop
 
 Klasa `Document` reprezentuje pojedynczy dokument HTML w pamięci.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 2️⃣ Load the HTML file with the options we just set.
         Document document = new Document("YOUR_DIRECTORY/responsive.html", loadOptions);
-```
 ```
 
 Jeśli plik nie może zostać znaleziony, Aspose zgłasza `FileNotFoundException`. W kodzie produkcyjnym powinieneś przechwycić ten wyjątek i opcjonalnie przejść do wbudowanego łańcucha HTML.
@@ -163,13 +159,11 @@ Jeśli plik nie może zostać znaleziony, Aspose zgłasza `FileNotFoundException
 
 Możesz zmodyfikować DPI lub rozmiar ekranu przed pierwszym renderowaniem, ale każda zmiana po utworzeniu obiektu `Document` wymaga ponownego załadowania dokumentu, ponieważ ustawienia stają się niezmienne.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 3️⃣ Adjust DPI for a high‑resolution render (optional).
         loadOptions.setDeviceDpi(300);   // 300 DPI is common for print‑ready images
         // 4️⃣ Change screen size for a mobile layout test.
         loadOptions.setScreenSize(new Size(375, 667)); // iPhone X viewport
-```
 ```
 
 Dla ultra‑wysokiej rozdzielczości PDF‑ów zwiększ DPI do 600 dpi; dla obrazów podglądu webowego 96 dpi jest wystarczające.
@@ -179,8 +173,7 @@ Dla ultra‑wysokiej rozdzielczości PDF‑ów zwiększ DPI do 600 dpi; dla ob
 `Element.getComputedStyle()` zwraca obiekt `ComputedStyle`, który zawiera ostateczne, po kaskadzie rozwiązane wartości CSS dla elementu.  
 `Element` reprezentuje element HTML w DOM i udostępnia metody do dostępu do jego obliczonego stylu.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 5️⃣ Retrieve the <body> element.
         Element bodyElement = document.getBody();
 
@@ -190,22 +183,18 @@ Dla ultra‑wysokiej rozdzielczości PDF‑ów zwiększ DPI do 600 dpi; dla ob
     }
 }
 ```
-```
 
 Gdy `responsive.html` zawiera `body { background: #ff5722; }`, konsola wyświetli reprezentację RGBA tego koloru.
 
 ```text
-// Placeholder for code block – original tutorial uses ```
 Computed background color: rgba(255,87,34,1)
-```
 ```
 
 ### Krok 5: renderuj dokument do PDF
 
 Na koniec, skonwertuj pamięciowy dokument HTML do PDF przy użyciu klasy `PdfSaveOptions`.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -233,7 +222,6 @@ public class SandboxDemo {
                 bodyElement.getComputedStyle().getBackgroundColor());
     }
 }
-```
 ```
 
 Wygenerowany PDF zachowa dokładny kolor tła, układ oraz grafikę wysokiej rozdzielczości określoną przez ustawienie DPI.

@@ -125,8 +125,7 @@ Sanal ekran boyutu ayarlamak, medya sorgularının (ör. `@media (max-width: 600
 `HtmlLoadOptions` sınıfı, sanal ekran boyutlarını, cihaz DPI'sını ve diğer yükleme davranışlarını belirten Aspose.HTML yapılandırma nesnesidir.  
 `Size`, sanal ekran için CSS piksel cinsinden genişlik ve yüksekliği temsil eder.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -141,7 +140,6 @@ public class SandboxDemo {
         // setDeviceDpi – typical desktop DPI (96 is the default for most monitors)
         loadOptions.setDeviceDpi(96);
 ```
-```
 
 **Neden önemlidir:**  
 1280 × 720 px sanal ekran boyutu, tipik bir laptop ekranını taklit eder ve duyarlı düzenlerin doğru render edilmesini sağlar. `deviceDpi`'yi 300 dpi olarak ayarlamak, baskıya hazır PDF'ler için uygun yüksek tanımlı çıktı verir.
@@ -150,11 +148,9 @@ public class SandboxDemo {
 
 `Document` sınıfı, bellekte tek bir HTML belgesini temsil eder.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 2️⃣ Load the HTML file with the options we just set.
         Document document = new Document("YOUR_DIRECTORY/responsive.html", loadOptions);
-```
 ```
 
 Dosya bulunamazsa, Aspose `FileNotFoundException` hatası fırlatır. Üretim kodunda bu istisna yakalanmalı ve isteğe bağlı olarak satır içi bir HTML dizesine geri dönülmelidir.
@@ -163,13 +159,11 @@ Dosya bulunamazsa, Aspose `FileNotFoundException` hatası fırlatır. Üretim ko
 
 İlk render'den önce DPI veya ekran boyutunu değiştirebilirsiniz, ancak `Document` oluşturulduktan sonra yapılan herhangi bir değişiklik, ayarların değişmez olması nedeniyle belgeyi yeniden yüklemeyi gerektirir.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 3️⃣ Adjust DPI for a high‑resolution render (optional).
         loadOptions.setDeviceDpi(300);   // 300 DPI is common for print‑ready images
         // 4️⃣ Change screen size for a mobile layout test.
         loadOptions.setScreenSize(new Size(375, 667)); // iPhone X viewport
-```
 ```
 
 Ultra‑yüksek çözünürlüklü PDF'ler için DPI'yi 600 dpi'ye yükseltin; web‑önizleme görüntüleri için 96 dpi yeterlidir.
@@ -179,8 +173,7 @@ Ultra‑yüksek çözünürlüklü PDF'ler için DPI'yi 600 dpi'ye yükseltin;
 `Element.getComputedStyle()` öğe için son, kademeli olarak çözümlenmiş CSS değerlerini içeren bir `ComputedStyle` nesnesi döndürür.  
 `Element`, DOM'daki bir HTML öğesini temsil eder ve hesaplanmış stiline erişim sağlayan yöntemler sunar.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 5️⃣ Retrieve the <body> element.
         Element bodyElement = document.getBody();
 
@@ -190,22 +183,18 @@ Ultra‑yüksek çözünürlüklü PDF'ler için DPI'yi 600 dpi'ye yükseltin;
     }
 }
 ```
-```
 
 `responsive.html` dosyasında `body { background: #ff5722; }` bulunduğunda, konsol bu rengin RGBA temsilini çıktılar.
 
 ```text
-// Placeholder for code block – original tutorial uses ```
 Computed background color: rgba(255,87,34,1)
-```
 ```
 
 ### Adım 5: Belgeyi PDF'ye render edin
 
 Son olarak, bellekteki HTML belgesini `PdfSaveOptions` sınıfını kullanarak PDF'ye dönüştürün.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -233,7 +222,6 @@ public class SandboxDemo {
                 bodyElement.getComputedStyle().getBackgroundColor());
     }
 }
-```
 ```
 
 Çıktı PDF, DPI ayarıyla tanımlanan tam arka plan rengini, düzeni ve yüksek çözünürlüklü grafikleri koruyacaktır.

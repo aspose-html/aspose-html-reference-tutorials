@@ -125,8 +125,7 @@ Tải HTML của bạn bằng `HtmlLoadOptions`, cấu hình DPI và kích thư�
 Lớp `HtmlLoadOptions` là đối tượng cấu hình của Aspose.HTML, xác định kích thước màn hình ảo, DPI thiết bị và các hành vi tải khác.  
 `Size` đại diện cho chiều rộng và chiều cao tính bằng pixel CSS cho màn hình ảo.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -141,7 +140,6 @@ public class SandboxDemo {
         // setDeviceDpi – typical desktop DPI (96 is the default for most monitors)
         loadOptions.setDeviceDpi(96);
 ```
-```
 
 **Tại sao điều này quan trọng:**  
 Kích thước màn hình ảo 1280 × 720 px mô phỏng màn hình laptop tiêu chuẩn, đảm bảo bố cục đáp ứng được render đúng. Đặt `deviceDpi` thành 300 dpi tạo ra đầu ra độ nét cao phù hợp cho PDF sẵn sàng in.
@@ -150,11 +148,9 @@ Kích thước màn hình ảo 1280 × 720 px mô phỏng màn hình lapto
 
 Lớp `Document` đại diện cho một tài liệu HTML duy nhất trong bộ nhớ.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 2️⃣ Load the HTML file with the options we just set.
         Document document = new Document("YOUR_DIRECTORY/responsive.html", loadOptions);
-```
 ```
 
 Nếu không tìm thấy tệp, Aspose sẽ ném `FileNotFoundException`. Trong mã sản xuất, bạn nên bắt ngoại lệ này và tùy chọn quay lại một chuỗi HTML nội tuyến.
@@ -163,13 +159,11 @@ Nếu không tìm thấy tệp, Aspose sẽ ném `FileNotFoundException`. Trong 
 
 Bạn có thể thay đổi DPI hoặc kích thước màn hình trước lần render đầu tiên, nhưng bất kỳ thay đổi nào sau khi `Document` được tạo đều yêu cầu tải lại tài liệu vì các cài đặt trở nên bất biến.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 3️⃣ Adjust DPI for a high‑resolution render (optional).
         loadOptions.setDeviceDpi(300);   // 300 DPI is common for print‑ready images
         // 4️⃣ Change screen size for a mobile layout test.
         loadOptions.setScreenSize(new Size(375, 667)); // iPhone X viewport
-```
 ```
 
 Đối với PDF siêu độ phân giải cao, tăng DPI lên 600 dpi; đối với ảnh xem trước trên web, 96 dpi là đủ.
@@ -179,8 +173,7 @@ Bạn có thể thay đổi DPI hoặc kích thước màn hình trước lần 
 `Element.getComputedStyle()` trả về một đối tượng `ComputedStyle` chứa các giá trị CSS cuối cùng, đã được giải quyết theo cascade cho phần tử.  
 `Element` đại diện cho một phần tử HTML trong DOM và cung cấp các phương thức để truy cập kiểu đã tính toán của nó.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 5️⃣ Retrieve the <body> element.
         Element bodyElement = document.getBody();
 
@@ -190,22 +183,18 @@ Bạn có thể thay đổi DPI hoặc kích thước màn hình trước lần 
     }
 }
 ```
-```
 
 Khi `responsive.html` chứa `body { background: #ff5722; }`, console sẽ in ra biểu diễn RGBA của màu đó.
 
 ```text
-// Placeholder for code block – original tutorial uses ```
 Computed background color: rgba(255,87,34,1)
-```
 ```
 
 ### Bước 5: render tài liệu thành PDF
 
 Cuối cùng, chuyển đổi tài liệu HTML trong bộ nhớ sang PDF bằng lớp `PdfSaveOptions`.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -233,7 +222,6 @@ public class SandboxDemo {
                 bodyElement.getComputedStyle().getBackgroundColor());
     }
 }
-```
 ```
 
 PDF đầu ra sẽ giữ nguyên màu nền chính xác, bố cục và đồ họa độ phân giải cao được định nghĩa bởi cài đặt DPI.

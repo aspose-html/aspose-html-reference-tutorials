@@ -125,8 +125,7 @@ Mengatur ukuran layar virtual memungkinkan media query (misalnya, `@media (max-w
 Kelas `HtmlLoadOptions` adalah objek konfigurasi Aspose.HTML yang menentukan dimensi layar virtual, DPI perangkat, dan perilaku pemuatan lainnya.  
 `Size` mewakili lebar dan tinggi dalam piksel CSS untuk layar virtual.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -141,7 +140,6 @@ public class SandboxDemo {
         // setDeviceDpi – typical desktop DPI (96 is the default for most monitors)
         loadOptions.setDeviceDpi(96);
 ```
-```
 
 **Mengapa ini penting:**  
 Ukuran layar virtual 1280 × 720 px meniru tampilan laptop tipikal, memastikan tata letak responsif dirender dengan benar. Mengatur `deviceDpi` ke 300 dpi menghasilkan output definisi tinggi yang cocok untuk PDF siap cetak.
@@ -150,11 +148,9 @@ Ukuran layar virtual 1280 × 720 px meniru tampilan laptop tipikal, memast
 
 Kelas `Document` mewakili satu dokumen HTML dalam memori.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 2️⃣ Load the HTML file with the options we just set.
         Document document = new Document("YOUR_DIRECTORY/responsive.html", loadOptions);
-```
 ```
 
 Jika file tidak dapat ditemukan, Aspose akan melempar `FileNotFoundException`. Dalam kode produksi Anda harus menangkap pengecualian ini dan opsional kembali ke string HTML inline.
@@ -163,13 +159,11 @@ Jika file tidak dapat ditemukan, Aspose akan melempar `FileNotFoundException`. D
 
 Anda dapat mengubah DPI atau ukuran layar sebelum render pertama, tetapi setiap perubahan setelah `Document` dibuat memerlukan pemuatan ulang dokumen karena pengaturan menjadi tidak dapat diubah.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 3️⃣ Adjust DPI for a high‑resolution render (optional).
         loadOptions.setDeviceDpi(300);   // 300 DPI is common for print‑ready images
         // 4️⃣ Change screen size for a mobile layout test.
         loadOptions.setScreenSize(new Size(375, 667)); // iPhone X viewport
-```
 ```
 
 Untuk PDF ultra‑beresolusi tinggi, tingkatkan DPI menjadi 600 dpi; untuk gambar pratinjau web, 96 dpi sudah cukup.
@@ -179,8 +173,7 @@ Untuk PDF ultra‑beresolusi tinggi, tingkatkan DPI menjadi 600 dpi; untuk gam
 `Element.getComputedStyle()` mengembalikan objek `ComputedStyle` yang berisi nilai CSS akhir yang telah diselesaikan cascade untuk elemen tersebut.  
 `Element` mewakili elemen HTML dalam DOM dan menyediakan metode untuk mengakses gaya terhitungnya.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 5️⃣ Retrieve the <body> element.
         Element bodyElement = document.getBody();
 
@@ -190,22 +183,18 @@ Untuk PDF ultra‑beresolusi tinggi, tingkatkan DPI menjadi 600 dpi; untuk gam
     }
 }
 ```
-```
 
 Ketika `responsive.html` berisi `body { background: #ff5722; }`, konsol akan menampilkan representasi RGBA dari warna tersebut.
 
 ```text
-// Placeholder for code block – original tutorial uses ```
 Computed background color: rgba(255,87,34,1)
-```
 ```
 
 ### Langkah 5: render dokumen ke PDF
 
 Akhirnya, konversi dokumen HTML dalam memori ke PDF menggunakan kelas `PdfSaveOptions`.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -233,7 +222,6 @@ public class SandboxDemo {
                 bodyElement.getComputedStyle().getBackgroundColor());
     }
 }
-```
 ```
 
 PDF output akan mempertahankan warna latar belakang yang tepat, tata letak, dan grafik beresolusi tinggi yang ditentukan oleh pengaturan DPI.

@@ -125,8 +125,7 @@ A virtuális képernyőméret beállítása lehetővé teszi a média lekérdez�
 A `HtmlLoadOptions` osztály az Aspose.HTML konfigurációs objektuma, amely a virtuális képernyő méreteit, az eszköz DPI-jét és egyéb betöltési viselkedéseket határozza meg.  
 A `Size` a virtuális képernyő szélességét és magasságát CSS pixelben reprezentálja.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -141,7 +140,6 @@ public class SandboxDemo {
         // setDeviceDpi – typical desktop DPI (96 is the default for most monitors)
         loadOptions.setDeviceDpi(96);
 ```
-```
 
 **Miért fontos:**  
 A 1280 × 720 px virtuális képernyőméret egy tipikus laptop kijelzőt emulál, biztosítva, hogy a reszponzív elrendezések helyesen renderelődjenek. A `deviceDpi` 300 dpi-re állítása magas felbontású kimenetet eredményez, amely alkalmas nyomtatásra kész PDF-ekhez.
@@ -150,11 +148,9 @@ A 1280 × 720 px virtuális képernyőméret egy tipikus laptop kijelzőt 
 
 A `Document` osztály egyetlen HTML dokumentumot reprezentál a memóriában.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 2️⃣ Load the HTML file with the options we just set.
         Document document = new Document("YOUR_DIRECTORY/responsive.html", loadOptions);
-```
 ```
 
 Ha a fájl nem található, az Aspose `FileNotFoundException`-t dob. Éles kódban ezt a kivételt le kell kezelni, és opcionálisan vissza kell térni egy beágyazott HTML karakterláncra.
@@ -163,13 +159,11 @@ Ha a fájl nem található, az Aspose `FileNotFoundException`-t dob. Éles kódb
 
 Módosíthatja a DPI-t vagy a képernyőméretet az első renderelés előtt, de a `Document` létrehozása után bármely változtatás újratöltést igényel, mivel a beállítások immutábilisak.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 3️⃣ Adjust DPI for a high‑resolution render (optional).
         loadOptions.setDeviceDpi(300);   // 300 DPI is common for print‑ready images
         // 4️⃣ Change screen size for a mobile layout test.
         loadOptions.setScreenSize(new Size(375, 667)); // iPhone X viewport
-```
 ```
 
 Ultra‑magas felbontású PDF-ekhez növelje a DPI-t 600 dpi-re; web‑előnézeti képekhez a 96 dpi elegendő.
@@ -179,8 +173,7 @@ Ultra‑magas felbontású PDF-ekhez növelje a DPI-t 600 dpi-re; web‑előn�
 `Element.getComputedStyle()` egy `ComputedStyle` objektumot ad vissza, amely a végső, kaszkád‑feloldott CSS értékeket tartalmazza az elemhez.  
 Az `Element` egy HTML elemet képvisel a DOM-ban, és módszereket biztosít a számított stílus eléréséhez.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 5️⃣ Retrieve the <body> element.
         Element bodyElement = document.getBody();
 
@@ -190,22 +183,18 @@ Az `Element` egy HTML elemet képvisel a DOM-ban, és módszereket biztosít a s
     }
 }
 ```
-```
 
 Ha a `responsive.html` tartalmazza a `body { background: #ff5722; }` szabályt, a konzol az adott szín RGBA ábrázolását fogja kiírni.
 
 ```text
-// Placeholder for code block – original tutorial uses ```
 Computed background color: rgba(255,87,34,1)
-```
 ```
 
 ### 5. lépés: a dokumentum PDF-be renderelése
 
 Végül konvertálja a memóriában lévő HTML dokumentumot PDF-be a `PdfSaveOptions` osztály segítségével.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -233,7 +222,6 @@ public class SandboxDemo {
                 bodyElement.getComputedStyle().getBackgroundColor());
     }
 }
-```
 ```
 
 A kimeneti PDF megőrzi a pontos háttérszínt, az elrendezést és a DPI beállítás által meghatározott magas felbontású grafikákat.
