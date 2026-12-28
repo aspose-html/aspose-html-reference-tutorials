@@ -212,5 +212,3 @@ Megmutattuk, **hogyan konvertáljunk HTML-t WebP-re** Java‑ban a kezdetektől 
 Készen állsz a következő kihívásra? Próbáld meg egy egész HTML könyvtár konvertálását, kísérletezz különböző `quality` szintekkel, vagy kombináld a kimenetet egy PDF generátorral automatizált jelentéskészítéshez. A határ csak a képzeleted, ha az **HTML‑ról képre konvertálást** a Java ökoszisztémával ötvözöd.
 
 Ha hasznosnak találtad ezt az útmutatót, nyugodtan oszd meg, csillagozd meg a repót, vagy hagyj megjegyzést a saját tippjeiddel. Boldog kódolást!
-
-![Hogyan konvertáljunk HTML-t WebP-re példa](placeholder-image.png "Hogyan konvertáljunk HTML-t WebP-re")

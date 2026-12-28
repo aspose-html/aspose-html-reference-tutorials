@@ -155,8 +155,6 @@ Blok kodu na początku już realizuje te pięć kroków, więc możesz go skopio
 
 Po uruchomieniu programu powinieneś zobaczyć plik o nazwie `hinted.png` w folderze projektu. Obraz będzie miał wymiary 800 × 200 px, a zdanie *„Hinted text looks sharper on Linux.”* zostanie wyrenderowane w czystym, antyaliasowanym stylu. Porównaj go z wersją renderowaną z `UseAntialiasing = false`; różnica jest widoczna szczególnie przy ukośnych kreskach i małych rozmiarach czcionki.
 
-![Przykład włączenia antyaliasingu](placeholder.png)
-
 *Powyższy zrzut ekranu (placeholder) ilustruje wygładzone krawędzie, które uzyskasz, gdy włączysz antyaliasing i hinting.*
 
 ## Zakończenie

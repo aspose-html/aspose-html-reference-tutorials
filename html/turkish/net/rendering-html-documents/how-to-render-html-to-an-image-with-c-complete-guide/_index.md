@@ -320,5 +320,3 @@ Sonraki adımlar? `WebFontStyle.Bold`'ı `Italic` ya da özel bir font ailesiyle
 Got more questions about HTML rendering, antialiasing tricks, or ZIP packaging? Leave a comment, and happy coding! 
 
 HTML renderlama, antialiasing ipuçları ya da ZIP paketleme hakkında daha fazla sorunuz mu var? Yorum bırakın, iyi kodlamalar!
-
-![How to render html example](image-placeholder.png "How to render html example – rendered PNG with antialiasing and bold text")

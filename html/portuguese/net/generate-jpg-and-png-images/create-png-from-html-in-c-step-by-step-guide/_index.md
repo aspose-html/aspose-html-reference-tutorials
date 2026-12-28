@@ -47,8 +47,6 @@ dotnet add package Aspose.HTML
 
 É isso—nenhum binário nativo extra ou instalação de sistema necessária.
 
-![Imagem PNG resultante que foi criada a partir de HTML – criar png a partir de html](placeholder.png "Imagem PNG resultante que foi criada a partir de HTML – criar png a partir de html")
-
 *(texto alternativo: “Imagem PNG resultante que foi criada a partir de HTML – criar png a partir de html”)*
 
 ## Etapa 1 – Carregar o Documento HTML (criar PNG a partir de HTML)

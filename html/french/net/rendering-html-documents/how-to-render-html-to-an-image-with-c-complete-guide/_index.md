@@ -225,5 +225,3 @@ Nous avons couvert **comment rendre du HTML** en image avec C#, démontré **l�
 Prochaines étapes ? Essayez de remplacer `WebFontStyle.Bold` par `Italic` ou une famille de polices personnalisée, expérimentez avec différentes combinaisons `Width`/`Height`, ou intégrez ce pipeline dans un endpoint ASP.NET Core qui renvoie des PNG à la demande. Le ciel est la limite.
 
 Vous avez d’autres questions sur le rendu HTML, les astuces d’anticrénelage, ou le packaging ZIP ? Laissez un commentaire, et bon codage ! 
-
-![How to render html example](image-placeholder.png "How to render html example – rendered PNG with antialiasing and bold text")

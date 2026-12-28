@@ -207,5 +207,3 @@ var doc = new HTMLDocument(htmlContent, new Uri("file:///C:/MyProject/"));
 接下來，你可以嘗試加入自訂字型、從相同 HTML 產生多頁 PDF，或將此邏輯整合到 ASP.NET Core API，讓它即時提供 PNG。可能性無限，而你在此建立的基礎將在未來的專案中大放異彩。
 
 有其他問題嗎？歡迎留言、試玩各種設定，祝開發順利！
-
-![create png from html example](placeholder-image.png "create png from html")

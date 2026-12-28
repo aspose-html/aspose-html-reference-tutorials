@@ -153,8 +153,6 @@ java -cp ".:path/to/aspose-html.jar" TextSearchDemo
 
 ## ملخص بصري
 
-![count html characters example](placeholder-image.png){alt="count html characters example"}
-
 الرسم البياني (نموذج) يوضح التدفق: **تحميل → استخراج → عد → بحث → استرجاع الفهرس**. إنه نموذج ذهني مفيد عندما تشرح العملية لزملائك.
 
 ## الخلاصة

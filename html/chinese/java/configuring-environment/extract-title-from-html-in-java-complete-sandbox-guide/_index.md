@@ -36,8 +36,6 @@ url: /zh/java/configuring-environment/extract-title-from-html-in-java-complete-s
 
 ---
 
-![在 Java 沙箱中提取 HTML 标题](image-placeholder.png "使用 Java 沙箱提取 HTML 标题")
-
 ## 概述：在提取 HTML 标题时使用 Sandbox 的重要性
 
 可以把 sandbox 想象成 HTML 页面的小型围栏游乐场。  

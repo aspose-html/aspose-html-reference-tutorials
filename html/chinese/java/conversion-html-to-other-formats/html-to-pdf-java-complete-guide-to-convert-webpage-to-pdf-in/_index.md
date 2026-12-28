@@ -62,7 +62,6 @@ url: /zh/java/conversion-html-to-other-formats/html-to-pdf-java-complete-guide-t
 
 ---
 
-![Diagram of html to pdf java conversion flow](image-placeholder.png "html to pdf java conversion flow")
 *Alt text: 图示 html to pdf java 转换流程，从源 HTML 文件到生成的 PDF 文档。*
 
 ## 前置条件

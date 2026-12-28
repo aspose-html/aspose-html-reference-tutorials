@@ -144,6 +144,4 @@ Denemeler yapmaktan çekinmeyin—web küçük resimleri için 72 DPI, büyük
 
 ---
 
-![dpi ayarlama](placeholder-image.png "Java dönüşüm iş akışında DPI ayarlama illüstrasyonu")
-
 ---

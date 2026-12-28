@@ -37,8 +37,6 @@ V tomto tutoriálu vám ukážeme neomylný způsob, jak **extrahovat titulek z 
 
 ---
 
-![Extrahování titulu z HTML sandbox](image-placeholder.png "Extrahování titulu z HTML pomocí Java sandboxu")
-
 ## Přehled: Proč je sandbox důležitý při extrahování titulu z HTML
 
 Představte si sandbox jako malý, oplocený hřiště pro HTML stránku.  

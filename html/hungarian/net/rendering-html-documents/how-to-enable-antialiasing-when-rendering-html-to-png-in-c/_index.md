@@ -155,8 +155,6 @@ A fenti kódrészlet már követi ezt az öt lépést, így szó szerint kimáso
 
 A program futtatása után a projekt mappádban egy `hinted.png` nevű fájlt kell látnod. A kép 800 × 200 px méretű lesz, a *„Hinted text looks sharper on Linux.”* mondattal, tiszta, antialiasinggal ellátott stílusban renderelve. Hasonlítsd össze egy `UseAntialiasing = false` beállítással renderelt verzióval; a különbség különösen látható átlós vonalak és kis betűméretek esetén.
 
-![Antialiasing engedélyezésének példája](placeholder.png)
-
 *A fenti képernyőkép (helyőrző) szemlélteti a sima éleket, amelyeket az antialiasing és a hinting bekapcsolásakor kapsz.*
 
 ## Következtetés

@@ -296,5 +296,3 @@ pdfSaveOptions.PageSetup = new PageSetup
 Στη συνέχεια, μπορείτε να εξερευνήσετε **πώς να μετατρέψετε HTML σε PDF** με προσαρμοσμένες κεφαλίδες/υποσέλιδα, ή να εμβαθύνετε στο **save HTML as PDF** διατηρώντας τους υπερσυνδέσμους. Και τα δύο θέματα επεκτείνονται φυσικά από ό,τι κάναμε εδώ, και η ίδια βιβλιοθήκη κάνει αυτές τις επεκτάσεις παιχνιδάκι.
 
 Έχετε περισσότερες ερωτήσεις; Αφήστε ένα σχόλιο, πειραματιστείτε με τις επιλογές, και καλή προγραμματιστική! 
-
-![Diagram showing the flow from HTML file → Aspose.HTML engine → PDF file (create pdf from html)](image-placeholder.png "Create PDF from HTML conversion flow")

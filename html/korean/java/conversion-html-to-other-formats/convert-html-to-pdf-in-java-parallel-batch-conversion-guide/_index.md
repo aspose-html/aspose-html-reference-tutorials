@@ -46,8 +46,6 @@ url: /ko/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-paral
 
 Aspose.HTML for Java JAR 외에 외부 빌드 도구는 필요 없으며, 코드는 JDK 8+ 런타임에서 실행됩니다.
 
-![convert html to pdf illustration](placeholder-image.jpg){alt="HTML을 PDF로 변환 예시"}
-
 ## 단계 1: 고정 크기 스레드 풀 생성 (fixed thread pool java)
 
 먼저 필요한 것은 변환 작업을 동시에 실행할 작업자 스레드 풀입니다. `Executors.newFixedThreadPool`을 사용하면 예측 가능한 스레드 수를 얻을 수 있어 CPU 사용량을 안정적으로 유지하고 파일 시스템에 과부하가 걸리는 것을 방지합니다.

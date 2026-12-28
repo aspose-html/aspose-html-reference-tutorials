@@ -208,5 +208,3 @@ We hebben **how to render html** naar een afbeelding met C# behandeld, **enable 
 Volgende stappen? Probeer `WebFontStyle.Bold` te vervangen door `Italic` of een aangepast lettertype, experimenteer met verschillende `Width`/`Height`‑combinaties, of integreer deze pipeline in een ASP.NET Core‑endpoint die PNG’s on‑demand retourneert. De mogelijkheden zijn eindeloos.
 
 Heb je meer vragen over HTML‑rendering, antialiasing‑trucs, of ZIP‑verpakking? Laat een reactie achter, en happy coding!
-
-![Hoe html renderen voorbeeld](image-placeholder.png "Hoe html renderen voorbeeld – gerenderde PNG met antialiasing en vet tekst")

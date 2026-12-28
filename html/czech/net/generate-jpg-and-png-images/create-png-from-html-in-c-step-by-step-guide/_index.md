@@ -47,8 +47,6 @@ dotnet add package Aspose.HTML
 
 A to je vše — žádné další nativní binárky ani systémové instalace nejsou potřeba.
 
-![Výsledný PNG obrázek vytvořený z HTML – create png from html](placeholder.png "Výsledný PNG obrázek vytvořený z HTML – create png from html")
-
 *(alt text: “Výsledný PNG obrázek vytvořený z HTML – create png from html”)*
 
 ## Krok 1 – Načtení HTML dokumentu (vytvořit PNG z HTML)

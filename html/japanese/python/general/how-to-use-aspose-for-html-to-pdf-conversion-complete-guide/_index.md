@@ -63,8 +63,6 @@ url: /ja/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 
 このチュートリアルでは、**Aspose の使い方**を実際に手を動かしながら **HTML を PDF として保存**し、ストリーミングを有効にし、出力が正しく表示されることを確認する方法を詳しく解説します。最後まで読めば、任意の Python プロジェクトに組み込める再利用可能なスニペットが手に入ります。
 
-![Aspose 変換フローの使用方法](placeholder-image.png)
-
 ## 本ガイドでカバーする内容
 
 - Aspose.HTML for Python 環境のセットアップ  

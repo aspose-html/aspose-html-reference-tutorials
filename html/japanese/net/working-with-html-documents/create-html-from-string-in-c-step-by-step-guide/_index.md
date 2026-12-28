@@ -37,8 +37,6 @@ url: /ja/net/working-with-html-documents/create-html-from-string-in-c-step-by-st
 
 以上です。追加のサービスや外部ファイルは不要、コードだけで完結します。
 
-![文字列から HTML を作成し、保存し、ストリームに流す流れを示す図](placeholder-image.png "Create HTML from string flow diagram")
-
 ## Step 1 – プロジェクトを作成し Aspose.HTML をインストール
 
 まずは新しいコンソールプロジェクトを作成して、環境を整えましょう。

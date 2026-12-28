@@ -67,8 +67,6 @@ Innan vi dyker ner, se till att du har:
 
 Inga externa PDF‑verktyg, inga inhemska binärer—bara ren Java.
 
-![Diagram som visar flödet i html till pdf‑handledning med Aspose HTML för Java](image-placeholder.png "html till pdf handledning")
-
 ## Step 1: Add Aspose.HTML Dependency (How to convert html)
 
 If you’re using Maven, paste the following into your `pom.xml`. This is the **how to convert html** part that guarantees the library is on your classpath.

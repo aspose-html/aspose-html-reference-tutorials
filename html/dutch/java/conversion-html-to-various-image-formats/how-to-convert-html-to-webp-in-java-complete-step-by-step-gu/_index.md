@@ -214,5 +214,3 @@ We hebben **hoe je HTML naar WebP kunt converteren** in Java van begin tot eind 
 Klaar voor de volgende uitdaging? Probeer een hele map met HTML‑pagina’s te converteren, experimenteer met verschillende `quality`‑niveaus, of combineer de output met een PDF‑generator voor geautomatiseerde rapporten. De mogelijkheden zijn eindeloos wanneer je **HTML‑naar‑afbeelding conversie** combineert met het Java‑ecosysteem.
 
 Als je deze gids nuttig vond, deel hem gerust, geef de repository een ster, of laat een commentaar achter met je eigen tips. Happy coding! 
-
-![Voorbeeld van HTML naar WebP conversie](placeholder-image.png "Hoe HTML naar WebP converteren voorbeeld")

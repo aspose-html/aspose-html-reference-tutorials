@@ -193,5 +193,3 @@ Bạn đã biết chính xác cách **create PNG from HTML** trong C# bằng Asp
 Tiếp theo, bạn có thể khám phá việc thêm phông chữ tùy chỉnh, tạo PDF đa trang từ cùng một HTML, hoặc tích hợp logic này vào một API ASP.NET Core phục vụ PNG theo yêu cầu. Các khả năng là vô hạn, và nền tảng bạn đã xây dựng ở đây sẽ hỗ trợ bạn tốt.
 
 Có thêm câu hỏi? Để lại bình luận, thử nghiệm các tùy chọn, và chúc bạn lập trình vui vẻ! 
-
-![ví dụ tạo png từ html](placeholder-image.png "tạo png từ html")

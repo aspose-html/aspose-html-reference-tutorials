@@ -253,5 +253,3 @@ We hebben zojuist laten zien hoe je **HTML-afbeelding renderen** in C# met Aspos
 Klaar voor de volgende uitdaging? Probeer `ImageSaveOptions` te wijzigen naar JPEG voor kleinere bestanden, of verken `PdfRendererSettings` om lettertypen in te sluiten voor PDF/A‑conformiteit. Je kunt `MyHandler` ook in een web‑API‑endpoint gebruiken om afbeeldingen on‑demand te retourneren — perfect voor thumbnail‑services of e‑mail‑rendering‑pijplijnen.
 
 Als je ergens vastloopt of ideeën hebt voor verdere verbeteringen, laat dan gerust een reactie achter. Veel plezier met coderen en geniet van het omzetten van HTML naar pixels! 
-
-![Diagram dat de workflow voor het renderen van HTML-afbeelding toont](placeholder.png)

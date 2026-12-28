@@ -147,8 +147,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 A program futtatása után nyisd meg a `output/page.png` fájlt. Egy hűséges pillanatképet kell látnod a `https://example.com` oldalról 1024 × 768 pixel méretben, egy egységes fehér háttérrel. Ha a kép elmosódott, növeld a méreteket vagy állíts be magasabb DPI‑t a `renderingOptions.DpiX`/`DpiY` segítségével.
 
-![render html to png kimenet](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "render html to png kimenet")
-
 *Alt szöveg: render html to png kimenet*
 
 ## Gyakori buktatók és profi tippek

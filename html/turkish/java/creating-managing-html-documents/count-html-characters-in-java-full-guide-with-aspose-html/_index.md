@@ -154,8 +154,6 @@ Bu ayarlamalar, çözümünüzü üretim hatlarına hazır hale getirir.
 
 ## Görsel Özet
 
-![html karakterlerini sayma örneği](placeholder-image.png){alt="html karakterlerini sayma örneği"}
-
 Diagram (placeholder), akışı gösterir: **Yükle → Çıkar → Say → Ara → İndeksi Al**. Takım arkadaşlarınıza süreci anlatırken kullanışlı bir zihinsel modeldir.
 
 ## Sonuç

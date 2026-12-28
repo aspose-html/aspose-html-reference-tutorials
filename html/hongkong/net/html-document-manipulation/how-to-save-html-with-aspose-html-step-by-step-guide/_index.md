@@ -218,5 +218,3 @@ saveOptions.Encoding = System.Text.Encoding.UTF8;
 準備好動手試試了嗎？可以嘗試在標記中加入 CSS 區塊，或把處理器改寫成將資源寫入名為 `assets` 的子資料夾。Aspose.Html 的彈性讓你可以把相同核心邏輯套用到電子郵件範本、完整報表產生等各種情境。
 
 如果本指南對你有幫助，歡迎按讚、分享給同事，或在下方留言分享你的變化版本。祝開發順利！
-
-![顯示從 HTML 字串 → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html（如何儲存 HTML）流程的圖示](image-placeholder.png "如何儲存 HTML 流程圖")

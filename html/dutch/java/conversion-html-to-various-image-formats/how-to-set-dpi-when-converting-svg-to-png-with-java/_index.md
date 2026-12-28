@@ -143,6 +143,4 @@ Voel je vrij om te experimenteren—probeer 72 DPI voor web‑thumbnails, 600�
 
 ---
 
-![hoe DPI in te stellen](placeholder-image.png "Illustratie van DPI‑instelling in Java‑conversieworkflow")
-
 ---

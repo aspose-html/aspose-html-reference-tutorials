@@ -147,8 +147,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 Depois de executar o programa, abra `output/page.png`. Você deverá ver uma captura fiel de `https://example.com` em 1024 × 768 pixels, com um fundo branco sólido. Se a imagem parecer borrada, aumente as dimensões ou habilite DPI mais alto via `renderingOptions.DpiX`/`DpiY`.
 
-![exemplo de renderização de HTML para PNG](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "saída de renderização de HTML para PNG")
-
 *Texto alternativo: saída de renderização de HTML para PNG*
 
 ## Armadilhas Comuns & Dicas Profissionais

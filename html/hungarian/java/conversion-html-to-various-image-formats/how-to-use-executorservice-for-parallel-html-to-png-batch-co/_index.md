@@ -217,5 +217,3 @@ V: Az Aspose.HTML lehetővé teszi a renderelő motor konfigurálását `HtmlLoa
 Készen állsz a következő kihívásra? Próbáld ki a `Converter.convert` helyett az Aspose PDF exportot, hogy **convert html to pdf**‑t valósíts meg, vagy integráld ezt a logikát egy Spring Boot mikro‑szolgáltatásba, amely feltöltés‑és‑konvertál kéréseket fogad. A lényeg – az `ExecutorService` használata **run parallel tasks**‑hez – változatlan, és számtalan kötegelt feldolgozási szituációban hasznos lesz.
 
 Boldog kódolást, és legyenek a szálaid mindig élőek! 
-
-![hogyan használjuk az executorservice diagram](placeholder.png "Diagram a szálmedence munkafolyamatáról párhuzamos HTML‑ról‑PNG konvertáláshoz")

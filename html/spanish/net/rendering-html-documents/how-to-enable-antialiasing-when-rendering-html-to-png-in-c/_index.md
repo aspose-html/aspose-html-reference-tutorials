@@ -155,8 +155,6 @@ El bloque de código al inicio ya sigue estos cinco pasos, así que puedes copia
 
 Después de ejecutar el programa deberías ver un archivo llamado `hinted.png` en la carpeta de tu proyecto. La imagen tendrá 800 × 200 px, con la frase *“Hinted text looks sharper on Linux.”* renderizada en un estilo limpio y antialiasado. Compáralo con una versión renderizada con `UseAntialiasing = false`; la diferencia es visible especialmente en trazos diagonales y tamaños de fuente pequeños.
 
-![Ejemplo de cómo habilitar antialiasing](placeholder.png)
-
 *La captura de pantalla anterior (placeholder) ilustra los bordes suaves que obtienes cuando el antialiasing y el hinting están activados.*
 
 ## Conclusión

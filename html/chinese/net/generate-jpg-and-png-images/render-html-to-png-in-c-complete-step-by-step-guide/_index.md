@@ -143,8 +143,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 运行程序后，打开 `output/page.png`。你应该能看到 `https://example.com` 在 1024 × 768 像素下的忠实快照，背景为纯白。如果图像模糊，请增大尺寸或通过 `renderingOptions.DpiX`/`DpiY` 启用更高 DPI。
 
-![渲染 HTML 为 PNG 示例](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "渲染 HTML 为 PNG 输出")
-
 *Alt text: 渲染 HTML 为 PNG 输出*
 
 ---

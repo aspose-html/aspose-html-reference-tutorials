@@ -150,8 +150,6 @@ java -cp ".:path/to/aspose-html.jar" TextSearchDemo
 
 ## 可视化概览
 
-![count html characters example](placeholder-image.png){alt="count html characters example"}
-
 该示意图（占位）展示了流程：**加载 → 提取 → 计数 → 搜索 → 检索索引**。在向团队解释时，这是一种便捷的思维模型。
 
 ## 结论

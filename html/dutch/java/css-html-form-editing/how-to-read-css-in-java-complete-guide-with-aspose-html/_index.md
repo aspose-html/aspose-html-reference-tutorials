@@ -179,8 +179,6 @@ Deze “wat‑als” scenario's komen vaak voor wanneer je begint met **reading 
 
 ## Visueel overzicht
 
-![voorbeeld van css lezen dat de console‑output van de berekende kleur toont](placeholder-image.png){alt="voorbeeld van css lezen dat de console‑output van de berekende kleur toont"}
-
 De screenshot hierboven toont de console na het uitvoeren van het programma, en bevestigt dat we succesvol **read css** hebben uitgevoerd, de **computed color** hebben opgehaald, en deze hebben afgedrukt.
 
 ---

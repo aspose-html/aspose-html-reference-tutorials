@@ -245,6 +245,4 @@ class ZipResourceHandler : ResourceHandler
 
 ---
 
-![Diagram showing the flow of saving HTML to ZIP in memory](placeholder-image.png){alt="保存 HTML 到 ZIP 流程图"}
-
 ---

@@ -49,8 +49,6 @@ dotnet add package Aspose.HTML
 
 Hepsi bu—ekstra yerel ikili dosyalar veya sistem‑geneli kurulumlar gerekmez.
 
-![Resulting PNG image that was created from HTML – create png from html](placeholder.png "Resulting PNG image that was created from HTML – create png from html")
-
 *(alt metin: “HTML'den oluşturulan sonuç PNG görüntüsü – create png from html”)*
 
 ## Adım 1 – HTML Belgesini Yükleme (HTML'den PNG oluşturma)

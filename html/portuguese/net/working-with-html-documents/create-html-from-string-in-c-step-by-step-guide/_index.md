@@ -39,8 +39,6 @@ Já precisou **criar HTML a partir de string** em um aplicativo .NET e não sabi
 
 É só isso. Nenhum serviço extra, nenhum arquivo externo, apenas código.
 
-![Diagrama ilustrando como criar HTML a partir de string, salvá‑lo e canalizá‑lo para um stream](placeholder-image.png "Diagrama do fluxo de criação de HTML a partir de string")
-
 ## Etapa 1 – Configure o Projeto e Instale o Aspose.HTML
 
 Para manter as coisas organizadas, inicie um novo projeto de console:

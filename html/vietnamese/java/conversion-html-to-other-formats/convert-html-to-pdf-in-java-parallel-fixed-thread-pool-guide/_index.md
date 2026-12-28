@@ -239,8 +239,6 @@ Bây giờ bạn có thể **convert html to pdf java** song song, bạn có th�
 
 Mỗi phần mở rộng này dựa trên các khái niệm cốt lõi bạn vừa nắm vững: **fixed thread pool java**, **process files in parallel**, và **generate pdf from html**.
 
-![Sơ đồ một fixed thread pool xử lý nhiều tác vụ HTML‑to‑PDF song song](image-placeholder.png "fixed thread pool java diagram")
-
 *Image alt text:* “sơ đồ fixed thread pool java hiển thị các tác vụ convert html to pdf song song”
 
 ## Câu hỏi thường gặp

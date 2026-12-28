@@ -62,8 +62,6 @@ url: /th/java/conversion-html-to-other-formats/html-to-pdf-java-complete-guide-t
 
 ---
 
-![แผนภาพของกระบวนการแปลง html to pdf java](image-placeholder.png "กระบวนการแปลง html to pdf java")
-
 *ข้อความแทนภาพ: แผนภาพแสดงกระบวนการแปลง html to pdf java จากไฟล์ HTML ต้นฉบับไปยังเอกสาร PDF ที่สร้างขึ้น*
 
 ## ข้อกำหนดเบื้องต้น

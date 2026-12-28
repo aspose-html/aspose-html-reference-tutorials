@@ -50,8 +50,6 @@ Không cần công cụ xây dựng bên ngoài nào ngoài JAR Aspose.HTML for 
 
 ---
 
-![convert html to pdf illustration](placeholder-image.jpg){alt="ví dụ chuyển đổi html sang pdf"}
-
 ## Bước 1: Tạo Fixed‑Size Thread Pool (fixed thread pool java)
 
 Điều đầu tiên bạn cần là một pool các luồng làm việc sẽ thực thi các công việc chuyển đổi song song. Sử dụng `Executors.newFixedThreadPool` cho bạn một số lượng luồng cố định, giúp duy trì mức sử dụng CPU ổn định và tránh làm quá tải hệ thống tệp.

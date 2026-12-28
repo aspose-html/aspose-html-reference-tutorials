@@ -239,8 +239,6 @@ Nu när du kan **convert html to pdf java** parallellt, kan du utforska:
 
 Var och en av dessa utökningar bygger på de grundläggande koncept du just har lärt dig: **fixed thread pool java**, **process files in parallel**, och **generate pdf from html**.
 
-![Diagram av en fast trådpool som hanterar flera HTML‑till‑PDF‑uppgifter parallellt](image-placeholder.png "fast trådpool java diagram")
-
 *Bildtext:* “fast trådpool java diagram som visar parallella konvertera html to pdf‑uppgifter”
 
 ## Vanliga frågor

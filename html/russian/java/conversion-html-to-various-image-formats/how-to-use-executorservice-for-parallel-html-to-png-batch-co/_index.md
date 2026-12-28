@@ -219,5 +219,3 @@ A: Aspose.HTML позволяет настроить движок рендери
 Готовы к следующему вызову? Попробуйте заменить `Converter.convert` на экспорт PDF в Aspose для **convert html to pdf**, либо интегрировать эту логику в микросервис Spring Boot, принимающий запросы загрузки‑и‑конвертации. Основная идея — использование `ExecutorService` для **run parallel tasks** — остаётся той же, и вы найдёте её полезной во множестве сценариев пакетной обработки.
 
 Счастливого кодинга, и пусть ваши потоки всегда живут! 
-
-![how to use executorservice diagram](placeholder.png "Diagram illustrating the thread pool workflow for parallel HTML‑to‑PNG conversion")

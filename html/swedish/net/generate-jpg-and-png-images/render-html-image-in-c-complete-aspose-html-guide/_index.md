@@ -251,5 +251,3 @@ Vi har precis visat dig hur du **renderar HTML-bild** i C# med Aspose.Html, gåt
 Redo för nästa utmaning? Prova att byta `ImageSaveOptions` till JPEG för mindre filer, eller utforska `PdfRendererSettings` för att bädda in typsnitt för PDF/A‑kompatibilitet. Du kan också ansluta `MyHandler` till en web‑API‑endpoint för att returnera bilder på begäran—perfekt för miniatyrtjänster eller e‑post‑renderingspipelines.
 
 Om du stöter på problem eller har idéer för vidare förbättringar, lämna gärna en kommentar. Lycka till med kodandet, och njut av att förvandla HTML till pixlar! 
-
-![Diagram som visar arbetsflöde för rendera html-bild](placeholder.png)

@@ -162,8 +162,6 @@ Tyto scénáře „co‑když“ jsou běžné, když začnete **reading css** z
 
 ## Vizualizace
 
-![příklad čtení css ukazující výstup konzole s vypočítanou barvou](placeholder-image.png){alt="příklad čtení css ukazující výstup konzole s vypočítanou barvou"}
-
 Screenshot výše ilustruje konzoli po spuštění programu, potvrzující, že jsme úspěšně **read css**, získali **computed color** a vytiskli jej.
 
 ## Závěr

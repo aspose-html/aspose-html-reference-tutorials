@@ -271,8 +271,6 @@ Každý z nich staví na stejných základních konceptech představených zde, 
 
 Právě jste se naučili, jak **java load html file**, vybrat prvek podle jeho třídy, získat vypočítaný styl a číst jednotlivé CSS vlastnosti, jako je velikost písma a barva. Kompletní, spustitelný příklad demonstruje celý pracovní postup — od načtení HTML dokumentu po extrakci informací o stylu — a funguje ihned s Aspose.HTML 23.x. Zkuste upravit selektor, experimentovat s různými CSS vlastnostmi a integrovat výsledky do vlastních datových pipeline. Pokud narazíte na problémy, neváhejte zanechat komentář — šťastné kódování!
 
-![Diagram zobrazující tok: načíst HTML → query selector → získat vypočítaný styl → číst CSS vlastnost (select element by class)](image-placeholder.png "select element by class flow diagram")
-
 **Poslední aktualizace:** 2026-06-09  
 **Testováno s:** Aspose.HTML 23.12 (nejnovější k lednu 2026)  
 **Autor:** Aspose

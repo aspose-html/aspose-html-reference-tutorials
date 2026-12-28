@@ -167,8 +167,6 @@ new ImageRenderer(renderingOptions).Render(htmlDoc, "YOUR_DIRECTORY/out.png");
 
 **Wat je zult zien:** Een PNG‑bestand met de naam `out.png` onder `YOUR_DIRECTORY` dat er precies uitziet zoals een browser de HTML zou renderen, maar met de vet‑cursieve stijl die we eerder hebben ingesteld.
 
-![Screenshot of create memory stream output](placeholder-image.png "create memory stream example")
-
 *Image alt text includes the primary keyword to satisfy SEO.*
 
 ## Veelgestelde Vragen & Valkuilen

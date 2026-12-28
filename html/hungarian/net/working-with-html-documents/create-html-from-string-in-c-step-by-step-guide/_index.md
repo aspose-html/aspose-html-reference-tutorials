@@ -39,8 +39,6 @@ Valaha is szükséged volt **HTML létrehozására karakterláncból** egy .NET 
 
 Ennyi. Nincs extra szolgáltatás, nincs külső fájl, csak kód.
 
-![Diagram, amely bemutatja, hogyan hozhatunk létre HTML‑t karakterláncból, menthetjük, és irányíthatjuk egy folyamba](placeholder-image.png "HTML létrehozása karakterláncból folyamatábra")
-
 ## 1. lépés – Projekt létrehozása és az Aspose.HTML telepítése
 
 A rendezettség kedvéért indíts egy új konzolos projektet:

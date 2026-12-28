@@ -267,5 +267,3 @@ Se você está confortável com esta configuração, os próximos passos lógico
 Feliz codificação, e que seus PDFs estejam sempre exatamente como você projetou!
 
 ---  
-
-![exemplo de como incorporar imagens](placeholder.png "como incorporar imagens na conversão para PDF")

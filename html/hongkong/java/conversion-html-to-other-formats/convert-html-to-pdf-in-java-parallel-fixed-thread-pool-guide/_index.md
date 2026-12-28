@@ -239,8 +239,6 @@ YOUR_DIRECTORY/c.html → PDF created at YOUR_DIRECTORY/output/c.pdf
 
 ---
 
-![Diagram of a fixed thread pool handling multiple HTML-to-PDF tasks in parallel](image-placeholder.png "fixed thread pool java diagram")
-
 *圖片說明：*「fixed thread pool java 圖示顯示平行 convert html to pdf 任務」
 
 ## 常見問答

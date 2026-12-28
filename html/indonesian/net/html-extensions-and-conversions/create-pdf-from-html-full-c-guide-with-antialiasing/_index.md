@@ -296,5 +296,3 @@ Kami baru saja membahas cara **membuat PDF dari HTML** menggunakan Aspose.HTML, 
 Selanjutnya, Anda dapat menjelajahi **cara mengonversi HTML ke PDF** dengan header/footer khusus, atau menyelami **save HTML as PDF** sambil mempertahankan hyperlink. Kedua topik tersebut berkembang secara natural dari apa yang telah kami lakukan di sini, dan pustaka yang sama membuat ekstensi tersebut menjadi mudah.
 
 Ada pertanyaan lain? Tinggalkan komentar, bereksperimen dengan opsi‑opsi, dan selamat coding! 
-
-![Diagram showing the flow from HTML file → Aspose.HTML engine → PDF file (create pdf from html)](image-placeholder.png "Create PDF from HTML conversion flow")

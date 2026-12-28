@@ -154,8 +154,6 @@ Khối mã ở trên đã tuân theo năm bước này, vì vậy bạn có th�
 
 Sau khi chạy chương trình, bạn sẽ thấy một tệp có tên `hinted.png` trong thư mục dự án của mình. Hình ảnh sẽ có kích thước 800 × 200 px, với câu *“Hinted text looks sharper on Linux.”* được render theo phong cách sạch sẽ, anti‑aliased. So sánh với phiên bản render bằng `UseAntialiasing = false`; sự khác biệt rõ rệt đặc biệt trên các nét chéo và kích thước phông chữ nhỏ.
 
-![Ví dụ cách bật antialiasing](placeholder.png)
-
 *Ảnh chụp màn hình trên (placeholder) minh họa các cạnh mượt mà mà bạn nhận được khi bật antialiasing và hinting.*
 
 ## Kết luận

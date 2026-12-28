@@ -37,8 +37,6 @@ url: /th/net/working-with-html-documents/create-html-from-string-in-c-step-by-st
 
 เท่านี้แค่นั้น ไม่ต้องบริการเสริม, ไม่ต้องไฟล์ภายนอก, มีแค่โค้ด
 
-![Diagram illustrating how to create HTML from string, save it, and pipe it into a stream](placeholder-image.png "Create HTML from string flow diagram")
-
 ## ขั้นตอนที่ 1 – ตั้งค่าโปรเจกต์และติดตั้ง Aspose.HTML
 
 เพื่อให้เป็นระเบียบ เริ่มโปรเจกต์คอนโซลใหม่:

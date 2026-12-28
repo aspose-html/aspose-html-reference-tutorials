@@ -36,8 +36,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một giải pháp hoàn chỉ
 
 Đó là tất cả. Không cần công cụ xây dựng phụ, không cần server, chỉ cần Java thuần và thư viện Aspose.
 
-![how to convert html to pdf example](placeholder-image.png){alt="cách chuyển html sang pdf"}
-
 ## Bước 1: Tải Tài Liệu HTML – Cốt Lõi của **cách chuyển đổi html sang pdf**
 
 Trước khi chúng ta có thể nói về lề hoặc header, chúng ta cần một thể hiện `HTMLDocument`. Đối tượng này đại diện cho nguồn mà bạn muốn chuyển thành PDF.

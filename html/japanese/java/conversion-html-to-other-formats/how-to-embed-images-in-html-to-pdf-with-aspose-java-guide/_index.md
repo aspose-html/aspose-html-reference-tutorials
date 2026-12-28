@@ -264,5 +264,3 @@ public class CustomResourceHandler {
 コーディングを楽しんで、作成した PDF が常に設計通りになることを願っています！
 
 ---  
-
-![how to embed images example](placeholder.png "how to embed images in PDF conversion")

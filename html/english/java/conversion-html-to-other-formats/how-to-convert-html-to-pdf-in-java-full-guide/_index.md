@@ -36,8 +36,6 @@ In this tutorial we’ll walk through a complete, ready‑to‑run solution usin
 
 That’s it. No extra build tools, no server, just plain Java and the Aspose library.
 
-![how to convert html to pdf example](placeholder-image.png){alt="how to convert html to pdf"}
-
 ## Step 1: Load the HTML Document – the Core of **how to convert html to pdf**
 
 Before we can talk about margins or headers, we need an `HTMLDocument` instance. This object represents the source you want to turn into a PDF.

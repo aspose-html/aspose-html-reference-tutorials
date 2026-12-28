@@ -287,8 +287,6 @@ Bạn vừa học cách **java load html file**, chọn một phần tử theo l
 
 ---
 
-![Diagram showing the flow: load HTML → query selector → get computed style → read CSS property (select element by class)](image-placeholder.png "select element by class flow diagram")
-
 **Cập nhật lần cuối:** 2026-06-09  
 **Được kiểm tra với:** Aspose.HTML 23.12 (mới nhất tính đến Tháng 1 2026)  
 **Tác giả:** Aspose

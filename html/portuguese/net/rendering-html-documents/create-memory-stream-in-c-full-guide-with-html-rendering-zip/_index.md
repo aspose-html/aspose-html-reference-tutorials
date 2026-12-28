@@ -168,8 +168,6 @@ new ImageRenderer(renderingOptions).Render(htmlDoc, "YOUR_DIRECTORY/out.png");
 
 **O que você verá:** Um arquivo PNG chamado `out.png` dentro de `YOUR_DIRECTORY` que se parece exatamente com o que o navegador renderizaria o HTML, mas com o estilo negrito‑itálico que definimos anteriormente.
 
-![Captura de tela da saída de criar memory stream](placeholder-image.png "exemplo de criar memory stream")
-
 *O texto alternativo da imagem inclui a palavra‑chave principal para atender ao SEO.*
 
 ## Perguntas Frequentes & Armadilhas

@@ -154,8 +154,6 @@ These tweaks make the solution robust enough for production pipelines.
 
 ## Visual Summary
 
-![count html characters example](placeholder-image.png){alt="count html characters example"}
-
 The diagram (placeholder) illustrates the flow: **Load → Extract → Count → Search → Retrieve Index**. It’s a handy mental model when you explain the process to teammates.
 
 ## Conclusion

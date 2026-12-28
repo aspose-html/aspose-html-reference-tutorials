@@ -49,8 +49,6 @@ dotnet add package Aspose.HTML
 
 Αυτό είναι όλο—δεν απαιτούνται επιπλέον εγγενή binaries ή εγκαταστάσεις σε επίπεδο συστήματος.
 
-![Τελική εικόνα PNG που δημιουργήθηκε από HTML – create png from html](placeholder.png "Τελική εικόνα PNG που δημιουργήθηκε από HTML – create png from html")
-
 *(κείμενο alt: “Τελική εικόνα PNG που δημιουργήθηκε από HTML – create png from html”)*
 
 ## Βήμα 1 – Φόρτωση του Εγγράφου HTML (create PNG from HTML)

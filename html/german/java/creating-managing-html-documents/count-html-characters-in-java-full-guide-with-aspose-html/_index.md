@@ -154,8 +154,6 @@ Diese Anpassungen machen die Lösung robust genug für Produktions‑Pipelines.
 
 ## Visuelle Zusammenfassung
 
-![count html characters example](placeholder-image.png){alt="Beispiel für das Zählen von HTML‑Zeichen"}
-
 Das Diagramm (Platzhalter) veranschaulicht den Ablauf: **Load → Extract → Count → Search → Retrieve Index**. Es ist ein praktisches Gedankenkonstrukt, wenn Sie den Prozess Ihren Teamkollegen erklären.
 
 ## Fazit

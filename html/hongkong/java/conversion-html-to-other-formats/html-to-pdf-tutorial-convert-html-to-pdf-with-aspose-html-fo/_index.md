@@ -62,8 +62,6 @@ url: /zh-hant/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert
 
 不需要外部 PDF 工具，也不需要原生二進位檔案——僅使用純 Java。
 
-![顯示 html to pdf 教學流程的圖示（使用 Aspose HTML for Java）](image-placeholder.png "html to pdf 教學")
-
 ## 步驟 1：加入 Aspose.HTML 相依性（How to convert html）
 
 如果你使用 Maven，請將以下內容貼到 `pom.xml` 中。這是 **how to convert html** 部分，可確保函式庫已在你的 classpath 中。

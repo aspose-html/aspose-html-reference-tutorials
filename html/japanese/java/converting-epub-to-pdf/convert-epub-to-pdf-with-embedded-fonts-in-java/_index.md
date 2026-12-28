@@ -39,8 +39,6 @@ url: /ja/java/converting-epub-to-pdf/convert-epub-to-pdf-with-embedded-fonts-in-
 
 以上です。すでに Maven または Gradle プロジェクトがある場合は、Aspose.HTML の依存関係を追加するだけで準備完了です。
 
-![convert epub to pdf with embedded fonts](image-placeholder.png "Illustration of converting an EPUB file to a PDF with embedded fonts")
-
 ## 手順 1: プロジェクトをセットアップし Aspose.HTML を追加
 
 ### Maven

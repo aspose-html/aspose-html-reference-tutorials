@@ -62,8 +62,6 @@ Ebben az útmutatóban végigvezetünk egy **convert webpage to pdf** megoldáso
 
 Nem szükséges előzetes Aspose tapasztalat – csak egy alap Java IDE és egy kis kíváncsiság.
 
-![Az html to pdf java konverziós folyamat diagramja](image-placeholder.png "html to pdf java konverziós folyamat")
-
 *Alt szöveg: diagram, amely bemutatja az html to pdf java konverziós folyamatot a forrás HTML fájltól a generált PDF dokumentumig.*
 
 ## Előfeltételek

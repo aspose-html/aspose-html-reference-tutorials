@@ -264,5 +264,3 @@ public class CustomResourceHandler {
 祝開發順利，願你的 PDF 永遠如設計稿般完美呈現！
 
 ---  
-
-![如何嵌入圖片範例](placeholder.png "在 PDF 轉換中嵌入圖片")

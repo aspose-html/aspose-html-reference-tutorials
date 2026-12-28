@@ -193,7 +193,6 @@ Python で Aspose.HTML を使用する際に、`ResourceHandlingOptions` の `ma
 --- 
 
 *深さ制限設定を示す画像（任意）:*  
-![Python でネストされたリソース深さを制限する設定を示すスクリーンショット](placeholder.png "ネストされたリソース深さの制限")
 
 ## 次に学ぶべきこと
 

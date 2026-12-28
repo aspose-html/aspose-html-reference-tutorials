@@ -194,7 +194,6 @@ Ready to explore more? Try combining the depth limit with `max_resource_size` to
 --- 
 
 *Image illustrating the depth‑limit setting (optional):*  
-![Screenshot showing limit nested resource depth setting in Python](placeholder.png "limit nested resource depth")
 
 ## What Should You Learn Next?
 

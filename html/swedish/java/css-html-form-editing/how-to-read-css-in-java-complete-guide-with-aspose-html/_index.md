@@ -179,8 +179,6 @@ Dessa “what‑if”‑scenarier är vanliga när du börjar **reading css** fr
 
 ## Visuell översikt
 
-![exempel på hur man läser css som visar konsolutdata för beräknad färg](placeholder-image.png){alt="exempel på hur man läser css"}
-
 Skärmdumpen ovan visar konsolen efter att programmet körts, vilket bekräftar att vi framgångsrikt **read css**, hämtade den **computed color** och skrev ut den.
 
 ---

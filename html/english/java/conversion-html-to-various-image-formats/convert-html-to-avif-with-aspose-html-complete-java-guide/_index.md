@@ -207,8 +207,6 @@ Next steps? Try experimenting with different `quality` settings, add watermarks 
 
 Happy coding, and feel free to drop a comment if you hit any snags! 🚀
 
-![convert html to avif diagram](placeholder-image.png){alt="convert html to avif"}
-
 ## What Should You Learn Next?
 
 - [Convert HTML to WebP – Complete Java Guide with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)

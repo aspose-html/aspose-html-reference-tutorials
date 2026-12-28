@@ -226,5 +226,3 @@ Probrali jsme **jak renderovat HTML** do obrázku pomocí C#, ukázali **povolen
 Další kroky? Zkuste vyměnit `WebFontStyle.Bold` za `Italic` nebo vlastní rodinu fontů, experimentujte s různými kombinacemi `Width`/`Height`, nebo integrujte tento pipeline do ASP.NET Core endpointu, který na požádání vrací PNG. Možnosti jsou neomezené.
 
 Máte další otázky ohledně renderování HTML, triků s antialiasingem nebo balení do ZIP? Zanechte komentář a šťastné kódování! 
-
-![Příklad renderování HTML](image-placeholder.png "Příklad renderování HTML – renderovaný PNG s antialiasingem a tučným textem")

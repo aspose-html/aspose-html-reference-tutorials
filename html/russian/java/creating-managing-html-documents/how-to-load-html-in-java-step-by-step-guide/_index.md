@@ -36,8 +36,6 @@ url: /ru/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-
 
 Если вы комфортно работаете в IDE вроде IntelliJ IDEA или Eclipse, то всё готово. В противном случае подойдёт простая команда `javac`/`java` в консоли.
 
-![how to load html example](placeholder.png){alt="как загрузить html"}
-
 ## Как загрузить HTML и получить доступ к его содержимому
 
 Первый шаг — указать Aspose.HTML, где находится ваш файл, и создать объект `HTMLDocument`. Представьте документ как живое DOM‑дерево, которое можно запросить.

@@ -46,8 +46,6 @@ dotnet add package Aspose.HTML
 
 Det är allt—inga extra inhemska binärer eller systemomfattande installationer krävs.
 
-![Resultat-PNG-bild som skapades från HTML – create png from html](placeholder.png "Resultat-PNG-bild som skapades från HTML – create png from html")
-
 *(alt‑text: “Resultat-PNG-bild som skapades från HTML – create png from html”)*
 
 ## Steg 1 – Ladda HTML-dokumentet (create PNG from HTML)

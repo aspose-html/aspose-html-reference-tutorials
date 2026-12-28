@@ -65,8 +65,6 @@ Už jste se někdy zamysleli **jak používat Aspose**, když potřebujete přev
 
 V tomto tutoriálu vás provedeme praktickým příkladem, který vám přesně ukáže **jak používat Aspose** k **uložení HTML jako PDF**, zapnutí streamování a ověření, že výstup vypadá správně. Na konci budete mít znovupoužitelný úryvek, který můžete vložit do libovolného Python projektu.
 
-![how to use aspose conversion flow](placeholder-image.png)
-
 ## Co tento průvodce pokrývá
 
 - Nastavení prostředí Aspose.HTML pro Python  

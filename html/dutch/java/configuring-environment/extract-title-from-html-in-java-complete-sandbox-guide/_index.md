@@ -36,8 +36,6 @@ In deze tutorial laten we je een waterdichte manier zien om **titel uit HTML te 
 > - Hoe je **script‑timeout kunt configureren** zodat kwaadaardige scripts je app niet laten hangen.  
 > - Hoe je de resulterende `<title>`‑tag kunt lezen nadat het script is voltooid (of een timeout heeft).
 
-![Titel uit HTML extraheren sandbox](image-placeholder.png "Titel uit HTML extraheren met Java sandbox")
-
 ## Overzicht: Waarom een sandbox belangrijk is bij het extraheren van een titel uit HTML
 
 Beschouw een sandbox als een klein, omheind speelveld voor de HTML‑pagina.  

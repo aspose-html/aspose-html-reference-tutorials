@@ -172,8 +172,6 @@ PdfConversionResult result = Converter.convertHTML(htmlSource, "output.pdf", opt
 
 ## Визуальное резюме
 
-![диаграмма рабочего процесса конвертации html в pdf](placeholder.png){alt="диаграмма рабочего процесса конвертации html в pdf"}
-
 [диаграмма рабочего процесса конвертации html в pdf](placeholder.png)
 
 Диаграмма выше (alt‑текст включает основной ключевой запрос) иллюстрирует простой поток: **HTML source → Aspose HTML converter → PDF output + page count**.

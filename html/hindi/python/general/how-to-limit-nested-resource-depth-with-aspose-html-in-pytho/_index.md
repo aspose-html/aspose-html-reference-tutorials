@@ -196,7 +196,6 @@ resource_options.max_resource_size = 5 * 1024 * 1024  # 5 MiB per resource
 --- 
 
 *Image illustrating the depth‑limit setting (optional):*  
-![Python में नेस्टेड रिसोर्स डेप्थ सेटिंग को दिखाता स्क्रीनशॉट](placeholder.png "नेस्टेड रिसोर्स डेप्थ सेटिंग")
 
 ## What Should You Learn Next?
 

@@ -65,8 +65,6 @@ Zastanawiałeś się kiedyś **jak używać Aspose**, gdy potrzebujesz przekszta
 
 W tym samouczku przeprowadzimy Cię przez praktyczny przykład, który pokaże dokładnie **jak używać Aspose**, aby **zapisować HTML jako PDF**, włączyć streaming i zweryfikować, że wynik wygląda poprawnie. Po zakończeniu będziesz mieć wielokrotnego użytku fragment kodu, który możesz wstawić do dowolnego projektu w Pythonie.
 
-![przebieg konwersji przy użyciu aspose](placeholder-image.png)
-
 ## Co obejmuje ten przewodnik
 
 - Konfiguracja środowiska Aspose.HTML dla Pythona  

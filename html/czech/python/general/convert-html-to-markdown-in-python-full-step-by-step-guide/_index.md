@@ -204,8 +204,6 @@ To je celý **convert html to markdown** workflow, zjednodušený na čtyři sna
 
 *Připraven automatizovat svůj dokumentační pipeline? Vezměte skript, nasměrujte ho na váš HTML zdroj a nechte konverzi udělat těžkou práci. Pokud narazíte na problém, zanechte komentář níže—šťastné kódování!*
 
-![Diagram ukazující tok od HTML souboru → HTMLDocument → MarkdownSaveOptions (Git‑flavored) → Converter → Markdown soubor](image-placeholder.png "Diagram toku převodu HTML na Markdown")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními krok za krokem, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.

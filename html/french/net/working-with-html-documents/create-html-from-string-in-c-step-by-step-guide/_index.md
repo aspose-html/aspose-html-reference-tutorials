@@ -39,8 +39,6 @@ Vous avez déjà eu besoin de **créer du HTML à partir d'une chaîne** dans un
 
 C’est tout. Aucun service supplémentaire, aucun fichier externe, juste du code.
 
-![Diagramme illustrant comment créer du HTML à partir d'une chaîne, l'enregistrer et le diriger vers un flux](placeholder-image.png "Diagramme du flux de création de HTML à partir d'une chaîne")
-
 ## Étape 1 – Configurer le projet et installer Aspose.HTML
 
 Pour garder les choses propres, démarrez un nouveau projet console :

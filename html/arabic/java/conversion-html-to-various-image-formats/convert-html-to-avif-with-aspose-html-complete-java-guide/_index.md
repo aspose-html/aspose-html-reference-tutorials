@@ -207,8 +207,6 @@ for (File html : htmlFiles) {
 
 برمجة سعيدة، ولا تتردد في ترك تعليق إذا واجهت أي صعوبة! 🚀
 
-![convert html to avif diagram](placeholder-image.png){alt="تحويل html إلى avif"}
-
 ## ما الذي ينبغي أن تتعلمه بعد ذلك؟
 
 - [تحويل HTML إلى WebP – دليل Java كامل مع Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)

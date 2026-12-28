@@ -289,8 +289,6 @@ Właśnie nauczyłeś się, jak **java load html file**, wybrać element po jego
 
 ---
 
-![Diagram przedstawiający przepływ: load HTML → query selector → get computed style → read CSS property (select element by class)](image-placeholder.png "diagram przepływu select element by class")
-
 **Ostatnia aktualizacja:** 2026-06-09  
 **Testowano z:** Aspose.HTML 23.12 (latest as of Jan 2026)  
 **Autor:** Aspose

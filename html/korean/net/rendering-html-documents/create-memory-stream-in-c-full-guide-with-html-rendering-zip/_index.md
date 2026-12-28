@@ -165,8 +165,6 @@ new ImageRenderer(renderingOptions).Render(htmlDoc, "YOUR_DIRECTORY/out.png");
 
 **결과:** `YOUR_DIRECTORY`에 `out.png`라는 PNG 파일이 생성되며, 브라우저가 HTML을 렌더링한 모습과 동일하지만 앞서 설정한 굵은‑이탤릭 스타일이 적용됩니다.
 
-![메모리 스트림 생성 출력 스크린샷](placeholder-image.png "메모리 스트림 생성 예시")
-
 *이미지 alt 텍스트에는 SEO를 만족시키기 위해 주요 키워드가 포함됩니다.*
 
 ## 일반적인 질문 및 주의 사항

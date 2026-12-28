@@ -66,8 +66,6 @@ Gondolkodtál már azon, **hogyan használjuk az Aspose-t**, amikor egy nehéz H
 
 Ebben az útmutatóban egy gyakorlati példán keresztül mutatjuk be, hogyan **használjuk az Aspose-t** **HTML‑t PDF‑ként mentéshez**, hogyan kapcsoljuk be a streaminget, és hogyan ellenőrizzük, hogy a kimenet megfelelően néz ki. A végére egy újrahasználható kódrészletet kapsz, amelyet bármely Python projektbe beilleszthetsz.
 
-![hogyan használjuk az aspose konverzió folyamatát](placeholder-image.png)
-
 ## Mit fed le ez az útmutató
 
 - Az Aspose.HTML for Python környezet beállítása  

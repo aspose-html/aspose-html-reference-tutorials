@@ -220,5 +220,3 @@ Omówiliśmy **jak zapisać html** przy użyciu Aspose.Html, zaczynając od **ut
 Gotowy do eksperymentów? Spróbuj zmienić markup, aby zawierał blok CSS, lub dostosuj handler, aby zapisywał zasoby w podkatalogu `assets`. Elastyczność Aspose.Html pozwala zastosować tę samą logikę od szablonów e‑mail po pełnoprawne generatory raportów.
 
 Jeśli ten przewodnik okazał się pomocny, daj łapkę w górę, podziel się nim z kolegą lub zostaw komentarz z własnymi wariantami. Szczęśliwego kodowania!
-
-![Diagram showing the flow from HTML string → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (how to save html)](image-placeholder.png "diagram przepływu od ciągu HTML → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (jak zapisać html)")

@@ -49,8 +49,6 @@ dotnet add package Aspose.HTML
 
 Ennyi – nincs szükség extra natív binárisokra vagy rendszer‑szintű telepítésekre.
 
-![A HTML‑ből létrehozott PNG kép – create png from html](placeholder.png "A HTML‑ből létrehozott PNG kép – create png from html")
-
 *(alternatív szöveg: “A HTML‑ből létrehozott PNG kép – create png from html”)*
 
 ## 1. lépés – HTML dokumentum betöltése (PNG létrehozása HTML‑ből)

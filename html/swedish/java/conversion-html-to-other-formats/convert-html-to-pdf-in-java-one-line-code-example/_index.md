@@ -172,8 +172,6 @@ Att ta itu med dessa tidigt sparar dig från att jaga buggar senare.
 
 ## Visuell sammanfattning
 
-![convert html to pdf workflow diagram](placeholder.png){alt="konvertera html till pdf arbetsflödesdiagram"}
-
 [konvertera html till pdf arbetsflödesdiagram](placeholder.png)
 
 Diagrammet ovan (alt‑texten innehåller huvudnyckelordet) illustrerar det enkla flödet: **HTML‑källa → Aspose HTML‑konverterare → PDF‑utdata + sidantal**.

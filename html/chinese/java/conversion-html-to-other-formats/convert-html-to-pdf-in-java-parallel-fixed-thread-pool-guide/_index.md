@@ -237,8 +237,6 @@ YOUR_DIRECTORY/c.html → PDF created at YOUR_DIRECTORY/output/c.pdf
 
 这些扩展都基于您刚掌握的核心概念：**fixed thread pool java**、**process files in parallel** 和 **generate pdf from html**。
 
-![固定线程池处理多个 HTML 到 PDF 任务的并行示意图](image-placeholder.png "固定线程池 java 示意图")
-
 *Image alt text:* “固定线程池 java 示意图，展示并行 convert html to pdf 任务”
 
 ## 常见问答

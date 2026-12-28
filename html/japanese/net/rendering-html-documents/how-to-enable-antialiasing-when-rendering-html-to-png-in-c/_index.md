@@ -152,8 +152,6 @@ htmlDoc.Body.AppendChild(p);
 
 プログラムを実行すると、プロジェクトフォルダーに `hinted.png` という名前のファイルが生成されます。画像は 800 × 200 px で、文言 *“Hinted text looks sharper on Linux.”* がクリーンでアンチエイリアスされたスタイルで描画されます。`UseAntialiasing = false` でレンダリングしたバージョンと比較すると、特に斜めのストロークや小さいフォントサイズで差が顕著に見えます。
 
-![How to enable antialiasing example](placeholder.png)
-
 *上のスクリーンショット（プレースホルダー）は、アンチエイリアシングとヒンティングを有効にしたときに得られる滑らかなエッジを示しています。*
 
 ## 結論

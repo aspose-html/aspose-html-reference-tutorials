@@ -147,8 +147,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 Dopo aver eseguito il programma, apri `output/page.png`. Dovresti vedere un'istantanea fedele di `https://example.com` a 1024 × 768 pixel, con uno sfondo bianco solido. Se l'immagine appare sfocata, aumenta le dimensioni o abilita una DPI più alta tramite `renderingOptions.DpiX`/`DpiY`.
 
-![esempio di render html to png](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "output del render html to png")
-
 *Alt text: render html to png output*
 
 ---

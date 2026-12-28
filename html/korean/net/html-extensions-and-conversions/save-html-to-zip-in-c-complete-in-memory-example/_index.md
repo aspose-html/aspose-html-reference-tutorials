@@ -245,6 +245,4 @@ Happy coding, and may your archives always be zip‑tastic!
 
 ---
 
-![Diagram showing the flow of saving HTML to ZIP in memory](placeholder-image.png){alt="HTML을 메모리에서 ZIP으로 저장하는 흐름도"}
-
 ---

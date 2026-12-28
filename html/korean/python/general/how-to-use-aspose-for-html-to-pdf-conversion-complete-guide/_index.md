@@ -65,8 +65,6 @@ url: /ko/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 
 이 튜토리얼에서는 **Aspose를 사용하여 HTML을 PDF로 저장**하는 방법, 스트리밍을 활성화하는 방법, 그리고 출력 결과가 올바른지 확인하는 과정을 직접 예제로 보여드립니다. 마지막까지 따라오시면 어느 Python 프로젝트에든 바로 넣어 사용할 수 있는 재사용 가능한 스니펫을 얻으실 수 있습니다.
 
-![Aspose 변환 흐름 사용 방법](placeholder-image.png)
-
 ## 이 가이드에서 다루는 내용
 
 - Aspose.HTML for Python 환경 설정  

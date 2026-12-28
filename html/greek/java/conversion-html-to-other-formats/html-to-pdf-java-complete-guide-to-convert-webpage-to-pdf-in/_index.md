@@ -65,8 +65,6 @@ url: /el/java/conversion-html-to-other-formats/html-to-pdf-java-complete-guide-t
 
 ---
 
-![Διάγραμμα που απεικονίζει τη διαδικασία μετατροπής html to pdf java από το αρχείο HTML πηγής στο παραγόμενο έγγραφο PDF](image-placeholder.png "html to pdf java conversion flow")
-
 *Alt text: διάγραμμα που απεικονίζει τη διαδικασία μετατροπής html to pdf java από το αρχείο HTML πηγής στο παραγόμενο έγγραφο PDF.*
 
 ## Προαπαιτούμενα

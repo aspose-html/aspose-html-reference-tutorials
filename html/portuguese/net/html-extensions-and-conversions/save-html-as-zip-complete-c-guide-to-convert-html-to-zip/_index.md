@@ -230,5 +230,3 @@ Acabamos de mostrar como **salvar HTML como ZIP** usando Aspose.HTML, um **manip
 Sinta‑se à vontade para experimentar: troque `MemoryStream` por um stream de armazenamento em nuvem, adicione proteção por senha ou processe em lote dezenas de páginas em paralelo. O padrão central—carregar, manipular, configurar, salvar—permanece o mesmo, tornando este bloco de construção reutilizável para qualquer solução .NET que precise **renderizar HTML em ZIP** ou **criar ZIP a partir de HTML**.
 
 Tem mais perguntas sobre manipulação de recursos personalizada ou outros recursos do Aspose.HTML? Deixe um comentário abaixo e boa codificação!  
-
-![Diagrama mostrando o fluxo da fonte HTML para o arquivo ZIP em memória](placeholder.png "exemplo de salvar html como zip")

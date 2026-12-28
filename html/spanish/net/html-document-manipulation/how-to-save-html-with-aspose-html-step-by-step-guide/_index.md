@@ -221,5 +221,3 @@ Hemos cubierto **cómo guardar html** usando Aspose.Html, comenzando desde el pa
 ¿Listo para experimentar? Prueba cambiando el marcado para incluir un bloque CSS, o ajusta el manejador para escribir recursos en una subcarpeta llamada `assets`. La flexibilidad de Aspose.Html significa que puedes adaptar la misma lógica central a cualquier cosa, desde plantillas de correo electrónico hasta generadores de informes completos.
 
 Si encontraste útil esta guía, dale un pulgar arriba, compártela con un compañero o deja un comentario con tus propias variaciones. ¡Feliz codificación!
-
-![Diagrama que muestra el flujo desde la cadena HTML → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (cómo guardar html)](image-placeholder.png "diagrama del flujo de cómo guardar html")

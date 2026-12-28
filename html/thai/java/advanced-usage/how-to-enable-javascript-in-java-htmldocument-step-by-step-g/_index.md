@@ -40,8 +40,6 @@ url: /th/java/advanced-usage/how-to-enable-javascript-in-java-htmldocument-step-
 
 ไม่ต้องใช้เบราว์เซอร์ภายนอก, ไม่ต้อง Selenium, เพียงแค่ Java ธรรมดาและ Aspose.HTML.
 
-![วิธีเปิดใช้งาน JavaScript ใน Java HTMLDocument](placeholder.png)
-
 *ข้อความแทนภาพ: วิธีเปิดใช้งาน JavaScript ใน Java HTMLDocument*
 
 ---

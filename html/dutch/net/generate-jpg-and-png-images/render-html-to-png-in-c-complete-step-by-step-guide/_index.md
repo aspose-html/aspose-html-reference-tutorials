@@ -232,5 +232,3 @@ You now have a solid, production‑ready method to **render HTML to PNG** in C#.
 Next steps? Try adjusting the dimensions for high‑DPI screenshots, experiment with JPEG output for smaller file sizes, or integrate this logic into an ASP.NET API that returns PNGs on demand. The possibilities are endless, and because the solution is fully managed, you won’t have to wrestle with external browsers or native libraries.
 
 Got more questions about image rendering or other Aspose.HTML features? Drop a comment below, and happy coding!  
-
-![render html naar png voorbeeld](placeholder.png "render html naar png")

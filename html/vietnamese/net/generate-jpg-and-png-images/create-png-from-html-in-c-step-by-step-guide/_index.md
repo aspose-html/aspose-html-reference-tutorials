@@ -47,8 +47,6 @@ dotnet add package Aspose.HTML
 
 Xong rồi—không cần binary gốc hay cài đặt hệ thống nào thêm.
 
-![Resulting PNG image that was created from HTML – create png from html](placeholder.png "Hình PNG kết quả được tạo từ HTML – tạo png từ html")
-
 *(alt text: “Hình PNG kết quả được tạo từ HTML – tạo png từ html”)*
 
 ## Bước 1 – Tải Tài Liệu HTML (create PNG from HTML)

@@ -296,5 +296,3 @@ Aspose.HTML kullanarak **HTML'den PDF oluşturma**, **antialiasing'i nasıl etki
 Sonraki adımda **HTML'den PDF'ye özel başlık/altbilgi ekleme** ya da **HTML'i PDF olarak kaydederken hiperlinkleri koruma** konularını keşfedebilirsiniz. Her iki konu da burada yaptıklarımız üzerine doğal bir şekilde inşa edilir ve aynı kütüphane bu uzantıları da zahmetsizce gerçekleştirir.
 
 Daha fazla sorunuz mu var? Yorum bırakın, seçeneklerle deneyler yapın ve kodlamanın tadını çıkarın! 
-
-![HTML dosyasından → Aspose.HTML motoru → PDF dosyasına akışı gösteren diyagram (create pdf from html)](image-placeholder.png "HTML'den PDF Oluşturma Akış Şeması")

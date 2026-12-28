@@ -246,5 +246,3 @@ Tutte queste idee si basano sugli stessi concetti fondamentali trattati: caricam
 Abbiamo mostrato un metodo semplice e pronto per la produzione per **creare PNG da HTML** usando Aspose.HTML per .NET. Il tutorial ti guida attraverso l’installazione del pacchetto, il caricamento dell’HTML, l’impostazione di dimensioni e qualità, la conversione in PNG e la verifica del risultato. Con il codice completo a disposizione, puoi adattare lo schema a lavori batch, servizi web o qualsiasi scenario in cui devi **convertire HTML in PNG**, **renderizzare HTML come immagine**, **impostare la dimensione dell’immagine HTML** e **salvare HTML come PNG**. Buon coding!
 
 ---
-
-![Diagram showing the flow from HTML file → Aspose.HTML → PNG output (create png from html)](placeholder-image.png "Diagramma del flusso da file HTML → Aspose.HTML → output PNG (crea png da html)")

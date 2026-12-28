@@ -44,8 +44,6 @@ Keine externen Browser, kein Selenium, nur reines Java und Aspose.HTML.
 
 ---
 
-![how to enable JavaScript in Java HTMLDocument](placeholder.png)
-
 *Alt-Text: wie man JavaScript in einem Java HTMLDocument aktiviert*
 
 ---

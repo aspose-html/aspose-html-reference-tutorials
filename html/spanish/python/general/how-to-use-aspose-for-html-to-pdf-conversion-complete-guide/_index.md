@@ -65,8 +65,6 @@ url: /es/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 
 En este tutorial recorreremos un ejemplo práctico que te muestra exactamente **cómo usar Aspose** para **guardar HTML como PDF**, activar el streaming y verificar que la salida se vea correcta. Al final tendrás un fragmento reutilizable que podrás insertar en cualquier proyecto Python.
 
-![flujo de conversión usando aspose](placeholder-image.png)
-
 ## Qué cubre esta guía
 
 - Configurar el entorno Aspose.HTML para Python  

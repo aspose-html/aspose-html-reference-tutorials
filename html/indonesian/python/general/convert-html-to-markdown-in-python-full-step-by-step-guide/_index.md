@@ -204,8 +204,6 @@ Itulah seluruh alur kerja **convert html to markdown**, diringkas menjadi empat 
 
 *Siap mengotomatisasi pipeline dokumentasi Anda? Ambil skripnya, arahkan ke sumber HTML Anda, dan biarkan konversi melakukan pekerjaan berat. Jika Anda mengalami masalah, tinggalkan komentar di bawah—selamat coding!*
 
-![Diagram yang menunjukkan alur dari file HTML → HTMLDocument → MarkdownSaveOptions (ber‑flavor Git) → Converter → file Markdown](image-placeholder.png "Diagram alur konversi HTML ke Markdown")
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.

@@ -41,8 +41,6 @@ url: /ar/java/converting-epub-to-pdf/convert-epub-to-pdf-with-embedded-fonts-in-
 
 هذا كل شيء. إذا كان لديك مشروع Maven أو Gradle بالفعل، فقط أضف تبعية Aspose.HTML وستكون جاهزًا للانطلاق.
 
-![تحويل epub إلى pdf مع خطوط مدمجة](image-placeholder.png "توضيح تحويل ملف EPUB إلى PDF مع خطوط مدمجة")
-
 ## الخطوة 1: إعداد مشروعك وإضافة Aspose.HTML
 
 ### Maven

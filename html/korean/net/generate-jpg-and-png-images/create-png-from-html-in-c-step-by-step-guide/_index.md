@@ -47,8 +47,6 @@ dotnet add package Aspose.HTML
 
 이것으로 끝입니다—추가 네이티브 바이너리나 시스템 전체 설치가 필요하지 않습니다.
 
-![Resulting PNG image that was created from HTML – create png from html](placeholder.png "Resulting PNG image that was created from HTML – create png from html")
-
 *(대체 텍스트: “Resulting PNG image that was created from HTML – create png from html”)*
 
 ## 1단계 – HTML 문서 로드 (HTML을 PNG로 만들기)

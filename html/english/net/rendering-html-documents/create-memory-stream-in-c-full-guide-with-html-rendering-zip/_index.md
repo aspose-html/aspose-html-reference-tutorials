@@ -166,8 +166,6 @@ new ImageRenderer(renderingOptions).Render(htmlDoc, "YOUR_DIRECTORY/out.png");
 
 **What you’ll see:** A PNG file named `out.png` under `YOUR_DIRECTORY` that looks exactly like the browser would render the HTML, but with the bold‑italic style we set earlier.
 
-![Screenshot of create memory stream output](placeholder-image.png "create memory stream example")
-
 *Image alt text includes the primary keyword to satisfy SEO.*
 
 ## Common Questions & Gotchas

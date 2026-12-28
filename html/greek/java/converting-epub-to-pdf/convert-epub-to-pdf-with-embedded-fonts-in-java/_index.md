@@ -43,8 +43,6 @@ url: /el/java/converting-epub-to-pdf/convert-epub-to-pdf-with-embedded-fonts-in-
 
 Αυτό είναι όλο. Αν ήδη έχετε έργο Maven ή Gradle, απλώς προσθέστε την εξάρτηση Aspose.HTML και είστε έτοιμοι.
 
-![μετατροπή epub σε pdf με ενσωματωμένες γραμματοσειρές](image-placeholder.png "Εικονογράφηση της μετατροπής ενός αρχείου EPUB σε PDF με ενσωματωμένες γραμματοσειρές")
-
 ## Βήμα 1: Ρυθμίστε το Έργο σας και Προσθέστε το Aspose.HTML
 
 ### Maven

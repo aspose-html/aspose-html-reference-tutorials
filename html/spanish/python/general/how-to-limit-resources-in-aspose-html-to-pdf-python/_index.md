@@ -251,8 +251,6 @@ Acabamos de cubrir **cómo limitar recursos** al usar Aspose HTML a PDF en Pytho
 
 ¿Tienes preguntas o un sitio complicado que se niega a cooperar? Deja un comentario abajo, y solucionemos juntos. ¡Feliz codificación!  
 
-![Diagram illustrating how to limit resources in Aspose HTML to PDF conversion](image-placeholder.png)
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

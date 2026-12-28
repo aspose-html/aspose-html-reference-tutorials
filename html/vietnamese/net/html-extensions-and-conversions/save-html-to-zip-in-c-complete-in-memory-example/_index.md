@@ -247,6 +247,4 @@ Chúc lập trình vui vẻ, và mong các archive của bạn luôn zip‑tasti
 
 ---
 
-![Sơ đồ mô tả quy trình lưu HTML thành ZIP trong bộ nhớ](placeholder-image.png){alt="sơ đồ lưu html thành zip"}
-
 ---

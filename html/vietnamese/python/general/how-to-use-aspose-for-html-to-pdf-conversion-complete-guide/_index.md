@@ -65,8 +65,6 @@ Bạn đã bao giờ tự hỏi **cách sử dụng Aspose** khi cần biến m�
 
 Trong tutorial này, chúng ta sẽ đi qua một ví dụ thực tế cho thấy **cách sử dụng Aspose** để **lưu HTML dưới dạng PDF**, bật chế độ streaming, và kiểm tra xem kết quả có đúng như mong đợi không. Khi hoàn thành, bạn sẽ có một đoạn mã có thể tái sử dụng trong bất kỳ dự án Python nào.
 
-![luồng chuyển đổi aspose](placeholder-image.png)
-
 ## Những Nội Dung Hướng Dẫn
 
 - Thiết lập môi trường Aspose.HTML cho Python  

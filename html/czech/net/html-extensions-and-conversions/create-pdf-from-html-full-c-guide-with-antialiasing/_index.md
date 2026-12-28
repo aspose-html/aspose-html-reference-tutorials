@@ -294,5 +294,3 @@ Právě jsme prošli, jak **vytvořit PDF z HTML** pomocí Aspose.HTML, ukázali
 Dále můžete prozkoumat **jak převést HTML na PDF** s vlastními záhlavími/patkami, nebo se ponořit do **save HTML as PDF** při zachování hypertextových odkazů. Obě témata na sebe navazují a stejná knihovna umožňuje tyto rozšíření snadno implementovat.
 
 Máte další otázky? Zanechte komentář, experimentujte s možnostmi a šťastné kódování! 
-
-![Diagram zobrazující tok od souboru HTML → Aspose.HTML engine → soubor PDF (vytvořit pdf z html)](image-placeholder.png "Tok konverze HTML na PDF")

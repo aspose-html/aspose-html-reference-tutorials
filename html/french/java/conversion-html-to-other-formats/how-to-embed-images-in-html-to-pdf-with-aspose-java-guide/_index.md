@@ -267,5 +267,3 @@ Si vous êtes à l’aise avec cette configuration, les prochaines étapes logiq
 Bon codage, et que vos PDFs ressemblent toujours exactement à ce que vous avez conçu !  
 
 ---  
-
-![how to embed images example](placeholder.png "how to embed images in PDF conversion")

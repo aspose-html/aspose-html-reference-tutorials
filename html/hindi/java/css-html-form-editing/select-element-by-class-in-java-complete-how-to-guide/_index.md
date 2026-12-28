@@ -289,8 +289,6 @@ A: हाँ। Aspose.HTML में कोई नेटिव UI डिपे�
 
 ---
 
-![Diagram showing the flow: load HTML → query selector → get computed style → read CSS property (select element by class)](image-placeholder.png "select element by class flow diagram")
-
 **अंतिम अपडेट:** 2026-06-09  
 **परीक्षित संस्करण:** Aspose.HTML 23.12 (जनवरी 2026 तक का नवीनतम)  
 **लेखक:** Aspose

@@ -246,5 +246,3 @@ Setiap ide ini dibangun di atas konsep inti yang telah kami bahas: memuat `HTMLD
 Kami telah menunjukkan cara sederhana dan siap produksi untuk **membuat PNG dari HTML** menggunakan Aspose.HTML untuk .NET. Tutorial ini memandu Anda melalui instalasi paket, memuat HTML, mengatur ukuran dan kualitas, mengonversi ke PNG, serta memverifikasi hasil. Dengan kode sumber lengkap di tangan, Anda dapat menyesuaikan pola ini untuk pekerjaan batch, layanan web, atau skenario apa pun di mana Anda perlu **mengonversi HTML ke PNG**, **merender HTML sebagai gambar**, **mengatur ukuran gambar HTML**, dan **menyimpan HTML sebagai PNG**. Selamat coding!
 
 ---
-
-![Diagram showing the flow from HTML file → Aspose.HTML → PNG output (create png from html)](placeholder-image.png "Create PNG from HTML flow diagram")

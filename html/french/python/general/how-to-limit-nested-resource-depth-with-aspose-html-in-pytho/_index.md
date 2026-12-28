@@ -196,7 +196,6 @@ Prêt à explorer davantage ? Essayez de combiner la limite de profondeur avec
 --- 
 
 *Image illustrant le paramètre de limitation de profondeur des ressources (optionnel) :*  
-![Capture d’écran montrant le paramètre de limitation de profondeur des ressources imbriquées en Python](placeholder.png "limite de profondeur des ressources")
 
 ## Que devriez‑vous apprendre ensuite ?
 

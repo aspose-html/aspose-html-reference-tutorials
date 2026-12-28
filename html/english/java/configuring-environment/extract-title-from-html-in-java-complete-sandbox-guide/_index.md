@@ -36,8 +36,6 @@ In this tutorial we’ll show you a bullet‑proof way to **extract title from H
 
 ---
 
-![Extract title from HTML sandbox](image-placeholder.png "Extract title from HTML using Java sandbox")
-
 ## Overview: Why a Sandbox Matters When You Extract Title from HTML
 
 Think of a sandbox like a tiny, fenced playground for the HTML page.  

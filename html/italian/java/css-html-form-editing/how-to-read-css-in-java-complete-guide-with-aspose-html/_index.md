@@ -180,8 +180,6 @@ Questi scenari “what‑if” sono comuni quando inizi a **leggere css** da pag
 
 ## Panoramica visiva
 
-![how to read css example showing the console output of computed color](placeholder-image.png){alt="how to read css example"}
-
 Lo screenshot sopra illustra la console dopo l'esecuzione del programma, confermando che siamo riusciti a **leggere css**, a recuperare il **colore calcolato** e a stamparlo.
 
 ---

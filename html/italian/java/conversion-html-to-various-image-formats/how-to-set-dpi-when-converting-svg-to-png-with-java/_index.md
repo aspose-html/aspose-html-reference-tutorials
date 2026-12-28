@@ -144,6 +144,4 @@ Sentiti libero di sperimentare—prova 72 DPI per miniature web, 600 DPI per
 
 ---
 
-![come impostare i dpi](placeholder-image.png "Illustrazione dell'impostazione dei DPI nel flusso di conversione Java")
-
 ---

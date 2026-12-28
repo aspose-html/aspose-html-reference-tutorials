@@ -62,8 +62,6 @@ url: /ar/python/general/create-markdown-from-html-convert-html-to-markdown-with-
 
 هذا كل ما تحتاجه—بدون خدمات إضافية، بدون حيل سطر أوامر معقدة. جاهز؟ لنبدأ.
 
-![إنشاء markdown من مخطط html](image-placeholder.png "مخطط يوضح إنشاء markdown من html")
-
 ## الخطوة 1: إنشاء مستند HTML من سلسلة نصية
 
 أول شيء عليك فعله هو إمداد الـ `HTMLDocument` بالـ HTML الخام. فكر في ذلك كتحويل السلسلة إلى شجرة مستند يستطيع Aspose فهمها.

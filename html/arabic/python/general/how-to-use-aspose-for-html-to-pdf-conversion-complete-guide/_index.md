@@ -65,8 +65,6 @@ url: /ar/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 
 في هذا الدرس سنستعرض مثالًا عمليًا يوضح لك بالضبط **كيفية استخدام Aspose** لـ **حفظ HTML كـ PDF**، وتفعيل البث (streaming)، والتحقق من أن الناتج يبدو صحيحًا. في النهاية ستحصل على قطعة شفرة قابلة لإعادة الاستخدام يمكنك وضعها في أي مشروع Python.
 
-![how to use aspose conversion flow](placeholder-image.png)
-
 ## ما يغطيه هذا الدليل
 
 - إعداد بيئة Aspose.HTML لـ Python  

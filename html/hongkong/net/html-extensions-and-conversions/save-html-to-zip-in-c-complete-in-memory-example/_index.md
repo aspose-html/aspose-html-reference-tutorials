@@ -236,5 +236,3 @@ class ZipResourceHandler : ResourceHandler
 歡迎自行實驗——更換 HTML 字串、加入圖片，甚至從資料庫取得資源。模式保持不變，最終都會得到整潔的 **write zip file c#** 結果。
 
 祝程式開發順利，願你的壓縮檔永遠 zip‑tastic！
-
-![顯示將 HTML 儲存為 ZIP 的流程圖](placeholder-image.png){alt="顯示將 HTML 儲存為 ZIP 的流程圖"}

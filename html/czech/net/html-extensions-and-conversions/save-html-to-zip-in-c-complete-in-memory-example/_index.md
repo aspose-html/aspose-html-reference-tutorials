@@ -243,6 +243,4 @@ Klidně experimentujte – vyměňte HTML řetězec, přidejte obrázky nebo dok
 
 ---
 
-![Diagram znázorňující tok ukládání HTML do ZIP v paměti](placeholder-image.png){alt="diagram ukládání html do zip v paměti"}
-
 ---

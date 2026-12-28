@@ -213,5 +213,3 @@ Chúng tôi đã trình bày **cách lưu html** bằng Aspose.Html, bắt đầ
 Sẵn sàng thử nghiệm? Hãy thay đổi markup để bao gồm một khối CSS, hoặc chỉnh sửa trình xử lý để ghi tài nguyên vào một thư mục con tên `assets`. Tính linh hoạt của Aspose.Html cho phép bạn áp dụng cùng một logic cốt lõi cho mọi thứ từ mẫu email đến trình tạo báo cáo đầy đủ.
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy nhấn thích, chia sẻ với đồng nghiệp, hoặc để lại bình luận với các biến thể của bạn. Chúc lập trình vui vẻ!
-
-![Sơ đồ mô tả luồng từ chuỗi HTML → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (cách lưu html)](image-placeholder.png "sơ đồ luồng cách lưu html")

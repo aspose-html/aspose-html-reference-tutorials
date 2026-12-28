@@ -66,8 +66,6 @@ Büyük bir HTML raporunu şık bir PDF'e dönüştürmeniz gerektiğinde **Aspo
 
 Bu öğreticide, **Aspose'ı nasıl kullanacağınızı** **HTML'yi PDF olarak kaydetmek**, akışı (streaming) etkinleştirmek ve çıktının doğru göründüğünü doğrulamak için adım adım bir örnek üzerinden ilerleyeceğiz. Sonunda, herhangi bir Python projesine ekleyebileceğiniz yeniden kullanılabilir bir kod parçacığına sahip olacaksınız.
 
-![how to use aspose conversion flow](placeholder-image.png)
-
 ## Bu Kılavuzda Neler Kapsanıyor
 
 - Aspose.HTML for Python ortamını kurma  

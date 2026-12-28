@@ -48,8 +48,6 @@ Inga externa byggverktyg krävs förutom Aspose.HTML för Java‑JAR, och koden 
 
 ---
 
-![konvertera html till pdf illustration](placeholder-image.jpg){alt="konvertera html till pdf exempel"}
-
 ## Steg 1: Skapa en trådpott med fast storlek (fixed thread pool java)
 
 Det första du behöver är en pool av arbetstrådar som ska köra konverteringsjobb sida vid sida. Genom att använda `Executors.newFixedThreadPool` får du ett förutsägbart antal trådar, vilket hjälper till att hålla CPU‑användningen stabil och undviker att överbelasta filsystemet.

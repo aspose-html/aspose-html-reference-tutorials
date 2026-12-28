@@ -228,5 +228,3 @@ public class MyResourceHandler : ResourceHandler
 欢迎尝试：将 `MemoryStream` 替换为云存储流、添加密码保护，或并行批处理大量页面。加载、处理、配置、保存的核心模式保持不变，成为任何需要 **将 HTML 渲染为 ZIP** 或 **从 HTML 创建 ZIP** 的 .NET 解决方案的可复用构建块。
 
 对自定义资源处理或其他 Aspose.HTML 功能还有疑问？在下方留言吧，祝编码愉快！  
-
-![显示从 HTML 源到内存 ZIP 归档流程的示意图](placeholder.png "将 HTML 保存为 ZIP 示例")

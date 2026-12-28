@@ -244,5 +244,3 @@ A partir daqui você pode:
 Sinta-se à vontade para experimentar — troque a string HTML, adicione imagens ou até mesmo recupere recursos de um banco de dados. O padrão permanece o mesmo, e você sempre obterá um resultado **write zip file c#** organizado.
 
 Feliz codificação, e que seus arquivos estejam sempre zip‑tásticos! 
-
-![Diagrama mostrando o fluxo de salvar HTML em ZIP na memória](placeholder-image.png){alt="diagrama de salvar html em zip"}

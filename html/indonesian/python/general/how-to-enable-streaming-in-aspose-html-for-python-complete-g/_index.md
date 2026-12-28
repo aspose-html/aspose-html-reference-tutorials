@@ -44,8 +44,6 @@ Dalam tutorial ini kami akan memandu Anda langkah demi langkah untuk **load HTML
 
 Jika Anda sudah memiliki semua itu, mari kita mulai.
 
-![Diagram yang menunjukkan alur kerja streaming – cara mengaktifkan streaming dalam contoh Aspose HTML Python](/placeholder.png "cara mengaktifkan streaming dalam contoh Aspose HTML Python")
-
 ## Langkah 1: Instal dan Impor Aspose.HTML
 
 Sebelum kode apa pun dijalankan, Anda memerlukan pustaka tersebut. Buka terminal dan ketik:

@@ -144,6 +144,4 @@ Sinta‑se à vontade para experimentar—tente 72 DPI para miniaturas web, 60
 
 ---
 
-![como definir dpi](placeholder-image.png "Ilustração da definição de DPI no fluxo de trabalho de conversão Java")
-
 ---

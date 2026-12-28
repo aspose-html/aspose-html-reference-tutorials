@@ -46,8 +46,6 @@ dotnet add package Aspose.HTML
 
 就这么简单——无需额外的本地二进制文件或系统级安装。
 
-![Resulting PNG image that was created from HTML – create png from html](placeholder.png "Resulting PNG image that was created from HTML – create png from html")
-
 *（替代文字：“Resulting PNG image that was created from HTML – create png from html”）*
 
 ## 步骤 1 – 加载 HTML 文档（create PNG from HTML）

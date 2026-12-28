@@ -41,8 +41,6 @@ Trong tutorial này chúng ta sẽ đi qua việc tải HTML với hỗ trợ Ja
 
 Không cần trình duyệt bên ngoài, không cần Selenium, chỉ cần Java thuần và Aspose.HTML.
 
-![cách bật JavaScript trong Java HTMLDocument](placeholder.png)
-
 *Alt text: cách bật JavaScript trong Java HTMLDocument*
 
 ---

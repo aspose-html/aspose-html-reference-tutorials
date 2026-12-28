@@ -68,8 +68,6 @@ Sebelum kita mulai, pastikan Anda memiliki:
 
 Tidak ada alat PDF eksternal, tidak ada binari native—hanya Java murni.
 
-![Diagram yang menunjukkan alur tutorial html ke pdf menggunakan Aspose HTML untuk Java](image-placeholder.png "tutorial html ke pdf")
-
 ## Langkah 1: Tambahkan Dependensi Aspose.HTML (Cara mengonversi html)
 
 Jika Anda menggunakan Maven, tempelkan yang berikut ke dalam `pom.xml` Anda. Ini adalah bagian **how to convert html** yang memastikan pustaka berada di classpath Anda.

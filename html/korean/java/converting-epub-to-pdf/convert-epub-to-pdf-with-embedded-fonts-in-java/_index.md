@@ -39,8 +39,6 @@ EPUB을 PDF로 변환해야 했지만 결과 파일이 아름다운 타이포그
 
 그게 전부입니다. 이미 Maven이나 Gradle 프로젝트가 있다면 Aspose.HTML 의존성을 추가하면 바로 시작할 수 있습니다.
 
-![convert epub to pdf with embedded fonts](image-placeholder.png "Illustration of converting an EPUB file to a PDF with embedded fonts")
-
 ## Step 1: 프로젝트 설정 및 Aspose.HTML 추가
 
 ### Maven

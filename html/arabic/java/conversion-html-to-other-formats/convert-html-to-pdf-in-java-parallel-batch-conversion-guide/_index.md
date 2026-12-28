@@ -48,8 +48,6 @@ url: /ar/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-paral
 
 ---
 
-![convert html to pdf illustration](placeholder-image.jpg){alt="مثال تحويل HTML إلى PDF"}
-
 ## الخطوة 1: إنشاء مجموعة ثابتة الحجم من الخيوط (fixed thread pool java)
 
 أول شيء تحتاجه هو مجموعة من خيوط العمل التي ستنفذ وظائف التحويل جنبًا إلى جنب. استخدام `Executors.newFixedThreadPool` يمنحك عددًا ثابتًا من الخيوط، مما يساعد على استقرار استهلاك المعالج وتجنب إغراق نظام الملفات.

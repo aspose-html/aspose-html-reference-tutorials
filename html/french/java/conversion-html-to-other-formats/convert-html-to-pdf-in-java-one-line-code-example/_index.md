@@ -172,8 +172,6 @@ Résoudre ces problèmes dès le départ vous évite de courir après des bugs p
 
 ## Résumé visuel
 
-![diagramme du flux de conversion html en pdf](placeholder.png){alt="diagramme du flux de conversion html en pdf"}
-
 [diagramme du flux de conversion html en pdf](placeholder.png)
 
 Le diagramme ci‑above (le texte alt inclut le mot‑clé principal) illustre le flux simple : **source HTML → convertisseur Aspose HTML → sortie PDF + nombre de pages**.

@@ -34,8 +34,6 @@ Javaアプリケーションで **how to load HTML** を、髪の毛を抜かず
 
 IntelliJ IDEA や Eclipse といった基本的な IDE に慣れていれば問題ありません。そうでなければ、シンプルな `javac`/`java` コマンドラインでも動作します。
 
-![how to load html example](placeholder.png){alt="HTMLロード例"}
-
 ## HTML をロードしてコンテンツにアクセスする方法
 
 最初のステップは、Aspose.HTML にファイルの場所を伝え、`HTMLDocument` オブジェクトを作成することです。ドキュメントは、クエリを実行できるライブ DOM ツリーとして機能します。

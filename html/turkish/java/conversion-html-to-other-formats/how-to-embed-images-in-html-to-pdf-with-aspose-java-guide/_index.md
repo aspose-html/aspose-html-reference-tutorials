@@ -266,5 +266,3 @@ Bu kurulumla rahat hissettiyseniz bir sonraki mantıklı adımlar şunlar olabil
 Keyifli kodlamalar, PDF'leriniz daima tasarladığınız gibi görünsün!
 
 ---  
-
-![görselleri gömme örneği](placeholder.png "PDF dönüşümünde görselleri gömme")

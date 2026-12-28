@@ -248,5 +248,3 @@ Var och en av dessa idéer bygger på samma grundkoncept vi gick igenom: att lad
 Vi har visat ett enkelt, produktionsklart sätt att **create PNG from HTML** med Aspose.HTML för .NET. Handledningen guidar dig genom att installera paketet, ladda HTML, ställa in storlek och kvalitet, konvertera till PNG och verifiera resultatet. Med hela källkoden till hands kan du anpassa mönstret för batch‑jobb, webbtjänster eller vilket scenario som helst där du behöver **convert HTML to PNG**, **render HTML as image**, **set image size HTML**, och **save HTML as PNG**. Lycka till med kodningen!
 
 ---
-
-![Diagram som visar flödet från HTML‑fil → Aspose.HTML → PNG‑utdata (create png from html)](placeholder-image.png "Flödesdiagram för skapa PNG från HTML")

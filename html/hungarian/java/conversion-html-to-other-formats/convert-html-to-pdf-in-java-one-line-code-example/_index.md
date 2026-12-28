@@ -162,8 +162,6 @@ Ezek korai kezelése megakadályozza, hogy később hibákat keress.
 
 ## Vizualizált összefoglaló
 
-![convert html to pdf workflow diagram](placeholder.png){alt="convert html to pdf workflow diagram"}
-
 [convert html to pdf workflow diagram](placeholder.png)
 
 A fenti diagram (az alt szöveg tartalmazza az elsődleges kulcsszót) egyszerű folyamatot mutat: **HTML forrás → Aspose HTML konverter → PDF kimenet + oldal szám**.

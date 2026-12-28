@@ -46,8 +46,6 @@ url: /zh/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-paral
 
 ---
 
-![convert html to pdf illustration](placeholder-image.jpg){alt="转换 html 为 pdf 示例"}
-
 ## 第 1 步：创建固定大小的线程池（fixed thread pool java）
 
 首先需要一个工作线程池，以便并行执行转换任务。使用 `Executors.newFixedThreadPool` 可以得到可预测的线程数量，有助于保持 CPU 使用率稳定，避免文件系统过载。

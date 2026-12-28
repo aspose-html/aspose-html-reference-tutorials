@@ -159,7 +159,6 @@ PdfConversionResult result = Converter.convertHTML(htmlSource, "output.pdf", opt
 | **Incorrect page count** | `getPageCount()` returns 0 | Verify that the destination path is writable and that the conversion completed without exceptions. |
 
 ## दृश्य सारांश
-![HTML को PDF में बदलने की कार्यप्रवाह आरेख](placeholder.png){alt="HTML को PDF में बदलने की कार्यप्रवाह आरेख"}
 
 [HTML को PDF में बदलने की कार्यप्रवाह आरेख](placeholder.png)
 

@@ -223,5 +223,3 @@ Wir haben **wie man HTML** in ein Bild mit C# rendert, **Antialiasing aktiviert*
 Nächste Schritte? Versuchen Sie, `WebFontStyle.Bold` durch `Italic` oder eine benutzerdefinierte Schriftfamilie zu ersetzen, experimentieren Sie mit verschiedenen `Width`/`Height`‑Kombinationen oder integrieren Sie diese Pipeline in einen ASP.NET‑Core‑Endpoint, der PNGs auf Abruf zurückgibt. Der Himmel ist die Grenze.
 
 Haben Sie weitere Fragen zu HTML‑Rendering, Antialiasing‑Tricks oder ZIP‑Verpackung? Hinterlassen Sie einen Kommentar, und happy coding! 
-
-![How to render html example](image-placeholder.png "How to render html example – rendered PNG with antialiasing and bold text")

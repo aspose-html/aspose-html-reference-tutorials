@@ -150,8 +150,6 @@ java -cp ".:path/to/aspose-html.jar" TextSearchDemo
 
 ## 視覺摘要
 
-![統計 HTML 字元範例](placeholder-image.png){alt="統計 HTML 字元範例"}
-
 此圖（佔位）說明了流程：**Load → Extract → Count → Search → Retrieve Index**。在向團隊說明此過程時，這是一個方便的心智模型。
 
 ## 結論

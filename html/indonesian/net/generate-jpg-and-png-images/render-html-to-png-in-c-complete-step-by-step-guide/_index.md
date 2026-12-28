@@ -147,8 +147,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 Setelah menjalankan program, buka `output/page.png`. Anda akan melihat snapshot akurat dari `https://example.com` dengan resolusi 1024 × 768 piksel, serta latar belakang putih solid. Jika gambar terlihat buram, tingkatkan dimensi atau aktifkan DPI lebih tinggi melalui `renderingOptions.DpiX`/`DpiY`.
 
-![render html to png example](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "render html to png output")
-
 *Alt text: hasil render html ke png*
 
 ---

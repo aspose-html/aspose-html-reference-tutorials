@@ -147,8 +147,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 Po spuštění programu otevřete `output/page.png`. Měli byste vidět věrný snímek `https://example.com` o rozměrech 1024 × 768 pixelů s jednotným bílým pozadím. Pokud je obrázek rozmazaný, zvětšete rozměry nebo povolte vyšší DPI pomocí `renderingOptions.DpiX`/`DpiY`.
 
-![render html to png example](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "render html to png output")
-
 *Alt text: render html to png output*
 
 ---

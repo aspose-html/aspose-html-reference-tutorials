@@ -224,5 +224,3 @@ Chúng ta đã bao quát **cách render html** thành ảnh bằng C#, trình b�
 Bước tiếp theo? Thử thay `WebFontStyle.Bold` bằng `Italic` hoặc một font family tùy chỉnh, thử các combo `Width`/`Height` khác nhau, hoặc tích hợp pipeline này vào một endpoint ASP.NET Core trả về PNG theo yêu cầu. Không giới hạn gì cả.
 
 Có câu hỏi thêm về render HTML, mẹo antialiasing, hoặc đóng gói ZIP? Hãy để lại bình luận, chúc bạn coding vui!
-
-![How to render html example](image-placeholder.png "How to render html example – rendered PNG with antialiasing and bold text")

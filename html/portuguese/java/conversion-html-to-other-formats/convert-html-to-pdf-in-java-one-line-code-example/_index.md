@@ -172,8 +172,6 @@ Resolver esses pontos cedo evita perda de tempo com bugs depois.
 
 ## Resumo visual
 
-![diagrama de fluxo de conversão de html para pdf](placeholder.png){alt="diagrama de fluxo de conversão de html para pdf"}
-
 [diagrama de fluxo de conversão de html para pdf](placeholder.png)
 
 O diagrama acima (texto alternativo inclui a palavra‑chave principal) ilustra o fluxo simples: **fonte HTML → conversor Aspose HTML → saída PDF + contagem de páginas**.

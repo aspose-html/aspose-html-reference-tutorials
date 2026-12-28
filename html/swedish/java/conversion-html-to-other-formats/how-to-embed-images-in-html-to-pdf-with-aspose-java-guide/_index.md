@@ -266,5 +266,3 @@ Om du är bekväm med denna konfiguration är nästa logiska steg:
 Lycka till med kodningen, och må dina PDF‑filer alltid se exakt ut som du designade dem!  
 
 ---  
-
-![exempel på hur man bäddar in bilder](placeholder.png "hur man bäddar in bilder i PDF‑konvertering")

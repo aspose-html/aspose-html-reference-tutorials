@@ -234,8 +234,6 @@ Java で **HTML から PNG を作成**するために必要な手順はすべて
 
 Happy coding, and feel free to drop a comment if you hit any snags! 
 
-![Diagram showing HTML input → Aspose rendering engine → PNG output (300 DPI)](image-placeholder.png "Create PNG from HTML workflow – high‑resolution conversion")
-
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。

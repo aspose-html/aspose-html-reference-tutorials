@@ -203,8 +203,6 @@ This is a paragraph extracted from the original HTML file.
 
 *准备好自动化你的文档流水线了吗？获取脚本，指向你的 HTML 源文件，让转换来完成繁重工作。如果遇到问题，欢迎在下方留言——祝编码愉快！*
 
-![显示从 HTML 文件 → HTMLDocument → MarkdownSaveOptions（Git‑flavored） → Converter → Markdown 文件的流程图](image-placeholder.png "HTML 转 Markdown 转换流程图")
-
 ## 接下来应该学习什么？
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例以及分步解释，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方法。

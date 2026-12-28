@@ -267,5 +267,3 @@ If you’re comfortable with this setup, the next logical steps are:
 Happy coding, and may your PDFs always look exactly as you designed them!  
 
 ---  
-
-![how to embed images example](placeholder.png "how to embed images in PDF conversion")

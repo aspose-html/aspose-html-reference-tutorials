@@ -205,8 +205,6 @@ This is a paragraph extracted from the original HTML file.
 
 *準備好自動化文件流程了嗎？取得腳本、指向你的 HTML 來源，讓轉換自行完成。如果遇到問題，歡迎在下方留言——祝編程愉快！*
 
-![Diagram showing the flow from HTML file → HTMLDocument → MarkdownSaveOptions (Git‑flavored) → Converter → Markdown file](image-placeholder.png "HTML 轉 Markdown 轉換流程圖")
-
 ## 接下來該學什麼？
 
 以下教學與本指南所示技術緊密相關，能幫助你進一步掌握 API 功能，並在自己的專案中探索其他實作方式。每篇資源皆提供完整可執行的程式碼範例與逐步說明。

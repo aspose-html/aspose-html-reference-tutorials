@@ -196,7 +196,6 @@ Pronto para explorar mais? Experimente combinar o limite de profundidade com `ma
 --- 
 
 *Imagem ilustrando a configuração de limite de profundidade (opcional):*  
-![Captura de tela mostrando a configuração de limite de profundidade de recursos aninhados em Python](placeholder.png "limite de profundidade de recursos aninhados")
 
 ## O que Você Deve Aprender a Seguir?
 

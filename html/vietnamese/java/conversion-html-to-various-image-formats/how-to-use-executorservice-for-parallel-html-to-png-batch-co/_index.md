@@ -218,5 +218,3 @@ Chúng ta đã đi qua **cách sử dụng ExecutorService** để **batch conve
 Sẵn sàng cho thử thách tiếp theo? Hãy thử thay `Converter.convert` bằng tính năng xuất PDF của Aspose để **convert html to pdf**, hoặc tích hợp logic này vào một microservice Spring Boot nhận yêu cầu tải lên và chuyển đổi. Ý tưởng cốt lõi—sử dụng `ExecutorService` để **run parallel tasks**—vẫn giữ nguyên, và bạn sẽ thấy nó hữu ích trong vô số kịch bản xử lý batch.
 
 Chúc lập trình vui vẻ, và hy vọng các luồng của bạn luôn sống động! 
-
-![how to use executorservice diagram](placeholder.png "Diagram illustrating the thread pool workflow for parallel HTML‑to‑PNG conversion")

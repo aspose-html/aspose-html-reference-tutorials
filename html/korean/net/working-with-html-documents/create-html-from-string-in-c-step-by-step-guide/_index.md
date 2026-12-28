@@ -37,8 +37,6 @@ url: /ko/net/working-with-html-documents/create-html-from-string-in-c-step-by-st
 
 그게 전부입니다. 별도의 서비스나 외부 파일 없이 코드만 있으면 됩니다.
 
-![문자열에서 HTML을 생성하고 저장한 뒤 스트림으로 파이프하는 과정을 보여주는 다이어그램](placeholder-image.png "문자열에서 HTML을 생성하는 흐름도")
-
 ## 1단계 – 프로젝트 설정 및 Aspose.HTML 설치
 
 정돈된 환경을 위해 새 콘솔 프로젝트를 시작합니다:

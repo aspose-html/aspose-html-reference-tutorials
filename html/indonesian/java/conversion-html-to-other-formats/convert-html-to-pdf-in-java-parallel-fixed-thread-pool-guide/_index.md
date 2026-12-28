@@ -239,8 +239,6 @@ Sekarang Anda dapat **convert html to pdf java** secara paralel, Anda mungkin in
 
 Setiap ekstensi ini dibangun di atas konsep inti yang baru saja Anda kuasai: **fixed thread pool java**, **process files in parallel**, dan **generate pdf from html**.
 
-![Diagram pool thread tetap yang menangani beberapa tugas HTML-ke-PDF secara paralel](image-placeholder.png "diagram fixed thread pool java")
-
 *Teks alt gambar:* “diagram fixed thread pool java yang menunjukkan tugas convert html to pdf secara paralel”
 
 ## Pertanyaan yang Sering Diajukan

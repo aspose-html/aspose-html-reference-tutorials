@@ -170,8 +170,6 @@ Sie haben nun die Flexibilität, **PDF‑Dokument in Java zu erstellen** mit dem
 
 ## Visuelle Zusammenfassung
 
-![convert html to pdf workflow diagram](placeholder.png){alt="HTML‑zu‑PDF‑Arbeitsablaufdiagramm"}
-
 [HTML‑zu‑PDF‑Arbeitsablaufdiagramm](placeholder.png)
 
 Das obige Diagramm (Alt‑Text enthält das Haupt‑Keyword) veranschaulicht den einfachen Ablauf: **HTML‑Quelle → Aspose HTML‑Konverter → PDF‑Ausgabe + Seitenzahl**.

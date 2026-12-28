@@ -205,8 +205,6 @@ This is a paragraph extracted from the original HTML file.
 
 *문서 자동화 파이프라인을 구축하고 싶나요? 스크립트를 다운로드해 HTML 소스에 지정하고 변환이 모든 무거운 작업을 대신하도록 하세요. 문제가 생기면 아래 댓글에 남겨 주세요—행복한 코딩 되세요!*
 
-![Diagram showing the flow from HTML file → HTMLDocument → MarkdownSaveOptions (Git‑flavored) → Converter → Markdown file](image-placeholder.png "Diagram of HTML to Markdown conversion flow")
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하거나 변형한 내용으로, 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 다양한 구현 방식을 탐구하는 데 도움이 됩니다.

@@ -247,6 +247,4 @@ Miłego kodowania i niech Twoje archiwa zawsze będą zip‑tastyczne!
 
 ---
 
-![Diagram przedstawiający przepływ zapisywania HTML do ZIP w pamięci](placeholder-image.png){alt="diagram zapisywania html do zip"}
-
 ---

@@ -165,8 +165,6 @@ new ImageRenderer(renderingOptions).Render(htmlDoc, "YOUR_DIRECTORY/out.png");
 
 **ما ستراه:** ملف PNG باسم `out.png` داخل `YOUR_DIRECTORY` يبدو تمامًا كما يعرض المتصفح الـ HTML، مع نمط الخط الغامق‑المائل الذي ضبطناه مسبقًا.
 
-![لقطة شاشة لإخراج إنشاء memory stream](placeholder-image.png "مثال إنشاء memory stream")
-
 *يتضمن نص alt الصورة الكلمة المفتاحية الأساسية لتلبية متطلبات SEO.*
 
 ## أسئلة شائعة ومشكلات محتملة

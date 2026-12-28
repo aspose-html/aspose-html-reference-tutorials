@@ -244,8 +244,6 @@ Each of these extensions builds on the core concepts you just mastered: **fixed 
 
 ---
 
-![Diagram of a fixed thread pool handling multiple HTML-to-PDF tasks in parallel](image-placeholder.png "fixed thread pool java diagram")
-
 *Image alt text:* “fixed thread pool java diagram showing parallel convert html to pdf tasks”
 
 ## Frequently asked questions

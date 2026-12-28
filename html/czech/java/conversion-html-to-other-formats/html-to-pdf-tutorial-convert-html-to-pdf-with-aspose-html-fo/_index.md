@@ -67,8 +67,6 @@ Než se pustíme do práce, ujistěte se, že máte:
 
 Žádné externí PDF nástroje, žádné nativní binárky – jen čistá Java.
 
-![Diagram ukazující tok html to pdf tutoriálu pomocí Aspose HTML pro Java](image-placeholder.png "html to pdf tutoriál")
-
 ## Krok 1: Přidání závislosti Aspose.HTML (Jak převést HTML)
 
 Pokud používáte Maven, vložte následující do souboru `pom.xml`. Toto je část **jak převést HTML**, která zajistí, že knihovna bude na vašem classpathu.

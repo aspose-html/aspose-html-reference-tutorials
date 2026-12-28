@@ -47,8 +47,6 @@ Bonne nouvelle ? En tirant parti d’un **fixed thread pool Java**, vous pouve
 
 Aucun outil de construction externe n’est requis au‑delà du JAR Aspose.HTML pour Java, et le code s’exécute sur n’importe quel runtime JDK 8+.
 
-![illustration de conversion html en pdf](placeholder-image.jpg){alt="exemple de conversion html en pdf"}
-
 ## Étape 1 : Créer un pool de threads à taille fixe (fixed thread pool java)
 
 La première chose dont vous avez besoin est un pool de threads de travail qui exécutera les tâches de conversion côte à côte. Utiliser `Executors.newFixedThreadPool` vous fournit un nombre prévisible de threads, ce qui aide à maintenir une utilisation stable du CPU et évite de surcharger le système de fichiers.

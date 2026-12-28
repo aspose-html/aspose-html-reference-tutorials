@@ -289,8 +289,6 @@ Sie haben gerade gelernt, wie man **java load html file** ausführt, ein Element
 
 ---
 
-![Diagramm, das den Ablauf zeigt: HTML laden → query selector → computed style holen → CSS‑Eigenschaft lesen (select element by class)](image-placeholder.png "select element by class flow diagram")
-
 **Zuletzt aktualisiert:** 2026-06-09  
 **Getestet mit:** Aspose.HTML 23.12 (aktuellste Version Stand Jan 2026)  
 **Autor:** Aspose

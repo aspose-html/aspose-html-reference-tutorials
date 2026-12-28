@@ -251,5 +251,3 @@ class Program
 準備好接受下一個挑戰了嗎？試著將 `ImageSaveOptions` 換成 JPEG 以縮小檔案，或探索 `PdfRendererSettings` 以嵌入字型達成 PDF/A 相容。你也可以把 `MyHandler` 接到 Web API 端點，讓它即時回傳圖像——非常適合縮圖服務或郵件渲染管線。
 
 如果遇到問題或有進一步的改進想法，歡迎留言。祝編程愉快，玩得開心，讓 HTML 變成像素吧！
-
-![Diagram showing render html image workflow](placeholder.png)

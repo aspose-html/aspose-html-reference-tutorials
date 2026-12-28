@@ -266,5 +266,3 @@ Jeśli czujesz się komfortowo z tą konfiguracją, kolejne logiczne kroki to:
 Miłego kodowania i niech Twoje PDF‑y zawsze wyglądają dokładnie tak, jak je zaprojektowałeś!  
 
 ---  
-
-![how to embed images example](placeholder.png "jak osadzić obrazy w konwersji PDF")

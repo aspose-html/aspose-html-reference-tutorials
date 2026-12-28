@@ -239,8 +239,6 @@ Als nächstes könnten Sie **convert html to png** um zusätzliche Nachbearbeitu
 
 Viel Spaß beim Coden und hinterlassen Sie gern einen Kommentar, falls Sie auf Probleme stoßen! 
 
-![Diagramm zeigt HTML‑Eingabe → Aspose‑Rendering‑Engine → PNG‑Ausgabe (300 DPI)](image-placeholder.png "Erstellen‑PNG‑aus‑HTML‑Workflow – hochauflösende Konvertierung")
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie zusätzliche API‑Features meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.

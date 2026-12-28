@@ -212,5 +212,3 @@ Java’da **HTML’yi WebP’ye nasıl dönüştüreceğinizi** baştan sona, As
 Bir sonraki meydan okumaya hazır mısınız? Tüm bir HTML dizinini dönüştürmeyi deneyin, farklı `quality` seviyeleriyle oynayın veya çıktıyı otomatik rapor oluşturma için bir PDF üreticisiyle birleştirin. **HTML’den görüntüye dönüşüm** ile Java ekosistemini birleştirirken sınır yoktur.
 
 Bu kılavuzu faydalı bulduysanız, paylaşmaktan, depoyu yıldızlamaktan veya kendi ipuçlarınızı yorum olarak bırakmaktan çekinmeyin. Mutlu kodlamalar! 
-
-![HTML'yi WebP'ye dönüştürme örneği](placeholder-image.png "HTML'yi WebP'ye Dönüştürme")

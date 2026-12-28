@@ -265,5 +265,3 @@ public class CustomResourceHandler {
 برمجة سعيدة، ولتظل ملفات PDF دائمًا كما صممتها!  
 
 ---  
-
-![مثال على تضمين الصور](placeholder.png "كيفية تضمين الصور في تحويل PDF")

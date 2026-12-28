@@ -74,8 +74,6 @@ Sebelum kita mulai, pastikan Anda memiliki:
 
 Itu saja—tidak ada binary tambahan atau font sistem yang diperlukan karena Aspose menyertakan mesin renderingnya sendiri. Siap? Mari kita mulai.
 
-![contoh membuat png dari html](placeholder.png "contoh membuat png dari html")
-
 ## buat png dari html – Panduan Langkah‑per‑Langkah
 
 Di bawah ini kami memecah proses menjadi langkah‑langkah yang jelas dan bernomor. Setiap langkah mencakup **mengapa** di baliknya, **apa** yang harus Anda ketik, dan catatan singkat **bagaimana‑jika** untuk kasus tepi yang umum.

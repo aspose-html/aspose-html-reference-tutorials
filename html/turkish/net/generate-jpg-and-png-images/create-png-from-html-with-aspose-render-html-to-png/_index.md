@@ -73,8 +73,6 @@ Bu öğreticide Aspose kullanarak **html'yi görüntüye dönüştürmek** için
 
 Bu kadar—ekstra ikili dosyalar veya sistem yazı tiplerine gerek yok çünkü Aspose kendi render motorunu içerir. Hazır mısınız? Başlayalım.
 
-![html'den png oluşturma örneği](placeholder.png "html'den png oluşturma örneği")
-
 ## html'den png oluşturma – Adım‑Adım Kılavuz
 
 Aşağıda süreci net, numaralı adımlara bölüyoruz. Her adım, **neden** kısmını, tam olarak **ne** yazmanız gerektiğini ve yaygın kenar durumları için kısa bir **ne‑olursa** notunu içerir.

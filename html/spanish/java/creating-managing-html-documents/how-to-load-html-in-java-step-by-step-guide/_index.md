@@ -36,8 +36,6 @@ En este tutorial recorreremos la carga de un archivo HTML, la selección de elem
 
 Si te sientes cómodo con un IDE básico como IntelliJ IDEA o Eclipse, estás listo. De lo contrario, una simple línea de comandos `javac`/`java` será suficiente.
 
-![how to load html example](placeholder.png){alt="how to load html"}
-
 ## Cómo cargar HTML y acceder a su contenido
 
 El primer paso es indicarle a Aspose.HTML dónde está tu archivo y crear un objeto `HTMLDocument`. Piensa en el documento como un árbol DOM activo que puedes consultar.

@@ -154,8 +154,6 @@ java -cp ".:path/to/aspose-html.jar" TextSearchDemo
 
 ## दृश्य सारांश
 
-![HTML अक्षरों की गिनती उदाहरण](placeholder-image.png){alt="HTML अक्षरों की गिनती उदाहरण"}
-
 डायग्राम (placeholder) प्रवाह को दर्शाता है: **Load → Extract → Count → Search → Retrieve Index**। यह एक उपयोगी मानसिक मॉडल है जब आप टीम के सदस्यों को प्रक्रिया समझाते हैं।
 
 ## निष्कर्ष

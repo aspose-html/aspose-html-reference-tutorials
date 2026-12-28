@@ -260,8 +260,6 @@ int widthPx = Integer.parseInt(widthStr.replaceAll("[^0-9]", ""));
 
 ## 視覺總結
 
-![如何在 Java 中取得 CSS – 圖示說明載入 HTML、存取 window、取得元素、擷取樣式](placeholder-image.png "如何在 Java 中取得 CSS – 圖示說明載入 HTML、存取 window、取得元素、擷取樣式")
-
 *替代文字：* *如何在 Java 中取得 CSS – 圖示說明取得計算後樣式的各步驟。*
 
 ---

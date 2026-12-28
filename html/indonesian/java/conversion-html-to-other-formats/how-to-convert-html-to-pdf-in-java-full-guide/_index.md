@@ -36,8 +36,6 @@ Dalam tutorial ini kami akan membimbing Anda melalui solusi lengkap yang siap di
 
 Itu saja. Tanpa alat build tambahan, tanpa server, hanya Java biasa dan library Aspose.
 
-![contoh cara mengonversi html ke pdf](placeholder-image.png){alt="cara mengonversi html ke pdf"}
-
 ## Langkah 1: Muat Dokumen HTML – Inti dari **cara mengonversi html ke pdf**
 
 Sebelum kita dapat membahas margin atau header, kita memerlukan sebuah instance `HTMLDocument`. Objek ini mewakili sumber yang ingin Anda ubah menjadi PDF.

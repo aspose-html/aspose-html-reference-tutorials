@@ -179,8 +179,6 @@ Computed color: rgb(255, 102, 0)
 
 ## Visual Overview
 
-![how to read css example showing the console output of computed color](placeholder-image.png){alt="how to read css example"}
-
 ऊपर दिया गया स्क्रीनशॉट प्रोग्राम चलाने के बाद कंसोल आउटपुट दिखाता है, यह पुष्टि करता है कि हमने सफलतापूर्वक **CSS पढ़ा**, **computed color** प्राप्त किया, और उसे प्रिंट किया।
 
 ---

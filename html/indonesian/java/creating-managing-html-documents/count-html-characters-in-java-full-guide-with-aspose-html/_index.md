@@ -150,8 +150,6 @@ Anda akan melihat dua baris tercetak: total jumlah karakter dan hasil pencarian.
 
 ## Ringkasan Visual
 
-![contoh menghitung karakter html](placeholder-image.png){alt="contoh menghitung karakter html"}
-
 Diagram (placeholder) menggambarkan alur: **Load → Extract → Count → Search → Retrieve Index**. Ini merupakan model mental yang berguna saat Anda menjelaskan proses kepada rekan tim.
 
 ## Kesimpulan

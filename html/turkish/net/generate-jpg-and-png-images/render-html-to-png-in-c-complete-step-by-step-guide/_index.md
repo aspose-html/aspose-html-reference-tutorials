@@ -147,8 +147,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 Programı çalıştırdıktan sonra `output/page.png` dosyasını açın. `https://example.com` sayfasının 1024 × 768 piksel boyutunda, beyaz bir arka planla doğru bir anlık görüntüsünü görmelisiniz. Görüntü bulanık görünüyorsa, boyutları artırın veya `renderingOptions.DpiX`/`DpiY` ile daha yüksek DPI etkinleştirin.
 
-![render html to png example](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "render html to png output")
-
 *Alt metin: render html to png output*
 
 ---

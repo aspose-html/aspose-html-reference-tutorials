@@ -48,8 +48,6 @@ url: /th/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-paral
 
 ---
 
-![convert html to pdf illustration](placeholder-image.jpg){alt="ตัวอย่างการแปลง html เป็น pdf"}
-
 ## ขั้นตอนที่ 1: สร้าง Fixed‑Size Thread Pool (fixed thread pool java)
 
 สิ่งแรกที่คุณต้องการคือพูลของเธรดทำงานที่จะดำเนินการแปลงงานพร้อมกันโดยใช้ `Executors.newFixedThreadPool` ซึ่งให้จำนวนเธรดที่คาดเดาได้ ช่วยให้การใช้ CPU คงที่และหลีกเลี่ยงการทำให้ระบบไฟล์ทำงานหนักเกินไป

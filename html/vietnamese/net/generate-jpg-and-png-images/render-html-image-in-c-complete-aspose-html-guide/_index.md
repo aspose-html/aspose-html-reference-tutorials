@@ -253,5 +253,3 @@ Chúng tôi vừa cho bạn thấy cách **render HTML image** trong C# bằng A
 Sẵn sàng cho thử thách tiếp theo? Hãy thử thay đổi `ImageSaveOptions` sang JPEG để có tệp nhỏ hơn, hoặc khám phá `PdfRendererSettings` để nhúng phông chữ cho tuân thủ PDF/A. Bạn cũng có thể tích hợp `MyHandler` vào một endpoint API web để trả về hình ảnh theo yêu cầu—hoàn hảo cho dịch vụ thumbnail hoặc quy trình render email.
 
 Nếu bạn gặp khó khăn hoặc có ý tưởng cải tiến, hãy thoải mái để lại bình luận. Chúc bạn lập trình vui vẻ và tận hưởng việc biến HTML thành các pixel!
-
-![Sơ đồ quy trình render html image](placeholder.png)

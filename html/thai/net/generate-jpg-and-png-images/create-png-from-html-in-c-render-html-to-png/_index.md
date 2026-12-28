@@ -207,5 +207,3 @@ var doc = new HTMLDocument(htmlContent, new Uri("file:///C:/MyProject/"));
 ต่อไปคุณอาจลองเพิ่มฟอนต์แบบกำหนดเอง, สร้าง PDF หลายหน้าจาก HTML เดียวกัน, หรือผสานโลจิกนี้เข้ากับ ASP.NET Core API ที่ให้บริการ PNG ตามคำขอ ความเป็นไปได้ไม่มีที่สิ้นสุด และพื้นฐานที่คุณสร้างไว้ที่นี่จะช่วยคุณในอนาคต
 
 มีคำถามเพิ่มเติม? แสดงความคิดเห็น, ทดลองปรับตัวเลือกต่าง ๆ, และขอให้สนุกกับการเขียนโค้ด!
-
-![create png from html example](placeholder-image.png "create png from html")

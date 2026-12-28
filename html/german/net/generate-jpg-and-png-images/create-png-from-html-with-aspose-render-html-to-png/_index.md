@@ -74,8 +74,6 @@ Bevor wir loslegen, stellen Sie sicher, dass Sie Folgendes haben:
 
 Das war’s – keine zusätzlichen Binärdateien oder Systemschriften erforderlich, da Aspose seine eigene Rendering‑Engine mitliefert. Bereit? Dann legen wir los.
 
-![create png from html example](placeholder.png "create png from html example")
-
 ## PNG aus HTML erstellen – Schritt‑für‑Schritt‑Anleitung
 
 Im Folgenden zerlegen wir den Prozess in klare, nummerierte Schritte. Jeder Schritt enthält das **Warum**, das genaue **Was** Sie tippen müssen, und eine kurze **Was‑wenn**‑Hinweis für gängige Randfälle.

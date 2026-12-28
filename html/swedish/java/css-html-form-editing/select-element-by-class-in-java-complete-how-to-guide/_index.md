@@ -269,8 +269,6 @@ Var och en av dessa bygger på samma grundkoncept som introducerats här, så du
 
 Du har precis lärt dig hur du **java load html file**, väljer ett element efter dess klass, hämtar den beräknade stilen och läser enskilda CSS‑egenskaper såsom font‑storlek och färg. Det kompletta, körbara exemplet demonstrerar hela arbetsflödet—från att ladda HTML‑dokumentet till att extrahera stilinformation—och fungerar direkt med Aspose.HTML 23.x. Prova att justera väljaren, experimentera med olika CSS‑egenskaper och integrera resultaten i dina egna databehandlings‑pipelines. Om du stöter på problem, lämna gärna en kommentar—lycka till med kodandet!
 
-![Diagram som visar flödet: ladda HTML → query selector → get computed style → read CSS property (select element by class)](image-placeholder.png "flödesdiagram för select element by class")
-
 **Senast uppdaterad:** 2026-06-09  
 **Testat med:** Aspose.HTML 23.12 (senaste från jan 2026)  
 **Författare:** Aspose

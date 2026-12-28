@@ -255,8 +255,6 @@ Redo för nästa steg? Prova att experimentera med olika djupvärden, kombinera 
 
 Har du frågor eller en knepig webbplats som vägrar samarbeta? Lämna en kommentar nedan, så felsöker vi tillsammans. Lycka till med kodandet!  
 
-![Diagram illustrating how to limit resources in Aspose HTML to PDF conversion](image-placeholder.png)
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.

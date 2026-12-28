@@ -48,8 +48,6 @@ No external build tools are required beyond the Aspose.HTML for Java JAR, and th
 
 ---
 
-![convert html to pdf illustration](placeholder-image.jpg){alt="convert html to pdf example"}
-
 ## Step 1: Create a Fixed‑Size Thread Pool (fixed thread pool java)
 
 The first thing you need is a pool of worker threads that will execute conversion jobs side‑by‑side. Using `Executors.newFixedThreadPool` gives you a predictable number of threads, which helps keep CPU usage stable and avoids overwhelming the file system.

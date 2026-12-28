@@ -240,8 +240,6 @@ Miután már **convert html to pdf java**‑t párhuzamosan tudsz végrehajtani,
 
 Ezek a kiterjesztések mind a már elsajátított alapokra épülnek: **fixed thread pool java**, **process files in parallel**, és **generate pdf from html**.
 
-![Fix szálkészlet diagram, amely párhuzamos HTML‑PDF konverziós feladatokat mutat](image-placeholder.png "fix szálkészlet Java diagram")
-
 *Image alt text:* “fix szálkészlet Java diagram, amely párhuzamos html‑pdf konverziós feladatokat mutat”
 
 ## Gyakran feltett kérdések

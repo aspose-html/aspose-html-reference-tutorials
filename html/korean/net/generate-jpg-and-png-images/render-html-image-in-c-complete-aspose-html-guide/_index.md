@@ -251,5 +251,3 @@ We’ve just shown you how to **render HTML image** in C# using Aspose.Html, wal
 Ready for the next challenge? Try swapping the `ImageSaveOptions` to JPEG for smaller files, or explore `PdfRendererSettings` to embed fonts for PDF/A compliance. You could also plug the `MyHandler` into a web API endpoint to return images on demand—perfect for thumbnail services or email rendering pipelines.
 
 If you hit a snag or have ideas for further improvements, feel free to leave a comment. Happy coding, and enjoy turning HTML into pixels! 
-
-![render html image 워크플로우를 보여주는 다이어그램](placeholder.png)

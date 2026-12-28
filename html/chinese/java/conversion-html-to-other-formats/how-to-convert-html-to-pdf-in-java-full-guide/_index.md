@@ -34,8 +34,6 @@ url: /zh/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-in-jav
 
 就这些。无需额外的构建工具、服务器，只要普通的 Java 和 Aspose 库即可。
 
-![how to convert html to pdf example](placeholder-image.png){alt="how to convert html to pdf"}
-
 ## 第一步：加载 HTML 文档 – **how to convert html to pdf** 的核心
 
 在讨论页边距或页眉之前，需要先获取一个 `HTMLDocument` 实例。该对象代表你想要转换为 PDF 的源文件。

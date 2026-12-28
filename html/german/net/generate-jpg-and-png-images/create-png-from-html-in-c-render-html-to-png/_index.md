@@ -191,5 +191,3 @@ Sie wissen jetzt genau, wie Sie **create PNG from HTML** in C# mit Aspose.Html d
 Als Nächstes könnten Sie benutzerdefinierte Schriftarten hinzufügen, mehrseitige PDFs aus demselben HTML generieren oder diese Logik in eine ASP.NET Core API integrieren, die PNGs auf Abruf bereitstellt. Die Möglichkeiten sind endlos, und das Fundament, das Sie hier geschaffen haben, wird Ihnen gute Dienste leisten.
 
 Haben Sie weitere Fragen? Hinterlassen Sie einen Kommentar, experimentieren Sie mit den Optionen und viel Spaß beim Coden! 
-
-![Beispiel für PNG aus HTML erstellen](placeholder-image.png "PNG aus HTML erstellen")

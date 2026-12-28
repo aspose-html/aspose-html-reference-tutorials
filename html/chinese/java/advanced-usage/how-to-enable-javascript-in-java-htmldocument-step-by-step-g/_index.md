@@ -40,8 +40,6 @@ url: /zh/java/advanced-usage/how-to-enable-javascript-in-java-htmldocument-step-
 
 无需外部浏览器，无需 Selenium，仅使用纯 Java 和 Aspose.HTML。
 
-![如何在 Java HTMLDocument 中启用 JavaScript](placeholder.png)
-
 *Alt text: 如何在 Java HTMLDocument 中启用 JavaScript*
 
 ---

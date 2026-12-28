@@ -34,8 +34,6 @@ url: /zh/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-
 
 如果你熟悉 IntelliJ IDEA 或 Eclipse 等常用 IDE，就可以直接开始。否则，使用简单的 `javac`/`java` 命令行同样可行。
 
-![如何加载 html 示例](placeholder.png){alt="如何加载 html"}
-
 ## 如何加载 HTML 并访问其内容
 
 第一步是告诉 Aspose.HTML 你的文件所在位置，并创建一个 `HTMLDocument` 对象。可以把文档看作一个可实时查询的 DOM 树。

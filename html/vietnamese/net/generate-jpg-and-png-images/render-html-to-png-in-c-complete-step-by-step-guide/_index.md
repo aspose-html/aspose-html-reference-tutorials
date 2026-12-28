@@ -147,8 +147,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 Sau khi chạy chương trình, mở `output/page.png`. Bạn sẽ thấy một ảnh chụp faithful của `https://example.com` với kích thước 1024 × 768 pixel, nền trắng đặc. Nếu ảnh bị mờ, tăng kích thước hoặc bật DPI cao hơn qua `renderingOptions.DpiX`/`DpiY`.
 
-![render html to png example](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "render html to png output")
-
 *Alt text: kết quả render html sang png*
 
 ---

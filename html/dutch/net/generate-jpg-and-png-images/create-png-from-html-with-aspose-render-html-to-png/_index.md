@@ -72,8 +72,6 @@ In deze tutorial lopen we alles door wat je nodig hebt om **html naar afbeelding
 
 Dat is alles — geen extra binaries of systeembrede lettertypen nodig omdat Aspose zijn eigen renderengine bevat. Klaar? Laten we beginnen.
 
-![png maken van html voorbeeld](placeholder.png "png maken van html voorbeeld")
-
 ## png maken van html – Stapsgewijze handleiding
 
 Hieronder splitsen we het proces op in duidelijke, genummerde stappen. Elke stap bevat het **waarom**, de exacte **wat** die je moet typen, en een korte **wat‑als**‑opmerking voor veelvoorkomende randgevallen.

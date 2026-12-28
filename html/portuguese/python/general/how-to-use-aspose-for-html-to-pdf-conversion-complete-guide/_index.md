@@ -65,8 +65,6 @@ Já se perguntou **como usar Aspose** quando precisa transformar um volumoso rel
 
 Neste tutorial vamos percorrer um exemplo prático que mostra exatamente **como usar Aspose** para **salvar HTML como PDF**, ativar streaming e verificar se o resultado está correto. Ao final, você terá um trecho reutilizável que pode inserir em qualquer projeto Python.
 
-![como usar fluxo de conversão aspose](placeholder-image.png)
-
 ## O Que Este Guia Cobre
 
 - Configurar o ambiente Aspose.HTML para Python  

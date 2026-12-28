@@ -255,8 +255,6 @@ Siap untuk langkah selanjutnya? Cobalah bereksperimen dengan nilai kedalaman yan
 
 Ada pertanyaan atau situs rumit yang tidak mau bekerja? Tinggalkan komentar di bawah, dan mari kita selesaikan bersama. Selamat coding!  
 
-![Diagram illustrating how to limit resources in Aspose HTML to PDF conversion](image-placeholder.png)
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.

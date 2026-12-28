@@ -62,8 +62,6 @@ Ti guideremo attraverso un esempio completo e eseguibile usando la libreria Aspo
 
 È tutto—nessun servizio aggiuntivo, nessun trucco complicato da riga di comando. Pronto? Immergiamoci.
 
-![Flusso di lavoro per creare markdown da html](image-placeholder.png "Diagramma che mostra il flusso di lavoro per creare markdown da html")
-
 ## Passo 1: Crea un Documento HTML da una Stringa
 
 La prima cosa da fare è fornire l'HTML grezzo a un oggetto `HTMLDocument`. Pensalo come la trasformazione della tua stringa in un albero documento che Aspose può comprendere.

@@ -239,8 +239,6 @@ Artık **convert html to pdf java** işlemini paralel olarak yapabildiğinize g�
 
 Each of these extensions builds on the core concepts you just mastered: **fixed thread pool java**, **process files in parallel**, and **generate pdf from html**.
 
-![Paralel birden fazla HTML‑PDF görevini işleyen sabit iş parçacığı havuzunun diyagramı](image-placeholder.png "sabit iş parçacığı havuzu java diyagramı")
-
 *Görsel alt metni:* “paralel html to pdf görevlerini gösteren sabit iş parçacığı havuzu diyagramı”
 
 ## Sıkça Sorulan Sorular

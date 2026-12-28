@@ -168,8 +168,6 @@ new ImageRenderer(renderingOptions).Render(htmlDoc, "YOUR_DIRECTORY/out.png");
 
 **Что вы увидите:** PNG‑файл `out.png` в папке `YOUR_DIRECTORY`, который выглядит точно так же, как браузер отобразил бы HTML, но уже с установленным ранее жирным‑курсивным стилем.
 
-![Скриншот вывода создания memory stream](placeholder-image.png "пример создания memory stream")
-
 *Текст alt‑изображения включает основной ключевой запрос для SEO.*
 
 ## Часто задаваемые вопросы и подводные камни

@@ -63,8 +63,6 @@ Chúng ta sẽ đi qua một ví dụ hoàn chỉnh, có thể chạy được s
 
 Đó là tất cả—không cần dịch vụ phụ trợ, không cần các lệnh phức tạp. Sẵn sàng chưa? Hãy bắt đầu.
 
-![Tạo markdown từ workflow html](image-placeholder.png "Sơ đồ mô tả quy trình tạo markdown từ html")
-
 ## Bước 1: Tạo Tài Liệu HTML Từ Một Chuỗi
 
 Điều đầu tiên bạn phải làm là đưa HTML thô vào một đối tượng `HTMLDocument`. Hãy nghĩ đây như việc chuyển chuỗi của bạn thành một cây tài liệu mà Aspose có thể hiểu.

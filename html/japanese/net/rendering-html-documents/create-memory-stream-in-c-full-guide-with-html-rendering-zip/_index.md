@@ -163,8 +163,6 @@ new ImageRenderer(renderingOptions).Render(htmlDoc, "YOUR_DIRECTORY/out.png");
 
 **期待される結果:** `YOUR_DIRECTORY` 配下に `out.png` という名前の PNG が生成され、ブラウザで表示される HTML と同一の見た目になります（先ほど設定した太字‑斜体スタイルが適用されています）。
 
-![メモリストリーム出力のスクリーンショット](placeholder-image.png "メモリストリーム例")
-
 *画像の alt テキストは主要キーワードを含めて SEO 対策を行っています。*
 
 ## よくある質問と落とし穴

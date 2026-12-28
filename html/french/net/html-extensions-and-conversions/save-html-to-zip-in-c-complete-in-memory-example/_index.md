@@ -247,6 +247,4 @@ Bon codage, et que vos archives soient toujours zip‑tastiques !
 
 ---
 
-![Diagramme montrant le flux d'enregistrement du HTML en ZIP en mémoire](placeholder-image.png){alt="diagramme d'enregistrement du html en zip"}
-
 ---

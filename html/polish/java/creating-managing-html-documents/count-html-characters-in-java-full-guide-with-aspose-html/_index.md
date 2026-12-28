@@ -152,8 +152,6 @@ Te poprawki sprawiają, że rozwiązanie jest wystarczająco solidne dla produkc
 
 ## Podsumowanie wizualne
 
-![count html characters example](placeholder-image.png){alt="count html characters example"}
-
 Diagram (placeholder) ilustruje przepływ: **Load → Extract → Count → Search → Retrieve Index**. To przydatny model mentalny, gdy tłumaczysz proces współpracownikom.
 
 ## Zakończenie

@@ -155,8 +155,6 @@ Le bloc de code en haut suit déjà ces cinq étapes, vous pouvez donc le copier
 
 Après avoir exécuté le programme, vous devriez voir un fichier nommé `hinted.png` dans le dossier de votre projet. L’image fera 800 × 200 px, avec la phrase *« Hinted text looks sharper on Linux. »* rendue dans un style propre et anti‑aliased. Comparez‑la à une version rendue avec `UseAntialiasing = false` ; la différence est visible surtout sur les traits diagonaux et les petites tailles de police.
 
-![Comment activer l'anticrénelage exemple](placeholder.png)
-
 *La capture d’écran ci‑dessus (placeholder) illustre les bords lisses que vous obtenez lorsque l’anticrénelage et le hinting sont activés.*
 
 ## Conclusion

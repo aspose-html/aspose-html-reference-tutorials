@@ -255,8 +255,6 @@ Sẵn sàng cho bước tiếp theo? Hãy thử nghiệm với các giá trị �
 
 Có câu hỏi hoặc trang web khó chịu không hợp? Để lại bình luận bên dưới, chúng ta sẽ cùng giải quyết. Chúc bạn lập trình vui vẻ!  
 
-![Diagram illustrating how to limit resources in Aspose HTML to PDF conversion](image-placeholder.png)
-
 ## Bạn nên học gì tiếp theo?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

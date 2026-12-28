@@ -62,8 +62,6 @@ url: /th/python/general/create-markdown-from-html-convert-html-to-markdown-with-
 
 แค่นั้นแหละ—ไม่มีบริการเพิ่มเติม, ไม่มีเทคนิคบรรทัดคำสั่งที่ซับซ้อน. พร้อมหรือยัง? ไปดำน้ำกันเลย
 
-![Create markdown from html workflow](image-placeholder.png "Diagram showing create markdown from html workflow")
-
 ## ขั้นตอนที่ 1: สร้าง HTML Document จากสตริง
 
 สิ่งแรกที่คุณต้องทำคือป้อน HTML ดิบเข้าไปในอ็อบเจ็กต์ `HTMLDocument`. คิดว่าเป็นการแปลงสตริงของคุณให้เป็นโครงสร้างต้นไม้ของเอกสารที่ Aspose สามารถเข้าใจได้.

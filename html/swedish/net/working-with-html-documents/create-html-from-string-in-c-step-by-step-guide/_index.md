@@ -38,8 +38,6 @@ Har du någonsin behövt **create HTML from string** i en .NET‑app och inte ve
 
 Det är allt. Inga extra tjänster, inga externa filer, bara kod.
 
-![Diagram som visar hur man skapar HTML från sträng, sparar den och skickar den till en ström](placeholder-image.png "Skapa HTML från sträng flödesdiagram")
-
 ## Steg 1 – Ställ in projektet och installera Aspose.HTML
 
 För att hålla saker organiserade, starta ett nytt konsolprojekt:

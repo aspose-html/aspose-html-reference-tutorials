@@ -194,7 +194,6 @@ resource_options.max_resource_size = 5 * 1024 * 1024  # 5 MiB per resource
 --- 
 
 *Image illustrating the depth‑limit setting (optional):*  
-![لقطة شاشة تُظهر إعداد حد عمق الموارد المتداخلة في Python](placeholder.png "حد عمق الموارد المتداخلة")
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 

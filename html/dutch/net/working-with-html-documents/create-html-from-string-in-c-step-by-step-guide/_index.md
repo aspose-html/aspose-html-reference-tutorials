@@ -39,8 +39,6 @@ Heb je ooit moeten **HTML maken vanuit string** in een .NET-app en wist je niet 
 
 Dat is alles. Geen extra services, geen externe bestanden, alleen code.
 
-![Diagram dat laat zien hoe HTML te maken vanuit string, op te slaan en naar een stream te sturen](placeholder-image.png "Diagram van HTML maken vanuit string")
-
 ## Stap 1 – Het project opzetten en Aspose.HTML installeren
 
 Om alles overzichtelijk te houden, start een nieuw console‑project:

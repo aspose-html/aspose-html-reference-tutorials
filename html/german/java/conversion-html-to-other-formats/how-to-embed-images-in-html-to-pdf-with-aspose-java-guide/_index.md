@@ -267,5 +267,3 @@ Wenn Sie mit diesem Setup vertraut sind, sind die nächsten logischen Schritte:
 Viel Spaß beim Coden und mögen Ihre PDFs immer exakt so aussehen, wie Sie sie entworfen haben!  
 
 ---  
-
-![how to embed images example](placeholder.png "how to embed images in PDF conversion")

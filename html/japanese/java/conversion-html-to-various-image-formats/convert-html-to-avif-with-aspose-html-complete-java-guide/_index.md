@@ -205,8 +205,6 @@ Aspose.HTML for Java を使用して **HTML を AVIF に変換** する、完全
 
 コーディングを楽しんでください。問題があれば遠慮なくコメントを残してください！ 🚀
 
-![convert html to avif diagram](placeholder-image.png){alt="HTML を AVIF に変換の図"}
-
 ## 次に学ぶべきこと
 
 - [HTML を WebP に変換 – Aspose.HTML を使用した完全な Java ガイド](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)

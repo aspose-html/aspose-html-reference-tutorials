@@ -207,5 +207,3 @@ var doc = new HTMLDocument(htmlContent, new Uri("file:///C:/MyProject/"));
 अगला कदम आप कस्टम फ़ॉन्ट जोड़ना, उसी HTML से मल्टी‑पेज PDF जनरेट करना, या इस लॉजिक को ASP.NET Core API में इंटीग्रेट करना हो सकता है जो ऑन‑डिमांड PNG सर्व करता है। संभावनाएँ अनंत हैं, और यहाँ बनाई गई नींव आपके भविष्य के प्रोजेक्ट्स में काम आएगी।
 
 और प्रश्न हैं? कमेंट करें, विकल्पों के साथ प्रयोग करें, और हैप्पी कोडिंग! 
-
-![create png from html example](placeholder-image.png "create png from html")

@@ -222,5 +222,3 @@ class Program
 接下來可以嘗試將 `WebFontStyle.Bold` 改為 `Italic` 或自訂字型族，實驗不同的 `Width`/`Height` 組合，或將此流程整合到 ASP.NET Core 端點，讓它即時回傳 PNG。可能性無限。
 
 對 HTML 渲染、抗鋸齒技巧或 ZIP 打包有更多疑問嗎？歡迎留言，祝開發愉快！
-
-![如何渲染 html 範例](image-placeholder.png "如何渲染 html 範例 – 抗鋸齒與粗體文字的 PNG")

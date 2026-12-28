@@ -42,8 +42,6 @@ In deze tutorial lopen we stap voor stap door het laden van HTML met JavaScriptâ
 
 Geen externe browsers, geen Selenium, alleen pure Java en Aspose.HTML.
 
-![hoe JavaScript in Java HTMLDocument in te schakelen](placeholder.png)
-
 *Altâ€‘tekst: hoe JavaScript in Java HTMLDocument in te schakelen*
 
 ---

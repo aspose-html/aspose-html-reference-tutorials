@@ -192,7 +192,6 @@ Készen áll a további felfedezésre? Próbálja meg kombinálni a mélységkor
 --- 
 
 *Image illustrating the depth‑limit setting (optional):*  
-![Képernyőfelvétel, amely a beágyazott erőforrások mélységkorlát beállítását mutatja Pythonban](placeholder.png "beágyazott erőforrások mélységkorlát beállítása")
 
 ## Mit érdemes legközelebb megtanulni?
 

@@ -161,8 +161,6 @@ Computed color: rgb(255, 102, 0)
 
 ## 可视化概览
 
-![how to read css example showing the console output of computed color](placeholder-image.png){alt="how to read css 示例"}
-
 上面的截图展示了运行程序后的控制台输出，确认我们成功 **read css**，获取了 **computed color**，并将其打印出来。
 
 ## 结论

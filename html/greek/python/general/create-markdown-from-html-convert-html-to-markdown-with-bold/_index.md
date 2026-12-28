@@ -65,8 +65,6 @@ url: /el/python/general/create-markdown-from-html-convert-html-to-markdown-with-
 
 Αυτό είναι όλο — χωρίς επιπλέον υπηρεσίες, χωρίς περίπλοκες εντολές γραμμής. Έτοιμοι; Ας βουτήξουμε.
 
-![Create markdown from html workflow](image-placeholder.png "Diagram showing create markdown from html workflow")
-
 ## Βήμα 1: Δημιουργία Εγγράφου HTML από Συμβολοσειρά
 
 Το πρώτο πράγμα που πρέπει να κάνετε είναι να τροφοδοτήσετε το ακατέργαστο HTML σε ένα αντικείμενο `HTMLDocument`. Σκεφτείτε το ως τη μετατροπή της συμβολοσειράς σας σε ένα δέντρο εγγράφου που μπορεί να καταλάβει το Aspose.

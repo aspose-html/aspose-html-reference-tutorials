@@ -41,8 +41,6 @@ Khi kết thúc hướng dẫn, bạn sẽ có một chương trình Java sẵn 
 
 Chỉ vậy thôi. Nếu bạn đã có dự án Maven hoặc Gradle, chỉ cần thêm phụ thuộc Aspose.HTML và bạn đã sẵn sàng.
 
-![chuyển đổi epub sang pdf với phông chữ được nhúng](image-placeholder.png "Minh họa quá trình chuyển đổi file EPUB sang PDF với phông chữ được nhúng")
-
 ## Bước 1: Thiết Lập Dự Án và Thêm Aspose.HTML
 
 ### Maven

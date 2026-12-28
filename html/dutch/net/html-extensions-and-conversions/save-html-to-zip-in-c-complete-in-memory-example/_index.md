@@ -244,5 +244,3 @@ Vanaf hier kun je:
 Voel je vrij om te experimenteren — vervang de HTML‑string, voeg afbeeldingen toe, of haal zelfs resources uit een database. Het patroon blijft hetzelfde, en je eindigt altijd met een nette **write zip file c#**‑resultaat.
 
 Veel plezier met coderen, en moge je archieven altijd zip‑tastisch zijn! 
-
-![Diagram showing the flow of saving HTML to ZIP in memory](placeholder-image.png){alt="opslaan html naar zip diagram"}

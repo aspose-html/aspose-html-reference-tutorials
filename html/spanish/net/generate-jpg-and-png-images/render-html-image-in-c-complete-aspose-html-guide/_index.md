@@ -253,5 +253,3 @@ Acabamos de mostrarte cómo **renderizar imagen HTML** en C# usando Aspose.Html,
 ¿Listo para el próximo desafío? Prueba cambiar `ImageSaveOptions` a JPEG para archivos más pequeños, o explora `PdfRendererSettings` para incrustar fuentes y cumplir con PDF/A. También podrías conectar `MyHandler` a un endpoint de API web para devolver imágenes bajo demanda—perfecto para servicios de miniaturas o pipelines de renderizado de correos electrónicos.
 
 Si encuentras algún problema o tienes ideas para mejoras, no dudes en dejar un comentario. ¡Feliz codificación y disfruta convirtiendo HTML en píxeles!
-
-![Diagrama que muestra el flujo de renderizar imagen HTML](placeholder.png)

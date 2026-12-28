@@ -219,5 +219,3 @@ All conversions completed.
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να αντικαταστήσετε το `Converter.convert` με την εξαγωγή PDF του Aspose για **convert html to pdf**, ή ενσωματώστε αυτή τη λογική σε ένα microservice Spring Boot που δέχεται αιτήματα upload‑and‑convert. Η βασική ιδέα—η χρήση του `ExecutorService` για **run parallel tasks**—παραμένει η ίδια, και θα τη βρείτε χρήσιμη σε αμέτρητα σενάρια batch‑processing.
 
 Καλό κώδικα, και οι νήματά σας να παραμένουν πάντα ζωντανά! 
-
-![how to use executorservice diagram](placeholder.png "Diagram illustrating the thread pool workflow for parallel HTML‑to‑PNG conversion")

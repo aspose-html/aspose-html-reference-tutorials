@@ -152,8 +152,6 @@ Dessa justeringar gör lösningen robust nog för produktionspipeline.
 
 ## Visuell sammanfattning
 
-![räkna html-tecken exempel](placeholder-image.png){alt="räkna html-tecken exempel"}
-
 Diagrammet (platshållare) illustrerar flödet: **Load → Extract → Count → Search → Retrieve Index**. Det är en praktisk mental modell när du förklarar processen för dina teammedlemmar.
 
 ## Slutsats

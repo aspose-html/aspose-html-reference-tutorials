@@ -37,8 +37,6 @@ Bạn đã bao giờ cần **tạo HTML từ chuỗi** trong một ứng dụng 
 
 Chỉ vậy thôi. Không có dịch vụ phụ trợ, không có tệp bên ngoài, chỉ cần code.
 
-![Diagram illustrating how to create HTML from string, save it, and pipe it into a stream](placeholder-image.png "Create HTML from string flow diagram")
-
 ## Bước 1 – Thiết Lập Dự Án và Cài Đặt Aspose.HTML
 
 Để mọi thứ gọn gàng, bắt đầu một dự án console mới:

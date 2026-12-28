@@ -219,5 +219,3 @@ Aspose.Html kullanarak **html nasıl kaydedilir** konusunu ele aldık; **create 
 Denemeye hazır mısınız? İşaretlemeyi bir CSS bloğu ekleyecek şekilde değiştirin ya da handler'ı `assets` adlı bir alt klasöre kaynakları yazacak şekilde ayarlayın. Aspose.Html'in esnekliği, aynı temel mantığı e-posta şablonlarından tam rapor jeneratörlerine kadar her şeye uyarlayabileceğiniz anlamına gelir.
 
 Bu kılavuzu faydalı bulduysanız, beğenin, bir ekip arkadaşınızla paylaşın veya kendi varyasyonlarınızı yorum olarak bırakın. Kodlamanın tadını çıkarın!
-
-![HTML dizesi → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html akışını gösteren diyagram (html nasıl kaydedilir akış diyagramı)](image-placeholder.png "html nasıl kaydedilir akış diyagramı")

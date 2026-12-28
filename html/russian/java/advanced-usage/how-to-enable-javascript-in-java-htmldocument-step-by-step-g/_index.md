@@ -42,8 +42,6 @@ url: /ru/java/advanced-usage/how-to-enable-javascript-in-java-htmldocument-step-
 
 Никаких внешних браузеров, без Selenium, только чистый Java и Aspose.HTML.
 
-![как включить JavaScript в Java HTMLDocument](placeholder.png)
-
 *Alt text: как включить JavaScript в Java HTMLDocument*
 
 ## Шаг 1 – Добавьте Aspose.HTML в ваш проект

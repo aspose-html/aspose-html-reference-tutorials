@@ -246,5 +246,3 @@ Aspose.HTML은 소스 파일이 위치한 디렉터리를 기준으로 상대 UR
 Aspose.HTML for .NET을 사용해 **HTML에서 PNG 만들기**를 간단하고 프로덕션 수준으로 구현하는 방법을 보여드렸습니다. 패키지 설치, HTML 로드, 크기·품질 설정, PNG 변환, 결과 확인까지 전체 흐름을 단계별로 안내했습니다. 전체 소스 코드를 활용해 배치 작업, 웹 서비스 등 다양한 시나리오에 적용할 수 있습니다. **HTML을 PNG로 변환**, **HTML을 이미지로 렌더링**, **이미지 크기 HTML 설정**, **HTML을 PNG로 저장**이 필요할 때 언제든 활용해 보세요. Happy coding!
 
 ---
-
-![HTML 파일 → Aspose.HTML → PNG 출력 흐름도 (HTML에서 PNG 만들기)](placeholder-image.png "HTML에서 PNG 만들기 흐름도")

@@ -60,8 +60,6 @@ url: /zh-hant/python/general/create-markdown-from-html-convert-html-to-markdown-
 
 就這樣——不需要額外服務，也不需要繁雜的指令列技巧。準備好了嗎？讓我們開始吧。
 
-![Create markdown from html workflow](image-placeholder.png "Diagram showing create markdown from html workflow")
-
 ## 步驟 1：從字串建立 HTML 文件
 
 首先，你需要將原始 HTML 輸入到 `HTMLDocument` 物件中。可以把它想像成把字串轉換成 Aspose 能理解的文件樹。

@@ -42,8 +42,6 @@ La bonne nouvelle ? Avec Aspose.HTML for Java, vous pouvez **convertir EPUB en
 
 C’est tout. Si vous avez déjà un projet Maven ou Gradle, ajoutez simplement la dépendance Aspose.HTML et vous êtes prêt à partir.
 
-![convertir epub en pdf avec polices intégrées](image-placeholder.png "Illustration de la conversion d'un fichier EPUB en PDF avec des polices intégrées")
-
 ## Étape 1 : Configurer votre projet et ajouter Aspose.HTML
 
 ### Maven

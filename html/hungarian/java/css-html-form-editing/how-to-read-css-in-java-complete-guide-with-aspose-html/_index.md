@@ -180,8 +180,6 @@ Ezek a „mi lenne, ha” helyzetek gyakoriak, amikor **reading css**‑t prób�
 
 ## Vizuális áttekintés
 
-![hogyan olvassuk be a css példát, amely a számított szín konzol kimenetét mutatja](placeholder-image.png){alt="hogyan olvassuk be a css példát"}
-
 A fenti képernyőkép a program futtatása után megjelenő konzolt ábrázolja, bizonyítva, hogy sikeresen **read css**, lekértük a **computed color**‑t, és kiírtuk azt.
 
 ---

@@ -61,8 +61,6 @@ url: /ko/python/general/create-markdown-from-html-convert-html-to-markdown-with-
 
 그게 전부입니다—추가 서비스도 없고 복잡한 명령줄 트릭도 없습니다. 준비되셨나요? 바로 시작해 보세요.
 
-![HTML에서 Markdown 만들기 워크플로](image-placeholder.png "HTML에서 Markdown 만들기 워크플로를 보여주는 다이어그램")
-
 ## 단계 1: 문자열에서 HTML 문서 만들기
 
 먼저 원시 HTML을 `HTMLDocument` 객체에 전달해야 합니다. 이는 문자열을 Aspose가 이해할 수 있는 문서 트리로 변환하는 과정이라고 생각하면 됩니다.

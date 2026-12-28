@@ -209,5 +209,3 @@ Most már pontosan tudod, hogyan **hozz létre PNG‑t HTML‑ből** C#‑ban az
 A következő lépésként érdemes lehet egyedi betűtípusokat hozzáadni, többoldalas PDF‑eket generálni ugyanabból a HTML‑ből, vagy ezt a logikát egy ASP.NET Core API‑ba integrálni, amely igény szerint PNG‑ket szolgáltat. A lehetőségek végtelenek, és az itt felépített alap jól fog szolgálni a további fejlesztésekhez.
 
 Van még kérdésed? Írj kommentet, kísérletezz a beállításokkal, és jó kódolást kívánunk! 
-
-![create png from html example](placeholder-image.png "create png from html")

@@ -194,7 +194,6 @@ Redo att utforska mer? Prova att kombinera djupbegränsningen med `max_resource_
 --- 
 
 *Bild som visar inställning för begränsning av djupet för nästlade resurser (valfritt):*  
-![Skärmbild som visar inställning för begränsning av djupet för nästlade resurser i Python](placeholder.png "begränsning av djupet för nästlade resurser")
 
 ## Vad bör du lära dig härnäst?
 

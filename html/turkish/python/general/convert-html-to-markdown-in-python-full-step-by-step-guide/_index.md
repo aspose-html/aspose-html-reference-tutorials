@@ -207,8 +207,6 @@ Bu, **convert html to markdown** iş akışının dört kolay adımda özetlenmi
 
 *Belgelendirme boru hattınızı otomatikleştirmeye hazır mısınız? Betiği alın, HTML kaynağınıza yönlendirin ve dönüşümün ağır işi halletmesine izin verin. Bir sorunla karşılaşırsanız, aşağıya yorum bırakın—iyi kodlamalar!*
 
-![HTML dosyasından → HTMLDocument → MarkdownSaveOptions (Git‑tarzı) → Converter → Markdown dosyasına akışı gösteren diyagram](image-placeholder.png "HTML'den Markdown'a dönüşüm akış diyagramı")
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalar içeren tam çalışan kod örnekleri sunar.

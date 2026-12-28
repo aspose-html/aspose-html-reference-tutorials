@@ -255,8 +255,6 @@ Pronto para o próximo passo? Experimente diferentes valores de profundidade, co
 
 Tem perguntas ou um site complicado que se recusa a cooperar? Deixe um comentário abaixo, e vamos solucionar juntos. Feliz codificação!  
 
-![Diagrama ilustrando como limitar recursos na conversão Aspose HTML para PDF](image-placeholder.png)
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.

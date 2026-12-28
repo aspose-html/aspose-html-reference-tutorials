@@ -220,5 +220,3 @@ Probrali jsme **jak uložit html** pomocí Aspose.Html, počínaje krokem **vytv
 Jste připraveni experimentovat? Zkuste změnit značkování tak, aby zahrnovalo CSS blok, nebo upravte handler, aby zapisoval zdroje do podsložky nazvané `assets`. Flexibilita Aspose.Html vám umožní přizpůsobit stejnou základní logiku pro cokoliv od e‑mailových šablon po plnohodnotné generátory reportů.
 
 Pokud se vám tento průvodce hodil, dejte mu palec nahoru, sdílejte ho s kolegou nebo zanechte komentář s vašimi vlastními variantami. Šťastné kódování!
-
-![Diagram zobrazující tok od HTML string → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (diagram toku jak uložit html)](image-placeholder.png "diagram toku jak uložit html")

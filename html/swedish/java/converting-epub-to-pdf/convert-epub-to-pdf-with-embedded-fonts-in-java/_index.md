@@ -41,8 +41,6 @@ När du har gått igenom guiden har du ett färdigt Java‑program som tar en EP
 
 Det är allt. Om du redan har ett Maven‑ eller Gradle‑projekt, lägg bara till Aspose.HTML‑beroendet så är du redo att köra.
 
-![konvertera epub till pdf med inbäddade teckensnitt](image-placeholder.png "Illustration av att konvertera en EPUB‑fil till en PDF med inbäddade teckensnitt")
-
 ## Steg 1: Ställ in ditt projekt och lägg till Aspose.HTML
 
 ### Maven

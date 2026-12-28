@@ -44,8 +44,6 @@ Tidak ada browser eksternal, tidak ada Selenium, hanya Java murni dan Aspose.HTM
 
 ---
 
-![cara mengaktifkan JavaScript dalam Java HTMLDocument](placeholder.png)
-
 *Alt text: cara mengaktifkan JavaScript dalam Java HTMLDocument*
 
 ---

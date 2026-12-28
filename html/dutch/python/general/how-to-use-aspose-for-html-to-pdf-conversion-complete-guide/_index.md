@@ -65,8 +65,6 @@ Heb je je ooit afgevraagd **hoe je Aspose kunt gebruiken** wanneer je een omvang
 
 In deze tutorial lopen we een hands‑on voorbeeld door dat precies laat zien **hoe je Aspose kunt gebruiken** om **HTML op te slaan als PDF**, streaming in te schakelen en te verifiëren dat de output er goed uitziet. Aan het einde heb je een herbruikbare snippet die je in elk Python‑project kunt plaatsen.
 
-![hoe aspose conversie flow gebruiken](placeholder-image.png)
-
 ## Wat deze gids behandelt
 
 - Het opzetten van de Aspose.HTML‑omgeving voor Python  

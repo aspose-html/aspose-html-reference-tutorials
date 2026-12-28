@@ -174,8 +174,6 @@ Addressing these early saves you from chasing bugs later on.
 
 ## Visual summary
 
-![convert html to pdf workflow diagram](placeholder.png){alt="convert html to pdf workflow diagram"}
-
 [convert html to pdf workflow diagram](placeholder.png)
 
 The diagram above (alt text includes the primary keyword) illustrates the simple flow: **HTML source → Aspose HTML converter → PDF output + page count**.

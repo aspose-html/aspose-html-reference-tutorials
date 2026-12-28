@@ -48,8 +48,6 @@ dotnet add package Aspose.HTML
 
 To wszystko — nie są wymagane dodatkowe natywne pliki binarne ani instalacje systemowe.
 
-![Wynikowy obraz PNG utworzony z HTML – create png from html](placeholder.png "Wynikowy obraz PNG utworzony z HTML – create png from html")
-
 *(tekst alternatywny: “Wynikowy obraz PNG utworzony z HTML – create png from html”)*
 
 ## Krok 1 — Wczytaj dokument HTML (create PNG from HTML)

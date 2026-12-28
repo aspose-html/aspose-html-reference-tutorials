@@ -265,5 +265,3 @@ public class CustomResourceHandler {
 코딩을 즐기시고, 여러분의 PDF가 언제나 설계한 그대로 나오길 바랍니다!  
 
 ---  
-
-![how to embed images example](placeholder.png "PDF 변환 시 이미지 삽입 예시")

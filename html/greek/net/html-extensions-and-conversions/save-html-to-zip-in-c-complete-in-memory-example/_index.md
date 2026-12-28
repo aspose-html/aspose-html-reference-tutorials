@@ -247,6 +247,4 @@ class ZipResourceHandler : ResourceHandler
 
 ---
 
-![Diagram showing the flow of saving HTML to ZIP in memory](placeholder-image.png){alt="διάγραμμα αποθήκευσης html σε zip"}
-
 ---

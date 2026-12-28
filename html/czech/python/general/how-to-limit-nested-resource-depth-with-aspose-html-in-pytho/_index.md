@@ -194,7 +194,6 @@ Jste připraveni prozkoumat více? Vyzkoušejte kombinaci limitu hloubky s `max_
 --- 
 
 *Image illustrating the depth‑limit setting (optional):*  
-![Snímek obrazovky zobrazující nastavení limitu hloubky vnořených zdrojů v Pythonu](placeholder.png "limit hloubky vnořených zdrojů")
 
 ## Co byste se měli naučit dál?
 

@@ -144,6 +144,4 @@ Klidně experimentujte—zkuste 72 DPI pro webové náhledy, 600 DPI pro vel
 
 ---
 
-![jak nastavit dpi](placeholder-image.png "Ilustrace nastavení DPI v pracovním postupu konverze v Javě")
-
 ---

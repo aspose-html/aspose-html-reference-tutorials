@@ -196,7 +196,6 @@ Pronto per approfondire? Prova a combinare il limite di profondità con `max_res
 --- 
 
 *Immagine che illustra l'impostazione del limite di profondità (opzionale):*  
-![Screenshot showing limit nested resource depth setting in Python](placeholder.png "limit nested resource depth")
 
 ## Cosa dovresti imparare dopo?
 

@@ -62,8 +62,6 @@ url: /ar/java/conversion-html-to-other-formats/html-to-pdf-java-complete-guide-t
 
 ---
 
-![مخطط تدفق تحويل html إلى pdf java](image-placeholder.png "تدفق تحويل html إلى pdf java")
-
 *نص بديل: مخطط يوضح عملية تحويل html إلى pdf java من ملف HTML المصدر إلى مستند PDF المُولد.*
 
 ## المتطلبات المسبقة

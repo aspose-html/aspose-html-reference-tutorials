@@ -39,8 +39,6 @@ Kiedykolwiek potrzebowałeś **utworzyć HTML z ciągu znaków** w aplikacji .NE
 
 To wszystko. Bez dodatkowych usług, bez zewnętrznych plików, tylko kod.
 
-![Diagram illustrating how to create HTML from string, save it, and pipe it into a stream](placeholder-image.png "Create HTML from string flow diagram")
-
 ## Krok 1 – Utwórz projekt i zainstaluj Aspose.HTML
 
 Aby zachować porządek, rozpocznij nowy projekt konsolowy:

@@ -155,8 +155,6 @@ Kodblocket högst upp följer redan dessa fem steg, så du kan kopiera det ordag
 
 Efter att du kört programmet bör du se en fil med namnet `hinted.png` i din projektmapp. Bilden blir 800 × 200 px, med meningen *“Hinted text looks sharper on Linux.”* renderad i en ren, kantutjämnad stil. Jämför den med en version renderad med `UseAntialiasing = false`; skillnaden syns särskilt på diagonala streck och små teckensnittsstorlekar.
 
-![Exempel på hur man aktiverar kantutjämning](placeholder.png)
-
 *Skärmdumpen ovan (placeholder) illustrerar de mjuka kanter du får när kantutjämning och hinting är påslagna.*
 
 ## Slutsats

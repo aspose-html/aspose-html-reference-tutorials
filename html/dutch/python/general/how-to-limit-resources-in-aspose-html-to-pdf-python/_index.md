@@ -255,8 +255,6 @@ Klaar voor de volgende stap? Experimenteer met verschillende diepte‑waarden, c
 
 Heb je vragen of een lastige site die niet wil meewerken? Laat een reactie achter, en laten we samen troubleshootten. Happy coding!  
 
-![Diagram illustrating how to limit resources in Aspose HTML to PDF conversion](image-placeholder.png)
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.

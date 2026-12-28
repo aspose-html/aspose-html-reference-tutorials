@@ -235,8 +235,6 @@ A continuación, podrías explorar **convert html to png** con post‑procesamie
 
 ¡Feliz codificación, y no dudes en dejar un comentario si encuentras algún problema! 
 
-![Diagrama que muestra Entrada HTML → Motor de renderizado Aspose → Salida PNG (300 DPI)](image-placeholder.png "Flujo de trabajo para crear PNG a partir de HTML – conversión de alta resolución")
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

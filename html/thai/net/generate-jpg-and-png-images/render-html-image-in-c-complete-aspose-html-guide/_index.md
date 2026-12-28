@@ -251,5 +251,3 @@ class Program
 พร้อมสำหรับความท้าทายต่อไปหรือยัง? ลองสลับ `ImageSaveOptions` เป็น JPEG เพื่อให้ไฟล์เล็กลง, หรือสำรวจ `PdfRendererSettings` เพื่อฝังฟอนต์สำหรับ PDF/A compliance คุณยังสามารถเชื่อม `MyHandler` เข้ากับ endpoint ของ Web API เพื่อคืนภาพตามคำขอ—เหมาะสำหรับบริการสร้าง thumbnail หรือ pipeline การเรนเดอร์อีเมล
 
 หากเจอปัญหาหรือมีไอเดียปรับปรุงเพิ่มเติม อย่าลังเลที่จะคอมเมนต์ไว้ ขอให้สนุกกับการเขียนโค้ดและสนุกกับการแปลง HTML เป็นพิกเซล!
-
-![Diagram showing render html image workflow](placeholder.png)

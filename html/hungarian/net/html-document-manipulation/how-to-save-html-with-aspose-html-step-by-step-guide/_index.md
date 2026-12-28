@@ -214,5 +214,3 @@ Nem. Ha kihagyod a `ResourceHandler`‑t, az Aspose.Html visszatér az alapérte
 Készen állsz a kísérletezésre? Próbáld meg módosítani a markupot, hogy tartalmazzon egy CSS blokkot, vagy állítsd be a kezelőt úgy, hogy a `assets` nevű almappába írja az erőforrásokat. Az Aspose.Html rugalmassága lehetővé teszi, hogy ugyanazt a logikát alkalmazd e‑mail sablonoktól egészen teljes jelentésgenerátorokig.
 
 Ha hasznosnak találtad ezt az útmutatót, nyomj egy lájkot, oszd meg egy kollégával, vagy írj egy megjegyzést a saját variációiddal. Boldog kódolást!
-
-![Diagram, amely bemutatja a folyamatot: HTML string → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (hogyan mentse el a html folyamat diagram)](image-placeholder.png "hogyan mentse el a html folyamat diagram")

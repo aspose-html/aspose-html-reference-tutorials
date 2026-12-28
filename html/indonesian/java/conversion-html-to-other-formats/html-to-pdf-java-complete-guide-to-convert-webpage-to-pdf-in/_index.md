@@ -64,8 +64,6 @@ Tidak diperlukan pengalaman sebelumnya dengan Aspose—hanya IDE Java dasar dan 
 
 ---
 
-![Diagram alur konversi html ke pdf java](image-placeholder.png "alur konversi html ke pdf java")
-
 *Alt text: diagram yang menggambarkan proses konversi html ke pdf java dari file HTML sumber ke dokumen PDF yang dihasilkan.*
 
 ## Prasyarat

@@ -207,8 +207,6 @@ This is a paragraph extracted from the original HTML file.
 
 *Готовы автоматизировать конвейер документации? Возьмите скрипт, укажите путь к вашему HTML‑источнику и позвольте конвертеру выполнить тяжёлую работу. Если возникнут проблемы, оставляйте комментарий ниже — happy coding!*
 
-![Diagram showing the flow from HTML file → HTMLDocument → MarkdownSaveOptions (Git‑flavored) → Converter → Markdown file](image-placeholder.png "Diagram of HTML to Markdown conversion flow")
-
 ## What Should You Learn Next?
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.

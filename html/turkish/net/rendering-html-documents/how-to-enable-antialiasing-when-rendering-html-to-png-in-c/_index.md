@@ -155,8 +155,6 @@ Yukarıdaki kod bloğu zaten bu beş adımı izliyor, bu yüzden onu olduğu gib
 
 Programı çalıştırdıktan sonra proje klasörünüzde `hinted.png` adlı bir dosya görmelisiniz. Görüntü 800 × 200 px olacak ve *“Hinted text looks sharper on Linux.”* cümlesi temiz, antialiasing uygulanmış bir stil ile renderlanacaktır. `UseAntialiasing = false` ile renderlanmış bir sürümle karşılaştırın; fark özellikle çapraz çizgilerde ve küçük font boyutlarında belirgindir.
 
-![How to enable antialiasing example](placeholder.png)
-
 *Yukarıdaki ekran görüntüsü (placeholder), antialiasing ve hinting açık olduğunda elde edilen pürüzsüz kenarları gösterir.*
 
 ## Sonuç

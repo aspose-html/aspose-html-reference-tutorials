@@ -63,8 +63,6 @@ Ervaring met Aspose is niet vereist—alleen een basis Java‑IDE en een beetje 
 
 ---
 
-![Diagram van html to pdf java conversiestroom](image-placeholder.png "html to pdf java conversiestroom")
-
 *Alt‑tekst: diagram dat het html to pdf java conversieproces illustreert van bron‑HTML‑bestand tot gegenereerd PDF‑document.*
 
 ## Vereisten

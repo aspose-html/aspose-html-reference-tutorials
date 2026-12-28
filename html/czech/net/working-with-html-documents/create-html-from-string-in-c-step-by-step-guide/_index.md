@@ -38,8 +38,6 @@ Už jste někdy potřebovali **create HTML from string** v .NET aplikaci a nebyl
 
 To je vše. Žádné extra služby, žádné externí soubory, jen kód.
 
-![Diagram illustrating how to create HTML from string, save it, and pipe it into a stream](placeholder-image.png "Create HTML from string flow diagram")
-
 ## Krok 1 – Nastavení projektu a instalace Aspose.HTML
 
 Aby vše bylo přehledné, začněte novým konzolovým projektem:

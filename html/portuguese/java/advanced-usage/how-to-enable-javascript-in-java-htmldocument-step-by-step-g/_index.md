@@ -42,8 +42,6 @@ Neste tutorial vamos percorrer o carregamento de HTML com suporte a JavaScript, 
 
 Nenhum navegador externo, nenhum Selenium, apenas Java puro e Aspose.HTML.
 
-![como habilitar JavaScript em Java HTMLDocument](placeholder.png)
-
 *Texto alternativo: como habilitar JavaScript em Java HTMLDocument*
 
 ---

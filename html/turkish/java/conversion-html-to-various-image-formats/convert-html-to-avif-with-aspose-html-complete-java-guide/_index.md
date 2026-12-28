@@ -205,8 +205,6 @@ Sonraki adımlar? Farklı `quality` ayarlarıyla denemeler yapın, `Graphics` ne
 
 Kodlamanın tadını çıkarın ve bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin! 🚀
 
-![html'yi avif'ye dönüştür diyagramı](placeholder-image.png){alt="html'yi avif'ye dönüştür"}
-
 ## Sonra Ne Öğrenmelisiniz?
 
 - [HTML'yi WebP'ye Dönüştür – Aspose.HTML ile Tam Java Rehberi](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)

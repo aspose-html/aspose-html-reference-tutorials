@@ -37,8 +37,6 @@ Ever needed to **create HTML from string** in a .NET app and weren’t sure wher
 
 That’s it. No extra services, no external files, just code.
 
-![Diagram illustrating how to create HTML from string, save it, and pipe it into a stream](placeholder-image.png "Create HTML from string flow diagram")
-
 ## Step 1 – Set Up the Project and Install Aspose.HTML
 
 To keep things tidy, start a fresh console project:

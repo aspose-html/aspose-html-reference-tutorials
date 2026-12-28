@@ -153,8 +153,6 @@ htmlDoc.Body.AppendChild(p);
 
 运行程序后，你应在项目文件夹中看到名为 `hinted.png` 的文件。该图像尺寸为 800 × 200 px，包含句子 *“Hinted text looks sharper on Linux.”*，以干净、抗锯齿的样式渲染。将 `UseAntialiasing = false` 再次渲染对比，你会在对角线笔画和小字号上明显感受到差异。
 
-![How to enable antialiasing example](placeholder.png)
-
 *上图（占位）展示了开启抗锯齿和微调后获得的平滑边缘效果。*
 
 ## 结论

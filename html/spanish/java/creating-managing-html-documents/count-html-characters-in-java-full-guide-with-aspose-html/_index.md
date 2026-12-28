@@ -152,8 +152,6 @@ Estos ajustes hacen que la solución sea lo suficientemente robusta para pipelin
 
 ## Resumen visual
 
-![ejemplo de conteo de caracteres html](placeholder-image.png){alt="ejemplo de conteo de caracteres html"}
-
 El diagrama (marcador de posición) ilustra el flujo: **Load → Extract → Count → Search → Retrieve Index**. Es un modelo mental útil cuando explicas el proceso a tus compañeros.
 
 ## Conclusión

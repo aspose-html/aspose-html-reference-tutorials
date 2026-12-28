@@ -62,8 +62,6 @@ We lopen een compleet, uitvoerbaar voorbeeld door met de Aspose.Words for Python
 
 Dat is alles—geen extra services, geen ingewikkelde command‑line trucjes. Klaar? Laten we beginnen.
 
-![Maak markdown van html workflow](image-placeholder.png "Diagram dat laat zien hoe markdown van html wordt gemaakt")
-
 ## Stap 1: Maak een HTML‑document van een string
 
 Het eerste wat u moet doen is de ruwe HTML invoeren in een `HTMLDocument`‑object. Beschouw dit als het omzetten van uw string naar een documentboom die Aspose kan begrijpen.

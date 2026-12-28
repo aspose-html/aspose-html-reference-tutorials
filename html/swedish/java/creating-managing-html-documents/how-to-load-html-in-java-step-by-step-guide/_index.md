@@ -37,8 +37,6 @@ I den här handledningen går vi igenom hur du laddar en HTML‑fil, väljer ele
 
 Om du är bekväm med en grundläggande IDE som IntelliJ IDEA eller Eclipse är du redo. Annars räcker en enkel `javac`/`java`‑kommandorad.
 
-![how to load html example](placeholder.png){alt="how to load html"}
-
 ## Så laddar du HTML och får åtkomst till dess innehåll
 
 Det allra första steget är att berätta för Aspose.HTML var din fil finns och skapa ett `HTMLDocument`‑objekt. Tänk på dokumentet som ett levande DOM‑träd som du kan fråga.

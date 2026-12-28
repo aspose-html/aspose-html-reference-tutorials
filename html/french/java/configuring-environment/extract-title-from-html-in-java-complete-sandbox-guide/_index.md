@@ -38,8 +38,6 @@ Dans ce tutoriel, nous vous montrons une méthode infaillible pour **extraire le
 
 ---
 
-![Extraire le titre depuis HTML sandbox](image-placeholder.png "Extraire le titre depuis HTML en utilisant le sandbox Java")
-
 ## Vue d’ensemble : pourquoi un sandbox est important lorsque vous extrayez le titre depuis HTML
 
 Imaginez un sandbox comme une petite aire de jeu clôturée pour la page HTML.  

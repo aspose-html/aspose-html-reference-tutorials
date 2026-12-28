@@ -178,8 +178,6 @@ Si le paragraphe hérite de sa couleur d'un parent, la sortie reflétera cette v
 
 ## Vue d’ensemble visuelle
 
-![how to read css example showing the console output of computed color](placeholder-image.png){alt="exemple de lecture du CSS montrant la sortie console de la couleur calculée"}
-
 La capture d’écran ci‑dessus illustre la console après l'exécution du programme, confirmant que nous avons réussi à **read css**, récupérer la **computed color**, et l'afficher.
 
 ---

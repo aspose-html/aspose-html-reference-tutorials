@@ -45,8 +45,6 @@ dotnet add package Aspose.HTML
 
 これだけです—追加のネイティブバイナリやシステム全体へのインストールは不要です。
 
-![HTMLから作成されたPNG画像 – create png from html](placeholder.png "HTMLから作成されたPNG画像 – create png from html")
-
 *(alt text: “HTMLから作成されたPNG画像 – create png from html”)*
 
 ## 手順 1 – HTML ドキュメントを読み込む（create PNG from HTML）

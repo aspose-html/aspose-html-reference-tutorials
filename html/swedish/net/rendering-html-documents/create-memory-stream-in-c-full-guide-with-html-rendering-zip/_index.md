@@ -166,8 +166,6 @@ new ImageRenderer(renderingOptions).Render(htmlDoc, "YOUR_DIRECTORY/out.png");
 
 **Vad du kommer att se:** En PNG‑fil med namnet `out.png` i `YOUR_DIRECTORY` som ser exakt ut som en webbläsare skulle rendera HTML‑n, men med den fet‑kursiva stil vi satte tidigare.
 
-![Skärmbild av skapa memory stream‑utdata](placeholder-image.png "exempel på skapa memory stream")
-
 *Bildens alt‑text innehåller huvudnyckelordet för att uppfylla SEO‑kraven.*
 
 ## Vanliga frågor & fallgropar

@@ -226,5 +226,3 @@ Cobremos **como renderizar html** para uma imagem usando C#, demonstramos **habi
 Próximos passos? Experimente trocar o `WebFontStyle.Bold` por `Italic` ou uma família de fontes personalizada, experimente diferentes combinações de `Width`/`Height`, ou integre este pipeline em um endpoint ASP.NET Core que retorne PNGs sob demanda. O céu é o limite.
 
 Tem mais perguntas sobre renderização HTML, truques de antialiasing ou empacotamento ZIP? Deixe um comentário, e feliz codificação!
-
-![Exemplo de como renderizar html](image-placeholder.png "Exemplo de como renderizar html – PNG renderizado com antialiasing e texto em negrito")

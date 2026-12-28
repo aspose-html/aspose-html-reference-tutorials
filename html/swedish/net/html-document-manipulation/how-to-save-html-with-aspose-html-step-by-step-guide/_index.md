@@ -221,5 +221,3 @@ Vi har gått igenom **hur man sparar html** med Aspose.Html, från ett **skapa h
 Redo att experimentera? Prova att ändra markupen för att inkludera ett CSS‑block, eller justera hanteraren så att den skriver resurser till en undermapp som heter `assets`. Flexibiliteten i Aspose.Html innebär att du kan anpassa samma kärnlogik till allt från e‑postmallar till fullskaliga rapportgeneratorer.
 
 Om du fann den här guiden hjälpsam, ge den en tumme upp, dela den med en kollega, eller lämna en kommentar med dina egna varianter. Lycka till med kodandet!
-
-![Diagram som visar flödet från HTML-sträng → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (hur man sparar html flödesdiagram)](image-placeholder.png "hur man sparar html flödesdiagram")

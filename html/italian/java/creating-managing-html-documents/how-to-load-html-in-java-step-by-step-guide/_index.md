@@ -37,8 +37,6 @@ In questo tutorial vedremo come caricare un file HTML, selezionare elementi con 
 
 Se ti trovi a tuo agio con un IDE di base come IntelliJ IDEA o Eclipse, sei a posto. Altrimenti, una semplice riga di comando `javac`/`java` farà al caso tuo.
 
-![esempio di caricamento html](placeholder.png){alt="come caricare html"}
-
 ## Come caricare HTML e accedere al suo contenuto
 
 Il primo passo è indicare ad Aspose.HTML dove si trova il tuo file e creare un oggetto `HTMLDocument`. Pensa al documento come a un albero DOM vivo su cui puoi eseguire query.

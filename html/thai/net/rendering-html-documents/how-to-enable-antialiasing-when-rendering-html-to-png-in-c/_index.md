@@ -153,8 +153,6 @@ htmlDoc.Body.AppendChild(p);
 
 หลังจากรันโปรแกรมแล้ว คุณควรเห็นไฟล์ชื่อ `hinted.png` อยู่ในโฟลเดอร์โปรเจกต์ของคุณ รูปภาพจะมีขนาด 800 × 200 px พร้อมประโยค *“Hinted text looks sharper on Linux.”* ที่เรนเดอร์ในสไตล์ anti‑aliased ที่สะอาดตา เปรียบเทียบกับเวอร์ชันที่ใช้ `UseAntialiasing = false` จะเห็นความแตกต่างชัดเจนโดยเฉพาะบนเส้นทแยงมุมและขนาดฟอนต์เล็ก
 
-![วิธีเปิดใช้งาน antialiasing ตัวอย่าง](placeholder.png)
-
 *ภาพหน้าจอด้านบน (placeholder) แสดงขอบที่เรียบเนียนเมื่อเปิดใช้งาน antialiasing และ hinting*
 
 ## สรุป

@@ -239,6 +239,4 @@ Känn dig fri att experimentera – byt ut HTML‑strängen, lägg till bilder e
 
 Lycklig kodning, och må dina arkiv alltid vara zip‑tastiska! 
 
-![Diagram som visar flödet för att spara HTML till ZIP i minnet](placeholder-image.png){alt="spara html till zip diagram"}
-
 ---

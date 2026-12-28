@@ -267,5 +267,3 @@ Jika Anda sudah nyaman dengan pengaturan ini, langkah selanjutnya yang logis ada
 Selamat coding, semoga PDF Anda selalu tampil persis seperti yang Anda rancang!  
 
 ---  
-
-![contoh cara menyisipkan gambar](placeholder.png "cara menyisipkan gambar dalam konversi PDF")

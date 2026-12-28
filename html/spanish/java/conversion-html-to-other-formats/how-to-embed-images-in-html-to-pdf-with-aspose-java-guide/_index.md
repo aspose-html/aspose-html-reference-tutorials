@@ -266,5 +266,3 @@ Si te sientes cómodo con esta configuración, los siguientes pasos lógicos son
 ¡Feliz codificación, y que tus PDFs siempre se vean exactamente como los diseñaste!  
 
 ---  
-
-![ejemplo de cómo incrustar imágenes](placeholder.png "cómo incrustar imágenes en la conversión a PDF")

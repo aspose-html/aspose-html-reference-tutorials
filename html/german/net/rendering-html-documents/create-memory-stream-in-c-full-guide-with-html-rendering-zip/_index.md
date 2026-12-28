@@ -168,8 +168,6 @@ new ImageRenderer(renderingOptions).Render(htmlDoc, "YOUR_DIRECTORY/out.png");
 
 **Was Sie sehen werden:** Eine PNG‑Datei namens `out.png` im Verzeichnis `YOUR_DIRECTORY`, die exakt so aussieht, wie der Browser das HTML rendern würde, jedoch mit dem zuvor gesetzten fett‑kursiven Stil.
 
-![Screenshot der Memory Stream-Erstellung](placeholder-image.png "Beispiel für Memory Stream-Erstellung")
-
 *Der Alt‑Text des Bildes enthält das Haupt‑Keyword, um SEO zu erfüllen.*
 
 ## Häufige Fragen & Stolperfallen

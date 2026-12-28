@@ -234,8 +234,6 @@ Därefter kan du utforska **convert html to png** med ytterligare efterbehandlin
 
 Lycka till med kodandet, och tveka inte att lämna en kommentar om du stöter på problem! 
 
-![Diagram som visar HTML‑inmatning → Aspose rendering engine → PNG‑utdata (300 DPI)](image-placeholder.png "Skapa PNG från HTML‑arbetsflöde – högupplöst konvertering")
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.

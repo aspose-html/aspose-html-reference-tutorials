@@ -66,8 +66,6 @@ url: /el/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html
 
 Χωρίς εξωτερικά εργαλεία PDF, χωρίς εγγενή δυαδικά αρχεία—μόνο καθαρή Java.
 
-![Diagram showing html to pdf tutorial flow using Aspose HTML for Java](image-placeholder.png "html to pdf tutorial")
-
 ## Βήμα 1: Προσθήκη εξάρτησης Aspose.HTML (How to convert html)
 
 Αν χρησιμοποιείτε Maven, επικολλήστε τα παρακάτω στο `pom.xml` σας. Αυτό είναι το τμήμα **how to convert html** που εξασφαλίζει ότι η βιβλιοθήκη βρίσκεται στο classpath σας.

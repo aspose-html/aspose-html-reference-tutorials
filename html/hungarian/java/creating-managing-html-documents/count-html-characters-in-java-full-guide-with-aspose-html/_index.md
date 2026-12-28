@@ -154,8 +154,6 @@ Két sort kell látnod: a teljes karakter számlálót és a keresés eredmény�
 
 ## Vizualizált összefoglaló
 
-![html karakterek számolása példa](placeholder-image.png){alt="html karakterek számolása példa"}
-
 A diagram (placeholder) ábrázolja a folyamatot: **Load → Extract → Count → Search → Retrieve Index**. Hasznos mentális modell, amikor a csapattagoknak magyarázod a folyamatot.
 
 ## Összegzés

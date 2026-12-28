@@ -152,8 +152,6 @@ Deze aanpassingen maken de oplossing robuust genoeg voor productie‑pijplijnen.
 
 ## Visuele samenvatting
 
-![html-tekens tellen voorbeeld](placeholder-image.png){alt="html-tekens tellen voorbeeld"}
-
 Het diagram (placeholder) illustreert de stroom: **Load → Extract → Count → Search → Retrieve Index**. Het is een handig mentaal model wanneer je het proces aan teamgenoten uitlegt.
 
 ## Conclusie

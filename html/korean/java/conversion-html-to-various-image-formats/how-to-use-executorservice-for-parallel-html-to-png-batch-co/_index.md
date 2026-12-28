@@ -217,5 +217,3 @@ A: Aspose.HTML은 `HtmlLoadOptions`와 `ImageSaveOptions`를 통해 렌더링 �
 다음 도전에 준비되셨나요? `Converter.convert`를 Aspose의 PDF 내보내기로 교체해 **convert html to pdf**를 시도하거나, 이 로직을 업로드‑및‑변환 요청을 받는 Spring Boot 마이크로서비스에 통합해 보세요. 핵심 아이디어인 `ExecutorService`를 사용해 **run parallel tasks**하는 방식은 동일하며, 수많은 배치‑처리 시나리오에서 유용하게 활용될 것입니다.
 
 코딩을 즐기세요, 그리고 여러분의 스레드가 언제나 살아 있기를 바랍니다! 
-
-![how to use executorservice diagram](placeholder.png "Diagram illustrating the thread pool workflow for parallel HTML‑to‑PNG conversion")

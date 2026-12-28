@@ -64,8 +64,6 @@ Végigvezetünk egy teljes, futtatható példán az Aspose.Words for Python kön
 
 Ennyi – nincs extra szolgáltatás, nincs bonyolult parancssori trükk. Készen állsz? Merüljünk el benne.
 
-![Markdown létrehozása HTML‑ből munkafolyamat](image-placeholder.png "Diagram a markdown létrehozása HTML‑ből munkafolyamatáról")
-
 ## 1. lépés: HTML‑dokumentum létrehozása karakterláncból
 
 Az első teendő, hogy a nyers HTML‑t betápláld egy `HTMLDocument` objektumba. Ezt tekintheted úgy, mintha a karakterláncodat egy olyan dokumentumfává alakítanád, amelyet az Aspose megérthet.

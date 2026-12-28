@@ -39,8 +39,6 @@ JavaからHTMLファイルを読み込むときに **JavaScript を有効にす�
 
 外部ブラウザや Selenium は不要です。純粋に Java と Aspose.HTML だけで動作します。
 
-![Java HTMLDocumentでJavaScriptを有効にする方法](placeholder.png)
-
 *Alt text: Java HTMLDocumentでJavaScriptを有効にする方法*
 
 ---

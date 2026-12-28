@@ -154,8 +154,6 @@ java -cp ".:path/to/aspose-html.jar" TextSearchDemo
 
 ## Визуальное резюме
 
-![count html characters example](placeholder-image.png){alt="count html characters example"}
-
 Диаграмма (placeholder) иллюстрирует поток: **Load → Extract → Count → Search → Retrieve Index**. Это удобная ментальная модель, когда вы объясняете процесс коллегам.
 
 ## Заключение

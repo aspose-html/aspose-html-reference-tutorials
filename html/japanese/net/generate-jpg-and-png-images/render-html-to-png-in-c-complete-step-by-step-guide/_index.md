@@ -143,8 +143,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 プログラムを実行したら `output/page.png` を開いてください。`https://example.com` の 1024 × 768 ピクセルの忠実なスナップショットが白い背景で表示されます。画像がぼやけている場合は、サイズを大きくするか `renderingOptions.DpiX`/`DpiY` で DPI を上げてください。
 
-![render html to png example](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "render html to png output")
-
 *Alt text: render html to png output*
 
 ---

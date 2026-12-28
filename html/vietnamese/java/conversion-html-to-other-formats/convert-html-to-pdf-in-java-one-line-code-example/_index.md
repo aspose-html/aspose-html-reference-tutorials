@@ -171,8 +171,6 @@ Xử lý những vấn đề này sớm sẽ giúp bạn tránh việc truy tìm
 
 ## Tóm tắt trực quan
 
-![luồng công việc chuyển đổi html sang pdf](placeholder.png){alt="luồng công việc chuyển đổi html sang pdf"}
-
 [luồng công việc chuyển đổi html sang pdf](placeholder.png)
 
 Sơ đồ trên (văn bản alt bao gồm từ khóa chính) minh họa luồng đơn giản: **HTML source → Aspose HTML converter → PDF output + page count**.

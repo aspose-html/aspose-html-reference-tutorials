@@ -241,8 +241,6 @@ Každé z těchto rozšíření staví na základních konceptech, které jste p
 
 ---
 
-![Diagram of a fixed thread pool handling multiple HTML-to-PDF tasks in parallel](image-placeholder.png "fixed thread pool java diagram")
-
 *Alternativní text obrázku:* “diagram pevného thread poolu zobrazující paralelní úlohy convert html to pdf”
 
 ## Často kladené otázky

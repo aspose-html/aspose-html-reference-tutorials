@@ -60,8 +60,6 @@ Aspose の事前経験は不要です—基本的な Java IDE と少しの好奇
 
 ---
 
-![html to pdf java 変換フローの図](image-placeholder.png "html to pdf java 変換フロー")
-
 *Alt text: ソース HTML ファイルから生成された PDF ドキュメントへの html to pdf java 変換プロセスを示す図。*
 
 ## 前提条件

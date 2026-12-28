@@ -46,8 +46,6 @@ url: /hi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-paral
 
 Aspose.HTML for Java JAR के अलावा कोई बाहरी बिल्ड टूल आवश्यक नहीं है, और कोड किसी भी JDK 8+ रनटाइम पर चलता है।
 
-![convert html to pdf चित्रण](placeholder-image.jpg){alt="convert html to pdf उदाहरण"}
-
 ## चरण 1: Fixed‑Size थ्रेड पूल बनाएं (fixed thread pool java)
 
 सबसे पहली चीज़ जो आपको चाहिए वह वर्कर थ्रेड्स का पूल है जो रूपांतरण कार्यों को साथ‑साथ चलाएगा। `Executors.newFixedThreadPool` का उपयोग करने से आपको थ्रेड्स की पूर्वानुमेय संख्या मिलती है, जो CPU उपयोग को स्थिर रखने और फ़ाइल सिस्टम को अधिक लोड से बचाने में मदद करता है।

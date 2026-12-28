@@ -34,8 +34,6 @@ url: /th/java/configuring-environment/extract-title-from-html-in-java-complete-s
 > - วิธี **configure script timeout** เพื่อป้องกันสคริปต์รบกวนแอปของคุณ  
 > - วิธีอ่านแท็ก `<title>` ที่ได้หลังจากสคริปต์ทำงานเสร็จ (หรือหมดเวลา)
 
-![สกัดหัวเรื่องจาก HTML sandbox](image-placeholder.png "สกัดหัวเรื่องจาก HTML ด้วย Java sandbox")
-
 ## Overview: ทำไม Sandbox ถึงสำคัญเมื่อคุณสกัดหัวเรื่องจาก HTML
 
 ลองนึกภาพ sandbox เหมือนสนามเด็กเล่นเล็ก ๆ ที่ล้อมรอบหน้า HTML  

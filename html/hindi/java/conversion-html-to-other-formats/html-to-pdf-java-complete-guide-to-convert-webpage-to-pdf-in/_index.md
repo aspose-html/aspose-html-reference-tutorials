@@ -62,8 +62,6 @@ Aspose के साथ कोई पूर्व अनुभव आवश्�
 
 ---
 
-![Diagram of html to pdf java conversion flow](image-placeholder.png "html to pdf java conversion flow")
-
 *Alt text: स्रोत HTML फ़ाइल से उत्पन्न PDF दस्तावेज़ तक html to pdf java रूपांतरण प्रक्रिया को दर्शाने वाला आरेख.*
 
 ## आवश्यकताएँ

@@ -237,8 +237,6 @@ YOUR_DIRECTORY/c.html → PDF created at YOUR_DIRECTORY/output/c.pdf
 
 이러한 확장은 방금 익힌 핵심 개념인 **fixed thread pool java**, **process files in parallel**, **generate pdf from html**을 기반으로 합니다.
 
-![고정 스레드 풀이 여러 HTML-to-PDF 작업을 병렬로 처리하는 다이어그램](image-placeholder.png "고정 스레드 풀 java 다이어그램")
-
 *Image alt text:* “고정 스레드 풀 java 다이어그램은 병렬 convert html to pdf 작업을 보여줍니다”
 
 ## 자주 묻는 질문

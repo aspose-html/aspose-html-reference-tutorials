@@ -246,5 +246,3 @@ Aspose.HTML स्वचालित रूप से रिलेटिव URL 
 हमने Aspose.HTML for .NET का उपयोग करके **HTML से PNG बनाने** का एक सीधा, प्रोडक्शन‑रेडी तरीका दिखाया। ट्यूटोरियल में पैकेज इंस्टॉल करना, HTML लोड करना, साइज और क्वालिटी सेट करना, PNG में कन्वर्ट करना, और रिज़ल्ट वेरिफ़ाई करना शामिल है। पूरी सोर्स कोड के साथ, आप इस पैटर्न को बैच जॉब्स, वेब सर्विसेज़, या किसी भी सीनारियो में एडेप्ट कर सकते हैं जहाँ आपको **HTML को PNG में बदलना**, **HTML को इमेज के रूप में रेंडर करना**, **HTML की इमेज साइज सेट करना**, और **HTML को PNG के रूप में सेव करना** है। Happy coding!
 
 ---
-
-![Diagram showing the flow from HTML file → Aspose.HTML → PNG output (create png from html)](placeholder-image.png "Create PNG from HTML flow diagram")

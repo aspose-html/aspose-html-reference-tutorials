@@ -41,8 +41,6 @@ url: /hi/java/converting-epub-to-pdf/convert-epub-to-pdf-with-embedded-fonts-in-
 
 बस इतना ही। यदि आपके पास पहले से Maven या Gradle प्रोजेक्ट है, तो बस Aspose.HTML डिपेंडेंसी जोड़ें और आप तैयार हैं।
 
-![एंबेडेड फ़ॉन्ट्स के साथ EPUB को PDF में बदलें](image-placeholder.png "EPUB फ़ाइल को एंबेडेड फ़ॉन्ट्स के साथ PDF में बदलने का चित्रण")
-
 ## चरण 1: अपना प्रोजेक्ट सेट अप करें और Aspose.HTML जोड़ें
 
 ### Maven

@@ -239,8 +239,6 @@ YOUR_DIRECTORY/c.html → PDF created at YOUR_DIRECTORY/output/c.pdf
 
 इनमें से प्रत्येक विस्तार उन मूल अवधारणाओं पर आधारित है जिन्हें आपने अभी सीखा है: **fixed thread pool java**, **process files in parallel**, और **generate pdf from html**।
 
-![एक स्थिर थ्रेड पूल कई HTML‑to‑PDF कार्यों को समानांतर में संभालते हुए का आरेख](image-placeholder.png "स्थिर थ्रेड पूल जावा आरेख")
-
 *Image alt text:* “स्थिर थ्रेड पूल जावा आरेख जो समानांतर रूप से HTML को PDF में बदलने के कार्य दिखाता है”
 
 ## अक्सर पूछे जाने वाले प्रश्न

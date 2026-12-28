@@ -36,8 +36,6 @@ url: /th/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-
 
 หากคุณคุ้นเคยกับ IDE พื้นฐานอย่าง IntelliJ IDEA หรือ Eclipse คุณก็พร้อมใช้งานแล้ว หากไม่ก็ใช้คำสั่ง `javac`/`java` บนคอมมานด์ไลน์ก็เพียงพอ
 
-![how to load html example](placeholder.png){alt="วิธีโหลด html"}
-
 ## วิธีโหลด HTML และเข้าถึงเนื้อหา
 
 ขั้นตอนแรกคือบอก Aspose.HTML ว่าไฟล์ของคุณอยู่ที่ไหนและสร้างอ็อบเจกต์ `HTMLDocument` คิดว่าเอกสารนี้เป็นต้นไม้ DOM ที่คุณสามารถสอบถามได้

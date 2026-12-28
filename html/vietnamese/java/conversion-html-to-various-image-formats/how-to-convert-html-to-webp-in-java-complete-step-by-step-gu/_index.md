@@ -198,5 +198,3 @@ Chúng ta đã bao quát **cách chuyển đổi HTML sang WebP** trong Java t�
 Sẵn sàng cho thử thách tiếp theo? Hãy thử chuyển đổi toàn bộ thư mục các trang HTML, thử nghiệm các mức `quality` khác nhau, hoặc kết hợp đầu ra với trình tạo PDF để tự động tạo báo cáo. Khi bạn kết hợp **chuyển đổi HTML sang ảnh** với hệ sinh thái Java, khả năng là vô hạn.
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy chia sẻ, star repository, hoặc để lại bình luận với các mẹo của bạn. Chúc lập trình vui vẻ!
-
-![Cách chuyển đổi HTML sang WebP ví dụ](placeholder-image.png "Cách chuyển đổi HTML sang WebP")

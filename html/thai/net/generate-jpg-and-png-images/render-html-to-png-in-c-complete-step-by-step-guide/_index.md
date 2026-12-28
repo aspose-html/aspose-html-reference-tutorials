@@ -145,8 +145,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 หลังจากรันโปรแกรมแล้ว เปิด `output/page.png`. คุณควรเห็นภาพสแนปช็อตที่แม่นยำของ `https://example.com` ขนาด 1024 × 768 พิกเซล พร้อมพื้นหลังสีขาวทึบ หากภาพดูเบลอ ให้เพิ่มขนาดหรือเปิด DPI สูงขึ้นผ่าน `renderingOptions.DpiX`/`DpiY`.
 
-![render html to png example](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "render html to png output")
-
 *ข้อความแทนภาพ: render html to png output*
 
 ---

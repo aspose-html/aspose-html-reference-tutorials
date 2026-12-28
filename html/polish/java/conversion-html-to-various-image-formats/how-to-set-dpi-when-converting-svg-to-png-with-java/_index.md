@@ -144,6 +144,4 @@ Aby **jak ustawić DPI** przy konwersji SVG‑do‑PNG, utwórz obiekt `ImageCon
 
 ---
 
-![jak ustawić dpi](placeholder-image.png "Ilustracja ustawiania DPI w przepływie konwersji Java")
-
 ---

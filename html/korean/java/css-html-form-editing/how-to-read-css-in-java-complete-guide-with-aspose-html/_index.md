@@ -178,8 +178,6 @@ Computed color: rgb(255, 102, 0)
 
 ## Visual Overview
 
-![how to read css example showing the console output of computed color](placeholder-image.png){alt="CSS 읽기 예시 - 계산된 색상의 콘솔 출력"}
-
 위 스크린샷은 프로그램 실행 후 콘솔에 표시되는 모습을 보여주며, 우리가 성공적으로 **CSS를 읽고**, **계산된 색상**을 가져와 출력했음을 확인시켜 줍니다.
 
 ---

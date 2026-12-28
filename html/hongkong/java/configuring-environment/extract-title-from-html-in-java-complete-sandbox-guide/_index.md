@@ -33,8 +33,6 @@ url: /zh-hant/java/configuring-environment/extract-title-from-html-in-java-compl
 > - 如何 **設定腳本逾時**，讓惡意腳本不會卡住你的應用程式。  
 > - 如何在腳本執行完畢（或逾時）後讀取產生的 `<title>` 標籤。
 
-![從 HTML 提取標題的沙盒](image-placeholder.png "使用 Java 沙盒從 HTML 提取標題")
-
 ## 概覽：為何在提取 HTML 標題時需要沙盒
 
 把 sandbox 想像成 HTML 頁面的微型圍欄遊樂場。  

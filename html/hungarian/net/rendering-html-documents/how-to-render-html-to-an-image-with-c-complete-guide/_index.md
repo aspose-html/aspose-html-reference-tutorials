@@ -227,5 +227,3 @@ A legtöbb renderelő könyvtár tiszteletben tartja az inline CSS-t és a küls
 Következő lépések? Próbáld ki a `WebFontStyle.Bold` helyett `Italic` vagy egy egyedi betűcsalád használatát, kísérletezz különböző `Width`/`Height` kombinációkkal, vagy integráld ezt a folyamatot egy ASP.NET Core végpontra, amely igény szerint PNG-ket ad vissza. A lehetőségek végtelenek.
 
 További kérdéseid vannak a HTML rendereléssel, antialiasing trükkökkel vagy ZIP csomagolással kapcsolatban? Hagyj megjegyzést, és jó kódolást!
-
-![HTML renderelés példája](image-placeholder.png "HTML renderelés példája – antialiasinggel és félkövér szöveggel renderelt PNG")

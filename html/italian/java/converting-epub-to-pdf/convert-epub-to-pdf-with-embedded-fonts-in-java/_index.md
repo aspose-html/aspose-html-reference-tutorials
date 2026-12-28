@@ -41,8 +41,6 @@ Alla fine di questa guida avrai un programma Java pronto all'uso che prende un f
 
 È tutto. Se hai già un progetto Maven o Gradle, aggiungi semplicemente la dipendenza Aspose.HTML e sei pronto.
 
-![converti epub in pdf con font incorporati](image-placeholder.png "Illustrazione della conversione di un file EPUB in un PDF con font incorporati")
-
 ## Passo 1: Configura il Tuo Progetto e Aggiungi Aspose.HTML
 
 ### Maven

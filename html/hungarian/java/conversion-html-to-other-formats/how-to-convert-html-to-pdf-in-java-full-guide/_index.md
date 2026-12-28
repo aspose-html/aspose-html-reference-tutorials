@@ -38,8 +38,6 @@ Ebben az útmutatóban végigvezetünk egy teljes, azonnal futtatható megoldás
 
 Ennyi. Nincs extra build eszköz, nincs szerver, csak tiszta Java és az Aspose könyvtár.
 
-![how to convert html to pdf example](placeholder-image.png){alt="how to convert html to pdf"}
-
 ## 1. lépés: HTML dokumentum betöltése – a **how to convert html to pdf** magja
 
 Mielőtt a margókról vagy a fejlécekről beszélnénk, szükségünk van egy `HTMLDocument` példányra. Ez az objektum képviseli azt a forrást, amelyet PDF‑vé szeretnél alakítani.

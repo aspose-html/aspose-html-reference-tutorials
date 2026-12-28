@@ -36,8 +36,6 @@ url: /ar/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-in-jav
 
 هذا كل شيء. لا أدوات بناء إضافية، لا خادم، فقط Java عادي ومكتبة Aspose.
 
-![مثال على كيفية تحويل html إلى pdf](placeholder-image.png){alt="كيفية تحويل html إلى pdf"}
-
 ## الخطوة 1: تحميل مستند HTML – جوهر **كيفية تحويل html إلى pdf**
 
 قبل أن نتحدث عن الهوامش أو الترويسات، نحتاج إلى كائن `HTMLDocument`. هذا الكائن يمثل المصدر الذي تريد تحويله إلى PDF.

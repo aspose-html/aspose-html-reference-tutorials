@@ -172,8 +172,6 @@ Abordar estos problemas temprano te ahorra perseguir errores más adelante.
 
 ## Resumen visual
 
-![diagrama de flujo de conversión de html a pdf](placeholder.png){alt="diagrama de flujo de conversión de html a pdf"}
-
 [diagrama de flujo de conversión de html a pdf](placeholder.png)
 
 El diagrama anterior (el texto alternativo incluye la palabra clave principal) ilustra el flujo simple: **fuente HTML → convertidor Aspose HTML → salida PDF + recuento de páginas**.

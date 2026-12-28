@@ -247,6 +247,4 @@ Viel Spaß beim Coden, und mögen Ihre Archive immer zip‑tastisch sein!
 
 ---
 
-![Diagramm, das den Ablauf des Speicherns von HTML in ZIP im Speicher zeigt](placeholder-image.png){alt="Diagramm, das den Ablauf des Speicherns von HTML in ZIP im Speicher zeigt"}
-
 ---

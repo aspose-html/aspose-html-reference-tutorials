@@ -72,8 +72,6 @@ I den här handledningen går vi igenom allt du behöver för att **konvertera h
 
 Det är allt—inga extra binärer eller systemtypsnitt behövs eftersom Aspose levereras med sin egen renderingsmotor. Är du redo? Låt oss börja.
 
-![exempel på skapa png från html](placeholder.png "exempel på skapa png från html")
-
 ## Skapa PNG från HTML – Steg‑för‑steg‑guide
 
 Nedan delar vi upp processen i tydliga, numrerade steg. Varje steg innehåller **varför**‑delen, exakt **vad** du ska skriva, samt en kort **vad‑om**‑notering för vanliga kantfall.

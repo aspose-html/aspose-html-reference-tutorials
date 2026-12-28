@@ -40,8 +40,6 @@ I den här handledningen går vi igenom hur du laddar HTML med JavaScript‑stö
 
 Ingen extern webbläsare, ingen Selenium, bara ren Java och Aspose.HTML.
 
-![hur man aktiverar JavaScript i Java HTMLDocument](placeholder.png)
-
 *Alt‑text: hur man aktiverar JavaScript i Java HTMLDocument*
 
 ## Steg 1 – Lägg till Aspose.HTML i ditt projekt

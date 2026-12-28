@@ -169,8 +169,6 @@ Ora hai la flessibilità di **creare documento PDF Java** con il layout esatto d
 
 ## Riepilogo visivo
 
-![diagramma del flusso di conversione da html a pdf](placeholder.png){alt="diagramma del flusso di conversione da html a pdf"}
-
 [diagramma del flusso di conversione da html a pdf](placeholder.png)
 
 Il diagramma sopra (il testo alternativo include la parola chiave principale) illustra il flusso semplice: **HTML source → Aspose HTML converter → PDF output + page count**.

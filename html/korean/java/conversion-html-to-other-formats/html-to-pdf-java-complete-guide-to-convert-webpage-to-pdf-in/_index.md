@@ -62,8 +62,6 @@ Aspose 사용 경험이 없어도 괜찮습니다—기본적인 Java IDE와 약
 
 ---
 
-![Diagram of html to pdf java conversion flow](image-placeholder.png "html to pdf java conversion flow")
-
 *Alt text: 소스 HTML 파일에서 생성된 PDF 문서로 변환되는 html to pdf java 프로세스를 보여주는 다이어그램.*
 
 ## Prerequisites

@@ -207,8 +207,6 @@ Bước tiếp theo? Hãy thử nghiệm với các cài đặt `quality` khác 
 
 Chúc lập trình vui vẻ, và đừng ngần ngại để lại bình luận nếu gặp bất kỳ khó khăn nào! 🚀
 
-![sơ đồ chuyển đổi html sang avif](placeholder-image.png){alt="chuyển đổi html sang avif"}
-
 ## Bạn nên học gì tiếp theo?
 
 - [Chuyển đổi HTML sang WebP – Hướng dẫn Java đầy đủ với Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)

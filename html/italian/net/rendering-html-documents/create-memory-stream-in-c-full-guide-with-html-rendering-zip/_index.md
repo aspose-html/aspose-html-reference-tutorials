@@ -168,8 +168,6 @@ new ImageRenderer(renderingOptions).Render(htmlDoc, "YOUR_DIRECTORY/out.png");
 
 **Cosa vedrai:** Un file PNG chiamato `out.png` nella cartella `YOUR_DIRECTORY` che appare esattamente come il browser renderizzerebbe l'HTML, ma con lo stile grassetto‑corsivo impostato in precedenza.
 
-![Screenshot dell'output di create memory stream](placeholder-image.png "esempio di create memory stream")
-
 *Il testo alternativo dell'immagine include la keyword principale per soddisfare la SEO.*
 
 ## Domande Frequenti & Trappole

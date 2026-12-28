@@ -195,7 +195,6 @@ Sẵn sàng khám phá thêm? Hãy thử kết hợp giới hạn độ sâu v�
 --- 
 
 *Hình ảnh minh họa cài đặt giới hạn độ sâu (tùy chọn):*  
-![Ảnh chụp màn hình hiển thị cài đặt giới hạn độ sâu tài nguyên lồng nhau trong Python](placeholder.png "giới hạn độ sâu tài nguyên lồng nhau")
 
 ## Bạn nên học gì tiếp theo?
 

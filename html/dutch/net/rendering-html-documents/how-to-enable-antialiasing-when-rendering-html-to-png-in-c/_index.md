@@ -155,8 +155,6 @@ Het code‑blok bovenaan volgt al deze vijf stappen, dus je kunt het letterlijk 
 
 Na het uitvoeren van het programma zie je een bestand genaamd `hinted.png` in je projectmap. De afbeelding is 800 × 200 px, met de zin *“Hinted text looks sharper on Linux.”* gerenderd in een nette, antialias‑stijl. Vergelijk dit met een versie gerenderd met `UseAntialiasing = false`; het verschil is vooral zichtbaar bij diagonale streken en kleine lettergroottes.
 
-![How to enable antialiasing example](placeholder.png)
-
 *De bovenstaande screenshot (placeholder) illustreert de vloeiende randen die je krijgt wanneer antialiasing en hinting zijn ingeschakeld.*
 
 ## Conclusie

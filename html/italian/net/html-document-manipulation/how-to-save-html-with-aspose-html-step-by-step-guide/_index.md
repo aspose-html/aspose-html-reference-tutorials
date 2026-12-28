@@ -221,5 +221,3 @@ Abbiamo coperto **come salvare html** usando Aspose.Html, iniziando dal passo di
 Pronto a sperimentare? Prova a modificare il markup includendo un blocco CSS, o adatta il gestore per scrivere le risorse in una sotto‑cartella chiamata `assets`. La flessibilità di Aspose.Html ti permette di adattare la stessa logica di base a qualsiasi cosa, dai modelli di email ai generatori di report completi.
 
 Se hai trovato utile questa guida, metti un like, condividila con un collega o lascia un commento con le tue varianti. Buon coding!
-
-![Diagram showing the flow from HTML string → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (how to save html)](image-placeholder.png "how to save html flow diagram")

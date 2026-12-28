@@ -66,8 +66,6 @@ Before we dive in, make sure you have:
 
 No external PDF tools, no native binaries—just pure Java.
 
-![Aspose HTML for Java を使用した html to pdf チュートリアルのフロー図](image-placeholder.png "html to pdf チュートリアル")
-
 ## Step 1: Add Aspose.HTML Dependency (How to convert html)
 
 If you’re using Maven, paste the following into your `pom.xml`. This is the **how to convert html** part that guarantees the library is on your classpath.

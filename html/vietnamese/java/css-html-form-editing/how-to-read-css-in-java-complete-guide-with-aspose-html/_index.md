@@ -179,8 +179,6 @@ Các “what‑if” này thường xuất hiện khi bạn bắt đầu **đọ
 
 ## Tổng quan trực quan
 
-![how to read css example showing the console output of computed color](placeholder-image.png){alt="how to read css example"}
-
 Ảnh chụp màn hình trên minh họa console sau khi chạy chương trình, xác nhận rằng chúng ta đã **đọc css** thành công, lấy **màu đã tính toán**, và in ra.
 
 ---

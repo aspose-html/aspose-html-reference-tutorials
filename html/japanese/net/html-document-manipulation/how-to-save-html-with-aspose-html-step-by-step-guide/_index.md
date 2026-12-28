@@ -218,5 +218,3 @@ Aspose.Html を使って **HTML を保存する方法** を、**HTML ドキュ�
 まずはマークアップに CSS ブロックを追加したり、ハンドラを `assets` というサブフォルダーにリソースを書き込むよう変更してみてください。Aspose.Html の柔軟性により、メールテンプレートから本格的なレポートジェネレータまで、あらゆるシナリオに同じコアロジックを適用できます。
 
 このガイドが役立ったら、いいねやシェア、または独自のバリエーションをコメントで教えてください。Happy coding!
-
-![HTML 文字列 → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html のフローを示す図（HTML を保存する方法）](image-placeholder.png "HTML を保存するフロー図")

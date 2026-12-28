@@ -194,7 +194,6 @@ Klaar om meer te ontdekken? Probeer de dieptelimiet te combineren met `max_resou
 --- 
 
 *Afbeelding die de instelling voor het beperken van de diepte van geneste resources in Python toont:*  
-![Schermafbeelding die de instelling voor het beperken van de diepte van geneste resources in Python toont](placeholder.png "limit nested resource depth")
 
 ## Wat je hierna moet leren
 

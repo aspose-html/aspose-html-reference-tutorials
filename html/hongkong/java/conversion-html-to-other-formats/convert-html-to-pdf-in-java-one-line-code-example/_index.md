@@ -170,8 +170,6 @@ PdfConversionResult result = Converter.convertHTML(htmlSource, "output.pdf", opt
 
 ## 視覺摘要
 
-![將 HTML 轉換為 PDF 工作流程圖](placeholder.png){alt="將 HTML 轉換為 PDF 工作流程圖"}
-
 [將 HTML 轉換為 PDF 工作流程圖](placeholder.png)
 
 上圖（alt 文字已包含主要關鍵字）說明了簡單的流程：**HTML 來源 → Aspose HTML 轉換器 → PDF 輸出 + 頁數**。

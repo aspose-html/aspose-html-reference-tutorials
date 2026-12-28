@@ -39,8 +39,6 @@ Haben Sie schon einmal **HTML aus einem String** in einer .NET‑App erstellen m
 
 Das war’s. Keine zusätzlichen Services, keine externen Dateien, nur Code.
 
-![Diagramm, das zeigt, wie man HTML aus einem String erstellt, speichert und in einen Stream leitet](placeholder-image.png "Ablaufdiagramm zum Erstellen von HTML aus einem String")
-
 ## Schritt 1 – Projekt einrichten und Aspose.HTML installieren
 
 Um alles ordentlich zu halten, starten Sie ein frisches Konsolen‑Projekt:

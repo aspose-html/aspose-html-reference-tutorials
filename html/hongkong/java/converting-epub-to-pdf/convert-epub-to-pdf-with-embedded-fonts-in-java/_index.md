@@ -38,8 +38,6 @@ url: /zh-hant/java/converting-epub-to-pdf/convert-epub-to-pdf-with-embedded-font
 
 就這麼簡單。如果你已經有 Maven 或 Gradle 專案，只要加入 Aspose.HTML 的相依性即可開始。
 
-![convert epub to pdf with embedded fonts](image-placeholder.png "Illustration of converting an EPUB file to a PDF with embedded fonts")
-
 ## 步驟 1：建立專案並加入 Aspose.HTML
 
 ### Maven

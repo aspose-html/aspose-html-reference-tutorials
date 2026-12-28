@@ -255,8 +255,6 @@ Bir sonraki adıma hazır mısınız? Farklı derinlik değerleriyle denemeler y
 
 Sorularınız mı var ya da iş birliği yapmayan zorlu bir site mi var? Aşağıya yorum bırakın, birlikte sorun giderelim. İyi kodlamalar!
 
-![Diagram illustrating how to limit resources in Aspose HTML to PDF conversion](image-placeholder.png)
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.

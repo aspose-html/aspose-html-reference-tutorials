@@ -38,8 +38,6 @@ In questo tutorial ti mostreremo un metodo a prova di errore per **estrarre il t
 
 ---
 
-![Extract title from HTML sandbox](image-placeholder.png "Extract title from HTML using Java sandbox")
-
 ## Panoramica: Perché una Sandbox è Importante Quando Estrarre il Titolo da HTML
 
 Pensa a una sandbox come a un piccolo parco recintato per la pagina HTML.  

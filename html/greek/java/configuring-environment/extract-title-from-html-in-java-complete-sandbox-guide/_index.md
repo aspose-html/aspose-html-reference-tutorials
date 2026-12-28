@@ -38,8 +38,6 @@ url: /el/java/configuring-environment/extract-title-from-html-in-java-complete-s
 
 ---
 
-![Εξαγωγή τίτλου από HTML sandbox](image-placeholder.png "Εξαγωγή τίτλου από HTML χρησιμοποιώντας sandbox Java")
-
 ## Επισκόπηση: Γιατί είναι Σημαντικό το Sandbox Όταν Εξάγετε Τίτλο από HTML
 
 Σκεφτείτε το sandbox ως ένα μικρό, περιφραγμένο παιδικό πάρκο για τη σελίδα HTML.  

@@ -207,8 +207,6 @@ Co dalej? Eksperymentuj z różnymi ustawieniami `quality`, dodawaj znaki wodne 
 
 Miłego kodowania i śmiało zostaw komentarz, jeśli napotkasz problemy! 🚀
 
-![diagram konwersji html do avif](placeholder-image.png){alt="konwertuj html do avif"}
-
 ## Co powinieneś się nauczyć dalej?
 
 - [Konwertuj HTML do WebP – Kompletny przewodnik Java z Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)

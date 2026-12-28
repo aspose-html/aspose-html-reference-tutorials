@@ -230,5 +230,3 @@ Chúng ta vừa trình bày cách **lưu HTML dưới dạng ZIP** bằng Aspose
 Hãy thử nghiệm: thay `MemoryStream` bằng stream lưu trữ đám mây, thêm bảo vệ bằng mật khẩu, hoặc xử lý hàng chục trang song song. Mẫu cốt lõi — load, handle, configure, save — vẫn giữ nguyên, biến nó thành khối xây dựng tái sử dụng cho bất kỳ giải pháp .NET nào cần **render HTML to ZIP** hoặc **create ZIP from HTML**.
 
 Có thêm câu hỏi về bộ xử lý tài nguyên tùy chỉnh hoặc các tính năng khác của Aspose.HTML? Để lại bình luận bên dưới, và chúc bạn coding vui!  
-
-![Diagram showing the flow from HTML source to in‑memory ZIP archive](placeholder.png "save html as zip example")

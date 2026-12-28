@@ -162,8 +162,6 @@ Computed color: rgb(255, 102, 0)
 
 ## Οπτική Επισκόπηση
 
-![how to read css example showing the console output of computed color](placeholder-image.png){alt="how to read css example"}
-
 Το παραπάνω στιγμιότυπο οθόνης απεικονίζει την κονσόλα μετά την εκτέλεση του προγράμματος, επιβεβαιώνοντας ότι διαβάσαμε επιτυχώς **css**, αντλήσαμε το **computed color**, και το εκτυπώσαμε.
 
 ## Συμπέρασμα

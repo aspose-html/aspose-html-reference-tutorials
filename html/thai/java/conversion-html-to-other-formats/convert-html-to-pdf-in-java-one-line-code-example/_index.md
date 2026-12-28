@@ -158,7 +158,6 @@ PdfConversionResult result = Converter.convertHTML(htmlSource, "output.pdf", opt
 การจัดการเหล่านี้ตั้งแต่แรกจะช่วยคุณหลีกเลี่ยงการตามหา bug ในภายหลัง
 
 ## สรุปภาพรวม
-![แผนภาพการทำงานแปลง html เป็น pdf](placeholder.png){alt="แผนภาพการทำงานแปลง html เป็น pdf"}
 
 [แผนภาพการทำงานแปลง html เป็น pdf](placeholder.png)
 

@@ -253,8 +253,6 @@ Ready for the next step? Try experimenting with different depth values, combine 
 
 Got questions or a tricky site that refuses to cooperate? Drop a comment below, and let’s troubleshoot together. Happy coding!  
 
-![Diagram illustrating how to limit resources in Aspose HTML to PDF conversion](image-placeholder.png)
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

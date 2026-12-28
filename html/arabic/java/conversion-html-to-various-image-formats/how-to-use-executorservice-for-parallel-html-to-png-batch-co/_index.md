@@ -217,5 +217,3 @@ All conversions completed.
 هل أنت مستعد للتحدي التالي؟ جرّب استبدال `Converter.convert` بتصدير PDF من Aspose لـ **convert html to pdf**، أو دمج هذه المنطق في خدمة ميكروية Spring Boot تقبل طلبات الرفع والتحويل. الفكرة الأساسية—استخدام `ExecutorService` لـ **run parallel tasks**—تظل هي نفسها، وستجدها مفيدة عبر عدد لا يحصى من سيناريوهات معالجة الدفعات.
 
 برمجة سعيدة، ولتظل خيوطك دائمًا حية! 
-
-![مخطط كيفية استخدام executorservice](placeholder.png "مخطط يوضح سير عمل مجموعة الخيوط لتحويل HTML إلى PNG بشكل متوازي")

@@ -65,8 +65,6 @@ Har du någonsin undrat **hur man använder Aspose** när du behöver förvandla
 
 I den här handledningen går vi igenom ett praktiskt exempel som visar dig exakt **hur man använder Aspose** för att **spara HTML som PDF**, aktivera streaming och verifiera att resultatet ser rätt ut. I slutet har du ett återanvändbart kodsnutt som du kan lägga in i vilket Python‑projekt som helst.
 
-![hur man använder aspose konverteringsflöde](placeholder-image.png)
-
 ## Vad den här guiden täcker
 
 - Ställa in Aspose.HTML för Python-miljön  

@@ -178,8 +178,6 @@ If the paragraph inherits its color from a parent, the output will reflect that 
 
 ## Görsel Genel Bakış
 
-![computed color çıktısını gösteren konsol ekranını gösteren css okuma örneği](placeholder-image.png){alt="computed color çıktısını gösteren konsol ekranını gösteren css okuma örneği"}
-
 The screenshot above illustrates the console after running the program, confirming that we successfully **read css**, fetched the **computed color**, and printed it.
 
 ---

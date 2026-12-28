@@ -147,8 +147,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 Po uruchomieniu programu otwórz `output/page.png`. Powinieneś zobaczyć wierny zrzut `https://example.com` o wymiarach 1024 × 768 pikseli, z jednolitym białym tłem. Jeśli obraz jest rozmyty, zwiększ wymiary lub włącz wyższą rozdzielczość DPI za pomocą `renderingOptions.DpiX`/`DpiY`.
 
-![render html to png example](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "render html to png output")
-
 *Alt text: render html to png output*
 
 ---

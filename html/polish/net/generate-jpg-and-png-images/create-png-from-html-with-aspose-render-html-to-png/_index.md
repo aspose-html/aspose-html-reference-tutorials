@@ -72,8 +72,6 @@ W tym samouczku przejdziemy przez wszystko, co potrzebne, aby **konwertować htm
 
 To wszystko — nie są wymagane dodatkowe pliki binarne ani czcionki systemowe, ponieważ Aspose dostarcza własny silnik renderujący. Gotowy? Zaczynajmy.
 
-![create png from html example](placeholder.png "create png from html example")
-
 ## tworzenie png z html – Przewodnik krok po kroku
 
 Poniżej dzielimy proces na przejrzyste, numerowane kroki. Każdy krok zawiera **dlaczego** (why), dokładny **co** (what), które musisz wpisać, oraz krótką notatkę **co‑jeśli** (what‑if) dla typowych przypadków brzegowych.

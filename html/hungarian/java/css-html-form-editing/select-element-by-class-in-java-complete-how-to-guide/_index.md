@@ -269,8 +269,6 @@ Most, hogy elsajátítottad az **select element by class** technikát, érdemes 
 
 Most megtanultad, hogyan **java load html file**, hogyan válassz ki egy elemet az osztálya alapján, hogyan szerezz be számított stílust, és hogyan olvass be egyedi CSS tulajdonságokat, például betűméretet és színt. A teljes, futtatható példa bemutatja az egész munkafolyamatot – a HTML betöltésétől a stílusinformációk kinyeréséig – és az Aspose.HTML 23.x‑el azonnal működik. Próbáld ki a szelektort, kísérletezz különböző CSS tulajdonságokkal, és integráld az eredményeket saját adatfeldolgozó csővezetékedbe. Ha bármilyen problémába ütközöl, nyugodtan hagyj megjegyzést – jó kódolást!
 
-![Diagram a folyamatról: HTML betöltése → query selector → számított stílus lekérése → CSS tulajdonság olvasása (elem kiválasztása osztály alapján)](image-placeholder.png "elem kiválasztása osztály alapján folyamatábra")
-
 **Legutóbb frissítve:** 2026-06-09  
 **Tesztelve a következővel:** Aspose.HTML 23.12 (latest as of Jan 2026)  
 **Szerző:** Aspose

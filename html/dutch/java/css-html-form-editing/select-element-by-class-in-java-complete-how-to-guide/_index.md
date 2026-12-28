@@ -288,8 +288,6 @@ Je hebt zojuist geleerd hoe je **java load html file** kunt gebruiken, een eleme
 
 ---
 
-![Diagram dat de stroom toont: HTML laden → query selector → berekende stijl ophalen → CSS‑eigenschap lezen (element selecteren op klasse)](image-placeholder.png "stroomdiagram element selecteren op klasse")
-
 **Laatst bijgewerkt:** 2026-06-09  
 **Getest met:** Aspose.HTML 23.12 (latest as of Jan 2026)  
 **Auteur:** Aspose

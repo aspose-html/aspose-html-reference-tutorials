@@ -41,8 +41,6 @@ Na konci tohoto průvodce budete mít připravený spustitelný Java program, kt
 
 A to je vše. Pokud už máte Maven nebo Gradle projekt, stačí přidat závislost Aspose.HTML a můžete začít.
 
-![convert epub to pdf with embedded fonts](image-placeholder.png "Illustration of converting an EPUB file to a PDF with embedded fonts")
-
 ## Krok 1: Nastavte svůj projekt a přidejte Aspose.HTML
 
 ### Maven

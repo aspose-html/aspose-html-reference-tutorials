@@ -64,8 +64,6 @@ HTML을 저수준 렌더링 엔진과 씨름하지 않고 PDF 파일로 변환�
 
 외부 PDF 도구나 네이티브 바이너리가 필요 없습니다—순수 Java만 사용합니다.
 
-![Aspose HTML for Java를 사용한 html to pdf 튜토리얼 흐름도](image-placeholder.png "html to pdf 튜토리얼")
-
 ## Step 1: Aspose.HTML 의존성 추가 (How to convert html)
 
 Maven을 사용한다면 다음 내용을 `pom.xml`에 붙여넣으세요. 이는 라이브러리가 클래스패스에 포함되도록 보장하는 **how to convert html** 부분입니다.

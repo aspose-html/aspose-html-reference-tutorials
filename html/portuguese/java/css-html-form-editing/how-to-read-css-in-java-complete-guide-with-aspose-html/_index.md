@@ -179,8 +179,6 @@ Esses cenários “e‑se” são comuns quando você começa a **reading css** 
 
 ## Visão Geral Visual
 
-![exemplo de como ler css mostrando a saída do console da cor computada](placeholder-image.png){alt="exemplo de como ler css"}
-
 A captura de tela acima ilustra o console após a execução do programa, confirmando que conseguimos **read css**, buscar a **computed color** e imprimi‑la.
 
 ---

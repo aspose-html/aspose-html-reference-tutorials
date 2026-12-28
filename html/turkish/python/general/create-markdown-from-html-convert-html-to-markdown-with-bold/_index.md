@@ -63,8 +63,6 @@ Aspose.Words for Python kütüphanesini kullanarak tam, çalıştırılabilir bi
 
 Hepsi bu kadar—ekstra hizmet yok, karmaşık komut satırı hileleri yok. Hazır mısınız? Hadi başlayalım.
 
-![HTML'den markdown oluşturma iş akışı](image-placeholder.png "HTML'den markdown oluşturma iş akışını gösteren diyagram")
-
 ## Adım 1: Bir Dizeden HTML Belgesi Oluşturma
 
 İlk yapmanız gereken, ham HTML'i bir `HTMLDocument` nesnesine beslemektir. Bunu, dizenizi Aspose'un anlayabileceği bir belge ağacına dönüştürmek olarak düşünebilirsiniz.

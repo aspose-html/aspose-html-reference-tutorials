@@ -235,8 +235,6 @@ Selanjutnya, Anda dapat mengeksplorasi **convert html to png** dengan post‑pro
 
 Selamat coding, dan jangan ragu meninggalkan komentar jika Anda mengalami kendala! 
 
-![Diagram yang menunjukkan input HTML → Aspose rendering engine → output PNG (300 DPI)](image-placeholder.png "Alur kerja Create PNG from HTML – konversi resolusi tinggi")
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.

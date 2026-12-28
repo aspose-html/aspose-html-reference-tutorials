@@ -48,8 +48,6 @@ Die gute Nachricht? Durch die Nutzung eines **fixed thread pool Java** können S
 
 Keine externen Build‑Tools sind erforderlich, abgesehen vom Aspose.HTML für Java JAR, und der Code läuft auf jeder JDK 8+ Runtime.
 
-![Illustration zur Konvertierung von HTML zu PDF](placeholder-image.jpg){alt="Beispiel für HTML‑zu‑PDF‑Konvertierung"}
-
 ## Schritt 1: Erstellen eines Fixed‑Size‑Thread‑Pools (fixed thread pool java)
 
 Das Erste, was Sie benötigen, ist ein Pool von Worker‑Threads, die Konvertierungsjobs nebeneinander ausführen. Die Verwendung von `Executors.newFixedThreadPool` liefert Ihnen eine vorhersehbare Anzahl von Threads, was hilft, die CPU‑Auslastung stabil zu halten und das Dateisystem nicht zu überlasten.

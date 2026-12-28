@@ -64,8 +64,6 @@ Wir gehen ein vollständiges, ausführbares Beispiel mit der Aspose.Words for Py
 
 Das ist alles – keine zusätzlichen Dienste, keine umständlichen Befehlszeilen‑Tricks. Bereit? Dann legen wir los.
 
-![Create markdown from html workflow](image-placeholder.png "Diagramm, das den Workflow zum Erstellen von Markdown aus HTML zeigt")
-
 ## Schritt 1: Ein HTML‑Dokument aus einem String erstellen
 
 Das Erste, was Sie tun müssen, ist, das rohe HTML in ein `HTMLDocument`‑Objekt zu laden. Denken Sie dabei an die Umwandlung Ihres Strings in einen Dokumenten‑Baum, den Aspose verstehen kann.

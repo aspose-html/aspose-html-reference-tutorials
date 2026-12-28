@@ -264,8 +264,6 @@ int widthPx = Integer.parseInt(widthStr.replaceAll("[^0-9]", ""));
 
 ## दृश्य सारांश
 
-![Java में CSS प्राप्त करना – HTML लोड करने, विंडो तक पहुँचने, एलिमेंट प्राप्त करने, और शैली निकालने का आरेख](placeholder-image.png "Java में CSS प्राप्त करना")
-
 *Alt text:* *Java में CSS प्राप्त करना – Computed Style निकालने के चरणों को दर्शाता आरेख.*
 
 ---

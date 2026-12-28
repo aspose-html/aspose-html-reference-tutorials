@@ -37,8 +37,6 @@ url: /zh-hant/net/working-with-html-documents/create-html-from-string-in-c-step-
 
 就是這樣。沒有額外服務，沒有外部檔案，只有程式碼。
 
-![說明如何從字串建立 HTML、儲存並將其導入串流的圖示](placeholder-image.png "從字串建立 HTML 流程圖")
-
 ## 步驟 1 – 設定專案並安裝 Aspose.HTML
 
 為了保持整潔，先建立一個全新的主控台專案：

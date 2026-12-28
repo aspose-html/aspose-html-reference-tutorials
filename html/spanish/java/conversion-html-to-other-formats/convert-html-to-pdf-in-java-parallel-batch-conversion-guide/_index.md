@@ -49,8 +49,6 @@ No se requieren herramientas de compilación externas más allá del JAR de Aspo
 
 ---
 
-![ilustración de conversión de html a pdf](placeholder-image.jpg){alt="ejemplo de conversión de html a pdf"}
-
 ## Paso 1: Crear un pool de hilos de tamaño fijo (fixed thread pool java)
 
 Lo primero que necesitas es un pool de hilos de trabajo que ejecutarán los trabajos de conversión en paralelo. Usar `Executors.newFixedThreadPool` te brinda un número predecible de hilos, lo que ayuda a mantener estable el uso de CPU y evita saturar el sistema de archivos.

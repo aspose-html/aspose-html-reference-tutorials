@@ -74,8 +74,6 @@ Antes de sumergirnos, asegúrate de tener:
 
 Eso es todo—no se requieren binarios adicionales ni fuentes del sistema porque Aspose incluye su propio motor de renderizado. ¿Listo? Comencemos.
 
-![ejemplo de crear png a partir de html](placeholder.png "ejemplo de crear png a partir de html")
-
 ## crear png a partir de html – Guía paso a paso
 
 A continuación dividimos el proceso en pasos claros y numerados. Cada paso incluye el **por qué** detrás de él, el **qué** exacto que debes escribir y una breve nota **qué‑pasaría** para casos comunes.

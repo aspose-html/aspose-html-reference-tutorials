@@ -196,7 +196,6 @@ Ahora sabes cómo **limitar la profundidad de recursos anidados** al trabajar co
 --- 
 
 *Imagen que ilustra la configuración del límite de profundidad (opcional):*  
-![Captura de pantalla que muestra la configuración de límite de recursos anidados en Python](placeholder.png "límite de profundidad de recursos anidados")
 
 ## ¿Qué deberías aprender a continuación?
 

@@ -139,5 +139,3 @@ För att **how to set DPI** för en SVG‑till‑PNG‑konvertering, skapa ett `
 - **Export high resolution PNG** för Android‑tillgångar: kombinera denna teknik med Androids `drawable‑hdpi`, `xhdpi` osv. mappar.
 
 Känn dig fri att experimentera—prova 72 DPI för web‑miniatyrer, 600 DPI för storformatsskrivningar, eller till och med 150 DPI som ett mellanting. Koden förblir densamma; bara siffrorna ändras.
-
-![hur man ställer in dpi](placeholder-image.png "Illustration av DPI-inställning i Java‑konverteringsflöde")

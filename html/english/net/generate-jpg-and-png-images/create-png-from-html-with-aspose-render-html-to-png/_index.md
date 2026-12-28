@@ -74,8 +74,6 @@ Before we dive in, make sure you have:
 
 That’s it—no extra binaries or system fonts required because Aspose bundles its own rendering engine. Ready? Let’s get started.
 
-![create png from html example](placeholder.png "create png from html example")
-
 ## create png from html – Step‑by‑Step Guide
 
 Below we break the process into clear, numbered steps. Each step includes the **why** behind it, the exact **what** you need to type, and a short **what‑if** note for common edge cases.

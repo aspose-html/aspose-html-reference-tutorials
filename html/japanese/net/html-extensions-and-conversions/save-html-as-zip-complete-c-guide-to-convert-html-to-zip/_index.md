@@ -316,5 +316,3 @@ Feel free to experiment: swap `MemoryStream` for a cloud storage stream, add pas
 Got more questions about custom resource handling or other Aspose.HTML features? Drop a comment below, and happy coding!  
 
 カスタム リソース ハンドリングや他の Aspose.HTML 機能についてさらに質問がありますか？下のコメント欄に書き込んでください。コーディングを楽しんで！  
-
-![HTML ソースからメモリ内 ZIP アーカイブへのフローを示す図](placeholder.png "HTML を ZIP として保存 の例")

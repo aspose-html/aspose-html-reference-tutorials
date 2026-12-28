@@ -147,8 +147,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 प्रोग्राम चलाने के बाद, `output/page.png` खोलें। आपको `https://example.com` का 1024 × 768 पिक्सेल का सटीक स्नैपशॉट सफ़ेद बैकग्राउंड के साथ दिखना चाहिए। यदि इमेज धुंधली लग रही है, तो डाइमेंशन बढ़ाएँ या `renderingOptions.DpiX`/`DpiY` के माध्यम से उच्च DPI सक्षम करें।
 
-![render html to png example](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "render html to png output")
-
 *Alt text: render html to png output* → *Alt text: render html to png output* (यहाँ Alt टेक्स्ट को अनुवादित नहीं किया गया है क्योंकि यह फ़ाइल नाम है; यदि चाहें तो *Alt text: render html to png output* को *Alt text: render html to png आउटपुट* कर सकते हैं।)
 
 ---

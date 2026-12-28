@@ -144,6 +144,4 @@ DPI को सही ढंग से सेट करना एक प्रद
 
 ---
 
-![how to set dpi](placeholder-image.png "Illustration of DPI setting in Java conversion workflow")
-
 ---

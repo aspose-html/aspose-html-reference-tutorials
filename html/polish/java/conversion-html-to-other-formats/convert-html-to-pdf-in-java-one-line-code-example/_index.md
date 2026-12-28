@@ -162,8 +162,6 @@ Rozwiązanie tych problemów na wczesnym etapie oszczędza Ci późniejsze poszu
 
 ## Wizualne podsumowanie
 
-![diagram przepływu konwersji html do pdf](placeholder.png){alt="diagram przepływu konwersji html do pdf"}
-
 [diagram przepływu konwersji html do pdf](placeholder.png)
 
 Powyższy diagram (tekst alternatywny zawiera główne słowo kluczowe) ilustruje prosty przepływ: **źródło HTML → konwerter Aspose HTML → wyjście PDF + liczba stron**.

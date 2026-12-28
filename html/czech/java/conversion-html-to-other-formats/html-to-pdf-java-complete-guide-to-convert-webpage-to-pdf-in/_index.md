@@ -63,8 +63,6 @@ Předchozí zkušenost s Aspose není vyžadována – stačí základní Java I
 
 ---
 
-![Diagram konverze html to pdf java](image-placeholder.png "průběh konverze html to pdf java")
-
 *Alt text: diagram ilustrující proces konverze html to pdf java ze zdrojového HTML souboru do vygenerovaného PDF dokumentu.*
 
 ## Požadavky

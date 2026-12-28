@@ -38,8 +38,6 @@ Trong tutorial này chúng tôi sẽ chỉ cho bạn một cách chắc chắn �
 
 ---
 
-![Trích xuất tiêu đề từ HTML trong sandbox](image-placeholder.png "Trích xuất tiêu đề từ HTML bằng sandbox Java")
-
 ## Tổng quan: Tại sao Sandbox lại quan trọng khi bạn trích xuất tiêu đề từ HTML
 
 Hãy tưởng tượng sandbox như một sân chơi nhỏ, được rào chắn cho trang HTML.  

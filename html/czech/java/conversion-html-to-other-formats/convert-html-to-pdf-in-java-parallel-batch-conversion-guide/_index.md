@@ -48,8 +48,6 @@ Nejsou potřeba žádné externí nástroje pro sestavení kromě JARu Aspose.HT
 
 ---
 
-![convert html to pdf illustration](placeholder-image.jpg){alt="příklad převodu html do pdf"}
-
 ## Krok 1: Vytvořte fixní pool vláken (fixed thread pool java)
 
 Prvním krokem je vytvořit pool pracovních vláken, která budou provádět převodní úlohy vedle sebe. Použití `Executors.newFixedThreadPool` vám poskytne předvídatelný počet vláken, což pomáhá udržet stabilní využití CPU a zabraňuje přetížení souborového systému.

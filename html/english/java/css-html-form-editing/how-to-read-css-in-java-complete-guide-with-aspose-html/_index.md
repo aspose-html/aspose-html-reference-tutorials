@@ -178,8 +178,6 @@ These “what‑if” scenarios are common when you start **reading css** from r
 
 ## Visual Overview
 
-![how to read css example showing the console output of computed color](placeholder-image.png){alt="how to read css example"}
-
 The screenshot above illustrates the console after running the program, confirming that we successfully **read css**, fetched the **computed color**, and printed it.
 
 ---

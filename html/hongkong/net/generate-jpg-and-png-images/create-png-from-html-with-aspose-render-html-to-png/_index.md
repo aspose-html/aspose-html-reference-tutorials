@@ -71,8 +71,6 @@ url: /zh-hant/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-r
 
 就這樣——不需要額外的二進位檔或系統字型，因為 Aspose 內建自己的渲染引擎。準備好了嗎？讓我們開始吧。
 
-![建立 PNG 之 HTML 範例](placeholder.png "建立 PNG 之 HTML 範例")
-
 ## 從 HTML 建立 PNG – 步驟說明指南
 
 以下我們將流程分解為清晰的編號步驟。每個步驟都包含其背後的 **why**、需要輸入的精確 **what**，以及針對常見邊緣情況的簡短 **what‑if** 註記。

@@ -178,8 +178,6 @@ Wenn der Absatz seine Farbe von einem übergeordneten Element erbt, wird die Aus
 
 ## Visuelle Übersicht
 
-![Beispiel für das Lesen von CSS, das die Konsolenausgabe der berechneten Farbe zeigt](placeholder-image.png){alt="Beispiel für das Lesen von CSS, das die Konsolenausgabe der berechneten Farbe zeigt"}
-
 Der obige Screenshot zeigt die Konsole nach Ausführung des Programms und bestätigt, dass wir erfolgreich **CSS gelesen**, die **berechnete Farbe** abgerufen und ausgegeben haben.
 
 ---

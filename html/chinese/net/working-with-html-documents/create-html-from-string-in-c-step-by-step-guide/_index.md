@@ -37,8 +37,6 @@ url: /zh/net/working-with-html-documents/create-html-from-string-in-c-step-by-st
 
 就这些。无需额外服务、外部文件，只要代码即可。
 
-![演示如何从字符串创建 HTML、保存并写入流的示意图](placeholder-image.png "从字符串创建 HTML 流程图")
-
 ## 第 1 步 – 创建项目并安装 Aspose.HTML
 
 为了保持整洁，先新建一个控制台项目：

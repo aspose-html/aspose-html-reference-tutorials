@@ -217,5 +217,3 @@ C: Aspose.HTML, `HtmlLoadOptions` ve `ImageSaveOptions` aracılığıyla render 
 Bir sonraki meydan okumaya hazır mısınız? `Converter.convert`'i Aspose'un PDF dışa aktarımıyla değiştirerek **convert html to pdf** deneyin veya bu mantığı, yükle‑ve‑dönüştür isteklerini kabul eden bir Spring Boot mikroservisine entegre edin. Temel fikir—`ExecutorService` kullanarak **run parallel tasks**—aynı kalır ve sayısız toplu‑işleme senaryosunda faydalı bulacaksınız.
 
 Kodlamaktan keyif alın, ve thread'leriniz her zaman canlı kalsın! 
-
-![executorservice'i nasıl kullanılır diyagramı](placeholder.png "Paralel HTML‑to‑PNG dönüşümü için thread havuzu iş akışını gösteren diyagram")

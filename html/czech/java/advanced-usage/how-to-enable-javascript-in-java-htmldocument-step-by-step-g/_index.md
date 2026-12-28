@@ -41,8 +41,6 @@ V tomto tutoriálu si projdeme načítání HTML s podporou JavaScriptu, spušt�
 
 Žádné externí prohlížeče, žádný Selenium, jen čistá Java a Aspose.HTML.
 
-![jak povolit JavaScript v Java HTMLDocument](placeholder.png)
-
 *Alt text: jak povolit JavaScript v Java HTMLDocument*
 
 ## Krok 1 – Přidejte Aspose.HTML do svého projektu

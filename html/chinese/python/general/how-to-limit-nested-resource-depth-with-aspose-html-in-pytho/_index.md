@@ -194,7 +194,6 @@ resource_options.max_resource_size = 5 * 1024 * 1024  # 5 MiB per resource
 --- 
 
 *展示深度限制设置的示意图（可选）：*  
-![显示在 Python 中限制嵌套资源深度设置的截图](placeholder.png "限制嵌套资源深度")
 
 ## 接下来您可以学习什么？
 

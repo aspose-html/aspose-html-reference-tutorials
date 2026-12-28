@@ -36,8 +36,6 @@ V tomto tutoriálu projdeme kompletní, připravené řešení pomocí Aspose.HT
 
 A to je vše. Žádné další build nástroje, žádný server, jen čistá Java a knihovna Aspose.
 
-![how to convert html to pdf example](placeholder-image.png){alt="jak převést html na pdf"}
-
 ## Krok 1: Načtení HTML dokumentu – jádro **jak převést html na pdf**
 
 Než budeme mluvit o okrajích nebo záhlavích, potřebujeme instanci `HTMLDocument`. Tento objekt představuje zdroj, který chcete převést do PDF.

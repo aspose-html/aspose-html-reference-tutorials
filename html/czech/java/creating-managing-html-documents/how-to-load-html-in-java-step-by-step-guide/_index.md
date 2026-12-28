@@ -36,8 +36,6 @@ V tomto tutoriálu si ukážeme, jak načíst HTML soubor, vybrat elementy pomoc
 
 Pokud jste zvyklí pracovat s jednoduchým IDE jako IntelliJ IDEA nebo Eclipse, jste připraveni. Jinak vám postačí jednoduchý příkazový řádek `javac`/`java`.
 
-![příklad načtení html](placeholder.png){alt="jak načíst html"}
-
 ## Jak načíst HTML a získat jeho obsah
 
 Prvním krokem je říct Aspose.HTML, kde se váš soubor nachází, a vytvořit objekt `HTMLDocument`. Představte si dokument jako živý DOM strom, který můžete dotazovat.

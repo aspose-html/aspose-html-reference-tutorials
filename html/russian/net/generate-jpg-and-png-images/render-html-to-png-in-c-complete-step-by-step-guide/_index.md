@@ -147,8 +147,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 После запуска программы откройте `output/page.png`. Вы должны увидеть точный снимок `https://example.com` размером 1024 × 768 пикселей с однородным белым фоном. Если изображение выглядит размытым, увеличьте размеры или включите более высокое DPI через `renderingOptions.DpiX`/`DpiY`.  
 
-![пример render html в png](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "результат render html в PNG")
-
 *Текст alt: результат render html в PNG*  
 
 ## Common Pitfalls & Pro Tips

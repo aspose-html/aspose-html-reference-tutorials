@@ -72,8 +72,6 @@ Dans ce tutoriel, nous passerons en revue tout ce dont vous avez besoin pour **c
 
 C’est tout—aucun binaire supplémentaire ou police système n’est requis car Aspose intègre son propre moteur de rendu. Prêt ? Commençons.
 
-![exemple de création png à partir de html](placeholder.png "exemple de création png à partir de html")
-
 ## créer png à partir de html – Guide étape par étape
 
 Ci-dessous, nous décomposons le processus en étapes numérotées claires. Chaque étape comprend le **why** (pourquoi) derrière elle, le **what** (quoi) exact que vous devez taper, et une courte note **what‑if** (et si) pour les cas limites courants.

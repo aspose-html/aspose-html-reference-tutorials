@@ -212,5 +212,3 @@ public class ConvertHtmlToWebP {
 هل أنت مستعد للتحدي التالي؟ جرّب تحويل دليل كامل من صفحات HTML، جرب مستويات `quality` مختلفة، أو اجمع الناتج مع مولّد PDF لإنشاء تقارير آلية. السماء هي الحد عندما تمزج **تحويل HTML إلى صورة** مع بيئة Java.
 
 إذا وجدت هذا الدليل مفيدًا، لا تتردد في مشاركته، وضع نجمة على المستودع، أو ترك تعليق بنصائحك الخاصة. برمجة سعيدة!
-
-![How to convert HTML to WebP example](placeholder-image.png "How to convert HTML to WebP")

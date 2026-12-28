@@ -294,5 +294,3 @@ pdfSaveOptions.PageSetup = new PageSetup
 接下來，你可以探索 **如何在 HTML 轉 PDF 時加入自訂頁首/頁腳**，或深入 **save HTML as PDF 同時保留超連結** 等主題。上述函式庫同樣支援這些延伸功能，讓你輕鬆擴充。
 
 有其他問題嗎？歡迎留言、嘗試不同設定，祝開發順利！
-
-![Diagram showing the flow from HTML file → Aspose.HTML engine → PDF file (create pdf from html)](image-placeholder.png "Create PDF from HTML conversion flow")

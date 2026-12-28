@@ -220,5 +220,3 @@ saveOptions.Encoding = System.Text.Encoding.UTF8;
 هل أنت مستعد للتجربة؟ جرّب تعديل العلامات لتضمين كتلة CSS، أو عدل المعالج لكتابة الموارد في مجلد فرعي يُسمى `assets`. مرونة Aspose.Html تسمح لك بتكييف المنطق الأساسي لأي شيء من قوالب البريد الإلكتروني إلى مولدات تقارير متكاملة.
 
 إذا وجدت هذا الدليل مفيدًا، اضغط إعجابًا، شاركه مع زميل، أو اترك تعليقًا بأصالتك. برمجة سعيدة!
-
-![Diagram showing the flow from HTML string → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (how to save html)](image-placeholder.png "how to save html flow diagram")

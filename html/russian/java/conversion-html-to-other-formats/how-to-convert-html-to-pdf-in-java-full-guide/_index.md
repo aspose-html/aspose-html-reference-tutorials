@@ -36,8 +36,6 @@ url: /ru/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-in-jav
 
 Вот и всё. Никаких дополнительных инструментов сборки, серверов, только чистый Java и библиотека Aspose.
 
-![how to convert html to pdf example](placeholder-image.png){alt="как конвертировать html в pdf"}
-
 ## Шаг 1: Загрузка HTML‑документа – ядро **как конвертировать html в pdf**
 
 Прежде чем говорить о полях или шапках, нам нужен экземпляр `HTMLDocument`. Этот объект представляет источник, который вы хотите превратить в PDF.

@@ -62,8 +62,6 @@ Vi går igenom ett komplett, körbart exempel med Aspose.Words för Python‑bib
 
 Det är allt—inga extra tjänster, inga krångliga kommandorads‑trick. Klar? Låt oss dyka in.
 
-![Skapa markdown från html arbetsflöde](image-placeholder.png "Diagram som visar skapa markdown från html arbetsflöde")
-
 ## Steg 1: Skapa ett HTML‑dokument från en sträng
 
 Det första du måste göra är att mata in den råa HTML‑koden i ett `HTMLDocument`‑objekt. Tänk på det som att omvandla din sträng till ett dokumentträd som Aspose kan förstå.

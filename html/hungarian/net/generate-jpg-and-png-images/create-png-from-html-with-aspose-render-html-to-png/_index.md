@@ -74,8 +74,6 @@ Ebben az útmutatóban végigvezetünk mindenen, ami a **convert html to image**
 
 Ennyi—nincs szükség extra binárisokra vagy rendszer‑betűtípusokra, mivel az Aspose saját renderelő motorját csomagolja. Kész? Kezdjünk bele.
 
-![create png from html example](placeholder.png "create png from html example")
-
 ## png létrehozása html‑ből – Lépésről‑lépésre útmutató
 
 Az alábbiakban a folyamatot világos, számozott lépésekre bontjuk. Minden lépés tartalmazza a **why**‑t (miért), a pontos **what**‑t (mit kell beírni), és egy rövid **what‑if** megjegyzést a gyakori szélhelyzetekhez.

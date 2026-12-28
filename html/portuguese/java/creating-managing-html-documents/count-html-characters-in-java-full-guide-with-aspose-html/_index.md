@@ -154,8 +154,6 @@ Esses ajustes tornam a solução robusta o suficiente para pipelines de produç�
 
 ## Resumo Visual
 
-![count html characters example](placeholder-image.png){alt="count html characters example"}
-
 O diagrama (placeholder) ilustra o fluxo: **Load → Extract → Count → Search → Retrieve Index**. É um modelo mental útil quando você explica o processo para os colegas.
 
 ## Conclusão

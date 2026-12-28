@@ -241,8 +241,6 @@ Elk van deze uitbreidingen bouwt voort op de kernconcepten die je zojuist onder 
 
 ---
 
-![Diagram of a fixed thread pool handling multiple HTML-to-PDF tasks in parallel](image-placeholder.png "fixed thread pool java diagram")
-
 *Afbeeldings‑alt‑tekst:* “fixed thread pool java diagram showing parallel convert html to pdf tasks”
 
 ## Veelgestelde vragen

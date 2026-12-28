@@ -207,5 +207,3 @@ var doc = new HTMLDocument(htmlContent, new Uri("file:///C:/MyProject/"));
 다음 단계로는 커스텀 폰트 추가, 동일 HTML로 다중 페이지 PDF 생성, 혹은 ASP.NET Core API에 통합해 요청 시 PNG를 실시간으로 제공하는 작업을 시도해 볼 수 있습니다. 가능성은 무한하며, 여기서 만든 기반이 큰 도움이 될 것입니다.
 
 추가 질문이 있나요? 댓글로 남겨주시고, 옵션을 실험해 보며 즐거운 코딩 되세요! 
-
-![HTML에서 PNG 만들기 예시](placeholder-image.png "HTML에서 PNG 만들기")

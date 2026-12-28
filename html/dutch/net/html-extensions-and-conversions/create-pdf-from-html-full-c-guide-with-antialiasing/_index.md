@@ -292,5 +292,3 @@ We hebben zojuist behandeld hoe je **PDF maken van HTML** kunt doen met Aspose.H
 Vervolgens kun je **hoe HTML naar PDF converteren** verkennen met aangepaste kop‑ en voetteksten, of duiken in **HTML als PDF opslaan** terwijl je hyperlinks behoudt. Beide onderwerpen bouwen logisch voort op wat we hier hebben gedaan, en dezelfde bibliotheek maakt die uitbreidingen een fluitje van een cent.
 
 Heb je meer vragen? Laat een reactie achter, experimenteer met de opties, en happy coding! 
-
-![Diagram dat de stroom toont van HTML‑bestand → Aspose.HTML‑engine → PDF‑bestand (create pdf from html)](image-placeholder.png "Create PDF from HTML conversiestroom")

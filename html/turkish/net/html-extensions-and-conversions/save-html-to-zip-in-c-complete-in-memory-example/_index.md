@@ -238,5 +238,3 @@ Bundan sonra şunları yapabilirsiniz:
 Denemekten çekinmeyin—HTML dizesini değiştirin, görseller ekleyin ya da hatta kaynakları bir veritabanından çekin. Desen aynı kalır ve her zaman düzenli bir **write zip file c#** sonucu elde edersiniz.
 
 Kodlamaktan keyif alın, ve arşivleriniz her zaman zip‑tastic olsun! 
-
-![HTML'yi ZIP'e Bellekte Kaydetme akışını gösteren diyagram](placeholder-image.png){alt="save html to zip diagram"}

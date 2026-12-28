@@ -215,5 +215,3 @@ A: Aspose.HTML では `HtmlLoadOptions` と `ImageSaveOptions` を使用して�
 次のチャレンジに備えましたか？`Converter.convert` を Aspose の PDF エクスポートに置き換えて **html to pdf** に変換してみるか、アップロードと変換リクエストを受け付ける Spring Boot マイクロサービスにこのロジックを組み込んでみてください。核心となる考え方—`ExecutorService` を使って **run parallel tasks** —は変わらず、無数のバッチ処理シナリオで役立つでしょう。
 
 コーディングを楽しんで、スレッドが常に生き続けますように！
-
-![ExecutorService の使用方法図](placeholder.png "並列 HTML‑to‑PNG 変換のためのスレッドプールワークフローを示す図")

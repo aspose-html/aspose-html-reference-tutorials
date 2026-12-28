@@ -147,8 +147,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 Efter att ha kört programmet, öppna `output/page.png`. Du bör se en trogen ögonblicksbild av `https://example.com` i 1024 × 768 pixlar, med en solid vit bakgrund. Om bilden ser suddig ut, öka dimensionerna eller aktivera högre DPI via `renderingOptions.DpiX`/`DpiY`.
 
-![render html to png example](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "render html to png output")
-
 *Alt-text: render html to png output*
 
 ## Vanliga fallgropar & pro‑tips

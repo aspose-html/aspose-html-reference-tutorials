@@ -44,8 +44,6 @@ url: /zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-
 
 除了 Aspose.HTML for Java 的 JAR 之外，無需其他外部建置工具，且程式碼可在任何 JDK 8+ 執行環境上執行。
 
-![convert html to pdf illustration](placeholder-image.jpg){alt="HTML 轉 PDF 範例"}
-
 ## 步驟 1：建立固定大小的執行緒池（fixed thread pool java）
 
 你首先需要的是一個工作執行緒池，能同時執行轉換工作。使用 `Executors.newFixedThreadPool` 可以取得可預測的執行緒數量，有助於保持 CPU 使用率穩定，並避免對檔案系統造成過大負荷。

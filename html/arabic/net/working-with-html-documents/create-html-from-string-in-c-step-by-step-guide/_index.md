@@ -37,8 +37,6 @@ url: /ar/net/working-with-html-documents/create-html-from-string-in-c-step-by-st
 
 هذا كل ما تحتاجه. لا خدمات إضافية، لا ملفات خارجية، فقط كود.
 
-![مخطط يوضح كيفية إنشاء HTML من سلسلة، حفظه، وتوجيهه إلى تدفق](placeholder-image.png "مخطط تدفق إنشاء HTML من سلسلة")
-
 ## الخطوة 1 – إعداد المشروع وتثبيت Aspose.HTML
 
 للحفاظ على النظافة، ابدأ مشروعًا جديدًا من نوع console:

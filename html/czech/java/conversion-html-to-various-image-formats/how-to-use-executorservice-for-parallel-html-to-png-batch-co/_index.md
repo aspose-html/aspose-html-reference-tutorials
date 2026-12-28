@@ -217,5 +217,3 @@ Prošli jsme **how to use ExecutorService** k **batch convert html files** do PN
 Jste připraveni na další výzvu? Zkuste nahradit `Converter.convert` exportem PDF od Aspose pro **convert html to pdf**, nebo integrujte tuto logiku do microservice Spring Boot, která přijímá požadavky na nahrání‑a‑konverzi. Hlavní myšlenka — používání `ExecutorService` k **run parallel tasks** — zůstává stejná a zjistíte, že je užitečná v nesčetných scénářích hromadného zpracování.
 
 Šťastné programování a ať vaše vlákna vždy běží! 
-
-![jak používat executorservice diagram](placeholder.png "Diagram ilustrující workflow thread poolu pro paralelní konverzi HTML‑to‑PNG")

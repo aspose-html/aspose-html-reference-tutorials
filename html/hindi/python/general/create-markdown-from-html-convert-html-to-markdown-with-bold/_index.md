@@ -62,8 +62,6 @@ url: /hi/python/general/create-markdown-from-html-convert-html-to-markdown-with-
 
 बस इतना ही—कोई अतिरिक्त सर्विस नहीं, कोई जटिल कमांड‑लाइन ट्रिक्स नहीं। तैयार? चलिए शुरू करते हैं।
 
-![HTML से Markdown बनाने की कार्यप्रवाह](image-placeholder.png "HTML से Markdown बनाने की कार्यप्रवाह दिखाने वाला आरेख")
-
 ## Step 1: Create an HTML Document from a String
 
 पहला काम यह है कि कच्चे HTML को एक `HTMLDocument` ऑब्जेक्ट में फीड करें। इसे इस तरह समझें कि आपका स्ट्रिंग एक डॉक्यूमेंट ट्री में बदल रहा है जिसे Aspose समझ सके।

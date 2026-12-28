@@ -216,5 +216,3 @@ saveOptions.Encoding = System.Text.Encoding.UTF8;
 실험해 볼 준비가 되셨나요? 마크업에 CSS 블록을 추가하거나 핸들러를 수정해 `assets`라는 하위 폴더에 리소스를 기록해 보세요. Aspose.Html의 유연성을 통해 이메일 템플릿부터 본격적인 보고서 생성기까지 동일한 핵심 로직을 적용할 수 있습니다.
 
 이 가이드가 도움이 되었다면 좋아요를 눌러 주시고, 동료와 공유하거나 여러분만의 변형을 댓글로 남겨 주세요. 즐거운 코딩 되세요!
-
-![Diagram showing the flow from HTML string → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (how to save html flow diagram)](image-placeholder.png "how to save html flow diagram")

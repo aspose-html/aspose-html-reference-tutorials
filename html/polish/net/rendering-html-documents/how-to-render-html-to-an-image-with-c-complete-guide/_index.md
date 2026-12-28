@@ -224,5 +224,3 @@ Omówiliśmy **jak renderować html** do obrazu przy użyciu C#, pokazaliśmy **
 **Kolejne kroki?** Spróbuj zamienić `WebFontStyle.Bold` na `Italic` lub własną rodzinę czcionek, poeksperymentuj z różnymi kombinacjami `Width`/`Height`, albo zintegrować ten pipeline z endpointem ASP.NET Core, który zwraca PNG na żądanie. Możliwości są nieograniczone.
 
 Masz więcej pytań dotyczących renderowania HTML, trików z antyaliasingiem lub pakowania ZIP? zostaw komentarz i powodzenia w kodowaniu! 
-
-![Przykład renderowania html](image-placeholder.png "Przykład renderowania html – renderowany PNG z antyaliasingiem i pogrubionym tekstem")

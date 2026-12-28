@@ -283,5 +283,3 @@ Chúng tôi vừa trình bày cách **tạo PDF từ HTML** bằng Aspose.HTML, 
 Tiếp theo, bạn có thể khám phá **cách chuyển đổi HTML sang PDF** với tiêu đề/chân trang tùy chỉnh, hoặc tìm hiểu **lưu HTML dưới dạng PDF** trong khi giữ lại các liên kết. Cả hai chủ đề đều mở rộng tự nhiên từ những gì chúng ta đã thực hiện, và cùng một thư viện giúp các mở rộng này trở nên dễ dàng.
 
 Có câu hỏi nào khác? Hãy để lại bình luận, thử nghiệm các tùy chọn, và chúc bạn lập trình vui vẻ! 
-
-![Sơ đồ mô tả luồng từ tệp HTML → engine Aspose.HTML → tệp PDF (tạo pdf từ html)](image-placeholder.png "Luồng chuyển đổi Create PDF from HTML")

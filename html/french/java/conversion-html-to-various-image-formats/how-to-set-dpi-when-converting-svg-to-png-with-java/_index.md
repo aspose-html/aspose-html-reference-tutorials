@@ -144,6 +144,4 @@ N'hésitez pas à expérimenter—essayez 72 DPI pour les miniatures web, 600�
 
 ---
 
-![how to set dpi](placeholder-image.png "Illustration of DPI setting in Java conversion workflow")
-
 ---

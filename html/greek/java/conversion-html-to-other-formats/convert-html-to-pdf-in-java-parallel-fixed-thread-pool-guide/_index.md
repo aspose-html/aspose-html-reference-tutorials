@@ -241,8 +241,6 @@ YOUR_DIRECTORY/c.html → PDF created at YOUR_DIRECTORY/output/c.pdf
 
 ---
 
-![Διάγραμμα ενός σταθερού thread pool που διαχειρίζεται πολλαπλές εργασίες HTML‑to‑PDF παράλληλα](image-placeholder.png "διάγραμμα σταθερού thread pool java")
-
 *Image alt text:* “διάγραμμα σταθερού thread pool java που δείχνει παράλληλες εργασίες convert html to pdf”
 
 ## Συχνές ερωτήσεις

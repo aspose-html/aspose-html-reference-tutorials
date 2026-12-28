@@ -283,5 +283,3 @@ Acabamos de cubrir cómo **crear PDF a partir de HTML** usando Aspose.HTML, demo
 A continuación, podrías explorar **cómo convertir HTML a PDF** con encabezados/pies de página personalizados, o profundizar en **guardar HTML como PDF** manteniendo los hipervínculos. Ambos temas se basan naturalmente en lo que hemos hecho aquí, y la misma biblioteca hace que esas extensiones sean muy fáciles.
 
 ¿Tienes más preguntas? Deja un comentario, experimenta con las opciones, ¡y feliz codificación! 
-
-![Diagrama que muestra el flujo desde archivo HTML → Aspose.HTML engine → archivo PDF (create pdf from html)](image-placeholder.png "Flujo de conversión de crear PDF desde HTML")

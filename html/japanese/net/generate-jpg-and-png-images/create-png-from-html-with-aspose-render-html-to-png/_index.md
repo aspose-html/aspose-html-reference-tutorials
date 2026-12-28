@@ -71,8 +71,6 @@ In this tutorial we’ll walk through everything you need to **convert html to i
 
 That’s it—no extra binaries or system fonts required because Aspose bundles its own rendering engine. Ready? Let’s get started.
 
-![create png from html example](placeholder.png "create png from html example")
-
 ## HTML から PNG を作成 – ステップバイステップガイド
 
 Below we break the process into clear, numbered steps. Each step includes the **why** behind it, the exact **what** you need to type, and a short **what‑if** note for common edge cases.

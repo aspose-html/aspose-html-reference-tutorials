@@ -42,8 +42,6 @@ url: /el/java/advanced-usage/how-to-enable-javascript-in-java-htmldocument-step-
 
 Χωρίς εξωτερικά προγράμματα περιήγησης, χωρίς Selenium, μόνο καθαρή Java και Aspose.HTML.
 
-![πώς να ενεργοποιήσετε τη JavaScript σε Java HTMLDocument](placeholder.png)
-
 *Κείμενο εναλλακτικού: πώς να ενεργοποιήσετε τη JavaScript σε Java HTMLDocument*
 
 ## Βήμα 1 – Προσθέστε το Aspose.HTML στο Έργο σας

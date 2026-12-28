@@ -64,8 +64,6 @@ url: /ru/java/conversion-html-to-other-formats/html-to-pdf-java-complete-guide-t
 
 ---
 
-![Диаграмма процесса конвертации html to pdf java](image-placeholder.png "процесс конвертации html to pdf java")
-
 *Alt text: диаграмма, иллюстрирующая процесс конвертации html to pdf java от исходного HTML‑файла до сгенерированного PDF‑документа.*
 
 ## Требования

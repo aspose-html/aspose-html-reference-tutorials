@@ -41,8 +41,6 @@ Am Ende dieser Anleitung haben Sie ein sofort ausführbares Java‑Programm, das
 
 Das war’s. Wenn Sie bereits ein Maven‑ oder Gradle‑Projekt haben, fügen Sie einfach die Aspose.HTML‑Abhängigkeit hinzu und Sie können loslegen.
 
-![EPUB in PDF mit eingebetteten Schriftarten konvertieren](image-placeholder.png "Illustration der Konvertierung einer EPUB-Datei in ein PDF mit eingebetteten Schriftarten")
-
 ## Schritt 1: Projekt einrichten und Aspose.HTML hinzufügen
 
 ### Maven

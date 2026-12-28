@@ -251,5 +251,3 @@ class Program
 准备好迎接下一个挑战了吗？尝试将 `ImageSaveOptions` 换成 JPEG 以获得更小的文件，或探索 `PdfRendererSettings` 以在 PDF/A 合规性下嵌入字体。你甚至可以把 `MyHandler` 接入 Web API 端点，按需返回图片——这对缩略图服务或邮件渲染流水线非常合适。
 
 如果遇到问题或有改进想法，欢迎留言。祝编码愉快，玩转 HTML 与像素的转换！
-
-![Diagram showing render html image workflow](placeholder.png)

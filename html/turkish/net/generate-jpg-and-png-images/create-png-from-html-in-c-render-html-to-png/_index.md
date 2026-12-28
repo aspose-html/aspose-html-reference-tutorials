@@ -209,5 +209,3 @@ Artık Aspose.Html kullanarak C#'ta **HTML'den PNG oluşturma** konusunda tam ol
 Sonraki adımda, özel yazı tipleri eklemeyi, aynı HTML'den çok sayfalı PDF'ler üretmeyi veya bu mantığı isteğe bağlı PNG sunan bir ASP.NET Core API'sine entegre etmeyi keşfedebilirsiniz. Olasılıklar sınırsızdır ve burada inşa ettiğiniz temel size iyi hizmet edecektir.
 
 Daha fazla sorunuz mu var? Bir yorum bırakın, seçeneklerle denemeler yapın ve kodlamanın tadını çıkarın! 
-
-![HTML'den PNG oluşturma örneği](placeholder-image.png "HTML'den PNG oluşturma")

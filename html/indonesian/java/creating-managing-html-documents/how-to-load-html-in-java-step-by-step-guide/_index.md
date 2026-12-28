@@ -36,8 +36,6 @@ Dalam tutorial ini kita akan melangkah melalui proses memuat file HTML, memilih 
 
 Jika Anda nyaman menggunakan IDE dasar seperti IntelliJ IDEA atau Eclipse, Anda siap. Jika tidak, perintah baris sederhana `javac`/`java` sudah cukup.
 
-![contoh cara memuat html](placeholder.png){alt="cara memuat html"}
-
 ## Cara Memuat HTML dan Mengakses Kontennya
 
 Langkah pertama adalah memberi tahu Aspose.HTML di mana file Anda berada dan membuat objek `HTMLDocument`. Anggap dokumen sebagai pohon DOM hidup yang dapat Anda query.

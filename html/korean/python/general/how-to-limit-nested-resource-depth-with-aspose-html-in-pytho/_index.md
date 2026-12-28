@@ -192,7 +192,6 @@ resource_options.max_resource_size = 5 * 1024 * 1024  # 5 MiB per resource
 --- 
 
 *깊이 제한 설정을 보여주는 이미지 (선택 사항):*  
-![Python에서 중첩 리소스 깊이 제한 설정을 보여주는 스크린샷](placeholder.png "중첩 리소스 깊이 제한")
 
 ## 다음에 배워야 할 내용은?
 

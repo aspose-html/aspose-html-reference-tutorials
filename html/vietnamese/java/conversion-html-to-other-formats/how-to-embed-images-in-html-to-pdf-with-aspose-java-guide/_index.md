@@ -266,5 +266,3 @@ Nếu bạn đã quen với cấu hình này, các bước tiếp theo hợp lý
 Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn hiển thị đúng như thiết kế!  
 
 ---  
-
-![how to embed images example](placeholder.png "how to embed images in PDF conversion")

@@ -62,8 +62,6 @@ Provedeme kompletní, spustitelný příklad pomocí knihovny Aspose.Words pro P
 
 To je vše – žádné další služby, žádné složité příkazy v terminálu. Připravení? Ponořme se do toho.
 
-![Vytvoření markdownu z html workflow](image-placeholder.png "Diagram ukazující vytvoření markdownu z html workflow")
-
 ## Krok 1: Vytvoření HTML dokumentu ze řetězce
 
 První věc, kterou musíte udělat, je předat surové HTML objektu `HTMLDocument`. Představte si to jako převod vašeho řetězce na strom dokumentu, který Aspose dokáže pochopit.

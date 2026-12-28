@@ -241,8 +241,6 @@ Każde z tych rozszerzeń opiera się na podstawowych koncepcjach, które właś
 
 ---
 
-![Diagram stałej puli wątków obsługującej wiele zadań HTML‑to‑PDF równolegle](image-placeholder.png "diagram stałej puli wątków java")
-
 *Image alt text:* “diagram stałej puli wątków java pokazujący równoległe zadania konwersji html do pdf”
 
 ## Najczęściej zadawane pytania

@@ -209,8 +209,6 @@ Következő lépések? Kísérletezz különböző `quality` beállításokkal, 
 
 Boldog kódolást, és nyugodtan hagyj megjegyzést, ha elakadsz! 🚀
 
-![HTML AVIF konvertálás diagram](placeholder-image.png){alt="HTML AVIF konvertálás"}
-
 ## Mit érdemes még megtanulni?
 
 - [HTML konvertálása WebP‑re – Teljes Java útmutató Aspose.HTML‑vel](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)

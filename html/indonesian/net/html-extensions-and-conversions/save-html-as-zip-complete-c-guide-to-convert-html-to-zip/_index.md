@@ -230,5 +230,3 @@ Kami baru saja menunjukkan cara **save HTML as ZIP** menggunakan Aspose.HTML, **
 Silakan bereksperimen: ganti `MemoryStream` dengan stream penyimpanan cloud, tambahkan perlindungan kata sandi, atau proses batch puluhan halaman secara paralel. Pola inti—load, handle, configure, save—tetap sama, menjadikan ini blok bangunan yang dapat digunakan kembali untuk solusi .NET apa pun yang membutuhkan **render HTML to ZIP** atau **create ZIP from HTML**.  
 
 Ada pertanyaan lebih lanjut tentang custom resource handling atau fitur Aspose.HTML lainnya? Tinggalkan komentar di bawah, dan selamat coding!  
-
-![Diagram showing the flow from HTML source to in‑memory ZIP archive](placeholder.png "save html as zip example")

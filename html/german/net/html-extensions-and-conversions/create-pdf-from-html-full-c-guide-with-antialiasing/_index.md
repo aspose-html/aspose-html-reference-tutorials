@@ -295,5 +295,3 @@ Wir haben gerade gezeigt, wie man **PDF aus HTML erstellt** mit Aspose.HTML, **A
 Als Nächstes könnten Sie **wie man HTML zu PDF konvertiert** mit benutzerdefinierten Kopf‑ und Fußzeilen erkunden oder **HTML als PDF speichern**, während Hyperlinks erhalten bleiben. Beide Themen bauen natürlich auf dem hier Gezeigten auf, und dieselbe Bibliothek macht diese Erweiterungen zum Kinderspiel.
 
 Haben Sie weitere Fragen? Hinterlassen Sie einen Kommentar, experimentieren Sie mit den Optionen und happy coding! 
-
-![Diagramm, das den Ablauf von HTML‑Datei → Aspose.HTML‑Engine → PDF‑Datei (PDF aus HTML erstellen) zeigt](image-placeholder.png "Ablauf der PDF‑Erstellung aus HTML")

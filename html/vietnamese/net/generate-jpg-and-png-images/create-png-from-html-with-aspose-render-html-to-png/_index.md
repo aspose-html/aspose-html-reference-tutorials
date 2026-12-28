@@ -72,8 +72,6 @@ Trong hướng dẫn này, chúng tôi sẽ đi qua mọi thứ bạn cần đ�
 
 Chỉ vậy—không cần binary bổ sung hay phông hệ thống vì Aspose đã gói sẵn engine render của mình. Sẵn sàng? Hãy bắt đầu.
 
-![create png from html example](placeholder.png "create png from html example")
-
 ## tạo png từ html – Hướng dẫn từng bước
 
 Dưới đây chúng tôi chia quy trình thành các bước rõ ràng, đánh số. Mỗi bước bao gồm **why** (lý do) phía sau, **what** (cụ thể) bạn cần gõ, và một ghi chú ngắn **what‑if** cho các trường hợp thường gặp.

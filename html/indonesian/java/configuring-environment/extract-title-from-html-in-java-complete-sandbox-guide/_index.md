@@ -36,8 +36,6 @@ Dalam tutorial ini kami akan menunjukkan cara yang **bullet‑proof** untuk **ek
 > - Cara **mengonfigurasi batas waktu skrip** sehingga skrip nakal tidak membuat aplikasi Anda macet.  
 > - Cara membaca tag `<title>` yang dihasilkan setelah skrip selesai (atau waktu habis).
 
-![Ekstrak judul dari HTML sandbox](image-placeholder.png "Ekstrak judul dari HTML menggunakan sandbox Java")
-
 ## Gambaran Umum: Mengapa Sandbox Penting Saat Anda Mengekstrak Judul dari HTML
 
 Anggap sandbox seperti taman bermain kecil yang dipagari untuk halaman HTML.  

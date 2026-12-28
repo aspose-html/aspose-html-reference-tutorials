@@ -37,8 +37,6 @@ url: /hi/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-
 
 यदि आप IntelliJ IDEA या Eclipse जैसे बेसिक IDE में सहज हैं, तो आप तैयार हैं। अन्यथा, एक साधारण `javac`/`java` कमांड‑लाइन भी काम करेगा।
 
-![HTML लोड करने का उदाहरण](placeholder.png){alt="HTML लोड करना"}
-
 ## HTML लोड करना और उसकी सामग्री तक पहुंचना
 
 सबसे पहला कदम है Aspose.HTML को बताना कि आपकी फ़ाइल कहाँ स्थित है और एक `HTMLDocument` ऑब्जेक्ट बनाना। दस्तावेज़ को एक लाइव DOM ट्री की तरह समझें जिसे आप क्वेरी कर सकते हैं।

@@ -37,8 +37,6 @@ url: /el/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-
 
 Αν είστε άνετοι με ένα βασικό IDE όπως το IntelliJ IDEA ή το Eclipse, είστε έτοιμοι. Διαφορετικά, μια απλή εντολή `javac`/`java` στη γραμμή εντολών αρκεί.
 
-![how to load html example](placeholder.png){alt="πώς να φορτώσετε html"}
-
 ## Πώς να Φορτώσετε HTML και να Πρόσβαλετε στο Περιεχόμενό του
 
 Το πρώτο βήμα είναι να πείτε στο Aspose.HTML πού βρίσκεται το αρχείο σας και να δημιουργήσετε ένα αντικείμενο `HTMLDocument`. Σκεφτείτε το έγγραφο ως ένα ζωντανό δέντρο DOM που μπορείτε να ερωτήσετε.

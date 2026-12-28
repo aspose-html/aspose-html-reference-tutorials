@@ -292,5 +292,3 @@ pdfSaveOptions.PageSetup = new PageSetup
 接下来，你可以探索带有自定义页眉/页脚的 **how to convert HTML to PDF**，或深入研究在保留超链接的情况下 **save HTML as PDF**。这两个主题都自然衔接本教程，而同一库让这些扩展轻而易举。
 
 还有其他问题吗？欢迎留言，尝试各种选项，祝编码愉快！ 
-
-![显示从 HTML 文件 → Aspose.HTML 引擎 → PDF 文件（create pdf from html）流程的图示](image-placeholder.png "创建 PDF 从 HTML 的转换流程")

@@ -145,8 +145,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 프로그램을 실행한 뒤 `output/page.png` 를 열어 보세요. `https://example.com` 페이지가 1024 × 768 픽셀 크기로, 흰색 배경이 적용된 정확한 스냅샷으로 표시됩니다. 이미지가 흐릿하게 보이면 차원 값을 늘리거나 `renderingOptions.DpiX`/`DpiY` 로 DPI를 높여 보세요.
 
-![render html to png example](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "render html to png output")
-
 *Alt text: render html to png output*
 
 ---

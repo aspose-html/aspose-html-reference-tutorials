@@ -231,5 +231,3 @@ We hebben zojuist laten zien hoe je **HTML als ZIP kunt opslaan** met Aspose.HTM
 Voel je vrij om te experimenteren: vervang `MemoryStream` door een cloud‑opslag‑stream, voeg wachtwoordbeveiliging toe, of verwerk tientallen pagina's in batch parallel. Het kernpatroon—laden, afhandelen, configureren, opslaan—blijft hetzelfde, waardoor dit een herbruikbaar bouwblok is voor elke .NET‑oplossing die **HTML naar ZIP moet renderen** of **ZIP van HTML moet maken**.  
 
 Heb je meer vragen over aangepaste resource‑afhandeling of andere Aspose.HTML‑functies? Laat een reactie achter hieronder, en happy coding!  
-
-![Diagram dat de stroom van HTML‑bron naar in‑geheugen‑ZIP‑archief toont](placeholder.png "voorbeeld html opslaan als zip")

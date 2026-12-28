@@ -267,5 +267,3 @@ Se ti trovi a tuo agio con questa configurazione, i prossimi passi logici sono:
 Buona programmazione, e che i tuoi PDF siano sempre esattamente come li hai progettati!  
 
 ---  
-
-![how to embed images example](placeholder.png "come incorporare immagini nella conversione PDF")

@@ -287,8 +287,6 @@ You’ve just learned how to **java load html file**, select an element by its c
 
 ---
 
-![Diagram showing the flow: load HTML → query selector → get computed style → read CSS property (select element by class)](image-placeholder.png "select element by class flow diagram")
-
 **마지막 업데이트:** 2026-06-09  
 **테스트 환경:** Aspose.HTML 23.12 (latest as of Jan 2026)  
 **작성자:** Aspose

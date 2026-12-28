@@ -62,8 +62,6 @@ No prior experience with Aspose is required—just a basic Java IDE and a little
 
 ---
 
-![Diagram of html to pdf java conversion flow](image-placeholder.png "html to pdf java conversion flow")
-
 *Alt text: diagram illustrating the html to pdf java conversion process from source HTML file to generated PDF document.*
 
 ## Prerequisites

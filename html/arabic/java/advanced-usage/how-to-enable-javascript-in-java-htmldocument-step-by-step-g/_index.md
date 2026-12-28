@@ -40,8 +40,6 @@ url: /ar/java/advanced-usage/how-to-enable-javascript-in-java-htmldocument-step-
 
 لا متصفحات خارجية، لا Selenium، فقط Java صافية وAspose.HTML.
 
-![how to enable JavaScript in Java HTMLDocument](placeholder.png)
-
 *نص بديل: كيفية تمكين JavaScript في Java HTMLDocument*
 
 ---

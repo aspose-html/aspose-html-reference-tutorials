@@ -196,7 +196,6 @@ Daha fazlasını keşfetmeye hazır mısınız? Derinlik sınırını `max_resou
 --- 
 
 *Python'da iç içe kaynak derinliği ayarını gösteren ekran görüntüsü (isteğe bağlı):*  
-![Python'da iç içe kaynak derinliği ayarını gösteren ekran görüntüsü](placeholder.png "iç içe kaynak derinliği sınırı")
 
 ## Sonra Ne Öğrenmelisiniz?
 

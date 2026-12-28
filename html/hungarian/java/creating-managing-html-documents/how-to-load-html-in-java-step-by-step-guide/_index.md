@@ -38,8 +38,6 @@ Ebben a tutorialban végigvezetünk egy HTML‑fájl betöltésén, elemek kivá
 
 Ha érzed magad otthonosan egy alap IDE‑ben, mint az IntelliJ IDEA vagy az Eclipse, akkor készen állsz. Egy egyszerű `javac`/`java` parancssor is megteszi a dolgot.
 
-![how to load html example](placeholder.png){alt="hogyan töltsünk be html"}
-
 ## HTML betöltése és a tartalmához való hozzáférés
 
 Az első lépés, hogy megmondjuk az Aspose.HTML‑nek, hol található a fájl, és létrehozzuk a `HTMLDocument` objektumot. Tekintsd a dokumentumot egy élő DOM‑fának, amelyet lekérdezhetsz.

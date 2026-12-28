@@ -42,8 +42,6 @@ url: /hi/java/advanced-usage/how-to-enable-javascript-in-java-htmldocument-step-
 
 कोई बाहरी ब्राउज़र नहीं, कोई Selenium नहीं, सिर्फ शुद्ध Java और Aspose.HTML।
 
-![Java HTMLDocument में JavaScript को सक्षम करने का तरीका](placeholder.png)
-
 *Alt text: Java HTMLDocument में JavaScript को सक्षम करने का तरीका*
 
 ## Step 1 – अपने प्रोजेक्ट में Aspose.HTML जोड़ें

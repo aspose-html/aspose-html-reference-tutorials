@@ -246,5 +246,3 @@ Ezek az ötletek mind ugyanazokra az alapelvekre épülnek, amelyeket már bemut
 Bemutattunk egy egyszerű, termelés‑kész módszert a **PNG létrehozása HTML‑ből** az Aspose.HTML for .NET használatával. Az oktatóanyag lépésről‑lépésre végigvezeti a csomag telepítését, a HTML betöltését, a méret és minőség beállítását, a PNG‑re konvertálást, valamint az eredmény ellenőrzését. A teljes forráskóddal könnyedén adaptálhatod a mintát kötegelt feladatokra, webszolgáltatásokra vagy bármely olyan szituációra, ahol **HTML‑t PNG‑vé konvertálsz**, **HTML‑t képként renderelsz**, **kép méretét állítod HTML‑ben**, és **HTML‑t PNG‑ként mented**. Jó kódolást!
 
 ---
-
-![Diagram showing the flow from HTML file → Aspose.HTML → PNG output (create png from html)](placeholder-image.png "HTML fájl → Aspose.HTML → PNG kimenet folyamatábra")

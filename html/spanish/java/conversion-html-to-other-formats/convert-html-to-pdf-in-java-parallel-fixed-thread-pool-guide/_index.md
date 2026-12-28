@@ -241,8 +241,6 @@ Cada una de estas extensiones se basa en los conceptos centrales que acabas de d
 
 ---
 
-![Diagrama de un pool de hilos fijo manejando múltiples tareas de HTML‑to‑PDF en paralelo](image-placeholder.png "diagrama de pool de hilos fijo java")
-
 *Texto alternativo de la imagen:* “diagrama de pool de hilos fijo java que muestra tareas paralelas de convertir html a pdf”
 
 ## Preguntas frecuentes

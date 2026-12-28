@@ -198,5 +198,3 @@ A: 可以串接 Aspose HTML → WebP → Aspose PDF。先將 HTML 轉成 Web
 準備好迎接下一個挑戰了嗎？試著一次轉換整個 HTML 目錄、實驗不同的 `quality` 等級，或將輸出與 PDF 產生器結合，實作自動化報告。當你把 **HTML to image conversion** 與 Java 生態系結合時，可能性無限。
 
 如果本指南對你有幫助，歡迎分享、為倉庫加星，或留下你的技巧與建議。祝 coding 愉快！
-
-![如何將 HTML 轉換為 WebP 範例](placeholder-image.png "如何將 HTML 轉換為 WebP")

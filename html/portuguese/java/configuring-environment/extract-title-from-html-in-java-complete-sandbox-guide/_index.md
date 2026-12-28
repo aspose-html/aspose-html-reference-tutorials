@@ -36,8 +36,6 @@ Neste tutorial vamos mostrar uma forma à prova de falhas de **extrair título d
 > - Como **configurar tempo limite de script** para que scripts maliciosos não travem seu aplicativo.  
 > - Como ler a tag `<title>` resultante após o script terminar (ou expirar).
 
-![Extrair título de HTML sandbox](image-placeholder.png "Extrair título de HTML usando sandbox Java")
-
 ## Visão geral: Por que um Sandbox é Importante ao Extrair Título de HTML
 
 Pense em um sandbox como um pequeno parque cercado para a página HTML.  

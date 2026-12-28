@@ -36,8 +36,6 @@ In this tutorial we’ll walk through loading an HTML file, selecting elements w
 
 If you’re comfortable with a basic IDE like IntelliJ IDEA or Eclipse, you’re set. Otherwise, a simple `javac`/`java` command line will do the trick.
 
-![how to load html example](placeholder.png){alt="HTML 로드 예시"}
-
 ## HTML 로드 및 내용 접근 방법
 
 The very first step is to tell Aspose.HTML where your file lives and create an `HTMLDocument` object. Think of the document as a live DOM tree you can query.

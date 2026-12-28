@@ -43,8 +43,6 @@ A útmutató végére egy kész‑használatra Java programod lesz, amely egy EP
 
 Ennyi. Ha már van Maven vagy Gradle projekted, csak add hozzá az Aspose.HTML függőséget, és már indulhat is.
 
-![EPUB konvertálása PDF-be beágyazott betűtípusokkal](image-placeholder.png "Illusztráció egy EPUB fájl PDF‑re konvertálásáról beágyazott betűtípusokkal")
-
 ## 1. lépés: Projekt beállítása és Aspose.HTML hozzáadása
 
 ### Maven

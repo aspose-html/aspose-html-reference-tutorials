@@ -65,8 +65,6 @@ Khi kết thúc, bạn sẽ có một đoạn mã có thể tái sử dụng và
 
 Không cần công cụ PDF bên ngoài, không có binary gốc—chỉ Java thuần.
 
-![Diagram showing html to pdf tutorial flow using Aspose HTML for Java](image-placeholder.png "html to pdf tutorial")
-
 ## Bước 1: Thêm phụ thuộc Aspose.HTML (How to convert html)
 
 Nếu bạn đang sử dụng Maven, dán đoạn sau vào file `pom.xml` của bạn. Đây là phần **how to convert html** đảm bảo thư viện có trong classpath.

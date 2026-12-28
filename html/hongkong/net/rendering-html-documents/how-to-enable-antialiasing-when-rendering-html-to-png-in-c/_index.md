@@ -153,8 +153,6 @@ htmlDoc.Body.AppendChild(p);
 
 執行程式後，您應該會在專案資料夾看到名為 `hinted.png` 的檔案。影像尺寸為 800 × 200 px，內含句子 *「Hinted text looks sharper on Linux.」*，以乾淨、抗鋸齒的樣式呈現。將其與 `UseAntialiasing = false` 時的版本比較，您會明顯看到對角線筆劃與小字體尺寸的差異。
 
-![如何啟用抗鋸齒示例](placeholder.png)
-
 *上圖（placeholder）說明了在開啟抗鋸齒與 hinting 後，邊緣會變得多麼平滑。*
 
 ## 結論

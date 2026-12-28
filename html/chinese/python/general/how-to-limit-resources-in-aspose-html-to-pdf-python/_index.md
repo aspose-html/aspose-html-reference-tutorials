@@ -251,8 +251,6 @@ python convert.py
 
 有疑问或遇到顽固的网站无法转换？在下方留言，让我们一起排查。祝编码愉快！  
 
-![Diagram illustrating how to limit resources in Aspose HTML to PDF conversion](image-placeholder.png)
-
 ## 接下来应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。

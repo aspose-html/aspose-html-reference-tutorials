@@ -46,8 +46,6 @@ Het goede nieuws? Door gebruik te maken van een **fixed thread pool Java** kun j
 
 Er zijn geen externe build‑tools nodig, behalve de Aspose.HTML for Java JAR, en de code draait op elke JDK 8+ runtime.
 
-![convert html to pdf illustration](placeholder-image.jpg){alt="voorbeeld van html naar pdf conversie"}
-
 ## Stap 1: Maak een Fixed‑Size Thread Pool (fixed thread pool java)
 
 Het eerste wat je nodig hebt, is een pool van werkthread‑s die conversietaken naast elkaar uitvoeren. Het gebruik van `Executors.newFixedThreadPool` geeft je een voorspelbaar aantal threads, wat helpt de CPU‑gebruik stabiel te houden en voorkomt dat het bestandssysteem overbelast raakt.

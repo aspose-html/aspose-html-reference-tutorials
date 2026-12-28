@@ -38,8 +38,6 @@ Ti è mai capitato di dover **creare HTML da stringa** in un'app .NET e non sape
 
 Tutto qui. Nessun servizio aggiuntivo, nessun file esterno, solo codice.
 
-![Diagramma che illustra come creare HTML da stringa, salvarlo e inviarlo in uno stream](placeholder-image.png "Diagramma del flusso di creazione HTML da stringa")
-
 ## Passo 1 – Configura il progetto e installa Aspose.HTML
 
 ```bash

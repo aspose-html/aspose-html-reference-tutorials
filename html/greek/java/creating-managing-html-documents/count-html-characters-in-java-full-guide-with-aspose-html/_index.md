@@ -152,8 +152,6 @@ java -cp ".:path/to/aspose-html.jar" TextSearchDemo
 
 ## Οπτική Σύνοψη
 
-![count html characters example](placeholder-image.png){alt="count html characters example"}
-
 Το διάγραμμα (placeholder) απεικονίζει τη ροή: **Load → Extract → Count → Search → Retrieve Index**. Είναι ένα χρήσιμο μοντέλο όταν εξηγείς τη διαδικασία σε συναδέλφους.
 
 ## Συμπέρασμα

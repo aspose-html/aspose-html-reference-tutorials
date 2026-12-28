@@ -206,8 +206,6 @@ Chắc chắn rồi. Thay thế constructor dựa trên file bằng `HTMLDocumen
 
 *Bạn đã sẵn sàng tự động hoá pipeline tài liệu chưa? Lấy script, chỉ định nguồn HTML của bạn, và để quá trình chuyển đổi làm phần việc nặng. Nếu gặp khó khăn, để lại bình luận bên dưới—chúc lập trình vui!*
 
-![Diagram showing the flow from HTML file → HTMLDocument → MarkdownSaveOptions (Git‑flavored) → Converter → Markdown file](image-placeholder.png "Diagram of HTML to Markdown conversion flow")
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên bao gồm mã nguồn hoàn chỉnh cùng các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

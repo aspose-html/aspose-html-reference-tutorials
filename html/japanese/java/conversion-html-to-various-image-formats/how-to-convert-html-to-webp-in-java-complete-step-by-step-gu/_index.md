@@ -212,5 +212,3 @@ Java で **HTMLをWebPに変換する方法** を、Aspose HTML for Java を�
 次のステップに挑戦してみませんか？ディレクトリ全体の HTML ページを一括変換したり、`quality` レベルを色々試したり、PDF ジェネレータと組み合わせて自動レポート作成に活用したり。**HTML から画像への変換** と Java エコシステムを組み合わせれば、可能性は無限です。
 
 このガイドが役に立ったら、ぜひシェアしたり、リポジトリにスターを付けたり、コメントで独自のヒントを共有してください。Happy coding!
-
-![How to convert HTML to WebP example](placeholder-image.png "How to convert HTML to WebP")

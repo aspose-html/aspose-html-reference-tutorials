@@ -294,5 +294,3 @@ pdfSaveOptions.PageSetup = new PageSetup
 다음 단계로는 **HTML을 PDF로 변환**하면서 사용자 정의 헤더/푸터를 추가하거나, **HTML을 PDF로 저장**하면서 하이퍼링크를 보존하는 방법을 탐구해 보세요. 동일한 라이브러리로 이러한 확장도 손쉽게 구현할 수 있습니다.
 
 궁금한 점이 있으면 댓글을 남겨 주세요. 옵션을 실험해 보고 즐거운 코딩 되세요! 
-
-![Diagram showing the flow from HTML file → Aspose.HTML engine → PDF file (create pdf from html)](image-placeholder.png "Create PDF from HTML conversion flow")

@@ -289,8 +289,6 @@ Bu konular, burada tanıtılan temel kavramların üzerine inşa edilir; böylec
 
 ---
 
-![Akış diyagramı: HTML yükle → seçici sorgula → hesaplanmış stil al → CSS özelliği oku (sınıfa göre öğe seç)](image-placeholder.png "sınıfa göre öğe seç akış diyagramı")
-
 **Son Güncelleme:** 2026-06-09  
 **Test Edilen:** Aspose.HTML 23.12 (Ocak 2026 itibarıyla en yeni)  
 **Yazar:** Aspose

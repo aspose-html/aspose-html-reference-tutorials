@@ -243,8 +243,6 @@ Készen állsz a következő lépésre? Kísérletezz különböző mélységér
 
 Van kérdésed vagy egy makacs oldal, amely nem működik? Írj egy megjegyzést alább, és együtt megoldjuk. Boldog kódolást!  
 
-![Diagram, amely bemutatja, hogyan korlátozható az erőforrások az Aspose HTML to PDF konverzió során](image-placeholder.png)
-
 ## Mit érdemes még megtanulni?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.

@@ -248,5 +248,3 @@ Elk van deze ideeën bouwt voort op dezelfde kernconcepten die we hebben behande
 We hebben een eenvoudige, productie‑klare manier laten zien om **PNG van HTML te maken** met Aspose.HTML voor .NET. De tutorial leidt je door het installeren van het pakket, het laden van HTML, het instellen van grootte en kwaliteit, het converteren naar PNG, en het verifiëren van het resultaat. Met de volledige broncode kun je het patroon aanpassen voor batch‑taken, webservices, of elke situatie waarin je **HTML naar PNG wilt converteren**, **HTML als afbeelding wilt renderen**, **de afbeeldingsgrootte van HTML wilt instellen**, en **HTML als PNG wilt opslaan**. Veel programmeerplezier!
 
 ---
-
-![Diagram dat de stroom toont van HTML‑bestand → Aspose.HTML → PNG‑output (maak png van html)](placeholder-image.png "Diagram van PNG‑creatie vanuit HTML")

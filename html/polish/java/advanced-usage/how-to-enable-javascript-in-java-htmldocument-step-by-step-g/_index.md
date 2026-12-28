@@ -42,8 +42,6 @@ W tym samouczku przeprowadzimy Cię przez ładowanie HTML z obsługą JavaScript
 
 Bez zewnętrznych przeglądarek, bez Selenium, tylko czysta Java i Aspose.HTML.
 
-![jak włączyć JavaScript w Java HTMLDocument](placeholder.png)
-
 *Alt text: jak włączyć JavaScript w Java HTMLDocument*
 
 ---

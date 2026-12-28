@@ -74,8 +74,6 @@ Prima di iniziare, assicurati di avere:
 
 Tutto qui—nessun binario aggiuntivo o font di sistema richiesto perché Aspose include il proprio motore di rendering. Pronto? Iniziamo.
 
-![crea png da html esempio](placeholder.png "crea png da html esempio")
-
 ## crea png da html – Guida passo‑passo
 
 Di seguito suddividiamo il processo in passaggi numerati chiari. Ogni passo include il **perché**, il **cosa** esatto da digitare e una breve nota **cosa‑se** per i casi più comuni.

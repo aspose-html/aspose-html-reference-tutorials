@@ -62,8 +62,6 @@ Aspose ile ilgili önceden bir deneyiminiz olmasına gerek yok—temel bir Java 
 
 ---
 
-![html to pdf java dönüşüm akışının diyagramı](image-placeholder.png "html to pdf java dönüşüm akışı")
-
 *Alt metin: kaynak HTML dosyasından oluşturulan PDF belgesine kadar html to pdf java dönüşüm sürecini gösteren diyagram.*
 
 ## Prerequisites

@@ -63,8 +63,6 @@ Recorreremos un ejemplo completo y ejecutable usando la biblioteca Aspose.Words 
 
 Eso es todo—sin servicios extra, sin trucos complicados de línea de comandos. ¿Listo? Vamos a sumergirnos.
 
-![Crear markdown a partir de html workflow](image-placeholder.png "Diagrama que muestra el flujo de crear markdown a partir de html")
-
 ## Paso 1: Crear un documento HTML a partir de una cadena
 
 Lo primero que debes hacer es alimentar el HTML sin procesar a un objeto `HTMLDocument`. Piensa en esto como convertir tu cadena en un árbol de documento que Aspose pueda entender.

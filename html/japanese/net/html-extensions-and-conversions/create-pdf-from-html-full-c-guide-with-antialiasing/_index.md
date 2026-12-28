@@ -295,5 +295,3 @@ pdfSaveOptions.PageSetup = new PageSetup
 次のステップとしては、**HTML を PDF に変換** しつつカスタムヘッダー/フッターを追加したり、ハイパーリンクを保持したまま **HTML を PDF として保存** する方法を探求してみてください。同じライブラリならこれらの拡張も簡単に実装できます。
 
 質問があればコメントで教えてください。オプションを試しながら、楽しいコーディングを！
-
-![HTML ファイル → Aspose.HTML エンジン → PDF ファイル（HTML から PDF を作成）というフローを示す図](image-placeholder.png "HTML から PDF を作成する変換フロー")

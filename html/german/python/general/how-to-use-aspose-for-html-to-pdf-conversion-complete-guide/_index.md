@@ -67,8 +67,6 @@ Haben Sie sich schon einmal gefragt, **wie man Aspose** einsetzt, wenn Sie einen
 
 In diesem Tutorial gehen wir Schritt für Schritt durch ein praktisches Beispiel, das Ihnen genau zeigt, **wie man Aspose** verwendet, um **HTML als PDF zu speichern**, das Streaming zu aktivieren und zu prüfen, ob das Ergebnis korrekt aussieht. Am Ende haben Sie ein wiederverwendbares Snippet, das Sie in jedes Python‑Projekt einbinden können.
 
-![Ablauf der Aspose-Konvertierung](placeholder-image.png)
-
 ## Was diese Anleitung abdeckt
 
 - Einrichtung der Aspose.HTML‑Umgebung für Python  

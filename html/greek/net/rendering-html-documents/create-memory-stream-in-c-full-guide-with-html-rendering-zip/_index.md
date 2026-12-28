@@ -167,8 +167,6 @@ new ImageRenderer(renderingOptions).Render(htmlDoc, "YOUR_DIRECTORY/out.png");
 
 **Τι θα δείτε:** Ένα αρχείο PNG με όνομα `out.png` στον φάκελο `YOUR_DIRECTORY` που φαίνεται ακριβώς όπως θα απόδιδε ο περιηγητής το HTML, αλλά με το έντονο‑πλάγιο στυλ που ορίσαμε νωρίτερα.
 
-![Στιγμιότυπο οθόνης της εξόδου create memory stream](placeholder-image.png "παράδειγμα create memory stream")
-
 *Το κείμενο alt της εικόνας περιλαμβάνει τη βασική λέξη-κλειδί για να ικανοποιήσει το SEO.*
 
 ## Συχνές Ερωτήσεις & Παγίδες

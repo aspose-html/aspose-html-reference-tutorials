@@ -142,6 +142,4 @@ public class SvgToPng {
 
 ---
 
-![كيفية ضبط DPI](placeholder-image.png "توضيح ضبط DPI في سير عمل التحويل بجافا")
-
 ---

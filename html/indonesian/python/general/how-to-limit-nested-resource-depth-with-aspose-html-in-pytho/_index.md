@@ -195,7 +195,6 @@ Siap menjelajah lebih jauh? Coba gabungkan batas kedalaman dengan `max_resource_
 --- 
 
 *Gambar yang menggambarkan pengaturan batas kedalaman (opsional):*  
-![Screenshot menunjukkan pengaturan limit nested resource depth di Python](placeholder.png "limit nested resource depth")
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 

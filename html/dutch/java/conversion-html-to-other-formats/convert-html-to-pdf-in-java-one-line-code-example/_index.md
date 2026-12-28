@@ -170,8 +170,6 @@ Je hebt nu de flexibiliteit om **PDF‑document Java** te **maken** met de exact
 
 ## Visuele samenvatting
 
-![convert html to pdf workflow diagram](placeholder.png){alt="convert html to pdf workflow diagram"}
-
 [convert html to pdf workflow diagram](placeholder.png)
 
 Het diagram hierboven (alt‑tekst bevat het primaire zoekwoord) illustreert de eenvoudige stroom: **HTML‑bron → Aspose HTML‑converter → PDF‑output + paginatal**.

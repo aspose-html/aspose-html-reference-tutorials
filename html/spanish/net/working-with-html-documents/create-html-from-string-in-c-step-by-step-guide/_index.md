@@ -39,8 +39,6 @@ url: /es/net/working-with-html-documents/create-html-from-string-in-c-step-by-st
 
 Eso es todo. Sin servicios extra, sin archivos externos, solo código.
 
-![Diagrama que ilustra cómo crear HTML a partir de una cadena, guardarlo y canalizarlo a un stream](placeholder-image.png "Diagrama del flujo para crear HTML a partir de una cadena")
-
 ## Paso 1 – Configurar el proyecto e instalar Aspose.HTML
 
 Para mantener todo ordenado, inicia un nuevo proyecto de consola:

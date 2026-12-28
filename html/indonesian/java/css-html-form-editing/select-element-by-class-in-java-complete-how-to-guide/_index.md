@@ -273,8 +273,6 @@ Anda baru saja belajar cara **java load html file**, memilih elemen berdasarkan 
 
 ---
 
-![Diagram menunjukkan alur: load HTML → query selector → get computed style → read CSS property (select element by class)](image-placeholder.png "diagram alur select element by class")
-
 **Last Updated:** 2026-06-09  
 **Tested With:** Aspose.HTML 23.12 (latest as of Jan 2026)  
 **Author:** Aspose

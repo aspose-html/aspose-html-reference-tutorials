@@ -38,8 +38,6 @@ W tym tutorialu pokażemy Ci niezawodny sposób na **wyodrębnienie tytułu z HT
 
 ---
 
-![Wyodrębnij tytuł z HTML w sandboxie](image-placeholder.png "Wyodrębnij tytuł z HTML przy użyciu sandboxa Java")
-
 ## Przegląd: Dlaczego sandbox ma znaczenie przy wyodrębnianiu tytułu z HTML
 
 Wyobraź sobie sandbox jako mały, ogrodzony plac zabaw dla strony HTML.  

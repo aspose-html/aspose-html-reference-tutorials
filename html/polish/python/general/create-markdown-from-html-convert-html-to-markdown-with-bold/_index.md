@@ -62,8 +62,6 @@ Przejdziemy przez kompletny, gotowy do uruchomienia przykład z użyciem bibliot
 
 To wszystko — bez dodatkowych usług, bez skomplikowanych trików w wierszu poleceń. Gotowy? Zanurzmy się.
 
-![Create markdown from html workflow](image-placeholder.png "Diagram showing create markdown from html workflow")
-
 ## Krok 1: Utwórz dokument HTML z łańcucha znaków
 
 Pierwszą rzeczą, którą musisz zrobić, jest przekazanie surowego HTML do obiektu `HTMLDocument`. Traktuj to jako przekształcenie swojego łańcucha znaków w drzewo dokumentu, które Aspose może zrozumieć.

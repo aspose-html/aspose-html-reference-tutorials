@@ -294,5 +294,3 @@ Vi har precis gått igenom hur man **skapar PDF från HTML** med Aspose.HTML, de
 Nästa steg kan vara att utforska **hur man konverterar HTML till PDF** med anpassade sidhuvuden/sidfötter, eller dyka djupare i **save HTML as PDF** medan hyperlänkar bevaras. Båda ämnena bygger naturligt på det vi gjort här, och samma bibliotek gör dessa tillägg enkla.
 
 Har du fler frågor? Lämna en kommentar, experimentera med alternativen, och lycka till med kodandet! 
-
-![Diagram som visar flödet från HTML‑fil → Aspose.HTML‑motor → PDF‑fil (create pdf from html)](image-placeholder.png "Create PDF from HTML conversion flow")

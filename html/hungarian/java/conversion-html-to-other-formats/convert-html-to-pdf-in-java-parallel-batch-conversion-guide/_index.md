@@ -49,8 +49,6 @@ Külső build eszközök nem szükségesek az Aspose.HTML for Java JAR‑on kív
 
 ---
 
-![convert html to pdf illustration](placeholder-image.jpg){alt="convert html to pdf example"}
-
 ## 1. lépés: Fix méretű szálkészlet létrehozása (fixed thread pool java)
 
 Az első dolog, amire szükséged van, egy munkás szálkészlet, amely párhuzamosan végrehajtja a konverziós feladatokat. A `Executors.newFixedThreadPool` használata egy előre meghatározott számú szálat biztosít, ami segít stabil CPU‑használatot tartani és elkerülni a fájlrendszer túlterhelését.

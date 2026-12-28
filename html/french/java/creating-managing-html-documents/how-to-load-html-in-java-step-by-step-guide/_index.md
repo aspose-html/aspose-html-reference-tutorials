@@ -37,8 +37,6 @@ Dans ce tutoriel, nous allons parcourir le chargement d’un fichier HTML, la s�
 
 Si vous êtes à l’aise avec un IDE basique comme IntelliJ IDEA ou Eclipse, vous êtes prêt. Sinon, une simple ligne de commande `javac`/`java` fera l’affaire.
 
-![exemple de chargement html](placeholder.png){alt="comment charger html"}
-
 ## Comment charger du HTML et accéder à son contenu
 
 La toute première étape consiste à indiquer à Aspose.HTML où se trouve votre fichier et à créer un objet `HTMLDocument`. Considérez le document comme un arbre DOM vivant que vous pouvez interroger.

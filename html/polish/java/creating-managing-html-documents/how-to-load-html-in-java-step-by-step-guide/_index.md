@@ -36,8 +36,6 @@ W tym tutorialu przejdziemy przez ładowanie pliku HTML, wybieranie elementów p
 
 Jeśli czujesz się komfortowo w podstawowym IDE, takim jak IntelliJ IDEA lub Eclipse, jesteś gotowy. W przeciwnym razie wystarczy prosta komenda `javac`/`java` w wierszu poleceń.
 
-![how to load html example](placeholder.png){alt="jak załadować html"}
-
 ## Jak ładować HTML i uzyskać dostęp do jego zawartości
 
 Pierwszym krokiem jest poinformowanie Aspose.HTML, gdzie znajduje się Twój plik, oraz utworzenie obiektu `HTMLDocument`. Traktuj dokument jak żywe drzewo DOM, które możesz przeszukiwać.

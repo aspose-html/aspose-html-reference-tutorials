@@ -252,5 +252,3 @@ Most már tudod, hogyan **render HTML image** C#‑ban az Aspose.Html‑lel, meg
 Készen állsz a következő kihívásra? Próbáld meg a `ImageSaveOptions`‑t JPEG‑re állítani a kisebb fájlokért, vagy fedezd fel a `PdfRendererSettings`‑et a betűtípusok beágyazásához PDF/A kompatibilitáshoz. A `MyHandler`‑t akár egy web‑API végponthoz is csatlakoztathatod, hogy képeket szolgáltass kérésre – tökéletes thumbnail szolgáltatásokhoz vagy e‑mail renderelési pipeline‑okhoz.
 
 Ha elakadsz, vagy van ötleted a további fejlesztésekre, nyugodtan hagyj megjegyzést. Jó kódolást, és élvezd a HTML‑ből pixel‑kép készítését!
-
-![Diagram a render html image munkafolyamatáról](placeholder.png)

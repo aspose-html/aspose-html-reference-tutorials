@@ -154,8 +154,6 @@ Tyto úpravy činí řešení dostatečně robustním pro produkční pipeline.
 
 ## Vizualizace
 
-![příklad počítání znaků html](placeholder-image.png){alt="příklad počítání znaků html"}
-
 Diagram (placeholder) ilustruje tok: **Load → Extract → Count → Search → Retrieve Index**. Je to užitečný mentální model, když proces vysvětlujete kolegům.
 
 ## Závěr

@@ -214,5 +214,3 @@ Omówiliśmy **jak przekonwertować HTML na WebP** w Javie od początku do końc
 Gotowy na kolejny wyzwanie? Spróbuj konwertować cały katalog stron HTML, eksperymentuj z różnymi poziomami `quality` lub połącz wynik z generatorem PDF, aby automatycznie tworzyć raporty. Nie ma granic, gdy połączysz **konwersję HTML na obraz** z ekosystemem Javy.
 
 Jeśli ten przewodnik okazał się pomocny, podziel się nim, dodaj gwiazdkę w repozytorium lub zostaw komentarz z własnymi wskazówkami. Szczęśliwego kodowania! 
-
-![Jak przekonwertować HTML na WebP – przykład](placeholder-image.png "Jak przekonwertować HTML na WebP")

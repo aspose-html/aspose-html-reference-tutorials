@@ -221,5 +221,3 @@ We hebben behandeld **hoe je html kunt opslaan** met Aspose.Html, beginnend met 
 Klaar om te experimenteren? Probeer de markup aan te passen zodat er een CSS‑blok in zit, of wijzig de handler zodat resources in een sub‑map `assets` worden weggeschreven. De flexibiliteit van Aspose.Html betekent dat je dezelfde kernlogica kunt toepassen op alles van e‑mail‑templates tot volledige rapportgeneratoren.
 
 Als je deze gids nuttig vond, geef dan een duimpje omhoog, deel hem met een collega, of laat een reactie achter met jouw eigen variaties. Veel programmeerplezier!
-
-![Diagram dat de stroom laat zien van HTML‑string → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (hoe html op te slaan)](image-placeholder.png "diagram van hoe html op te slaan stroom")

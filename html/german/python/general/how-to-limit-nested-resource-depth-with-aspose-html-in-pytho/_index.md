@@ -193,7 +193,6 @@ Bereit, mehr zu entdecken? Versuchen Sie, die Tiefenbegrenzung mit `max_resource
 --- 
 
 *Bild, das die Einstellung zur Begrenzung der verschachtelten Ressourcentiefe (optional) veranschaulicht:*  
-![Screenshot, der die Einstellung zur Begrenzung der verschachtelten Ressourcentiefe in Python zeigt](placeholder.png "Begrenzung der verschachtelten Ressourcentiefe")
 
 ## Was sollten Sie als Nächstes lernen?
 

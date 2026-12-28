@@ -63,8 +63,6 @@ Vamos percorrer um exemplo completo e executável usando a biblioteca Aspose.Wor
 
 É isso — sem serviços extras, sem truques complicados de linha de comando. Pronto? Vamos mergulhar.
 
-![Fluxo de criação de markdown a partir de html](image-placeholder.png "Diagrama mostrando o fluxo de criação de markdown a partir de html")
-
 ## Etapa 1: Criar um Documento HTML a partir de uma String
 
 A primeira coisa que você precisa fazer é alimentar o HTML bruto em um objeto `HTMLDocument`. Pense nisso como transformar sua string em uma árvore de documento que o Aspose pode entender.

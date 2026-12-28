@@ -36,8 +36,6 @@ In diesem Tutorial führen wir Sie durch das Laden einer HTML‑Datei, das Ausw�
 
 Wenn Sie mit einer gängigen IDE wie IntelliJ IDEA oder Eclipse vertraut sind, sind Sie startklar. Andernfalls reicht ein einfacher `javac`/`java`‑Befehl aus.
 
-![how to load html example](placeholder.png){alt="wie man html lädt"}
-
 ## HTML laden und auf den Inhalt zugreifen
 
 Der allererste Schritt besteht darin, Aspose.HTML mitzuteilen, wo Ihre Datei liegt, und ein `HTMLDocument`‑Objekt zu erstellen. Denken Sie an das Dokument als einen lebenden DOM‑Baum, den Sie abfragen können.

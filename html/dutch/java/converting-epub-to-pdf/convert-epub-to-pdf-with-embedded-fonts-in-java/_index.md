@@ -41,8 +41,6 @@ Aan het einde van deze gids heb je een kant‑klaar Java‑programma dat een EPU
 
 Dat is alles. Als je al een Maven‑ of Gradle‑project hebt, voeg dan gewoon de Aspose.HTML‑dependency toe en je bent klaar om te gaan.
 
-![convert epub to pdf with embedded fonts](image-placeholder.png "Illustration of converting an EPUB file to a PDF with embedded fonts")
-
 ## Stap 1: Zet je project op en voeg Aspose.HTML toe
 
 ### Maven

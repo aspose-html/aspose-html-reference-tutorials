@@ -39,8 +39,6 @@ Hiç **dizeden HTML oluşturma** ihtiyacı duydunuz mu bir .NET uygulamasında v
 
 Hepsi bu. Ek hizmet yok, dış dosya yok, sadece kod.
 
-![Dizeden HTML oluşturma, kaydetme ve akışa yönlendirme sürecini gösteren diyagram](placeholder-image.png "Dizeden HTML oluşturma akış diyagramı")
-
 ## Adım 1 – Projeyi Oluşturun ve Aspose.HTML'i Yükleyin
 
 Temiz bir konsol projesi başlatın:

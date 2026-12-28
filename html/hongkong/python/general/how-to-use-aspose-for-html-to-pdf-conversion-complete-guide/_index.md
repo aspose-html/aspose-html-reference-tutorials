@@ -63,8 +63,6 @@ url: /zh-hant/python/general/how-to-use-aspose-for-html-to-pdf-conversion-comple
 
 在本教學中，我們將逐步示範一個實作範例，向你展示 **如何使用 Aspose** 來 **將 HTML 儲存為 PDF**、啟用串流，並驗證輸出是否正確。完成後，你將擁有一段可重複使用的程式碼片段，能直接放入任何 Python 專案中。
 
-![如何使用 Aspose 轉換流程](placeholder-image.png)
-
 ## 本指南涵蓋內容
 
 - 設定 Aspose.HTML for Python 環境  

@@ -203,8 +203,6 @@ Det är hela **convert html to markdown**‑arbetsflödet, destillerat till fyra
 
 *Redo att automatisera din dokumentationspipeline? Hämta skriptet, peka det mot din HTML‑källa, och låt konverteringen göra det tunga arbetet. Om du stöter på problem, lämna en kommentar nedan—lycklig kodning!*
 
-![Diagram som visar flödet från HTML‑fil → HTMLDocument → MarkdownSaveOptions (Git‑flavored) → Converter → Markdown‑fil](image-placeholder.png "Diagram över konvertering från HTML till Markdown")
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.

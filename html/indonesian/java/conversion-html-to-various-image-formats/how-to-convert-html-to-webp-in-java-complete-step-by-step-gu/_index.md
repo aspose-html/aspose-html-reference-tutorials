@@ -214,5 +214,3 @@ Kami telah membahas **cara mengonversi HTML ke WebP** di Java dari awal hingga a
 Siap untuk tantangan berikutnya? Coba konversi seluruh direktori halaman HTML, bereksperimen dengan level `quality` yang berbeda, atau gabungkan output dengan generator PDF untuk pembuatan laporan otomatis. Langit adalah batasnya ketika Anda menggabungkan **konversi HTML ke gambar** dengan ekosistem Java.
 
 Jika Anda merasa panduan ini membantu, silakan bagikan, beri bintang pada repositori, atau tinggalkan komentar dengan tips Anda sendiri. Selamat coding! 
-
-![Contoh cara mengonversi HTML ke WebP](placeholder-image.png "Contoh cara mengonversi HTML ke WebP")

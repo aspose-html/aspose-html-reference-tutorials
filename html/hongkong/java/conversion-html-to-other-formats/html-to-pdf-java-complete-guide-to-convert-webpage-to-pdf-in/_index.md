@@ -62,8 +62,6 @@ url: /zh-hant/java/conversion-html-to-other-formats/html-to-pdf-java-complete-gu
 
 ---
 
-![Diagram of html to pdf java conversion flow](image-placeholder.png "html to pdf java conversion flow")
-
 *Alt text: 圖示說明 html to pdf java 轉換流程，從來源 HTML 檔案到產生的 PDF 文件。*
 
 ## 前置條件

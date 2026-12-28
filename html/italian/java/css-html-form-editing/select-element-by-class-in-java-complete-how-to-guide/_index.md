@@ -287,8 +287,6 @@ Hai appena imparato come **java load html file**, selezionare un elemento per cl
 
 ---
 
-![Diagram showing the flow: load HTML → query selector → get computed style → read CSS property (select element by class)](image-placeholder.png "select element by class flow diagram")
-
 **Last Updated:** 2026-06-09  
 **Tested With:** Aspose.HTML 23.12 (latest as of Jan 2026)  
 **Author:** Aspose

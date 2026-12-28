@@ -47,8 +47,6 @@ HTML'yi **PDF'ye dönüştürmek** istediğinizde, ancak onlarca dosyayla çalı
 
 Harici bir yapı aracı gerekmiyor; sadece Aspose.HTML for Java JAR'ı yeterli ve kod herhangi bir JDK 8+ çalışma zamanında çalışır.
 
-![HTML'yi PDF'ye dönüştürme illüstrasyonu](placeholder-image.jpg){alt="HTML'yi PDF'ye dönüştürme örneği"}
-
 ## Adım 1: Sabit Boyutlu İş Parçacığı Havuzu Oluşturma (fixed thread pool java)
 
 İhtiyacınız olan ilk şey, dönüşüm işlerini yan yana yürütecek bir işçi iş parçacığı havuzudur. `Executors.newFixedThreadPool` kullanmak, tahmin edilebilir bir iş parçacığı sayısı sağlar; bu da CPU kullanımını istikrarlı tutmaya ve dosya sistemini aşırı yüklemeden kaçınmaya yardımcı olur.

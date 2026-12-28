@@ -170,8 +170,6 @@ Nyní máte flexibilitu **vytvořit PDF dokument v Javě** s přesným rozvržen
 
 ## Vizuální shrnutí
 
-![diagram pracovního postupu převodu html do pdf](placeholder.png){alt="diagram pracovního postupu převodu html do pdf"}
-
 [diagram pracovního postupu převodu html do pdf](placeholder.png)
 
 Diagram výše (alt text obsahuje hlavní klíčové slovo) ilustruje jednoduchý tok: **HTML zdroj → Aspose HTML konvertor → PDF výstup + počet stránek**.

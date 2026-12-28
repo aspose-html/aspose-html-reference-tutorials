@@ -36,8 +36,6 @@ Ebben az útmutatóban bemutatunk egy megfizethetetlen módot a **extract title 
 > - Hogyan **configure script timeout**, hogy a rosszindulatú szkriptek ne akasszák be az alkalmazásodat.  
 > - Hogyan olvasd ki a keletkezett `<title>` elemet a szkript befejezése után (vagy időtúllépés esetén).
 
-![Extract title from HTML sandbox](image-placeholder.png "Extract title from HTML using Java sandbox")
-
 ## Áttekintés: Miért fontos a Sandbox, amikor HTML címét nyered ki
 
 Gondolj a sandboxra, mint egy kis, kerített játszótérre a HTML oldal számára.  

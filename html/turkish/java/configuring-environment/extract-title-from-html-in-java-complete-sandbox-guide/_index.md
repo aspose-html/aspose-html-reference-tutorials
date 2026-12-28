@@ -38,8 +38,6 @@ Bu öğreticide, Aspose HTML for Java kullanarak **HTML'den başlık çıkarma
 
 ---
 
-![Extract title from HTML sandbox](image-placeholder.png "Extract title from HTML using Java sandbox")
-
 ## Genel Bakış: HTML'den Başlık Çıkarma Sırasında Sandbox Neden Önemlidir
 
 Sandbox'ı, HTML sayfası için küçük, çitli bir oyun alanı gibi düşünün.  

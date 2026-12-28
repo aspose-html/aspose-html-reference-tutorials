@@ -72,8 +72,6 @@ url: /ar/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-render
 
 هذا كل شيء — لا حاجة لملفات تنفيذية إضافية أو خطوط نظام لأن Aspose يضم محرك العرض الخاص به. جاهز؟ لنبدأ.
 
-![create png from html example](placeholder.png "create png from html example")
-
 ## إنشاء PNG من HTML – دليل خطوة بخطوة
 
 فيما يلي نقسم العملية إلى خطوات واضحة مرقمة. كل خطوة تتضمن **why** وراءها، الـ **what** الدقيق الذي تحتاج إلى كتابته، وملاحظة قصيرة **what‑if** للحالات الشائعة.

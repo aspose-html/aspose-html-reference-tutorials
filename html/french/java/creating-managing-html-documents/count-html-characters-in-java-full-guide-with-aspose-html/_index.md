@@ -154,8 +154,6 @@ Ces ajustements rendent la solution suffisamment robuste pour des pipelines de p
 
 ## Résumé visuel
 
-![exemple de comptage de caractères html](placeholder-image.png){alt="exemple de comptage de caractères html"}
-
 Le diagramme (placeholder) illustre le flux : **Chargement → Extraction → Comptage → Recherche → Récupération d'index**. C’est un modèle mental pratique lorsque vous expliquez le processus à vos coéquipiers.
 
 ## Conclusion

@@ -144,6 +144,4 @@ Nyugodtan kísérletezz—próbáld ki a 72 DPI‑t webes bélyegképekhez, a 
 
 ---
 
-![hogyan állítsuk be a DPI-t](placeholder-image.png "Illusztráció a DPI beállításáról Java konverziós munkafolyamatban")
-
 ---

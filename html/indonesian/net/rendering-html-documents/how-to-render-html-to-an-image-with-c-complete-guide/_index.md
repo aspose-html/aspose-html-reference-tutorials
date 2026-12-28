@@ -224,5 +224,3 @@ Kami telah membahas **cara merender html** menjadi gambar menggunakan C#, mendem
 Langkah selanjutnya? Coba ganti `WebFontStyle.Bold` dengan `Italic` atau keluarga font khusus, bereksperimen dengan kombinasi `Width`/`Height` yang berbeda, atau integrasikan pipeline ini ke endpoint ASP.NET Core yang mengembalikan PNG sesuai permintaan. Langit adalah batasnya.
 
 Punya pertanyaan lebih lanjut tentang rendering HTML, trik antialiasing, atau pengemasan ZIP? Tinggalkan komentar, dan selamat coding! 
-
-![Contoh cara merender html](image-placeholder.png "Contoh cara merender html – PNG yang dirender dengan antialiasing dan teks tebal")

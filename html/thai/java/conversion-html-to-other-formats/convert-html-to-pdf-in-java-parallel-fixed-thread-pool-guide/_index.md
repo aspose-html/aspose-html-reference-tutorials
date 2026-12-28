@@ -239,8 +239,6 @@ Each of these extensions builds on the core concepts you just mastered: **fixed 
 
 ---
 
-![Diagram of a fixed thread pool handling multiple HTML-to-PDF tasks in parallel](image-placeholder.png "แผนภาพ fixed thread pool java")
-
 *ข้อความแทนรูป:* “แผนภาพ fixed thread pool java แสดงการแปลง html เป็น pdf แบบขนาน”
 
 ## คำถามที่พบบ่อย

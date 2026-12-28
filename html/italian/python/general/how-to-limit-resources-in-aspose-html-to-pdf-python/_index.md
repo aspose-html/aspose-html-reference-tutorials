@@ -255,8 +255,6 @@ Pronto per il passo successivo? Prova a sperimentare con valori di profondità d
 
 Hai domande o un sito ostinato che rifiuta di collaborare? Lascia un commento qui sotto e risolviamo insieme. Buona programmazione!  
 
-![Diagramma che illustra come limitare le risorse nella conversione Aspose HTML to PDF](image-placeholder.png)
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.

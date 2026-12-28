@@ -38,8 +38,6 @@ Bu öğreticide Aspose.HTML for Java kullanarak tam, çalıştırmaya hazır bir
 
 Hepsi bu. Ek bir derleme aracı, sunucu yok, sadece saf Java ve Aspose kütüphanesi.
 
-![how to convert html to pdf example](placeholder-image.png){alt="html'yi pdf'ye dönüştürme örneği"}
-
 ## Adım 1: HTML Belgesini Yükleyin – **how to convert html to pdf**'nin Temeli
 
 Margin veya header konularına girmeden önce bir `HTMLDocument` örneğine ihtiyacımız var. Bu nesne, PDF’ye dönüştürmek istediğiniz kaynağı temsil eder.

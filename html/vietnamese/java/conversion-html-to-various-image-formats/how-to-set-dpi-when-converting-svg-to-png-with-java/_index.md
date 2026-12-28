@@ -143,6 +143,4 @@ Hãy thoải mái thử nghiệm—dùng 72 DPI cho thumbnail web, 600 DPI c
 
 ---
 
-![how to set dpi](placeholder-image.png "Illustration of DPI setting in Java conversion workflow")
-
 ---

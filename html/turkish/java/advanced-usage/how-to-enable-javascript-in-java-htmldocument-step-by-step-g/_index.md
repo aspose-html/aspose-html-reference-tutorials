@@ -44,8 +44,6 @@ Harici tarayıcılar, Selenium yok; sadece saf Java ve Aspose.HTML.
 
 ---
 
-![how to enable JavaScript in Java HTMLDocument](placeholder.png)
-
 *Alt metin: Java HTMLDocument içinde JavaScript'i nasıl etkinleştirirsiniz*
 
 ---

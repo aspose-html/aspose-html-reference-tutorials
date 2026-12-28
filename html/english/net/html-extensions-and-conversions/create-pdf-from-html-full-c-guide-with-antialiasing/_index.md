@@ -294,5 +294,3 @@ We’ve just covered how to **create PDF from HTML** using Aspose.HTML, demonstr
 Next, you might explore **how to convert HTML to PDF** with custom headers/footers, or dive into **save HTML as PDF** while preserving hyperlinks. Both topics build naturally on what we’ve done here, and the same library makes those extensions a breeze.
 
 Got more questions? Drop a comment, experiment with the options, and happy coding! 
-
-![Diagram showing the flow from HTML file → Aspose.HTML engine → PDF file (create pdf from html)](image-placeholder.png "Create PDF from HTML conversion flow")

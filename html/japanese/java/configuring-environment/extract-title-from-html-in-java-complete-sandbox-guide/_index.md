@@ -35,8 +35,6 @@ url: /ja/java/configuring-environment/extract-title-from-html-in-java-complete-s
 
 ---
 
-![HTMLからタイトルを抽出するサンドボックス](image-placeholder.png "JavaサンドボックスでHTMLからタイトルを抽出")
-
 ## 概要: HTMLからタイトルを抽出する際にサンドボックスが重要な理由
 
 サンドボックスは、HTML ページ用の小さな囲い込みされた遊び場のようなものです。  

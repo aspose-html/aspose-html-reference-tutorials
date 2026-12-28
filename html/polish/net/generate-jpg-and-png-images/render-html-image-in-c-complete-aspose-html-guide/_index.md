@@ -253,5 +253,3 @@ Właśnie pokazaliśmy, jak **renderować obraz HTML** w C# przy użyciu Aspose.
 Gotowy na kolejne wyzwanie? Spróbuj zamienić `ImageSaveOptions` na JPEG, aby uzyskać mniejsze pliki, lub zbadaj `PdfRendererSettings`, aby osadzić czcionki dla zgodności PDF/A. Możesz także podłączyć `MyHandler` do punktu końcowego API webowego, aby zwracać obrazy na żądanie — idealne dla usług miniatur lub pipeline'ów renderowania e‑maili.
 
 Jeśli napotkasz problem lub masz pomysły na dalsze ulepszenia, śmiało zostaw komentarz. Szczęśliwego kodowania i miłego przekształcania HTML w piksele! 
-
-![Diagram showing render html image workflow](placeholder.png)

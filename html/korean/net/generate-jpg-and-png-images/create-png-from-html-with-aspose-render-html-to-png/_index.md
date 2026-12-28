@@ -74,8 +74,6 @@ Before we dive in, make sure you have:
 
 그게 전부입니다—Aspose가 자체 렌더링 엔진을 포함하고 있기 때문에 추가 바이너리나 시스템 폰트가 필요하지 않습니다. 준비되셨나요? 시작해봅시다.
 
-![HTML에서 PNG 만들기 예시](placeholder.png "HTML에서 PNG 만들기 예시")
-
 ## HTML에서 PNG 만들기 – 단계별 가이드
 
 Below we break the process into clear, numbered steps. Each step includes the **why** behind it, the exact **what** you need to type, and a short **what‑if** note for common edge cases.

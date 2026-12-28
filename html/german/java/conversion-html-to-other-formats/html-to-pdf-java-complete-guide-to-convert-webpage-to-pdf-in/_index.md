@@ -63,8 +63,6 @@ Vorkenntnisse mit Aspose sind nicht nötig – ein einfaches Java‑IDE und ein 
 
 ---
 
-![Diagramm des html to pdf java Konvertierungsablaufs](image-placeholder.png "html to pdf java Konvertierungsablauf")
-
 *Alt‑Text: Diagramm, das den html to pdf java Konvertierungsprozess vom Quell‑HTML‑File zum erzeugten PDF‑Dokument veranschaulicht.*
 
 ## Voraussetzungen

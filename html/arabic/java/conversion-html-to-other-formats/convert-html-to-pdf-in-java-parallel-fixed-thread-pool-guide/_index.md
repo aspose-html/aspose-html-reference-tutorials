@@ -241,8 +241,6 @@ YOUR_DIRECTORY/c.html → PDF created at YOUR_DIRECTORY/output/c.pdf
 
 ---
 
-![مخطط يوضح مجموعة مؤشرات ثابتة تتعامل مع مهام تحويل HTML إلى PDF بشكل متوازي](image-placeholder.png "مخطط مجموعة مؤشرات ثابتة java")
-
 *نص بديل الصورة:* “مخطط مجموعة مؤشرات ثابتة java يوضح مهام تحويل html إلى pdf المتوازية”
 
 ## أسئلة متكررة

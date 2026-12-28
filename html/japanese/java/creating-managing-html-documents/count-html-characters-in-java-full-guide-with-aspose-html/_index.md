@@ -150,8 +150,6 @@ java -cp ".:path/to/aspose-html.jar" TextSearchDemo
 
 ## Visual Summary
 
-![count html characters example](placeholder-image.png){alt="count html characters example"}
-
 この図（プレースホルダー）はフローを示しています: **Load → Extract → Count → Search → Retrieve Index**。チームメンバーにプロセスを説明するときの便利なメンタルモデルです。
 
 ## Conclusion

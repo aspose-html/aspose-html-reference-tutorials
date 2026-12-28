@@ -253,8 +253,6 @@ Jste připraveni na další krok? Zkuste experimentovat s různými hodnotami hl
 
 Máte otázky nebo obtížnou stránku, která odmítá spolupracovat? Zanechte komentář níže a pojďme to společně vyřešit. Šťastné kódování!  
 
-![Diagram ilustrující, jak omezit zdroje při převodu Aspose HTML na PDF](image-placeholder.png)
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.

@@ -36,8 +36,6 @@ Bu öğreticide bir HTML dosyasını yüklemeyi, CSS seçicileriyle öğeleri se
 
 IntelliJ IDEA veya Eclipse gibi temel bir IDE ile rahat iseniz hazırsınız. Aksi takdirde, basit bir `javac`/`java` komut satırı da işinizi görecektir.
 
-![how to load html example](placeholder.png){alt="HTML nasıl yüklenir"}
-
 ## How to Load HTML and Access Its Content
 
 İlk adım, Aspose.HTML’e dosyanızın nerede olduğunu söylemek ve bir `HTMLDocument` nesnesi oluşturmaktır. Belgeyi, sorgulayabileceğiniz canlı bir DOM ağacı olarak düşünün.

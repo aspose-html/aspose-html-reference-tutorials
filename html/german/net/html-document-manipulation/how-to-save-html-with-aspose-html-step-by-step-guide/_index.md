@@ -222,5 +222,3 @@ Wir haben **wie man HTML speichert** mit Aspose.Html behandelt, beginnend mit de
 Bereit zum Experimentieren? Versuchen Sie, das Markup zu ändern, um einen CSS‑Block einzufügen, oder passen Sie den Handler an, damit Ressourcen in einen Unterordner namens `assets` geschrieben werden. Die Flexibilität von Aspose.Html ermöglicht es Ihnen, dieselbe Kernlogik auf alles von E‑Mail‑Vorlagen bis hin zu vollwertigen Report‑Generatoren anzuwenden.
 
 Wenn Ihnen dieser Leitfaden geholfen hat, geben Sie ihm einen Daumen‑hoch, teilen Sie ihn mit einem Kollegen oder hinterlassen Sie einen Kommentar mit Ihren eigenen Varianten. Viel Spaß beim Coden!
-
-![Diagramm, das den Fluss von HTML‑String → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (wie man HTML speichert) zeigt](image-placeholder.png "Ablaufdiagramm zum Speichern von HTML")

@@ -204,5 +204,3 @@ var doc = new HTMLDocument(htmlContent, new Uri("file:///C:/MyProject/"));
 次のステップとして、カスタムフォントの追加、同一 HTML からのマルチページ PDF 生成、またはこのロジックを ASP.NET Core API に統合してオンデマンドで PNG を提供することなどに挑戦できるでしょう。可能性は無限で、ここで築いた基盤が今後も役立ちます。
 
 質問があればコメントを残してください。オプションを試してみて、コーディングを楽しんでください！
-
-![create png from html example](placeholder-image.png "create png from html")

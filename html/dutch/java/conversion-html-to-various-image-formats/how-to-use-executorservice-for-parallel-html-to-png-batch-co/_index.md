@@ -217,5 +217,3 @@ We hebben stap voor stap **how to use ExecutorService** doorlopen om **batch con
 Klaar voor de volgende uitdaging? Probeer `Converter.convert` te vervangen door de PDF‑export van Aspose om **convert html to pdf** te doen, of integreer deze logica in een Spring Boot‑microservice die upload‑en‑convert‑verzoeken accepteert. Het kernidee—het gebruik van `ExecutorService` om **run parallel tasks** uit te voeren—blijft hetzelfde, en je zult het nuttig vinden in talloze batch‑verwerkingsscenario's.
 
 Veel plezier met coderen, en moge je threads altijd levend blijven! 
-
-![how to use executorservice diagram](placeholder.png "Diagram illustrating the thread pool workflow for parallel HTML‑to‑PNG conversion")

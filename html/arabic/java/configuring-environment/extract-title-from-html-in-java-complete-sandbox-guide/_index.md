@@ -34,8 +34,6 @@ url: /ar/java/configuring-environment/extract-title-from-html-in-java-complete-s
 > - كيفية **configure script timeout** حتى لا تتسبب النصوص البرمجية الخبيثة في تعليق تطبيقك.  
 > - كيفية قراءة وسم `<title>` الناتج بعد انتهاء النص البرمجي (أو انتهاء مهلة التنفيذ).
 
-![استخراج العنوان من HTML في ساندبوكس](image-placeholder.png "استخراج العنوان من HTML باستخدام ساندبوكس Java")
-
 ## نظرة عامة: لماذا الساندبوكس مهم عند استخراج العنوان من HTML
 
 تخيل الساندبوكس كملعب صغير مسور لصفحة HTML.  

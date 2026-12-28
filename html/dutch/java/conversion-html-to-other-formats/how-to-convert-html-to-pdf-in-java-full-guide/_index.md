@@ -36,8 +36,6 @@ In deze tutorial lopen we stap voor stap door een complete, kant‑klaar oplossi
 
 Dat is alles. Geen extra build‑tools, geen server, alleen plain Java en de Aspose‑bibliotheek.
 
-![voorbeeld van hoe html naar pdf converteren](placeholder-image.png){alt="hoe html naar pdf converteren"}
-
 ## Stap 1: Laad het HTML‑document – de kern van **hoe je html naar pdf kunt converteren**
 
 Voordat we over marges of headers kunnen praten, hebben we een `HTMLDocument`‑instantie nodig. Dit object vertegenwoordigt de bron die je wilt omzetten naar een PDF.

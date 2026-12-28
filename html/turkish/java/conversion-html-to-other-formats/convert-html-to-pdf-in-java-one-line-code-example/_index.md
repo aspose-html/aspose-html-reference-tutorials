@@ -173,8 +173,6 @@ Bunları erken ele almak, ileride hata peşinde koşmanızı önler.
 
 ## Görsel özet
 
-![convert html to pdf workflow diagram](placeholder.png){alt="html'den pdf'ye dönüşüm iş akışı diyagramı"}
-
 [html'den pdf'ye dönüşüm iş akışı diyagramı](placeholder.png)
 
 Yukarıdaki diyagram (alt metin birincil anahtar kelimeyi içerir) basit akışı gösterir: **HTML source → Aspose HTML converter → PDF output + page count**.

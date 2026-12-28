@@ -222,5 +222,3 @@ Kami telah membahas **cara menyimpan html** menggunakan Aspose.Html, mulai dari 
 Siap bereksperimen? Coba ubah markup untuk menyertakan blok CSS, atau sesuaikan handler agar menulis sumber daya ke sub‑folder bernama `assets`. Fleksibilitas Aspose.Html memungkinkan Anda menyesuaikan logika inti yang sama untuk apa saja, mulai dari templat email hingga generator laporan lengkap.
 
 Jika Anda menemukan panduan ini berguna, beri jempol, bagikan dengan rekan kerja, atau tinggalkan komentar dengan variasi Anda sendiri. Selamat coding!
-
-![Diagram yang menunjukkan alur dari string HTML → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (cara menyimpan html)](image-placeholder.png "diagram alur cara menyimpan html")

@@ -47,8 +47,6 @@ dotnet add package Aspose.HTML
 
 बस इतना ही—कोई अतिरिक्त नेटिव बाइनरी या सिस्टम‑व्यापी इंस्टॉलेशन आवश्यक नहीं है।
 
-![HTML से बनाई गई परिणामस्वरूप PNG छवि – create png from html](placeholder.png "HTML से बनाई गई परिणामस्वरूप PNG छवि – create png from html")
-
 *(alt text: “HTML से बनाई गई परिणामस्वरूप PNG छवि – create png from html”)*
 
 ## चरण 1 – HTML दस्तावेज़ लोड करें (HTML से PNG बनाएं)

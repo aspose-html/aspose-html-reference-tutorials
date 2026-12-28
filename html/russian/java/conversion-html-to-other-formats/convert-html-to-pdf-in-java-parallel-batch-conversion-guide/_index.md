@@ -50,8 +50,6 @@ url: /ru/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-paral
 
 ---
 
-![convert html to pdf illustration](placeholder-image.jpg){alt="convert html to pdf example"}
-
 ## Шаг 1: Создание пула потоков фиксированного размера (fixed thread pool java)
 
 Первое, что вам нужно — пул рабочих потоков, который будет выполнять задачи конвертации параллельно. Использование `Executors.newFixedThreadPool` даёт предсказуемое количество потоков, что помогает стабилизировать загрузку CPU и не перегружать файловую систему.

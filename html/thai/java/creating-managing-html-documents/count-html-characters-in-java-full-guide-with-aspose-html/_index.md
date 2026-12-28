@@ -152,8 +152,6 @@ java -cp ".:path/to/aspose-html.jar" TextSearchDemo
 
 ## สรุปภาพรวม
 
-![count html characters example](placeholder-image.png){alt="count html characters example"}
-
 แผนภาพ (placeholder) แสดงกระบวนการ: **Load → Extract → Count → Search → Retrieve Index** เป็นโมเดลเชิงความคิดที่สะดวกเมื่อคุณอธิบายกระบวนการให้ทีมงานฟัง.
 
 ## สรุป

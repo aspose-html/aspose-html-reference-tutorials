@@ -178,8 +178,6 @@ Jika paragraf mewarisi warnanya dari induk, output akan mencerminkan nilai yang 
 
 ## Visual Overview
 
-![contoh cara membaca css yang menunjukkan output konsol warna terhitung](placeholder-image.png){alt="contoh cara membaca css"}
-
 Tangkapan layar di atas menggambarkan konsol setelah menjalankan program, mengonfirmasi bahwa kami berhasil **membaca css**, mengambil **warna terhitung**, dan mencetaknya.
 
 ---

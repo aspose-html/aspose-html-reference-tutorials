@@ -163,8 +163,6 @@ new ImageRenderer(renderingOptions).Render(htmlDoc, "YOUR_DIRECTORY/out.png");
 
 **你将看到：** 在 `YOUR_DIRECTORY` 下生成名为 `out.png` 的 PNG 文件，其效果与浏览器渲染的 HTML 完全一致，并且带有我们之前设置的粗斜体样式。
 
-![创建 memory stream 输出的截图](placeholder-image.png "创建 memory stream 示例")
-
 *图片 alt 文本包含主要关键词，以满足 SEO 要求。*
 
 ## 常见问题与注意事项

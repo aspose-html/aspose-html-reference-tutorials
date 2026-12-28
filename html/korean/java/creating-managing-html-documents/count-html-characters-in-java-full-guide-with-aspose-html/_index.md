@@ -150,8 +150,6 @@ java -cp ".:path/to/aspose-html.jar" TextSearchDemo
 
 ## 시각적 요약
 
-![count html characters example](placeholder-image.png){alt="count html characters example"}
-
 플레이스홀더 다이어그램은 **Load → Extract → Count → Search → Retrieve Index** 흐름을 보여줍니다. 팀원에게 프로세스를 설명할 때 유용한 머릿속 모델이 됩니다.
 
 ## 결론

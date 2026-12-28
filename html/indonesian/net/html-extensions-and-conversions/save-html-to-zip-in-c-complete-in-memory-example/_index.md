@@ -247,6 +247,4 @@ Selamat coding, semoga arsip Anda selalu zip‑tastic!
 
 ---
 
-![Diagram showing the flow of saving HTML to ZIP in memory](placeholder-image.png){alt="save html to zip diagram"}
-
 ---

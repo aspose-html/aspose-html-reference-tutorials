@@ -62,8 +62,6 @@ We'll walk through a complete, runnable example using the Aspose.Words for Pytho
 
 That’s it—no extra services, no fiddly command‑line tricks. Ready? Let’s dive in.
 
-![Create markdown from html workflow](image-placeholder.png "Diagram showing create markdown from html workflow")
-
 ## Step 1: Create an HTML Document from a String
 
 The first thing you have to do is feed the raw HTML into an `HTMLDocument` object. Think of this as turning your string into a document tree that Aspose can understand.

@@ -62,8 +62,6 @@ Kami akan membimbing Anda melalui contoh lengkap yang dapat dijalankan menggunak
 
 Itu saja—tanpa layanan tambahan, tanpa trik baris perintah yang rumit. Siap? Mari kita mulai.
 
-![Buat markdown dari alur kerja html](image-placeholder.png "Diagram yang menunjukkan alur kerja membuat markdown dari html")
-
 ## Langkah 1: Buat Dokumen HTML dari String
 
 Hal pertama yang harus Anda lakukan adalah memasukkan HTML mentah ke dalam objek `HTMLDocument`. Anggap ini sebagai mengubah string Anda menjadi pohon dokumen yang dapat dipahami oleh Aspose.

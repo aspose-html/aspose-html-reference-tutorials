@@ -155,8 +155,6 @@ Blok kode di atas sudah mengikuti lima langkah ini, jadi Anda dapat menyalinnya 
 
 Setelah menjalankan program Anda harus melihat berkas bernama `hinted.png` di folder proyek Anda. Gambar tersebut berukuran 800 × 200 px, dengan kalimat *“Hinted text looks sharper on Linux.”* dirender dalam gaya bersih dan anti‑aliased. Bandingkan dengan versi yang dirender dengan `UseAntialiasing = false`; perbedaannya terlihat terutama pada goresan diagonal dan ukuran font kecil.
 
-![Contoh cara mengaktifkan antialiasing](placeholder.png)
-
 *Tangkapan layar di atas (placeholder) menggambarkan tepi halus yang Anda dapatkan ketika antialiasing dan hinting diaktifkan.*
 
 ## Kesimpulan

@@ -200,5 +200,3 @@ Wir haben **gezeigt, wie man HTML zu WebP** in Java von Anfang bis Ende konverti
 Bereit für die nächste Herausforderung? Versuchen Sie, ein ganzes Verzeichnis von HTML‑Seiten zu konvertieren, experimentieren Sie mit verschiedenen `quality`‑Werten oder kombinieren Sie die Ausgabe mit einem PDF‑Generator für automatisierte Berichtserstellung. Der Himmel ist die Grenze, wenn Sie **HTML‑zu‑Bild‑Konvertierung** mit dem Java‑Ökosystem verbinden.
 
 Wenn Ihnen dieser Leitfaden geholfen hat, teilen Sie ihn gerne, geben Sie dem Repository einen Stern oder hinterlassen Sie einen Kommentar mit Ihren eigenen Tipps. Viel Spaß beim Coden! 
-
-![Beispiel für die Konvertierung von HTML zu WebP](placeholder-image.png "Beispiel für die Konvertierung von HTML zu WebP")

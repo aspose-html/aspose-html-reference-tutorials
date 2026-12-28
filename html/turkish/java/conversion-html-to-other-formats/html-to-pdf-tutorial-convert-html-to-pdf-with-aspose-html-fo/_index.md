@@ -66,8 +66,6 @@ Bu rehberin sonunda, herhangi bir Java projesine ekleyebileceğiniz yeniden kull
 
 Harici PDF araçları yok, yerel ikili dosyalar yok—sadece saf Java.
 
-![Diagram showing html to pdf tutorial flow using Aspose HTML for Java](image-placeholder.png "html to pdf tutorial")
-
 ## Step 1: Add Aspose.HTML Dependency (How to convert html)
 ## Adım 1: Aspose.HTML Bağımlılığını Ekleyin (HTML Nasıl Dönüştürülür)
 

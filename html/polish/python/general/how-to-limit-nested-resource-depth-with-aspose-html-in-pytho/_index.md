@@ -193,7 +193,6 @@ Gotowy, aby dowiedzieć się więcej? Spróbuj połączyć limit głębokości z
 --- 
 
 *Obraz ilustrujący ustawienie limitu głębokości (opcjonalnie):*  
-![Zrzut ekranu pokazujący ustawienie limitu zagnieżdżonych zasobów w Pythonie](placeholder.png "limit głębokości zagnieżdżonych zasobów")
 
 ## Co powinieneś nauczyć się dalej?
 

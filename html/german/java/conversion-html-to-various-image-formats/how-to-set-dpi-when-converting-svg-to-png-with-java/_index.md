@@ -144,6 +144,4 @@ Experimentieren Sie gern – probieren Sie 72 DPI für Web‑Thumbnails, 600�
 
 ---
 
-![wie man DPI einstellt](placeholder-image.png "Illustration der DPI‑Einstellung im Java‑Konvertierungs‑Workflow")
-
 ---

@@ -154,8 +154,6 @@ Queste modifiche rendono la soluzione sufficientemente robusta per pipeline di p
 
 ## Riepilogo visivo
 
-![count html characters example](placeholder-image.png){alt="esempio di conteggio dei caratteri html"}
-
 Il diagramma (segnaposto) illustra il flusso: **Carica → Estrai → Conta → Ricerca → Recupera indice**. È un modello mentale utile quando spieghi il processo ai colleghi.
 
 ## Conclusione

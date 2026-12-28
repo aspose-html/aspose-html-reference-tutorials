@@ -169,8 +169,6 @@ PdfConversionResult result = Converter.convertHTML(htmlSource, "output.pdf", opt
 
 ## ملخص بصري
 
-![convert html to pdf workflow diagram](placeholder.png){alt="مخطط سير عمل تحويل html إلى pdf"}
-
 [مخطط سير عمل تحويل html إلى pdf](placeholder.png)
 
 المخطط أعلاه (نص alt يتضمن الكلمة الرئيسية) يوضح التدفق البسيط: **مصدر HTML → محول Aspose HTML → مخرجات PDF + عدد الصفحات**.

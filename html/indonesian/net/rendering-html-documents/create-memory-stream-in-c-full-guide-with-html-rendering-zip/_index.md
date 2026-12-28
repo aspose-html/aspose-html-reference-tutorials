@@ -166,8 +166,6 @@ new ImageRenderer(renderingOptions).Render(htmlDoc, "YOUR_DIRECTORY/out.png");
 
 **Apa yang akan Anda lihat:** File PNG bernama `out.png` di dalam `YOUR_DIRECTORY` yang terlihat persis seperti browser merender HTML, tetapi dengan gaya bold‑italic yang kami setel sebelumnya.
 
-![Tangkapan layar output create memory stream](placeholder-image.png "contoh create memory stream")
-
 *Teks alt gambar mencakup kata kunci utama untuk memenuhi SEO.*
 
 ## Pertanyaan Umum & Hal-hal yang Perlu Diwaspadai

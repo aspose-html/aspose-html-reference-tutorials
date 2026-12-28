@@ -36,8 +36,6 @@ url: /hi/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-in-jav
 
 बस इतना ही। कोई अतिरिक्त बिल्ड टूल नहीं, कोई सर्वर नहीं, सिर्फ साधारण Java और Aspose लाइब्रेरी।
 
-![how to convert html to pdf example](placeholder-image.png){alt="HTML को PDF में कैसे बदलें"}
-
 ## चरण 1: HTML दस्तावेज़ लोड करें – **how to convert html to pdf** का मूल
 
 Margins या headers के बारे में बात करने से पहले हमें एक `HTMLDocument` इंस्टेंस चाहिए। यह ऑब्जेक्ट उस स्रोत का प्रतिनिधित्व करता है जिसे आप PDF में बदलना चाहते हैं।

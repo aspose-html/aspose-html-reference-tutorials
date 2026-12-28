@@ -194,7 +194,6 @@ resource_options.max_resource_size = 5 * 1024 * 1024  # 5 MiB per resource
 --- 
 
 *說明深度限制設定的示意圖（可選）：*  
-![Screenshot showing limit nested resource depth setting in Python](placeholder.png "limit nested resource depth")
 
 ## 接下來該學什麼？
 

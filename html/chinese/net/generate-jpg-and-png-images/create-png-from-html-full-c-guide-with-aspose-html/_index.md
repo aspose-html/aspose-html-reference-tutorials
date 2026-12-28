@@ -244,5 +244,3 @@ Aspose.HTML 会根据源文件所在目录自动解析相对 URL。只需确保�
 我们展示了一种直接、可投入生产的方式，使用 Aspose.HTML for .NET **从 HTML 创建 PNG**。教程涵盖了安装包、加载 HTML、设置尺寸与质量、转换为 PNG、以及验证结果的完整流程。拥有完整源码后，你可以将该模式应用于批处理任务、Web 服务或任何需要 **将 HTML 转换为 PNG**、**将 HTML 渲染为图像**、**设置图像大小 HTML**、以及 **将 HTML 保存为 PNG** 的场景。祝编码愉快！
 
 ---
-
-![Diagram showing the flow from HTML file → Aspose.HTML → PNG output (create png from html)](placeholder-image.png "Create PNG from HTML flow diagram")

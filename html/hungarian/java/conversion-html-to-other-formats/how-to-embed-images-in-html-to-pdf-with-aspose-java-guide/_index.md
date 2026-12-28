@@ -267,5 +267,3 @@ Ha már magabiztos vagy ezzel a beállítással, a következő logikus lépések
 Boldog kódolást, és legyenek a PDF‑jeid mindig úgy, ahogy megtervezted!
 
 ---  
-
-![képek beágyazásának példája](placeholder.png "képek beágyazása PDF konverzió során")

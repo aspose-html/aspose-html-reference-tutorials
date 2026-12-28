@@ -74,8 +74,6 @@ Než se pustíme do kódu, ujistěte se, že máte:
 
 A to je vše – žádné další binární soubory ani systémové fonty, protože Aspose obsahuje vlastní renderovací engine. Připravení? Pojďme na to.
 
-![create png from html example](placeholder.png "create png from html example")
-
 ## create png from html – Step‑by‑Step Guide
 
 Níže rozdělujeme proces do přehledných, číslovaných kroků. Každý krok obsahuje **why**, **what** a krátkou poznámku **what‑if** pro běžné okrajové případy.

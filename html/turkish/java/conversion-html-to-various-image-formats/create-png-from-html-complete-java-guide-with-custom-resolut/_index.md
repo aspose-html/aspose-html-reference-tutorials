@@ -237,8 +237,6 @@ Sonraki adımda, **convert html to png** işlemini su işaretleri ekleme, `java.
 
 İyi kodlamalar, ve takıldığınız bir nokta olursa yorum bırakmaktan çekinmeyin! 
 
-![HTML giriş → Aspose render motoru → PNG çıkışı (300 DPI) gösteren diyagram](image-placeholder.png "HTML'den PNG oluşturma iş akışı – yüksek çözünürlüklü dönüşüm")
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.

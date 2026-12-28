@@ -40,8 +40,6 @@ Java에서 HTML 파일을 로드할 때 **JavaScript를 어떻게 활성화하�
 
 외부 브라우저나 Selenium 없이 순수 Java와 Aspose.HTML만으로 진행합니다.
 
-![how to enable JavaScript in Java HTMLDocument](placeholder.png)
-
 *Alt text: Java HTMLDocument에서 JavaScript를 활성화하는 방법*
 
 ---

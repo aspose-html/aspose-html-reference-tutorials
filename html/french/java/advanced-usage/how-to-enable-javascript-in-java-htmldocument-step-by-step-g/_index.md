@@ -42,8 +42,6 @@ Dans ce tutoriel, nous parcourrons le chargement d’HTML avec prise en charge d
 
 Pas de navigateurs externes, pas de Selenium, juste du Java pur et Aspose.HTML.
 
-![comment activer JavaScript dans Java HTMLDocument](placeholder.png)
-
 *Texte alternatif : comment activer JavaScript dans Java HTMLDocument*
 
 ## Étape 1 – Ajouter Aspose.HTML à votre projet

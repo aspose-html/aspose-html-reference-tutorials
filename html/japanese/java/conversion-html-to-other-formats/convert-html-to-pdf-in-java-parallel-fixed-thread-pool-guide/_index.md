@@ -239,8 +239,6 @@ YOUR_DIRECTORY/c.html → PDF created at YOUR_DIRECTORY/output/c.pdf
 
 ---
 
-![複数の HTML から PDF へのタスクを並列に処理する固定スレッドプールの図](image-placeholder.png "fixed thread pool java 図")
-
 *画像の代替テキスト:* “並列 convert html to pdf タスクを示す fixed thread pool java 図”
 
 ## よくある質問

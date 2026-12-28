@@ -153,8 +153,6 @@ htmlDoc.Body.AppendChild(p);
 
 프로그램을 실행하면 프로젝트 폴더에 `hinted.png` 파일이 생성됩니다. 이미지 크기는 800 × 200 px이며, 문장 *“Hinted text looks sharper on Linux.”*이 깨끗하고 안티앨리어싱된 스타일로 렌더링됩니다. `UseAntialiasing = false`로 렌더링한 버전과 비교해 보세요; 특히 대각선 스트로크와 작은 폰트 크기에서 차이가 뚜렷하게 나타납니다.
 
-![안티앨리어싱 활성화 예시](placeholder.png)
-
 *위 스크린샷(placeholder)은 안티앨리어싱과 힌팅을 활성화했을 때 얻을 수 있는 부드러운 가장자리를 보여줍니다.*
 
 ## 결론

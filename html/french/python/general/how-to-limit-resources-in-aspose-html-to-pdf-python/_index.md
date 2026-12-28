@@ -255,8 +255,6 @@ Prêt pour l’étape suivante ? Essayez différents niveaux de profondeur, co
 
 Des questions ou un site récalcitrant qui refuse de coopérer ? Laissez un commentaire ci‑dessous, et résolvons le problème ensemble. Bon codage !  
 
-![Diagramme illustrant comment limiter les ressources lors de la conversion Aspose HTML vers PDF](image-placeholder.png)
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.

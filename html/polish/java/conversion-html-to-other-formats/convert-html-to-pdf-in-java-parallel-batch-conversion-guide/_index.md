@@ -49,8 +49,6 @@ Nie są wymagane żadne zewnętrzne narzędzia budujące poza plikiem JAR Aspose
 
 ---
 
-![przykład konwersji html do pdf](placeholder-image.jpg){alt="przykład konwersji html do pdf"}
-
 ## Krok 1: Utwórz stałą pulę wątków o określonym rozmiarze (fixed thread pool java)
 
 Pierwszą rzeczą, której potrzebujesz, jest pula wątków pracowników, które będą wykonywać zadania konwersji równolegle. Użycie `Executors.newFixedThreadPool` zapewnia przewidywalną liczbę wątków, co pomaga utrzymać stabilne zużycie CPU i unika przeciążenia systemu plików.

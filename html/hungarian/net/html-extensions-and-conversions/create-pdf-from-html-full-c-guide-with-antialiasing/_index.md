@@ -296,5 +296,3 @@ Most bemutattuk, hogyan **PDF‑t hozhatunk létre HTML‑ből** az Aspose.HTML 
 Ezután érdemes lehet felfedezni, hogyan **konvertáljunk HTML‑t PDF‑vé** egyedi fejléc/lábléc hozzáadásával, vagy elmélyedni a **HTML mentésében PDF‑ként** a hiperhivatkozások megőrzése mellett. Mindkét téma természetesen épül arra, amit itt megtettünk, és ugyanaz a könyvtár könnyedén lehetővé teszi ezeket a bővítéseket.
 
 Van még kérdésed? Írj kommentet, kísérletezz a beállításokkal, és jó kódolást! 
-
-![Diagram showing the flow from HTML file → Aspose.HTML engine → PDF file (create pdf from html)](image-placeholder.png "Create PDF from HTML conversion flow")

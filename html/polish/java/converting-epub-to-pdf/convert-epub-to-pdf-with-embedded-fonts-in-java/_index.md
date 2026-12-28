@@ -41,8 +41,6 @@ Pod koniec tego przewodnika będziesz mieć gotowy do uruchomienia program w Jav
 
 To wszystko. Jeśli już masz projekt Maven lub Gradle, po prostu dodaj zależność Aspose.HTML i możesz ruszać dalej.
 
-![convert epub to pdf with embedded fonts](image-placeholder.png "Illustration of converting an EPUB file to a PDF with embedded fonts")
-
 ## Krok 1: Skonfiguruj projekt i dodaj Aspose.HTML
 
 ### Maven

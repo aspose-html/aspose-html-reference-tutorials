@@ -74,8 +74,6 @@ url: /ru/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-render
 
 И всё — никаких дополнительных бинарных файлов или системных шрифтов, потому что Aspose поставляется со своим движком рендеринга. Готовы? Поехали.
 
-![create png from html example](placeholder.png "create png from html example")
-
 ## create png from html – Пошаговое руководство
 
 Ниже процесс разбит на чёткие, пронумерованные шаги. Каждый шаг включает **почему** он нужен, точный **что** нужно ввести и короткую **заметку «что‑если»** для типовых граничных случаев.

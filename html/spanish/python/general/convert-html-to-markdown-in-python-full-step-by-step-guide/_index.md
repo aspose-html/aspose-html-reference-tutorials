@@ -206,8 +206,6 @@ Ese es todo el flujo de **convert html to markdown**, destilado en cuatro pasos 
 
 *¿Listo para automatizar tu pipeline de documentación? Obtén el script, apunta a tu fuente HTML y deja que la conversión haga el trabajo pesado. Si encuentras algún problema, deja un comentario abajo—¡feliz codificación!*
 
-![Diagrama que muestra el flujo desde archivo HTML → HTMLDocument → MarkdownSaveOptions (con estilo Git) → Converter → archivo Markdown](image-placeholder.png "Diagrama del flujo de conversión de HTML a Markdown")
-
 ## ¿Qué Deberías Aprender a Continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

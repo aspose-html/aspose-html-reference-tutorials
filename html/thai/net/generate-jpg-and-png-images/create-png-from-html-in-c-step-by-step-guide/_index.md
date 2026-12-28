@@ -47,8 +47,6 @@ dotnet add package Aspose.HTML
 
 แค่นั้น—ไม่ต้องมีไบนารีเนทีฟเพิ่มเติมหรือการติดตั้งระดับระบบ
 
-![Resulting PNG image that was created from HTML – create png from html](placeholder.png "Resulting PNG image that was created from HTML – create png from html")
-
 *(ข้อความแทนภาพ: “Resulting PNG image that was created from HTML – create png from html”)*
 
 ## ขั้นตอนที่ 1 – โหลดเอกสาร HTML (create PNG from HTML)

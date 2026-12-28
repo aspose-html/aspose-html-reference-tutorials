@@ -142,6 +142,4 @@ SVG‑to‑PNG 변환 시 **DPI를 설정하는 방법**은 `ImageConversionOpti
 
 ---
 
-![DPI 설정 방법](placeholder-image.png "Java 변환 워크플로우에서 DPI 설정을 보여주는 일러스트")
-
 ---

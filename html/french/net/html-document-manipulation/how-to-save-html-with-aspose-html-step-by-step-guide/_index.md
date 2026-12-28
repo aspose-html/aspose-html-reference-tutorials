@@ -220,5 +220,3 @@ Nous avons couvert **comment enregistrer du html** avec Aspose.Html, en partant 
 Prêt à expérimenter ? Essayez de modifier le balisage pour inclure un bloc CSS, ou ajustez le gestionnaire pour écrire les ressources dans un sous‑dossier nommé `assets`. La flexibilité d’Aspose.Html vous permet d’adapter la même logique de base à tout, des modèles d’e‑mail aux générateurs de rapports complets.
 
 Si vous avez trouvé ce guide utile, donnez‑lui un pouce en l’air, partagez‑le avec un collègue, ou laissez un commentaire avec vos propres variantes. Bon codage !
-
-![Diagramme montrant le flux de la chaîne HTML → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (comment enregistrer du html)](image-placeholder.png "diagramme du flux comment enregistrer du html")

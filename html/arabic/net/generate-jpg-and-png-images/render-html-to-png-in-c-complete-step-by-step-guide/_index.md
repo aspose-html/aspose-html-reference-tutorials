@@ -145,8 +145,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 بعد تشغيل البرنامج، افتح `output/page.png`. يجب أن ترى لقطة دقيقة لـ `https://example.com` بأبعاد 1024 × 768 بكسل، مع خلفية بيضاء صلبة. إذا ظهرت الصورة غير واضحة، زد الأبعاد أو فعّل DPI أعلى عبر `renderingOptions.DpiX`/`DpiY`.
 
-![render html to png example](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "render html to png output")
-
 *نص بديل: مخرجات render html to png*
 
 ## المشكلات الشائعة & نصائح احترافية

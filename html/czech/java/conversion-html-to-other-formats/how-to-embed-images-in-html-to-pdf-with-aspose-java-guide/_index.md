@@ -266,5 +266,3 @@ Pokud vám toto nastavení vyhovuje, další logické kroky jsou:
 Šťastné kódování a ať vaše PDF vždy vypadají přesně tak, jak jste je navrhli!  
 
 ---  
-
-![how to embed images example](placeholder.png "how to embed images in PDF conversion")

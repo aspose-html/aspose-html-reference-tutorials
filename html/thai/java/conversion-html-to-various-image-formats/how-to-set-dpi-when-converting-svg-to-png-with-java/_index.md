@@ -142,6 +142,4 @@ public class SvgToPng {
 
 ---
 
-![วิธีตั้งค่า dpi](placeholder-image.png "ภาพประกอบการตั้งค่า DPI ในกระบวนการแปลงด้วย Java")
-
 ---

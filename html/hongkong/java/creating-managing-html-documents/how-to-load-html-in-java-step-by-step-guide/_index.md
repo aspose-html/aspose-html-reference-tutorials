@@ -35,8 +35,6 @@ url: /zh-hant/java/creating-managing-html-documents/how-to-load-html-in-java-ste
 
 如果你熟悉 IntelliJ IDEA 或 Eclipse 等基本 IDE，就已經準備好。若不熟悉，也可以直接使用 `javac`/`java` 指令行完成。
 
-![how to load html example](placeholder.png){alt="如何載入 HTML"}
-
 ## 如何載入 HTML 並存取其內容
 
 第一步就是告訴 Aspose.HTML 你的檔案所在位置，並建立 `HTMLDocument` 物件。把文件想成一棵可即時查詢的 DOM 樹。

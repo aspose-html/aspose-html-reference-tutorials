@@ -240,8 +240,6 @@ Now that you can **convert html to pdf java** in parallel, you might explore:
 
 Each of these extensions builds on the core concepts you just mastered: **fixed thread pool java**, **process files in parallel**, and **generate pdf from html**.
 
-![Diagramm eines festen Thread-Pools, der mehrere HTML-zu-PDF-Aufgaben parallel verarbeitet](image-placeholder.png "Diagramm eines festen Thread-Pools in Java")
-
 *Bild-Alt-Text:* “Diagramm eines festen Thread-Pools in Java, das parallele html‑zu‑pdf‑Aufgaben zeigt”
 
 ## Häufig gestellte Fragen

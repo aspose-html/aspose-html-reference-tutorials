@@ -179,8 +179,6 @@ Estos escenarios “qué pasa si” son comunes cuando empiezas a **leer css** d
 
 ## Visión general visual
 
-![how to read css example showing the console output of computed color](placeholder-image.png){alt="how to read css example"}
-
 La captura de pantalla anterior muestra la consola después de ejecutar el programa, confirmando que hemos **read css** con éxito, obtenido el **computed color** y lo hemos impreso.
 
 ---

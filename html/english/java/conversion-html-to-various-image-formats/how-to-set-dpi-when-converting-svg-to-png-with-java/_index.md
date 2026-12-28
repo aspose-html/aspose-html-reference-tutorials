@@ -142,6 +142,4 @@ Feel free to experiment—try 72 DPI for web thumbnails, 600 DPI for large�
 
 ---
 
-![how to set dpi](placeholder-image.png "Illustration of DPI setting in Java conversion workflow")
-
 ---

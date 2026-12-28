@@ -180,8 +180,6 @@ Te „co‑jeśli” są powszechne, gdy zaczynasz **reading css** z rzeczywisty
 
 ## Przegląd wizualny
 
-![przykład odczytywania css pokazujący wynik konsoli z obliczonym kolorem](placeholder-image.png){alt="przykład odczytywania css pokazujący wynik konsoli z obliczonym kolorem"}
-
 Powyższy zrzut ekranu ilustruje konsolę po uruchomieniu programu, potwierdzając, że udało się **odczytać css**, pobrać **obliczony kolor** i wypisać go.
 
 ---

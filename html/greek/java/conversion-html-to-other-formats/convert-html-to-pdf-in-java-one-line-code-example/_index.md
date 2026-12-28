@@ -170,8 +170,6 @@ PdfConversionResult result = Converter.convertHTML(htmlSource, "output.pdf", opt
 
 ## Οπτική σύνοψη
 
-![convert html to pdf workflow diagram](placeholder.png){alt="διάγραμμα ροής μετατροπής html σε pdf"}
-
 [διάγραμμα ροής μετατροπής html σε pdf](placeholder.png)
 
 Το παραπάνω διάγραμμα (το alt text περιλαμβάνει τη βασική λέξη-κλειδί) απεικονίζει τη απλή ροή: **HTML source → Aspose HTML converter → PDF output + page count**.

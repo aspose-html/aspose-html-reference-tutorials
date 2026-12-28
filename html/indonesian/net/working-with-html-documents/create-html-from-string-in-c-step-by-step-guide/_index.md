@@ -39,8 +39,6 @@ Pernah perlu **create HTML from string** dalam aplikasi .NET dan tidak yakin har
 
 Itu saja. Tidak ada layanan tambahan, tidak ada file eksternal, hanya kode.
 
-![Diagram illustrating how to create HTML from string, save it, and pipe it into a stream](placeholder-image.png "Create HTML from string flow diagram")
-
 ## Langkah 1 – Siapkan Proyek dan Instal Aspose.HTML
 
 Untuk menjaga semuanya rapi, mulai proyek konsol baru:

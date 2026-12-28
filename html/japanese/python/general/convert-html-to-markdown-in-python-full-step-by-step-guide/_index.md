@@ -225,8 +225,6 @@ That’s the entire **convert html to markdown** workflow, distilled into four e
 
 *ドキュメントパイプラインを自動化する準備はできましたか？ スクリプトを取得し、HTML ソースを指定して、変換に重い処理を任せましょう。問題があれば下にコメントを残してください—ハッピーコーディング！*
 
-![HTML ファイル → HTMLDocument → MarkdownSaveOptions（Git フレーバー） → Converter → Markdown ファイルへのフローを示す図](image-placeholder.png "HTML から Markdown への変換フローの図")
-
 ## 次に学ぶべきことは？
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

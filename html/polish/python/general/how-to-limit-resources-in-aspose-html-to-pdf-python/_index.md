@@ -254,8 +254,6 @@ Gotowy na kolejny krok? Spróbuj eksperymentować z różnymi wartościami głę
 
 Masz pytania lub trudną witrynę, która nie chce współpracować? Dodaj komentarz poniżej, a wspólnie rozwiążemy problem. Szczęśliwego kodowania!  
 
-![Diagram ilustrujący, jak ograniczyć zasoby w konwersji Aspose HTML do PDF](image-placeholder.png)
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.

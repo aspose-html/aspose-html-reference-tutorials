@@ -154,8 +154,6 @@ Những điều chỉnh này làm cho giải pháp đủ mạnh mẽ cho các pi
 
 ## Tóm tắt trực quan
 
-![count html characters example](placeholder-image.png){alt="ví dụ đếm ký tự HTML"}
-
 Sơ đồ (placeholder) minh họa luồng: **Load → Extract → Count → Search → Retrieve Index**. Đây là mô hình tư duy hữu ích khi bạn giải thích quy trình cho đồng nghiệp.
 
 ## Kết luận

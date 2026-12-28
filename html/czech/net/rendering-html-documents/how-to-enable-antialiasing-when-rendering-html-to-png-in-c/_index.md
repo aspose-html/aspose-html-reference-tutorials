@@ -155,8 +155,6 @@ Kódový blok nahoře již následuje těchto pět kroků, takže jej můžete z
 
 Po spuštění programu byste měli ve složce projektu vidět soubor pojmenovaný `hinted.png`. Obrázek bude mít rozměry 800 × 200 px a bude obsahovat větu *„Hinted text looks sharper on Linux.“* vykreslenou čistým, antialiasovaným stylem. Porovnejte jej s verzí renderovanou s `UseAntialiasing = false`; rozdíl je patrný zejména u úhlových tahů a malých velikostí písma.
 
-![How to enable antialiasing example](placeholder.png)
-
 *Výše uvedený snímek (placeholder) ilustruje hladké okraje, které získáte při zapnutém antialiasingu a hintingu.*
 
 ## Závěr

@@ -211,5 +211,3 @@ Probrali jsme **jak převést HTML na WebP** v Javě od začátku do konce, pomo
 Jste připraveni na další výzvu? Zkuste převést celý adresář HTML stránek, experimentujte s různými úrovněmi `quality` nebo kombinujte výstup s generátorem PDF pro automatické vytváření reportů. Možnosti jsou neomezené, když spojíte **převod HTML na obrázek** s ekosystémem Javy.
 
 Pokud se vám tento průvodce líbil, neváhejte jej sdílet, přidat hvězdičku do repozitáře nebo zanechat komentář s vlastními tipy. Šťastné programování! 
-
-![Jak převést HTML na WebP příklad](placeholder-image.png "Jak převést HTML na WebP")

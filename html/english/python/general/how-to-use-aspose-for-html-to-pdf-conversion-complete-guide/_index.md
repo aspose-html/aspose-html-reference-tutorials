@@ -65,8 +65,6 @@ Ever wondered **how to use Aspose** when you need to turn a bulky HTML report in
 
 In this tutorial we’ll walk through a hands‑on example that shows you exactly **how to use Aspose** to **save HTML as PDF**, turn on streaming, and verify that the output looks right. By the end you’ll have a reusable snippet you can drop into any Python project.
 
-![how to use aspose conversion flow](placeholder-image.png)
-
 ## What This Guide Covers
 
 - Setting up the Aspose.HTML for Python environment  

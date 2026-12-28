@@ -73,8 +73,6 @@ url: /zh/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-render
 
 就这些——不需要额外的二进制文件或系统字体，因为 Aspose 已经内置了渲染引擎。准备好了吗？让我们开始吧。
 
-![create png from html example](placeholder.png "create png from html example")
-
 ## 从 HTML 创建 PNG – 步骤指南
 
 下面我们将整个过程拆分为清晰的编号步骤。每一步都包含 **原因**、**具体操作**，以及常见边缘情况的 **如果‑怎么办** 说明。

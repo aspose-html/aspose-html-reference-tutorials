@@ -230,5 +230,3 @@ Megmutattuk, hogyan **menthetünk HTML‑t ZIP‑be** az Aspose.HTML, egy **egye
 Nyugodtan kísérletezz: cseréld le a `MemoryStream`‑et egy felhő‑tároló stream‑re, adj hozzá jelszóvédelmet, vagy párhuzamosan dolgozz több száz oldallal. A magminta – betöltés, kezelő, konfiguráció, mentés – változatlan marad, így újrahasználható építőelemmé válik minden .NET megoldáshoz, amelynek **HTML‑t ZIP‑be kell renderelnie** vagy **ZIP‑et kell létrehoznia HTML‑ből**.
 
 További kérdéseid vannak az egyedi erőforráskezelésről vagy más Aspose.HTML funkciókról? Írj egy megjegyzést alább, és jó kódolást kívánok!  
-
-![Diagram showing the flow from HTML source to in‑memory ZIP archive](placeholder.png "HTML forrásból memóriában lévő ZIP archívum áramlása")

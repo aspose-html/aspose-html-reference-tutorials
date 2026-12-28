@@ -36,8 +36,6 @@ Trong tutorial này, chúng ta sẽ đi qua các bước tải một tệp HTML,
 
 Nếu bạn đã quen với một IDE cơ bản như IntelliJ IDEA hoặc Eclipse, bạn đã sẵn sàng. Nếu không, một dòng lệnh `javac`/`java` đơn giản cũng đủ.
 
-![cách tải html ví dụ](placeholder.png){alt="cách tải html"}
-
 ## Cách tải HTML và truy cập nội dung của nó
 
 Bước đầu tiên là cho Aspose.HTML biết tệp của bạn nằm ở đâu và tạo một đối tượng `HTMLDocument`. Hãy nghĩ tài liệu như một cây DOM sống mà bạn có thể truy vấn.

@@ -170,8 +170,6 @@ Menangani ini sejak awal menyelamatkan Anda dari mengejar bug di kemudian hari.
 
 ## Ringkasan visual
 
-![diagram alur mengonversi html ke pdf](placeholder.png){alt="diagram alur mengonversi html ke pdf"}
-
 [diagram alur mengonversi html ke pdf](placeholder.png)
 
 Diagram di atas (teks alt mencakup kata kunci utama) menggambarkan alur sederhana: **Sumber HTML → Konverter Aspose HTML → Output PDF + jumlah halaman**.

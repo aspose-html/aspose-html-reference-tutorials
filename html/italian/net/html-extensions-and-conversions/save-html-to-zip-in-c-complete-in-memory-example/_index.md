@@ -247,6 +247,4 @@ Happy coding, and may your archives always be zip‑tastic!
 
 ---
 
-![Diagramma che mostra il flusso del salvataggio HTML in ZIP in memoria](placeholder-image.png){alt="diagramma del salvataggio html in zip"}
-
 ---

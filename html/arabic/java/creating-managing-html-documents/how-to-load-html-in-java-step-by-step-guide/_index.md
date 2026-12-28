@@ -36,8 +36,6 @@ url: /ar/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-
 
 إذا كنت مرتاحًا مع بيئة تطوير متكاملة مثل IntelliJ IDEA أو Eclipse، فأنت جاهز. وإلا، فإن سطر أوامر بسيط `javac`/`java` سيؤدي المهمة.
 
-![how to load html example](placeholder.png){alt="كيفية تحميل html"}
-
 ## كيفية تحميل HTML والوصول إلى محتواه
 
 الخطوة الأولى هي إخبار Aspose.HTML بمكان ملفك وإنشاء كائن `HTMLDocument`. فكر في المستند كشجرة DOM حية يمكنك الاستعلام عنها.

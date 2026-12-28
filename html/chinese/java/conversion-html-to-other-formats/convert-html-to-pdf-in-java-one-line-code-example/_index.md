@@ -168,8 +168,6 @@ PdfConversionResult result = Converter.convertHTML(htmlSource, "output.pdf", opt
 
 ## 可视化概览
 
-![convert html to pdf workflow diagram](placeholder.png){alt="将 HTML 转换为 PDF 工作流图"}
-
 [将 HTML 转换为 PDF 工作流图](placeholder.png)
 
 上图（alt 文本包含主要关键词）展示了简单的流程：**HTML source → Aspose HTML converter → PDF output + page count**。

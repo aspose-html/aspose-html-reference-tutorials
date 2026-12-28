@@ -247,6 +247,4 @@ Siéntete libre de experimentar: cambia la cadena HTML, agrega imágenes o inclu
 
 ---
 
-![Diagrama que muestra el flujo de guardar HTML en ZIP en memoria](placeholder-image.png){alt="diagrama de guardar html en zip"}
-
 ---

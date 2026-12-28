@@ -43,8 +43,6 @@ Ebben az útmutatóban végigvezetünk a JavaScript támogatással történő HT
 
 Nincs szükség külső böngészőkre, Seleniumra, csak tiszta Java és Aspose.HTML.
 
-![hogyan engedélyezzük a JavaScriptet a Java HTMLDocument-ben](placeholder.png)
-
 *Alt text: hogyan engedélyezzük a JavaScriptet a Java HTMLDocument-ben*
 
 ## 1. lépés – Aspose.HTML hozzáadása a projekthez

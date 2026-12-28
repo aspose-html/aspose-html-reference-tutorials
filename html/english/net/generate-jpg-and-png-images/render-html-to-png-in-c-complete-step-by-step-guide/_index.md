@@ -145,8 +145,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 After running the program, open `output/page.png`. You should see a faithful snapshot of `https://example.com` at 1024 × 768 pixels, with a solid white background. If the image looks blurry, increase the dimensions or enable higher DPI via `renderingOptions.DpiX`/`DpiY`.
 
-![render html to png example](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "render html to png output")
-
 *Alt text: render html to png output*
 
 ---

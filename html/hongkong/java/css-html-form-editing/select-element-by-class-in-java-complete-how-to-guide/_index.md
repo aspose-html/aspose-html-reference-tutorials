@@ -287,8 +287,6 @@ A: 能。Aspose.HTML 沒有原生 UI 相依性，非常適合 CI 流程、Docker
 
 ---
 
-![圖示流程：載入 HTML → query selector → 取得計算樣式 → 讀取 CSS 屬性（依類別選取元素）](image-placeholder.png "依類別選取元素流程圖")
-
 **最後更新：** 2026-06-09  
 **測試於：** Aspose.HTML 23.12 (latest as of Jan 2026)  
 **作者：** Aspose

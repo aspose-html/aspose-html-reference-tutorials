@@ -63,8 +63,6 @@ Không cần kinh nghiệm trước với Aspose—chỉ cần một IDE Java c�
 
 ---
 
-![Sơ đồ quy trình chuyển đổi html to pdf java](image-placeholder.png "quy trình chuyển đổi html to pdf java")
-
 *Alt text: sơ đồ minh họa quy trình chuyển đổi html to pdf java từ tệp HTML nguồn đến tài liệu PDF được tạo.*
 
 ## Yêu Cầu Trước

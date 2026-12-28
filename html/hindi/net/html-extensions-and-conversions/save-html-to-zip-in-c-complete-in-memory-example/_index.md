@@ -244,5 +244,3 @@ class ZipResourceHandler : ResourceHandler
 बिल्कुल प्रयोग करें—HTML स्ट्रिंग को बदलें, इमेजेज जोड़ें, या यहाँ तक कि डेटाबेस से रिसोर्सेज खींचें। पैटर्न वही रहता है, और आप हमेशा एक साफ़ **write zip file c#** परिणाम पाएँगे।
 
 कोडिंग का आनंद लें, और आपके आर्काइव हमेशा ज़िप‑टैस्टिक रहें! 
-
-![Diagram showing the flow of saving HTML to ZIP in memory](placeholder-image.png){alt="save html to zip diagram"}

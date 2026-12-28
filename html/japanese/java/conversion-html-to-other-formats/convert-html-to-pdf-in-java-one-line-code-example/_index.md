@@ -170,8 +170,6 @@ PdfConversionResult result = Converter.convertHTML(htmlSource, "output.pdf", opt
 
 ## ビジュアルサマリー
 
-![HTMLからPDFへの変換ワークフローダイアグラム](placeholder.png){alt="HTMLからPDFへの変換ワークフローダイアグラム"}
-
 [HTMLからPDFへの変換ワークフローダイアグラム](placeholder.png)
 
 上記の図（altテキストに主要キーワードが含まれます）は、シンプルなフローを示しています：**HTML source → Aspose HTML converter → PDF output + page count**。

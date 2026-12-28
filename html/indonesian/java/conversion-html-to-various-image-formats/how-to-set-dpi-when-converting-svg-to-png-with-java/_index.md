@@ -144,6 +144,4 @@ Silakan bereksperimen—coba 72 DPI untuk thumbnail web, 600 DPI untuk cetak
 
 ---
 
-![cara mengatur dpi](placeholder-image.png "Ilustrasi pengaturan DPI dalam alur kerja konversi Java")
-
 ---

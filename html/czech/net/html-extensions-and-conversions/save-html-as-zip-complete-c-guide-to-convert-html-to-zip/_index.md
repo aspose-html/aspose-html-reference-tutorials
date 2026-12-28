@@ -230,5 +230,3 @@ Ukázali jsme, jak **uložit HTML jako ZIP** pomocí Aspose.HTML, **vlastního r
 Nebojte se experimentovat: vyměňte `MemoryStream` za stream do cloudového úložiště, přidejte ochranu heslem nebo zpracovávejte desítky stránek paralelně. Jádrový vzor — načíst, obsloužit, nakonfigurovat, uložit — zůstává stejný, což z něj činí znovupoužitelný stavební blok pro jakékoli .NET řešení, které potřebuje **renderovat HTML do ZIP** nebo **vytvořit ZIP z HTML**.
 
 Máte další otázky ohledně vlastního resource handlingu nebo jiných funkcí Aspose.HTML? Zanechte komentář níže a šťastné kódování!  
-
-![Diagram showing the flow from HTML source to in‑memory ZIP archive](placeholder.png "save html as zip example")
