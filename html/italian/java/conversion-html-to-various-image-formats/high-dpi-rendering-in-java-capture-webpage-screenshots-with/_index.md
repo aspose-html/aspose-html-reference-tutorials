@@ -208,17 +208,19 @@ Esegui il programma e vedrai `screenshot.png` nella cartella del tuo progetto—
 
 ## Domande frequenti (FAQ)
 
-**D: Funziona con pagine che richiedono autenticazione?**  
-**R:** Sì. Puoi iniettare cookie o intestazioni HTTP tramite le `NetworkSettings` del sandbox. Basta impostare `sandboxOptions.setCookies(...)` prima di caricare il documento.
+**Funziona con pagine che richiedono autenticazione?**  
+Sì. Puoi iniettare cookie o intestazioni HTTP tramite le `NetworkSettings` del sandbox. Basta impostare `sandboxOptions.setCookies(...)` prima di caricare il documento.
 
-**D: E se ho bisogno di una cattura a pagina intera, non solo del viewport?**  
-**R:** Aumenta `setScreenHeight` all'altezza di scorrimento della pagina (puoi ottenerla con JavaScript: `document.body.scrollHeight`). Poi renderizza come mostrato.
+**E se ho bisogno di una cattura a pagina intera, non solo del viewport?**  
+Aumenta `setScreenHeight` all'altezza di scorrimento della pagina (puoi ottenerla con JavaScript: `document.body.scrollHeight`). Poi renderizza come mostrato.
 
-**D: È necessario il `custom user agent`?**  
-**R:** Molti siti moderni servono layout diversi in base allo user‑agent. Fornire uno che imiti un browser reale impedisce fallback “solo mobile” o “senza JS”, garantendoti la visualizzazione desktop prevista.
+**È necessario il `custom user agent`?**  
+Molti siti moderni servono layout diversi in base allo user‑agent. Fornire uno che imiti un browser reale impedisce fallback “solo mobile” o “senza JS”, garantendoti la visualizzazione desktop prevista.
 
-**D: Come influisce il **device pixel ratio** sulla dimensione del file?**  
-**R:** Rapporti più alti moltiplicano il numero di pixel, quindi un'immagine a 2× DPI può essere circa quattro volte più grande di una a 1×. Bilancia qualità e spazio di archiviazione in base al tuo caso d'uso.
+**Come influisce il**  
+device pixel ratio** sulla dimensione del file?**
+
+**Rapporti più alti moltiplicano il numero di pixel, quindi un'immagine a 2× DPI può essere circa quattro volte più grande di una a 1×. Bilancia qualità e spazio di archiviazione in base al tuo caso d'uso.**
 
 ---
 

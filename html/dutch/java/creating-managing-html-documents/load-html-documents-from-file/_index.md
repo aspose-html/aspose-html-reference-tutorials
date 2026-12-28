@@ -86,30 +86,33 @@ Gefeliciteerd! Je hebt zojuist **hoe html te laden** documenten vanuit bestanden
 ## Veelgestelde vragen
 ### Wat is Aspose.HTML voor Java?  
 Aspose.HTML voor Java is een krachtige bibliotheek ontworpen voor HTML‑documentmanipulatie, waarmee ontwikkelaars HTML‑bestanden programmatisch kunnen creëren, wijzigen en converteren.
+
 ### Hoe download ik Aspose.HTML voor Java?  
 Je kunt de bibliotheek downloaden van de [Aspose‑website](https://releases.aspose.com/html/java/).
+
 ### Kan ik Aspose.HTML gratis gebruiken?  
 Ja, Aspose biedt een gratis proefversie die je kunt benaderen [hier](https://releases.aspose.com/).
+
 ### Waar kan ik ondersteuning krijgen voor Aspose.HTML?  
 Je kunt ondersteuning vinden op het [Aspose‑forum](https://forum.aspose.com/c/html/29).
+
 ### Hoe kan ik een licentie voor Aspose.HTML aanschaffen?  
 Je kunt een licentie kopen via de [Aspose‑aankooppagina](https://purchase.aspose.com/buy).
 
-## Veelgestelde vragen
-**V: Kan ik een HTML‑string laden in plaats van een bestand?**  
-A: Ja, je kunt `HTMLDocument` instantiëren met een `String` of een `InputStream` die de HTML‑markup bevat.
+### Kan ik een HTML‑string laden in plaats van een bestand?
+Ja, je kunt `HTMLDocument` instantiëren met een `String` of een `InputStream` die de HTML‑markup bevat.
 
-**V: Ondersteunt Aspose.HTML CSS en JavaScript‑uitvoering?**  
-A: Het parseert CSS volledig voor lay‑outberekeningen, maar voert geen JavaScript uit. Gebruik een headless browser als script‑executie vereist is.
+### Ondersteunt Aspose.HTML CSS en JavaScript‑uitvoering?
+Het parseert CSS volledig voor lay‑outberekeningen, maar voert geen JavaScript uit. Gebruik een headless browser als script‑executie vereist is.
 
-**V: Hoe kan ik de geladen HTML naar PDF converteren?**  
-A: Na het laden gebruik je `com.aspose.html.rendering.pdf.PdfSaveOptions` met de `document.save()`‑methode om een PDF‑bestand te genereren.
+### Hoe kan ik de geladen HTML naar PDF converteren?
+Na het laden gebruik je `com.aspose.html.rendering.pdf.PdfSaveOptions` met de `document.save()`‑methode om een PDF‑bestand te genereren.
 
-**V: Is het mogelijk om de DOM na het laden te wijzigen?**  
-A: Absoluut. Je kunt standaard DOM‑methoden zoals `getElementById`, `createElement` en `appendChild` gebruiken op het `HTMLDocument`‑object.
+### Is het mogelijk om de DOM na het laden te wijzigen?
+Absoluut. Je kunt standaard DOM‑methoden zoals `getElementById`, `createElement` en `appendChild` gebruiken op het `HTMLDocument`‑object.
 
-**V: Welke geheugenoverwegingen zijn er voor grote HTML‑bestanden?**  
-A: Voor zeer grote bestanden kun je overwegen het document in een streaming‑modus te laden of de JVM‑heap‑grootte te vergroten.
+### Welke geheugenoverwegingen zijn er voor grote HTML‑bestanden?
+Voor zeer grote bestanden kun je overwegen het document in een streaming‑modus te laden of de JVM‑heap‑grootte te vergroten.
 
 ---
 

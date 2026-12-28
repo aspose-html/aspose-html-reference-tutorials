@@ -196,15 +196,6 @@ Voici une capture d’écran de la sortie console après l’exécution du progr
 
 ![Capture d'écran de la sortie console montrant le résultat de l'obtention de la version de la bibliothèque en Java](/images/console-version.png "Capture d'écran de la sortie console montrant le résultat de l'obtention de la version de la bibliothèque en Java")
 
-## Questions fréquentes
-
-- **Cela fonctionne‑t‑il avec Maven/Gradle ?**  
-  Absolument. Ajoutez simplement la dépendance Aspose.HTML à votre `pom.xml` ou `build.gradle`, et le même code fonctionne sans manipulation manuelle du classpath.
-- **Que faire si j’utilise un projet Java modulaire (JPMS) ?**  
-  Exportez `com.aspose.html` depuis le module qui contient le JAR, puis l’appel reste identique.
-- **Puis‑je récupérer la version de ma propre bibliothèque ?**  
-  Oui — créez une entrée `META-INF/MANIFEST.MF` avec `Implementation-Version` et exposez‑la via un helper statique similaire.
-
 ## FAQ
 
 **Q : Cette approche fonctionne‑t‑elle avec Java 8 ?**  
@@ -221,6 +212,13 @@ R : L’appel lit une seule entrée du manifeste et est négligeable (< 1 
 
 **Q : À quelle fréquence devrais‑je vérifier la version en production ?**  
 R : Généralement une fois au démarrage de l’application ou lors d’un point de contrôle de santé ; des vérifications répétées n’ajoutent aucun surcoût mesurable.
+
+- **Cela fonctionne‑t‑il avec Maven/Gradle ?**  
+  Absolument. Ajoutez simplement la dépendance Aspose.HTML à votre `pom.xml` ou `build.gradle`, et le même code fonctionne sans manipulation manuelle du classpath.
+- **Que faire si j’utilise un projet Java modulaire (JPMS) ?**  
+  Exportez `com.aspose.html` depuis le module qui contient le JAR, puis l’appel reste identique.
+- **Puis‑je récupérer la version de ma propre bibliothèque ?**  
+  Oui — créez une entrée `META-INF/MANIFEST.MF` avec `Implementation-Version` et exposez‑la via un helper statique similaire.
 
 ## Conclusion
 

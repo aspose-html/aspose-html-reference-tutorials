@@ -86,30 +86,33 @@ System.out.println(document.getDocumentElement().getOuterHTML());
 ## FAQ
 ### Aspose.HTML for Java란?  
 Aspose.HTML for Java는 HTML 문서 조작을 위해 설계된 강력한 라이브러리로, 개발자가 프로그래밍 방식으로 HTML 파일을 생성, 수정 및 변환할 수 있게 해줍니다.
+
 ### Aspose.HTML for Java를 어떻게 다운로드합니까?  
 라이브러리는 [Aspose 웹사이트](https://releases.aspose.com/html/java/)에서 다운로드할 수 있습니다.
+
 ### Aspose.HTML를 무료로 사용할 수 있나요?  
 예, 무료 체험판을 제공하며, [here](https://releases.aspose.com/)에서 액세스할 수 있습니다.
+
 ### Aspose.HTML 지원은 어디서 받을 수 있나요?  
 [Aspose 포럼](https://forum.aspose.com/c/html/29)에서 지원을 받을 수 있습니다.
+
 ### Aspose.HTML 라이선스는 어떻게 구매하나요?  
 [Aspose 구매 페이지](https://purchase.aspose.com/buy)에서 라이선스를 구매할 수 있습니다.
 
-## 자주 묻는 질문
-**Q: 파일 대신 HTML 문자열을 로드할 수 있나요?**  
-A: 예, `HTMLDocument`를 `String` 또는 HTML 마크업을 포함한 `InputStream`으로 인스턴스화할 수 있습니다.
+### 파일 대신 HTML 문자열을 로드할 수 있나요?
+예, `HTMLDocument`를 `String` 또는 HTML 마크업을 포함한 `InputStream`으로 인스턴스화할 수 있습니다.
 
-**Q: Aspose.HTML가 CSS 및 JavaScript 실행을 지원합니까?**  
-A: 레이아웃 계산을 위해 CSS를 완전히 파싱하지만 JavaScript는 실행하지 않습니다. 스크립트 실행이 필요하면 헤드리스 브라우저를 사용하십시오.
+### Aspose.HTML가 CSS 및 JavaScript 실행을 지원합니까?
+레이아웃 계산을 위해 CSS를 완전히 파싱하지만 JavaScript는 실행하지 않습니다. 스크립트 실행이 필요하면 헤드리스 브라우저를 사용하십시오.
 
-**Q: 로드된 HTML을 PDF로 변환하려면 어떻게 해야 하나요?**  
-A: 로드 후 `com.aspose.html.rendering.pdf.PdfSaveOptions`와 `document.save()` 메서드를 사용하여 PDF 파일을 생성합니다.
+### 로드된 HTML을 PDF로 변환하려면 어떻게 해야 하나요?
+로드 후 `com.aspose.html.rendering.pdf.PdfSaveOptions`와 `document.save()` 메서드를 사용하여 PDF 파일을 생성합니다.
 
-**Q: 로드 후 DOM을 수정할 수 있나요?**  
-A: 물론 가능합니다. `HTMLDocument` 객체에서 `getElementById`, `createElement`, `appendChild`와 같은 표준 DOM 메서드를 사용할 수 있습니다.
+### 로드 후 DOM을 수정할 수 있나요?
+물론 가능합니다. `HTMLDocument` 객체에서 `getElementById`, `createElement`, `appendChild`와 같은 표준 DOM 메서드를 사용할 수 있습니다.
 
-**Q: 대용량 HTML 파일에 대한 메모리 고려 사항은 무엇인가요?**  
-A: 매우 큰 파일의 경우 스트리밍 모드로 문서를 로드하거나 JVM 힙 크기를 늘리는 것을 고려하십시오.
+### 대용량 HTML 파일에 대한 메모리 고려 사항은 무엇인가요?
+매우 큰 파일의 경우 스트리밍 모드로 문서를 로드하거나 JVM 힙 크기를 늘리는 것을 고려하십시오.
 
 ---
 

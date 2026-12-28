@@ -199,17 +199,21 @@ Ha a **GIT** formázót használod, és a HTML táblázatot tartalmaz, a markdow
 
 ## Gyakran ismételt kérdések
 
-**K: Működik ez Python 2-vel?**  
-**V: Nem. Az Aspose.HTML for Python Python 3.8 vagy újabb verziót igényel.**
+**Működik ez Python 2-vel?**
 
-**K: Konvertálhatok több fájlt egyszerre?**  
-**V: Igen. Csomagold a `convert_html_to_markdown` függvényt egy ciklusba, amely egy `.html` fájlokból álló könyvtárat iterál.**
+**Nem. Az Aspose.HTML for Python Python 3.8 vagy újabb verziót igényel.**
 
-**K: Mi van, ha standard markdown-ra van szükségem a GFM helyett?**  
-**V: Állítsd `use_git_formatter=False`-ra vagy rendeld hozzá `options.formatter = options.Formatter.DEFAULT`.**
+**Konvertálhatok több fájlt egyszerre?**
 
-**K: A konverzió veszteségmentes?**  
-**V: A Markdown nem képes minden HTML funkciót (pl. komplex CSS) ábrázolni. A konverzió megőrzi a struktúrát és a szöveget, de a vizuális stílusok elveszhetnek.**
+**Igen. Csomagold a `convert_html_to_markdown` függvényt egy ciklusba, amely egy `.html` fájlokból álló könyvtárat iterál.**
+
+**Mi van, ha standard markdown-ra van szükségem a GFM helyett?**
+
+**Állítsd `use_git_formatter=False`-ra vagy rendeld hozzá `options.formatter = options.Formatter.DEFAULT`.**
+
+**A konverzió veszteségmentes?**
+
+**A Markdown nem képes minden HTML funkciót (pl. komplex CSS) ábrázolni. A konverzió megőrzi a struktúrát és a szöveget, de a vizuális stílusok elveszhetnek.**
 
 ## Legjobb gyakorlatok és teljesítmény tippek
 

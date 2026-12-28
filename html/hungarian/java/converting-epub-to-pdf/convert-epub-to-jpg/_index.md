@@ -91,23 +91,6 @@ Ennyi! Sikeresen végrehajtottad az **epub képkonvertálást** EPUB‑ról JPG�
 - **Hiányzó betűtípusok** – Ensure embedded fonts are accessible; Aspose.HTML automatically extracts them, but custom fonts may need to be added to the classpath.  
 - **Helytelen képorientáció** – Verify the source EPUB’s CSS; you can rotate images after conversion with standard Java image libraries if needed.
 
-## Gyakran Ismételt Kérdések (GYIK)
-
-### Ingyenesen használható az Aspose.HTML for Java?
-Az Aspose.HTML for Java egy kereskedelmi könyvtár, de [ingyenes próbaverzióval](https://releases.aspose.com/) kipróbálható.
-
-### Konvertálhatok más fájlformátumokat az Aspose.HTML for Java‑val?
-Igen, az Aspose.HTML for Java támogatja különböző formátumok konvertálását, többek között HTML, EPUB és egyebek.
-
-### Hogyan szerezhetek ideiglenes licencet az Aspose.HTML for Java‑hoz?
-Ideiglenes licencet a [linkről](https://purchase.aspose.com/temporary-license/) szerezhetsz.
-
-### Vannak átfogó dokumentációs források az Aspose.HTML for Java‑hoz?
-Igen, részletes dokumentációt találsz a [Aspose.HTML for Java Documentation](https://reference.aspose.com/html/java/) oldalon.
-
-### Hol vásárolhatok teljes licencet az Aspose.HTML for Java‑hoz?
-Teljes licencet a [linkről](https://purchase.aspose.com/buy) vásárolhatsz.
-
 ## További gyakran ismételt kérdések
 
 **Q: Megadhatok egyedi képméretet minden oldalhoz?**  
@@ -121,6 +104,21 @@ A: Természetesen. Használd a `ImageFormat.Png`‑t az `ImageSaveOptions` létr
 
 **Q: Támogatja-e az API csak a kiválasztott oldalak konvertálását?**  
 A: Beállíthatod a `options.setPageIndex(startIndex)` és a `options.setPageCount(count)` értékeket a konverzió korlátozásához.
+
+**Q: Ingyenesen használható az Aspose.HTML for Java?**  
+A: Az Aspose.HTML for Java egy kereskedelmi könyvtár, de [ingyenes próbaverzióval](https://releases.aspose.com/) kipróbálható.
+
+**Q: Konvertálhatok más fájlformátumokat az Aspose.HTML for Java‑val?**  
+A: Igen, az Aspose.HTML for Java támogatja különböző formátumok konvertálását, többek között HTML, EPUB és egyebek.
+
+**Q: Hogyan szerezhetek ideiglenes licencet az Aspose.HTML for Java‑hoz?**  
+A: Ideiglenes licencet a [linkről](https://purchase.aspose.com/temporary-license/) szerezhetsz.
+
+**Q: Vannak átfogó dokumentációs források az Aspose.HTML for Java‑hoz?**  
+A: Igen, részletes dokumentációt találsz a [Aspose.HTML for Java Documentation](https://reference.aspose.com/html/java/) oldalon.
+
+**Q: Hol vásárolhatok teljes licencet az Aspose.HTML for Java‑hoz?**  
+A: Teljes licencet a [linkről](https://purchase.aspose.com/buy) vásárolhatsz.
 
 ---
 

@@ -196,15 +196,6 @@ System.out.println("Aspose.Cells version: " + com.aspose.cells.Version.getVersio
 
 ![Console output showing the result of get library version in Java](/images/console-version.png "Console output showing the result of get library version in Java")
 
-## أسئلة شائعة
-
-- **هل يعمل هذا مع Maven/Gradle؟**  
-  بالتأكيد. فقط أضف تبعية Aspose.HTML إلى `pom.xml` أو `build.gradle`، وسيعمل نفس الكود دون تعديل مسار الفئة يدويًا.
-- **ماذا لو كنت أستخدم مشروع Java معياري (JPMS)؟**  
-  صدّر الحزمة `com.aspose.html` من الوحدة التي تحتوي على الـ JAR، ثم يبقى الاستدعاء كما هو.
-- **هل يمكنني استرجاع إصدار مكتبتي الخاصة؟**  
-  نعم—أنشئ إدخال `META-INF/MANIFEST.MF` يحتوي على `Implementation-Version` وعرّفه عبر أداة مساعدة ثابتة مماثلة.
-
 ## الأسئلة المتكررة
 
 **س: هل سيعمل هذا النهج على Java 8؟**  
@@ -221,6 +212,13 @@ System.out.println("Aspose.Cells version: " + com.aspose.cells.Version.getVersio
 
 **س: كم مرة يجب أن أتحقق من الإصدار في الإنتاج؟**  
 ج: عادةً مرة واحدة عند بدء تشغيل التطبيق أو خلال نقطة فحص الصحة؛ الفحوص المتكررة لا تضيف عبئًا ملحوظًا.
+
+- **هل يعمل هذا مع Maven/Gradle؟**  
+  بالتأكيد. فقط أضف تبعية Aspose.HTML إلى `pom.xml` أو `build.gradle`، وسيعمل نفس الكود دون تعديل مسار الفئة يدويًا.
+- **ماذا لو كنت أستخدم مشروع Java معياري (JPMS)؟**  
+  صدّر الحزمة `com.aspose.html` من الوحدة التي تحتوي على الـ JAR، ثم يبقى الاستدعاء كما هو.
+- **هل يمكنني استرجاع إصدار مكتبتي الخاصة؟**  
+  نعم—أنشئ إدخال `META-INF/MANIFEST.MF` يحتوي على `Implementation-Version` وعرّفه عبر أداة مساعدة ثابتة مماثلة.
 
 ## الخلاصة
 

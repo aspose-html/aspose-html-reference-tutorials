@@ -148,21 +148,20 @@ Sí, se necesita una licencia válida para uso prolongado, pero puedes comenzar 
 ### ¿Dónde puedo encontrar soporte para Aspose.HTML?
 Puedes obtener soporte en el foro de Aspose [aquí](https://forum.aspose.com/c/html/29).
 
-## Preguntas frecuentes
-**P: ¿Puedo editar un archivo HTML existente en lugar de crear uno nuevo?**  
-R: Absolutamente. Carga el archivo con `new HTMLDocument("input.html")` y luego manipula el DOM como en el ejemplo anterior.
+### ¿Puedo editar un archivo HTML existente en lugar de crear uno nuevo?
+Absolutamente. Carga el archivo con `new HTMLDocument("input.html")` y luego manipula el DOM como en el ejemplo anterior.
 
-**P: ¿Cómo añado varios atributos personalizados a un elemento?**  
-R: Llama a `setAttribute` repetidamente con diferentes nombres de atributo, por ejemplo, `p.setAttribute("class", "myClass");`.
+### ¿Cómo añado varios atributos personalizados a un elemento?
+Llama a `setAttribute` repetidamente con diferentes nombres de atributo, por ejemplo, `p.setAttribute("class", "myClass");`.
 
-**P: ¿Es posible insertar estilos CSS programáticamente?**  
-R: Sí. Crea un elemento `<style>` mediante `document.createElement("style")`, establece su contenido de texto y añádelo al `<head>`.
+### ¿Es posible insertar estilos CSS programáticamente?
+Sí. Crea un elemento `<style>` mediante `document.createElement("style")`, establece su contenido de texto y añádelo al `<head>`.
 
-**P: ¿Aspose.HTML admite elementos HTML5?**  
-R: La biblioteca soporta completamente etiquetas modernas de HTML5 como `<section>`, `<article>`, `<canvas>`, etc.
+### ¿Aspose.HTML admite elementos HTML5?
+La biblioteca soporta completamente etiquetas modernas de HTML5 como `<section>`, `<article>`, `<canvas>`, etc.
 
-**P: ¿Qué versión de Java se recomienda para la mejor compatibilidad?**  
-R: Java 11 o superior ofrece el entorno de ejecución más estable para Aspose.HTML para Java.
+### ¿Qué versión de Java se recomienda para la mejor compatibilidad?
+Java 11 o superior ofrece el entorno de ejecución más estable para Aspose.HTML para Java.
 
 ---
 

@@ -98,21 +98,20 @@ Aspose.HTML for Java 是一个强大的库，专为 HTML 文档操作而设计�
 ### 我如何购买 Aspose.HTML 的许可证？
 您可以在 [Aspose 购买页面](https://purchase.aspose.com/buy) 购买许可证。
 
-## 常见问答
-**Q: 我可以加载 HTML 字符串而不是文件吗？**  
-A: 是的，您可以使用包含 HTML 标记的 `String` 或 `InputStream` 实例化 `HTMLDocument`。
+### 我可以加载 HTML 字符串而不是文件吗？
+是的，您可以使用包含 HTML 标记的 `String` 或 `InputStream` 实例化 `HTMLDocument`。
 
-**Q: Aspose.HTML 支持 CSS 和 JavaScript 执行吗？**  
-A: 它会完整解析 CSS 用于布局计算，但不执行 JavaScript。如果需要脚本执行，请使用无头浏览器。
+### Aspose.HTML 支持 CSS 和 JavaScript 执行吗？
+它会完整解析 CSS 用于布局计算，但不执行 JavaScript。如果需要脚本执行，请使用无头浏览器。
 
-**Q: 我如何将已加载的 HTML 转换为 PDF？**  
-A: 加载后，使用 `com.aspose.html.rendering.pdf.PdfSaveOptions` 与 `document.save()` 方法生成 PDF 文件。
+### 我如何将已加载的 HTML 转换为 PDF？
+加载后，使用 `com.aspose.html.rendering.pdf.PdfSaveOptions` 与 `document.save()` 方法生成 PDF 文件。
 
-**Q: 加载后可以修改 DOM 吗？**  
-A: 当然可以。您可以在 `HTMLDocument` 对象上使用标准 DOM 方法，如 `getElementById`、`createElement` 和 `appendChild`。
+### 加载后可以修改 DOM 吗？
+当然可以。您可以在 `HTMLDocument` 对象上使用标准 DOM 方法，如 `getElementById`、`createElement` 和 `appendChild`。
 
-**Q: 对于大型 HTML 文件，有哪些内存考虑因素？**  
-A: 对于非常大的文件，考虑以流模式加载文档或增大 JVM 堆大小。
+### 对于大型 HTML 文件，有哪些内存考虑因素？
+对于非常大的文件，考虑以流模式加载文档或增大 JVM 堆大小。
 
 ---
 

@@ -148,21 +148,20 @@ Ya, lisensi yang valid diperlukan untuk penggunaan lanjutan, tetapi Anda dapat m
 ### Where can I find support for Aspose.HTML?
 Anda dapat mendapatkan dukungan melalui forum Aspose [di sini](https://forum.aspose.com/c/html/29).
 
-## Frequently Asked Questions
-**Q: Can I edit an existing HTML file instead of creating a new one?**  
-A: Absolutely. Load the file with `new HTMLDocument("input.html")` and then manipulate the DOM just like the example above.
+### Can I edit an existing HTML file instead of creating a new one?
+Absolutely. Load the file with `new HTMLDocument("input.html")` and then manipulate the DOM just like the example above.
 
-**Q: How do I add multiple custom attributes to an element?**  
-A: Call `setAttribute` repeatedly with different attribute names, e.g., `p.setAttribute("class", "myClass");`.
+### How do I add multiple custom attributes to an element?
+Call `setAttribute` repeatedly with different attribute names, e.g., `p.setAttribute("class", "myClass");`.
 
-**Q: Is it possible to insert CSS styles programmatically?**  
-A: Yes. Create a `<style>` element via `document.createElement("style")`, set its text content, and append it to the `<head>`.
+### Is it possible to insert CSS styles programmatically?
+Yes. Create a `<style>` element via `document.createElement("style")`, set its text content, and append it to the `<head>`.
 
-**Q: Does Aspose.HTML support HTML5 elements?**  
-A: The library fully supports modern HTML5 tags such as `<section>`, `<article>`, `<canvas>`, etc.
+### Does Aspose.HTML support HTML5 elements?
+The library fully supports modern HTML5 tags such as `<section>`, `<article>`, `<canvas>`, etc.
 
-**Q: What Java version is recommended for best compatibility?**  
-A: Java 11 or newer provides the most stable runtime for Aspose.HTML for Java.
+### What Java version is recommended for best compatibility?
+Java 11 or newer provides the most stable runtime for Aspose.HTML for Java.
 
 ---
 

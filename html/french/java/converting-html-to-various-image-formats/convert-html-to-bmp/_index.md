@@ -191,22 +191,20 @@ Avec ces étapes terminées, vous avez réussi à **convertir html en bmp** à l
 **Q : Quelles versions de Java sont officiellement prises en charge ?**  
 **R :** Java 8, 11, 17 et les versions LTS plus récentes sont entièrement supportées, avec des garanties de compatibilité ascendante pour les versions antérieures.
 
-## Questions fréquemment posées (FAQ)
+**Q: Ai‑je besoin d’une connexion Internet pour la conversion ?**  
+**R:** Non. Une fois le JAR Aspose.HTML présent dans votre classpath, tout le rendu se fait localement. Les ressources externes (images, CSS) doivent être accessibles via des URL absolues ou être intégrées.
 
-**Q : Ai‑je besoin d’une connexion Internet pour la conversion ?**  
-**R :** Non. Une fois le JAR Aspose.HTML présent dans votre classpath, tout le rendu se fait localement. Les ressources externes (images, CSS) doivent être accessibles via des URL absolues ou être intégrées.
+**Q: Quelle taille maximale peut avoir le HTML d’entrée ?**  
+**R:** La bibliothèque peut traiter des documents de plusieurs centaines de pages (jusqu’à 500 Mo de HTML) sans charger le fichier complet en mémoire, grâce à son analyseur basé sur les flux.
 
-**Q : Quelle taille maximale peut avoir le HTML d’entrée ?**  
-**R :** La bibliothèque peut traiter des documents de plusieurs centaines de pages (jusqu’à 500 Mo de HTML) sans charger le fichier complet en mémoire, grâce à son analyseur basé sur les flux.
+**Q: Puis‑je convertir du HTML contenant du JavaScript ?**  
+**R:** Aspose.HTML exécute un sous‑ensemble de JavaScript nécessaire à la manipulation du DOM et à la mise en page. Les scripts complexes peuvent devoir être pré‑traités ou simplifiés.
 
-**Q : Puis‑je convertir du HTML contenant du JavaScript ?**  
-**R :** Aspose.HTML exécute un sous‑ensemble de JavaScript nécessaire à la manipulation du DOM et à la mise en page. Les scripts complexes peuvent devoir être pré‑traités ou simplifiés.
+**Q: La sortie BMP est‑elle compressée ?**  
+**R:** Le BMP est intrinsèquement non compressé ; le fichier stocke les données de pixels brutes. Si vous avez besoin d’un fichier plus petit, envisagez de convertir en PNG ou JPEG avec la même API.
 
-**Q : La sortie BMP est‑elle compressée ?**  
-**R :** Le BMP est intrinsèquement non compressé ; le fichier stocke les données de pixels brutes. Si vous avez besoin d’un fichier plus petit, envisagez de convertir en PNG ou JPEG avec la même API.
-
-**Q : Comment gérer les pages protégées par authentification ?**  
-**R :** Utilisez `HtmlLoadOptions` pour fournir des en‑têtes HTTP personnalisés, des cookies ou des identifiants d’authentification basique avant de charger la page.
+**Q: Comment gérer les pages protégées par authentification ?**  
+**R:** Utilisez `HtmlLoadOptions` pour fournir des en‑têtes HTTP personnalisés, des cookies ou des identifiants d’authentification basique avant de charger la page.
 
 ## Conclusion
 

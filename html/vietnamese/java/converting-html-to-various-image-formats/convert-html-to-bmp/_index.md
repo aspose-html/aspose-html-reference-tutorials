@@ -191,8 +191,6 @@ A: Aspose.HTML cho Java hỗ trợ hầu hết các thuộc tính CSS3 hiện đ
 **Q: Những phiên bản Java nào được hỗ trợ chính thức?**  
 A: Java 8, 11, 17 và các phiên bản LTS mới hơn đều được hỗ trợ đầy đủ, với cam kết tương thích ngược cho các phiên bản trước.
 
-## Câu hỏi thường gặp (FAQ)
-
 **Q: Tôi có cần kết nối internet để chuyển đổi không?**  
 A: Không. Khi JAR Aspose.HTML đã có trong classpath, mọi việc render diễn ra cục bộ. Các tài nguyên bên ngoài (ví dụ: hình ảnh, CSS) phải có thể truy cập được qua URL tuyệt đối hoặc được nhúng.
 

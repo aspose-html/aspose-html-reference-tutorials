@@ -372,7 +372,23 @@ Learn how to convert HTML documents to Markdown format in Java using Aspose.HTML
 ### [Create PDF from HTML in Java – Parallel Batch Conversion Guide](./create-pdf-from-html-in-java-parallel-batch-conversion-guide/)
 Learn how to convert multiple HTML files to PDF simultaneously in Java using Aspose.HTML for efficient parallel batch processing.
 
-## Frequently asked questions
+## Frequently Asked Questions
+
+**Q: Can I use Aspose.HTML for Java in a commercial application?**  
+A: Yes. A valid commercial license is required for production use; a free trial is available for evaluation.
+
+**Q: Which Java versions are supported?**  
+A: Aspose.HTML for Java supports Java 8, 11, and later versions.
+
+**Q: Does the library handle external CSS and JavaScript?**  
+A: Absolutely. The renderer processes linked CSS files and executes JavaScript to ensure the PDF matches the original page layout.
+
+**Q: How large can the HTML files be for conversion?**  
+A: The library is optimized for large documents; however, memory consumption grows with page size, so consider streaming large inputs.
+
+**Q: Is it possible to customize PDF metadata during conversion?**  
+A: Yes. You can set title, author, subject, and keywords via the `PdfSaveOptions` object before saving.
+
 ### [java thread pool tutorial – Convert Multiple HTML Files to PDF](./java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 Learn how to use Java thread pools to convert multiple HTML files to PDF concurrently with Aspose.HTML.
 ### [Aspose HTML to PDF in Java – Quick Step‑by‑Step Guide](./aspose-html-to-pdf-in-java-quick-step-by-step-guide/)
@@ -425,23 +441,6 @@ How to generate PDF from HTML in Java with Aspose.HTML – a complete guide that
 
 ### [How to read HTML and extract text in Java – a step‑by‑step guide](./how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/)
 How to read HTML in Java and extract text from HTML files. Learn to convert HTML to text with Jsoup, covering read html from file and html to text java techniques.
-
-## Frequently Asked Questions
-
-**Q: Can I use Aspose.HTML for Java in a commercial application?**  
-A: Yes. A valid commercial license is required for production use; a free trial is available for evaluation.
-
-**Q: Which Java versions are supported?**  
-A: Aspose.HTML for Java supports Java 8, 11, and later versions.
-
-**Q: Does the library handle external CSS and JavaScript?**  
-A: Absolutely. The renderer processes linked CSS files and executes JavaScript to ensure the PDF matches the original page layout.
-
-**Q: How large can the HTML files be for conversion?**  
-A: The library is optimized for large documents; however, memory consumption grows with page size, so consider streaming large inputs.
-
-**Q: Is it possible to customize PDF metadata during conversion?**  
-A: Yes. You can set title, author, subject, and keywords via the `PdfSaveOptions` object before saving.
 
 ---
 

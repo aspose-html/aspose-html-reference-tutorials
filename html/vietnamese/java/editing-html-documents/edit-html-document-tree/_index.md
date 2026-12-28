@@ -148,21 +148,20 @@ Có, giấy phép hợp lệ cần thiết cho việc sử dụng mở rộng, n
 ### Tôi có thể tìm hỗ trợ cho Aspose.HTML ở đâu?
 Bạn có thể nhận hỗ trợ từ diễn đàn Aspose [tại đây](https://forum.aspose.com/c/html/29).
 
-## Các câu hỏi thường gặp khác
-**H: Tôi có thể chỉnh sửa một file HTML hiện có thay vì tạo mới không?**  
-Đ: Chắc chắn. Tải file bằng `new HTMLDocument("input.html")` và sau đó thao tác DOM giống như ví dụ trên.
+### Tôi có thể chỉnh sửa một file HTML hiện có thay vì tạo mới không?
+Chắc chắn. Tải file bằng `new HTMLDocument("input.html")` và sau đó thao tác DOM giống như ví dụ trên.
 
-**H: Làm sao để thêm nhiều thuộc tính tùy chỉnh vào một phần tử?**  
-Đ: Gọi `setAttribute` liên tục với các tên thuộc tính khác nhau, ví dụ `p.setAttribute("class", "myClass");`.
+### Làm sao để thêm nhiều thuộc tính tùy chỉnh vào một phần tử?
+Gọi `setAttribute` liên tục với các tên thuộc tính khác nhau, ví dụ `p.setAttribute("class", "myClass");`.
 
-**H: Có thể chèn style CSS một cách lập trình không?**  
-Đ: Có. Tạo phần tử `<style>` bằng `document.createElement("style")`, đặt nội dung văn bản, và gắn vào `<head>`.
+### Có thể chèn style CSS một cách lập trình không?
+Có. Tạo phần tử `<style>` bằng `document.createElement("style")`, đặt nội dung văn bản, và gắn vào `<head>`.
 
-**H: Aspose.HTML có hỗ trợ các phần tử HTML5 không?**  
-Đ: Thư viện hoàn toàn hỗ trợ các thẻ HTML5 hiện đại như `<section>`, `<article>`, `<canvas>`, v.v.
+### Aspose.HTML có hỗ trợ các phần tử HTML5 không?
+Thư viện hoàn toàn hỗ trợ các thẻ HTML5 hiện đại như `<section>`, `<article>`, `<canvas>`, v.v.
 
-**H: Phiên bản Java nào được khuyến nghị để có tính tương thích tốt nhất?**  
-Đ: Java 11 hoặc mới hơn cung cấp môi trường chạy ổn định nhất cho Aspose.HTML cho Java.
+### Phiên bản Java nào được khuyến nghị để có tính tương thích tốt nhất?
+Java 11 hoặc mới hơn cung cấp môi trường chạy ổn định nhất cho Aspose.HTML cho Java.
 
 ---
 

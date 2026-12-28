@@ -148,21 +148,20 @@ Ja, für den erweiterten Einsatz ist eine gültige Lizenz erforderlich, aber Sie
 ### Wo finde ich Support für Aspose.HTML?
 Sie können Unterstützung im Aspose‑Forum [hier](https://forum.aspose.com/c/html/29) erhalten.
 
-## Häufig gestellte Fragen
-**Q: Kann ich eine vorhandene HTML‑Datei bearbeiten, anstatt eine neue zu erstellen?**  
-A: Absolut. Laden Sie die Datei mit `new HTMLDocument("input.html")` und manipulieren Sie den DOM wie im obigen Beispiel.
+### Kann ich eine vorhandene HTML‑Datei bearbeiten, anstatt eine neue zu erstellen?
+Absolut. Laden Sie die Datei mit `new HTMLDocument("input.html")` und manipulieren Sie den DOM wie im obigen Beispiel.
 
-**Q: Wie füge ich einem Element mehrere benutzerdefinierte Attribute hinzu?**  
-A: Rufen Sie `setAttribute` mehrfach mit verschiedenen Attributnamen auf, z. B. `p.setAttribute("class", "myClass");`.
+### Wie füge ich einem Element mehrere benutzerdefinierte Attribute hinzu?
+Rufen Sie `setAttribute` mehrfach mit verschiedenen Attributnamen auf, z. B. `p.setAttribute("class", "myClass");`.
 
-**Q: Ist es möglich, CSS‑Stile programmgesteuert einzufügen?**  
-A: Ja. Erstellen Sie ein `<style>`‑Element über `document.createElement("style")`, setzen Sie dessen Textinhalt und hängen Sie es an das `<head>` an.
+### Ist es möglich, CSS‑Stile programmgesteuert einzufügen?
+Ja. Erstellen Sie ein `<style>`‑Element über `document.createElement("style")`, setzen Sie dessen Textinhalt und hängen Sie es an das `<head>` an.
 
-**Q: Unterstützt Aspose.HTML HTML5‑Elemente?**  
-A: Die Bibliothek unterstützt vollständig moderne HTML5‑Tags wie `<section>`, `<article>`, `<canvas>` usw.
+### Unterstützt Aspose.HTML HTML5‑Elemente?
+Die Bibliothek unterstützt vollständig moderne HTML5‑Tags wie `<section>`, `<article>`, `<canvas>` usw.
 
-**Q: Welche Java‑Version wird für beste Kompatibilität empfohlen?**  
-A: Java 11 oder neuer bietet die stabilste Laufzeit für Aspose.HTML für Java.
+### Welche Java‑Version wird für beste Kompatibilität empfohlen?
+Java 11 oder neuer bietet die stabilste Laufzeit für Aspose.HTML für Java.
 
 ---
 

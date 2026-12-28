@@ -282,18 +282,7 @@ The code works unchanged on both runtimes because `System.IO.Compression` is par
 - 任意で **Set the ZIP comment** を設定し、生成タイムスタンプなどのメタデータを保存できます。  
 - 大規模サイトを Web サービスで処理する場合は **Use async I/O**（`FileStream` の `useAsync: true`）を利用し、スレッドプールの負荷を抑えます。  
 
-## Frequently Asked Questions
-
 ## よくある質問
-
-**Q: Does this approach work with remote resources (e.g., CDN images)?**  
-A: Yes, Aspose.HTML will download the remote file before calling `HandleResource`. The stream you receive already contains the downloaded bytes, which you can then zip.
-
-**Q: What if the HTML contains base64‑encoded images?**  
-A: Those are already embedded in the HTML markup, so they don’t trigger `HandleResource`. The final ZIP will just contain the HTML file, which is perfectly fine.
-
-**Q: Can I encrypt the ZIP?**  
-A: The built‑in `ZipArchive` doesn’t support encryption. For that you’d need a third‑party library (e.g., SharpZipLib) and a custom handler that writes encrypted streams.
 
 **Q: Does this approach work with remote resources (e.g., CDN images)?**  
 A: Yes, Aspose.HTML will download the remote file before calling `HandleResource`. The stream you receive already contains the downloaded bytes, which you can then zip.

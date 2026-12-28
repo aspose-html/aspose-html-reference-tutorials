@@ -150,8 +150,6 @@ A: A valid license is required for production use, but a temporary license is av
 **Q: Where can I find support for Aspose.HTML?**  
 A: Get help from the Aspose HTML forum [Aspose HTML forum](https://forum.aspose.com/c/html/29).
 
-## Frequently asked questions
-
 **Q: Can I edit an existing HTML file instead of creating a new one?**  
 A: Absolutely. Load the file with `new HTMLDocument("input.html")` and then manipulate the DOM just like the example above.
 

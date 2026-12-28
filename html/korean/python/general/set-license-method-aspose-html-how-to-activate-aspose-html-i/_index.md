@@ -281,8 +281,6 @@ Running the script prints “Aspose.HTML license applied.” followed by “PDF 
 **예상 결과:**  
 스크립트를 실행하면 “Aspose.HTML license applied.”가 출력되고 이어서 “PDF saved to hello_aspose.pdf”가 표시됩니다. PDF를 열면 “Evaluation” 워터마크 없이 제목과 본문이 정상적으로 표시됩니다.
 
-## Frequently asked questions (FAQ)
-
 ## 자주 묻는 질문 (FAQ)
 
 **Q: Do I need a separate license for each operating system?**  

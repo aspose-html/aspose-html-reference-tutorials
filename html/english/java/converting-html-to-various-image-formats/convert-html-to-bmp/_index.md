@@ -189,8 +189,6 @@ A: Aspose.HTML for Java supports most modern CSS3 properties, including flexbox,
 **Q: What Java versions are officially supported?**  
 A: Java 8, 11, 17, and newer LTS releases are fully supported, with backward compatibility guarantees for earlier versions.
 
-## Frequently Asked Questions (FAQ)
-
 **Q: Do I need an internet connection for the conversion?**  
 A: No. Once the Aspose.HTML JAR is on your classpath, all rendering occurs locally. External resources (e.g., images, CSS) must be reachable via absolute URLs or embedded.
 

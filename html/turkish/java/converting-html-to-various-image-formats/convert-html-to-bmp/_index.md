@@ -191,8 +191,6 @@ C: Aspose.HTML for Java, flexbox, grid, geçişler ve medya sorguları dahil ço
 **S: Hangi Java sürümleri resmi olarak destekleniyor?**  
 C: Java 8, 11, 17 ve daha yeni LTS sürümleri tam desteklenir; önceki sürümler için geriye dönük uyumluluk garantisi vardır.
 
-## Sık Sorulan Sorular (SSS)
-
 **S: Dönüşüm için internet bağlantısı gerekli mi?**  
 C: Hayır. Aspose.HTML JAR'ı sınıf yolunuza ekledikten sonra tüm render yerel olarak gerçekleşir. Dış kaynaklar (görseller, CSS) mutlak URL'ler aracılığıyla erişilebilir olmalıdır veya gömülmüş olmalıdır.
 

@@ -149,21 +149,20 @@ Tak, ważna licencja jest wymagana do długotrwałego użycia, ale możesz rozpo
 ### Gdzie mogę znaleźć wsparcie dla Aspose.HTML?
 Wsparcie możesz uzyskać na forum Aspose [tutaj](https://forum.aspose.com/c/html/29).
 
-## Najczęściej zadawane pytania
-**Q: Czy mogę edytować istniejący plik HTML zamiast tworzyć nowy?**  
-A: Absolutnie. Załaduj plik za pomocą `new HTMLDocument("input.html")`, a następnie manipuluj DOM tak jak w powyższym przykładzie.
+### Czy mogę edytować istniejący plik HTML zamiast tworzyć nowy?
+Absolutnie. Załaduj plik za pomocą `new HTMLDocument("input.html")`, a następnie manipuluj DOM tak jak w powyższym przykładzie.
 
-**Q: Jak dodać wiele niestandardowych atrybutów do elementu?**  
-A: Wywołuj `setAttribute` wielokrotnie z różnymi nazwami atrybutów, np. `p.setAttribute("class", "myClass");`.
+### Jak dodać wiele niestandardowych atrybutów do elementu?
+Wywołuj `setAttribute` wielokrotnie z różnymi nazwami atrybutów, np. `p.setAttribute("class", "myClass");`.
 
-**Q: Czy można programowo wstawiać style CSS?**  
-A: Tak. Utwórz element `<style>` za pomocą `document.createElement("style")`, ustaw jego zawartość tekstową i dołącz go do `<head>`.
+### Czy można programowo wstawiać style CSS?
+Tak. Utwórz element `<style>` za pomocą `document.createElement("style")`, ustaw jego zawartość tekstową i dołącz go do `<head>`.
 
-**Q: Czy Aspose.HTML obsługuje elementy HTML5?**  
-A: Biblioteka w pełni obsługuje nowoczesne tagi HTML5, takie jak `<section>`, `<article>`, `<canvas>` itp.
+### Czy Aspose.HTML obsługuje elementy HTML5?
+Biblioteka w pełni obsługuje nowoczesne tagi HTML5, takie jak `<section>`, `<article>`, `<canvas>` itp.
 
-**Q: Jaka wersja Javy jest zalecana dla najlepszej kompatybilności?**  
-A: Java 11 lub nowsza zapewnia najstabilniejsze środowisko uruchomieniowe dla Aspose.HTML dla Javy.
+### Jaka wersja Javy jest zalecana dla najlepszej kompatybilności?
+Java 11 lub nowsza zapewnia najstabilniejsze środowisko uruchomieniowe dla Aspose.HTML dla Javy.
 
 **Ostatnia aktualizacja:** 2026-02-12  
 **Testowano z:** Aspose.HTML for Java 24.11 (najnowsza w momencie pisania)  

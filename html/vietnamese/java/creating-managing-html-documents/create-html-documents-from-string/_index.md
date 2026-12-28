@@ -93,22 +93,20 @@ Có, Aspose cung cấp bản dùng thử miễn phí mà bạn có thể sử d�
 ### Tôi có thể nhận hỗ trợ cho Aspose.HTML ở đâu?
 Bạn có thể tìm hỗ trợ thông qua [Aspose forum](https://forum.aspose.com/c/html/29).
 
-## Câu hỏi thường gặp
+### Điều này khác gì so với việc viết tệp HTML thủ công?
+Sử dụng Aspose.HTML cho phép bạn tạo HTML một cách lập trình, điều này rất quan trọng cho nội dung động, xử lý hàng loạt, hoặc tích hợp với các nguồn dữ liệu khác.
 
-**Q: Điều này khác gì so với việc viết tệp HTML thủ công?**  
-A: Sử dụng Aspose.HTML cho phép bạn tạo HTML một cách lập trình, điều này rất quan trọng cho nội dung động, xử lý hàng loạt, hoặc tích hợp với các nguồn dữ liệu khác.
+### Tôi có thể thêm CSS hoặc JavaScript vào tài liệu đã tạo không?
+Có, chỉ cần chèn thẻ `<style>` hoặc `<script>` vào trong chuỗi trước khi tạo `HTMLDocument`.
 
-**Q: Tôi có thể thêm CSS hoặc JavaScript vào tài liệu đã tạo không?**  
-A: Có, chỉ cần chèn thẻ `<style>` hoặc `<script>` vào trong chuỗi trước khi tạo `HTMLDocument`.
+### Có thể chuyển đổi HTML sang PDF hoặc hình ảnh sau khi tạo không?
+Aspose.HTML cung cấp các API chuyển đổi cho phép bạn biến cùng một tài liệu thành PDF, PNG, JPEG và các định dạng khác.
 
-**Q: Có thể chuyển đổi HTML sang PDF hoặc hình ảnh sau khi tạo không?**  
-A: Aspose.HTML cung cấp các API chuyển đổi cho phép bạn biến cùng một tài liệu thành PDF, PNG, JPEG và các định dạng khác.
+### Các phiên bản Java nào được hỗ trợ?
+Thư viện hoạt động với Java 8 và các phiên bản mới hơn.
 
-**Q: Các phiên bản Java nào được hỗ trợ?**  
-A: Thư viện hoạt động với Java 8 và các phiên bản mới hơn.
-
-**Q: Tôi có cần đóng tài liệu một cách thủ công không?**  
-A: `HTMLDocument` triển khai `AutoCloseable`, vì vậy bạn có thể sử dụng trong khối try‑with‑resources, nhưng gọi `document.dispose()` cũng an toàn.
+### Tôi có cần đóng tài liệu một cách thủ công không?
+`HTMLDocument` triển khai `AutoCloseable`, vì vậy bạn có thể sử dụng trong khối try‑with‑resources, nhưng gọi `document.dispose()` cũng an toàn.
 
 ## Kết luận
 Bạn hiện đã biết cách **tạo HTML từ mã**, **tạo HTML từ một chuỗi**, và **lưu tệp HTML bằng Java** với Aspose.HTML. Kỹ thuật này mở ra cánh cửa cho việc tạo báo cáo tự động, tạo mẫu email, và bất kỳ kịch bản nào cần tạo HTML ngay lập tức. Hãy thoải mái thử nghiệm với markup phong phú hơn, kiểu dáng CSS, hoặc thậm chí chuyển kết quả sang PDF để phân phối ngoại tuyến.

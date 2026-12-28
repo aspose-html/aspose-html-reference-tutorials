@@ -96,22 +96,20 @@ Aspose.HTML for Java 是一个库，能够使用 Java 以编程方式创建、�
 ### 我可以在哪里获得 Aspose.HTML 的支持？
 您可以通过 [Aspose forum](https://forum.aspose.com/c/html/29) 获取支持。
 
-## 常见问答
+### 这与手动编写 HTML 文件有什么不同？
+使用 Aspose.HTML 可以以编程方式生成 HTML，这对于动态内容、批量处理或与其他数据源集成至关重要。
 
-**Q: 这与手动编写 HTML 文件有什么不同？**  
-A: 使用 Aspose.HTML 可以以编程方式生成 HTML，这对于动态内容、批量处理或与其他数据源集成至关重要。
+### 我可以向生成的文档添加 CSS 或 JavaScript 吗？
+可以，只需在创建 `HTMLDocument` 之前，在字符串中包含 `<style>` 或 `<script>` 标签。
 
-**Q: 我可以向生成的文档添加 CSS 或 JavaScript 吗？**  
-A: 可以，只需在创建 `HTMLDocument` 之前，在字符串中包含 `<style>` 或 `<script>` 标签。
+### 创建后是否可以将 HTML 转换为 PDF 或图像？
+Aspose.HTML 提供转换 API，允许您将同一文档转换为 PDF、PNG、JPEG 等格式。
 
-**Q: 创建后是否可以将 HTML 转换为 PDF 或图像？**  
-A: Aspose.HTML 提供转换 API，允许您将同一文档转换为 PDF、PNG、JPEG 等格式。
+### 支持哪些 Java 版本？
+该库兼容 Java 8 及更高版本。
 
-**Q: 支持哪些 Java 版本？**  
-A: 该库兼容 Java 8 及更高版本。
-
-**Q: 我需要手动关闭文档吗？**  
-A: `HTMLDocument` 实现了 `AutoCloseable`，因此您可以在 try‑with‑resources 块中使用它，当然也可以显式调用 `document.dispose()`。
+### 我需要手动关闭文档吗？
+`HTMLDocument` 实现了 `AutoCloseable`，因此您可以在 try‑with‑resources 块中使用它，当然也可以显式调用 `document.dispose()`。
 
 ## 结论
 现在您已经了解如何 **从代码创建 HTML**、**从字符串生成 HTML**，以及 **使用 Java 保存 HTML 文件**，并通过 Aspose.HTML 实现。这一技术为自动化报告生成、电子邮件模板创建以及任何需要即时生成 HTML 的场景打开了大门。欢迎尝试更丰富的标记、CSS 样式，甚至将结果转换为 PDF 以便离线分发。

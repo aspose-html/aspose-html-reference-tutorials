@@ -86,30 +86,33 @@ Grattis! Du har just lärt dig **hur du laddar html**‑dokument från filer med
 ## Vanliga frågor
 ### Vad är Aspose.HTML för Java?  
 Aspose.HTML för Java är ett kraftfullt bibliotek för manipulation av HTML‑dokument, som låter utvecklare skapa, modifiera och konvertera HTML‑filer programmässigt.
+
 ### Hur laddar jag ner Aspose.HTML för Java?  
 Du kan ladda ner biblioteket från [Aspose‑webbplatsen](https://releases.aspose.com/html/java/).
+
 ### Kan jag använda Aspose.HTML gratis?  
 Ja, Aspose erbjuder en gratis provversion som du kan komma åt [här](https://releases.aspose.com/).
+
 ### Var kan jag få support för Aspose.HTML?  
 Du kan hitta support på [Aspose‑forumet](https://forum.aspose.com/c/html/29).
+
 ### Hur kan jag köpa en licens för Aspose.HTML?  
 Du kan köpa en licens på [Aspose‑köpsidan](https://purchase.aspose.com/buy).
 
-## Vanliga frågor
-**Q: Kan jag ladda en HTML‑sträng istället för en fil?**  
-A: Ja, du kan instansiera `HTMLDocument` med en `String` eller en `InputStream` som innehåller HTML‑markupen.
+### Kan jag ladda en HTML‑sträng istället för en fil?
+Ja, du kan instansiera `HTMLDocument` med en `String` eller en `InputStream` som innehåller HTML‑markupen.
 
-**Q: Stöder Aspose.HTML CSS och JavaScript‑exekvering?**  
-A: Det parsar CSS fullt ut för layoutberäkningar, men det exekverar inte JavaScript. Använd en headless‑browser om skriptexekvering krävs.
+### Stöder Aspose.HTML CSS och JavaScript‑exekvering?
+Det parsar CSS fullt ut för layoutberäkningar, men det exekverar inte JavaScript. Använd en headless‑browser om skriptexekvering krävs.
 
-**Q: Hur kan jag konvertera den laddade HTML:n till PDF?**  
-A: Efter laddning, använd `com.aspose.html.rendering.pdf.PdfSaveOptions` tillsammans med `document.save()`‑metoden för att generera en PDF‑fil.
+### Hur kan jag konvertera den laddade HTML:n till PDF?
+Efter laddning, använd `com.aspose.html.rendering.pdf.PdfSaveOptions` tillsammans med `document.save()`‑metoden för att generera en PDF‑fil.
 
-**Q: Är det möjligt att modifiera DOM efter laddning?**  
-A: Absolut. Du kan använda standard‑DOM‑metoder som `getElementById`, `createElement` och `appendChild` på `HTMLDocument`‑objektet.
+### Är det möjligt att modifiera DOM efter laddning?
+Absolut. Du kan använda standard‑DOM‑metoder som `getElementById`, `createElement` och `appendChild` på `HTMLDocument`‑objektet.
 
-**Q: Vilka minnesaspekter finns för stora HTML‑filer?**  
-A: För mycket stora filer, överväg att ladda dokumentet i streaming‑läge eller öka JVM‑heap‑storleken.
+### Vilka minnesaspekter finns för stora HTML‑filer?
+För mycket stora filer, överväg att ladda dokumentet i streaming‑läge eller öka JVM‑heap‑storleken.
 
 ---
 

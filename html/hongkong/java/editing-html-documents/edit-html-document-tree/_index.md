@@ -147,21 +147,20 @@ Aspose.HTML for Java 是一個讓開發人員能以 Java 程式方式建立、�
 ### 我可以在哪裡取得 Aspose.HTML 的支援？
 您可於 [Aspose 論壇](https://forum.aspose.com/c/html/29) 取得支援。
 
-## 常見問題
-**Q: 我可以編輯現有的 HTML 檔案而不是建立新檔案嗎？**  
-A: 當然可以。使用 `new HTMLDocument("input.html")` 載入檔案，然後如同上述範例般操作 DOM。
+### 我可以編輯現有的 HTML 檔案而不是建立新檔案嗎？
+當然可以。使用 `new HTMLDocument("input.html")` 載入檔案，然後如同上述範例般操作 DOM。
 
-**Q: 如何為元素加入多個自訂屬性？**  
-A: 以不同的屬性名稱重複呼叫 `setAttribute`，例如 `p.setAttribute("class", "myClass");`。
+### 如何為元素加入多個自訂屬性？
+以不同的屬性名稱重複呼叫 `setAttribute`，例如 `p.setAttribute("class", "myClass");`。
 
-**Q: 可以以程式方式插入 CSS 樣式嗎？**  
-A: 可以。透過 `document.createElement("style")` 建立 `<style>` 元素，設定其文字內容，並將其附加至 `<head>`。
+### 可以以程式方式插入 CSS 樣式嗎？
+可以。透過 `document.createElement("style")` 建立 `<style>` 元素，設定其文字內容，並將其附加至 `<head>`。
 
-**Q: Aspose.HTML 是否支援 HTML5 元素？**  
-A: 此函式庫完整支援現代 HTML5 標籤，如 `<section>`、`<article>`、`<canvas>` 等。
+### Aspose.HTML 是否支援 HTML5 元素？
+此函式庫完整支援現代 HTML5 標籤，如 `<section>`、`<article>`、`<canvas>` 等。
 
-**Q: 推薦使用哪個 Java 版本以獲得最佳相容性？**  
-A: Java 11 或更新版本提供最穩定的執行環境給 Aspose.HTML for Java。
+### 推薦使用哪個 Java 版本以獲得最佳相容性？
+Java 11 或更新版本提供最穩定的執行環境給 Aspose.HTML for Java。
 
 **最後更新：** 2026-02-12  
 **測試環境：** Aspose.HTML for Java 24.11（撰寫時的最新版本）  

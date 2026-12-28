@@ -97,22 +97,20 @@ Ya, Aspose menawarkan percobaan gratis yang dapat Anda gunakan untuk menjelajahi
 ### Di mana saya dapat mendapatkan dukungan untuk Aspose.HTML?
 Anda dapat menemukan dukungan melalui [Aspose forum](https://forum.aspose.com/c/html/29).
 
-## Pertanyaan yang Sering Diajukan
+### Bagaimana ini berbeda dari menulis file HTML secara manual?
+Menggunakan Aspose.HTML memungkinkan Anda menghasilkan HTML secara programatik, yang penting untuk konten dinamis, pemrosesan batch, atau integrasi dengan sumber data lain.
 
-**Q: Bagaimana ini berbeda dari menulis file HTML secara manual?**  
-A: Menggunakan Aspose.HTML memungkinkan Anda menghasilkan HTML secara programatik, yang penting untuk konten dinamis, pemrosesan batch, atau integrasi dengan sumber data lain.
+### Bisakah saya menambahkan CSS atau JavaScript ke dokumen yang dihasilkan?
+Ya, cukup sertakan tag `<style>` atau `<script>` di dalam string sebelum membuat `HTMLDocument`.
 
-**Q: Bisakah saya menambahkan CSS atau JavaScript ke dokumen yang dihasilkan?**  
-A: Ya, cukup sertakan tag `<style>` atau `<script>` di dalam string sebelum membuat `HTMLDocument`.
+### Apakah memungkinkan mengonversi HTML ke PDF atau gambar setelah pembuatan?
+Aspose.HTML menyediakan API konversi yang memungkinkan Anda mengubah dokumen yang sama menjadi PDF, PNG, JPEG, dan format lainnya.
 
-**Q: Apakah memungkinkan mengonversi HTML ke PDF atau gambar setelah pembuatan?**  
-A: Aspose.HTML menyediakan API konversi yang memungkinkan Anda mengubah dokumen yang sama menjadi PDF, PNG, JPEG, dan format lainnya.
+### Versi Java apa yang didukung?
+Library ini bekerja dengan Java 8 dan rilis yang lebih baru.
 
-**Q: Versi Java apa yang didukung?**  
-A: Library ini bekerja dengan Java 8 dan rilis yang lebih baru.
-
-**Q: Apakah saya perlu menutup dokumen secara manual?**  
-A: `HTMLDocument` mengimplementasikan `AutoCloseable`, sehingga Anda dapat menggunakannya dalam blok try‑with‑resources, tetapi memanggil `document.dispose()` juga aman.
+### Apakah saya perlu menutup dokumen secara manual?
+`HTMLDocument` mengimplementasikan `AutoCloseable`, sehingga Anda dapat menggunakannya dalam blok try‑with‑resources, tetapi memanggil `document.dispose()` juga aman.
 
 ## Kesimpulan
 Anda sekarang tahu cara **membuat HTML dari kode**, **menghasilkan HTML dari string**, dan **menyimpan file HTML menggunakan Java** dengan Aspose.HTML. Teknik ini membuka pintu untuk pembuatan laporan otomatis, pembuatan templat email, dan skenario apa pun di mana Anda perlu menghasilkan HTML secara langsung. Jangan ragu untuk bereksperimen dengan markup yang lebih kaya, styling CSS, atau bahkan mengonversi hasilnya ke PDF untuk distribusi offline.

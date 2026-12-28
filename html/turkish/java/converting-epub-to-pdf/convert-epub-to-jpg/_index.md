@@ -93,23 +93,6 @@ Hepsi bu! Aspose.HTML for Java kullanarak EPUB'tan JPG'ye **epub image conversio
 - **Eksik yazı tipleri** – Gömülü yazı tiplerinin erişilebilir olduğundan emin olun; Aspose.HTML otomatik olarak çıkarır, ancak özel yazı tipleri sınıf yoluna eklenmelidir.  
 - **Yanlış görüntü yönelimi** – Kaynak EPUB'un CSS'ini kontrol edin; gerekirse dönüşüm sonrası standart Java görüntü kütüphaneleriyle döndürme yapabilirsiniz.
 
-## Sık Sorulan Sorular (SSS)
-
-### Aspose.HTML for Java ücretsiz mi?
-Aspose.HTML for Java ticari bir kütüphanedir, ancak bir [ücretsiz deneme](https://releases.aspose.com/) ile keşfedebilirsiniz.
-
-### Aspose.HTML for Java başka dosya formatlarını da dönüştürebilir mi?
-Evet, Aspose.HTML for Java HTML, EPUB ve daha fazlası dahil olmak üzere çeşitli formatların dönüşümünü destekler.
-
-### Aspose.HTML for Java için geçici bir lisans nasıl alınır?
-Geçici lisansı [buradan](https://purchase.aspose.com/temporary-license/) alabilirsiniz.
-
-### Aspose.HTML for Java için kapsamlı dokümantasyon kaynakları var mı?
-Evet, ayrıntılı dokümantasyonu [Aspose.HTML for Java Documentation](https://reference.aspose.com/html/java/) adresinde bulabilirsiniz.
-
-### Aspose.HTML for Java tam lisansı nereden satın alınır?
-Tam lisansı [buradan](https://purchase.aspose.com/buy) satın alabilirsiniz.
-
 ## Ek Sık Sorulan Sorular
 
 **S: Her sayfa için özel bir görüntü boyutu belirtebilir miyim?**  
@@ -123,6 +106,21 @@ C: Kesinlikle. `ImageSaveOptions` oluştururken `ImageFormat.Png` kullanın.
 
 **S: API sadece seçili sayfaları dönüştürmeyi destekliyor mu?**  
 C: `options.setPageIndex(startIndex)` ve `options.setPageCount(count)` ile dönüşümü sınırlayabilirsiniz.
+
+**S: Aspose.HTML for Java ücretsiz mi?**  
+C: Aspose.HTML for Java ticari bir kütüphanedir, ancak bir [ücretsiz deneme](https://releases.aspose.com/) ile keşfedebilirsiniz.
+
+**S: Aspose.HTML for Java başka dosya formatlarını da dönüştürebilir mi?**  
+C: Evet, Aspose.HTML for Java HTML, EPUB ve daha fazlası dahil olmak üzere çeşitli formatların dönüşümünü destekler.
+
+**S: Aspose.HTML for Java için geçici bir lisans nasıl alınır?**  
+C: Geçici lisansı [buradan](https://purchase.aspose.com/temporary-license/) alabilirsiniz.
+
+**S: Aspose.HTML for Java için kapsamlı dokümantasyon kaynakları var mı?**  
+C: Evet, ayrıntılı dokümantasyonu [Aspose.HTML for Java Documentation](https://reference.aspose.com/html/java/) adresinde bulabilirsiniz.
+
+**S: Aspose.HTML for Java tam lisansı nereden satın alınır?**  
+C: Tam lisansı [buradan](https://purchase.aspose.com/buy) satın alabilirsiniz.
 
 ---
 

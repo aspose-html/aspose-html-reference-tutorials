@@ -99,21 +99,25 @@ Vous pouvez obtenir de l’assistance sur le [forum Aspose](https://forum.aspose
 ### Comment acheter une licence pour Aspose.HTML ?
 Vous pouvez acheter une licence depuis la [page d’achat Aspose](https://purchase.aspose.com/buy).
 
-## Questions fréquemment posées
-**Q : Puis‑je charger une chaîne HTML au lieu d’un fichier ?**  
-**R : Oui, vous pouvez instancier `HTMLDocument` avec une `String` ou un `InputStream` contenant le balisage HTML.**
+### Puis‑je charger une chaîne HTML au lieu d’un fichier ?
 
-**Q : Aspose.HTML prend‑il en charge l’exécution du CSS et du JavaScript ?**  
-**R : Il analyse entièrement le CSS pour les calculs de mise en page, mais n’exécute pas le JavaScript. Utilisez un navigateur sans tête si l’exécution de scripts est nécessaire.**
+### Oui, vous pouvez instancier `HTMLDocument` avec une `String` ou un `InputStream` contenant le balisage HTML.
 
-**Q : Comment convertir le HTML chargé en PDF ?**  
-**R : Après le chargement, utilisez `com.aspose.html.rendering.pdf.PdfSaveOptions` avec la méthode `document.save()` pour générer un fichier PDF.**
+### Aspose.HTML prend‑il en charge l’exécution du CSS et du JavaScript ?
 
-**Q : Est‑il possible de modifier le DOM après le chargement ?**  
-**R : Absolument. Vous pouvez utiliser les méthodes DOM standard telles que `getElementById`, `createElement` et `appendChild` sur l’objet `HTMLDocument`.**
+### Il analyse entièrement le CSS pour les calculs de mise en page, mais n’exécute pas le JavaScript. Utilisez un navigateur sans tête si l’exécution de scripts est nécessaire.
 
-**Q : Quelles considérations de mémoire faut‑il prendre en compte pour les gros fichiers HTML ?**  
-**R : Pour des fichiers très volumineux, envisagez de charger le document en mode streaming ou d’augmenter la taille du tas JVM.**
+### Comment convertir le HTML chargé en PDF ?
+
+### Après le chargement, utilisez `com.aspose.html.rendering.pdf.PdfSaveOptions` avec la méthode `document.save()` pour générer un fichier PDF.
+
+### Est‑il possible de modifier le DOM après le chargement ?
+
+### Absolument. Vous pouvez utiliser les méthodes DOM standard telles que `getElementById`, `createElement` et `appendChild` sur l’objet `HTMLDocument`.
+
+### Quelles considérations de mémoire faut‑il prendre en compte pour les gros fichiers HTML ?
+
+### Pour des fichiers très volumineux, envisagez de charger le document en mode streaming ou d’augmenter la taille du tas JVM.
 
 ---
 

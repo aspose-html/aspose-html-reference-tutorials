@@ -276,23 +276,24 @@ public class MyResourceHandler : ResourceHandler
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
 ## よくある質問 (FAQ)
 
 **Q: Does this work with large HTML pages?**  
+
 **Q: 大きな HTML ページでも動作しますか？**  
 
 A: Absolutely. `MemoryStream` expands as needed, but for multi‑megabyte pages you might want to stream directly to a `FileStream` to avoid high memory pressure. Just change `HandleResource` to return `File.Create(Path.Combine("temp", info.FileName))`.  
 A: もちろんです。`MemoryStream` は必要に応じて拡張しますが、数メガバイト規模のページの場合、メモリ負荷を抑えるために直接 `FileStream` にストリームする方が良いかもしれません。`HandleResource` を `File.Create(Path.Combine("temp", info.FileName))` を返すように変更すれば実現できます。  
 
 **Q: Can I encrypt the ZIP?**  
+
 **Q: ZIP を暗号化できますか？**  
 
 A: Aspose.HTML doesn’t provide built‑in encryption, but after you retrieve the `MemoryStream` you can feed it to `System.IO.Compression.ZipArchive` with a password, or use a third‑party library like SharpZipLib.  
 A: Aspose.HTML には組み込みの暗号化機能はありませんが、`MemoryStream` を取得した後、`System.IO.Compression.ZipArchive` にパスワードを設定して渡すか、SharpZipLib のようなサードパーティライブラリを使用して暗号化できます。  
 
 **Q: What about relative URLs inside the HTML?**  
+
 **Q: HTML 内の相対 URL はどう扱いますか？**  
 
 A: The second argument to `HTMLDocument` (`"."`) tells Aspose.HTML to resolve relative paths against the current directory. If your resources live elsewhere, pass the appropriate base path or a custom `UriResolver`.  

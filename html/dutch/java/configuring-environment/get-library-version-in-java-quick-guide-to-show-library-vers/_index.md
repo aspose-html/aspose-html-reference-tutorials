@@ -198,15 +198,6 @@ Below is a screenshot of the console output after running the program. The alt t
 
 ## Veelgestelde vragen
 
-- **Does this work with Maven/Gradle?**  
-  Absolutely. Just add the Aspose.HTML dependency to your `pom.xml` or `build.gradle`, and the same code works without manual classpath fiddling.
-- **What if I’m using a modular Java project (JPMS)?**  
-  Export `com.aspose.html` from the module that contains the JAR, then the call remains unchanged.
-- **Can I retrieve the version of my own library?**  
-  Yes—create a `META-INF/MANIFEST.MF` entry with `Implementation-Version` and expose it via a similar static helper.
-
-## Veelgestelde vragen
-
 **Q: Will this approach work on Java 8?**  
 A: Yes, the `Version` utility is compatible with Java 8 and newer runtimes.
 
@@ -221,6 +212,13 @@ A: The call reads a single manifest entry and is negligible (<1 ms) even for l
 
 **Q: How often should I check the version in production?**  
 A: Typically once at application startup or during a health‑check endpoint; repeated checks add no measurable overhead.
+
+- **Does this work with Maven/Gradle?**  
+  Absolutely. Just add the Aspose.HTML dependency to your `pom.xml` or `build.gradle`, and the same code works without manual classpath fiddling.
+- **What if I’m using a modular Java project (JPMS)?**  
+  Export `com.aspose.html` from the module that contains the JAR, then the call remains unchanged.
+- **Can I retrieve the version of my own library?**  
+  Yes—create a `META-INF/MANIFEST.MF` entry with `Implementation-Version` and expose it via a similar static helper.
 
 ## Conclusie
 

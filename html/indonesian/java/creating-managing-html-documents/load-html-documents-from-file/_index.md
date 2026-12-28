@@ -99,21 +99,20 @@ Anda dapat menemukan dukungan di [forum Aspose](https://forum.aspose.com/c/html/
 ### Bagaimana cara membeli lisensi untuk Aspose.HTML?  
 Anda dapat membeli lisensi dari [halaman pembelian Aspose](https://purchase.aspose.com/buy).
 
-## Pertanyaan yang Sering Diajukan
-**Q: Bisakah saya memuat string HTML alih-alih file?**  
-A: Ya, Anda dapat menginstansiasi `HTMLDocument` dengan `String` atau `InputStream` yang berisi markup HTML.
+### Bisakah saya memuat string HTML alih-alih file?
+Ya, Anda dapat menginstansiasi `HTMLDocument` dengan `String` atau `InputStream` yang berisi markup HTML.
 
-**Q: Apakah Aspose.HTML mendukung eksekusi CSS dan JavaScript?**  
-A: Ia sepenuhnya mem‑parsing CSS untuk perhitungan tata letak, tetapi tidak mengeksekusi JavaScript. Gunakan browser headless jika eksekusi skrip diperlukan.
+### Apakah Aspose.HTML mendukung eksekusi CSS dan JavaScript?
+Ia sepenuhnya mem‑parsing CSS untuk perhitungan tata letak, tetapi tidak mengeksekusi JavaScript. Gunakan browser headless jika eksekusi skrip diperlukan.
 
-**Q: Bagaimana saya dapat mengonversi HTML yang dimuat ke PDF?**  
-A: Setelah memuat, gunakan `com.aspose.html.rendering.pdf.PdfSaveOptions` bersama metode `document.save()` untuk menghasilkan file PDF.
+### Bagaimana saya dapat mengonversi HTML yang dimuat ke PDF?
+Setelah memuat, gunakan `com.aspose.html.rendering.pdf.PdfSaveOptions` bersama metode `document.save()` untuk menghasilkan file PDF.
 
-**Q: Apakah memungkinkan memodifikasi DOM setelah dimuat?**  
-A: Tentu saja. Anda dapat menggunakan metode DOM standar seperti `getElementById`, `createElement`, dan `appendChild` pada objek `HTMLDocument`.
+### Apakah memungkinkan memodifikasi DOM setelah dimuat?
+Tentu saja. Anda dapat menggunakan metode DOM standar seperti `getElementById`, `createElement`, dan `appendChild` pada objek `HTMLDocument`.
 
-**Q: Pertimbangan memori apa yang ada untuk file HTML besar?**  
-A: Untuk file yang sangat besar, pertimbangkan memuat dokumen dalam mode streaming atau meningkatkan ukuran heap JVM.
+### Pertimbangan memori apa yang ada untuk file HTML besar?
+Untuk file yang sangat besar, pertimbangkan memuat dokumen dalam mode streaming atau meningkatkan ukuran heap JVM.
 
 ---
 

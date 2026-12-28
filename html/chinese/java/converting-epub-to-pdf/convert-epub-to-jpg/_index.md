@@ -91,23 +91,6 @@ Converter.convertEPUB(fileInputStream, options, "output.jpg");
 - **缺少字体** – 确保嵌入的字体可访问；Aspose.HTML 会自动提取它们，但自定义字体可能需要加入到类路径中。  
 - **图像方向不正确** – 检查源 EPUB 的 CSS；如有需要，可使用标准的 Java 图像库在转换后旋转图像。
 
-## 常见问答 (FAQs)
-
-### Aspose.HTML for Java 可以免费使用吗？
-Aspose.HTML for Java 是商业库，但您可以通过 [free trial](https://releases.aspose.com/) 进行试用。
-
-### 我可以使用 Aspose.HTML for Java 转换其他文件格式吗？
-可以，Aspose.HTML for Java 支持包括 HTML、EPUB 在内的多种格式转换。
-
-### 如何获取 Aspose.HTML for Java 的临时许可证？
-您可以从 [here](https://purchase.aspose.com/temporary-license/) 获取临时许可证。
-
-### 是否有 Aspose.HTML for Java 的完整文档资源？
-有，详细文档请访问 [Aspose.HTML for Java Documentation](https://reference.aspose.com/html/java/)。
-
-### 在哪里购买 Aspose.HTML for Java 的正式许可证？
-请前往 [here](https://purchase.aspose.com/buy) 进行购买。
-
 ## 其他常见问答
 
 **问：我可以为每页指定自定义图像尺寸吗？**  
@@ -121,6 +104,21 @@ Aspose.HTML for Java 是商业库，但您可以通过 [free trial](https://rele
 
 **问：API 是否支持仅转换选定的页面？**  
 答：可以通过 `options.setPageIndex(startIndex)` 与 `options.setPageCount(count)` 限制转换范围。
+
+**问: Aspose.HTML for Java 可以免费使用吗？**  
+答: Aspose.HTML for Java 是商业库，但您可以通过 [free trial](https://releases.aspose.com/) 进行试用。
+
+**问: 我可以使用 Aspose.HTML for Java 转换其他文件格式吗？**  
+答: 可以，Aspose.HTML for Java 支持包括 HTML、EPUB 在内的多种格式转换。
+
+**问: 如何获取 Aspose.HTML for Java 的临时许可证？**  
+答: 您可以从 [here](https://purchase.aspose.com/temporary-license/) 获取临时许可证。
+
+**问: 是否有 Aspose.HTML for Java 的完整文档资源？**  
+答: 有，详细文档请访问 [Aspose.HTML for Java Documentation](https://reference.aspose.com/html/java/)。
+
+**问: 在哪里购买 Aspose.HTML for Java 的正式许可证？**  
+答: 请前往 [here](https://purchase.aspose.com/buy) 进行购买。
 
 ---
 

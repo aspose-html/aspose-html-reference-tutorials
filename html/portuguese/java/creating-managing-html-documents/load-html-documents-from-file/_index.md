@@ -86,30 +86,33 @@ Parabéns! Você acabou de aprender **como carregar html** documentos a partir d
 ## Perguntas Frequentes
 ### O que é Aspose.HTML para Java?  
 Aspose.HTML para Java é uma biblioteca poderosa projetada para manipulação de documentos HTML, permitindo que desenvolvedores criem, modifiquem e convertam arquivos HTML programaticamente.
+
 ### Como faço o download do Aspose.HTML para Java?  
 Você pode baixar a biblioteca no [site da Aspose](https://releases.aspose.com/html/java/).
+
 ### Posso usar o Aspose.HTML gratuitamente?  
 Sim, a Aspose oferece uma avaliação gratuita que você pode acessar [aqui](https://releases.aspose.com/).
+
 ### Onde posso obter suporte para Aspose.HTML?  
 Você pode encontrar suporte no [fórum da Aspose](https://forum.aspose.com/c/html/29).
+
 ### Como posso comprar uma licença para Aspose.HTML?  
 Você pode adquirir uma licença na [página de compra da Aspose](https://purchase.aspose.com/buy).
 
-## Perguntas Frequentes
-**Q: Posso carregar uma string HTML em vez de um arquivo?**  
-A: Sim, você pode instanciar `HTMLDocument` com uma `String` ou um `InputStream` contendo a marcação HTML.
+### Posso carregar uma string HTML em vez de um arquivo?
+Sim, você pode instanciar `HTMLDocument` com uma `String` ou um `InputStream` contendo a marcação HTML.
 
-**Q: O Aspose.HTML suporta execução de CSS e JavaScript?**  
-A: Ele analisa completamente o CSS para cálculos de layout, mas não executa JavaScript. Use um navegador headless se a execução de scripts for necessária.
+### O Aspose.HTML suporta execução de CSS e JavaScript?
+Ele analisa completamente o CSS para cálculos de layout, mas não executa JavaScript. Use um navegador headless se a execução de scripts for necessária.
 
-**Q: Como posso converter o HTML carregado para PDF?**  
-A: Após o carregamento, use `com.aspose.html.rendering.pdf.PdfSaveOptions` com o método `document.save()` para gerar um arquivo PDF.
+### Como posso converter o HTML carregado para PDF?
+Após o carregamento, use `com.aspose.html.rendering.pdf.PdfSaveOptions` com o método `document.save()` para gerar um arquivo PDF.
 
-**Q: É possível modificar o DOM após o carregamento?**  
-A: Absolutamente. Você pode usar métodos DOM padrão como `getElementById`, `createElement` e `appendChild` no objeto `HTMLDocument`.
+### É possível modificar o DOM após o carregamento?
+Absolutamente. Você pode usar métodos DOM padrão como `getElementById`, `createElement` e `appendChild` no objeto `HTMLDocument`.
 
-**Q: Quais considerações de memória existem para arquivos HTML grandes?**  
-A: Para arquivos muito grandes, considere carregar o documento em modo de streaming ou aumentar o tamanho do heap da JVM.
+### Quais considerações de memória existem para arquivos HTML grandes?
+Para arquivos muito grandes, considere carregar o documento em modo de streaming ou aumentar o tamanho do heap da JVM.
 
 ---
 

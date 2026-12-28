@@ -234,17 +234,20 @@ Vous devriez voir le message de confirmation et trouver `sample.png` à côté d
 
 ## Questions fréquentes
 
-**Q : Cela fonctionne-t-il sous Linux ?**  
-**A :** Absolutely. Aspose.HTML is platform‑agnostic; just ensure the JRE can locate the native binaries (they’re bundled in the JAR).  
-**R :** Absolument. Aspose.HTML est indépendant de la plateforme ; assurez‑vous simplement que le JRE peut localiser les binaires natifs (ils sont inclus dans le JAR).
+**Cela fonctionne-t-il sous Linux ?**  
+Absolutely. Aspose.HTML is platform‑agnostic; just ensure the JRE can locate the native binaries (they’re bundled in the JAR).  
 
-**Q : Qu’en est‑il des règles CSS `@media print` ?**  
-**A :** The sandbox renders using screen media by default. To force print styles, set `options.setMediaType("print")`.  
-**R :** Le sandbox rend par défaut avec le média écran. Pour forcer les styles d’impression, définissez `options.setMediaType("print")`.
+**Absolument. Aspose.HTML est indépendant de la plateforme ; assurez‑vous simplement que le JRE peut localiser les binaires natifs (ils sont inclus dans le JAR).**
 
-**Q : Puis‑je traiter par lots un dossier de fichiers HTML ?**  
-**A :** Yes—wrap the `Converter.convert` call in a simple `for (File f : folder.listFiles())` loop. Remember to reuse the same `Sandbox` and `RenderingOptions` objects for better performance.  
-**R :** Oui—encapsulez l’appel `Converter.convert` dans une simple boucle `for (File f : folder.listFiles())`. Pensez à réutiliser les mêmes objets `Sandbox` et `RenderingOptions` pour de meilleures performances.
+**Qu’en est‑il des règles CSS `@media print` ?**  
+The sandbox renders using screen media by default. To force print styles, set `options.setMediaType("print")`.  
+
+**Le sandbox rend par défaut avec le média écran. Pour forcer les styles d’impression, définissez `options.setMediaType("print")`.**
+
+**Puis‑je traiter par lots un dossier de fichiers HTML ?**  
+Yes—wrap the `Converter.convert` call in a simple `for (File f : folder.listFiles())` loop. Remember to reuse the same `Sandbox` and `RenderingOptions` objects for better performance.  
+
+**Oui—encapsulez l’appel `Converter.convert` dans une simple boucle `for (File f : folder.listFiles())`. Pensez à réutiliser les mêmes objets `Sandbox` et `RenderingOptions` pour de meilleures performances.**
 
 ## Conclusion
 

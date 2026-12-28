@@ -194,15 +194,6 @@ System.out.println("Aspose.Cells version: " + com.aspose.cells.Version.getVersio
 
 ![Console output showing the result of get library version in Java](/images/console-version.png "Console output showing the result of get library version in Java")
 
-## 常見問題
-
-- **這能在 Maven/Gradle 中使用嗎？**  
-  絕對可以。只要在 `pom.xml` 或 `build.gradle` 中加入 Aspose.HTML 相依，即可使用相同程式碼，無需手動調整類路徑。  
-- **如果使用模組化的 Java 專案 (JPMS) 會怎樣？**  
-  從包含該 JAR 的模組匯出 `com.aspose.html`，呼叫方式保持不變。  
-- **我可以取得自訂程式庫的版本嗎？**  
-  可以——在 `META-INF/MANIFEST.MF` 中加入 `Implementation-Version` 條目，並透過類似的靜態輔助方法公開。
-
 ## 常見問答
 
 **Q: 此方法能在 Java 8 上運作嗎？**  
@@ -219,6 +210,13 @@ A: 此呼叫僅讀取單一 manifest 條目，即使在大型應用程式中也�
 
 **Q: 在正式環境中應多久檢查一次版本？**  
 A: 通常在應用程式啟動時或健康檢查端點檢查一次；重複檢查不會產生可測量的負擔。
+
+- **這能在 Maven/Gradle 中使用嗎？**  
+  絕對可以。只要在 `pom.xml` 或 `build.gradle` 中加入 Aspose.HTML 相依，即可使用相同程式碼，無需手動調整類路徑。  
+- **如果使用模組化的 Java 專案 (JPMS) 會怎樣？**  
+  從包含該 JAR 的模組匯出 `com.aspose.html`，呼叫方式保持不變。  
+- **我可以取得自訂程式庫的版本嗎？**  
+  可以——在 `META-INF/MANIFEST.MF` 中加入 `Implementation-Version` 條目，並透過類似的靜態輔助方法公開。
 
 ## 結論
 

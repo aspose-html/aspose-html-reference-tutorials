@@ -98,21 +98,20 @@ Aspose.HTML for Java は、HTML ドキュメントの作成、変更、変換を
 ### Aspose.HTMLのライセンスはどこで購入できますか？
 ライセンスは [Aspose 購入ページ](https://purchase.aspose.com/buy) から購入できます。
 
-## よくある質問
-**Q: ファイルではなくHTML文字列をロードできますか？**  
-**A:** はい、HTML マークアップを含む `String` や `InputStream` から `HTMLDocument` をインスタンス化できます。
+### ファイルではなくHTML文字列をロードできますか？
+はい、HTML マークアップを含む `String` や `InputStream` から `HTMLDocument` をインスタンス化できます。
 
-**Q: Aspose.HTMLはCSSとJavaScriptの実行をサポートしていますか？**  
-**A:** CSS のレイアウト計算は完全に解析しますが、JavaScript の実行は行いません。スクリプト実行が必要な場合はヘッドレスブラウザを使用してください。
+### Aspose.HTMLはCSSとJavaScriptの実行をサポートしていますか？
+CSS のレイアウト計算は完全に解析しますが、JavaScript の実行は行いません。スクリプト実行が必要な場合はヘッドレスブラウザを使用してください。
 
-**Q: ロードしたHTMLをPDFに変換するには？**  
-**A:** ロード後、`com.aspose.html.rendering.pdf.PdfSaveOptions` を使用し、`document.save()` メソッドで PDF ファイルを生成します。
+### ロードしたHTMLをPDFに変換するには？
+ロード後、`com.aspose.html.rendering.pdf.PdfSaveOptions` を使用し、`document.save()` メソッドで PDF ファイルを生成します。
 
-**Q: ロード後にDOMを変更することは可能ですか？**  
-**A:** もちろん可能です。`HTMLDocument` オブジェクト上で `getElementById`、`createElement`、`appendChild` など標準の DOM メソッドを使用できます。
+### ロード後にDOMを変更することは可能ですか？
+もちろん可能です。`HTMLDocument` オブジェクト上で `getElementById`、`createElement`、`appendChild` など標準の DOM メソッドを使用できます。
 
-**Q: 大きなHTMLファイルを扱う際のメモリ考慮点は？**  
-**A:** 非常に大きなファイルの場合、ストリーミングモードでドキュメントをロードするか、JVM のヒープサイズを増やすことを検討してください。
+### 大きなHTMLファイルを扱う際のメモリ考慮点は？
+非常に大きなファイルの場合、ストリーミングモードでドキュメントをロードするか、JVM のヒープサイズを増やすことを検討してください。
 
 **最終更新日:** 2026-05-04  
 **テスト環境:** Aspose.HTML for Java 24.12  

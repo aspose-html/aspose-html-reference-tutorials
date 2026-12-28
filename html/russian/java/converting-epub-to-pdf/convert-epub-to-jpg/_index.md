@@ -93,23 +93,6 @@ Converter.convertEPUB(fileInputStream, options, "output.jpg");
 - **Missing fonts** – убедитесь, что встроенные шрифты доступны; Aspose.HTML автоматически их извлекает, но пользовательские шрифты могут потребовать добавления в classpath.  
 - **Incorrect image orientation** – проверьте CSS исходного EPUB; при необходимости можно повернуть изображения после конвертации с помощью стандартных Java‑библиотек для работы с изображениями.
 
-## Часто задаваемые вопросы (FAQ)
-
-### Бесплатно ли использовать Aspose.HTML for Java?
-Aspose.HTML for Java – коммерческая библиотека, но её можно изучать с помощью [free trial](https://releases.aspose.com/).
-
-### Могу ли я конвертировать другие форматы файлов с помощью Aspose.HTML for Java?
-Да, Aspose.HTML for Java поддерживает конвертацию различных форматов, включая HTML, EPUB и другие.
-
-### Как получить временную лицензию для Aspose.HTML for Java?
-Вы можете получить временную лицензию по ссылке [here](https://purchase.aspose.com/temporary-license/).
-
-### Есть ли всесторонние ресурсы документации для Aspose.HTML for Java?
-Да, подробную документацию можно найти по адресу [Aspose.HTML for Java Documentation](https://reference.aspose.com/html/java/).
-
-### Где можно приобрести полную лицензию для Aspose.HTML for Java?
-Полную лицензию можно приобрести по ссылке [here](https://purchase.aspose.com/buy).
-
 ## Дополнительные часто задаваемые вопросы
 
 **Q: Можно ли задать пользовательский размер изображения для каждой страницы?**  
@@ -135,3 +118,18 @@ A: Вы можете задать `options.setPageIndex(startIndex)` и `options
 **Last Updated:** 2026-03-24  
 **Tested With:** Aspose.HTML for Java 23.12  
 **Author:** Aspose  
+
+**Q: Бесплатно ли использовать Aspose.HTML for Java?**  
+A: Aspose.HTML for Java – коммерческая библиотека, но её можно изучать с помощью [free trial](https://releases.aspose.com/).
+
+**Q: Могу ли я конвертировать другие форматы файлов с помощью Aspose.HTML for Java?**  
+A: Да, Aspose.HTML for Java поддерживает конвертацию различных форматов, включая HTML, EPUB и другие.
+
+**Q: Как получить временную лицензию для Aspose.HTML for Java?**  
+A: Вы можете получить временную лицензию по ссылке [here](https://purchase.aspose.com/temporary-license/).
+
+**Q: Есть ли всесторонние ресурсы документации для Aspose.HTML for Java?**  
+A: Да, подробную документацию можно найти по адресу [Aspose.HTML for Java Documentation](https://reference.aspose.com/html/java/).
+
+**Q: Где можно приобрести полную лицензию для Aspose.HTML for Java?**  
+A: Полную лицензию можно приобрести по ссылке [here](https://purchase.aspose.com/buy).

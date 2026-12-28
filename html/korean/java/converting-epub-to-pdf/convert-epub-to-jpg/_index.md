@@ -92,23 +92,6 @@ Converter.convertEPUB(fileInputStream, options, "output.jpg");
 - **폰트 누락** – 포함된 폰트에 접근할 수 있는지 확인하세요; Aspose.HTML가 자동으로 추출하지만, 사용자 정의 폰트는 클래스패스에 추가해야 할 수 있습니다.  
 - **이미지 방향 오류** – 원본 EPUB의 CSS를 확인하세요; 필요하면 표준 Java 이미지 라이브러리로 변환 후 이미지를 회전할 수 있습니다.
 
-## 자주 묻는 질문 (FAQ)
-
-### Aspose.HTML for Java를 무료로 사용할 수 있나요?
-Aspose.HTML for Java는 상용 라이브러리이지만, [free trial](https://releases.aspose.com/)을 통해 체험할 수 있습니다.
-
-### Aspose.HTML for Java로 다른 파일 형식도 변환할 수 있나요?
-예, Aspose.HTML for Java는 HTML, EPUB 등 다양한 형식의 변환을 지원합니다.
-
-### Aspose.HTML for Java의 임시 라이선스를 어떻게 얻을 수 있나요?
-[here](https://purchase.aspose.com/temporary-license/)에서 임시 라이선스를 얻을 수 있습니다.
-
-### Aspose.HTML for Java에 대한 포괄적인 문서 자료가 있나요?
-예, 자세한 문서는 [Aspose.HTML for Java Documentation](https://reference.aspose.com/html/java/)에서 확인할 수 있습니다.
-
-### Aspose.HTML for Java 정식 라이선스는 어디서 구매하나요?
-[here](https://purchase.aspose.com/buy)에서 정식 라이선스를 구매할 수 있습니다.
-
 ## 추가 자주 묻는 질문
 
 **Q: 각 페이지에 대해 사용자 정의 이미지 크기를 지정할 수 있나요?**  
@@ -122,6 +105,21 @@ A: 물론입니다. `ImageSaveOptions`를 만들 때 `ImageFormat.Png`를 사용
 
 **Q: API가 선택한 페이지만 변환하도록 지원하나요?**  
 A: `options.setPageIndex(startIndex)`와 `options.setPageCount(count)`를 설정하여 변환 범위를 제한할 수 있습니다.
+
+**Q: Aspose.HTML for Java를 무료로 사용할 수 있나요?**  
+A: Aspose.HTML for Java는 상용 라이브러리이지만, [free trial](https://releases.aspose.com/)을 통해 체험할 수 있습니다.
+
+**Q: Aspose.HTML for Java로 다른 파일 형식도 변환할 수 있나요?**  
+A: 예, Aspose.HTML for Java는 HTML, EPUB 등 다양한 형식의 변환을 지원합니다.
+
+**Q: Aspose.HTML for Java의 임시 라이선스를 어떻게 얻을 수 있나요?**  
+A: [here](https://purchase.aspose.com/temporary-license/)에서 임시 라이선스를 얻을 수 있습니다.
+
+**Q: Aspose.HTML for Java에 대한 포괄적인 문서 자료가 있나요?**  
+A: 예, 자세한 문서는 [Aspose.HTML for Java Documentation](https://reference.aspose.com/html/java/)에서 확인할 수 있습니다.
+
+**Q: Aspose.HTML for Java 정식 라이선스는 어디서 구매하나요?**  
+A: [here](https://purchase.aspose.com/buy)에서 정식 라이선스를 구매할 수 있습니다.
 
 ---
 

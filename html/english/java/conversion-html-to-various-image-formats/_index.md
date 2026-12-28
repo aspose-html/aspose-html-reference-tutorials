@@ -250,15 +250,6 @@ Learn how to set DPI for PNG output when converting HTML with Aspose.HTML for Ja
 ### [Render HTML to Image in Java – Complete Aspose.HTML Guide](./render-html-to-image-in-java-complete-aspose-html-guide/)
 Learn how to render HTML to various image formats in Java using Aspose.HTML with detailed step-by-step instructions.
 
-## Frequently Asked Questions
-### [Convert HTML to WebP – Complete Java Guide](convert-html-to-webp-complete-java-guide/)
-Convert HTML to WebP using Aspose.HTML for Java. A comprehensive guide for efficient HTML‑to‑WebP image conversion.
-### [Create multipage tiff from SVG in Java – Step‑by‑Step Guide](create-multipage-tiff-from-svg-in-java-step-by-step-guide/)
-Learn how to generate a multipage TIFF from SVG files in Java using Aspose.HTML. Step-by-step instructions for efficient conversion.
-
-### [How to convert SVG to PNG in Java using Aspose](./how-to-convert-svg-to-png-in-java-using-aspose/)
-convert SVG to PNG in Java with Aspose HTML. Learn to export SVG as PNG, save SVG as PNG, and handle conversion in a few lines.
-
 ## Frequently asked questions
 
 **Q: Can I convert HTML to PNG using Java without additional image libraries?**  
@@ -275,6 +266,14 @@ A: Render the document in sections or use streaming APIs provided by Aspose.HTML
 
 **Q: What licensing options are available for commercial projects?**  
 A: Aspose offers both perpetual and subscription licenses; contact sales for a plan that fits your deployment model.
+
+### [Convert HTML to WebP – Complete Java Guide](convert-html-to-webp-complete-java-guide/)
+Convert HTML to WebP using Aspose.HTML for Java. A comprehensive guide for efficient HTML‑to‑WebP image conversion.
+### [Create multipage tiff from SVG in Java – Step‑by‑Step Guide](create-multipage-tiff-from-svg-in-java-step-by-step-guide/)
+Learn how to generate a multipage TIFF from SVG files in Java using Aspose.HTML. Step-by-step instructions for efficient conversion.
+
+### [How to convert SVG to PNG in Java using Aspose](./how-to-convert-svg-to-png-in-java-using-aspose/)
+convert SVG to PNG in Java with Aspose HTML. Learn to export SVG as PNG, save SVG as PNG, and handle conversion in a few lines.
 
 ---
 

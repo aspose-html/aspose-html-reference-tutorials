@@ -180,31 +180,29 @@ Aspose.HTML pour Java n'est pas limité au MHTML. Si vous devez également gén�
 
 ## Questions fréquemment posées
 
-**Q1 : Qu'est‑ce que le MHTML, et pourquoi l'utilise‑t‑on ?**  
-R1 : Le MHTML (MIME HTML) est un format de fichier qui combine une page HTML et toutes ses ressources (images, styles, scripts) en un seul fichier. Il est idéal pour archiver des pages web ou envoyer du contenu autonome par e‑mail.
+**Q1: Qu'est‑ce que le MHTML, et pourquoi l'utilise‑t‑on ?**  
+R1: Le MHTML (MIME HTML) est un format de fichier qui combine une page HTML et toutes ses ressources (images, styles, scripts) en un seul fichier. Il est idéal pour archiver des pages web ou envoyer du contenu autonome par e‑mail.
 
-**Q2 : Puis‑je personnaliser les règles de gestion des ressources dans Aspose.HTML pour Java ?**  
-R2 : Oui, Aspose.HTML pour Java vous permet de personnaliser les règles de gestion des ressources, vous donnant le contrôle sur la façon dont les ressources sont traitées pendant la conversion.
+**Q2: Puis‑je personnaliser les règles de gestion des ressources dans Aspose.HTML pour Java ?**  
+R2: Oui, Aspose.HTML pour Java vous permet de personnaliser les règles de gestion des ressources, vous donnant le contrôle sur la façon dont les ressources sont traitées pendant la conversion.
 
-**Q3 : Aspose.HTML pour Java est‑il adapté aux conversions par lots ?**  
-R3 : Oui, Aspose.HTML pour Java peut être utilisé pour les conversions par lots, ce qui en fait un outil polyvalent pour gérer de multiples conversions HTML en MHTML.
+**Q3: Aspose.HTML pour Java est‑il adapté aux conversions par lots ?**  
+R3: Oui, Aspose.HTML pour Java peut être utilisé pour les conversions par lots, ce qui en fait un outil polyvalent pour gérer de multiples conversions HTML en MHTML.
 
-**Q4 : Quels sont les avantages d'utiliser Aspose.HTML pour Java par rapport à d'autres outils de conversion ?**  
-R4 : Aspose.HTML pour Java offre des fonctionnalités avancées, une gestion précise des ressources, et prend en charge la conversion vers plus de 12 formats de sortie, traitant des fichiers jusqu'à 500 Mo avec une faible consommation de mémoire.
+**Q4: Quels sont les avantages d'utiliser Aspose.HTML pour Java par rapport à d'autres outils de conversion ?**  
+R4: Aspose.HTML pour Java offre des fonctionnalités avancées, une gestion précise des ressources, et prend en charge la conversion vers plus de 12 formats de sortie, traitant des fichiers jusqu'à 500 Mo avec une faible consommation de mémoire.
 
-**Q5 : Comment obtenir une licence temporaire pour Aspose.HTML pour Java ?**  
-R5 : Vous pouvez obtenir une licence temporaire pour Aspose.HTML pour Java depuis [ici](https://purchase.aspose.com/temporary-license/).
+**Q5: Comment obtenir une licence temporaire pour Aspose.HTML pour Java ?**  
+R5: Vous pouvez obtenir une licence temporaire pour Aspose.HTML pour Java depuis [ici](https://purchase.aspose.com/temporary-license/).
 
-## Questions fréquemment posées supplémentaires
+**Q6: Puis‑je convertir une URL distante directement sans l'enregistrer au préalable ?**  
+R6: Oui – passez l'URL au constructeur `HTMLDocument` (par ex., `new HTMLDocument("https://example.com")`) et la bibliothèque récupérera la page automatiquement.
 
-**Q : Puis‑je convertir une URL distante directement sans l'enregistrer au préalable ?**  
-R : Oui – passez l'URL au constructeur `HTMLDocument` (par ex., `new HTMLDocument("https://example.com")`) et la bibliothèque récupérera la page automatiquement.
+**Q7: Le convertisseur préserve‑t‑il l'exécution du JavaScript ?**  
+R7: Non. La conversion capture le balisage statique et les ressources ; le contenu dynamique généré par JavaScript à l'exécution n'est pas exécuté.
 
-**Q : Le convertisseur préserve‑t‑il l'exécution du JavaScript ?**  
-R : Non. La conversion capture le balisage statique et les ressources ; le contenu dynamique généré par JavaScript à l'exécution n'est pas exécuté.
-
-**Q : Quelles versions de Java sont prises en charge ?**  
-R : Aspose.HTML pour Java prend en charge Java 8 et les versions ultérieures.
+**Q8: Quelles versions de Java sont prises en charge ?**  
+R8: Aspose.HTML pour Java prend en charge Java 8 et les versions ultérieures.
 
 ## Conclusion
 
