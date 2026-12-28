@@ -145,8 +145,6 @@ namespace AsposeHtmlToPdfDemo
 - **视觉效果：** 单页 PDF，包含标题和段落。段落文字清晰锐利，没有抗锯齿模糊。  
 - **控制台输出：** `PDF successfully created at: output/hinted.pdf`
 
-![从 HTML 创建 PDF 示例](https://example.com/images/create-pdf-from-html.png "从 HTML 创建 PDF – 渲染输出")
-
 *图片替代文字：* **从 HTML 创建 PDF 示例** – 显示带有 hinting 文本的渲染后 PDF。
 
 ## 提升 PDF 文本质量 – 为什么 Hinting 有帮助

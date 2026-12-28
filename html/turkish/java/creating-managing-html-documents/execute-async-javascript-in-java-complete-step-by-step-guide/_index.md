@@ -196,8 +196,6 @@ public class JsExecution {
 
 ## Görsel Genel Bakış  
 
-![async javascript sonucu ekran görüntüsü](https://example.com/placeholder.png "async javascript konsol çıktısı")
-
 *Görsel alt metni:* **async javascript** konsol çıktısı, çekilen başlığı gösterir.
 
 ## Sonuç  

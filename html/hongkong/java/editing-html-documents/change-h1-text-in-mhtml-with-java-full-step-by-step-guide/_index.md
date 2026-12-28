@@ -198,8 +198,6 @@ Aspose.HTML 提供類似瀏覽器的完整 DOM 功能，較單純的字串取代
 
 ## 視覺概覽
 
-![更改 h1 文本範例](https://example.com/images/change-h1-text.png "顯示 MHTML 中 h1 文本前後變化的圖示")
-
 *圖片說明：更改 h1 文本範例* – 此圖說明了 Java 程式碼執行前後標題的變化。
 
 ## 結語

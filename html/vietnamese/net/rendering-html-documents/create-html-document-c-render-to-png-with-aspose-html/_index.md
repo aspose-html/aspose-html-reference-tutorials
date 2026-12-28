@@ -98,8 +98,6 @@ imageRenderer.Render();
 
 > **Bạn sẽ thấy gì:** Sau lệnh này, `imageRenderer` chứa một biểu diễn bitmap của HTML. Bạn có thể kiểm tra, chỉnh sửa, hoặc ghi trực tiếp nó vào một stream.
 
-![create html document c# example](https://example.com/assets/create-html-document-csharp.png "create html document c# example")
-
 *Văn bản alt của hình ảnh bao gồm từ khóa chính cho SEO.*
 
 ## Bước 5 – Lưu hình ảnh đã render  

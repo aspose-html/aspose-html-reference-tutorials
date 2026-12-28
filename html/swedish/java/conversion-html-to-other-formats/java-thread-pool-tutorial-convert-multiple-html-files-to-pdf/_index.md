@@ -51,8 +51,6 @@ Här är grejen: Java’s `ExecutorService` låter dig starta en **fixed thread 
 
 Det är allt. Inga extra servrar, ingen Docker‑gymnastik. Bara ren Java och en solid **java thread pool tutorial**‑grund.
 
-![java thread pool tutorial diagram](https://example.com/thread-pool-diagram.png "java thread pool tutorial – visual overview of the parallel conversion flow")
-
 *Alt text: diagram som illustrerar ett java thread pool tutorial som bearbetar flera HTML‑filer samtidigt.*
 
 ## Steg 1 – Lista HTML‑filerna du vill konvertera  

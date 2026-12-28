@@ -36,8 +36,6 @@ Wir decken alles ab, was Sie benötigen – keine externen Dokumente, nur reiner
 
 ---
 
-![java multithreading tutorial diagram showing a thread pool feeding tasks](https://example.com/images/java-multithreading-tutorial.png "java multithreading tutorial diagram")
-
 ## java multithreading tutorial – Einrichtung eines Fixed Thread Pool
 
 Ein **fixed thread pool** begrenzt die Anzahl gleichzeitig laufender Threads, verhindert, dass Ihre Anwendung zu viele OS‑Threads erzeugt und Ressourcen erschöpft. Hier erstellen wir einen Pool mit vier Arbeitern:

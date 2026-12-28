@@ -40,8 +40,6 @@ url: /ru/python/general/convert-html-to-markdown-in-python-with-aspose-html/
 
 ---
 
-![Диаграмма рабочего процесса преобразования html в markdown с использованием Aspose.HTML](https://example.com/convert-html-to-markdown-workflow.png "convert html to markdown workflow")
-
 ## Что понадобится
 
 - Python 3.8+ (код работает на 3.9, 3.10 и новее)

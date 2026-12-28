@@ -221,5 +221,3 @@ In questo tutorial ti abbiamo mostrato **come salvare una pagina HTML come PNG**
 - Esplora altri formati di esportazione come JPEG o PDF sostituendo `SaveFormat.PNG` con `SaveFormat.JPEG` o `SaveFormat.PDF`.
 
 Sentiti libero di modificare il codice, condividere i tuoi risultati o porre domande nei commenti. Buon rendering!  
-
-![Screenshot di HTML renderizzato salvato come PNG](https://example.com/placeholder.png "save html page as png example")

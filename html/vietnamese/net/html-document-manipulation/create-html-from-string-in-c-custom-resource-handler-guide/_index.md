@@ -39,8 +39,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một giải pháp hoàn chỉ
 
 Không cần dịch vụ bên ngoài, không cần I/O file, chỉ là mã C# thuần mà bạn có thể đưa vào bất kỳ dự án console hoặc ASP.NET nào.
 
-![Create HTML from string example](https://example.com/create-html-from-string.png "Create HTML from string example")
-
 *Văn bản thay thế hình ảnh: Ví dụ tạo HTML từ chuỗi hiển thị đoạn mã và đầu ra console.*
 
 ## Yêu Cầu Trước

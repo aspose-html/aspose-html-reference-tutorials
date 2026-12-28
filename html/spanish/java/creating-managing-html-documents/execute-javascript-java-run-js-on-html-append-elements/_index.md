@@ -195,8 +195,6 @@ Si necesitas cálculos de diseño CSS o renderizado real, aún necesitarás un n
 
 ## Visión general visual
 
-![Diagrama de flujo de Execute JavaScript Java](https://example.com/execute-js-java.png "Diagrama de Execute JavaScript Java que muestra carga del documento → motor de script → modificación del DOM → salida")
-
 *Texto alternativo de la imagen:* *diagrama de execute javascript java que ilustra los pasos para ejecutar JavaScript en HTML y añadir un elemento al cuerpo.*
 
 ## Conclusión

@@ -65,8 +65,6 @@ Vi kommer också att gå igenom några “what if”-scenarier, som att anpassa 
 
 Det är allt. Inga extra pip‑paket, inga krångliga kommandoradsflaggor. Låt oss börja.
 
-![exempel på convert html to markdown python](https://example.com/image.png "exempel på convert html to markdown python")
-
 ## convert html to markdown python – Konfigurera miljön
 
 Först och främst: installera Aspose.HTML‑paketet. Öppna en terminal och kör:

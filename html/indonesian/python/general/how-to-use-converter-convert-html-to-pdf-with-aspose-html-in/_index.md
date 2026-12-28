@@ -175,8 +175,6 @@ for html_file in source_dir.glob("*.html"):
 
 ## Gambar: Diagram Cara Menggunakan Converter
 
-![contoh diagram cara menggunakan converter](https://example.com/images/how-to-use-converter.png "cara menggunakan converter")
-
 *Teks alternatif:* **how to use converter** – alur visual dari memuat HTML hingga menyimpan PDF.
 
 ## Pertanyaan Umum Terjawab

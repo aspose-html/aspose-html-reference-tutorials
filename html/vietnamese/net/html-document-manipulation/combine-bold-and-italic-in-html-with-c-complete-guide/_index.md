@@ -37,8 +37,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quy trình: tải m
 
 Không có phụ thuộc nào khác. Nếu bạn đã có dự án, chỉ cần thêm gói NuGet và bạn đã sẵn sàng.
 
-![Ảnh chụp màn hình hiển thị văn bản kết hợp đậm và nghiêng trong trình duyệt – combine bold and italic](https://example.com/combine-bold-italic.png)
-
 *Văn bản thay thế hình ảnh: combine bold and italic*
 
 ## Bước 1: Tải đoạn HTML và tạo tài liệu

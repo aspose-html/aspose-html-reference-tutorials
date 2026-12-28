@@ -248,8 +248,6 @@ public class ParallelConversionTutorial {
 
 ## छवि चित्रण
 
-![HTML को PDF में परिवर्तित करने का उदाहरण](https://example.com/convert-html-to-pdf-diagram.png "फ़िक्स्ड थ्रेड पूल का उपयोग करके HTML फ़ाइलों को PDF में समानांतर रूपांतरण दिखाने वाला आरेख")
-
 [HTML को PDF में परिवर्तित करने का उदाहरण](https://example.com/convert-html-to-pdf-diagram.png "फ़िक्स्ड थ्रेड पूल का उपयोग करके HTML फ़ाइलों को PDF में समानांतर रूपांतरण दिखाने वाला आरेख")
 
 *आरेख (alt टेक्स्ट में मुख्य कीवर्ड शामिल है) दर्शाता है कि प्रत्येक थ्रेड कैसे एक HTML फ़ाइल उठाता है, रूपांतरण चलाता है, और PDF आउटपुट लिखता है।*

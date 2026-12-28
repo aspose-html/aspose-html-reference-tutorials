@@ -42,8 +42,6 @@ Chúng tôi cũng sẽ rải thêm các từ khóa bạn có thể đang tìm—
 
 Đó là tất cả—không có dịch vụ phụ trợ, không có API đám mây, chỉ một thư viện duy nhất và vài dòng C#.
 
-![Ví dụ tạo tài liệu HTML C#](https://example.com/placeholder.png "ví dụ tạo tài liệu html c#")
-
 *(Văn bản thay thế hình ảnh: create html document c# example – hiển thị một đoạn văn đơn giản được render dưới dạng PNG)*
 
 ## Bước 1 – Tạo tài liệu HTML trong C#

@@ -223,8 +223,6 @@ What’s next? Try extending the function to modify stroke colours, add gradient
 
 Feel free to experiment, share your findings, or ask questions in the comments. Happy coding, and enjoy the colourful world of programmatic SVG manipulation! 
 
-![Python으로 SVG 편집 예시](https://example.com/placeholder-image.png "Python으로 SVG 편집 예시")
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 다양한 구현 방법을 탐구할 수 있도록 완전한 코드 예제와 단계별 설명을 제공합니다.

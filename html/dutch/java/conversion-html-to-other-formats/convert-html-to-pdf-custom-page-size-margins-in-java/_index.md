@@ -174,8 +174,6 @@ Open de resulterende PDF in een viewer (Adobe Reader, Chrome, of de preview van 
 * Gelijke marges rondom de inhoud.
 * CSS toegepast alsof de pagina wordt afgedrukt (dankzij `setMediaType("print")`).
 
-![Voorbeeldoutput HTML naar PDF converteren](https://example.com/convert-html-to-pdf-output.png "voorbeeld html naar pdf voorbeeldoutput")
-
 *De alt‑tekst van de afbeelding bevat het primaire zoekwoord voor SEO.*
 
 ## Veelvoorkomende randgevallen & hoe ze op te lossen

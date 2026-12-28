@@ -57,8 +57,6 @@ url: /hi/java/conversion-html-to-other-formats/how-to-convert-webpage-to-pdf-in-
 
 ---
 
-![वेबपेज को पीडीएफ में बदलने का उदाहरण](https://example.com/images/convert-webpage-to-pdf.png "Aspose.HTML का उपयोग करके Java में वेबपेज को PDF में बदलने का चित्रण")
-
 ## Step 1 – Set Up a Rendering Sandbox (Primary Keyword in Action)
 
 जब आप लाइव वेब पेज को बदलते हैं, तो रेंडरिंग इंजन को viewport dimensions, device pixel ratio, और अन्य पर्यावरण विवरणों की जरूरत होती है। बिना सैंडबॉक्स के, आपको क्लिप्ड कंटेंट या गायब इमेजेज मिल सकते हैं।

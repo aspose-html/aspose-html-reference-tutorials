@@ -30,8 +30,6 @@ In this tutorial we’ll take a live URL, render it to a PNG file, **set the vie
 
 > **Pro tip:** If you’re only after a quick thumbnail, you can keep the DPI at 96 DPI (the default for most screens). For print‑ready assets, bump it up to 300 DPI or higher.
 
-![how to set dpi example](https://example.com/images/how-to-set-dpi.png "how to set dpi example")
-
 ## What You’ll Need
 
 - **Java 17** (or any recent JDK).  

@@ -52,8 +52,6 @@ Aspose.HTML มี **API เดียวที่มีเอกสารคร�
 - **Count elements java** อย่างโปรแกรมเมติก.  
 - เคล็ดลับ, จุดบกพร่อง, และรูปแบบต่าง ๆ สำหรับสถานการณ์จริง.
 
-![how to query html example](https://example.com/images/query-html.png "Screenshot showing how to query html with Java")
-
 ## วิธีการสอบถาม HTML – การโหลดเอกสาร
 ก่อนที่คุณจะถามคำถามใด ๆ คุณต้องมีอ็อบเจกต์เอกสารเพื่อสอบถาม Aspose.HTML’s `HTMLDocument` class ทำหน้าที่หนัก.
 

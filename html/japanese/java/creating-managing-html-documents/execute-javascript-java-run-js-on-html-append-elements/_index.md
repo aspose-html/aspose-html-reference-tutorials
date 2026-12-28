@@ -193,8 +193,6 @@ CSS のレイアウト計算や実際の描画が必要な場合は、やはり�
 
 ## Visual Overview
 
-![Execute JavaScript Java workflow diagram](https://example.com/execute-js-java.png "Execute JavaScript Java diagram showing document load → script engine → DOM modification → output")
-
 *画像代替テキスト:* *execute javascript java のフローダイアグラム – ドキュメント読み込み → スクリプトエンジン → DOM 変更 → 出力 を示す図*
 
 ## Conclusion

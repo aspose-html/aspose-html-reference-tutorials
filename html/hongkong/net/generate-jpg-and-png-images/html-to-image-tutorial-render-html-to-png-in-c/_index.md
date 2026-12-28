@@ -130,8 +130,6 @@ using (Bitmap bitmapImage = document.RenderToBitmap(renderingOptions))
 
 執行程式 (`dotnet run`) 後，專案資料夾中應會出現名為 **hello.png** 的檔案。開啟後會看到一個白色畫布，中央以 Arial 24 pt 顯示大型「Hello, world!」標題。
 
-![顯示 HTML 轉圖片流程圖](https://example.com/diagram.png "HTML 轉圖片流程"){: alt="顯示 HTML 轉圖片流程圖"}
-
 *(圖片的 alt 文字包含主要關鍵字以利 SEO。)*
 
 ## 步驟 5：驗證輸出並處理常見邊緣情況

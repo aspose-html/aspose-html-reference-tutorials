@@ -211,8 +211,6 @@ Aspose.HTML 默认将诊断信息写入控制台。您可以通过配置 `java.u
 
 ## 可视化概览
 
-![html to pdf conversion batch diagram](https://example.com/batch-diagram.png "展示 html to pdf conversion、svg to png conversion 和 epub to docx conversion 如何排队并一起处理的示意图")
-
 *图片替代文字:* **html to pdf conversion** 批处理示意图，展示一次运行中处理多种文件类型。
 
 ## 结论

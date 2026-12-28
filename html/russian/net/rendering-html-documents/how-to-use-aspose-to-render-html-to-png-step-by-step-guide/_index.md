@@ -41,8 +41,6 @@ url: /ru/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-st
 
 Это всё — без внешних браузеров, без тяжёлых движков рендеринга. Готовы? Погружаемся.
 
-![пример использования aspose для рендеринга](https://example.com/placeholder.png "пример использования aspose для рендеринга")
-
 ## Шаг 1 – Установить пакет NuGet Aspose.HTML
 
 Сначала всё самое необходимое. Откройте терминал проекта и выполните:

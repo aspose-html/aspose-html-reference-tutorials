@@ -188,8 +188,6 @@ Cada una de estas ideas se basa en la base que acabamos de establecer, permitié
 
 ---
 
-![ejemplo de conversión de aspose html a pdf](https://example.com/images/aspose-html-to-pdf.png "ejemplo de conversión de aspose html a pdf")
-
 *La captura de pantalla anterior muestra un archivo PDF/A‑2b de ejemplo generado a partir de una fuente HTML, con márgenes de 20 pt.*
 
 ---

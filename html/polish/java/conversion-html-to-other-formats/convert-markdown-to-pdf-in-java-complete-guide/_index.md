@@ -189,8 +189,6 @@ Jeśli już masz stronę HTML (być może wygenerowaną przez usługę webową) 
 
 ## Przegląd wizualny  
 
-![Diagram procesu **convert markdown to pdf** – plik markdown → ciąg HTML → plik PDF](https://example.com/markdown-to-pdf-flow.png)
-
 *Alt text:* **convert markdown to pdf** diagram przepływu procesu
 
 *(Obraz jest ilustracyjny; zamień URL na rzeczywisty diagram przy publikacji.)*

@@ -173,8 +173,6 @@ C: Kodu bir döngüye sarın, her yineleme için giriş/çıkış yollarını de
 
 ## 🎨 Görsel Genel Bakış
 
-![Daha büyük temel yazı boyutlu EPUB'tan PDF'e dönüştürme – Java illüstrasyonu](https://example.com/convert-epub-to-pdf-diagram.png "epub'i pdf'e dönüştür")
-
 *Diagram, akışı gösterir: EPUB yükle → CSS enjekte et → dönüştür → artırılmış yazı tipli PDF.*
 
 ---

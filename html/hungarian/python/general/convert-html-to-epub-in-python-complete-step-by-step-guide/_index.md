@@ -54,8 +54,6 @@ A útmutató végére egy kész‑futású szkriptet kapsz, amely egyetlen `samp
 
 ---
 
-![Conversion pipeline diagram](https://example.com/images/convert-html-epub.png "Diagram showing convert html to epub workflow")
-
 ## Mit fogunk létrehozni
 
 - **HTML‑fájl betöltése Pythonban** a beépített `pathlib` és `io` modulok segítségével.  

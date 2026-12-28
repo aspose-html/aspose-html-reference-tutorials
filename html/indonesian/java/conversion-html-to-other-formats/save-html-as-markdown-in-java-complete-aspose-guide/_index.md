@@ -257,8 +257,6 @@ Kami telah menunjukkan **cara menyimpan HTML sebagai markdown** menggunakan Aspo
 
 Ada ide unik yang ingin Anda bagikan? Tinggalkan komentar, atau fork contoh di GitHub dan buka pull request. Selamat coding!
 
-![Diagram yang menunjukkan HTML → Aspose.HTML → Markdown bergaya GitHub](https://example.com/diagram.png "alur kerja menyimpan html sebagai markdown")
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.

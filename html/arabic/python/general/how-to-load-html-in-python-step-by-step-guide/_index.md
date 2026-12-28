@@ -200,8 +200,6 @@ Welcome to My Site
 
 ## ملخص بصري
 
-![how to load html example](https://example.com/placeholder-image.png "how to load html example")
-
 *نص بديل:* مثال على كيفية تحميل HTML – مخطط يوضح التدفق من قراءة الملف إلى استخراج النص.
 
 ## خلاصة

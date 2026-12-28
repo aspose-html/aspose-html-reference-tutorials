@@ -45,8 +45,6 @@ I den här handledningen går vi igenom de exakta stegen för att **konvertera H
 
 Inga extra inhemska bibliotek, ingen Chrome headless, bara Aspose som gör det tunga lyftet.
 
-![Diagram illustrating how to render HTML to PNG using Aspose HTML for Java](https://example.com/diagram.png "How to render HTML to PNG flowchart")
-
 *Image alt text: Diagram showing how to render HTML to PNG using Aspose HTML for Java*
 
 ## Steg 1 – Ladda HTML‑dokumentet (How to render HTML)

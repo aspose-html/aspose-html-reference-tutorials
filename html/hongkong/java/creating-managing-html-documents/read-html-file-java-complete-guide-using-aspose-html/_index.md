@@ -260,8 +260,6 @@ public class CssSelectorDemo {
 
 ## 🎨 視覺概覽
 
-![閱讀 HTML 檔案 Java – DOM 抽取流程圖](https://example.com/images/read-html-java-diagram.png "閱讀 HTML 檔案 Java – 步驟說明流程")
-
 *Alt text:* **read html file java** 流程圖，展示載入、查詢與屬性抽取步驟。
 
 ## 結論

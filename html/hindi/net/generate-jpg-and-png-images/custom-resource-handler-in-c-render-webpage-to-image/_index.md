@@ -71,8 +71,6 @@ url: /hi/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-web
 
 बस इतना ही। कोई अतिरिक्त सर्विस नहीं, कोई हेडलेस ब्राउज़र नहीं, सिर्फ शुद्ध .NET कोड।
 
-![कस्टम रिसोर्स हैंडलर द्वारा रेंडर किए गए संसाधनों को सहेजना](https://example.com/assets/custom-resource-handler.png "कस्टम रिसोर्स हैंडलर")
-
 ## Step 1: Build a **Custom Resource Handler**
 
 पहला काम है एक क्लास बनाना जो `ResourceHandler` से इनहेरिट करे। यहीं पर जादू होता है: रेंडरर द्वारा मांगी गई हर इमेज, CSS फ़ाइल या फ़ॉन्ट आपके हैंडलर के ज़रिए रूट होती है, और आप तय करते हैं कि इसे कहाँ लिखना है।

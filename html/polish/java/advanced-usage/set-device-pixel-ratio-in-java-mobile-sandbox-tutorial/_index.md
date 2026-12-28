@@ -216,8 +216,6 @@ O: Każda instancja `Sandbox` jest odizolowana, ale nie należy współdzielić 
 
 ## Przegląd wizualny
 
-![Diagram przedstawiający ustawienie współczynnika pikseli urządzenia w mobilnej piaskownicy](https://example.com/images/sandbox-diagram.png "diagram ustawienia współczynnika pikseli urządzenia")
-
 [Diagram przedstawiający ustawienie współczynnika pikseli urządzenia w mobilnej piaskownicy](https://example.com/images/sandbox-diagram.png "diagram ustawienia współczynnika pikseli urządzenia")
 
 *Ilustracja powyżej przedstawia przepływ od konfiguracji `SandboxOptions` (w tym **ustawienie szerokości i wysokości ekranu** oraz **ustawienie współczynnika pikseli urządzenia**) po załadowanie URL i wyodrębnienie tytułu.*

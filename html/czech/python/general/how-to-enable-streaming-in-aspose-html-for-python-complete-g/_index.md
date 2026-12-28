@@ -43,8 +43,6 @@ V tomto tutoriálu projdeme přesné kroky, jak **načíst HTML dokument v Pytho
 
 Pokud máte vše připravené, pojďme na to.
 
-![Diagram ukazující workflow streamování – jak povolit streamování v Aspose HTML Python příklad](https://example.com/placeholder.png "jak povolit streamování v Aspose HTML Python příklad")
-
 ## Krok 1: Instalace a import Aspose.HTML
 
 Než spustíte jakýkoli kód, potřebujete knihovnu. Otevřete terminál a zadejte:

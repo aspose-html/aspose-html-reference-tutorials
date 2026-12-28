@@ -40,8 +40,6 @@ url: /el/java/message-handling-networking/set-custom-user-agent-in-java-load-web
 
 Αυτό είναι όλο—χωρίς επιπλέον servers, χωρίς headless browsers, μόνο λίγες γραμμές καθαρού Java.
 
-![Παράδειγμα προσαρμοσμένου user agent](https://example.com/image.png "προσαρμοσμένος user agent σε Java sandbox")
-
 ## Βήμα 1: Διαμόρφωση του sandbox – το μέρος όπου **set custom user agent**
 
 Το sandbox είναι ένα ελαφρύ, απομονωμένο περιβάλλον που μιμείται ένα πρόγραμμα περιήγησης. Πρώτα δημιουργούμε ένα αντικείμενο `SandboxOptions` και του λέμε ποιο μέγεθος οθόνης και ποια συμβολοσειρά *User‑Agent* θέλουμε.

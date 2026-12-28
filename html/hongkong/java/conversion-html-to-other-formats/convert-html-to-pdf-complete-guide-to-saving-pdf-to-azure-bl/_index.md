@@ -145,8 +145,6 @@ System.out.println("PDF size: " + pdfBlob.getProperties().getBlobSize() + " byte
 * **多容器** – 透過為 `AzureBlobSource` 與 `AzureBlobTarget` 傳入不同的容器名稱，即可從一個容器讀取、寫入另一個容器。
 * **無伺服器部署** – 此程式碼非常適合放入 Azure Function。只要將容器名稱與連接字串設為環境變數，並讓函式在新 HTML Blob 產生時觸發即可。
 
-![使用 Aspose 與 Azure Blob 轉換 HTML 為 PDF](https://example.com/images/convert-html-to-pdf-azure.png "使用 Aspose 與 Azure Blob 轉換 HTML 為 PDF")
-
 *圖片說明文字:* **使用 Aspose 與 Azure Blob 轉換 HTML 為 PDF**
 
 ## 結論

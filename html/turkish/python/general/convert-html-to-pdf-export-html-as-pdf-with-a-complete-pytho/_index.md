@@ -138,8 +138,6 @@ Oluşturulan `output.pdf` dosyasını herhangi bir PDF görüntüleyiciyle açı
 * Görüntüler doğru şekilde gösterilmiş, `pdf_resources` klasöründen alınmış
 * Düzen, orijinal HTML sayfasıyla aynı (kenar boşlukları, başlıklar ve altbilgiler dahil)
 
-![convert html to pdf sonuç örneği](https://example.com/images/pdf-screenshot.png "Python kullanarak HTML'yi PDF'ye dönüştürmenin sonucu")
-
 *Alt metin:* *convert html to pdf sonuç örneği* – PDF çıktısını orijinal HTML'nin yanında gösterir.
 
 ## Yaygın Sorular & Kenar Durumları

@@ -211,5 +211,3 @@ public class AdvancedConvert {
 - **Set A4 Page Size** – 請求書や領収書向けのカスタムページ寸法についてさらに深掘りしてください。  
 
 問題があれば下のコメント欄に書き込んでください。コーディングを楽しみながら、完璧なサイズの PDF を手に入れましょう！
-
-![Set PDF page size example](https://example.com/images/set-pdf-page-size.png "set pdf page size")

@@ -214,7 +214,6 @@ java -cp ".:aspose-html-23.7.jar" SandboxDemo
 
 ## 可视化概览
 
-![展示在移动沙箱中设置设备像素比的示意图](https://example.com/images/sandbox-diagram.png "设置设备像素比示意图")
 [展示在移动沙箱中设置设备像素比的示意图](https://example.com/images/sandbox-diagram.png "设置设备像素比示意图")
 
 *上图展示了从配置 `SandboxOptions`（包括 **设置屏幕宽度高度** 和 **设置设备像素比**）到加载 URL 并提取标题的流程。*

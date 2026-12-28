@@ -209,5 +209,3 @@ class Program
 次元を調整したり、別の HTML スニペットを試したり、このコードを Web API に組み込んで PNG プレビューをオンデマンドで提供したりしてみてください。**HTML をプログラムでレンダリング**できれば、可能性は無限に広がります。
 
 ---
-
-![HTML を PNG にレンダリングする例](https://example.com/placeholder.png "HTML を PNG にレンダリング – サンプル出力")

@@ -38,8 +38,6 @@ Förkunskaper? Bara en nyare JDK (8 eller senare) och Aspose.HTML för Java‑
 
 ---
 
-![diagram för hur man extraherar html](https://example.com/placeholder.png "exempel på hur man extraherar html")
-
 *Bildtext: exempel på hur man extraherar html som visar arbetsflödet från laddning till sparning.*
 
 ## Hur man extraherar HTML – Laddar dokumentet

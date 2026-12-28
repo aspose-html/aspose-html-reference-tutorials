@@ -228,5 +228,3 @@ Ahora sabes cómo **aplicar estilo de fuente** a cualquier control .NET, **elimi
 Si encontraste útil este **tutorial de formato de texto**, no dudes en dejar un comentario o compartir tus propias variantes. ¡Feliz codificación, y que tu UI siempre se vea exactamente como la imaginaste! 
 
 ---
-
-![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png

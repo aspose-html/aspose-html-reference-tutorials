@@ -258,8 +258,6 @@ Hãy thử những điều trên, và bạn sẽ nhanh chóng thấy Aspose.HTML
 
 Chúc lập trình vui! 🚀
 
-![Styled paragraph example – change paragraph style](https://example.com/images/change-paragraph-style.png "change paragraph style example")
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

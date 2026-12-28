@@ -135,8 +135,6 @@ htmlDoc.Save(outputPath);
 
 Open `styled.html` in een willekeurige browser. Je zou elke tekst **vet en cursief** moeten zien (tenzij overschreven door specifiekere CSS). Als je een regel voor `h1` hebt toegevoegd, zullen alleen die koppen de gecombineerde stijl tonen.
 
-![voorbeeld van hoe html te stylen](https://example.com/placeholder.png "voorbeeld van hoe html te stylen")
-
 *De alt‑tekst van de afbeelding bevat het primaire zoekwoord voor SEO.*
 
 ## Volledig werkend voorbeeld

@@ -256,8 +256,6 @@ Cada uno de esos temas sigue un patrón similar: cargar, configurar opciones, co
 
 ---
 
-![Diagrama que muestra cómo se carga HTML, se filtra para enlaces y párrafos, y se guarda como Markdown – ilustrando cómo exportar enlaces](https://example.com/diagram.png "Diagrama de cómo exportar enlaces de HTML a Markdown")
-
 *Texto alternativo de la imagen:* **diagrama de cómo exportar enlaces**
 
 ---

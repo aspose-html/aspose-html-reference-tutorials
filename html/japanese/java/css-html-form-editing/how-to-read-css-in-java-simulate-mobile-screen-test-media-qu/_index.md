@@ -185,8 +185,6 @@ public class SandboxTutorial {
 
 ## ビジュアルリファレンス
 
-![サンドボックスシミュレーションでCSSを読む方法](https://example.com/images/css-read-sandbox.png "サンドボックスシミュレーションでCSSを読む方法")
-
 *このスクリーンショットは、チュートリアルコードを実行した後のコンソール出力を示しています。*
 
 ---

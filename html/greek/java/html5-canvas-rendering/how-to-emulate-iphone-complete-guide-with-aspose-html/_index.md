@@ -41,8 +41,6 @@ url: /el/java/html5-canvas-rendering/how-to-emulate-iphone-complete-guide-with-a
 
 ---
 
-![στιγμιότυπο εξομοίωσης iPhone](https://example.com/images/iphone-emulation.png "πώς να εξομοιώσετε iPhone χρησιμοποιώντας το sandbox του Aspose.HTML")
-
 ## Πώς να Εξομοιώσετε iPhone με το Aspose.HTML Sandbox
 
 Το πρώτο που χρειάζεται είναι ένα `Screen` που αντικατοπτρίζει τις φυσικές διαστάσεις του iPhone *και* την πυκνότητα των εικονοστοιχείων του. Αυτό είναι ο πυρήνας του **πώς να εξομοιώσετε iPhone** με ακρίβεια.

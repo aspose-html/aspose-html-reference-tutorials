@@ -73,8 +73,6 @@ In this tutorial we’ll walk through a complete, ready‑to‑run solution that
 
 ---
 
-![Диаграмма, показывающая поток от папки HTML → пакетного конвертера Java → папки вывода PNG (convert html to png)](https://example.com/convert-html-to-png-flow.png "поток convert html to png")
-
 *Текст alt изображения: диаграмма, иллюстрирующая, как convert html to png с помощью пакетного процесса Java.*
 
 ## Быстрые ответы

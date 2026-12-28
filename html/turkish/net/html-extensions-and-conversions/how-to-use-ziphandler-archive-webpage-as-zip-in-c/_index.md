@@ -69,8 +69,6 @@ Bu öğreticide, `HTMLDocument` ile birlikte **ZipHandler nasıl kullanılır** 
 
 Hepsi bu. Hazır mısınız? Hadi başlayalım.
 
-![Diagram illustrating how to use ZipHandler to archive a webpage as zip](https://example.com/ziphandler-diagram.png "Diagram showing how to use ZipHandler to archive a webpage as zip")
-
 ## ZipHandler Nasıl Kullanılır: ZIP Arşivi Oluşturma
 
 İlk yapmanız gereken `ZipHandler` örneği oluşturmaktır. Bunu, içine veri akışı yaptığınız “konteyner” olarak düşünün. Son `.zip` dosyasının bulunacağı dosya yolunu ona göstereceksiniz.

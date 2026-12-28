@@ -51,7 +51,6 @@ url: /ru/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert
 
 Это всё. Никаких дополнительных серверов, без Docker‑трюков. Просто чистый Java и надёжный фундамент **java thread pool tutorial**.
 
-![диаграмма java thread pool tutorial](https://example.com/thread-pool-diagram.png "java thread pool tutorial – визуальный обзор потока параллельного преобразования")
 *Alt text: диаграмма, иллюстрирующая java thread pool tutorial, который обрабатывает несколько HTML‑файлов одновременно.*
 
 ## Шаг 1 – Список HTML‑файлов, которые нужно преобразовать  

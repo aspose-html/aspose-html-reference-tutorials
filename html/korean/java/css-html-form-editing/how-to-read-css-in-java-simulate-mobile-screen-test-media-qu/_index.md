@@ -173,8 +173,6 @@ public class SandboxTutorial {
 
 ## 시각적 참고
 
-![샌드박스 시뮬레이션에서 CSS 읽기](https://example.com/images/css-read-sandbox.png "샌드박스 시뮬레이션에서 CSS 읽기")
-
 *스크린샷은 튜토리얼 코드를 실행한 후 콘솔 출력 결과를 보여줍니다.*
 
 ## 결론

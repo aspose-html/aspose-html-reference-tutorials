@@ -167,8 +167,6 @@ Converter.convertDocument(
 
 ### Vizuális áttekintés
 
-![how to encrypt pdf diagram](https://example.com/images/pdf-encryption.png "how to encrypt pdf diagram")
-
 *A diagram a folyamatot ábrázolja: HTML → Converter → PdfSaveOptions (titkosítással) → Titkosított PDF.*
 
 ---

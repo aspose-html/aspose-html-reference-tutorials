@@ -210,5 +210,3 @@ namespace FontStyleDemo
 接下来可以做什么？尝试将此方法与用户驱动的设置结合，或实验其他 `FontStyle` 标志，如 `Strikeout`。你甚至可以提供一个小型 UI 面板，让非技术用户在运行时选择粗体、斜体或下划线——无需重新编译。
 
 如果你觉得本**text formatting tutorial**有帮助，欢迎留下评论或分享你的变体。祝编码愉快，愿你的 UI 始终如你所愿！
-
-![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png

@@ -73,8 +73,6 @@ I den här handledningen går vi igenom en komplett, färdig‑att‑köra lösn
 
 ---
 
-![Diagram som visar flödet från HTML‑mapp → Java‑batchkonverterare → PNG‑utmatningsmapp (convert html to png)](https://example.com/convert-html-to-png-flow.png "convert html to png-flöde")
-
 *Bildtext: diagram som illustrerar hur man **convert html to png** med en Java‑batchprocess.*
 
 ## Snabba svar

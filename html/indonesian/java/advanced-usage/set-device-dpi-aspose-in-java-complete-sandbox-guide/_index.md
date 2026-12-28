@@ -193,8 +193,6 @@ Siap untuk langkah selanjutnya? Cobalah merender halaman yang menggunakan layout
 
 Jika Anda menemui kendala, tinggalkan komentar di bawah atau periksa dokumentasi Aspose.HTML untuk Java—meskipun semua yang Anda butuhkan sudah disajikan di sini. Selamat coding!  
 
-![set device dpi aspose sandbox diagram](https://example.com/images/set-device-dpi-aspose.png "Diagram showing DPI and viewport configuration in Aspose.HTML sandbox")
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.

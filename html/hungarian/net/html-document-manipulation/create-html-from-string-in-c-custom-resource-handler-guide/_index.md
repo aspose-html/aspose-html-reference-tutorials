@@ -40,8 +40,6 @@ Ebben az útmutatóban egy komplett, vég‑től‑végig megoldást mutatunk be
 
 Nincs külső szolgáltatás, nincs fájl‑I/O, csak tiszta C# kód, amelyet bármely konzol‑ vagy ASP.NET projektbe beilleszthetsz.
 
-![Create HTML from string example](https://example.com/create-html-from-string.png "Create HTML from string example")
-
 *Image alt text: Create HTML from string example showing code snippet and console output.*
 
 ## Előfeltételek

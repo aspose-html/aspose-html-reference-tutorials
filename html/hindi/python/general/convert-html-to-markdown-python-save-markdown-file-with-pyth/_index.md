@@ -133,8 +133,6 @@ This is **bold** text.
 
 ---
 
-![डायग्राम जो HTML इनपुट से Markdown आउटपुट तक के प्रवाह को दिखाता है – convert html to markdown python](https://example.com/convert-html-to-markdown-python.png "convert html to markdown python उदाहरण")
-
 *ऊपर की चित्रण परिवर्तन पाइपलाइन को दृश्य रूप में प्रस्तुत करती है।*
 
 ## वैकल्पिक लाइब्रेरीज़ (जब Aspose विकल्प नहीं है)

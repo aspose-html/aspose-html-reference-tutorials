@@ -212,5 +212,3 @@ public class AdvancedConvert {
 - **Set A4 Page Size** – Βυθιστείτε περισσότερο στις προσαρμοσμένες διαστάσεις σελίδας για τιμολόγια ή αποδείξεις.  
 
 Αν αντιμετωπίσετε οποιοδήποτε πρόβλημα, αφήστε ένα σχόλιο παρακάτω. Καλή προγραμματιστική δουλειά, και απολαύστε τα τέλεια μεγέθη PDF σας! 
-
-![Set PDF page size example](https://example.com/images/set-pdf-page-size.png "set pdf page size")

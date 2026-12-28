@@ -50,8 +50,6 @@ Başlamadan önce şunların yüklü olduğundan emin olun:
 
 Hepsi bu. Ek bir ayrıştırıcıya, Selenium’a gerek yok; sadece saf Java ve Aspose.HTML yeterli.
 
-![iterate nodelist java example](https://example.com/iterate-nodelist-java.png "iterate nodelist java example")
-
 *Image alt text: iterate nodelist java example*
 
 ## Step 1: Load HTML Document Java – Opening the File Safely

@@ -200,8 +200,6 @@ You can now open any of the generated `.svg` files in Inkscape, Illustrator, or 
 
 Below is a quick diagram of the data flow—from the source HTML file to the individual SVG files on disk.
 
-![SVG kinyerése HTML-ből folyamat diagram](https://example.com/diagram.png "SVG kinyerése HTML-ből munkafolyamat")
-
 *Alt szöveg: Diagram, amely bemutatja, hogyan lehet SVG-t kinyerni HTML-ből Python és Aspose.HTML használatával.*
 
 ## A megoldás bővítése

@@ -38,8 +38,6 @@ HTML을 **Markdown으로 변환**해야 할 때가 있었지만, 어느 라이�
 
 ---
 
-![Aspose.HTML을 사용한 HTML을 Markdown으로 변환 워크플로우 다이어그램](https://example.com/convert-html-to-markdown-workflow.png "HTML을 Markdown으로 변환 워크플로우")
-
 ## 필요 사항
 
 - Python 3.8+ (코드는 3.9, 3.10 및 최신 버전에서도 작동합니다)

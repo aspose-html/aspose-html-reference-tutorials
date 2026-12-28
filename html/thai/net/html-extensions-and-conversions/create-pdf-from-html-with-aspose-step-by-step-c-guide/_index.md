@@ -142,8 +142,6 @@ Console.WriteLine($"PDF successfully created at: {outputPath}");
 
 ### Expected Output  
 
-![create pdf from html example output](https://example.com/images/pdf-output.png "create pdf from html example output")
-
 *ภาพหน้าจอแสดง PDF ที่สร้างขึ้นโดยมีหัวเรื่อง “Hello, Aspose!” เรนเดอร์คมชัดด้วย text hinting*  
 
 ---  

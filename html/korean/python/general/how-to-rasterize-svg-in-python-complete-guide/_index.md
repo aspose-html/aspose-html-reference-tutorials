@@ -75,8 +75,6 @@ url: /ko/python/general/how-to-rasterize-svg-in-python-complete-guide/
 
 그게 전부입니다. 무거운 이미지 처리 스위트도, 외부 CLI 도구도 필요 없습니다. Python과 하나의 패키지만 있으면 됩니다.
 
-![Python에서 SVG를 래스터화하는 방법 – 변환 과정 다이어그램](https://example.com/placeholder-image.png "Python에서 SVG를 래스터화하는 방법 – 변환 과정 다이어그램")
-
 ## Step 1: Install and Import Aspose.HTML
 
 먼저 라이브러리를 설치하고 사용할 클래스를 가져옵니다.

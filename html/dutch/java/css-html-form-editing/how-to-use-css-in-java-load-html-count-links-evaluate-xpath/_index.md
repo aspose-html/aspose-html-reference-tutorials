@@ -258,8 +258,6 @@ Klaar om te experimenteren? Probeer de CSS‑selector te vervangen door `section
 
 Als je deze gids nuttig vond, deel hem dan, geef de repository een ster, of laat een reactie achter met jouw eigen use‑cases. Happy coding!
 
-![voorbeeld diagram hoe css te gebruiken](https://example.com/diagram.png "voorbeeld diagram hoe css te gebruiken")
-
 ---
 
 ## Wat kun je hierna leren?

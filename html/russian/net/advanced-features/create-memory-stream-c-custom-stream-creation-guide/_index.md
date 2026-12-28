@@ -148,8 +148,6 @@ public class MyHandler : ResourceHandler
 
 ## Иллюстрация
 
-![Диаграмма, показывающая процесс создания memory stream c# process](https://example.com/images/create-memory-stream-diagram.png)
-
 *Alt text:* диаграмма, показывающая процесс создания memory stream c# process
 
 ## Полный исполняемый пример

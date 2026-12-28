@@ -243,8 +243,6 @@ This is **bold** text.
 
 Удачного конвертирования, и не стесняйтесь оставлять комментарий, если столкнётесь с проблемами! 
 
-![convert html to markdown example output](https://example.com/images/convert-html-to-markdown.png "convert html to markdown example output")
-
 ## Связанные руководства
 
 - [Markdown в HTML Java — конвертация с Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)

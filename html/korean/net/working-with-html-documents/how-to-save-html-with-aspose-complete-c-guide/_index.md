@@ -217,8 +217,6 @@ class Program
 
 ## 이미지 설명
 
-![how to save html 예시](https://example.com/placeholder-image.png)
-
 *Alt text:* **how to save html 예시** – HTML + 리소스를 포함하는 메모리 스트림을 시각화한 예시입니다.
 
 ## 마무리

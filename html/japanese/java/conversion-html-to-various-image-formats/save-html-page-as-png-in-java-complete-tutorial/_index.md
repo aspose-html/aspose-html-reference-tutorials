@@ -219,5 +219,3 @@ IDE に貼り付けて、URL または出力パスを調整し、**Run** をク�
 - `SaveFormat.PNG` を `SaveFormat.JPEG` や `SaveFormat.PDF` に置き換えて、JPEG や PDF など他の形式でエクスポートする
 
 コードを自由にカスタマイズし、結果を共有したり、コメントで質問したりしてください。快適なレンダリングをお楽しみください！  
-
-![Screenshot of rendered HTML saved as PNG](https://example.com/placeholder.png "save html page as png example")

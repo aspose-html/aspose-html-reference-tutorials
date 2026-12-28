@@ -157,8 +157,6 @@ public class ConvertHtmlToPdfWithOptions {
 - 300 DPI 設定により、テキストと画像が鮮明に表示されます。  
 - 余白が全側面で同一になるため、文書がすっきりとしたプロフェッショナルな外観になります。
 
-![convert html to pdf example output](https://example.com/convert-html-to-pdf.png "convert html to pdf example output")
-
 *上のスクリーンショットはコードで生成されたサンプル PDF を示しています—均一な余白と鮮明なレンダリングに注目してください。*
 
 ## よくある質問とエッジケース

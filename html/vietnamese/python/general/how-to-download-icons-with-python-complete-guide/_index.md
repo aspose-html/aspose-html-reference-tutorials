@@ -49,8 +49,6 @@ Trong tutorial này, chúng ta sẽ đi qua **cách tải xuống icon** từ m�
 
 Có đủ chưa? Tuyệt—cùng bắt đầu.
 
-![How to download icons example](https://example.com/placeholder.png "how to download icons example")
-
 ---
 
 ## Bước 1: Tải Tài Liệu HTML trong Python  

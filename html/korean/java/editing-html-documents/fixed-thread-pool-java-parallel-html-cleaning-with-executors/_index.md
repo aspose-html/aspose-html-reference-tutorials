@@ -305,8 +305,6 @@ All files cleaned successfully!
 
 ---
 
-![Fixed thread pool java illustration](https://example.com/fixed-thread-pool-java.png "Fixed thread pool java")
-
 [Fixed thread pool java illustration](https://example.com/fixed-thread-pool-java.png "Fixed thread pool java")
 
 **마지막 업데이트:** 2026-06-24  

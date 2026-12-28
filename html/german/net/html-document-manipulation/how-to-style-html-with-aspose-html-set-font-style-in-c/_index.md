@@ -138,8 +138,6 @@ htmlDoc.Save(outputPath);
 
 Öffnen Sie `styled.html` in einem beliebigen Browser. Sie sollten jeden Text **fett und kursiv** dargestellt sehen (es sei denn, er wird durch spezifischeres CSS überschrieben). Wenn Sie eine Regel für `h1` hinzugefügt haben, werden nur diese Überschriften den kombinierten Stil zeigen.
 
-![how to style html example](https://example.com/placeholder.png "how to style html example")
-
 *Der Alt‑Text des Bildes enthält das Haupt‑Keyword für SEO.*
 
 ## Vollständiges funktionierendes Beispiel

@@ -247,5 +247,3 @@ Da qui puoi estendere la soluzione—memorizzare gli URL in una lista, filtrare 
 - **Aggiungi test unitari** con JUnit per verificare che la tua espressione XPath restituisca il numero previsto di link.
 
 Buon coding, e non lasciare che i namespace ti rallentino!  
-
-![Diagram showing how the Java program reads an XHTML file, applies a namespace‑aware XPath, and prints href values – how to read xhtml file](https://example.com/images/xhtml-read-diagram.png "how to read xhtml file")

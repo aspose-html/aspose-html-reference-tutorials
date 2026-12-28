@@ -142,8 +142,6 @@ Console.WriteLine($"PDF successfully created at: {outputPath}");
 
 ### 예상 출력
 
-![HTML에서 PDF 생성 예시 출력](https://example.com/images/pdf-output.png "HTML에서 PDF 생성 예시 출력")
-
 *스크린샷은 텍스트 힌팅 덕분에 “Hello, Aspose!”라는 제목이 선명하게 렌더링된 생성된 PDF를 보여줍니다.*
 
 ---

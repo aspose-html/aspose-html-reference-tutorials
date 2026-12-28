@@ -71,8 +71,6 @@ In diesem Leitfaden zeigen wir, wie man einen **custom resource handler** in C# 
 
 Das war's. Keine zusätzlichen Dienste, keine Headless‑Browser, nur reiner .NET‑Code.
 
-![Custom resource handler saving rendered resources](https://example.com/assets/custom-resource-handler.png "custom resource handler")
-
 ## Schritt 1: Einen **Custom Resource Handler** erstellen
 
 Das Erste, was Sie benötigen, ist eine Klasse, die von `ResourceHandler` erbt. Hier geschieht die Magie: jedes Bild, jede CSS‑Datei oder Schriftart, die der Renderer anfordert, wird über Ihren Handler geleitet, und Sie entscheiden, wohin sie geschrieben wird.

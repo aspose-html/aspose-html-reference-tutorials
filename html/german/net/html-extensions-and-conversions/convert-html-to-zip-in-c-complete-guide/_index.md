@@ -44,8 +44,6 @@ Sie werden sehen, warum ein **benutzerdefinierter Resource‑Handler** oft die f
 
 ---
 
-![Diagram showing convert html to zip process](https://example.com/convert-html-to-zip-diagram.png "convert html to zip")
-
 *Die obige Abbildung visualisiert den Ablauf von einem HTML‑Dokument im Speicher zu einer ZIP‑Datei auf der Festplatte.*
 
 ---

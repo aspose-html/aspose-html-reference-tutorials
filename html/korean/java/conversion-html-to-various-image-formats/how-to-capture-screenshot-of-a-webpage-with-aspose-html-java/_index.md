@@ -154,5 +154,3 @@ for (String url : urls) {
 다양하게 실험해 보세요: 인쇄 품질을 위해 DPI를 조정하거나, 파일 크기가 중요하면 PNG 대신 JPEG을 사용하거나, CI 파이프라인에 통합해 자동 UI 회귀 테스트를 구현하는 등.
 
 다른 환경에서 **how to convert html**에 대한 질문이 있거나 인증 관련 팁이 필요하면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!  
-
-![Aspose HTML Java를 사용한 웹 페이지 스크린샷 캡처 방법](https://example.com/assets/screenshot-demo.png "Aspose HTML Java를 사용한 웹 페이지 스크린샷 캡처 방법")

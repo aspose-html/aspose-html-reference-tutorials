@@ -53,8 +53,6 @@ Alla fine della guida avrai uno script pronto all'uso che prende un unico file `
 
 ---
 
-![Diagramma del flusso di conversione da HTML a EPUB](https://example.com/images/convert-html-epub.png "Diagramma che mostra il flusso di lavoro per convertire html in epub")
-
 ## Cosa costruirai
 
 - **Caricare un file HTML in Python** usando i moduli integrati `pathlib` e `io`.  

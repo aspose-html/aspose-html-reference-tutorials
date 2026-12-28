@@ -40,8 +40,6 @@ Bu öğreticinin sonunda çalıştırılabilir bir programınız olacak:
 
 ---
 
-![how to extract html diyagramı](https://example.com/placeholder.png "how to extract html örneği")
-
 *Görsel alt metni: yüklemeden kaydetmeye kadar iş akışını gösteren how to extract html örneği.*
 
 ## HTML Nasıl Çıkarılır – Belgeyi Yükleme

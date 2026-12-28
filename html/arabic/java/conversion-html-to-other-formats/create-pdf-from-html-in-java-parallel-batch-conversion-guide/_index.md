@@ -230,8 +230,6 @@ Conversion.convert(htmlPath, pdfPath, options);
 
 ## نظرة بصرية
 
-![مخطط يوضح ملفات HTML → ThreadPool → تحويل Aspose → ملفات PDF](https://example.com/diagram.png "إنشاء PDF من HTML سير العمل")
-
 *نص بديل للصورة:* **إنشاء PDF من HTML سير العمل**
 
 ---

@@ -173,8 +173,6 @@ for html_file in source_dir.glob("*.html"):
 
 ## 画像: コンバータの使用方法図
 
-![how to use converter example diagram](https://example.com/images/how-to-use-converter.png "how to use converter")
-
 *Alt text:* **コンバータの使用方法** – HTML の読み込みから PDF の保存までのビジュアルフロー。
 
 ## よくある質問

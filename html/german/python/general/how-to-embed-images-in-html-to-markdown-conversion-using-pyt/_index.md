@@ -72,8 +72,6 @@ Das Einbetten von Bildern als Base64 eliminiert externe Dateiabhängigkeiten, wa
 
 Am Ende dieses Leitfadens können Sie ein Skript ausführen, das `embedded_images.md` erzeugt – eine Markdown‑Datei, in der jedes Bild bereits als Base64‑Data‑URI eingebettet ist.
 
-![Wie man Bilder in HTML‑zu‑Markdown‑Konvertierung mit Python einbettet](https://example.com/placeholder-image.png){.align-center width=600 alt="Screenshot, der zeigt, wie man Bilder in HTML‑zu‑Markdown‑Konvertierung mit Python einbettet"}
-
 ## Wie man Bilder in HTML‑zu‑Markdown‑Konvertierung einbettet
 
 Der Kern des Prozesses besteht darin, **ResourceHandlingOptions** zu konfigurieren, damit Aspose.HTML weiß, dass Bilder eingebettet werden müssen, anstatt sie als separate Dateien zu kopieren. Die folgenden Abschnitte unterteilen den Arbeitsablauf in klare, logische Schritte.

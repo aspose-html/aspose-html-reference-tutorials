@@ -281,8 +281,6 @@ NodeList priceNodes = htmlDoc.evaluateXPath(
 
 ---
 
-![كيفية استخدام Aspose HTML في مثال Java](https://example.com/images/aspose-java-xpath.png "كيفية استخدام Aspose HTML في Java – نظرة بصرية")
-
 [كيفية استخدام Aspose HTML في مثال Java](https://example.com/images/aspose-java-xpath.png "كيفية استخدام Aspose HTML في Java – نظرة بصرية")
 
 *المخطط أعلاه يوضح التدفق من تحميل المستند إلى طباعة الأسعار المصفاة.*

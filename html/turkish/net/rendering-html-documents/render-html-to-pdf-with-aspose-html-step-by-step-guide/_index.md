@@ -171,8 +171,6 @@ class FontStyleDemo
 
 Programı çalıştırdığınızda masaüstünüzde `styled.pdf` adlı bir dosya oluşturulur. Açtığınızda, CSS'in belirttiği gibi 24 px italic Arial ile **Hello, Aspose.HTML!** metnini içeren tek bir sayfa görmelisiniz.
 
-![render html to pdf example](https://example.com/render-html-to-pdf.png "Screenshot of the generated PDF – render html to pdf")
-
 ## Sıkça Sorulan Sorular & Kenar Durumları
 
 ### Harici yazı tipleri kullanabilir miyim?

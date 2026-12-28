@@ -37,8 +37,6 @@ Ever needed to **set custom user agent in Java** but weren’t sure how to make 
 
 그뿐입니다—추가 서버나 헤드리스 브라우저 없이, 깔끔한 Java 몇 줄만 있으면 됩니다.
 
-![사용자 지정 User Agent 설정 예시](https://example.com/image.png "Java 샌드박스에서 사용자 지정 User Agent 설정")
-
 ## 단계 1: 샌드박스 구성 – **사용자 지정 User Agent 설정**이 이루어지는 곳
 
 샌드박스는 브라우저를 모방하는 가볍고 격리된 환경입니다. 먼저 `SandboxOptions` 객체를 생성하고 화면 크기와 원하는 *User‑Agent* 문자열을 지정합니다.

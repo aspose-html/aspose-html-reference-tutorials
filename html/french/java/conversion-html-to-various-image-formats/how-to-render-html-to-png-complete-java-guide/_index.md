@@ -198,8 +198,6 @@ Vous verrez le message de console confirmant le succès, et le PNG sera présent
 
 ## Capture d’écran du résultat attendu
 
-![résultat du rendu html](https://example.com/output-screenshot.png "Capture d’écran du fichier PNG rendu – comment rendre du html")
-
 *L'image ci‑dessus montre un résultat typique lors du rendu d'une page HTML simple.*
 
 ---

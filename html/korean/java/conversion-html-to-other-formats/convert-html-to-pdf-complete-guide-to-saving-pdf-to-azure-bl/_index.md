@@ -156,8 +156,6 @@ System.out.println("PDF size: " + pdfBlob.getProperties().getBlobSize() + " byte
 * **여러 컨테이너** – `AzureBlobSource`와 `AzureBlobTarget`에 서로 다른 컨테이너 이름을 전달하면 한 컨테이너에서 읽고 다른 컨테이너에 쓸 수 있습니다.
 * **서버리스 배포** – 이 코드는 Azure Function에 적합합니다. 컨테이너 이름과 연결 문자열을 환경 변수로 노출하고, 새로운 HTML Blob이 생성될 때 트리거하도록 설정하면 됩니다.
 
-![convert html to pdf using Aspose and Azure Blob](https://example.com/images/convert-html-to-pdf-azure.png "Aspose와 Azure Blob을 사용한 HTML을 PDF로 변환")
-
 *Image alt text:* **Aspose와 Azure Blob을 사용한 HTML을 PDF로 변환**
 
 ---

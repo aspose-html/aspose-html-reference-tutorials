@@ -284,8 +284,6 @@ Pronto para o próximo desafio? Experimente renderizar uma captura de tela em te
 
 Se encontrar algum problema ou tiver um caso de uso interessante para compartilhar, deixe um comentário abaixo. Feliz codificação!  
 
-![exemplo de saída de conversão de html para imagem](https://example.com/placeholder-output.png "exemplo de saída de conversão de html para imagem")
-
 ## Tutoriais Relacionados
 
 - [HTML para PNG Java - Converter HTML para PNG com Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)

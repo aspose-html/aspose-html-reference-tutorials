@@ -194,8 +194,6 @@ Spuštěním tohoto kódu na Java 17 s Aspose HTML 23.12 se vypíšou oče
 
 ## Diagram – vizuální přehled
 
-![Diagram ukazující proces získání vypočteného CSS v Javě](https://example.com/diagram-get-computed-css.png "Diagram ukazující proces získání vypočteného CSS v Javě")
-
 *Obrázek ilustruje tok od načtení HTML řetězce po extrakci vypočtených CSS hodnot.*
 
 ## Závěr

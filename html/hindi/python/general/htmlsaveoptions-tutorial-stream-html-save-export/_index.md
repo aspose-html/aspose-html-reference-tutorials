@@ -203,8 +203,6 @@ python stream_save_example.py
 
 ## Visual overview
 
-![htmlsaveoptions tutorial diagram](https://example.com/diagram.png "htmlsaveoptions tutorial")
-
 *Alt text:* **htmlsaveoptions tutorial diagram** – बड़े HTML फ़ाइल को लोड करने, रिसोर्स हैंडलिंग लागू करने, और स्ट्रीमिंग सेव ऑपरेशन तक के फ्लो को दर्शाता है।
 
 ---

@@ -190,8 +190,6 @@ A: Hívj meg egy `PdfConversionOptions.setPdfACompliance(PdfACompliance.PdfA_1b)
 
 ## Vizuális áttekintés
 
-![how to compress pdf example diagram](https://example.com/images/compress-pdf-diagram.png "Diagram, amely bemutatja a konverziós csővezetéket: HTML → Sandbox (egyedi képernyő) → PDF opciók (tömörítés) → Kimeneti PDF")
-
 *Az alt szöveg tartalmazza a fő kulcsszót a SEO követelményeknek megfelelően.*
 
 ## Összegzés

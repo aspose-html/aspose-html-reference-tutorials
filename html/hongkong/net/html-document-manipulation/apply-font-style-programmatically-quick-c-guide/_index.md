@@ -224,5 +224,3 @@ namespace FontStyleDemo
 如果你覺得這篇 **文字格式化教學** 有幫助，歡迎留下評論或分享你的變化版本。祝編程愉快，願你的 UI 永遠如你所願！
 
 ---
-
-![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png

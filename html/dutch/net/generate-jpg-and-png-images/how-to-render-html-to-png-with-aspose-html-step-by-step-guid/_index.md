@@ -125,8 +125,6 @@ Als de map niet bestaat, zal `Save` een uitzondering gooien – zorg er dus voor
 
 Na het uitvoeren van het programma zou je `output.png` moeten vinden op de opgegeven locatie. Het openen ervan toont een wit 800 × 600 canvas met het woord **Hello** in vet, gecentreerd (of links uitgelijnd afhankelijk van je HTML). Hier is een snelle visuele placeholder:
 
-![how to render html example](https://example.com/placeholder.png "how to render html to PNG using Aspose.Html")
-
 *Afbeeldings‑alt‑tekst*: **hoe html te renderen** – voorbeeld‑output PNG gegenereerd door Aspose.Html.
 
 ## Randgevallen & Veelgestelde vragen

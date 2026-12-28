@@ -32,8 +32,6 @@ Heb je je ooit afgevraagd **hoe je HTML kunt opvragen** in Java om elke afbeeldi
 
 We gebruiken Aspose.HTML voor Java, maar de concepten—XPath, CSS‑selectoren en itereren over een `NodeList`—zijn toepasbaar op elke DOM‑bibliotheek. Aan het einde van deze gids ben je vertrouwd met **hoe je afbeeldingen kunt extraheren**, weet je **hoe je over NodeList in Java kunt itereren**, en heb je een kant‑klaar code‑fragment dat je in je project kunt gebruiken.
 
-![Voorbeeld van HTML opvragen in Java](https://example.com/placeholder.png "Voorbeeld van HTML opvragen in Java")
-
 ---
 
 ## Wat je zult leren

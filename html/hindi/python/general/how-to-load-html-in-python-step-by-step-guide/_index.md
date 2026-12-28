@@ -202,8 +202,6 @@ HTML स्पेसिफ़िकेशन कहता है कि IDs य�
 
 ## Visual Summary
 
-![how to load html example](https://example.com/placeholder-image.png "how to load html example")
-
 *Alt text:* HTML लोड करने का उदाहरण – एक डायग्राम जो फ़ाइल रीडिंग से टेक्स्ट एक्सट्रैक्शन तक का फ्लो दिखाता है।
 
 ## Recap

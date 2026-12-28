@@ -258,8 +258,6 @@ Jedes dieser Themen folgt einem ähnlichen Muster: laden, Optionen konfigurieren
 
 ---
 
-![Diagramm, das zeigt, wie HTML geladen, nach Links und Absätzen gefiltert und als Markdown gespeichert wird – veranschaulicht, wie man Links exportiert](https://example.com/diagram.png "Diagramm zum Exportieren von Links von HTML nach Markdown")
-
 *Bild‑Alt‑Text:* **Diagramm zum Exportieren von Links**
 
 ---

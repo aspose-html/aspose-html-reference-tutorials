@@ -171,8 +171,6 @@ Mi a következő? Próbáld ki a `Font` család cseréjét, kísérletezz a `Web
 
 Nyugodtan módosítsd a példát, illeszd be egy nagyobb web‑generálási folyamatba, vagy oszd meg saját módosításaidat a megjegyzésekben. Boldog kódolást! 
 
-![Képernyőfotó, amely a tutorial által létrehozott félkövér‑dőlt Arial szöveget mutatja – create font bold italic példa](https://example.com/images/create-font-bold-italic.png "create font bold italic példa")
-
 ## Mit érdemes legközelebb megtanulni?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.

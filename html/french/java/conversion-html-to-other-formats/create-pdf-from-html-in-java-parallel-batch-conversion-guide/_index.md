@@ -231,8 +231,6 @@ Each conversion loads the entire HTML document into memory. If you’re dealing 
 
 ## Vue d’ensemble visuelle
 
-![Diagramme montrant les fichiers HTML → ThreadPool → Conversion Aspose → fichiers PDF](https://example.com/diagram.png "flux de création de pdf à partir de html")
-
 *Image alt text:* **flux de création de pdf à partir de html**
 
 ---

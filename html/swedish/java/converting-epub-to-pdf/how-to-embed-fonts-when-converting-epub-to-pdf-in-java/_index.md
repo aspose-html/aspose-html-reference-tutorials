@@ -208,8 +208,6 @@ Nästa steg? Prova olika sidformat som **A4** eller en anpassad 6×9‑storlek, 
 
 Lycka till med kodningen, och må dina PDF‑filer alltid se exakt ut som du tänkt!
 
-![Hur man bäddar in teckensnitt i PDF‑konvertering](https://example.com/images/embed-fonts.png "Hur man bäddar in teckensnitt i PDF‑konvertering")
-
 ---
 
 **Senast uppdaterad:** 2026-04-12  

@@ -260,8 +260,6 @@ class Program
 
 質問や難しいシナリオがあればコメントで教えてください。Happy coding!
 
-![Aspose.HTML を使用した HTML から PDF への変換ワークフローを示す図](https://example.com/convert-html-to-pdf-diagram.png "HTML から PDF への変換ワークフロー")
-
 ## Related Tutorials
 
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)

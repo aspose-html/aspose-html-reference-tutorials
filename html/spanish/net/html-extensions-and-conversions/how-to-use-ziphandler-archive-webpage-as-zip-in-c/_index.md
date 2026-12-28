@@ -69,8 +69,6 @@ En este tutorial recorreremos un ejemplo completo y ejecutable que muestra exact
 
 Eso es todo. ¿Listo? Vamos a comenzar.
 
-![Diagrama que ilustra cómo usar ZipHandler para archivar una página web como zip](https://example.com/ziphandler-diagram.png "Diagrama que muestra cómo usar ZipHandler para archivar una página web como zip")
-
 ## Cómo usar ZipHandler: Configurando el archivo ZIP
 
 Lo primero que debes hacer es crear una instancia de `ZipHandler`. Piensa en ella como el “contenedor” que recibirá los datos que transmitas. La apuntarás a una ruta de archivo donde debe residir el `.zip` final.

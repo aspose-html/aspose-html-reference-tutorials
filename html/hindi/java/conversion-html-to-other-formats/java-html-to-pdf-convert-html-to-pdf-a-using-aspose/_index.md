@@ -189,8 +189,6 @@ Is PDF/A‑2u compliant? true
 
 ## दृश्य अवलोकन
 
-![java html to pdf conversion flowchart](https://example.com/java-html-to-pdf-flow.png "java html to pdf conversion diagram")
-
 ऊपर का डायग्राम पाइपलाइन का सारांश देता है: **java html to pdf** → `PdfSaveOptions` कॉन्फ़िगर करें → `Converter` चलाएँ → वैकल्पिक वैलिडेशन।
 
 ## निष्कर्ष

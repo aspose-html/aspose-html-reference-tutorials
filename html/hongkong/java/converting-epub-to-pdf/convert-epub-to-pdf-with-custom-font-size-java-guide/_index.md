@@ -170,8 +170,6 @@ A: 將程式碼包在迴圈中，於每次迭代調整輸入/輸出路徑，並�
 
 ## 🎨 視覺概覽
 
-![將 EPUB 轉換為 PDF 並使用較大基礎字型大小 – Java 示意圖](https://example.com/convert-epub-to-pdf-diagram.png "將 EPUB 轉換為 PDF")
-
 *此圖示說明流程：載入 EPUB → 注入 CSS → 轉換 → 產生字型增大的 PDF。*
 
 ---

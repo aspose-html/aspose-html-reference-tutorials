@@ -206,8 +206,6 @@ Następne kroki? Wypróbuj różne formaty stron, takie jak **A4** lub niestanda
 
 Miłego kodowania i niech Twoje PDF-y zawsze wyglądają dokładnie tak, jak zamierzałeś! 
 
-![Jak osadzić czcionki w konwersji PDF](https://example.com/images/embed-fonts.png "Jak osadzić czcionki w konwersji PDF")
-
 ---
 
 **Ostatnia aktualizacja:** 2026-04-12  

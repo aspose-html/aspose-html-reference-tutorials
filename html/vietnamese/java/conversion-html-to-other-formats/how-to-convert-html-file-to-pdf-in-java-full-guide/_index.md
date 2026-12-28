@@ -84,8 +84,6 @@ Không có dịch vụ bên ngoài, không có trình duyệt không giao diện
 
 Đó là tất cả. Nếu bạn có ba mục trên, bạn đã sẵn sàng.
 
-![Sơ đồ cho thấy cách chuyển đổi tệp HTML sang PDF trong Java](https://example.com/images/convert-html-to-pdf-java.png "Cách Chuyển Đổi Tệp HTML Sang PDF trong Java")
-
 *Văn bản thay thế hình ảnh: Sơ đồ cho thấy cách chuyển đổi tệp HTML sang PDF trong Java*
 
 ## Bước 1: Thêm Aspose.HTML cho Java vào Dự Án Của Bạn  

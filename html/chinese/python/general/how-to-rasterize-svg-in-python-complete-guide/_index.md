@@ -73,8 +73,6 @@ url: /zh/python/general/how-to-rasterize-svg-in-python-complete-guide/
 
 就是这么简单。无需大型图像处理套件，也不需要外部 CLI 工具。只需 Python 和一个包。
 
-![如何在 Python 中光栅化 SVG – 转换过程示意图](https://example.com/placeholder-image.png "如何在 Python 中光栅化 SVG – 转换过程示意图")
-
 ## 步骤 1：安装并导入 Aspose.HTML
 
 首先——让我们把库安装到你的机器上，并导入我们将使用的类。

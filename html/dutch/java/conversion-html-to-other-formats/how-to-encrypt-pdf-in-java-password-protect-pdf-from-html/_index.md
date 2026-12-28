@@ -167,8 +167,6 @@ Converter.convertDocument(
 
 ### Visueel overzicht
 
-![diagram hoe pdf te versleutelen](https://example.com/images/pdf-encryption.png "diagram hoe pdf te versleutelen")
-
 *Het diagram illustreert de stroom: HTML → Converter → PdfSaveOptions (met encryptie) → Versleutelde PDF.*
 
 ---

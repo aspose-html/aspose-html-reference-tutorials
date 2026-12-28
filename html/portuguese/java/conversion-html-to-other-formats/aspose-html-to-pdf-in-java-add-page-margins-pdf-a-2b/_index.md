@@ -183,8 +183,6 @@ Agora que você dominou **aspose html to pdf** com margens personalizadas e conf
 - **Usar Aspose.PDF** para adicionar marcadores ou índice após a conversão.  
 - **Integrar com um serviço web** para que usuários possam enviar HTML e receber PDF/A instantaneamente.  
 
-![exemplo de conversão aspose html to pdf](https://example.com/images/aspose-html-to-pdf.png "exemplo de conversão aspose html to pdf")
-
 *A captura de tela acima mostra um exemplo de arquivo PDF/A‑2b gerado a partir de uma fonte HTML, completo com margens de 20 pt.*
 
 ---

@@ -214,8 +214,6 @@ Varje konvertering laddar hela HTML‑dokumentet i minnet. Om du hanterar enorma
 
 ## Visuell översikt
 
-![Diagram som visar HTML‑filer → ThreadPool → Aspose‑konvertering → PDF‑filer](https://example.com/diagram.png "skapa pdf från html arbetsflöde")
-
 *Bildtext:* **skapa pdf från html arbetsflöde**
 
 ## Slutsats

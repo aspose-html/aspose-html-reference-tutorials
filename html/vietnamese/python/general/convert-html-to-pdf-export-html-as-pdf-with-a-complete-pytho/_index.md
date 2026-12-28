@@ -150,8 +150,6 @@ Mở file `output.pdf` vừa tạo bằng bất kỳ trình xem PDF nào. Bạn 
 * Hình ảnh hiển thị đúng, được lấy từ thư mục `pdf_resources`
 * Bố cục giống hệt trang HTML gốc (bao gồm lề, header và footer)
 
-![convert html to pdf result example](https://example.com/images/pdf-screenshot.png "Kết quả chuyển đổi HTML sang PDF bằng Python")
-
 *Alt text:* *ví dụ kết quả chuyển đổi html sang pdf* – hiển thị đầu ra PDF bên cạnh HTML gốc.
 
 ---

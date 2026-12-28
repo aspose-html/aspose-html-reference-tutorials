@@ -211,5 +211,3 @@ PDF ชื่อ `output.pdf` ที่มีขนาดเท่ากับ�
 - **Set A4 Page Size** – ศึกษาลึกลงในขนาดหน้าที่กำหนดเองสำหรับใบแจ้งหนี้หรือใบเสร็จ.  
 
 หากคุณเจอปัญหาใด ๆ ฝากคอมเมนต์ด้านล่างได้เลย. ขอให้เขียนโค้ดอย่างสนุกสนานและเพลิดเพลินกับ PDF ที่มีขนาดพอดี!
-
-![Set PDF page size example](https://example.com/images/set-pdf-page-size.png "set pdf page size")

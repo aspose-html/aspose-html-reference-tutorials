@@ -263,8 +263,6 @@ Mi a következő lépés? Próbáld ki a `title` elemet egy `<meta>` tag-re cser
 
 Van egy saját trükköd, amit meg szeretnél osztani? Írj egy megjegyzést alább, és jó kódolást kívánok!  
 
-![Python szkript, amely megtalálja az elemet ID alapján és megváltoztatja a HTML címet](https://example.com/images/find-element-by-id.png "Python szkript, amely megtalálja az elemet ID alapján és megváltoztatja a HTML címet")
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is elsajátíthasd és alternatív megvalósítási módokat felfedezhess.

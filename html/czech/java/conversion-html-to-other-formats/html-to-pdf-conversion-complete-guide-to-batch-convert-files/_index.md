@@ -215,8 +215,6 @@ Aspose.HTML zapisuje diagnostické zprávy do konzole ve výchozím nastavení. 
 
 ## Vizualní přehled
 
-![html to pdf conversion diagram dávky](https://example.com/batch-diagram.png "Diagram ukazující, jak jsou html to pdf conversion, svg to png conversion a epub to docx conversion zařazeny do fronty a zpracovány společně")
-
 *Image alt text:* **html to pdf conversion** diagram dávky ilustrující zpracování více typů souborů během jednoho běhu.
 
 ## Závěr

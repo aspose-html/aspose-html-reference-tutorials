@@ -183,8 +183,6 @@ for (int i = 1; i <= totalPages; i++) {
 
 プログラム実行後、EPUB の最初のページと同一内容の PNG が生成されているはずです。Windows Photos、macOS Preview、あるいはウェブブラウザで開いてみてください。画像サイズは EPUB の CSS で定義されたビューポートサイズと一致し、後で OCR をかける場合はテキストが選択可能です。
 
-![convert epub to png example output](https://example.com/images/epub-page1.png "convert epub to png example output")
-
 *Alt text:* **convert epub to png** example output showing a rendered e‑book page.
 
 ---

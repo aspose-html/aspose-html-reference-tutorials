@@ -186,8 +186,6 @@ public class SandboxTutorial {
 
 ## Görsel Genel Bakış
 
-![Sandbox kullanarak HTML‑to‑PDF dönüşümünü gösteren diyagram](https://example.com/placeholder.png "sandbox nasıl kullanılır diyagramı")
-
 *Görsel akışı gösterir: Java kodu → SandboxOptions → DocumentSandbox → Converter → PDF.*
 
 ---

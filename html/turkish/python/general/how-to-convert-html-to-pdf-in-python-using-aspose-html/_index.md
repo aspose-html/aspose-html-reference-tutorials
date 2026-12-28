@@ -209,8 +209,6 @@ Artık Python’da **HTML’yi PDF’ye dönüştürmek** için eksiksiz, üreti
 
 Sonraki adımda, **özel başlık/altbilgi ile HTML belgesini PDF’ye dönüştürme**, **PDF’leri e‑posta eklerine gömme** veya **Aspose.HTML’in HTML‑to‑DOCX yeteneklerini** keşfedebilirsiniz. Farklı CSS düzenleri, büyük veri tabloları ve dinamik grafiklerle deney yaparak dönüştürücünün çeşitli içeriklerdeki sadakati nasıl koruduğunu görebilirsiniz. Kodlamanın tadını çıkarın!  
 
-![convert html to pdf example](https://example.com/convert-html-to-pdf.png){alt="convert html to pdf example"}
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili konuları ayrıntılı bir şekilde ele alır. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımları keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.

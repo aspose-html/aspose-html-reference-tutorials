@@ -220,5 +220,3 @@ Trong tutorial này, chúng tôi đã chỉ cho bạn **cách lưu trang HTML d�
 - Khám phá các định dạng xuất khẩu khác như JPEG hoặc PDF bằng cách thay `SaveFormat.PNG` thành `SaveFormat.JPEG` hoặc `SaveFormat.PDF`.
 
 Hãy thoải mái tùy chỉnh mã, chia sẻ kết quả, hoặc đặt câu hỏi trong phần bình luận. Chúc bạn render vui vẻ!  
-
-![Screenshot of rendered HTML saved as PNG](https://example.com/placeholder.png "save html page as png example")

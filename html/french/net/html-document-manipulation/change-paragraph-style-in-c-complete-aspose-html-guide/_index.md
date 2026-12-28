@@ -259,8 +259,6 @@ Essayez ces pistes, et vous verrez rapidement à quel point Aspose.HTML est flex
 
 Bon codage ! 🚀
 
-![Exemple de paragraphe stylisé – modifier le style du paragraphe](https://example.com/images/change-paragraph-style.png "exemple de modification du style du paragraphe")
-
 ## Que devez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.

@@ -175,8 +175,6 @@ PDF created with custom layout at YOUR_DIRECTORY/output.pdf
 * Einheitliche Ränder um den Inhalt.  
 * CSS angewendet, als wäre die Seite gedruckt (dank `setMediaType("print")`).  
 
-![Beispielausgabe HTML in PDF konvertieren](https://example.com/convert-html-to-pdf-output.png "Beispielausgabe HTML in PDF konvertieren")
-
 *Der Alt‑Text des Bildes enthält das Haupt‑Keyword für SEO.*
 
 ## Häufige Randfälle & wie man sie behandelt

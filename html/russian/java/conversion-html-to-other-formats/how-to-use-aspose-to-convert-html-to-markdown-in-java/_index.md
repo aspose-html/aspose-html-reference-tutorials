@@ -160,8 +160,6 @@ Aspose учитывает charset, указанный в теге `<meta>` HTML.
 
 ## Визуальный обзор
 
-![how to use aspose conversion flow diagram](https://example.com/images/aspose-html-to-md.png "how to use aspose conversion flow")
-
 *Текст alt‑изображения содержит основной ключевой запрос, удовлетворяя требования SEO.*
 
 ## Профессиональные советы для плавной работы

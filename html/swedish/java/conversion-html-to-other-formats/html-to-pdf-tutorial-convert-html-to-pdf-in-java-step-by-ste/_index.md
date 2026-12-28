@@ -70,8 +70,6 @@ I slutet kommer du att kunna svara på “hur man konverterar html” i vilket J
 
 Det är allt. Ingen Docker, ingen headless Chrome, ingen PDF‑box‑gymnastik.
 
-![Skärmbild av den genererade PDF‑filen från html till pdf handledning](https://example.com/assets/html-to-pdf-result.png "förhandsgranskning av resultatet från html till pdf handledning")
-
 ## Steg 1 – Lägg till Aspose.HTML i ditt projekt
 
 Först, tala om för Maven var den ska hämta Aspose‑biblioteken. Öppna din `pom.xml` och infoga följande beroende i `<dependencies>`‑blocket:

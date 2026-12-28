@@ -88,8 +88,6 @@ Sem serviços externos, sem navegadores headless—apenas código Java puro que 
 
 ---
 
-![Diagrama mostrando como converter arquivo HTML para PDF em Java](https://example.com/images/convert-html-to-pdf-java.png "Como Converter Arquivo HTML para PDF em Java")
-
 *Texto alternativo da imagem: Diagrama mostrando como converter arquivo HTML para PDF em Java*
 
 ---

@@ -171,8 +171,6 @@ Tiếp theo bạn có thể thử đổi họ `Font`, khám phá `WebFontStyle.U
 
 Hãy tự do chỉnh sửa ví dụ, tích hợp vào pipeline tạo web lớn hơn, hoặc chia sẻ các tùy chỉnh của bạn trong phần bình luận. Chúc lập trình vui!
 
-![Screenshot showing the bold‑italic Arial text created by the tutorial – create font bold italic example](https://example.com/images/create-font-bold-italic.png "create font bold italic example")
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

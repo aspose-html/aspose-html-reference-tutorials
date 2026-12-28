@@ -50,8 +50,6 @@ url: /hi/java/creating-managing-html-documents/iterate-nodelist-java-read-html-g
 
 बस इतना ही। कोई अतिरिक्त पार्सर नहीं, कोई Selenium नहीं, सिर्फ़ साधा Java और Aspose.HTML।
 
-![iterate nodelist java example](https://example.com/iterate-nodelist-java.png "iterate nodelist java उदाहरण")
-
 *Image alt text: iterate nodelist java उदाहरण*
 
 ## Step 1: Load HTML Document Java – Opening the File Safely

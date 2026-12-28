@@ -72,8 +72,6 @@ Afbeeldingen inbedden als Base64 elimineert externe bestandsafhankelijkheden, wa
 
 Aan het einde van deze gids kun je een script uitvoeren dat `embedded_images.md` genereert, een Markdown‑bestand waarin elke afbeelding al is ingebed als een Base64‑data‑URI.
 
-![Hoe afbeeldingen inbedden bij HTML-naar-Markdown conversie met Python](https://example.com/placeholder-image.png){.align-center width=600 alt="Screenshot die laat zien hoe je afbeeldingen inbedt bij HTML-naar-Markdown conversie met Python"}
-
 ## Hoe afbeeldingen inbedden bij HTML-naar-Markdown conversie
 
 De kern van het proces is het configureren van **ResourceHandlingOptions** zodat Aspose.HTML weet dat het afbeeldingen moet inbedden in plaats van ze als afzonderlijke bestanden te kopiëren. De volgende secties splitsen de workflow in duidelijke, logische stappen.

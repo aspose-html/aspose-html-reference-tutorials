@@ -41,8 +41,6 @@ url: /ar/java/creating-managing-html-documents/convert-markdown-to-html-in-java-
 | A plain‑text Markdown file (`input.md`) | هذا هو المصدر الذي ستقوم بتحويله. |
 | An IDE or text editor (IntelliJ, VS Code, Eclipse) | لتحرير وتشغيل الشيفرة. |
 
-![مخطط عملية تحويل markdown إلى html](https://example.com/markdown-to-html.png "تحويل markdown إلى html")  
-
 *Image alt text: مخطط عملية تحويل markdown إلى html*
 
 ## الخطوة 1: تثبيت Aspose HTML for Java – المحرك الذي **يحول Markdown إلى HTML**

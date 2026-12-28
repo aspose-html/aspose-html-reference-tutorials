@@ -167,8 +167,6 @@ foreach (var file in htmlFiles)
 
 ---
 
-![Diagram illustrating the flow from HTML file → Aspose.HTML rendering engine → PNG output](https://example.com/placeholder.png "Create PNG from HTML workflow diagram")
-
 *ข้อความแทนรูป:* **แผนผังการทำงานสร้าง PNG จาก HTML**
 
 ---

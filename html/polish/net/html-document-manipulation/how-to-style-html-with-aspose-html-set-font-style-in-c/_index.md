@@ -138,8 +138,6 @@ htmlDoc.Save(outputPath);
 
 Otwórz `styled.html` w dowolnej przeglądarce. Powinieneś zobaczyć każdy fragment tekstu wyświetlony **pogrubioną i kursywą** (chyba że zostanie nadpisany przez bardziej specyficzny CSS). Jeśli dodałeś regułę dla `h1`, tylko te nagłówki pokażą połączony styl.
 
-![przykład stylizacji html](https://example.com/placeholder.png "przykład stylizacji html")
-
 *Tekst alternatywny obrazu zawiera główne słowo kluczowe pod kątem SEO.*
 
 ## Pełny działający przykład

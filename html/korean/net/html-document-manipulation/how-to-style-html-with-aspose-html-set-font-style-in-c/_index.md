@@ -134,8 +134,6 @@ htmlDoc.Save(outputPath);
 
 `styled.html`을 브라우저에서 열어보세요. 별도의 더 구체적인 CSS가 없으면 모든 텍스트가 **굵게와 기울임**으로 표시됩니다. `h1`에 규칙을 추가했다면 해당 헤딩만 결합된 스타일을 보게 됩니다.
 
-![HTML 스타일링 예시](https://example.com/placeholder.png "HTML 스타일링 예시")
-
 *이미지 alt 텍스트는 SEO를 위한 주요 키워드를 포함합니다.*
 
 ## 전체 작업 예제

@@ -251,7 +251,6 @@ Aspose.HTML 會根據 HTML 檔案所在位置解析相對 URL。如果 `input.ht
 
 ## 視覺摘要
 
-![轉換 HTML 為 PDF 範例](https://example.com/images/convert-html-to-pdf.png "轉換 HTML 為 PDF")
 [轉換 HTML 為 PDF 範例](https://example.com/images/convert-html-to-pdf.png "轉換 HTML 為 PDF")
 
 *圖片顯示原始 HTML 與產生的 PDF 並排對照的視圖。*

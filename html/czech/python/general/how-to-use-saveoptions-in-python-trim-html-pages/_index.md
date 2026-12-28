@@ -190,8 +190,6 @@ Spusťte skript, nasměrujte `INPUT` na libovolný komplexní HTML soubor a zís
 
 Níže je rychlý diagram, který ilustruje tok – od načtení dokumentu, přes zpracování zdrojů, až po uložení oříznutého výsledku.
 
-![příklad jak použít saveoptions](https://example.com/placeholder.png "Diagram ukazující, jak použít SaveOptions k oříznutí HTML stránek")
-
 *Alt text:* **příklad jak použít saveoptions** – ukazuje tříkrokový proces načítání, konfigurace a ukládání HTML dokumentu.
 
 ---

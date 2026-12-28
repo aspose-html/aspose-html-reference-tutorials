@@ -183,8 +183,6 @@ Converter.convertDocument(
 
 ### ビジュアル概要
 
-![PDF 暗号化の図](https://example.com/images/pdf-encryption.png "PDF 暗号化の図")
-
 *この図はフローを示しています：HTML → Converter → PdfSaveOptions（暗号化付き） → 暗号化 PDF*
 
 ---

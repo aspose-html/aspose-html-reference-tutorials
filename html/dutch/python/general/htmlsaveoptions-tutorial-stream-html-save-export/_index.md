@@ -202,8 +202,6 @@ Je zou het ✅‑bericht moeten zien zodra de operatie voltooid is.
 
 ## Visueel overzicht
 
-![htmlsaveoptions tutorial diagram](https://example.com/diagram.png "htmlsaveoptions tutorial")
-
 *Alt‑tekst:* **htmlsaveoptions tutorial diagram** – toont de stroom van het laden van een groot HTML‑bestand, het toepassen van resource‑handling, en het streamen van de opslaan‑operatie.
 
 ---

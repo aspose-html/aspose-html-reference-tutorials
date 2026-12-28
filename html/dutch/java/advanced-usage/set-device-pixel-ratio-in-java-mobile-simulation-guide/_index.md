@@ -130,8 +130,6 @@ Als de pagina een donkere header voor mobiel gebruikt, zal de output dat weerspi
 
 ## Visueel overzicht
 
-![Diagram showing how set device pixel ratio, custom user agent, and viewport combine inside Aspose.HTML sandbox to simulate a mobile device](https://example.com/images/sandbox-diagram.png)
-
 *De alt‑tekst van de afbeelding bevat het primaire zoekwoord, wat zowel zoek‑crawlers als schermlezers helpt.*
 
 ## Veelvoorkomende valkuilen en hoe ze te vermijden

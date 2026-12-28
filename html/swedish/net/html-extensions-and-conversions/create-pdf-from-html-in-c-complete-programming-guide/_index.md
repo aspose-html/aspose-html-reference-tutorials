@@ -225,8 +225,6 @@ I C# kan du också dela upp HTML i sektioner och anropa `AddPdfPages` upprepade 
 
 Efter att ha kört exemplet, öppna `output.pdf` med någon PDF‑visare. Du bör se en trogen återgivning av `input.html`—rubriker, stycken och bilder (om några) alla placerade på A4‑sidor. Filstorleken ligger vanligtvis mellan 50 KB för ren text till några hundra kilobyte för bildtunga sidor.
 
-![exempel på skapad pdf från html](https://example.com/assets/create-pdf-from-html.png "exempel på skapad pdf från html")
-
 *Skärmdumpen ovan visar en enkel HTML‑sida omvandlad till en ren PDF.*
 
 ## Sammanfattning & nästa steg

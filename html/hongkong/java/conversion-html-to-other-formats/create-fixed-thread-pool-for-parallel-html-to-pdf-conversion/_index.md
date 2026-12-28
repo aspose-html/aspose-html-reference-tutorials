@@ -35,8 +35,6 @@ url: /zh-hant/java/conversion-html-to-other-formats/create-fixed-thread-pool-for
 
 不需要外部工具，也不需要神奇的「run‑it‑once」腳本——只要純 Java、少量程式碼，並清楚說明每個部分 *why* 重要的原因。
 
-![建立固定執行緒池示意圖](https://example.com/fixed-thread-pool.png "建立固定執行緒池示意圖"){alt="建立固定執行緒池示意圖"}
-
 ## 步驟 1：建立平行處理的固定執行緒池
 
 我們首先需要一個工作執行緒池，其數量與機器的邏輯核心數相同。使用 `Runtime.getRuntime().availableProcessors()` 可確保不會過度佔用 CPU，避免實際上變慢。

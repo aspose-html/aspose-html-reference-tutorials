@@ -250,5 +250,3 @@ System.out.println(resolved);
 - **Add unit tests** 를 JUnit으로 추가해 XPath 표현식이 예상된 링크 수를 반환하는지 검증하세요.
 
 코딩을 즐기세요, 네임스페이스에 발목 잡히지 마세요!  
-
-![Diagram showing how the Java program reads an XHTML file, applies a namespace‑aware XPath, and prints href values – how to read xhtml file](https://example.com/images/xhtml-read-diagram.png "how to read xhtml file")

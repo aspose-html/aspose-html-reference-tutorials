@@ -229,8 +229,6 @@ Ready for the next step? Try pairing this technique with **aspose html to pdf** 
 
 Got a tricky HTML page that still misbehaves? Drop a comment below, and we’ll troubleshoot together. Happy converting! 
 
-![Diagram illustrating how to limit resources during Aspose HTML to PDF conversion](https://example.com/limit-resources-diagram.png "how to limit resources")
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

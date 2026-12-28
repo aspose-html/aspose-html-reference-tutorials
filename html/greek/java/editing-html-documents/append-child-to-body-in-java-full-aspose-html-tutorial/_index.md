@@ -138,8 +138,6 @@ HTML edited and saved.
 
 Παρατηρήστε το νέο `<p>` ακριβώς πριν από την κλείσιμο ετικέτας `</body>` – αυτό είναι το αποτέλεσμα **append child to body** που θέλαμε να πετύχουμε.
 
-![Διάγραμμα που δείχνει έναν κόμβο παραγράφου να προστίθεται στο στοιχείο body – append child to body](https://example.com/append-child-body.png "παράδειγμα append child to body")
-
 *Κείμενο alt εικόνας: **append child to body** εικονογράφηση*
 
 ## Συχνές Ερωτήσεις & Προβλήματα

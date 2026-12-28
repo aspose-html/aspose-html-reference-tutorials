@@ -207,5 +207,3 @@ Bây giờ bạn đã biết cách **đặt kích thước trang PDF** trong Jav
 Sẵn sàng cho bước tiếp theo? Hãy thử đổi kích thước **A4** sang **letter**, thử nghiệm chuyển đổi **java html to pdf** từ các URL từ xa, hoặc thêm bảo mật mật khẩu qua `PdfSaveOptions`. Các khả năng là vô hạn, và mẫu tương tự áp dụng cho mọi kịch bản chuyển đổi của Aspose.
 
 Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới. Chúc lập trình vui vẻ, và tận hưởng các PDF có kích thước hoàn hảo! 
-
-![Set PDF page size example](https://example.com/images/set-pdf-page-size.png "set pdf page size")

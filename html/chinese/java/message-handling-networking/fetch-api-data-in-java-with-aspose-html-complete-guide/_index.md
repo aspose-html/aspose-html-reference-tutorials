@@ -101,8 +101,6 @@ url: /zh/java/message-handling-networking/fetch-api-data-in-java-with-aspose-htm
 
 将此文件保存到可访问的位置，例如 `C:/temp/async-page.html`。路径将在 Java 代码中使用。
 
-![fetch api data example](https://example.com/fetch-api-data.png "fetch api data example")
-
 *图片 alt 文本：fetch api data example，显示 GitHub 星标数的控制台输出。*
 
 ## 第二步：在 Java 中加载 HTML 文档

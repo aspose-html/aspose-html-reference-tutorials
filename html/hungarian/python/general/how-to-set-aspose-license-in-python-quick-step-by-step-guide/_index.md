@@ -193,8 +193,6 @@ Ha bármilyen akadályba ütközöl, nézd át újra az **Aspose licenc aktivál
 
 ---
 
-![Diagram showing the flow of applying an Aspose license in Python – how to set aspose license](https://example.com/images/aspose-license-flow.png "how to set aspose license in Python example")
-
 ## Mit érdemes legközelebb megtanulni?
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.

@@ -32,8 +32,6 @@ I den här handledningen tar vi en live‑URL, renderar den till en PNG‑fil, *
 
 > **Pro tip:** Om du bara vill ha en snabb miniatyr kan du behålla DPI på 96 DPI (standard för de flesta skärmar). För utskriftsklara resurser, höj den till 300 DPI eller högre.
 
-![exempel på hur man ställer in dpi](https://example.com/images/how-to-set-dpi.png "exempel på hur man ställer in dpi")
-
 ## Vad du behöver
 
 - **Java 17** (eller någon nyare JDK).  

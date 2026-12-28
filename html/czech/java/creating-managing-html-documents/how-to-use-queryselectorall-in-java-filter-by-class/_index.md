@@ -37,8 +37,6 @@ Získáte kompletní, spustitelný program, který:
 
 Předchozí zkušenost s Aspose.HTML není vyžadována — stačí základní nastavení Javy a HTML soubor, na kterém můžete testovat.
 
-![příklad použití querySelectorAll v Javě](https://example.com/images/queryselectorall-java.png "příklad použití querySelectorAll v Javě")
-
 ---
 
 ## Co budete potřebovat

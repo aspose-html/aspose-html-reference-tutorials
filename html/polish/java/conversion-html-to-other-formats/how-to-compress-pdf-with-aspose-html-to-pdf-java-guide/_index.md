@@ -191,8 +191,6 @@ Aspose.HTML rozwiązuje względne adresy URL na podstawie lokalizacji pliku HTML
 
 ## Przegląd wizualny
 
-![przykładowy diagram jak skompresować pdf](https://example.com/images/compress-pdf-diagram.png "Diagram przedstawiający przepływ konwersji od HTML → Sandbox (niestandardowy ekran) → Opcje PDF (kompresja) → PDF wyjściowy")
-
 *Tekst alternatywny zawiera główne słowo kluczowe, aby spełnić wymagania SEO.*
 
 ## Zakończenie

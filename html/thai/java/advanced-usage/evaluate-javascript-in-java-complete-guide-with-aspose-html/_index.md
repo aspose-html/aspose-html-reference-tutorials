@@ -112,8 +112,6 @@ Aspose.HTML มาพร้อมกับ `ScriptEngine` ที่สอดค�
 > **สิ่งที่คาดว่าจะเกิดขึ้น:**  
 > หลังจาก `eval` ทำงาน, เอกสารในหน่วยความจำ `<body>` จะมี `<p>Hello</p>`. นิพจน์นั้นจึงอ่าน `document.body.textContent`, ซึ่งเอนจินจะคืนค่าเป็นสตริงให้ Java. นี้แสดงพลังของ **run JavaScript from Java** พร้อมความปลอดภัยต่อชนิด.
 
-![evaluate javascript in java example – แสดงคอนโซล Java พิมพ์ผลลัพธ์](https://example.com/images/eval-js-in-java.png)
-
 ## ความแปรผันทั่วไป & กรณีขอบ
 
 ### การจัดการโค้ดแบบอะซิงโครนัส

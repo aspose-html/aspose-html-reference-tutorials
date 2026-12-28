@@ -73,8 +73,6 @@ url: /hi/java/conversion-html-to-various-image-formats/convert-html-to-png-batch
 
 ---
 
-![एक Java बैच प्रक्रिया का उपयोग करके html को png में कैसे बदलें, यह दर्शाने वाला आरेख।](https://example.com/convert-html-to-png-flow.png "html को png में बदलने का प्रवाह")
-
 *छवि वैकल्पिक पाठ: एक Java बैच प्रक्रिया का उपयोग करके html को png में कैसे बदलें, यह दर्शाने वाला आरेख।*
 
 ## त्वरित उत्तर

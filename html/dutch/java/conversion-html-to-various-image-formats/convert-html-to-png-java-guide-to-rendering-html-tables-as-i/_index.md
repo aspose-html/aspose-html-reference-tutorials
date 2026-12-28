@@ -173,8 +173,6 @@ public class JsDomManipulation {
 
 Wanneer je `table.png` opent, zou je iets dergelijks moeten zien:
 
-![voorbeeldoutput html naar png](https://example.com/assets/table.png "html naar png – gerenderde tabel")
-
 De afbeelding toont een tabel met 5 rijen met het patroon “Row 1 – Odd” … “Row 5 – Odd”, gestyled met dunne randen en opvulling.
 
 ## Veelvoorkomende valkuilen en hoe ze te vermijden

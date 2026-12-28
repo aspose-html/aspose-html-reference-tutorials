@@ -200,8 +200,6 @@ Simply access them like a dictionary: `header['class']` or `header['href']`. If 
 
 ## Visual Summary
 
-![how to load html example](https://example.com/placeholder-image.png "how to load html example")
-
 *Alt text:* how to load html example – a diagram showing the flow from file reading to text extraction.
 
 ## Recap

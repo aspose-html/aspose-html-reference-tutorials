@@ -122,8 +122,6 @@ Ha a könyvtár nem létezik, a `Save` kivételt dob – ezért győződj meg r�
 
 A program futtatása után megtalálod az `output.png`‑t a megadott helyen. Megnyitva egy 800 × 600-as fehér vászon látható, amelyen a **Hello** szó félkövérrel, középre (vagy balra) igazítva jelenik meg (a HTML‑től függően). Íme egy gyors vizuális helyettesítő:
 
-![hogyan rendereljük a html példát](https://example.com/placeholder.png "hogyan rendereljük a html-t PNG-re az Aspose.Html segítségével")
-
 *Kép alt szöveg*: **hogyan rendereljük a html-t** – példakimeneti PNG, amelyet az Aspose.Html generált.
 
 ## Szélsőséges esetek és gyakori kérdések

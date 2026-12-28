@@ -186,8 +186,6 @@ for (int i = 1; i <= totalPages; i++) {
 
 Po spuštění programu byste měli vidět PNG soubor, který odráží první stránku EPUBu. Otevřete jej v libovolném prohlížeči obrázků – Windows Photos, macOS Preview nebo dokonce v webovém prohlížeči. Rozměry budou odpovídat velikosti viewportu definované v CSS EPUBu a text by měl být výběrný, pokud později spustíte OCR krok.
 
-![convert epub to png example output](https://example.com/images/epub-page1.png "convert epub to png example output")
-
 *Alt text:* **convert epub to png** ukázkový výstup zobrazující vykreslenou stránku e‑knihy.
 
 ---

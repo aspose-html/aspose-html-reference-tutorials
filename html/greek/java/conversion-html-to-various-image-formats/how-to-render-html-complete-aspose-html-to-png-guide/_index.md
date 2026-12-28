@@ -45,8 +45,6 @@ url: /el/java/conversion-html-to-various-image-formats/how-to-render-html-comple
 
 Καμία πρόσθετη native βιβλιοθήκη, κανένα Chrome headless, μόνο η Aspose που κάνει το σκληρό κομμάτι.
 
-![Διάγραμμα που δείχνει πώς να αποδώσετε HTML σε PNG χρησιμοποιώντας Aspose HTML for Java](https://example.com/diagram.png "Διάγραμμα ροής αποδόσης HTML σε PNG")
-
 *Κείμενο alt εικόνας: Διάγραμμα που δείχνει πώς να αποδώσετε HTML σε PNG χρησιμοποιώντας Aspose HTML for Java*
 
 ## Βήμα 1 – Φόρτωση του Εγγράφου HTML (Πώς να αποδώσετε HTML)

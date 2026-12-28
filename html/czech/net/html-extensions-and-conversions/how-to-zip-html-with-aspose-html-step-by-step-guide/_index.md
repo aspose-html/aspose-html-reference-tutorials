@@ -152,8 +152,6 @@ Když tento blok skončí, `output.zip` bude obsahovat:
 - `sample.html` (hlavní dokument)
 - Všechny odkazované obrázky, CSS soubory, JavaScript soubory atd., přičemž zachová jejich složkovou hierarchii.
 
-![příklad jak zkomprimovat html](https://example.com/placeholder.png "příklad jak zkomprimovat html")
-
 *Obrázek výše ilustruje strukturu složek uvnitř vytvořeného ZIP.*
 
 ---

@@ -174,8 +174,6 @@ public class JsDomManipulation {
 
 Wenn Sie `table.png` öffnen, sollten Sie etwas Ähnliches sehen:
 
-![Beispielausgabe convert html to png](https://example.com/assets/table.png "convert html to png – gerenderte Tabelle")
-
 Das Bild zeigt eine 5‑Zeilen‑Tabelle mit dem Muster „Row 1 – Odd“ … „Row 5 – Odd“, gestaltet mit dünnen Rahmen und Abstand.
 
 ## Häufige Stolperfallen und wie man sie vermeidet

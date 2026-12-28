@@ -66,8 +66,6 @@ Dans ce tutoriel, nous parcourrons un exemple complet et exécutable qui montre 
 
 ---
 
-![Diagramme montrant le flux d’enregistrement du HTML en zip](https://example.com/images/save-html-to-zip-diagram.png "exemple de diagramme d’enregistrement html en zip")
-
 ## Enregistrer du HTML en ZIP – Vue d’ensemble étape par étape
 
 Voici le plan à haut niveau. Chaque puce correspond à une section H2 ultérieure.

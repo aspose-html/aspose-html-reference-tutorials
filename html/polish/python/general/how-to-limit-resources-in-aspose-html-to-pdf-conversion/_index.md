@@ -230,8 +230,6 @@ Gotowy na kolejny krok? Spróbuj połączyć tę technikę z funkcjami **aspose 
 
 Masz trudną stronę HTML, która nadal zachowuje się nieprawidłowo? Zostaw komentarz poniżej, a pomożemy rozwiązać problem. Szczęśliwej konwersji! 
 
-![Diagram ilustrujący, jak ograniczyć zasoby podczas konwersji Aspose HTML do PDF](https://example.com/limit-resources-diagram.png "jak ograniczyć zasoby")
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz krok‑po‑kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.

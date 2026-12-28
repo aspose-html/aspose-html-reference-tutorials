@@ -79,8 +79,6 @@ url: /zh-hant/net/rendering-html-documents/render-html-to-image-in-c-complete-gu
 - 參考你所使用的 HTML 渲染函式庫（例如 **HtmlRenderer**、**HtmlAgilityPack**，或任何提供 `HtmlRenderer.Render` 的函式庫）。  
 - 已存在的 `HtmlDocument` 例項（我們假設它已從檔案或字串載入）。
 
-![渲染 HTML 為圖像範例](https://example.com/render-html-to-image.png "渲染 HTML 為圖像範例 – 乾淨的 PNG 快照，展示已樣式化的網頁")
-
 ## 第一步 – 設定圖像渲染選項（抗鋸齒）
 
 ### 為什麼抗鋸齒很重要

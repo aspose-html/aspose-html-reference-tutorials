@@ -39,8 +39,6 @@ A következő percekben a következőket fedjük le:
 
 Nincs szükség külső eszközökre, varázslatos „run‑it‑once” szkriptekre – csak tiszta Java, néhány sor, és egyértelmű magyarázat arra, *miért* fontos minden részlet.
 
-![Create fixed thread pool diagram](https://example.com/fixed-thread-pool.png "Create fixed thread pool diagram"){alt="Create fixed thread pool diagram"}
-
 ## 1. lépés: Fixed Thread Pool létrehozása párhuzamos feldolgozáshoz
 
 Az első dolog, amire szükségünk van, egy munkás szálkészlet, amely megegyezik a gép logikai magjainak számával. A `Runtime.getRuntime().availableProcessors()` használata garantálja, hogy ne terheljük túl a CPU‑t, ami valójában lassítana.

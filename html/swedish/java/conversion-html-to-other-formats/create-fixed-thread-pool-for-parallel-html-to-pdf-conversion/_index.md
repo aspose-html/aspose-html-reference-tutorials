@@ -35,8 +35,6 @@ Har du någonsin funderat på hur man **skapar en fast trådpool** som kan *konv
 * Ett snabbt knep för att **lägga till paragraf‑HTML** i varje dokument så att du kan se transformationen.  
 * De exakta stegen för att **spara HTML som PDF** och rensa upp trådpoolen.
 
-![Skapa fast trådpool diagram](https://example.com/fixed-thread-pool.png "Skapa fast trådpool diagram"){alt="Skapa fast trådpool diagram"}
-
 ## Steg 1: Skapa fast trådpool för parallell bearbetning
 
 Det första vi behöver är en pool av arbets‑trådar som matchar antalet logiska kärnor på maskinen. Genom att använda `Runtime.getRuntime().availableProcessors()` garanteras att vi inte överbelastar CPU:n, vilket faktiskt skulle sakta ner oss.

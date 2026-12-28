@@ -135,8 +135,6 @@ htmlDoc.Save(outputPath);
 
 Otevřete `styled.html` v libovolném prohlížeči. Měli byste vidět, že veškerý text je vykreslen **tučně a kurzívou** (pokud není přepsán konkrétnějším CSS). Pokud jste přidali pravidlo pro `h1`, jen tyto nadpisy zobrazí kombinovaný styl.
 
-![příklad stylování html](https://example.com/placeholder.png "příklad stylování html")
-
 *Alt text obrázku obsahuje hlavní klíčové slovo pro SEO.*
 
 ## Kompletní funkční příklad

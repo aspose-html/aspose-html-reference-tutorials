@@ -39,8 +39,6 @@ Dalam beberapa menit ke depan kami akan membahas:
 
 Tanpa alat eksternal, tanpa skrip “jalankan‑sekali” yang ajaib—hanya Java biasa, beberapa baris kode, dan penjelasan jelas tentang *mengapa* setiap bagian penting.
 
-![Buat diagram fixed thread pool](https://example.com/fixed-thread-pool.png "Buat diagram fixed thread pool"){alt="Buat diagram fixed thread pool"}
-
 ## Langkah 1: Buat Fixed Thread Pool untuk Pemrosesan Paralel
 
 Hal pertama yang kita perlukan adalah kumpulan thread pekerja yang jumlahnya sesuai dengan jumlah core logis pada mesin. Menggunakan `Runtime.getRuntime().availableProcessors()` menjamin kita tidak melakukan oversubscribe CPU, yang justru akan memperlambat proses.

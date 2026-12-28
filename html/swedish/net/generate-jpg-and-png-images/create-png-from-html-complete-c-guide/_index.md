@@ -154,8 +154,6 @@ foreach (var file in htmlFiles)
 **Q: Vad händer om min HTML refererar till fjärrteckensnitt?**  
 **A: Fjärrteckensnitt laddas ner automatiskt om du har internetåtkomst. För offline‑scenarier, bädda in teckensnitten via `@font-face` med en Base64‑data‑URI.**
 
-![Diagram som illustrerar flödet från HTML‑fil → Aspose.HTML‑renderingsmotor → PNG‑utdata](https://example.com/placeholder.png "Skapa PNG från HTML arbetsflödesdiagram")
-
 *Bildtext:* **Skapa PNG från HTML arbetsflödesdiagram**
 
 ## Sammanfattning

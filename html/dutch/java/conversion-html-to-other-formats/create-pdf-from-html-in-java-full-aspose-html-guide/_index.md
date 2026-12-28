@@ -221,8 +221,6 @@ Deze aanpassingen laten zien waarom **convert html to pdf** niet alleen een éé
 
 Hieronder staat een eenvoudig diagram dat de stroom van HTML‑bestand naar PDF‑bestand samenvat met behulp van Aspose.HTML.
 
-![Diagram dat de flow van HTML naar PDF toont](https://example.com/images/html-to-pdf-flow.png "Diagram dat de flow van HTML naar PDF toont")
-
 *Afbeeldings‑alt‑tekst:* **Diagram dat de flow van HTML naar PDF toont** – illustreert de stappen van het lezen van HTML, het verwerken van bronnen, en het schrijven van een PDF.
 
 ## Het resultaat testen

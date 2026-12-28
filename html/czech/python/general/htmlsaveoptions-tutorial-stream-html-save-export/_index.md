@@ -203,8 +203,6 @@ Měli byste vidět ✅ zprávu, jakmile operace skončí.
 
 ## Visual overview
 
-![diagram htmlsaveoptions tutorial](https://example.com/diagram.png "htmlsaveoptions tutorial")
-
 *Alt text:* **diagram htmlsaveoptions tutorial** – ilustruje tok od načtení velkého HTML souboru, přes aplikaci zpracování zdrojů, až po streamované uložení.
 
 ---

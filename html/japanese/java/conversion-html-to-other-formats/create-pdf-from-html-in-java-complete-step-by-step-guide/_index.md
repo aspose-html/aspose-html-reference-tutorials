@@ -241,6 +241,4 @@ Give it a try, experiment with different page settings, and let the library do t
 
 --- 
 
-![HTMLからPDFを作成の図](https://example.com/images/create-pdf-from-html.png "HTML → PDF 変換フローを示す図 – create pdf from html")
-
 *画像の代替テキスト: create pdf from html*

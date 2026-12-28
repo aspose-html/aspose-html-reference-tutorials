@@ -232,8 +232,6 @@ Kör den, titta på konsolen, och du har framgångsrikt **kört JavaScript från
 
 ## ## Bildillustration
 
-![Kör JavaScript från Java med anpassad user-agent exempel](https://example.com/images/run-js-from-java.png "Kör JavaScript från Java med anpassad user-agent exempel")
-
 *Diagrammet visar flödet: Java → Aspose.HTML `Window` → JavaScript‑exekvering → Resultat.*
 
 ---

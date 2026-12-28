@@ -44,8 +44,6 @@ url: /el/net/html-extensions-and-conversions/convert-html-to-zip-in-c-complete-g
 
 ---
 
-![Διάγραμμα που δείχνει τη διαδικασία μετατροπής html σε zip](https://example.com/convert-html-to-zip-diagram.png "μετατροπή html σε zip")
-
 *Η παραπάνω εικονογράφηση οπτικοποιεί τη ροή από ένα HTML έγγραφο στη μνήμη σε ένα αρχείο ZIP στο δίσκο.*
 
 ---

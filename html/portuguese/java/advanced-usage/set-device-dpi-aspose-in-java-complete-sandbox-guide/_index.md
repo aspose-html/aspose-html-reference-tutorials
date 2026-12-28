@@ -194,8 +194,6 @@ Pronto para o próximo passo? Tente renderizar uma página que use CSS Grid, ou 
 
 Se encontrar algum obstáculo, deixe um comentário abaixo ou consulte a documentação do Aspose.HTML for Java—embora tudo o que você precisa já esteja aqui. Boa codificação!  
 
-![diagrama do sandbox set device dpi aspose](https://example.com/images/set-device-dpi-aspose.png "Diagrama mostrando a configuração de DPI e viewport no sandbox Aspose.HTML")
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.

@@ -43,8 +43,6 @@ url: /zh-hant/java/creating-managing-html-documents/convert-markdown-to-html-in-
 
 不需要外部服務、也不需要 Web API——純粹使用 Java。如果你已在使用 Maven，就已經準備好；若使用 Gradle，相關片段位於指南底部。
 
-![Convert markdown to html process diagram](https://example.com/markdown-to-html.png "Convert markdown to html")  
-
 *圖片說明：將 markdown 轉換為 html 的流程圖*
 
 ## 步驟 1：安裝 Aspose HTML for Java – 能 **將 Markdown 轉換為 HTML** 的引擎

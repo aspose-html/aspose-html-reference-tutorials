@@ -178,8 +178,6 @@ Heading 2: Chapter 2 – Getting Started
 
 ## Bonus: Οπτική Επισκόπηση (Εικόνα)
 
-![διάγραμμα πώς να κάνετε ερώτημα html που δείχνει φόρτωση → CSS selector → εξαγωγή XPath](https://example.com/images/query-html-diagram.png "διάγραμμα πώς να κάνετε ερώτημα html")
-
 *Το alt text περιλαμβάνει τη βασική λέξη‑κλειδί, ικανοποιώντας το SEO για εικόνες.*
 
 ---

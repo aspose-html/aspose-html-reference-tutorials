@@ -262,8 +262,6 @@ Co dalej? Spróbuj zamienić element `title` na tag `<meta>`, albo rozbuduj skry
 
 Masz własny pomysł, którym chcesz się podzielić? zostaw komentarz poniżej i powodzenia w kodowaniu!  
 
-![Python script that finds an element by id and changes the HTML title](https://example.com/images/find-element-by-id.png "Python script finding element by id and changing HTML title")
-
 ## Co warto nauczyć się dalej?
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.

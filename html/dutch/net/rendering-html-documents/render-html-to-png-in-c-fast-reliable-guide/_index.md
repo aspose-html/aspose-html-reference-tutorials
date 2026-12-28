@@ -227,8 +227,6 @@ namespace HtmlToPngDemo
 
 Voer `dotnet run` uit en zie de console het succes bevestigen. Open `output.png`—je zou de exacte visuele weergave van `input.html` moeten zien.
 
-![render html naar png voorbeeld](https://example.com/render-html-to-png.png "Voorbeeld van render html naar png output")
-
 *Afbeeldings‑alt‑tekst:* **render html naar png voorbeeld** – toont de PNG die is gegenereerd vanuit een HTML‑bestand.
 
 ## Veelgestelde vragen

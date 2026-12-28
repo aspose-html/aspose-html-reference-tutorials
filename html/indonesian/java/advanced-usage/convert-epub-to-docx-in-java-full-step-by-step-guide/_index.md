@@ -60,8 +60,6 @@ Kami akan membahas semua yang Anda butuhkan: dependensi Maven yang diperlukan, c
 
 Itu saja. Tanpa alat PDF berat, tanpa otomasi Office, dan tanpa masalah lisensi—Aspose.HTML untuk Java menangani semua pekerjaan berat untuk Anda.
 
-![convert epub to docx example](https://example.com/convert-epub-to-docx.png "Screenshot of Java code converting EPUB to DOCX")
-
 *Alt text: contoh mengonversi epub ke docx yang menampilkan kode Java dan file output.*
 
 ## Mengonversi EPUB ke DOCX – Ikhtisar

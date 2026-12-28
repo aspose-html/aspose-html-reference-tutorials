@@ -257,8 +257,6 @@ A partir de aquí puedes ampliar el script: añadir más selectores, escribir re
 
 Si encontraste útil esta guía, siéntete libre de compartirla, darle una estrella al repositorio o dejar un comentario con tus propios casos de uso. ¡Feliz codificación!
 
-![how to use css example diagram](https://example.com/diagram.png "cómo usar css ejemplo")
-
 ---
 
 ## ¿Qué deberías aprender a continuación?

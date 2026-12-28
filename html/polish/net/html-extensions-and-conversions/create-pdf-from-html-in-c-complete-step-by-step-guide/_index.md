@@ -128,8 +128,6 @@ Otwórz plik w dowolnym przeglądarce PDF — Adobe Reader, Foxit, czy nawet w p
 
 ## Przegląd wizualny
 
-![Diagram przedstawiający przepływ tworzenia pdf z html – załaduj HTML, skonfiguruj renderowanie, zapisz jako PDF](https://example.com/images/pdf-from-html-workflow.png)
-
 *Alt text:* **diagram przepływu tworzenia pdf z html**
 
 ## Podsumowanie

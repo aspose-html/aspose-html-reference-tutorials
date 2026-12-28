@@ -32,8 +32,6 @@ Ebben az útmutatóban egy élő URL-t fogunk felhasználni, rendereljük PNG f�
 
 > **Pro tipp:** Ha csak egy gyors bélyegképre van szükséged, a DPI-t hagyhatod 96 DPI‑n (a legtöbb képernyő alapértelmezett értéke). Nyomtatásra kész anyagok esetén emeld 300 DPI‑ra vagy magasabbra.
 
-![hogyan állítsuk be a DPI példája](https://example.com/images/how-to-set-dpi.png "hogyan állítsuk be a DPI példája")
-
 ## Amire szükséged lesz
 
 - **Java 17** (vagy bármely friss JDK).  

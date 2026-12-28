@@ -301,7 +301,6 @@ Prova det, experimentera med dina egna markdown‑varianter, och låt de generer
 
 *Lycklig kodning!*
 
-![exempel på hur man genererar pdf](https://example.com/images/pdf-generation-diagram.png "Diagram som visar markdown → HTML → PDF-flöde")
 [exempel på hur man genererar pdf](https://example.com/images/pdf-generation-diagram.png "Diagram som visar markdown → HTML → PDF-flöde")
 
 ## Vanliga frågor

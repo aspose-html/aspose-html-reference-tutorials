@@ -140,8 +140,6 @@ public class HtmlToMhtml {
 
 > **예상 출력:** 프로그램을 실행하면 `output` 폴더 안에 `sample.mhtml` 파일이 생성됩니다. Chrome, Edge, Firefox 등 브라우저에서 열면 저장 당시 HTML과 동일하게 표시됩니다.
 
-![HTML을 MHTML로 변환 예시 다이어그램](https://example.com/convert-html-to-mhtml-diagram.png "HTML 파일에서 MHTML 출력으로 흐르는 과정을 보여주는 다이어그램")
-
 ---
 
 ## HTML 변환 – 환경 설정 방법

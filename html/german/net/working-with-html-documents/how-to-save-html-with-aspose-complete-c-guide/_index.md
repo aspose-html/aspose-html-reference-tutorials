@@ -235,8 +235,6 @@ Führen Sie es aus, und Sie sehen das gesamte HTML‑Paket in der Konsole. Erset
 
 ## Bildliche Darstellung
 
-![how to save html example](https://example.com/placeholder-image.png)
-
 *Alt‑Text:* **Beispiel zum Speichern von HTML** – visualisiert den Memory‑Stream, der HTML + Ressourcen enthält.
 
 ---

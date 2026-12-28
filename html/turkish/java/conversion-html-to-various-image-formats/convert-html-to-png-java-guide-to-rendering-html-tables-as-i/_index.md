@@ -172,8 +172,6 @@ public class JsDomManipulation {
 
 When you open `table.png`, you should see something like this:
 
-![html'yi png'ye dönüştür örnek çıktısı](https://example.com/assets/table.png "html'yi png'ye dönüştür – render edilmiş tablo")
-
 ## Yaygın tuzaklar ve nasıl önlenir
 
 | Sorun | Neden oluşur | Çözüm |

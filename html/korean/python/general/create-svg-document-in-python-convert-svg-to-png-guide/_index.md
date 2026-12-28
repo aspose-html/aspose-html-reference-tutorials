@@ -195,8 +195,6 @@ print("Custom rectangle PNG created.")
 
 특이한 SVG 때문에 어려움을 겪고 있나요? 댓글로 알려 주세요, 함께 문제를 해결해 봅시다. 즐거운 코딩 되시고, 벡터를 선명한 PNG로 변환하는 재미를 만끽하세요! 
 
-![Diagram showing create SVG document workflow](https://example.com/images/svg-to-png-workflow.png "Diagram showing create SVG document workflow")
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.

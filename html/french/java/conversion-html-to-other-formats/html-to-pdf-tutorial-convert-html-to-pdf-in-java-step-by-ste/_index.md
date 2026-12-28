@@ -74,8 +74,6 @@ Dans les sections suivantes, nous parcourrons :
 
 C’est tout. Pas de Docker, pas de Chrome headless, pas de gymnastique avec PDF‑box.
 
-![Capture d’écran du PDF généré à partir du tutoriel html to pdf](https://example.com/assets/html-to-pdf-result.png "Aperçu du résultat du tutoriel html to pdf")
-
 ## Étape 1 – Ajouter Aspose.HTML à votre projet
 
 Tout d’abord, indiquez à Maven où récupérer les bibliothèques Aspose. Ouvrez votre `pom.xml` et insérez la dépendance suivante dans le bloc `<dependencies>` :

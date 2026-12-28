@@ -202,8 +202,6 @@ Artık oluşturulan `.svg` dosyalarından herhangi birini Inkscape, Illustrator 
 
 Aşağıda, veri akışının (kaynak HTML dosyasından disk üzerindeki bireysel SVG dosyalarına) hızlı bir diyagramı yer alıyor.
 
-![HTML'den SVG çıkarma süreci diyagramı](https://example.com/diagram.png "HTML'den SVG çıkarma iş akışı")
-
 *Alt metin: Python ve Aspose.HTML kullanarak HTML'den SVG çıkarma sürecini gösteren diyagram.*
 
 ## Çözümü Genişletmek

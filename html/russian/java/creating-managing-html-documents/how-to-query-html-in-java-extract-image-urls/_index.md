@@ -32,8 +32,6 @@ url: /ru/java/creating-managing-html-documents/how-to-query-html-in-java-extract
 
 Мы будем использовать Aspose.HTML for Java, но концепции — XPath, CSS‑селекторы и перебор `NodeList` — применимы к любой библиотеке DOM. К концу этого руководства вы будете уверенно знать **как извлекать изображения**, как **перебирать NodeList Java**, и у вас будет готовый фрагмент кода, который можно сразу вставить в проект.
 
-![Как выполнять запросы к HTML в Java пример](https://example.com/placeholder.png "Как выполнять запросы к HTML в Java")
-
 ---
 
 ## Что вы узнаете

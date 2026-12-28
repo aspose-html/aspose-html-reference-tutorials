@@ -223,8 +223,6 @@ Bu ince ayarlar, **convert html to pdf**'nin sadece tek satır bir işlem olmad�
 
 Aşağıda, Aspose.HTML kullanarak HTML dosyasından PDF dosyasına akışı özetleyen basit bir diyagram yer alıyor.
 
-![HTML'den PDF oluşturma akışını gösteren diyagram](https://example.com/images/html-to-pdf-flow.png "HTML'den PDF oluşturma akışını gösteren diyagram")
-
 *Görsel alt metni:* **HTML'den PDF oluşturma akışını gösteren diyagram** – HTML'yi okuma, kaynakları işleme ve PDF'yi yazma adımlarını gösterir.
 
 ## Sonucun Test Edilmesi

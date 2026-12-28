@@ -190,8 +190,6 @@ A: Použijte `PdfConversionOptions.setPdfACompliance(PdfACompliance.PdfA_1b)` p�
 
 ## Vizualní přehled
 
-![diagram ukazující příklad komprese pdf](https://example.com/images/compress-pdf-diagram.png "Diagram ukazující konverzní pipeline od HTML → Sandbox (vlastní obrazovka) → PDF možnosti (komprese) → Výstupní PDF")
-
 *Alt text obsahuje primární klíčové slovo pro splnění SEO požadavků.*
 
 ## Závěr

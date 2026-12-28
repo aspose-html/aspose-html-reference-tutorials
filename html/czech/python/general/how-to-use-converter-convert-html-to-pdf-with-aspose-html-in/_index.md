@@ -173,8 +173,6 @@ for html_file in source_dir.glob("*.html"):
 
 ## Obrázek: Diagram Jak používat převodník
 
-![jak používat převodník příklad diagram](https://example.com/images/how-to-use-converter.png "jak používat převodník")
-
 *Alt text:* **jak používat převodník** – vizuální tok od načtení HTML po uložení PDF.
 
 ## Často kladené otázky

@@ -300,7 +300,6 @@ PDF generated – output/sample-document.pdf
 
 *Happy coding!*
 
-![how to generate pdf example](https://example.com/images/pdf-generation-diagram.png "Diagram showing markdown → HTML → PDF flow")
 [how to generate pdf example](https://example.com/images/pdf-generation-diagram.png "Diagram showing markdown → HTML → PDF flow")
 
 ## คำถามที่พบบ่อย

@@ -46,8 +46,6 @@ Pokud je už máte, skvělé – pojďme dál. Pokud ne, stačí přidat násled
 
 > **Tip:** Aspose nabízí bezplatnou zkušební licenci; později můžete komerční klíč nahradit bez změny kódu.
 
-![Jak nastavit offset při převodu HTML na Markdown](https://example.com/placeholder-image.png "jak nastavit offset")
-
 ## Jak nastavit offset v procesu převodu
 
 Primárním místem, kde můžete řídit úrovně nadpisů, je objekt `MarkdownSaveOptions`. Jeho metoda `setHeadingLevelOffset(int)` vám umožní posunout každý nadpis nahoru nebo dolů o zadanou hodnotu. Chcete, aby všechny značky `<h1>` se v Markdownu staly `##`? Předávejte `1` jako offset.

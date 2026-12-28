@@ -42,8 +42,6 @@ Wir streuen außerdem die anderen Schlagwörter ein, nach denen Sie vielleicht s
 
 Das war’s – keine zusätzlichen Services, keine Cloud‑APIs, nur eine einzige Bibliothek und ein paar Zeilen C#.
 
-![Beispiel für HTML-Dokument in C#](https://example.com/placeholder.png "Beispiel für HTML-Dokument in C#")
-
 *(Bild‑Alt‑Text: Beispiel für HTML‑Dokument in C# – zeigt einen einfachen Absatz, der als PNG gerendert wurde)*
 
 ## Schritt 1 – Ein HTML‑Dokument in C# erstellen

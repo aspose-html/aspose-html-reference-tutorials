@@ -143,8 +143,6 @@ Po uruchomieniu programu znajdziesz `output.pdf` obok pliku wykonywalnego. Otwó
 
 ### Oczekiwany wynik
 
-![przykładowy wynik pdf z html](https://example.com/images/pdf-output.png "przykładowy wynik pdf z html")
-
 *Zrzut ekranu pokazuje wygenerowany PDF z nagłówkiem „Hello, Aspose!” wyświetlonym wyraźnie dzięki podpowiedziom tekstowym.*
 
 ---

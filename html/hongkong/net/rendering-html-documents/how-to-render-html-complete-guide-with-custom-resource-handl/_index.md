@@ -140,8 +140,6 @@ File.WriteAllBytes("demo.png", pngStream.ToArray());
 
 你會得到一個 `demo.png`，大致長這樣：
 
-![如何渲染 HTML 輸出範例](https://example.com/assets/render-html-output.png "如何渲染 HTML 輸出範例")
-
 *Alt text:* **如何渲染 HTML 輸出範例** – 一個顯示已渲染 HTML 片段的微型位圖。
 
 ---

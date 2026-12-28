@@ -208,8 +208,6 @@ Mi a következő lépés? Próbálj ki különböző oldalformátumokat, példá
 
 Boldog kódolást, és legyenek a PDF‑eid mindig úgy, ahogy elképzelted! 
 
-![How to embed fonts in PDF conversion](https://example.com/images/embed-fonts.png "How to embed fonts in PDF conversion")
-
 ---
 
 **Utoljára frissítve:** 2026-04-12  

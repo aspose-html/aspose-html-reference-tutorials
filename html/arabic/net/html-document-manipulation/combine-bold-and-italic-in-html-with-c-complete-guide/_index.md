@@ -35,8 +35,6 @@ url: /ar/net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-c
 
 لا توجد تبعيات أخرى. إذا كان لديك مشروع بالفعل، فقط أضف حزمة NuGet وستكون جاهزًا.
 
-![Screenshot showing combined bold and italic text in a browser – combine bold and italic](https://example.com/combine-bold-italic.png)
-
 *نص بديل للصورة: دمج الخط العريض والمائل*
 
 ## الخطوة 1: تحميل مقطع HTML وإنشاء مستند

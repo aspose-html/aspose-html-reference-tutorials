@@ -42,7 +42,6 @@ Kami juga akan menyelipkan kata kunci lain yang mungkin Anda cari—**convert HT
 
 Itu saja—tanpa layanan tambahan, tanpa API cloud, hanya satu pustaka dan beberapa baris C#.
 
-![Contoh membuat dokumen HTML C#](https://example.com/placeholder.png "contoh membuat dokumen html c#")
 *(Teks alt gambar: contoh membuat dokumen html c# – menampilkan paragraf sederhana yang dirender sebagai PNG)*
 
 ## Langkah 1 – Buat Dokumen HTML di C#

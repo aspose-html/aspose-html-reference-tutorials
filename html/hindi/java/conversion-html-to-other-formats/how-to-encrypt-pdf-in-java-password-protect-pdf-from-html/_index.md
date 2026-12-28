@@ -168,8 +168,6 @@ Converter.convertDocument(
 
 ### Visual Overview
 
-![how to encrypt pdf diagram](https://example.com/images/pdf-encryption.png "how to encrypt pdf diagram")
-
 *डायग्राम फ्लो को दर्शाता है: HTML → Converter → PdfSaveOptions (with encryption) → Encrypted PDF.*
 
 ---

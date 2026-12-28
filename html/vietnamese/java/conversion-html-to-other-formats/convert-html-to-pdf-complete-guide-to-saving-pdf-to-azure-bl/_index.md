@@ -159,8 +159,6 @@ Nếu kích thước bằng 0, hãy kiểm tra lại đường dẫn HTML nguồ
 
 ---
 
-![chuyển đổi html sang pdf bằng Aspose và Azure Blob](https://example.com/images/convert-html-to-pdf-azure.png "chuyển đổi html sang pdf bằng Aspose và Azure Blob")
-
 *Văn bản thay thế hình ảnh:* **chuyển đổi html sang pdf bằng Aspose và Azure Blob**
 
 ---

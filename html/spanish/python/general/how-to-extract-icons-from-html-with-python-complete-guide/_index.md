@@ -63,8 +63,6 @@ Sin servicios externos—solo la biblioteca estándar y el popular paquete **Bea
 
 ---
 
-![Captura de pantalla que muestra un script Python extrayendo íconos – how to extract icons](https://example.com/images/extract-icons-python.png "how to extract icons")
-
 *Texto alternativo de la imagen: "how to extract icons using a Python script"*
 
 ## Requisitos previos

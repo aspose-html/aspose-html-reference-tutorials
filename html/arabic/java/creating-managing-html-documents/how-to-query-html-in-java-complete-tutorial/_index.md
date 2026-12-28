@@ -52,8 +52,6 @@ url: /ar/java/creating-managing-html-documents/how-to-query-html-in-java-complet
 - **عد العناصر في جافا** برمجيًا.  
 - نصائح، ومخاطر، وتنوعات لسيناريوهات العالم الحقيقي.
 
-![مثال على استعلام html](https://example.com/images/query-html.png "لقطة شاشة توضح كيفية استعلام html باستخدام جافا")
-
 ## كيفية استعلام HTML – تحميل المستند
 قبل أن تتمكن من طرح أي أسئلة، تحتاج إلى كائن مستند للاستجواب. تقوم فئة `HTMLDocument` في Aspose.HTML بالعمل الشاق.
 

@@ -173,8 +173,6 @@ PDF created with custom layout at YOUR_DIRECTORY/output.pdf
 * Enhetliga marginaler runt innehållet.
 * CSS tillämpad som om sidan skrevs ut (tack vare `setMediaType("print")`).
 
-![Exempel på konvertering av HTML till PDF](https://example.com/convert-html-to-pdf-output.png "exempel på konvertering av html till pdf")
-
 *Bildens alt‑text innehåller det primära nyckelordet för SEO.*
 
 ## Vanliga edge‑case & hur du hanterar dem

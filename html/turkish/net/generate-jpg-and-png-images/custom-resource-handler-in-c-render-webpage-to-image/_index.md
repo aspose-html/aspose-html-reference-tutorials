@@ -71,8 +71,6 @@ Bu rehberde C#'ta bir **custom resource handler** oluşturmayı, render seçenek
 
 Hepsi bu. Ek hizmetler, headless tarayıcılar yok, sadece saf .NET kodu.
 
-![Custom resource handler saving rendered resources](https://example.com/assets/custom-resource-handler.png "custom resource handler")
-
 ## Adım 1: Bir **Custom Resource Handler** Oluşturun
 
 İlk olarak ihtiyacınız olan, `ResourceHandler` sınıfından türetilen bir sınıftır. İşte sihrin gerçekleştiği yer: render'ın talep ettiği her resim, CSS dosyası veya yazı tipi, sizin işleyiciniz üzerinden yönlendirilir ve siz de nerede kaydedileceğine karar verirsiniz.

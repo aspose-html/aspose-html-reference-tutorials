@@ -165,8 +165,6 @@ foreach (var file in htmlFiles)
 **Q: Co jeśli mój HTML odwołuje się do zdalnych czcionek?**  
 **A:** Zdalne czcionki są pobierane automatycznie, jeśli masz dostęp do internetu. W scenariuszach offline osadź czcionki przy pomocy `@font-face` z danymi URI w formacie Base64.
 
-![Diagram ilustrujący przepływ od pliku HTML → silnika renderującego Aspose.HTML → wyjścia PNG](https://example.com/placeholder.png "Diagram przepływu tworzenia PNG z HTML")
-
 *Image alt text:* **Utwórz PNG z diagramem przepływu HTML**
 
 ---

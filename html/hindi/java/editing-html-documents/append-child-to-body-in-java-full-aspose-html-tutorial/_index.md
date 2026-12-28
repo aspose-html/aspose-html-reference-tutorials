@@ -136,8 +136,6 @@ HTML edited and saved.
 
 ध्यान दें नया `<p>` बंद `</body>` टैग से ठीक पहले आया है – यही **append child to body** प्रभाव है जिसे हमने हासिल किया।
 
-![Diagram showing a paragraph node being appended to the body element – append child to body](https://example.com/append-child-body.png "append child to body example")
-
 *Image alt text: **append child to body** illustration*
 
 ## सामान्य प्रश्न और संभावित समस्याएँ

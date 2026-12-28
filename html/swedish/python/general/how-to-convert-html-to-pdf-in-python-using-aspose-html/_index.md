@@ -207,8 +207,6 @@ Du har nu en komplett, produktionsklar lösning för att **konvertera HTML till 
 
 Nästa steg, utforska relaterade ämnen som **konvertera HTML‑dokument till PDF med anpassade sidhuvuden/sidfötter**, **bädda in PDF‑filer i e‑postbilagor**, eller **använda Aspose.HTML:s HTML‑till‑DOCX‑funktioner**. Experimentera med olika CSS‑layouter, stora datatabeller och dynamiska diagram för att se hur konvertern bevarar noggrannheten i olika typer av innehåll. Lycka till med kodningen!  
 
-![convert html to pdf example](https://example.com/convert-html-to-pdf.png){alt="convert html to pdf example"}
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.

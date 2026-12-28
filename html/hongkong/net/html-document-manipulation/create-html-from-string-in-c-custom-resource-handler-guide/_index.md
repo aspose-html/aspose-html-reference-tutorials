@@ -38,8 +38,6 @@ url: /zh-hant/net/html-document-manipulation/create-html-from-string-in-c-custom
 
 不需要外部服務、檔案 I/O，只有純 C# 程式碼，隨時可放入任何 Console 或 ASP.NET 專案。
 
-![Create HTML from string example](https://example.com/create-html-from-string.png "Create HTML from string example")
-
 *圖片說明：展示程式碼片段與主控台輸出的「從字串建立 HTML」範例。*
 
 ## 前置條件

@@ -35,8 +35,6 @@ url: /zh/java/message-handling-networking/set-custom-user-agent-in-java-load-web
 
 就是这样——无需额外服务器、无需无头浏览器，只需几行简洁的 Java 代码。
 
-![设置自定义用户代理示例](https://example.com/image.png "在 Java 沙箱中设置自定义用户代理")
-
 ## 第一步：配置沙箱 – 设置自定义用户代理的地方
 
 沙箱是一个轻量级、隔离的环境，模拟浏览器行为。首先我们创建一个 `SandboxOptions` 对象，并指定我们想要的屏幕尺寸和 *User‑Agent* 字符串。

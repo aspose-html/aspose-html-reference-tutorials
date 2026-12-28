@@ -153,8 +153,6 @@ Saat blok ini selesai, `output.zip` akan berisi:
 - `sample.html` (dokumen utama)  
 - Semua gambar, file CSS, file JavaScript, dll. yang direferensikan, dengan hierarki folder tetap terjaga.
 
-![how to zip html example](https://example.com/placeholder.png "how to zip html example")
-
 *Gambar di atas menggambarkan struktur folder di dalam ZIP yang dihasilkan.*
 
 ---

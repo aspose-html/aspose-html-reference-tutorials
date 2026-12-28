@@ -198,8 +198,6 @@ Você verá a mensagem no console confirmando o sucesso, e o PNG estará onde vo
 
 ## Captura de Tela do Resultado Esperado
 
-![resultado da renderização de html](https://example.com/output-screenshot.png "Captura de tela do arquivo PNG renderizado – como renderizar html")
-
 *A imagem acima mostra uma saída típica ao renderizar uma página HTML simples.*
 
 ---

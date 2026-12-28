@@ -247,8 +247,6 @@ Bunları deneyin, ve Aspose.HTML'in herhangi bir HTML manipülasyon görevinde n
 
 Kodlamanın tadını çıkarın! 🚀
 
-![Stil verilmiş paragraf örneği – paragraf stilini değiştir](https://example.com/images/change-paragraph-style.png "paragraf stilini değiştir örneği")
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım‑adım açıklamalar içeren tam çalışan kod örnekleri sunar.

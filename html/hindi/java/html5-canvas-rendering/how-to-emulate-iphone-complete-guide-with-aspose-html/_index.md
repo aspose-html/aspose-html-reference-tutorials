@@ -41,8 +41,6 @@ Aspose.HTML के अलावा कोई बाहरी लाइब्र�
 
 ---
 
-![how to emulate iphone screenshot](https://example.com/images/iphone-emulation.png "how to emulate iphone using Aspose.HTML sandbox")
-
 ## iPhone को Aspose.HTML Sandbox के साथ एम्यूलेट कैसे करें
 
 पहली चीज़ जो हमें चाहिए वह है एक `Screen` जो iPhone के भौतिक आयाम *और* उसकी पिक्सेल घनत्व को दर्शाता है। यह **iPhone को सटीक रूप से एम्यूलेट करने** का मूल है।

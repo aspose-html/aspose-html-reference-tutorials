@@ -229,8 +229,6 @@ Ya, tetapi ingat untuk membuang stream (`using` statements) agar tidak terjadi k
 
 ## Gambaran Visual
 
-![Diagram yang menggambarkan alur kerja tutorial html ke gambar – memuat HTML, mengonfigurasi opsi, merender, dan menyimpan PNG](https://example.com/placeholder.png "diagram tutorial html ke gambar")
-
 *Gambar di atas menggambarkan proses end‑to‑end yang dijelaskan dalam tutorial ini.*
 
 ## Kesimpulan

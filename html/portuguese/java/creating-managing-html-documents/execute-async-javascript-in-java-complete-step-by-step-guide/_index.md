@@ -211,8 +211,6 @@ public class JsExecution {
 
 ## Visão geral visual  
 
-![execute async javascript result screenshot](https://example.com/placeholder.png "execute async javascript console output")
-
 *Texto alternativo da imagem:* **execute async javascript** console output mostrando o título obtido.
 
 ---

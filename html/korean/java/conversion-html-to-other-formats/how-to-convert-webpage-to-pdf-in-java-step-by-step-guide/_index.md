@@ -56,8 +56,6 @@ url: /ko/java/conversion-html-to-other-formats/how-to-convert-webpage-to-pdf-in-
 
 ---
 
-![웹 페이지를 PDF로 변환하는 예시](https://example.com/images/convert-webpage-to-pdf.png "Aspose.HTML을 사용해 Java에서 웹 페이지를 PDF로 변환하는 일러스트레이션")
-
 ## 1단계 – 렌더링 샌드박스 설정 (Primary Keyword in Action)
 
 실제 웹 페이지를 변환할 때, 렌더링 엔진은 뷰포트 크기, 디바이스 픽셀 비율 및 기타 환경 정보를 알아야 합니다. 샌드박스가 없으면 내용이 잘리거나 이미지가 누락될 수 있습니다.

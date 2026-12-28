@@ -35,8 +35,6 @@ url: /ar/java/advanced-usage/java-multithreading-tutorial-run-tasks-parallel-wit
 
 ---
 
-![مخطط درس تعدد الخيوط في Java يُظهر مجموعة خيوط تُغذّي المهام](https://example.com/images/java-multithreading-tutorial.png "مخطط درس تعدد الخيوط في Java يُظهر مجموعة خيوط تُغذّي المهام")
-
 ## java multithreading tutorial – Set Up a Fixed Thread Pool
 
 **fixed thread pool** يحدّ عدد الخيوط التي تعمل في وقت واحد، مما يمنع تطبيقك من إنشاء الكثير من خيوط نظام التشغيل وإستهلاك الموارد. هنا ننشئ مجموعة بأربعة عمال:

@@ -307,8 +307,6 @@ Bunu deneyin, havuz boyutunu ayarlayın veya ekstra temizlik kuralları ekleyin�
 
 ---
 
-![Sabit iş parçacığı havuzu java illüstrasyonu](https://example.com/fixed-thread-pool-java.png "Sabit iş parçacığı havuzu java")
-
 [Sabit iş parçacığı havuzu java illüstrasyonu](https://example.com/fixed-thread-pool-java.png "Sabit iş parçacığı havuzu java")
 
 **Son Güncelleme:** 2026-06-24  

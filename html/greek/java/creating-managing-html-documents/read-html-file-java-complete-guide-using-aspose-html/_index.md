@@ -248,8 +248,6 @@ public class CssSelectorDemo {
 
 ## 🎨 Οπτική Επισκόπηση
 
-![Read HTML file Java – DOM extraction flowchart](https://example.com/images/read-html-java-diagram.png "Read HTML file Java – step-by-step flow")
-
 *Alt text:* **read html file java** διάγραμμα ροής που δείχνει τα βήματα φόρτωσης, ερώτησης και εξαγωγής χαρακτηριστικού.
 
 ## Συμπέρασμα

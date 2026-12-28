@@ -224,8 +224,6 @@ Ezek a finomhangolások azt mutatják, hogy a **convert html to pdf** nem csak e
 
 Az alábbi egyszerű diagram összefoglalja a HTML fájlból PDF fájlba történő átalakítás folyamatát az Aspose.HTML használatával.
 
-![Diagram showing create pdf from html flow](https://example.com/images/html-to-pdf-flow.png "Diagram showing create pdf from html flow")
-
 *Kép alternatív szöveg:* **Diagram showing create pdf from html flow** – bemutatja a HTML olvasásának, az erőforrások feldolgozásának és a PDF írásának lépéseit.
 
 ## Az eredmény tesztelése

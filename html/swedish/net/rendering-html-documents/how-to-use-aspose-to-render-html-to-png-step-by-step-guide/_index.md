@@ -41,8 +41,6 @@ Den goda nyheten är att Aspose.HTML gör hela processen till en barnlek. I den 
 
 Det är allt—inga externa webbläsare, inga tunga renderingsmotorer. Är du redo? Så kör vi igång.
 
-![hur du använder aspose renderingsexempel](https://example.com/placeholder.png "hur du använder aspose renderingsexempel")
-
 ## Steg 1 – Installera Aspose.HTML NuGet‑paketet
 
 Först och främst. Öppna ditt projekts terminal och kör:

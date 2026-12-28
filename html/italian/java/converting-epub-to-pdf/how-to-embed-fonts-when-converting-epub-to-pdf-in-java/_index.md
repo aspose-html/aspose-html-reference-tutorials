@@ -210,8 +210,6 @@ Prossimi passi? Prova formati di pagina diversi come **A4** o una dimensione per
 
 Buona programmazione, e che i tuoi PDF siano sempre esattamente come li desideri! 
 
-![Come incorporare i font nella conversione PDF](https://example.com/images/embed-fonts.png "Come incorporare i font nella conversione PDF")
-
 ---
 
 **Ultimo aggiornamento:** 2026-04-12  

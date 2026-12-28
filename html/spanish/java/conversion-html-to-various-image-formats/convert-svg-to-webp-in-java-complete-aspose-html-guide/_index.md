@@ -39,8 +39,6 @@ Eso es todo—sin herramientas de procesamiento de imágenes adicionales, sin bi
 
 ---
 
-![ejemplo de conversión de svg a webp](https://example.com/placeholder.png "ejemplo de conversión de svg a webp")
-
 *La imagen anterior ilustra una canalización típica de conversión SVG → WebP.*
 
 ## Paso 1: Añadir Aspose.HTML a tu compilación

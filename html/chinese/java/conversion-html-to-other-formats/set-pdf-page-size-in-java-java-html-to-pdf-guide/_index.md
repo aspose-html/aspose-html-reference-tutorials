@@ -212,5 +212,3 @@ public class AdvancedConvert {
 - **Set A4 Page Size** – 深入研究发票或收据等自定义页面尺寸的实现细节。  
 
 如果遇到任何问题，欢迎在下方留言。祝编码愉快，尽情享受完美尺寸的 PDF 吧！
-
-![设置 PDF 页面尺寸示例](https://example.com/images/set-pdf-page-size.png "设置 PDF 页面尺寸")

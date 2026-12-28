@@ -232,8 +232,6 @@ Run it, watch the console, and you’ve successfully **run JavaScript from Java*
 
 ## ## ภาพประกอบ
 
-![ตัวอย่างการเรียกใช้ JavaScript จาก Java ด้วย custom user-agent](https://example.com/images/run-js-from-java.png "ตัวอย่างการเรียกใช้ JavaScript จาก Java ด้วย custom user-agent")
-
 *แผนภาพแสดงกระบวนการ: Java → Aspose.HTML `Window` → การดำเนินการ JavaScript → ผลลัพธ์.*
 
 ---

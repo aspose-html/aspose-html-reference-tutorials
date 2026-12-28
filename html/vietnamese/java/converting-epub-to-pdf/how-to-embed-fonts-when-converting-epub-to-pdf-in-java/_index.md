@@ -207,8 +207,6 @@ Bước tiếp theo? Thử các định dạng trang khác như **A4** hoặc k�
 
 Chúc lập trình vui vẻ, và mong các PDF của bạn luôn trông đúng như mong muốn! 
 
-![Cách nhúng phông chữ trong chuyển đổi PDF](https://example.com/images/embed-fonts.png "Cách nhúng phông chữ trong chuyển đổi PDF")
-
 ---
 
 **Cập nhật lần cuối:** 2026-04-12  

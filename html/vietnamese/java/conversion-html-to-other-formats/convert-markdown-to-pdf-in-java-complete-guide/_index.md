@@ -201,8 +201,6 @@ Nếu bạn đã có một trang HTML (có thể được tạo bởi một dị
 
 ## Tổng quan trực quan  
 
-![Sơ đồ quy trình chuyển markdown sang pdf – tệp markdown → chuỗi HTML → tệp PDF](https://example.com/markdown-to-pdf-flow.png)
-
 *Văn bản thay thế:* **convert markdown to pdf** sơ đồ quy trình
 
 *(Hình ảnh chỉ mang tính minh họa; thay thế URL bằng sơ đồ thực tế nếu xuất bản.)*

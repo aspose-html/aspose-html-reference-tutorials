@@ -248,5 +248,3 @@ Härifrån kan du utöka lösningen – lagra URL:erna i en lista, filtrera efte
 - **Lägg till enhetstester** med JUnit för att verifiera att ditt XPath‑uttryck returnerar förväntat antal länkar.
 
 Lycka till med kodningen, och låt inte namnrymder bromsa dig!  
-
-![Diagram som visar hur Java‑programmet läser en XHTML‑fil, tillämpar en namnrymd‑medveten XPath och skriver ut href‑värden – hur man läser xhtml‑fil](https://example.com/images/xhtml-read-diagram.png "hur man läser xhtml‑fil")

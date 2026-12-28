@@ -199,8 +199,6 @@ Accedili semplicemente come a un dizionario: `header['class']` o `header['href']
 
 ## Riepilogo visivo
 
-![esempio di come caricare html](https://example.com/placeholder-image.png "esempio di come caricare html")
-
 *Testo alternativo:* esempio di come caricare html – un diagramma che mostra il flusso dalla lettura del file all'estrazione del testo.
 
 ## Riepilogo

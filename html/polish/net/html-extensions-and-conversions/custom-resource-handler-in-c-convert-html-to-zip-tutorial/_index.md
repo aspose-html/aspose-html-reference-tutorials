@@ -217,5 +217,3 @@ Wzorzec skaluje się: zamień pamięciowy `MemoryStream` na strumień chmury (bl
 Gotowy na kolejny krok? Spróbuj osadzić CSS i obrazy w HTML, eksperymentuj z ładowaniem zdalnych zasobów lub zintegrować ten przepływ w Azure Function, która zwraca ZIP na żądanie. Szczęśliwego kodowania!
 
 *Obraz ilustrujący przepływ pracy niestandardowego obsługiwacza zasobów, zamieniającego HTML w plik ZIP.*
-
-![przepływ pracy niestandardowego obsługiwacza zasobów](https://example.com/placeholder-image.png "przepływ pracy niestandardowego obsługiwacza zasobów")

@@ -171,8 +171,6 @@ Acabamos de mostrar cómo **crear fuente en negrita cursiva** con Aspose.Html, *
 
 Siéntete libre de ajustar el ejemplo, incorporarlo a una canalización de generación web más grande, o compartir tus propias modificaciones en los comentarios. ¡Feliz codificación! 
 
-![Captura de pantalla que muestra el texto Arial en negrita‑cursiva creado por el tutorial – ejemplo de crear fuente en negrita cursiva](https://example.com/images/create-font-bold-italic.png "ejemplo de crear fuente en negrita cursiva")
-
 ## ¿Qué deberías aprender a continuación?
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

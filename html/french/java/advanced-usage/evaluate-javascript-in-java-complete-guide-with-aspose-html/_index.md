@@ -116,8 +116,6 @@ Enfin, nous démontrons **définir innerHTML JavaScript** en exécutant un extra
 
 ---
 
-![evaluate javascript in java example](https://example.com/images/eval-js-in-java.png)
-
 *Texte alternatif de l'image : exemple d'évaluation de javascript en java – montre une console Java affichant les résultats*
 
 ## Variations courantes et cas limites

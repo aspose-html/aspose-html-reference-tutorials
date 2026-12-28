@@ -174,8 +174,6 @@ if __name__ == "__main__":
 
 以下の図は、ドキュメントの読み込みからリソース処理、トリム結果の保存までのフローを示しています。
 
-![SaveOptionsの使用例](https://example.com/placeholder.png "SaveOptionsを使用してHTMLページをトリムする方法を示す図")
-
 *Alt text:* **SaveOptionsの使用例** – ロード、設定、保存の3ステッププロセスを示しています。
 
 ## Common Questions & Gotchas

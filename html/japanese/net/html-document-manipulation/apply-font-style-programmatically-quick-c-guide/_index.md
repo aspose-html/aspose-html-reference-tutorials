@@ -224,5 +224,3 @@ namespace FontStyleDemo
 この **text formatting tutorial** が役に立ったら、コメントを残すかご自身のバリエーションを共有してください。コーディングを楽しんで、UI が常に思い通りの見た目になることを願っています！
 
 ---
-
-![C# でラベルにフォントスタイルを適用する方法を示すスクリーンショット](https://example.com/images/apply-font-style.png

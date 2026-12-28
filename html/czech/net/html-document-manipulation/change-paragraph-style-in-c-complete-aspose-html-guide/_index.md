@@ -246,8 +246,6 @@ Vyzkoušejte je a rychle uvidíte, jak flexibilní může být Aspose.HTML pro j
 
 Šťastné programování! 🚀
 
-![Příklad stylovaného odstavce – změna stylu odstavce](https://example.com/images/change-paragraph-style.png "příklad změny stylu odstavce")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.

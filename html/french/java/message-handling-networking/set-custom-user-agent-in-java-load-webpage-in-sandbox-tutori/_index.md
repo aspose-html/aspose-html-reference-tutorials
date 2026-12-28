@@ -41,8 +41,6 @@ Dans ce tutoriel, nous parcourrons un exemple complet et exécutable qui montre 
 
 C’est tout—pas de serveurs supplémentaires, pas de navigateurs sans tête, juste quelques lignes de Java propre.
 
-![Exemple d'agent utilisateur personnalisé](https://example.com/image.png "agent utilisateur personnalisé en Java sandbox")
-
 ## Étape 1 : Configurer le bac à sable – l’endroit où vous **set custom user agent**
 
 Le bac à sable est un environnement léger et isolé qui imite un navigateur. Tout d'abord, nous créons un objet `SandboxOptions` et lui indiquons la taille d'écran et la chaîne *User‑Agent* que nous voulons.

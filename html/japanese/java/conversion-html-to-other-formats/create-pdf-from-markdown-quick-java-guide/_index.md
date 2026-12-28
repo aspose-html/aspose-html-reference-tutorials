@@ -36,8 +36,6 @@ Markdown から **PDF を作成** したいと思ったことはありません�
 
 以上です。重いフレームワークや Web サーバーは不要です。テキストエディタとターミナルさえあれば始められます。
 
-![Markdown から PDF を作成する例](https://example.com/create-pdf-from-markdown.png "markdown から pdf を作成")
-
 ## Step 1 – Add Aspose.HTML to Your Project
 
 まず、ビルドツールに Aspose.HTML ライブラリの取得を指示します。Maven を使用している場合は、`pom.xml` に以下を追加してください。

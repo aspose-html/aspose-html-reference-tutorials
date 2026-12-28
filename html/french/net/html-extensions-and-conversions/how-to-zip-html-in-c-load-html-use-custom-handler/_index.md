@@ -241,5 +241,3 @@ Nous avons couvert **comment zipper du HTML** en C# de bout en bout : charger 
 Prochaines étapes ? Essayez de compresser plusieurs pages dans une même archive, ou générez des PDF à la place des PNG en utilisant les options de rendu PDF de la bibliothèque. Vous pouvez également explorer le chiffrement du ZIP ou l’ajout d’un fichier manifeste pour le versionnage.
 
 Bon codage, et profitez de la simplicité d’empaqueter du contenu web avec C# ! 
-
-![Diagramme montrant le flux depuis le chargement du HTML, l’application d’un gestionnaire personnalisé, la compression, et le rendu en PNG](https://example.com/placeholder.png "diagramme d’exemple de comment zipper du html")

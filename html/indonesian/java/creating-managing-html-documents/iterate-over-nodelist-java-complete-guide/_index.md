@@ -124,8 +124,6 @@ https://example.com/page2
 
 ## Bonus – Ringkasan Visual
 
-![Diagram iterasi NodeList Java yang menunjukkan langkah pemuatan, pendaftaran namespace, querySelectorAll, dan iterasi](https://example.com/iterate-nodelist-java.png "Iterate over NodeList Java")
-
 *Alt text includes the primary keyword to satisfy SEO.*
 
 ---

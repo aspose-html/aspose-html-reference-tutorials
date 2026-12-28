@@ -231,8 +231,6 @@ Ejecuta el programa y verás todo el paquete HTML impreso en la consola. Reempla
 
 ## Ilustración de imagen
 
-![ejemplo de cómo guardar html](https://example.com/placeholder-image.png)
-
 *Texto alternativo:* **ejemplo de cómo guardar html** – visualiza el stream de memoria que contiene HTML + recursos.
 
 ---

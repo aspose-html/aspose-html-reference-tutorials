@@ -201,8 +201,6 @@ Se hai già una pagina HTML (forse generata da un servizio web) e devi solo **sa
 
 ## Panoramica visiva  
 
-![Diagramma di flusso del processo convert markdown to pdf – file markdown → stringa HTML → file PDF](https://example.com/markdown-to-pdf-flow.png)
-
 *Testo alternativo:* **convert markdown to pdf** diagramma di flusso del processo
 
 *(L'immagine è illustrativa; sostituisci l'URL con un diagramma reale se pubblichi.)*

@@ -186,8 +186,6 @@ class FontStyleDemo
 
 Ejecutar el programa producirá un archivo llamado `styled.pdf` en tu escritorio. Al abrirlo deberías ver una sola página con el texto **Hello, Aspose.HTML!** en Arial 24 px cursiva—exactamente lo que indica el CSS.
 
-![ejemplo de renderizar html a pdf](https://example.com/render-html-to-pdf.png "Captura de pantalla del PDF generado – renderizar html a pdf")
-
 ---
 
 ## Preguntas frecuentes y casos límite

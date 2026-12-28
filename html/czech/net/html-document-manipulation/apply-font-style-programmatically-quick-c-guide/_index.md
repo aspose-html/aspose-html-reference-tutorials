@@ -227,5 +227,3 @@ Co dál? Zkuste tento přístup spojit s nastavením řízeným uživatelem, neb
 Pokud se vám tento **návod na formátování textu** líbil, neváhejte zanechat komentář nebo sdílet své vlastní variace. Šťastné kódování a ať vaše UI vždy vypadá přesně tak, jak jste zamýšleli! 
 
 ---
-
-![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png

@@ -135,8 +135,6 @@ htmlDoc.Save(outputPath);
 
 Mở `styled.html` trong bất kỳ trình duyệt nào. Bạn sẽ thấy mọi đoạn văn bản được hiển thị **đậm và nghiêng** (trừ khi bị ghi đè bởi CSS cụ thể hơn). Nếu bạn thêm quy tắc cho `h1`, chỉ các tiêu đề đó sẽ hiển thị kiểu kết hợp.
 
-![ví dụ cách định dạng html](https://example.com/placeholder.png "ví dụ cách định dạng html")
-
 *Image alt text includes the primary keyword for SEO.*
 
 ## Ví dụ Hoạt động Đầy đủ

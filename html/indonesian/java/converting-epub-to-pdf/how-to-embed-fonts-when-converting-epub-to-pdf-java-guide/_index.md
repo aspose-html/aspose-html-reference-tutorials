@@ -181,8 +181,6 @@ Menjalankan program akan mencetak baris konfirmasi dan menghasilkan `output.pdf`
 
 ## Ringkasan visual
 
-![Diagram illustrating how to embed fonts during EPUB to PDF conversion](https://example.com/diagram-embed-fonts.png "How to embed fonts")
-
 *Gambar di atas menunjukkan alur: EPUB → HTMLDocument → PdfSaveOptions (embed fonts + margins) → Converter → PDF.*
 
 ---

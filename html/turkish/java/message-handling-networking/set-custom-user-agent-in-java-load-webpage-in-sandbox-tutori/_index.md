@@ -40,8 +40,6 @@ Bu öğreticide, **set user agent java** nasıl yapılır, iPhone taklit eden bi
 
 Hepsi bu—ekstra sunucular, headless tarayıcılar yok, sadece birkaç satır temiz Java.
 
-![Set custom user agent example](https://example.com/image.png "Java sandbox’ta özel kullanıcı aracısı ayarlama")
-
 ## Adım 1: Sandbox’ı yapılandırma – **set custom user agent**’ı belirlediğiniz yer
 
 Sandbox, tarayıcıyı taklit eden hafif ve izole bir ortamdır. İlk olarak bir `SandboxOptions` nesnesi oluşturur ve ona istediğimiz ekran boyutu ve *User‑Agent* dizesini belirtiriz.

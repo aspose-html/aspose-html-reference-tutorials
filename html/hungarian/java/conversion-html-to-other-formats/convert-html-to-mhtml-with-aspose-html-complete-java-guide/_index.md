@@ -138,8 +138,6 @@ public class HtmlToMhtml {
 
 > **Várható kimenet:** A program futtatása után megtalálod a `sample.mhtml` fájlt az `output` mappában. Ha egy böngészőben (Chrome, Edge vagy Firefox) megnyitod, pontosan úgy jeleníti meg az eredeti oldalt, ahogy a HTML mentésekor láttad.
 
-![HTML MHTML konvertálási példadiagram](https://example.com/convert-html-to-mhtml-diagram.png "Diagram, amely bemutatja az HTML fájlból az MHTML kimenetbe folyó áramlást")
-
 ---
 
 ## Hogyan konvertáljunk HTML‑t – A környezet előkészítése

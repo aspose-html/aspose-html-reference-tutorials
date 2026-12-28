@@ -196,8 +196,6 @@ public class JsExecution {
 
 ## Οπτική Επισκόπηση  
 
-![execute async javascript αποτέλεσμα screenshot](https://example.com/placeholder.png "execute async javascript έξοδος κονσόλας")
-
 *Image alt text:* **execute async javascript** έξοδος κονσόλας που εμφανίζει τον ανακτημένο τίτλο.
 
 ## Συμπέρασμα  

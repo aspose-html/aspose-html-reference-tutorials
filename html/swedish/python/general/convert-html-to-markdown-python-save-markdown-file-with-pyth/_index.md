@@ -134,8 +134,6 @@ Det är det klassiska resultatet av **convert html to markdown python** med Aspo
 
 ---
 
-![Diagram som visar flödet från HTML‑inmatning till Markdown‑utmatning – convert html to markdown python](https://example.com/convert-html-to-markdown-python.png "convert html to markdown python example")
-
 *Illustrationen ovan visualiserar transformations‑pipeline:n.*
 
 ## Alternativa bibliotek (När Aspose inte är ett alternativ)

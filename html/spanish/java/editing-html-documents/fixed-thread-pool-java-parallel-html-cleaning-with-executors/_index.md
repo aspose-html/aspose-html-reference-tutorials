@@ -307,8 +307,6 @@ Pru茅balo, ajusta el tama帽o del pool o a帽ade reglas de limpieza adicionales 鈥
 
 ---
 
-![Ilustraci贸n de fixed thread pool java](https://example.com/fixed-thread-pool-java.png "Ilustraci贸n de fixed thread pool java")
-
 [Ilustraci贸n de fixed thread pool java](https://example.com/fixed-thread-pool-java.png "Ilustraci贸n de fixed thread pool java")
 
 **脷ltima actualizaci贸n:** 2026-06-24  

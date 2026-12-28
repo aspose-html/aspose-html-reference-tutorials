@@ -231,8 +231,6 @@ Uruchom go, a zobaczysz cały pakiet HTML wypisany w konsoli. Zamień URL na dow
 
 ## Ilustracja obrazkowa
 
-![how to save html example](https://example.com/placeholder-image.png)
-
 *Alt text:* **how to save html example** – wizualizuje strumień pamięci zawierający HTML + zasoby.
 
 ---

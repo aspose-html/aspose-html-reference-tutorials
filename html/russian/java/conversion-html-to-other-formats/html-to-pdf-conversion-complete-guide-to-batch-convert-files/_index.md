@@ -217,8 +217,6 @@ Aspose.HTML по умолчанию пишет диагностические с
 
 ## Visual Overview
 
-![диаграмма пакетного преобразования html в pdf](https://example.com/batch-diagram.png "Диаграмма, показывающая, как задания html to pdf conversion, svg to png conversion и epub to docx conversion ставятся в очередь и обрабатываются вместе")
-
 *Текст альтернативного изображения:* **html to pdf conversion** диаграмма, иллюстрирующая обработку нескольких типов файлов за один запуск.
 
 ## Conclusion

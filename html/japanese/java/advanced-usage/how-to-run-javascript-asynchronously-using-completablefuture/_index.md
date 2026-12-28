@@ -148,7 +148,6 @@ public class JsAsyncDemo {
 > **`get()` を呼び出す理由:** 実際のアプリケーションでは他の場所で処理を続行することが多いでしょう。ここでは例を自立させるためにブロックしています。
 
 ## ビジュアル概要
-![CompletableFuture を使用した JavaScript の非同期実行フローを示す図](https://example.com/diagram.png "JavaScript の実行方法 – 非同期フロー")
 
 [CompletableFuture を使用した JavaScript の非同期実行フローの図](https://example.com/diagram.png "JavaScript の実行方法 – 非同期フロー")
 

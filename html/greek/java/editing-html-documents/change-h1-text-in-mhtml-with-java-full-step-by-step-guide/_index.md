@@ -200,8 +200,6 @@ for (int i = 0; i < htmlDoc.getElementsByTagName("h1").getLength(); i++) {
 
 ## Οπτική Επισκόπηση
 
-![change h1 text example](https://example.com/images/change-h1-text.png "Diagram showing before/after of h1 text in MHTML")
-
 *Image alt text: change h1 text example* – αυτή η εικόνα δείχνει την επικεφαλίδα πριν και μετά την εκτέλεση του κώδικα Java.
 
 ## Συμπεράσματα

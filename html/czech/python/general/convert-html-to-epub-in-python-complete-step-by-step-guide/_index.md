@@ -53,8 +53,6 @@ Na konci tohoto návodu budete mít připravený skript, který vezme jediný so
 
 ---
 
-![Conversion pipeline diagram](https://example.com/images/convert-html-epub.png "Diagram showing convert html to epub workflow")
-
 ## Co vytvoříte
 
 - **Load an HTML file in Python** pomocí vestavěných modulů `pathlib` a `io`.  

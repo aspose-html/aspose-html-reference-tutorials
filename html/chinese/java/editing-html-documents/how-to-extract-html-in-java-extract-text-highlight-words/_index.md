@@ -40,8 +40,6 @@ url: /zh/java/editing-html-documents/how-to-extract-html-in-java-extract-text-hi
 
 ---
 
-![how to extract html diagram](https://example.com/placeholder.png "how to extract html example")
-
 *图片说明：展示从加载到保存的工作流的 how to extract html 示例。*
 
 ## 如何提取 HTML – 加载文档

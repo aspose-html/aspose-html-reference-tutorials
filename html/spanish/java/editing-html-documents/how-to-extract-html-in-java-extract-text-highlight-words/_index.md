@@ -41,8 +41,6 @@ Al final de este tutorial tendrás un programa ejecutable que:
 
 ---
 
-![diagrama de cómo extraer html](https://example.com/placeholder.png "ejemplo de cómo extraer html")
-
 *Texto alternativo de la imagen: ejemplo de cómo extraer html que muestra el flujo de trabajo desde la carga hasta el guardado.*
 
 ## Cómo extraer HTML – Cargando el documento

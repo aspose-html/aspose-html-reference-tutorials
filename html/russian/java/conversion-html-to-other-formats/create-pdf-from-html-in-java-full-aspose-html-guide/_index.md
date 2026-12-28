@@ -224,8 +224,6 @@ pdfOptions.setPdfStandard(PdfStandard.PDF_A_1B);
 
 Ниже простая диаграмма, суммирующая поток от HTML‑файла к PDF‑файлу с использованием Aspose.HTML.
 
-![Diagram showing create pdf from html flow](https://example.com/images/html-to-pdf-flow.png "Diagram showing create pdf from html flow")
-
 *Image alt text:* **Diagram showing create pdf from html flow** – illustrates the steps of reading HTML, processing resources, and writing PDF.
 
 ## Тестирование результата

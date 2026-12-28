@@ -147,8 +147,6 @@ namespace AsposeHtmlToPdfDemo
 - **Wygląd:** Jednostronicowy PDF zawierający nagłówek i akapit. Tekst akapitu jest wyraźny, bez rozmycia antyaliasingu.  
 - **Wyjście w konsoli:** `PDF successfully created at: output/hinted.pdf`
 
-![Create PDF from HTML example](https://example.com/images/create-pdf-from-html.png "Create PDF from HTML – rendered output")
-
 *Tekst alternatywny obrazu:* **przykład tworzenia pdf z html** – pokazuje renderowany PDF z tekstem podpowiedziowym.
 
 ## Popraw jakość tekstu w PDF – Dlaczego hinting pomaga

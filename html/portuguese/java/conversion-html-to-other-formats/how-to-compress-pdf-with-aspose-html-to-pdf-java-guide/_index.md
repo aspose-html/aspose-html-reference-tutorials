@@ -189,8 +189,6 @@ R: Use `PdfConversionOptions.setPdfACompliance(PdfACompliance.PdfA_1b)` antes de
 
 ## Visão geral visual
 
-![how to compress pdf example diagram](https://example.com/images/compress-pdf-diagram.png "Diagram showing the conversion pipeline from HTML → Sandbox (custom screen) → PDF options (compress) → Output PDF")
-
 *Texto alternativo inclui a palavra‑chave principal para atender aos requisitos de SEO.*
 
 ## Conclusão

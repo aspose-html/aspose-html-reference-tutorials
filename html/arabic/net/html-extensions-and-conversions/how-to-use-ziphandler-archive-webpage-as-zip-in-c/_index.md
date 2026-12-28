@@ -68,8 +68,6 @@ url: /ar/net/html-extensions-and-conversions/how-to-use-ziphandler-archive-webpa
 
 هذا كل شيء. جاهز؟ لنبدأ.
 
-![مخطط يوضح كيفية استخدام ZipHandler لأرشفة صفحة ويب كملف zip](https://example.com/ziphandler-diagram.png "مخطط يوضح كيفية استخدام ZipHandler لأرشفة صفحة ويب كملف zip")
-
 ## كيفية استخدام ZipHandler: إعداد أرشيف ZIP
 
 أول شيء تحتاج إلى القيام به هو إنشاء نسخة من `ZipHandler`. فكر فيه كـ “حاوية” ستستقبل البيانات التي تقوم ببثها إليها. ستحدد له مسار ملف حيث سيعيش ملف `.zip` النهائي.

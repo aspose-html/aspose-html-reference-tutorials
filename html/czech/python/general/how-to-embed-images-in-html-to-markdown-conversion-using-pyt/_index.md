@@ -70,8 +70,6 @@ Vkládání obrázků jako Base64 odstraňuje závislosti na externích souborec
 
 Na konci tohoto průvodce budete schopni spustit skript, který vytvoří `embedded_images.md`, Markdown soubor, ve kterém je každý obrázek již vložen jako Base64 data URI.
 
-![Jak vložit obrázky při konverzi HTML do Markdown pomocí Pythonu](https://example.com/placeholder-image.png){.align-center width=600 alt="Snímek obrazovky ukazující, jak vložit obrázky při konverzi HTML do Markdown pomocí Pythonu"}
-
 ## Jak vložit obrázky při konverzi HTML do Markdown
 
 Jádrem procesu je nastavení **ResourceHandlingOptions**, aby Aspose.HTML vědělo, že má obrázky vložit místo toho, aby je kopírovalo jako samostatné soubory. Následující sekce rozdělují pracovní postup do přehledných, logických kroků.

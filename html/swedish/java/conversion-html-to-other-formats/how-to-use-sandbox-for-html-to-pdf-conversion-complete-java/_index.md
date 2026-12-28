@@ -153,8 +153,6 @@ Byt ut `YOUR_DIRECTORY` mot den absoluta eller relativa sökvägen där din HTML
 
 När programmet är klart hittar du `responsive.pdf` i `output`‑mappen. Öppna den med någon PDF‑visare så bör du se exakt samma layout som `responsive.html` har när den renderas på en virtuell skärm på 1280 × 800 med en hög‑DPI‑faktor på 2,0. Alla bilder, typsnitt och CSS‑media‑queries bör följa den **satta viewport‑storleken** och den **anpassade user‑agent** som vi definierade tidigare.
 
-![hur man använder sandbox exempel diagram](https://example.com/images/sandbox-diagram.png "hur man använder sandbox")
-
 *Bildtext:* hur man använder sandbox – diagram över sandbox‑arbetsflöde
 
 ## Steg 5 – Fullt fungerande exempel

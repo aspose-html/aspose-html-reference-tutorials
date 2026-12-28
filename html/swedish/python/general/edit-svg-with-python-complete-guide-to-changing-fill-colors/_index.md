@@ -225,8 +225,6 @@ Vad blir nästa steg? Prova att utöka funktionen för att ändra linjefärger, 
 
 Känn dig fri att experimentera, dela dina upptäckter, eller ställa frågor i kommentarerna. Lycka till med kodandet, och njut av den färgglada världen av programmatisk SVG-manipulation!
 
-![Redigera SVG med Python exempel](https://example.com/placeholder-image.png "Redigera SVG med Python exempel")
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.

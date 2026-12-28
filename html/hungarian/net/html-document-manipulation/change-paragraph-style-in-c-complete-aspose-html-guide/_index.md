@@ -260,8 +260,6 @@ Próbáld ki őket, és hamarosan látni fogod, mennyire rugalmas az Aspose.HTML
 
 Boldog kódolást! 🚀
 
-![Stílusos bekezdés példa – bekezdés stílusának módosítása](https://example.com/images/change-paragraph-style.png "bekezdés stílusának módosítása példa")
-
 ## Mit érdemes legközelebb megtanulni?
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.

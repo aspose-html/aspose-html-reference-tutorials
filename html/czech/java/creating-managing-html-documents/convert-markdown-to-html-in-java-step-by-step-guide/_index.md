@@ -235,5 +235,3 @@ Probrali jsme vše, co potřebujete k **convert markdown to html** v Javě: nač
 Jste připraveni na další výzvu? Zkuste tento převod propojit s exportérem do PDF, nebo postavte malý generátor statických stránek, který načte složku s Markdown soubory a vygeneruje připravený HTML web. Možnosti jsou neomezené — šťastné kódování!
 
 --- 
-
-![Diagram showing the flow from a Markdown file through Aspose.HTML to an HTML file – convert markdown to html process](https://example.com/convert-markdown-to-html-diagram.png "convert markdown to html diagram")

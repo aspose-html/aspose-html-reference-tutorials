@@ -42,8 +42,6 @@ Küçük bir HTML parçacığını net bir PNG dosyasına dönüştürmek için 
 
 Hepsi bu—harici tarayıcılar yok, ağır render motorları yok. Hazır mısınız? Hadi başlayalım.
 
-![aspose render örneği nasıl kullanılır](https://example.com/placeholder.png "aspose render örneği nasıl kullanılır")
-
 ## 1. Adım – Aspose.HTML NuGet Paketini Yükleyin
 
 İlk iş olarak, projenizin terminalini açın ve şu komutu çalıştırın:

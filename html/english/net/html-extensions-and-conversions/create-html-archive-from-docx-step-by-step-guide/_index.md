@@ -181,8 +181,6 @@ Open `document.html` in any browser and you’ll see a faithful visual replica o
 
 ---
 
-![Diagram illustrating the flow from DOCX to HTML archive to ZIP file](https://example.com/diagram-create-html-archive-from-docx.png "Create HTML archive from DOCX flow diagram")
-
 *Image alt text: "Diagram illustrating how to create HTML archive from DOCX and generate a ZIP file from a Word document."*
 
 ---

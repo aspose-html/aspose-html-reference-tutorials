@@ -297,7 +297,6 @@ PDF generated – output/sample-document.pdf
 
 *祝编码愉快！*
 
-![如何生成 pdf 示例](https://example.com/images/pdf-generation-diagram.png "展示 markdown → HTML → PDF 流程的图示")
 [如何生成 pdf 示例](https://example.com/images/pdf-generation-diagram.png "展示 markdown → HTML → PDF 流程的图示")
 
 ## 常见问题

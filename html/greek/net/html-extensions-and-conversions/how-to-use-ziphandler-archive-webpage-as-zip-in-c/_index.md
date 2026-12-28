@@ -71,8 +71,6 @@ url: /el/net/html-extensions-and-conversions/how-to-use-ziphandler-archive-webpa
 
 Αυτό είναι όλο. Είστε έτοιμοι; Ας ξεκινήσουμε.
 
-![Diagram illustrating how to use ZipHandler to archive a webpage as zip](https://example.com/ziphandler-diagram.png "Diagram showing how to use ZipHandler to archive a webpage as zip")
-
 ## Πώς να Χρησιμοποιήσετε το ZipHandler: Ρύθμιση του Αρχείου ZIP
 
 Το πρώτο πράγμα που πρέπει να κάνετε είναι να δημιουργήσετε μια παρουσία του `ZipHandler`. Σκεφτείτε το ως το “δοχείο” που θα λαμβάνει τα δεδομένα που θα ρέουν σε αυτό. Θα το δείξετε σε μια διαδρομή αρχείου όπου θα αποθηκευτεί το τελικό `.zip`.

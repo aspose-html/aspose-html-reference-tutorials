@@ -35,8 +35,6 @@ url: /zh/java/creating-managing-html-documents/how-to-use-queryselectorall-in-ja
 
 不需要事先了解 Aspose.HTML——只需基本的 Java 环境和一个用于测试的 HTML 文件。
 
-![如何在 Java 中使用 querySelectorAll 示例](https://example.com/images/queryselectorall-java.png "如何在 Java 中使用 querySelectorAll")
-
 ---
 
 ## 您需要的条件

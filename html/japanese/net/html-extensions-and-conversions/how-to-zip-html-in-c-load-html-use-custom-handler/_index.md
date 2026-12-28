@@ -235,5 +235,3 @@ C# で **HTML を ZIP 圧縮**する手順を最初から最後まで網羅し�
 次のステップは？複数ページを 1 つのアーカイブにまとめたり、PNG の代わりに PDF を生成したりしてみてください。ZIP に暗号化を施したり、バージョン管理用のマニフェストファイルを追加することも検討できます。
 
 Happy coding, and enjoy the simplicity of bundling web content with C#!
-
-![Diagram showing the flow from loading HTML, applying a custom handler, zipping, and rendering to PNG](https://example.com/placeholder.png "HTML を ZIP 圧縮し PNG にレンダリングするフロー図")

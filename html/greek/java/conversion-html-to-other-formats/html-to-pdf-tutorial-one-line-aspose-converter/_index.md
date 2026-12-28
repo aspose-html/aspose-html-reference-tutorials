@@ -221,8 +221,6 @@ PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 
 Ανοίξτε το PDF και θα δείτε το αποδομένο HTML ακριβώς όπως το σχεδιάσατε.
 
-![Διάγραμμα που απεικονίζει τη ροή από το αρχείο HTML στην έξοδο PDF στο tutorial html to pdf](https://example.com/diagram.png "Διάγραμμα tutorial HTML σε PDF")
-
 *Το κείμενο alt της εικόνας περιλαμβάνει τη βασική λέξη-κλειδί, ικανοποιώντας το SEO.*
 
 ## Συμπέρασμα

@@ -197,8 +197,6 @@ Můžete řetězec rozdělit podle čárek, oříznout závorky a parsovat čís
 
 ## Vizuální reference
 
-![Získání vypočteného stylu java výstup v konzoli ukazující barvu pozadí](https://example.com/images/get-computed-style-java.png "Získání vypočteného stylu java výstup v konzoli ukazující barvu pozadí")
-
 *Snímek obrazovky výše ilustruje výstup v konzoli, když je barva pozadí úspěšně získána.*
 
 ---

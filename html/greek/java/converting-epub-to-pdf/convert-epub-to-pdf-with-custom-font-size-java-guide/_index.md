@@ -174,8 +174,6 @@ styleElement.setTextContent(
 
 ## 🎨 Οπτική Επισκόπηση
 
-![Convert EPUB to PDF with larger base font size – Java illustration](https://example.com/convert-epub-to-pdf-diagram.png "convert epub to pdf")
-
 *Το διάγραμμα δείχνει τη ροή: φόρτωση EPUB → εισαγωγή CSS → μετατροπή → PDF με αυξημένη γραμματοσειρά.*
 
 ---

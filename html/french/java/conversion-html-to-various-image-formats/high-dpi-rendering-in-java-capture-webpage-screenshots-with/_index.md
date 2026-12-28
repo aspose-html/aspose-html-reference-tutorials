@@ -229,5 +229,3 @@ Nous avons couvert tout ce qu’il faut savoir pour réaliser du **rendu haute D
 N’hésitez pas à expérimenter — changez l’URL, modifiez le DPI, ou alternez les formats de sortie. Le même schéma fonctionne pour créer des miniatures, générer des PDF, ou même alimenter des pipelines d’apprentissage automatique.  
 
 Vous avez d’autres questions ? Laissez un commentaire, et bon codage !
-
-![high dpi rendering example](https://example.com/high-dpi-rendering.png "high dpi rendering example")

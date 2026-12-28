@@ -181,8 +181,6 @@ Ejecutar el programa imprimirá una línea de confirmación y producirá `output
 
 ## Resumen visual
 
-![Diagrama que ilustra cómo incrustar fuentes durante la conversión de EPUB a PDF](https://example.com/diagram-embed-fonts.png "Cómo incrustar fuentes")
-
 *La imagen anterior muestra el flujo: EPUB → HTMLDocument → PdfSaveOptions (incrustar fuentes + márgenes) → Converter → PDF.*
 
 ---

@@ -236,5 +236,3 @@ htmlDoc.save("article.html", options);
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να συνδυάσετε αυτή τη μετατροπή με έναν εξαγωγέα PDF, ή δημιουργήστε έναν μικρό στατικό δημιουργό ιστοσελίδων που διαβάζει έναν φάκελο αρχείων Markdown και παράγει μια έτοιμη για δημοσίευση ιστοσελίδα HTML. Ο ουρανός είναι το όριο—καλή προγραμματιστική!
 
 --- 
-
-![Διάγραμμα που δείχνει τη ροή από ένα αρχείο Markdown μέσω Aspose.HTML σε αρχείο HTML – διαδικασία convert markdown to html](https://example.com/convert-markdown-to-html-diagram.png "διάγραμμα convert markdown to html")

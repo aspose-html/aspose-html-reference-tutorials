@@ -131,8 +131,6 @@ System.out.println("HTML rendered to PNG at: " + outputPath);
 
 Запустите программу из IDE или через `java -cp ...` и посмотрите файл `output/cssGrid.png`. Вы должны увидеть прямоугольник 400 × 200 px с двумя цветными ячейками, помеченными «A» и «B», разделёнными 10‑пиксельным зазором, всё обрамлено тёмной линией.
 
-![пример отрисовки html в PNG](https://example.com/assets/cssGrid.png "Результат отрисовки HTML в PNG с помощью Aspose.HTML")
-
 *Alt text:* **пример отрисовки html** показывающий CSS Grid, отрендеренный в PNG.
 
 Если изображение выглядит некорректно — возможно, шрифты отсутствуют — рассмотрите возможность встраивания веб‑шрифтов в HTML или используйте `saveOptions.setFontEmbeddingMode(FontEmbeddingMode.EMBED_ALL);`.

@@ -99,8 +99,6 @@ public class SvgHighRes {
 
 ### Kép előnézet
 
-![Hogyan állítsuk be a DPI‑t SVG‑ról PNG‑re konvertáláskor](https://example.com/placeholder.png "Hogyan állítsuk be a DPI‑t SVG‑ról PNG‑re konvertáláskor")
-
 *A fenti kép szemlélteti a különbséget egy alacsony DPI‑jú PNG (bal) és egy 300 dpi‑os kimenet (jobb) között.*
 
 ## 3. lépés: SVG‑t PNG‑re konvertálás – egy soros megoldás

@@ -281,8 +281,6 @@ A: Ya. Setelah mengiterasi `NodeList`, Anda dapat menulis setiap harga ke `Strin
 
 Jika Anda penasaran tentang **how to filter xml** di luar nilai numerik, lihat dokumentasi resmi Aspose tentang fungsi XPath. Itu adalah kumpulan contoh yang melengkapi apa yang kami bahas di sini.
 
-![Cara menggunakan Aspose HTML dalam contoh Java](https://example.com/images/aspose-java-xpath.png "Cara menggunakan Aspose HTML dalam Java – gambaran visual")
-
 [Cara menggunakan Aspose HTML dalam contoh Java](https://example.com/images/aspose-java-xpath.png "Cara menggunakan Aspose HTML dalam Java – gambaran visual")
 
 *Diagram di atas memvisualisasikan alur dari memuat dokumen hingga mencetak harga yang difilter.*

@@ -199,8 +199,6 @@ Computed स्टाइल अभी भी वैल्यू रिटर्�
 
 ## Visual Reference
 
-![Get computed style java console output showing background color](https://example.com/images/get-computed-style-java.png "Get computed style java console output showing background color")
-
 *ऊपर का स्क्रीनशॉट दर्शाता है कि जब बैकग्राउंड कलर सफलतापूर्वक निकाला गया हो तो कंसोल आउटपुट कैसा दिखता है।*
 
 ---

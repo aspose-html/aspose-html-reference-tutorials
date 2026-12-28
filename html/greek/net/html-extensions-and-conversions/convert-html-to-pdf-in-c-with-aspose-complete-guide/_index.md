@@ -180,8 +180,6 @@ class Program
 
 Η εκτέλεση αυτού του προγράμματος εκτυπώνει μια φιλική επιβεβαίωση και σας αφήνει με το `output.pdf`. Ανοίξτε το PDF—παρατηρήστε το καθαρό κείμενο, τις λείες γραφικές παραστάσεις και την πιστή απόδοση γραμματοσειρών. Αυτό είναι το αποτέλεσμα μιας καλά ρυθμισμένης pipeline **convert html to pdf**.
 
-![convert html to pdf example using Aspose](https://example.com/convert-html-to-pdf.png "convert html to pdf example using Aspose")
-
 *(Το alt text της εικόνας έχει οριστεί σκόπιμα σε “convert html to pdf example using Aspose” για να ικανοποιήσει τις απαιτήσεις SEO.)*
 
 ## Συχνές Ερωτήσεις & Παγίδες

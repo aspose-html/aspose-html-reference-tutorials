@@ -184,8 +184,6 @@ public class ConvertWithOptions {
 ## ビジュアルリファレンス
 以下は生成された PDF（A5 ポートレート）のスクリーンショットです。SEO 用に主要キーワードを alt テキストに含めています。
 
-![PDF カスタムサイズ作成例](https://example.com/images/create-pdf-custom-size.png "PDF カスタムサイズ作成例")
-
 ## まとめ：達成したこと
 **HTML を PDF に変換する Java プログラム** を作成し、**カスタムページサイズを明示的に設定**、**DPI を上げて出力を鮮明化** しました。ソリューションは自己完結型で Aspose.HTML のみを使用し、Maven ベースのプロジェクトに簡単に組み込めます。
 

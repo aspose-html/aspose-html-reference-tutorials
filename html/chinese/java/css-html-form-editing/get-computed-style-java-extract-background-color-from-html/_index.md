@@ -197,8 +197,6 @@ You can split the string on commas, trim the parentheses, and parse the numbers.
 
 ## Visual Reference
 
-![获取计算样式 Java 控制台输出显示背景颜色](https://example.com/images/get-computed-style-java.png "获取计算样式 Java 控制台输出显示背景颜色")
-
 *上面的截图展示了成功提取背景颜色时的控制台输出。*
 
 ---

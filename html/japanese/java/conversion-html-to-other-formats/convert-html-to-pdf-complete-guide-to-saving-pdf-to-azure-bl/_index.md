@@ -155,8 +155,6 @@ System.out.println("PDF size: " + pdfBlob.getProperties().getBlobSize() + " byte
 * **複数コンテナ** – `AzureBlobSource` と `AzureBlobTarget` に異なるコンテナ名を渡すことで、あるコンテナから読み取り別のコンテナに書き込めます。
 * **サーバーレス展開** – このコードは Azure Function に適しています。コンテナ名と接続文字列を環境変数として公開し、HTML Blob が新規作成されたときに関数がトリガーされるようにします。
 
-![Aspose と Azure Blob を使用した HTML から PDF への変換](https://example.com/images/convert-html-to-pdf-azure.png "Aspose と Azure Blob を使用した HTML から PDF への変換")
-
 *画像の代替テキスト:* **Aspose と Azure Blob を使用した HTML から PDF への変換**
 
 ---

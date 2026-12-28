@@ -162,8 +162,6 @@ public class DomManipulationTutorial {
 
 ## 시각적 개요
 
-![자식 노드 추가 예시](https://example.com/append-child-diagram.png "Diagram showing how a new div is appended to the body and replaces an old element"){: alt="자식 노드 추가 예시"}
-
 위의 일러스트는 각 코드 구문을 결과 DOM 트리와 매핑하여 노드가 삽입, 교체 또는 제거되는 위치를 쉽게 파악할 수 있게 해줍니다.
 
 ## 일반적인 질문 및 엣지 케이스

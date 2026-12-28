@@ -135,8 +135,6 @@ bitmap.Save(outputPath, ImageFormat.Png);
 
 프로그램을 실행하면 지정한 위치에 `output.png` 파일이 생성됩니다. 파일을 열면 흰색 800 × 600 캔버스에 **Hello**라는 굵은 텍스트가 가운데(또는 HTML에 따라 왼쪽 정렬)로 렌더링된 것을 확인할 수 있습니다. 아래는 간단한 시각적 예시입니다:
 
-![HTML 렌더링 예시](https://example.com/placeholder.png "Aspose.Html를 사용하여 HTML을 PNG로 렌더링하는 방법")
-
 *Image alt text*: **HTML을 렌더링하는 방법** – Aspose.Html이 생성한 예시 PNG 출력.
 
 ## Edge Cases & Common Questions

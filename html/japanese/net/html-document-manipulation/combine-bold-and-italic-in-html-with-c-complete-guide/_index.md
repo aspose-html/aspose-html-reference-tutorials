@@ -34,8 +34,6 @@ url: /ja/net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-c
 
 他の依存関係は不要です。既存のプロジェクトがある場合は、NuGet パッケージを追加するだけで使用できます。
 
-![Screenshot showing combined bold and italic text in a browser – combine bold and italic](https://example.com/combine-bold-italic.png)
-
 *Image alt text: combine bold and italic*
 
 ## Step 1: Load the HTML Snippet and Create a Document

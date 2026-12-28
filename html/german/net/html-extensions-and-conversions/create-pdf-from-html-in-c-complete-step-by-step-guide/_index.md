@@ -129,8 +129,6 @@ Successfully saved PDF to: C:\MyDocs\Invoice.pdf
 
 ## Visueller Überblick
 
-![Diagramm, das den Workflow zum Erstellen von PDF aus HTML zeigt – HTML laden, Rendering konfigurieren, als PDF speichern](https://example.com/images/pdf-from-html-workflow.png)
-
 *Alt-Text:* **create pdf from html workflow diagram**
 
 ## Abschluss

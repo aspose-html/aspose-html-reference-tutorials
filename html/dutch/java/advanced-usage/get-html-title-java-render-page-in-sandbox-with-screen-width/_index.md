@@ -161,5 +161,3 @@ Selenium bestuurt een echte browser, wat zwaar is en moeilijker te sandboxen. As
 We hebben je laten zien hoe je **get HTML title java** betrouwbaar kunt ophalen door een sandbox te creëren die **set screen width java** gebruikt, een externe pagina te laden, en vervolgens **extract page title java** met één methode‑aanroep. Het voorbeeld is compleet, werkt direct, en toont waarom het controleren van de viewport belangrijk is voor deterministische resultaten.  
 
 Probeer het, pas de schermafmetingen aan, en zie hoe titels veranderen over verschillende breakpoints. Zodra je er vertrouwd mee bent, breid je het patroon uit om meta‑descriptions, Open Graph‑tags of zelfs volledige DOM‑fragmenten te scrapen. Veel plezier met coderen, en moge je titels altijd accuraat zijn! 
-
-![Get HTML title Java example output](https://example.com/images/get-html-title-java.png "Get HTML title Java – console output showing the extracted title")

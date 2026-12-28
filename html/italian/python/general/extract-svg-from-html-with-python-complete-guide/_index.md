@@ -201,8 +201,6 @@ Ora puoi aprire ciascuno dei file `.svg` generati con Inkscape, Illustrator o an
 
 Di seguito trovi un diagramma rapido del flusso di dati—from il file HTML di origine ai singoli file SVG su disco.
 
-![Extract SVG from HTML process diagram](https://example.com/diagram.png "Extract SVG from HTML workflow")
-
 *Alt text: Diagramma che mostra come estrarre SVG da HTML usando Python e Aspose.HTML.*
 
 ## Estendere la Soluzione

@@ -224,8 +224,6 @@ Co dalej? Spróbuj rozszerzyć funkcję o modyfikację kolorów obrysu, dodawani
 
 Śmiało eksperymentuj, dziel się wynikami lub zadawaj pytania w komentarzach. Szczęśliwego kodowania i ciesz się kolorowym światem programistycznej manipulacji SVG!
 
-![Edit SVG with Python example](https://example.com/placeholder-image.png "Edit SVG with Python example")
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

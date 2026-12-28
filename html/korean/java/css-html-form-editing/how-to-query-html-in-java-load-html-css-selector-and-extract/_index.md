@@ -175,8 +175,6 @@ Heading 2: Chapter 2 – Getting Started
 
 ## Bonus: Visual Overview (Image)
 
-![how to query html diagram showing load → CSS selector → XPath extraction](https://example.com/images/query-html-diagram.png "how to query html diagram")
-
 *Alt text includes the primary keyword, satisfying SEO for images.*
 
 ---

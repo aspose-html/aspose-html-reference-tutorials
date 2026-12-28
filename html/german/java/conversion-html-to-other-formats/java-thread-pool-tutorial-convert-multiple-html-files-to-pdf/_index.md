@@ -53,8 +53,6 @@ Das war’s. Keine zusätzlichen Server, kein Docker‑Gymnastik. Nur reines Jav
 
 ---
 
-![java thread pool tutorial diagram](https://example.com/thread-pool-diagram.png "java thread pool tutorial – visuelle Übersicht des parallelen Konvertierungsablaufs")
-
 *Alt‑Text: Diagramm, das ein java thread pool tutorial zeigt, das mehrere HTML‑Dateien gleichzeitig verarbeitet.*
 
 ---

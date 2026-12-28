@@ -254,8 +254,6 @@ public class ParallelConversionTutorial {
 
 ## 이미지 일러스트레이션
 
-![HTML을 PDF로 변환 예시](https://example.com/convert-html-to-pdf-diagram.png "고정 스레드 풀을 사용한 HTML 파일의 병렬 PDF 변환을 보여주는 다이어그램")
-
 [HTML을 PDF로 변환 예시](https://example.com/convert-html-to-pdf-diagram.png "고정 스레드 풀을 사용한 HTML 파일의 병렬 PDF 변환을 보여주는 다이어그램")
 
 *다이어그램(대체 텍스트에 주요 키워드 포함)은 각 스레드가 HTML 파일을 가져와 변환을 실행하고 PDF 출력을 기록하는 방식을 시각화합니다.*

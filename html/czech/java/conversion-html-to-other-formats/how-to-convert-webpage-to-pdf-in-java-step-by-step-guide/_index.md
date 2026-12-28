@@ -57,8 +57,6 @@ Dobrou zprávou je, že Aspose.HTML pro Javu dělá celý proces hračkou. V tom
 
 ---
 
-![Jak převést webovou stránku na pdf příklad](https://example.com/images/convert-webpage-to-pdf.png "Ilustrace převodu webové stránky na PDF pomocí Aspose.HTML v Javě")
-
 ## Krok 1 – Nastavení vykreslovacího sandboxu (Primární klíčové slovo v akci)
 
 Když převádíte živou webovou stránku, vykreslovací engine potřebuje znát rozměry viewportu, poměr pixelů zařízení a další podrobnosti prostředí. Bez sandboxu můžete získat oříznutý obsah nebo chybějící obrázky.

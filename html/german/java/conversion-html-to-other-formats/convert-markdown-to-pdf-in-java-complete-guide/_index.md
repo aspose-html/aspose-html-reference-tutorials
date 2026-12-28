@@ -201,8 +201,6 @@ Wenn Sie bereits eine HTML‑Seite haben (vielleicht von einem Web‑Service gen
 
 ## Visuelle Übersicht  
 
-![Flussdiagramm, das die Pipeline zum Konvertieren von Markdown in PDF zeigt – Markdown‑Datei → HTML‑String → PDF‑Datei](https://example.com/markdown-to-pdf-flow.png)
-
 *Alt‑Text:* **convert markdown to pdf** Prozessablaufdiagramm
 
 *(Das Bild ist illustrativ; ersetzen Sie die URL durch ein tatsächliches Diagramm, wenn Sie veröffentlichen.)*

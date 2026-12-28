@@ -184,8 +184,6 @@ for (int i = 1; i <= totalPages; i++) {
 
 प्रोग्राम चलाने के बाद, आपको एक PNG फ़ाइल दिखनी चाहिए जो EPUB के पहले पेज को प्रतिबिंबित करती है। इसे किसी भी इमेज व्यूअर—Windows Photos, macOS Preview, या वेब ब्राउज़र—से खोलें। आयाम EPUB की CSS में परिभाषित व्यूपोर्ट आकार से मेल खाएंगे, और यदि आप बाद में OCR चरण चलाते हैं तो टेक्स्ट चयन योग्य होना चाहिए।
 
-![convert epub to png उदाहरण आउटपुट](https://example.com/images/epub-page1.png "convert epub to png उदाहरण आउटपुट")
-
 *Alt text:* **convert epub to png** उदाहरण आउटपुट जो एक रेंडर किया गया ई‑बुक पेज दिखा रहा है।
 
 ---

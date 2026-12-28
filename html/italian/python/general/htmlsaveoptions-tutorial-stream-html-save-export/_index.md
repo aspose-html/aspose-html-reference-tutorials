@@ -202,8 +202,6 @@ Dovresti vedere il messaggio ✅ una volta terminata l'operazione.
 
 ## Panoramica visiva
 
-![htmlsaveoptions tutorial diagram](https://example.com/diagram.png "htmlsaveoptions tutorial")
-
 *Testo alternativo:* **htmlsaveoptions tutorial diagram** – illustra il flusso dal caricamento di un grande file HTML, all'applicazione della gestione delle risorse, e allo streaming dell'operazione di salvataggio.
 
 ---

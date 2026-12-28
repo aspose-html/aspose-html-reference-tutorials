@@ -37,8 +37,6 @@ url: /zh/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-para
 
 无需外部工具，也不需要神奇的“一键运行”脚本——只需普通的 Java、几行代码，以及对每一步为何重要的清晰解释。
 
-![Create fixed thread pool diagram](https://example.com/fixed-thread-pool.png "Create fixed thread pool diagram"){alt="Create fixed thread pool diagram"}
-
 ## 步骤 1：创建用于并行处理的固定线程池
 
 首先我们需要一个工作线程池，其大小与机器的逻辑核心数相匹配。使用 `Runtime.getRuntime().availableProcessors()` 可以确保不会对 CPU 进行超额调度，从而避免实际性能下降。

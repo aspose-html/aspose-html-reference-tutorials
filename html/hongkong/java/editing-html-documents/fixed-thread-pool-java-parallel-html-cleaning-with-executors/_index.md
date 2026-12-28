@@ -305,8 +305,6 @@ A: 它會使用你所設定的執行緒數量。常見做法是將池大小設�
 
 ---
 
-![固定執行緒池 Java 示意圖](https://example.com/fixed-thread-pool-java.png "固定執行緒池 Java")
-
 [固定執行緒池 Java 示意圖](https://example.com/fixed-thread-pool-java.png "固定執行緒池 Java")
 
 **最後更新：** 2026-06-24  

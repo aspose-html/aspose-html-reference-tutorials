@@ -257,8 +257,6 @@ public class ParallelConversionTutorial {
 
 ## Ilustracja obrazkowa
 
-![przykład konwersji html do pdf](https://example.com/convert-html-to-pdf-diagram.png "Diagram przedstawiający równoległą konwersję plików HTML do PDF przy użyciu stałej puli wątków")
-
 [przykład konwersji html do pdf](https://example.com/convert-html-to-pdf-diagram.png "Diagram przedstawiający równoległą konwersję plików HTML do PDF przy użyciu stałej puli wątków")
 
 *Diagram (tekst alternatywny zawiera główne słowo kluczowe) wizualizuje, jak każdy wątek pobiera plik HTML, wykonuje konwersję i zapisuje wynikowy PDF.*

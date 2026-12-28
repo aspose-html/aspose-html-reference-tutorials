@@ -123,8 +123,6 @@ Falls das Verzeichnis nicht existiert, wirft `Save` eine Ausnahme – stellen Si
 
 Nach dem Ausführen des Programms sollten Sie `output.png` an dem von Ihnen angegebenen Ort finden. Beim Öffnen wird eine weiße 800 × 600‑Leinwand mit dem Wort **Hello** in Fettschrift, zentriert (oder linksbündig, je nach Ihrem HTML) angezeigt. Hier ein kurzer visueller Platzhalter:
 
-![Beispiel für das Rendern von HTML](https://example.com/placeholder.png "HTML mit Aspose.Html in PNG rendern")
-
 *Bild‑Alt‑Text*: **HTML rendern** – Beispiel‑PNG‑Ausgabe, erzeugt von Aspose.Html.
 
 ## Randfälle & Häufige Fragen

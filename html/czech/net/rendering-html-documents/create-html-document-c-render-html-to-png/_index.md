@@ -40,8 +40,6 @@ Také přidáme další klíčová slova, která možná hledáte — **convert 
 - Oblíbené IDE (Visual Studio, Rider nebo VS Code)  
 - Oprávnění k zápisu do složky, kde bude PNG uloženo
 
-![Příklad vytvoření HTML dokumentu C#](https://example.com/placeholder.png "příklad vytvoření html dokumentu c#")
-
 *(Text alternativního obrázku: create html document c# example – ukazuje jednoduchý odstavec vykreslený jako PNG)*
 
 ## Krok 1 – Vytvoření HTML dokumentu v C#

@@ -218,8 +218,6 @@ Szeretnél tovább mélyedni? Nézd meg a kapcsolódó témákat, például **PD
 
 Boldog kódolást, és nyugodtan írj kommentet, ha elakadsz! 
 
-![convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépés‑ről‑lépésre magyarázatot tartalmaz, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási megközelítéseket a saját projektjeidben.

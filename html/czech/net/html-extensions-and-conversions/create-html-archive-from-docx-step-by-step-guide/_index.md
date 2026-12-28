@@ -177,8 +177,6 @@ styles.css   (auto‑generated stylesheet)
 
 Otevřete `document.html` v libovolném prohlížeči a uvidíte věrnou vizuální repliku `input.docx`. Žádné chybějící obrázky, žádné nefunkční odkazy – archiv je skutečně samostatný.
 
-![Diagram znázorňující tok od DOCX k HTML archivu a ZIP souboru](https://example.com/diagram-create-html-archive-from-docx.png "Diagram toku vytvoření HTML archivu z DOCX")
-
 *Text obrázku: "Diagram ukazující, jak vytvořit HTML archiv z DOCX a vygenerovat ZIP soubor z Word dokumentu."*
 
 ---

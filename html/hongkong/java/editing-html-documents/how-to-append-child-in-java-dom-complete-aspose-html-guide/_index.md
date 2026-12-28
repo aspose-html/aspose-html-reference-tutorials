@@ -162,8 +162,6 @@ public class DomManipulationTutorial {
 
 ## 視覺概覽
 
-![how to append child example](https://example.com/append-child-diagram.png "示意圖說明新 div 如何被附加到 body 並取代舊元素"){: alt="how to append child 範例"}
-
 上圖將每段程式碼對應到最終的 DOM 樹，讓你更容易看出節點的插入、取代或移除位置。
 
 ## 常見問題與邊緣情況

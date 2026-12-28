@@ -140,8 +140,6 @@ Wanneer je het programma uitvoert, vind je `output.pdf` naast het uitvoerbare be
 
 ### Verwachte output
 
-![voorbeeld uitvoer van pdf maken van html](https://example.com/images/pdf-output.png "voorbeeld uitvoer van pdf maken van html")
-
 *De screenshot toont de gegenereerde PDF met de kop “Hello, Aspose!” scherp gerenderd dankzij tekst‑hinting.*
 
 ## Veelgestelde vragen & randgevallen

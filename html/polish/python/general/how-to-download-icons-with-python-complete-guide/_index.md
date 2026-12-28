@@ -49,8 +49,6 @@ W tym samouczku przeprowadzimy Cię przez **jak pobrać ikony** z pliku HTML prz
 
 Masz to? Świetnie — zanurzmy się.
 
-![How to download icons example](https://example.com/placeholder.png "how to download icons example")
-
 ---
 
 ## Krok 1: Załaduj dokument HTML w Pythonie  

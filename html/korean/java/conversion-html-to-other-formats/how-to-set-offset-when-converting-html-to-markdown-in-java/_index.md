@@ -46,8 +46,6 @@ HTML을 *markdown*으로 변환한 뒤에 제목이 정확히 맞춰지도록 **
 
 > **Pro tip:** Aspose는 무료 체험 라이선스를 제공합니다; 코드를 변경하지 않고도 나중에 상용 키로 교체할 수 있습니다.
 
-![HTML에서 Markdown 변환 시 오프셋 설정 방법](https://example.com/placeholder-image.png "오프셋 설정 방법")
-
 ## How to Set Offset in the Conversion Process
 
 제목 레벨을 제어할 **주된** 위치는 `MarkdownSaveOptions` 객체입니다. 이 객체의 `setHeadingLevelOffset(int)` 메서드를 사용하면 모든 제목을 원하는 만큼 위나 아래로 이동시킬 수 있습니다. 모든 `<h1>` 태그를 Markdown에서 `##` 로 만들고 싶다면 오프셋에 `1`을 전달하면 됩니다.

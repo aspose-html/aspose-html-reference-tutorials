@@ -134,8 +134,6 @@ This is **bold** text.
 
 ---
 
-![Διάγραμμα που δείχνει τη ροή από είσοδο HTML σε έξοδο Markdown – μετατροπή html σε markdown python](https://example.com/convert-html-to-markdown-python.png "convert html to markdown python example")
-
 *Η παραπάνω εικονογράφηση οπτικοποιεί τη διαδικασία μετασχηματισμού.*
 
 ## Εναλλακτικές Βιβλιοθήκες (Όταν το Aspose δεν είναι διαθέσιμο)

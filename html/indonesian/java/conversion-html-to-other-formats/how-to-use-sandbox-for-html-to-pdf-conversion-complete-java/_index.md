@@ -153,8 +153,6 @@ Ganti `YOUR_DIRECTORY` dengan jalur absolut atau relatif tempat HTML Anda berada
 
 Setelah program selesai, Anda akan menemukan `responsive.pdf` di folder `output`. Buka dengan penampil PDF apa pun dan Anda akan melihat tata letak tepat dari `responsive.html` sebagaimana dirender pada layar virtual 1280 × 800 dengan faktor DPI tinggi 2.0. Semua gambar, font, dan kueri media CSS harus menghormati **ukuran viewport yang diatur** dan **user agent khusus** yang kami definisikan sebelumnya.
 
-![how to use sandbox example diagram](https://example.com/images/sandbox-diagram.png "how to use sandbox")
-
 *Teks alt gambar:* how to use sandbox – diagram of sandbox workflow
 
 ## Langkah 5 – Contoh Lengkap yang Berfungsi

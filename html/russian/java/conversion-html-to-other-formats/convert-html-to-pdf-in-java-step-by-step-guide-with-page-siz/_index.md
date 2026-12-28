@@ -256,7 +256,6 @@ Aspose.HTML разрешает относительные URL‑ы на осно
 
 ## Визуальное резюме
 
-![пример конвертации html в pdf](https://example.com/images/convert-html-to-pdf.png "конвертация html в pdf")
 [пример конвертации html в pdf](https://example.com/images/convert-html-to-pdf.png "конвертация html в pdf")
 
 *Изображение показывает бок‑о‑бок оригинальный HTML и сгенерированный PDF.*

@@ -40,8 +40,6 @@ url: /zh-hant/net/rendering-html-documents/create-html-document-c-render-html-to
 
 就這樣——不需要額外服務、不需要雲端 API，只要一個函式庫與少量 C# 程式碼。
 
-![建立 HTML 文件 C# 範例](https://example.com/placeholder.png "建立 HTML 文件 C# 範例")
-
 （圖片說明：create html document c# example – 顯示一個簡單段落渲染為 PNG）
 
 ## 步驟 1 – 在 C# 中建立 HTML 文件

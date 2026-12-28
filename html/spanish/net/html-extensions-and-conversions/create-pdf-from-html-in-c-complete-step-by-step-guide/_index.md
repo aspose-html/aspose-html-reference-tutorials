@@ -128,8 +128,6 @@ Abre el archivo en cualquier visor de PDF — Adobe Reader, Foxit o incluso un n
 
 ## Visión general visual
 
-![Diagrama que muestra el flujo de crear pdf a partir de html – cargar HTML, configurar renderizado, guardar como PDF](https://example.com/images/pdf-from-html-workflow.png)
-
 *Texto alternativo:* **diagrama del flujo de crear pdf a partir de html**
 
 ## Conclusión

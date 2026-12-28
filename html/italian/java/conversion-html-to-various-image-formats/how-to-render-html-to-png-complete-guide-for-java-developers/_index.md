@@ -150,8 +150,6 @@ public class JsExecution {
 
 L’esecuzione del programma produrrà un PNG simile a questo:
 
-![Esempio di screenshot di rendering HTML](https://example.com/assets/render-html-example.png "screenshot di rendering html")
-
 *Testo alternativo immagine: “Esempio di screenshot di rendering HTML”* – nota che la parola chiave principale appare nell’attributo alt, soddisfacendo la SEO per le immagini.
 
 ## Variazioni comuni e casi limite

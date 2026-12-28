@@ -88,8 +88,6 @@ To wszystko. Jeśli masz te trzy elementy, możesz zaczynać.
 
 ---
 
-![Diagram showing how to convert HTML file to PDF in Java](https://example.com/images/convert-html-to-pdf-java.png "How to Convert HTML File to PDF in Java")
-
 *Tekst alternatywny obrazu: Diagram pokazujący, jak przekonwertować plik HTML na PDF w Javie*
 
 ---

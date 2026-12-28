@@ -260,8 +260,6 @@ Prêt à expérimenter ? Essayez de remplacer le sélecteur CSS par `section a
 
 Si vous avez trouvé ce guide utile, n’hésitez pas à le partager, à mettre une étoile au dépôt, ou à laisser un commentaire avec vos propres cas d’utilisation. Bon codage !
 
-![how to use css example diagram](https://example.com/diagram.png "how to use css example")
-
 ---
 
 ## Que devriez‑vous apprendre ensuite ?

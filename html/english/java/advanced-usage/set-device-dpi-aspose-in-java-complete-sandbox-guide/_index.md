@@ -192,8 +192,6 @@ Ready for the next step? Try rendering a page that uses a CSS grid layout, or pu
 
 If you hit any snags, drop a comment below or check the Aspose.HTML for Java documentation—though everything you need is already laid out here. Happy coding!  
 
-![set device dpi aspose sandbox diagram](https://example.com/images/set-device-dpi-aspose.png "Diagram showing DPI and viewport configuration in Aspose.HTML sandbox")
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

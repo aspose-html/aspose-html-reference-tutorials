@@ -184,8 +184,6 @@ Fordítsd le az osztályt, futtasd, és nyisd meg a `output.pdf`‑t. Egy **A5�
 ## Vizuális referencia
 Az alábbi gyors képernyőkép a generált PDF‑et (A5 álló) mutatja. Az alt szöveg szándékosan tartalmazza a fő kulcsszót SEO‑célokra.
 
-![Create PDF custom size example](https://example.com/images/create-pdf-custom-size.png "Create PDF custom size example")
-
 ## Összefoglalás: mit értünk el
 **Létrehoztunk egy Java programot, amely HTML‑t PDF‑re konvertál**, kifejezetten **beállítja az egyedi oldalméretet**, és **növeli a DPI‑t** a tisztább kimenetért. A megoldás önálló, csak az Aspose.HTML‑t használja, és bármely Maven‑alapú projektbe beilleszthető.
 

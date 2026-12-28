@@ -177,8 +177,6 @@ Pokud jsou počty nula, zkontrolujte syntaxi selektoru a skutečný obsah HTML.
 
 ## Bonus: Vizualizace (obrázek)
 
-![how to query html diagram showing load → CSS selector → XPath extraction](https://example.com/images/query-html-diagram.png "how to query html diagram")
-
 *Alt text obsahuje primární klíčové slovo, čímž splňuje SEO požadavky na obrázky.*
 
 ---

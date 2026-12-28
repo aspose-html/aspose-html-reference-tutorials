@@ -123,8 +123,6 @@ Eğer dizin mevcut değilse, `Save` bir istisna fırlatır—bu yüzden yolun ge
 
 Programı çalıştırdıktan sonra, belirttiğiniz konumda `output.png` dosyasını bulmalısınız. Açtığınızda, **Hello** kelimesinin kalın, ortalanmış (veya HTML'nize bağlı olarak sola hizalanmış) şekilde render edildiği beyaz 800 × 600 bir tuval göreceksiniz. İşte hızlı bir görsel yer tutucu:
 
-![how to render html example](https://example.com/placeholder.png "how to render html to PNG using Aspose.Html")
-
 *Görsel alt metni*: **how to render html** – Aspose.Html tarafından oluşturulan örnek çıktı PNG'si.
 
 ## Kenar Durumları ve Sık Sorulan Sorular

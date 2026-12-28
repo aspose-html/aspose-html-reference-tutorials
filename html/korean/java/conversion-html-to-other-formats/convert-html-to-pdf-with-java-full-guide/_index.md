@@ -157,8 +157,6 @@ public class ConvertHtmlToPdfWithOptions {
 - 300 DPI 설정 덕분에 텍스트와 이미지가 선명하게 표시됩니다.  
 - 모든 면의 여백이 동일해 문서가 깔끔하고 전문적으로 보입니다.
 
-![HTML을 PDF로 변환한 예시 출력](https://example.com/convert-html-to-pdf.png "HTML을 PDF로 변환한 예시 출력")
-
 *위 스크린샷은 코드가 생성한 샘플 PDF를 보여줍니다—균일한 여백과 선명한 렌더링을 확인하세요.*
 
 ## 일반 질문 및 엣지 케이스

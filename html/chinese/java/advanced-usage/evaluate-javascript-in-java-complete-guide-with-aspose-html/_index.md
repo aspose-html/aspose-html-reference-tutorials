@@ -113,8 +113,6 @@ Aspose.HTML 附带了一个遵循 JSR‑223（javax.script）规范的 `ScriptEn
 
 ---
 
-![在 Java 中评估 JavaScript 示例](https://example.com/images/eval-js-in-java.png)
-
 *图片说明：在 Java 中评估 JavaScript 示例 – 显示 Java 控制台打印结果*
 
 ## 常见变体与边缘情况

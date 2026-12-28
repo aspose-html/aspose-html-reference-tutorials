@@ -37,8 +37,6 @@ I den här handledningen går vi igenom hela processen: laddar ett litet HTML‑
 
 Inga andra beroenden. Om du redan har ett projekt, lägg bara till NuGet‑paketet så är du klar.
 
-![Skärmbild som visar kombinerad fet och kursiv text i en webbläsare – kombinera fet och kursiv](https://example.com/combine-bold-italic.png)
-
 *Bildtext: kombinera fet och kursiv*
 
 ## Steg 1: Ladda HTML‑fragmentet och skapa ett dokument

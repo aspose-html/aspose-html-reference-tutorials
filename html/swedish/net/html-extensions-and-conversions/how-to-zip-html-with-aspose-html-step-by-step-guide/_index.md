@@ -138,8 +138,6 @@ När detta block är klart kommer `output.zip` att innehålla:
 - `sample.html` (huvuddokumentet)
 - Alla refererade bilder, CSS‑filer, JavaScript‑filer osv., med bevarad mapphierarki.
 
-![how to zip html example](https://example.com/placeholder.png "how to zip html example")
-
 *Bilden ovan illustrerar mappstrukturen i det genererade ZIP‑arkivet.*
 
 ## Steg 5: Verifiera ZIP‑innehållet – *Konvertera HTML till ZIP*‑kontroll

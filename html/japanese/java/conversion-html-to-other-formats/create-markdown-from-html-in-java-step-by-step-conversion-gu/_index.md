@@ -40,8 +40,6 @@ Javaで **HTMLからMarkdownを作成** したいと思ったことはありま�
 
 ## 概要: Aspose.HTML を使用した HTML から Markdown の作成
 
-![HTMLからMarkdownを作成する図](https://example.com/create-markdown-from-html.png "HTML 入力 → Aspose.HTML コンバータ → Markdown 出力 を示す図")
-
 上の画像（alt テキストに主要キーワードが含まれています）はフローを示しています：
 
 1. ディスクから **HTML ファイルを読み取る**。

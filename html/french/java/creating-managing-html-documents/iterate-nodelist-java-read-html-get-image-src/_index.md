@@ -46,8 +46,6 @@ Dans ce tutoriel, nous parcourrons l'ensemble du processus : des bases de **re
 
 C’est tout. Aucun parseur supplémentaire, pas de Selenium, juste du Java pur et Aspose.HTML.
 
-![exemple d'itération nodelist java](https://example.com/iterate-nodelist-java.png "exemple d'itération nodelist java")
-
 *Texte alternatif de l'image : exemple d'itération nodelist java*
 
 ## Étape 1 : Charger le document HTML Java – Ouvrir le fichier en toute sécurité

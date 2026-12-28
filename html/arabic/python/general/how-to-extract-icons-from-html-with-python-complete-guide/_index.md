@@ -62,8 +62,6 @@ url: /ar/python/general/how-to-extract-icons-from-html-with-python-complete-guid
 
 ---
 
-![Screenshot showing Python script extracting icons – how to extract icons](https://example.com/images/extract-icons-python.png "كيفية استخراج الأيقونات")
-
 *نص بديل للصورة: "كيفية استخراج الأيقونات باستخدام برنامج بايثون"*
 
 ## المتطلبات المسبقة

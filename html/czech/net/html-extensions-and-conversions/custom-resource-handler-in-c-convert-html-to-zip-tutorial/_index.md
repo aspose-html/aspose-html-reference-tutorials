@@ -231,5 +231,3 @@ Jste připraveni na další krok? Zkuste vložit CSS a obrázky přímo do HTML,
 --- 
 
 *Obrázek ilustrující tok vlastního manipulátoru zdrojů, který mění HTML na ZIP soubor.*
-
-![custom resource handler workflow](https://example.com/placeholder-image.png "custom resource handler workflow")

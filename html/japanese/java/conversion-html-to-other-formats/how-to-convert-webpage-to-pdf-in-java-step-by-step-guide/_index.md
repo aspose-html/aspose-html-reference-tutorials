@@ -55,8 +55,6 @@ url: /ja/java/conversion-html-to-other-formats/how-to-convert-webpage-to-pdf-in-
 
 ---
 
-![WebページをPDFに変換する例](https://example.com/images/convert-webpage-to-pdf.png "Aspose.HTML を使用して Java でウェブページを PDF に変換するイラスト")
-
 ## ステップ 1 – レンダリングサンドボックスの設定 (Primary Keyword in Action)
 
 ライブウェブページを変換する際、レンダリングエンジンはビューポートのサイズ、デバイスピクセル比、その他の環境情報を把握する必要があります。サンドボックスがないと、コンテンツが切り取られたり画像が欠落したりする可能性があります。

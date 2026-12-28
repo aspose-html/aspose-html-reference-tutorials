@@ -253,7 +253,6 @@ Herbruik een enkele `PdfSaveOptions`‑instantie om onnodige objectcreatie te ve
 
 ## Visuele samenvatting
 
-![convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 [convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 
 *Afbeelding toont een zij‑aan‑zij weergave van de originele HTML en de gegenereerde PDF.*

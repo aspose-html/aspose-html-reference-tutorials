@@ -214,5 +214,3 @@ Gotowy na kolejny krok? Spróbuj zamienić rozmiar **A4** na **letter**, ekspery
 - **Set A4 Page Size** – Zagłęb się w niestandardowe wymiary stron dla faktur lub paragonów.  
 
 Jeśli napotkasz problemy, zostaw komentarz poniżej. Miłego kodowania i ciesz się idealnie dopasowanymi PDF‑ami! 
-
-![Ustaw rozmiar strony PDF – przykład](https://example.com/images/set-pdf-page-size.png "ustaw rozmiar strony pdf")

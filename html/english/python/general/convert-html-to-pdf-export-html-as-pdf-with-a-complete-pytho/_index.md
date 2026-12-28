@@ -149,8 +149,6 @@ Open the generated `output.pdf` with any PDF viewer. You should see:
 * Images displayed correctly, sourced from the `pdf_resources` folder
 * Layout identical to the original HTML page (including margins, headers, and footers)
 
-![convert html to pdf result example](https://example.com/images/pdf-screenshot.png "Result of converting HTML to PDF using Python")
-
 *Alt text:* *convert html to pdf result example* – shows the PDF output next to the original HTML.
 
 ---

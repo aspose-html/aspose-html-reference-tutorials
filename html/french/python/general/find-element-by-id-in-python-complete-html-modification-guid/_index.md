@@ -263,8 +263,6 @@ Prochaines étapes ? Essayez de remplacer l’élément `title` par une balise
 
 Vous avez une variante à partager ? Laissez un commentaire ci‑dessous, et bon codage !  
 
-![Script Python qui trouve un élément par id et modifie le titre HTML](https://example.com/images/find-element-by-id.png "Script Python trouvant un élément par id et changeant le titre HTML")
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.

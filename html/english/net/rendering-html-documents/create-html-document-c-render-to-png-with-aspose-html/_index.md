@@ -96,8 +96,6 @@ imageRenderer.Render();
 
 > **What you’ll see:** After this call, `imageRenderer` holds a bitmap representation of the HTML. You can inspect it, manipulate it, or directly write it to a stream.
 
-![create html document c# example](https://example.com/assets/create-html-document-csharp.png "create html document c# example")
-
 *Image alt text includes the primary keyword for SEO.*
 
 ## Step 5 – Save rendered image  

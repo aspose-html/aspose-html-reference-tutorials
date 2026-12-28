@@ -175,8 +175,6 @@ class Program
 
 執行此程式會印出友善的確認訊息，並產生 `output.pdf`。開啟 PDF 後，你會看到文字清晰、圖形平滑、字型忠實呈現。這就是經過良好調校的 **convert html to pdf** 流程的成果。
 
-![使用 Aspose 轉換 HTML 為 PDF 的範例](https://example.com/convert-html-to-pdf.png "使用 Aspose 轉換 HTML 為 PDF 的範例")
-
 （*圖片的 alt 文字特意設定為「convert html to pdf example using Aspose」以符合 SEO 要求。*）
 
 ## 常見問題與注意事項

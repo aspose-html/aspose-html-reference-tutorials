@@ -68,8 +68,6 @@ Bu öğreticide, **HTML'yi ZIP'e kaydetmenin** tam ve çalıştırılabilir bir 
 
 ---
 
-![Diagram showing the flow of saving HTML to zip](https://example.com/images/save-html-to-zip-diagram.png "save html to zip example diagram")
-
 ## HTML'yi ZIP'e Kaydet – Adım‑Adım Genel Bakış
 
 Aşağıda yüksek‑seviye plan yer alıyor. Her madde daha sonraki bir H2 bölümüne karşılık gelir.

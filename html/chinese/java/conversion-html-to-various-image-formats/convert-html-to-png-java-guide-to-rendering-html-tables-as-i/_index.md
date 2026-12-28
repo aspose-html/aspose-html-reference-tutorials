@@ -170,8 +170,6 @@ public class JsDomManipulation {
 
 打开 `table.png`，你应该看到类似下图的内容：
 
-![convert html to png example output](https://example.com/assets/table.png "convert html to png – rendered table")
-
 该图片展示了一个 5 行表格，行标签为 “Row 1 – Odd” … “Row 5 – Odd”，并带有细边框和内边距。
 
 ## Common pitfalls and how to avoid them

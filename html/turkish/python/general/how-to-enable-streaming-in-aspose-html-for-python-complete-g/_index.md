@@ -44,8 +44,6 @@ Bu öğreticide, **HTML belgesini Python tarzında yükleme**, akışı açma ve
 
 Eğer bunlara sahipseniz, başlayalım.
 
-![Akış iş akışını gösteren diyagram – Aspose HTML Python örneğinde akışı nasıl etkinleştirirsiniz](https://example.com/placeholder.png "Aspose HTML Python örneğinde akışı nasıl etkinleştirirsiniz")
-
 ## Adım 1: Aspose.HTML’i Kurun ve İçe Aktarın
 
 Herhangi bir kod çalıştırılmadan önce kütüphaneye ihtiyacınız var. Terminali açın ve şunu yazın:

@@ -227,8 +227,6 @@ Aspose.HTML 的渲染引擎 **不會** 執行 JavaScript。對於動態內容，
 
 ## 視覺概覽
 
-![說明 html to image 教學工作流程的圖示 – 載入 HTML、設定選項、渲染並儲存 PNG](https://example.com/placeholder.png "html to image 教學圖示")
-
 *上圖概述了本教學中所描述的端對端流程。*
 
 ## 結論

@@ -149,8 +149,6 @@ Apri il `output.pdf` generato con qualsiasi visualizzatore PDF. Dovresti vedere:
 * Immagini visualizzate correttamente, provenienti dalla cartella `pdf_resources`
 * Layout identico alla pagina HTML originale (incluse margini, intestazioni e piè di pagina)
 
-![convert html to pdf result example](https://example.com/images/pdf-screenshot.png "Result of converting HTML to PDF using Python")
-
 *Testo alternativo:* *convert html to pdf result example* – mostra l'output PDF accanto all'HTML originale.
 
 ---

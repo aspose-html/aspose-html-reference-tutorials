@@ -83,8 +83,6 @@ Inga externa tjänster, inga headless‑webbläsare—bara ren Java‑kod som du
 
 Det är allt. Om du har dessa tre saker är du redo att köra.
 
-![Diagram som visar hur man konverterar HTML-fil till PDF i Java](https://example.com/images/convert-html-to-pdf-java.png "Hur man konverterar HTML-fil till PDF i Java")
-
 *Bildtext: Diagram som visar hur man konverterar HTML-fil till PDF i Java*
 
 ## Steg 1: Lägg till Aspose.HTML för Java i ditt projekt  

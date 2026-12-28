@@ -84,8 +84,6 @@ Sebelum kita mulai, pastikan Anda memiliki:
 
 Itu saja—tanpa browser berat, tanpa Selenium, hanya Java murni.
 
-![Screenshot showing a Java IDE loading an HTML file – how to read css](https://example.com/images/java-read-css.png "how to read css in Java example")
-
 ## Cara Membaca CSS di Java – Langkah‑per‑Langkah
 
 Di bawah ini kami membagi proses menjadi empat langkah yang mudah dipahami. Setiap langkah memiliki tujuan yang jelas, cuplikan kode, dan penjelasan singkat tentang *mengapa* itu penting.

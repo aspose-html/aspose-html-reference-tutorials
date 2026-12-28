@@ -174,8 +174,6 @@ R : Enveloppez le code dans une boucle, modifiez les chemins d’entrée/sorti
 
 ## 🎨 Aperçu visuel
 
-![Convertir EPUB en PDF avec taille de police de base plus grande – illustration Java](https://example.com/convert-epub-to-pdf-diagram.png "convertir epub en pdf")
-
 *Le diagramme montre le flux : charger EPUB → injecter CSS → convertir → PDF avec police augmentée.*
 
 ---

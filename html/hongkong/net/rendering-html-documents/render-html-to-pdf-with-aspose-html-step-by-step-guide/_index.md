@@ -184,8 +184,6 @@ class FontStyleDemo
 
 執行程式後，桌面上會產生名為 `styled.pdf` 的檔案。開啟後應看到單頁 PDF，文字 **Hello, Aspose.HTML!** 以 24 px 斜體 Arial 呈現，正如 CSS 所指定。
 
-![渲染 HTML 為 PDF 範例](https://example.com/render-html-to-pdf.png "產生的 PDF 截圖 – render html to pdf")
-
 ---
 
 ## 常見問題與進階情境

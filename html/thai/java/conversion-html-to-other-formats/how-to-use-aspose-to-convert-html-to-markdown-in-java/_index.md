@@ -158,8 +158,6 @@ Markdown เองไม่มี CSS, แต่ Aspose สามารถฝั
 
 ## ภาพรวมเชิงภาพ
 
-![how to use aspose conversion flow diagram](https://example.com/images/aspose-html-to-md.png "how to use aspose conversion flow")
-
 *ข้อความ alt ของภาพมีคีย์เวิร์ดหลัก, ตรงตามข้อกำหนด SEO.*
 
 ## เคล็ดลับระดับมืออาชีพสำหรับประสบการณ์ที่ราบรื่น

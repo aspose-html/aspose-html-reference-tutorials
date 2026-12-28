@@ -41,8 +41,6 @@ url: /zh/java/conversion-html-to-other-formats/create-markdown-from-html-in-java
 
 ## 概览：使用 Aspose.HTML 将 HTML 创建为 markdown
 
-![从 HTML 创建 markdown 示例图](https://example.com/create-markdown-from-html.png "展示 HTML 输入 → Aspose.HTML 转换器 → Markdown 输出 的示意图")
-
 上图（alt 文本包含主要关键词）展示了流程：
 
 1. **从磁盘读取 HTML 文件**。

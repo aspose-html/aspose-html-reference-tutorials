@@ -37,8 +37,6 @@ Te irás con un programa completo y ejecutable que:
 
 No se requiere experiencia previa con Aspose.HTML—solo una configuración básica de Java y un archivo HTML para probar.
 
-![ejemplo de cómo usar querySelectorAll en Java](https://example.com/images/queryselectorall-java.png "cómo usar querySelectorAll en Java")
-
 ---
 
 ## Lo que necesitarás

@@ -96,8 +96,6 @@ imageRenderer.Render();
 
 > **สิ่งที่คุณจะเห็น:** หลังจากเรียกเมธอดนี้ `imageRenderer` จะถือ bitmap ของ HTML คุณสามารถตรวจสอบ, แก้ไข, หรือเขียนโดยตรงลงสตรีมได้
 
-![create html document c# example](https://example.com/assets/create-html-document-csharp.png "create html document c# example")
-
 *ข้อความแทนภาพรวมถึงคีย์เวิร์ดหลักสำหรับ SEO.*
 
 ## ขั้นตอนที่ 5 – บันทึกรูปภาพที่เรนเดอร์แล้ว  

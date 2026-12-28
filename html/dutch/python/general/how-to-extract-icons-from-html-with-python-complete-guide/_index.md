@@ -63,8 +63,6 @@ Geen externe services vereist—alleen de standaardbibliotheek en het populaire 
 
 ---
 
-![Schermafbeelding van Python‑script dat iconen extraheert – hoe iconen te extraheren](https://example.com/images/extract-icons-python.png "hoe iconen te extraheren")
-
 *Afbeeldingsalt‑tekst: "hoe iconen te extraheren met een Python‑script"*
 
 ## Vereisten

@@ -306,8 +306,6 @@ All files cleaned successfully!
 
 ---
 
-![Иллюстрация фиксированного пула потоков java](https://example.com/fixed-thread-pool-java.png "Иллюстрация фиксированного пула потоков java")
-
 [Иллюстрация фиксированного пула потоков java](https://example.com/fixed-thread-pool-java.png "Иллюстрация фиксированного пула потоков java")
 
 **Последнее обновление:** 2026-06-24  

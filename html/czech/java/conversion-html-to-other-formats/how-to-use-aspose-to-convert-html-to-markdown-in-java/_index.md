@@ -170,8 +170,6 @@ Markdown sám o sobě nepřenáší CSS, ale Aspose může vložit inline styly 
 
 ## Vizualizace
 
-![diagram toku převodu pomocí aspose](https://example.com/images/aspose-html-to-md.png "diagram toku převodu pomocí aspose")
-
 *Alt text obrázku obsahuje hlavní klíčové slovo, splňující SEO požadavky.*
 
 ---

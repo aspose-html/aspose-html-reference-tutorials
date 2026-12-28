@@ -232,8 +232,6 @@ Chạy nó, quan sát console, và bạn đã thành công **chạy JavaScript t
 
 ## ## Minh hoạ Hình ảnh
 
-![Ví dụ chạy JavaScript từ Java với custom user-agent](https://example.com/images/run-js-from-java.png "Ví dụ chạy JavaScript từ Java với custom user-agent")
-
 *Sơ đồ cho thấy luồng: Java → Aspose.HTML `Window` → Thực thi JavaScript → Kết quả.*
 
 ---

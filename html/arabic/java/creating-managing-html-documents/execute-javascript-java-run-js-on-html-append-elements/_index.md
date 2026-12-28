@@ -195,8 +195,6 @@ try {
 
 ## نظرة بصرية
 
-![مخطط تنفيذ JavaScript Java workflow diagram](https://example.com/execute-js-java.png "مخطط تنفيذ JavaScript Java يوضح تحميل المستند → محرك السكربت → تعديل DOM → الإخراج")
-
 *نص بديل للصورة:* *مخطط execute javascript java يوضح الخطوات لتشغيل JavaScript على HTML وإضافة عنصر إلى الـ body.*
 
 ## الخلاصة

@@ -40,8 +40,6 @@ url: /ja/python/general/how-to-enable-streaming-in-aspose-html-for-python-comple
 
 これらが揃っていれば、さっそく始めましょう。
 
-![ストリーミングワークフローを示す図 – Aspose HTML Pythonのストリーミング有効化例](https://example.com/placeholder.png "Aspose HTML Pythonのストリーミング有効化例")
-
 ## Step 1: Install and Import Aspose.HTML
 
 コードを実行する前にライブラリが必要です。ターミナルを開いて次のコマンドを入力してください。

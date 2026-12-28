@@ -210,5 +210,3 @@ Voer het programma uit (`dotnet run`) en open vervolgens `C:\Temp\Images\output.
 Voel je vrij om de afmetingen aan te passen, verschillende HTML‑fragmenten te proberen, of dit fragment te integreren in een web‑API die PNG‑voorbeelden on‑the‑fly levert. De mogelijkheden zijn eindeloos zodra je **HTML programmatically kunt renderen**.
 
 ---
-
-![How to render HTML as PNG example](https://example.com/placeholder.png "How to render HTML as PNG – sample output")

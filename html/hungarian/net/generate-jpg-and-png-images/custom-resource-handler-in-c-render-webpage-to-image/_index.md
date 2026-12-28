@@ -71,8 +71,6 @@ Ebben az útmutatóban végigvezetünk egy **custom resource handler** felépít
 
 Ennyi. Nincs extra szolgáltatás, nincs headless böngésző, csak tiszta .NET kód.
 
-![Egyéni erőforráskezelő a renderelt erőforrások mentéséhez](https://example.com/assets/custom-resource-handler.png "egyéni erőforráskezelő")
-
 ## 1. lépés: **Custom Resource Handler** felépítése
 
 Az első dolog, amire szükséged van, egy `ResourceHandler`‑ből származó osztály. Itt történik a varázslat: minden kép, CSS‑fájl vagy betűtípus, amelyet a renderelő kér, a te kezelődön keresztül kerül, és te döntöd el, hová írod.

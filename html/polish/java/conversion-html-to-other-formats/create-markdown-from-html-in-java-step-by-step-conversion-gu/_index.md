@@ -44,8 +44,6 @@ Posiadanie tych wymagań z wyprzedzeniem chroni Cię przed problemami typu „Ni
 
 ## Przegląd: Tworzenie markdown z html przy użyciu Aspose.HTML
 
-![Utwórz diagram markdown z html](https://example.com/create-markdown-from-html.png "Diagram pokazujący wejście HTML → konwerter Aspose.HTML → wyjście Markdown")
-
 Obraz powyżej (tekst alternatywny zawiera główne słowo kluczowe) ilustruje przepływ:
 
 1. **Odczytaj plik HTML** z dysku.  

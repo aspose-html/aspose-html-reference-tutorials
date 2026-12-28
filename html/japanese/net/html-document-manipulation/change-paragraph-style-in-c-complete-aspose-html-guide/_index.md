@@ -257,8 +257,6 @@ C# で Aspose.HTML を使い、**文字列から HTML をロード**、**ID で�
 
 Happy coding! 🚀
 
-![Styled paragraph example – change paragraph style](https://example.com/images/change-paragraph-style.png "change paragraph style example")
-
 ## What Should You Learn Next?
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、独自の実装アプローチを探求したりするのに役立ちます。

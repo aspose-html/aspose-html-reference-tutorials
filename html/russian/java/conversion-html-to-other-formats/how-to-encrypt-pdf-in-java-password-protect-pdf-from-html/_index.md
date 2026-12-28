@@ -166,8 +166,6 @@ Converter.convertDocument(
 
 ### Визуальный обзор
 
-![как зашифровать pdf диаграмма](https://example.com/images/pdf-encryption.png "как зашифровать pdf диаграмма")
-
 *Диаграмма иллюстрирует поток: HTML → Converter → PdfSaveOptions (с шифрованием) → Зашифрованный PDF.*
 
 ---

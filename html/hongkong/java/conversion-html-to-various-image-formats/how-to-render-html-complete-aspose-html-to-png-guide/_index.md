@@ -42,8 +42,6 @@ url: /zh-hant/java/conversion-html-to-various-image-formats/how-to-render-html-c
 
 不需要額外的原生函式庫、也不需要 Chrome headless，全部交給 Aspose 處理。
 
-![示意圖說明如何使用 Aspose HTML for Java 將 HTML 渲染成 PNG](https://example.com/diagram.png "如何將 HTML 渲染成 PNG 流程圖")
-
 *圖片替代文字：示意圖說明如何使用 Aspose HTML for Java 將 HTML 渲染成 PNG*
 
 ## 步驟 1 – 載入 HTML 文件（如何渲染 HTML）

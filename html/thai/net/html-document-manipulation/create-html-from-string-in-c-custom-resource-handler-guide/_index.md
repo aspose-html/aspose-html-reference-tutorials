@@ -38,8 +38,6 @@ url: /th/net/html-document-manipulation/create-html-from-string-in-c-custom-reso
 
 ไม่มีบริการภายนอก, ไม่มีการอ่าน/เขียนไฟล์, เพียงโค้ด C# แท้ที่คุณสามารถใส่ลงในโปรเจกต์คอนโซลหรือ ASP.NET ใดก็ได้  
 
-![Create HTML from string example](https://example.com/create-html-from-string.png "ตัวอย่างการสร้าง HTML จากสตริง")
-
 *ข้อความแทนภาพ: ตัวอย่างการสร้าง HTML จากสตริงแสดงโค้ดสแนปช็อตและผลลัพธ์คอนโซล*  
 
 ## ข้อกำหนดเบื้องต้น

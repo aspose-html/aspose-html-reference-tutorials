@@ -202,8 +202,6 @@ Teraz możesz otworzyć dowolny z wygenerowanych plików `.svg` w Inkscape, Illu
 
 Poniżej szybki diagram przepływu danych — od pliku HTML źródłowego do poszczególnych plików SVG na dysku.
 
-![Diagram procesu wyodrębniania SVG z HTML](https://example.com/diagram.png "Przebieg wyodrębniania SVG z HTML")
-
 *Alt text: Diagram pokazujący, jak wyodrębnić SVG z HTML przy użyciu Pythona i Aspose.HTML.*
 
 ## Rozszerzanie rozwiązania

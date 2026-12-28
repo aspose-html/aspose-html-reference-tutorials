@@ -73,8 +73,6 @@ En este tutorial recorreremos una solución completa, lista‑para‑ejecutar, q
 
 ---
 
-![Diagrama que ilustra cómo convertir html a png usando un proceso por lotes en Java](https://example.com/convert-html-to-png-flow.png "flujo de conversión html a png")
-
 *Texto alternativo de la imagen: diagrama que ilustra cómo convertir html a png usando un proceso por lotes en Java.*
 
 ## Respuestas rápidas

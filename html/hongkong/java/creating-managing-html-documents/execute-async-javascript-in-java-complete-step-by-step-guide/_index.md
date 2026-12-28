@@ -194,8 +194,6 @@ public class JsExecution {
 
 ## 視覺概覽  
 
-![執行非同步 javascript 結果螢幕截圖](https://example.com/placeholder.png "執行非同步 javascript 主控台輸出")
-
 *圖片說明:* **execute async javascript** 主控台輸出顯示取得的標題。
 
 ## 結論  

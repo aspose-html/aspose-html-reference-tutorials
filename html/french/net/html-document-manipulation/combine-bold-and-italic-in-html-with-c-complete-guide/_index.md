@@ -37,8 +37,6 @@ Dans ce tutoriel, nous parcourrons l’ensemble du processus : charger un peti
 
 Aucune autre dépendance. Si vous avez déjà un projet, ajoutez simplement le package NuGet et vous êtes prêt à partir.
 
-![Capture d'écran montrant le texte gras et italique combinés dans un navigateur – combine bold and italic](https://example.com/combine-bold-italic.png)
-
 *Texte alternatif de l'image : combine bold and italic*
 
 ## Étape 1 : Charger l’extrait HTML et créer un Document

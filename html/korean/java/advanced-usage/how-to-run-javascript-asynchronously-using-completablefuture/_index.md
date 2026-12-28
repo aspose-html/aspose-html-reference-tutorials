@@ -148,7 +148,6 @@ public class JsAsyncDemo {
 > **왜 `get()`을 호출하는가:** 실제 애플리케이션에서는 아마도 다른 곳에서 처리를 계속할 것입니다. 여기서는 예제를 자체 포함시키기 위해 차단합니다.
 
 ## 시각적 개요
-![Diagram showing how to run JavaScript asynchronously with CompletableFuture](https://example.com/diagram.png "How to Run JavaScript – Async Flow")
 
 [Diagram showing how to run JavaScript asynchronously with CompletableFuture](https://example.com/diagram.png "How to Run JavaScript – Async Flow")
 

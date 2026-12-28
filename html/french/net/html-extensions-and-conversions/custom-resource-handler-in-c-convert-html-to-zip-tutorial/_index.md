@@ -233,5 +233,3 @@ Prêt pour l’étape suivante ? Essayez d’incorporer du CSS et des images d
 --- 
 
 *Image illustrant le flux d’un gestionnaire de ressources personnalisé transformant du HTML en fichier ZIP.*
-
-![flux du gestionnaire de ressources personnalisé](https://example.com/placeholder-image.png "flux du gestionnaire de ressources personnalisé")

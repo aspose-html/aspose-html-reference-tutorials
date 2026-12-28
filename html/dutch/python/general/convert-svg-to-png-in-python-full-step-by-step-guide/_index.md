@@ -191,8 +191,6 @@ python convert_svg.py ./assets/logo.svg ./output/logo.png
 
 Je zou een groen vinkje moeten zien en het PNG‑bestand verschijnt in `./output`.  
 
-![converteer svg naar png uitvoer](https://example.com/images/convert-svg-to-png.png "Resultaat van de conversie van svg naar png")
-
 *De bovenstaande afbeelding toont een klein logo dat oorspronkelijk een SVG was, nu gerasterd als een scherp PNG.*
 
 ## Randgevallen en veelvoorkomende valkuilen behandelen

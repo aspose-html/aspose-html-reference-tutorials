@@ -191,8 +191,6 @@ python convert_svg.py ./assets/logo.svg ./output/logo.png
 
 Bạn sẽ thấy dấu kiểm màu xanh lá và tệp PNG sẽ xuất hiện trong `./output`.  
 
-![kết quả chuyển đổi svg sang png](https://example.com/images/convert-svg-to-png.png "Kết quả của thao tác chuyển đổi svg sang png")
-
 *Hình ảnh trên hiển thị một logo nhỏ ban đầu là SVG, hiện đã được raster hoá thành PNG sắc nét.*
 
 ## Xử lý các trường hợp đặc biệt và các lỗi thường gặp

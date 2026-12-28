@@ -181,8 +181,6 @@ styles.css   (auto‑generated stylesheet)
 
 ---
 
-![Diagram illustrating the flow from DOCX to HTML archive to ZIP file](https://example.com/diagram-create-html-archive-from-docx.png "สร้าง HTML archive จาก DOCX แผนผังการทำงาน")
-
 *ข้อความแทนภาพ: "แผนภาพแสดงกระบวนการจาก DOCX ไปยัง HTML archive แล้วบีบอัดเป็นไฟล์ ZIP"*
 
 ---

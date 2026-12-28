@@ -214,5 +214,3 @@ PDF باسم `output.pdf` يطابق أبعاد ورقة A4، يعرض أي مخ
 - **Set A4 Page Size** – تعمق في أبعاد الصفحات المخصصة للفواتير أو الإيصالات.  
 
 إذا واجهت أي صعوبات، اترك تعليقًا أدناه. برمجة سعيدة، واستمتع بملفات PDF ذات الحجم المثالي!
-
-![Set PDF page size example](https://example.com/images/set-pdf-page-size.png "set pdf page size")

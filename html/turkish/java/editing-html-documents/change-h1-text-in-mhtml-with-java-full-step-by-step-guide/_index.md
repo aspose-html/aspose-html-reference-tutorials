@@ -200,8 +200,6 @@ Aspose.HTML, tarayıcılara benzer tam özellikli bir DOM sağlar; bu, basit diz
 
 ## Görsel Genel Bakış
 
-![h1 metni değiştirme örneği](https://example.com/images/change-h1-text.png "MHTML'de h1 metninin öncesi/sonrası gösteren diyagram")
-
 *Görsel alt metni: h1 metni değiştirme örneği* – bu resim, Java kodu çalıştırılmadan önce ve sonra başlığın nasıl göründüğünü gösterir.
 
 ## Özet

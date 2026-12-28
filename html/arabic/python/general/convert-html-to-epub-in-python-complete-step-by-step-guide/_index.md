@@ -52,8 +52,6 @@ url: /ar/python/general/convert-html-to-epub-in-python-complete-step-by-step-gui
 
 ---
 
-![Conversion pipeline diagram](https://example.com/images/convert-html-epub.png "Diagram showing convert html to epub workflow")
-
 ## ما ستبنيه
 
 - **تحميل ملف HTML في بايثون** باستخدام الوحدات المدمجة `pathlib` و `io`.  

@@ -147,8 +147,6 @@ print(f"✅ HTML successfully converted to PDF: {pdf_output}")
 
 स्क्रिप्ट चलाने के बाद, `output.pdf` में `input.html` का सटीक प्रतिनिधित्व होगा। किसी भी PDF व्यूअर से इसे खोलें और सत्यापित करें कि फ़ॉन्ट, इमेज, और पेज ब्रेक मूल वेब पेज से मेल खाते हैं।
 
-![रूपांतरण आरेख](https://example.com/conversion-diagram.png "Aspose HTML Converter का उपयोग करके HTML और EPUB फ़ाइलों को PDF में बदलने का आरेख")
-
 *(छवि वैकल्पिक पाठ: Aspose HTML Converter का उपयोग करके HTML और EPUB फ़ाइलों को PDF में बदलने का आरेख)*
 
 ---

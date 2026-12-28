@@ -218,8 +218,6 @@ R : Chaque instance de `Sandbox` est isolée, mais vous devez éviter de parta
 
 ## Vue d’ensemble visuelle
 
-![Diagramme montrant la définition du ratio de pixels du dispositif dans le sandbox mobile](https://example.com/images/sandbox-diagram.png "diagramme du ratio de pixels du dispositif")
-
 [Diagramme montrant la définition du ratio de pixels du dispositif dans le sandbox mobile](https://example.com/images/sandbox-diagram.png "diagramme du ratio de pixels du dispositif")
 
 *L’illustration ci‑dessus montre le flux depuis la configuration de `SandboxOptions` (incluant **définir la largeur et la hauteur de l’écran** et **définir le ratio de pixels du dispositif**) jusqu’au chargement d’une URL et à l’extraction du titre.*

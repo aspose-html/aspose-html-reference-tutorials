@@ -71,8 +71,6 @@ Innan vi dyker ner, se till att du har:
 
 Det är allt. Är du redo? Låt oss börja.
 
-![Diagram som visar hur man använder ZipHandler för att arkivera en webbsida som zip](https://example.com/ziphandler-diagram.png "Diagram som visar hur man använder ZipHandler för att arkivera en webbsida som zip")
-
 ## Hur man använder ZipHandler: Skapa ZIP‑arkivet
 
 Det första du måste göra är att skapa en instans av `ZipHandler`. Tänk på den som “behållaren” som kommer att ta emot den data du strömmar in i den. Du pekar den mot en filsökväg där den slutgiltiga `.zip`‑filen ska ligga.

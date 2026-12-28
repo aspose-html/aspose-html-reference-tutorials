@@ -37,8 +37,6 @@ url: /th/java/message-handling-networking/set-custom-user-agent-in-java-load-web
 
 เท่านี้—ไม่มีเซิร์ฟเวอร์เพิ่มเติม, ไม่มีเบราว์เซอร์แบบ headless, เพียงไม่กี่บรรทัดของ Java ที่สะอาด.
 
-![ตัวอย่างการตั้งค่า User Agent แบบกำหนดเอง](https://example.com/image.png "ตั้งค่า User Agent แบบกำหนดเองใน Java sandbox")
-
 ## ขั้นตอนที่ 1: กำหนดค่า sandbox – สถานที่ที่คุณ **set custom user agent**
 
 sandbox คือสภาพแวดล้อมที่มีน้ำหนักเบาและแยกจากกันซึ่งจำลองการทำงานของเบราว์เซอร์ ก่อนอื่นเราจะสร้างอ็อบเจ็กต์ `SandboxOptions` และบอกให้มันทราบขนาดหน้าจอและสตริง *User‑Agent* ที่เราต้องการ.

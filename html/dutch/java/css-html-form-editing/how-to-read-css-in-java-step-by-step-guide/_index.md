@@ -48,8 +48,6 @@ If you haven’t added Aspose.HTML to your project yet, drop the following Maven
 
 Now, let’s dive in.
 
-![screenshot van css lezen](https://example.com/placeholder.png "voorbeeld van css lezen in Java")
-
 ## How to Read CSS Values in Java
 
 ### Step 1 – Load the HTML Document (load html document java)

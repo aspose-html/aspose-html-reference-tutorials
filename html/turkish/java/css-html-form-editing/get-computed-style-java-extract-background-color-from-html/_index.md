@@ -198,8 +198,6 @@ String’i virgüllere göre bölüp parantezleri temizleyerek sayıları ayrı�
 
 ## Görsel Referans
 
-![Get computed style java console output showing background color](https://example.com/images/get-computed-style-java.png "Get computed style java console output showing background color")
-
 *Yukarıdaki ekran görüntüsü, arka plan renginin başarıyla çıkarıldığı konsol çıktısını göstermektedir.*
 
 ---

@@ -200,8 +200,6 @@ Bunlara sözlük gibi erişin: `header['class']` veya `header['href']`. Öznitel
 
 ## Görsel Özet
 
-![how to load html example](https://example.com/placeholder-image.png "how to load html example")
-
 *Alt metin:* how to load html example – dosya okuma'dan metin çıkarma'ya akışı gösteren bir diyagram.
 
 ## Özet

@@ -39,8 +39,6 @@ W tym samouczku przeprowadzimy Cię przez kompletny, działający przykład, kt�
 
 To wszystko—bez dodatkowych serwerów, bez przeglądarek headless, tylko kilka linii czystej Javy.
 
-![Przykład ustawienia niestandardowego user agenta](https://example.com/image.png "ustawienie niestandardowego user agenta w sandboxie Java")
-
 ## Krok 1: Skonfiguruj sandbox – miejsce, w którym **ustawiasz niestandardowy user agent**
 
 Sandbox to lekka, odizolowana środowisko, które naśladuje przeglądarkę. Najpierw tworzymy obiekt `SandboxOptions` i podajemy mu, jaki rozmiar ekranu oraz ciąg *User‑Agent* chcemy użyć.

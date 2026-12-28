@@ -67,8 +67,6 @@ Mielőtt belemerülnénk, győződj meg róla, hogy rendelkezel:
 
 Ennyi. Nincs extra pip csomag, nincs bonyolult parancssori kapcsoló. Kezdjünk is bele.
 
-![html konvertálása markdownra python példája](https://example.com/image.png "html konvertálása markdownra python példája")
-
 ## convert html to markdown python – A Környezet Beállítása
 
 Először is telepítsd az Aspose.HTML csomagot. Nyiss egy terminált és futtasd:

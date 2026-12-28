@@ -245,5 +245,3 @@ System.out.println(resolved);
 - **إضافة اختبارات وحدة** باستخدام JUnit للتحقق من أن تعبير XPath يعيد العدد المتوقع من الروابط.
 
 برمجة سعيدة، ولا تدع مساحات الاسم تعيقك!  
-
-![Diagram showing how the Java program reads an XHTML file, applies a namespace‑aware XPath, and prints href values – how to read xhtml file](https://example.com/images/xhtml-read-diagram.png "how to read xhtml file")

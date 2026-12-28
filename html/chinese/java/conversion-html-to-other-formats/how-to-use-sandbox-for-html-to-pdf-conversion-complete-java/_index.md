@@ -150,8 +150,6 @@ Conversion.convert(
 
 程序执行完毕后，你将在 `output` 文件夹中看到 `responsive.pdf`。使用任意 PDF 查看器打开，你应当看到 `responsive.html` 在 1280 × 800 虚拟屏幕、DPI 系数为 2.0 的环境下渲染出的完整布局。所有图片、字体和 CSS 媒体查询都会遵循我们之前 **设置的视口大小** 与 **自定义用户代理**。
 
-![如何使用沙箱 示例图](https://example.com/images/sandbox-diagram.png "如何使用沙箱")
-
 *图片说明：* 如何使用沙箱 – 沙箱工作流示意图
 
 ## 第 5 步 – 完整可运行示例

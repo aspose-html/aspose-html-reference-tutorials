@@ -147,8 +147,6 @@ namespace AsposeHtmlToPdfDemo
 - **Hình ảnh:** Một PDF một trang chứa tiêu đề và một đoạn văn. Văn bản đoạn văn xuất hiện sắc nét, không có hiện tượng mờ do anti‑aliasing.  
 - **Kết quả console:** `PDF successfully created at: output/hinted.pdf`
 
-![Ví dụ tạo PDF từ HTML](https://example.com/images/create-pdf-from-html.png "Tạo PDF từ HTML – kết quả render")
-
 *Văn bản thay thế hình ảnh:* **ví dụ tạo pdf từ html** – hiển thị PDF đã render với văn bản được hinting.
 
 ## Cải Thiện Chất Lượng Văn Bản PDF – Tại Sao Hinting Giúp Đỡ

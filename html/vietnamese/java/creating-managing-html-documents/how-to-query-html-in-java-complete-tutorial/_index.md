@@ -53,8 +53,6 @@ Aspose.HTML cung cấp một **API duy nhất, được tài liệu hoá tốt**
 - **Đếm các phần tử java** một cách lập trình.  
 - Mẹo, cạm bẫy và các biến thể cho các kịch bản thực tế.  
 
-![cách truy vấn html ví dụ](https://example.com/images/query-html.png "Ảnh chụp màn hình cho thấy cách truy vấn html bằng Java")
-
 ## Cách truy vấn HTML – Tải tài liệu
 
 Trước khi bạn có thể đặt bất kỳ câu hỏi nào, bạn cần một đối tượng tài liệu để truy vấn. Lớp `HTMLDocument` của Aspose.HTML thực hiện phần công việc nặng.

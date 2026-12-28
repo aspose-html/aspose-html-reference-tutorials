@@ -83,8 +83,6 @@ url: /ru/net/rendering-html-documents/render-html-to-image-in-c-complete-guide/
 - Ссылка на библиотеку рендеринга HTML, которую вы используете (например, **HtmlRenderer**, **HtmlAgilityPack** или любая библиотека, предоставляющая `HtmlRenderer.Render`).  
 - Существующий экземпляр `HtmlDocument` (будем считать, что он уже загружен из файла или строки).
 
-![Пример отображения HTML в изображение](https://example.com/render-html-to-image.png "Пример отображения HTML в изображение – чистый PNG‑снимок стилизованной веб‑страницы")
-
 ## Шаг 1 – Настройка параметров рендеринга изображения (Antialiasing)
 
 ### Почему антиалиасинг важен

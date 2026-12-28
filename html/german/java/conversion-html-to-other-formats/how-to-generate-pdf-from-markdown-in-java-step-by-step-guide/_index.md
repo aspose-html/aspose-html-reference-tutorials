@@ -301,7 +301,6 @@ Probieren Sie es aus, experimentieren Sie mit Ihren eigenen markdown‑Varianten
 
 *Viel Spaß beim Coden!*
 
-![Beispiel für die PDF‑Erstellung](https://example.com/images/pdf-generation-diagram.png "Diagramm, das markdown → HTML → PDF Ablauf zeigt")
 [Beispiel für die PDF‑Erstellung](https://example.com/images/pdf-generation-diagram.png "Diagramm, das markdown → HTML → PDF Ablauf zeigt")
 
 ## Häufig gestellte Fragen

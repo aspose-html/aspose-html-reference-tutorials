@@ -205,5 +205,3 @@ A4 용지 크기에 맞는 `output.pdf`가 생성되고, JavaScript 기반 차�
 - **Set A4 Page Size** – 청구서나 영수증용 맞춤 페이지 크기에 대해 더 깊이 알아보세요.  
 
 문제가 발생하면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되시고, 완벽한 크기의 PDF를 즐기세요! 
-
-![Set PDF page size example](https://example.com/images/set-pdf-page-size.png "set pdf page size")

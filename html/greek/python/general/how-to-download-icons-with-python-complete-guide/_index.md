@@ -49,8 +49,6 @@ url: /el/python/general/how-to-download-icons-with-python-complete-guide/
 
 Τα έχετε; Τέλεια—ας βουτήξουμε.
 
-![Παράδειγμα λήψης εικονιδίων](https://example.com/placeholder.png "παράδειγμα λήψης εικονιδίων")
-
 ---
 
 ## Step 1: Load the HTML Document in Python  

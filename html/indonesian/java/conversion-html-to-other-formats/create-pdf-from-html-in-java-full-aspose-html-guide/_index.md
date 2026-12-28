@@ -224,8 +224,6 @@ Penyesuaian ini menunjukkan mengapa **convert html to pdf** bukan sekadar satu b
 
 Berikut diagram sederhana yang merangkum alur dari file HTML ke file PDF menggunakan Aspose.HTML.
 
-![Diagram showing create pdf from html flow](https://example.com/images/html-to-pdf-flow.png "Diagram showing create pdf from html flow")
-
 *Teks alt gambar:* **Diagram showing create pdf from html flow** – menggambarkan langkah‑langkah membaca HTML, memproses sumber daya, dan menulis PDF.
 
 ## Menguji Hasil

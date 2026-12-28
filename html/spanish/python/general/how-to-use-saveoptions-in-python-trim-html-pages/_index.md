@@ -190,8 +190,6 @@ Ejecuta el script, apunta `INPUT` a cualquier archivo HTML complejo y obtendrás
 
 A continuación tienes un diagrama rápido que ilustra el flujo — desde cargar el documento, pasando por el manejo de recursos, hasta guardar el resultado recortado.
 
-![how to use saveoptions example](https://example.com/placeholder.png "Diagram showing how to use SaveOptions to trim HTML pages")
-
 *Texto alternativo:* **ejemplo de cómo usar saveoptions** – muestra el proceso de tres pasos de cargar, configurar y guardar un documento HTML.
 
 ---

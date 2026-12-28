@@ -151,7 +151,6 @@ Now we attach a callback with `thenAccept` to print the result, and we block the
 > **Why we call `get()`:** In a real application you’d probably continue processing elsewhere. Here we block to keep the example self‑contained.
 
 ## Visual overview
-![Diagram showing how to run JavaScript asynchronously with CompletableFuture](https://example.com/diagram.png "How to Run JavaScript – Async Flow")
 
 [Diagram showing how to run JavaScript asynchronously with CompletableFuture](https://example.com/diagram.png "How to Run JavaScript – Async Flow")
 

@@ -42,8 +42,6 @@ url: /zh/java/conversion-html-to-various-image-formats/how-to-render-html-comple
 
 无需额外的本地库，无需 Chrome headless，全部交给 Aspose 完成。
 
-![展示如何使用 Aspose HTML for Java 将 HTML 渲染为 PNG 的示意图](https://example.com/diagram.png "如何渲染 HTML 为 PNG 流程图")
-
 *图片 alt 文本：展示如何使用 Aspose HTML for Java 将 HTML 渲染为 PNG 的示意图*
 
 ## 第一步 – 加载 HTML 文档（如何渲染 HTML）

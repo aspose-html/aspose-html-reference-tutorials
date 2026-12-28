@@ -123,8 +123,6 @@ Nếu thư mục không tồn tại, `Save` sẽ ném ngoại lệ — vì vậy
 
 Sau khi chạy chương trình, bạn sẽ tìm thấy `output.png` ở vị trí bạn đã chỉ định. Mở nó sẽ hiển thị một canvas trắng 800 × 600 với từ **Hello** được render in đậm, căn giữa (hoặc căn trái tùy thuộc vào HTML của bạn). Dưới đây là một hình ảnh placeholder nhanh:
 
-![ví dụ cách render html](https://example.com/placeholder.png "cách render html sang PNG bằng Aspose.Html")
-
 *Văn bản alt hình ảnh*: **cách render html** – ví dụ PNG đầu ra được tạo bởi Aspose.Html.
 
 ## Các trường hợp đặc biệt & Câu hỏi thường gặp

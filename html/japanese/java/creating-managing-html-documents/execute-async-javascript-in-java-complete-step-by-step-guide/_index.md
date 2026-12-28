@@ -208,8 +208,6 @@ public class JsExecution {
 
 ## ビジュアル概要  
 
-![非同期 JavaScript 実行結果スクリーンショット](https://example.com/placeholder.png "非同期 JavaScript コンソール出力")
-
 *画像代替テキスト:* **非同期 JavaScript** のコンソール出力で取得したタイトルが表示されています。
 
 ---

@@ -257,8 +257,6 @@ Ukázali jsme vám **jak uložit HTML jako markdown** pomocí Aspose.HTML pro Ja
 
 Máte nějaký tip, který byste chtěli sdílet? Zanechte komentář, nebo forkněte příklad na GitHubu a otevřete pull request. Šťastné kódování!
 
-![Diagram showing HTML → Aspose.HTML → GitHub‑flavored Markdown](https://example.com/diagram.png "save html as markdown workflow")
-
 ## What Should You Learn Next?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.

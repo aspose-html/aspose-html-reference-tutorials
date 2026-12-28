@@ -254,7 +254,6 @@ Znovu použijte jedinou instanci `PdfSaveOptions`, abyste se vyhnuli zbytečném
 
 ## Vizuální shrnutí
 
-![příklad převodu html do pdf](https://example.com/images/convert-html-to-pdf.png "příklad převodu html do pdf")
 [příklad převodu html do pdf](https://example.com/images/convert-html-to-pdf.png "příklad převodu html do pdf")
 
 *Obrázek ukazuje pohled vedle sebe na původní HTML a vygenerované PDF.*

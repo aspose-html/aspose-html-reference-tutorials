@@ -164,8 +164,6 @@ Als de aantallen nul zijn, controleer dan je selector‑syntaxis en de daadwerke
 
 ## Bonus: Visueel overzicht (Afbeelding)
 
-![diagram hoe html te query'en, toont laden → CSS‑selector → XPath‑extractie](https://example.com/images/query-html-diagram.png "diagram hoe html te query'en")
-
 *Alt‑tekst bevat het primaire zoekwoord, wat voldoet aan SEO‑vereisten voor afbeeldingen.*
 
 ## Conclusie

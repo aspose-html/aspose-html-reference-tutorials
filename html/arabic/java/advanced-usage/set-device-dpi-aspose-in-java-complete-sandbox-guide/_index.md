@@ -192,8 +192,6 @@ public class SandboxExample {
 
 إذا واجهت أي صعوبات، اترك تعليقًا أدناه أو راجع وثائق Aspose.HTML for Java—مع ذلك، كل ما تحتاجه موجود هنا. برمجة سعيدة!  
 
-![مخطط رمل set device dpi aspose](https://example.com/images/set-device-dpi-aspose.png "Diagram showing DPI and viewport configuration in Aspose.HTML sandbox")
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.

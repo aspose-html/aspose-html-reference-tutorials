@@ -304,8 +304,6 @@ Give it a spin, tweak the pool size, or add extra cleaning rules—your next HTM
 
 ---
 
-![Fixed thread pool java illustration](https://example.com/fixed-thread-pool-java.png "Fixed thread pool java")
-
 [Fixed thread pool java illustration](https://example.com/fixed-thread-pool-java.png "Fixed thread pool java")
 
 **Last Updated:** 2026-06-24  

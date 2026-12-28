@@ -98,8 +98,6 @@ imageRenderer.Render();
 
 > **Ne göreceksiniz:** Bu çağrıdan sonra `imageRenderer` HTML’in bitmap temsiline sahiptir. İnceleyebilir, üzerinde değişiklik yapabilir ya da doğrudan bir akıma yazabilirsiniz.
 
-![HTML belge oluşturma C# örneği](https://example.com/assets/create-html-document-csharp.png "HTML belge oluşturma C# örneği")
-
 *Görselin alt metni SEO için anahtar kelimeyi içerir.*
 
 ## Adım 5 – Render edilmiş görüntüyü kaydetme  

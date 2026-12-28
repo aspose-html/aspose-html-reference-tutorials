@@ -235,8 +235,6 @@ Aspose.HTML menulis pesan diagnostik ke konsol secara default. Anda dapat mengar
 
 ## Gambaran Visual
 
-![diagram batch konversi html ke pdf](https://example.com/batch-diagram.png "Diagram yang menunjukkan bagaimana konversi html ke pdf, konversi svg ke png, dan konversi epub ke docx diantre dan diproses bersama")
-
 *Teks alt gambar:* **html to pdf conversion** diagram batch yang menggambarkan beberapa jenis file diproses dalam satu kali menjalankan
 
 ---

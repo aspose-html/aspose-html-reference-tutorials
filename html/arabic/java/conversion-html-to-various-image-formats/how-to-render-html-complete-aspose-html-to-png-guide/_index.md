@@ -44,8 +44,6 @@ url: /ar/java/conversion-html-to-various-image-formats/how-to-render-html-comple
 
 لا مكتبات أصلية إضافية، لا Chrome headless، فقط Aspose يقوم بالعمل الشاق.
 
-![مخطط يوضح كيفية عرض HTML إلى PNG باستخدام Aspose HTML for Java](https://example.com/diagram.png "مخطط تدفق كيفية عرض HTML إلى PNG")
-
 *نص بديل للصورة: مخطط يوضح كيفية عرض HTML إلى PNG باستخدام Aspose HTML for Java*
 
 ## الخطوة 1 – تحميل مستند HTML (كيفية عرض HTML)

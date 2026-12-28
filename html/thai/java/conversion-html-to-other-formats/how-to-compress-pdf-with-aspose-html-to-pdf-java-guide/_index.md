@@ -188,8 +188,6 @@ A: ใช้ `PdfConversionOptions.setPdfACompliance(PdfACompliance.PdfA_1b)` �
 
 ## ภาพรวมเชิงภาพ
 
-![แผนภาพตัวอย่างการบีบอัด pdf](https://example.com/images/compress-pdf-diagram.png "แผนภาพแสดงขั้นตอนการแปลงจาก HTML → Sandbox (custom screen) → PDF options (compress) → Output PDF")
-
 *ข้อความ alt มีคีย์เวิร์ดหลักเพื่อให้สอดคล้องกับข้อกำหนด SEO.*
 
 ## สรุป

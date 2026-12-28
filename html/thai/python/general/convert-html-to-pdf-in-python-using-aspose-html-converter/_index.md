@@ -147,8 +147,6 @@ print(f"✅ HTML successfully converted to PDF: {pdf_output}")
 
 หลังจากรันสคริปต์ `output.pdf` จะมีการแสดงผลที่ตรงกับ `input.html` เปิดด้วยโปรแกรมดู PDF ใดก็ได้เพื่อยืนยันว่าฟอนต์, รูปภาพ, และการแบ่งหน้า ตรงกับหน้าเว็บต้นฉบับ
 
-![แผนภาพการแปลง](https://example.com/conversion-diagram.png "แผนภาพแสดงการแปลงไฟล์ HTML และ EPUB เป็น PDF ด้วย Aspose HTML Converter")
-
 *(ข้อความแทนรูป: แผนภาพแสดงการแปลงไฟล์ HTML และ EPUB เป็น PDF ด้วย Aspose HTML Converter)*
 
 ---

@@ -195,8 +195,6 @@ Selanjutnya, Anda mungkin ingin menjelajahi fitur lanjutan seperti menambahkan l
 
 Punya SVG unik yang sulit Anda tangani? Tinggalkan komentar, dan kami akan membantu memecahkannya bersama. Selamat coding, dan nikmati mengubah vektor tersebut menjadi PNG yang tajam!
 
-![Diagram showing create SVG document workflow](https://example.com/images/svg-to-png-workflow.png "Diagram showing create SVG document workflow")
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.

@@ -57,8 +57,6 @@ url: /ru/java/conversion-html-to-other-formats/how-to-convert-webpage-to-pdf-in-
 
 ---
 
-![How to convert webpage to pdf example](https://example.com/images/convert-webpage-to-pdf.png "Illustration of converting a webpage to PDF using Aspose.HTML in Java")
-
 ## Шаг 1 – Настройка песочницы рендеринга (Основное ключевое слово в действии)
 
 Когда вы конвертируете живую веб‑страницу, движку рендеринга необходимо знать размеры области просмотра, коэффициент пикселей устройства и другие детали окружения. Без песочницы вы можете получить обрезанный контент или отсутствующие изображения.

@@ -241,8 +241,6 @@ This is **bold** text.
 
 ขอให้แปลงสำเร็จ, และอย่าลังเลที่จะฝากคอมเมนต์หากเจออุปสรรค! 
 
-![convert html to markdown example output](https://example.com/images/convert-html-to-markdown.png "convert html to markdown example output")
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [Markdown to HTML Java - แปลงด้วย Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)

@@ -214,8 +214,6 @@ A: 每個 `Sandbox` 實例都是獨立的，但若在多執行緒間共享同一
 
 ## 視覺概覽
 
-![顯示在行動沙盒中設定裝置像素比的圖示](https://example.com/images/sandbox-diagram.png "設定裝置像素比圖示")
-
 [顯示在行動沙盒中設定裝置像素比的圖示](https://example.com/images/sandbox-diagram.png "設定裝置像素比圖示")
 
 *上圖說明了從配置 `SandboxOptions`（包括 **set screen width height** 與 **set device pixel ratio**）到載入 URL 並擷取標題的整體流程。*

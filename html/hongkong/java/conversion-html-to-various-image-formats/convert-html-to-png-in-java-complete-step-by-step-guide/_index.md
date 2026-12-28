@@ -185,5 +185,3 @@ Aspose.HTML 支援部分 JavaScript。如果頁面依賴複雜的前端框架，
 接下來，你可以透過更換 `ImageConversionOptions` 的 `setFormat` 屬性，探索以其他格式（JPEG、BMP）**render webpage to image**，或使用同一函式庫進行 PDF 產生。無論如何，你現在已具備在 Java 中以程式方式渲染圖像的堅實基礎。
 
 祝開發愉快，盡情嘗試——有時最佳結果來自於微調 sandbox 尺寸或 DPI 設定。若遇到任何問題，歡迎在下方留言，我很樂意協助！
-
-![將 HTML 轉換為 PNG 範例](https://example.com/placeholder-image.png "將 HTML 轉換為 PNG 結果")

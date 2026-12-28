@@ -228,8 +228,6 @@ Bu sorunları erken ele almak, ileride sayısız hata ayıklama oturumundan sizi
 
 Örneği çalıştırdıktan sonra `output.pdf` dosyasını herhangi bir PDF görüntüleyicide açın. `input.html` dosyasının başlıkları, paragrafları ve (varsa) görselleri A4 sayfalarına düzgün bir şekilde yerleştirilmiş olarak görmelisiniz. Dosya boyutu, düz metin için yaklaşık 50 KB, görsel ağırlıklı sayfalar için birkaç yüz kilobayt arasında değişir.
 
-![HTML'den PDF oluşturma örnek çıktısı](https://example.com/assets/create-pdf-from-html.png "HTML'den PDF oluşturma örnek çıktısı")
-
 *Yukarıdaki ekran görüntüsü, basit bir HTML sayfasının temiz bir PDF'e dönüştürülmüş halini gösterir.*
 
 ## Özet & Sonraki

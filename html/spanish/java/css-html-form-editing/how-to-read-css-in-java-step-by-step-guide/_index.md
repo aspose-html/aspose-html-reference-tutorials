@@ -49,8 +49,6 @@ Si aún no has añadido Aspose.HTML a tu proyecto, inserta la siguiente dependen
 
 Ahora, vamos a sumergirnos.
 
-![captura de cómo leer css](https://example.com/placeholder.png "ejemplo de cómo leer css en Java")
-
 ## Cómo leer valores CSS en Java
 
 ### Paso 1 – Cargar el documento HTML (load html document java)

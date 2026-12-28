@@ -257,8 +257,6 @@ Chúng tôi đã chỉ cho bạn **cách lưu HTML dưới dạng markdown** b�
 
 Có ý tưởng nào muốn chia sẻ? Hãy để lại bình luận, hoặc fork ví dụ trên GitHub và mở pull request. Chúc bạn lập trình vui!
 
-![Sơ đồ cho thấy HTML → Aspose.HTML → Markdown kiểu GitHub](https://example.com/diagram.png "luồng công việc lưu html thành markdown")
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

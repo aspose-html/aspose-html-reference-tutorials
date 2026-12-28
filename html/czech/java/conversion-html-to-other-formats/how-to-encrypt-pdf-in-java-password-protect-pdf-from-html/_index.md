@@ -166,8 +166,6 @@ Converter.convertDocument(
 
 ### Vizualizace
 
-![diagram jak zašifrovat pdf](https://example.com/images/pdf-encryption.png "diagram jak zašifrovat pdf")
-
 *Diagram ukazuje tok: HTML → Converter → PdfSaveOptions (se šifrováním) → Zašifrované PDF.*
 
 ---

@@ -42,8 +42,6 @@ Dans ce guide, nous parcourrons une solution complète, de bout en bout, qui uti
 
 Pas de services externes, pas d'I/O fichier, juste du code C# pur que vous pouvez intégrer à n'importe quel projet console ou ASP.NET.
 
-![Exemple de création de HTML à partir d'une chaîne](https://example.com/create-html-from-string.png "Exemple de création de HTML à partir d'une chaîne")
-
 *Texte alternatif de l'image : Exemple de création de HTML à partir d'une chaîne montrant un extrait de code et la sortie console.*
 
 ## Prérequis

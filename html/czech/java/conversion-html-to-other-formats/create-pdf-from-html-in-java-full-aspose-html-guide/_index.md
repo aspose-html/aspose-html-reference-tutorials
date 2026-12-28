@@ -222,8 +222,6 @@ Tyto úpravy ukazují, proč **convert html to pdf** není jen jednorázová jed
 
 Níže je jednoduchý diagram, který shrnuje tok od HTML souboru k PDF souboru pomocí Aspose.HTML.
 
-![Diagram ukazující tok vytvoření PDF z HTML](https://example.com/images/html-to-pdf-flow.png "Diagram ukazující tok vytvoření PDF z HTML")
-
 *Alternativní text:* **Diagram ukazující tok vytvoření PDF z HTML** – ilustruje kroky čtení HTML, zpracování zdrojů a zápisu PDF.
 
 ## Testování výsledku

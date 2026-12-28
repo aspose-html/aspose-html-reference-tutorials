@@ -47,8 +47,6 @@ In this tutorial we'll walk through **how to download icons** from an HTML file 
 
 Got those? Great—let's dive in.
 
-![How to download icons example](https://example.com/placeholder.png "how to download icons example")
-
 ---
 
 ## Step 1: Load the HTML Document in Python  

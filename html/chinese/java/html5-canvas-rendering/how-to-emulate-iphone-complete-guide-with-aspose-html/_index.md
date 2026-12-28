@@ -37,8 +37,6 @@ url: /zh/java/html5-canvas-rendering/how-to-emulate-iphone-complete-guide-with-a
 
 ---
 
-![如何模拟 iPhone 截图](https://example.com/images/iphone-emulation.png "使用 Aspose.HTML sandbox 模拟 iPhone")
-
 ## 如何使用 Aspose.HTML Sandbox 模拟 iPhone
 
 我们首先需要一个能够反映 iPhone **物理尺寸** *以及* 像素密度的 `Screen`。这正是 **如何准确模拟 iPhone** 的核心。

@@ -198,8 +198,6 @@ HTML 仕様では ID は一意であるべきですが、実務では例外も�
 
 ## ビジュアルサマリー
 
-![how to load html example](https://example.com/placeholder-image.png "how to load html example")
-
 *Alt text:* how to load html example – ファイル読み込みからテキスト抽出までの流れを示す図
 
 ## まとめ

@@ -40,8 +40,6 @@ Prerequisiti? Solo un JDK recente (8 o superiore) e la libreria Aspose.HTML per 
 
 ---
 
-![diagramma di come estrarre html](https://example.com/placeholder.png "esempio di come estrarre html")
-
 *Testo alternativo dell'immagine: esempio di come estrarre html che mostra il flusso di lavoro dal caricamento al salvataggio.*
 
 ## Come estrarre HTML – Caricamento del documento

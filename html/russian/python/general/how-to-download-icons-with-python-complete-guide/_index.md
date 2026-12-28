@@ -48,8 +48,6 @@ url: /ru/python/general/how-to-download-icons-with-python-complete-guide/
 
 Все готово? Отлично — приступаем.
 
-![Как скачать иконки пример](https://example.com/placeholder.png "как скачать иконки пример")
-
 ---
 
 ## Шаг 1: Загрузить HTML‑документ в Python  

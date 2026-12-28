@@ -191,8 +191,6 @@ Teraz, gdy **jak ustawić licencję Aspose w Pythonie** jest już opanowane, mo�
 
 Jeśli napotkasz jakiekolwiek problemy, wróć do sekcji **Aktywacja licencji Aspose** lub zapoznaj się z oficjalną dokumentacją Aspose (strona konwersji PDF ma dedykowany podrozdział „Licensing”). Powodzenia w kodowaniu i ciesz się swobodą w pełni licencjonowanego środowiska Aspose.HTML!
 
-![Diagram przedstawiający przebieg zastosowania licencji Aspose w Pythonie – jak ustawić licencję Aspose](https://example.com/images/aspose-license-flow.png "przykład jak ustawić licencję Aspose w Pythonie")
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.

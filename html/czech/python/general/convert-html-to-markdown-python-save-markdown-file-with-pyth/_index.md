@@ -131,8 +131,6 @@ To je klasický výsledek **convert html to markdown python** pomocí Aspose.HTM
 
 ---
 
-![Diagram zobrazující tok od vstupu HTML k výstupu Markdown – convert html to markdown python](https://example.com/convert-html-to-markdown-python.png "convert html to markdown python příklad")
-
 *Ilustrace výše vizualizuje transformační pipeline.*
 
 ## Alternativní knihovny (když Aspose není možností)

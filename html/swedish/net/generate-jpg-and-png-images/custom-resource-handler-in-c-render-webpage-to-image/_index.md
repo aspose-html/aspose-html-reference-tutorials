@@ -71,8 +71,6 @@ I den här guiden går vi igenom hur du bygger en **custom resource handler** i 
 
 Det är allt. Inga extra tjänster, inga headless‑webbläsare, bara ren .NET‑kod.
 
-![Anpassad resurs‑hanterare sparar renderade resurser](https://example.com/assets/custom-resource-handler.png "anpassad resurs‑hanterare")
-
 ## Steg 1: Bygg en **Custom Resource Handler**
 
 Det första du behöver är en klass som ärver från `ResourceHandler`. Det är här magin sker: varje bild, CSS‑fil eller typsnitt som renderaren begär dirigeras genom din hanterare, och du bestämmer var den ska skrivas.

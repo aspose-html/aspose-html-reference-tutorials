@@ -196,8 +196,6 @@ Running this code on Java 17 with Aspose HTML 23.12 prints the expected va
 
 ## Diagram – Visual Overview
 
-![Diagram showing get computed css process in Java](https://example.com/diagram-get-computed-css.png "Diagram showing get computed css process in Java")
-
 *The image illustrates the flow from loading an HTML string to extracting computed CSS values.*
 
 ## Conclusion

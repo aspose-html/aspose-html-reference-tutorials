@@ -211,5 +211,3 @@ Futtasd a programot (`dotnet run`), majd nyisd meg a `C:\Temp\Images\output.png`
 Nyugodtan módosítsd a méreteket, próbálj ki különböző HTML‑részleteket, vagy integráld ezt a kódrészletet egy web‑API‑ba, amely PNG‑előnézeteket szolgáltat „on‑the‑fly”. A lehetőségek határtalanok, ha tudod, **hogyan rendereljük a HTML‑t** programozottan.
 
 ---
-
-![How to render HTML as PNG example](https://example.com/placeholder.png "How to render HTML as PNG – sample output")

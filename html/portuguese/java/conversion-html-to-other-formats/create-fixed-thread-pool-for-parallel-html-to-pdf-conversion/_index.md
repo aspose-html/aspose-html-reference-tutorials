@@ -41,8 +41,6 @@ Nos próximos minutos vamos abordar:
 
 Sem ferramentas externas, sem scripts “execute‑uma‑vez” mágicos — apenas Java puro, algumas linhas de código e uma explicação clara do *porquê* de cada parte.
 
-![Diagrama de pool de threads fixas](https://example.com/fixed-thread-pool.png "Diagrama de pool de threads fixas"){alt="Diagrama de pool de threads fixas"}
-
 ## Etapa 1: Criar Pool de Threads Fixas para Processamento Paralelo
 
 A primeira coisa que precisamos é de um pool de threads de trabalho que corresponda ao número de núcleos lógicos da máquina. Usar `Runtime.getRuntime().availableProcessors()` garante que não sobrecarregaremos a CPU, o que na verdade nos deixaria mais lentos.

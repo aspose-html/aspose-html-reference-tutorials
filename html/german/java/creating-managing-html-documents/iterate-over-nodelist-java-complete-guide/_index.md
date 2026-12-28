@@ -126,8 +126,6 @@ https://example.com/page2
 
 ## Bonus – Visual Summary
 
-![Iteriere über NodeList Java Diagramm, das Laden, Namespace-Registrierung, querySelectorAll und Iterationsschritte zeigt](https://example.com/iterate-nodelist-java.png "Iteriere über NodeList Java")
-
 *Alt‑Text enthält das primäre Schlüsselwort, um SEO‑Anforderungen zu erfüllen.*
 
 ---

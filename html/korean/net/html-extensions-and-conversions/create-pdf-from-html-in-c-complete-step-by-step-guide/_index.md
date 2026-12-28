@@ -127,8 +127,6 @@ Adobe Reader, Foxit, 혹은 브라우저 등 어떤 PDF 뷰어에서 파일을 �
 
 ## 시각적 개요
 
-![HTML에서 PDF 생성 워크플로우 다이어그램 – HTML 로드, 렌더링 구성, PDF 저장](https://example.com/images/pdf-from-html-workflow.png)
-
 *Alt text:* **HTML에서 PDF 생성 워크플로우 다이어그램**
 
 ## 마무리

@@ -35,8 +35,6 @@ url: /zh-hant/java/conversion-html-to-other-formats/create-pdf-from-markdown-qui
 
 就這樣。無需龐大的框架，亦不需要 Web 伺服器。只要一個文字編輯器與終端機即可。
 
-![從 Markdown 建立 PDF 範例](https://example.com/create-pdf-from-markdown.png "從 markdown 建立 pdf")
-
 ## 步驟 1 – 將 Aspose.HTML 加入專案
 
 首先，告訴你的建置工具去取得 Aspose.HTML 函式庫。若使用 Maven，請將以下內容放入 `pom.xml`：

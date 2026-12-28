@@ -261,8 +261,6 @@ Cada una de estas extensiones se basa en el mismo principio central que exploram
 
 ¿Tienes preguntas o un caso complicado? ¡Deja un comentario y feliz codificación!
 
-![Diagrama que ilustra el flujo de convertir html a pdf con Aspose.HTML](https://example.com/convert-html-to-pdf-diagram.png "flujo de convertir html a pdf")
-
 ## Tutoriales relacionados
 
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)

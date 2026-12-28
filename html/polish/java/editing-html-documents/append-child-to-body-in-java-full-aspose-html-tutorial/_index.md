@@ -138,8 +138,6 @@ A `modified.html` wygląda teraz tak (fragment):
 
 Zauważ nowy `<p>` tuż przed zamykającym tagiem `</body>` – to efekt **append child to body**, który chcieliśmy osiągnąć.
 
-![Diagram showing a paragraph node being appended to the body element – append child to body](https://example.com/append-child-body.png "append child to body example")
-
 *Tekst alternatywny obrazu: **append child to body** illustration*
 
 ## Często zadawane pytania i pułapki

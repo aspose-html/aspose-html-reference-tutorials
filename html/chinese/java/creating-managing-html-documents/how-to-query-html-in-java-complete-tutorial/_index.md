@@ -51,8 +51,6 @@ Aspose.HTML 提供了 **单一且文档完善的 API**，同时支持 CSS 选择
 - **以 Java 方式统计元素**。  
 - 实际场景中的技巧、陷阱和变体。
 
-![如何查询 html 示例](https://example.com/images/query-html.png "展示如何使用 Java 查询 html 的截图")
-
 ## 如何查询 HTML – 加载文档
 
 在提出任何查询之前，你需要一个文档对象来进行检查。Aspose.HTML 的 `HTMLDocument` 类负责完成繁重的工作。

@@ -146,8 +146,6 @@ namespace AsposeHtmlToPdfDemo
 - **Visual:** A single‑page PDF containing a heading and a paragraph. The paragraph text appears sharp, with no anti‑aliasing fuzziness.  
 - **Console output:** `PDF successfully created at: output/hinted.pdf`
 
-![Create PDF from HTML example](https://example.com/images/create-pdf-from-html.png "Create PDF from HTML – rendered output")
-
 *Image alt text:* **create pdf from html example** – shows the rendered PDF with hinted text.
 
 ## Improve PDF Text Quality – Why Hinting Helps

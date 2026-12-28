@@ -77,8 +77,6 @@ Sebelum kita mulai, pastikan Anda memiliki:
 
 Itu saja. Tanpa suite pemrosesan gambar yang berat, tanpa alat CLI eksternal. Hanya Python dan satu paket.
 
-![Cara rasterisasi SVG di Python – diagram proses konversi](https://example.com/placeholder-image.png "Cara rasterisasi SVG di Python – diagram proses konversi")
-
 ## Langkah 1: Instal dan Impor Aspose.HTML
 
 Langkah pertama—pasang library ke mesin Anda dan impor kelas yang akan kita gunakan.

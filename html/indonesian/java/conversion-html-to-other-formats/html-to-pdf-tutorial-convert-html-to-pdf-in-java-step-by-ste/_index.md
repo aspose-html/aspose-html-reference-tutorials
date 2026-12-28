@@ -71,8 +71,6 @@ Pada akhir tutorial Anda akan dapat menjawab “how to convert html” dalam pro
 
 Itu saja. Tanpa Docker, tanpa Chrome headless, tanpa akrobatik PDF‑box.
 
-![Screenshot of the generated PDF from the html to pdf tutorial](https://example.com/assets/html-to-pdf-result.png "html to pdf tutorial result preview")
-
 ## Langkah 1 – Tambahkan Aspose.HTML ke Proyek Anda
 
 Pertama, beri tahu Maven di mana mengambil pustaka Aspose. Buka `pom.xml` Anda dan sisipkan dependensi berikut di dalam blok `<dependencies>`:

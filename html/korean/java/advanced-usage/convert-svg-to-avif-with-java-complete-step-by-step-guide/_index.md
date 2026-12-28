@@ -228,8 +228,6 @@ public class SvgToAvif {
 
 > **Note:** 이 클래스는 두 변환을 순차적으로 수행하며 같은 `logo.avif` 파일을 덮어씁니다. 실제 스크립트에서는 `logo_lossy.avif`와 `logo_lossless.avif`처럼 다른 파일명으로 저장하는 것이 일반적입니다.
 
-![SVG를 AVIF로 변환하는 워크플로우 다이어그램](https://example.com/convert-svg-to-avif.png "SVG 소스부터 AVIF 출력까지의 변환 과정을 보여주는 다이어그램")
-
 *Alt text: “SVG 소스, Aspose.HTML 변환 단계, AVIF 출력 과정을 나타낸 워크플로우 다이어그램.”*
 
 ## 흔히 묻는 질문 및 예외 상황

@@ -196,8 +196,6 @@ java -cp ".:path/to/aspose-html.jar" SandboxRenderExample
 
 ## 预期结果截图
 
-![如何渲染HTML结果](https://example.com/output-screenshot.png "渲染的PNG文件截图 – 如何渲染HTML")
-
 *上图展示了渲染一个简单 HTML 页面时的典型输出。*
 
 ---

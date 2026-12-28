@@ -208,8 +208,6 @@ for html_file in html_files:
 
 다음으로는 **맞춤 헤더/푸터가 포함된 HTML → PDF 변환**, **PDF를 이메일 첨부 파일로 임베드**, 혹은 **Aspose.HTML의 HTML‑to‑DOCX 기능** 등을 살펴보세요. 다양한 CSS 레이아웃, 대용량 데이터 테이블, 동적 차트를 실험해 보며 변환기가 다양한 콘텐츠에서 얼마나 높은 충실도를 유지하는지 확인해 보시기 바랍니다. 즐거운 코딩 되세요!  
 
-![convert html to pdf example](https://example.com/convert-html-to-pdf.png){alt="HTML을 PDF로 변환 예시"}
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 한 연관 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.

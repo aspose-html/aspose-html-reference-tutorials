@@ -69,8 +69,6 @@ url: /th/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-web
 
 แค่นั้นเอง ไม่ต้องใช้บริการเสริม ไม่ต้องใช้ headless browser เพียงแค่โค้ด .NET ธรรมดา
 
-![Custom resource handler saving rendered resources](https://example.com/assets/custom-resource-handler.png "custom resource handler")
-
 ## ขั้นตอนที่ 1: สร้าง **Custom Resource Handler**
 
 สิ่งแรกที่คุณต้องมีคือคลาสที่สืบทอดจาก `ResourceHandler`. ที่นี่คือจุดที่เวทมนตร์เกิดขึ้น: ทุกภาพ, ไฟล์ CSS หรือฟอนต์ที่ตัวเรนเดอร์ร้องขอจะถูกส่งผ่านตัวจัดการของคุณและคุณจะตัดสินใจว่าจะบันทึกไว้ที่ไหน

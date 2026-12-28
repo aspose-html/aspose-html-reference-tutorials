@@ -170,8 +170,6 @@ class FontStyleDemo
 
 运行程序后，会在桌面生成名为 `styled.pdf` 的文件。打开后应显示单页，文本为 **Hello, Aspose.HTML!**，使用 24 px 斜体 Arial——正是 CSS 所指定的样式。
 
-![render html to pdf example](https://example.com/render-html-to-pdf.png "Screenshot of the generated PDF – render html to pdf")
-
 ## 常见问题与边缘情况
 
 ### 我可以使用外部字体吗？

@@ -256,7 +256,6 @@ Riutilizza una singola istanza di `PdfSaveOptions` per evitare la creazione inut
 
 ## Riepilogo visivo
 
-![convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 [convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 
 *L'immagine mostra una vista affiancata dell'HTML originale e del PDF generato.*

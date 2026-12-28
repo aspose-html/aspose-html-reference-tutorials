@@ -237,8 +237,6 @@ public class JsEngineFullDemo {
 
 ## ## Görsel Açıklama
 
-![Java’dan JavaScript Çalıştırma özel user-agent örneği](https://example.com/images/run-js-from-java.png "Java’dan JavaScript Çalıştırma özel user-agent örneği")
-
 *Şema akışı gösterir: Java → Aspose.HTML `Window` → JavaScript yürütme → Sonuç.*
 
 ---

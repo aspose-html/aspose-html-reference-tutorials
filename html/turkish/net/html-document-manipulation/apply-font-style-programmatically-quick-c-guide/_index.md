@@ -228,5 +228,3 @@ Sırada ne var? Bu yaklaşımı kullanıcı‑tabanlı ayarlarla birleştirin ya
 Bu **metin biçimlendirme öğreticisinden** faydalandıysanız, bir yorum bırakın ya da kendi varyasyonlarınızı paylaşın. İyi kodlamalar, UI’niz her zaman istediğiniz gibi görünsün!
 
 ---
-
-![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png

@@ -244,5 +244,3 @@ Dari sini Anda dapat memperluas solusi—menyimpan URL dalam daftar, menyaring b
 - **Tambahkan unit test** menggunakan JUnit untuk memverifikasi bahwa ekspresi XPath Anda mengembalikan jumlah tautan yang diharapkan.
 
 Selamat coding, dan jangan biarkan namespace memperlambat Anda!  
-
-![Diagram yang menunjukkan bagaimana program Java membaca file XHTML, menerapkan XPath yang sadar namespace, dan mencetak nilai href – cara membaca file xhtml](https://example.com/images/xhtml-read-diagram.png "cara membaca file xhtml")

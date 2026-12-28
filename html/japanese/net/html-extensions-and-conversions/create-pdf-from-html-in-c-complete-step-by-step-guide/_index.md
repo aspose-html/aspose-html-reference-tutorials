@@ -126,8 +126,6 @@ Successfully saved PDF to: C:\MyDocs\Invoice.pdf
 
 ## ビジュアル概要
 
-![HTML から PDF を作成するワークフロー – HTML の読み込み、レンダリング設定、PDF として保存](https://example.com/images/pdf-from-html-workflow.png)
-
 *代替テキスト:* **HTML から PDF を作成するワークフローダイアグラム**
 
 ## まとめ

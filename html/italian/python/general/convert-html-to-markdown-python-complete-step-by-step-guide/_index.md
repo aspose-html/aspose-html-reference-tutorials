@@ -64,8 +64,6 @@ Copriremo anche alcuni scenari “cosa succede se”, come personalizzare la car
 
 Tutto qui. Nessun pacchetto pip extra, nessuna opzione complicata da riga di comando. Iniziamo.
 
-![convert html to markdown python example](https://example.com/image.png "convert html to markdown python example")
-
 ## convert html to markdown python – Configurare l'ambiente
 
 Prima di tutto: installa il pacchetto Aspose.HTML. Apri un terminale ed esegui:

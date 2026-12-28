@@ -206,8 +206,6 @@ for html_file in html_files:
 
 接下来，探索以下相关主题，如 **使用自定义页眉/页脚将 HTML 文档转换为 PDF**、**将 PDF 嵌入电子邮件附件**，或 **使用 Aspose.HTML 的 HTML‑to‑DOCX 功能**。尝试不同的 CSS 布局、大型数据表和动态图表，观察转换器如何在各种内容下保持高保真度。祝编码愉快！  
 
-![convert html to pdf example](https://example.com/convert-html-to-pdf.png){alt="convert html to pdf example"}
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，帮助您在项目中进一步运用所学技术。每个资源都提供完整的可运行代码示例和逐步解释，助您掌握更多 API 功能并探索替代实现方案。

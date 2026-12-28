@@ -96,8 +96,6 @@ imageRenderer.Render();
 
 > **결과 확인:** 이 호출 이후 `imageRenderer`는 HTML의 비트맵 표현을 보유합니다. 이를 검사하거나, 추가 조작을 가하거나, 바로 스트림에 기록할 수 있습니다.
 
-![HTML 문서 C# 예제 생성](https://example.com/assets/create-html-document-csharp.png "HTML 문서 C# 예제 생성")
-
 *이미지 대체 텍스트는 SEO를 위해 주요 키워드를 포함합니다.*
 
 ## 5단계 – 렌더링된 이미지 저장  

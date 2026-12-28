@@ -49,8 +49,6 @@ Here’s the thing: Java’s `ExecutorService` lets you spin up a **fixed thread
 
 That’s it. No extra servers, no Docker gymnastics. Just plain Java and a solid **java thread pool tutorial** foundation.
 
-![java thread pool tutorial 다이어그램](https://example.com/thread-pool-diagram.png "java thread pool tutorial – 병렬 변환 흐름에 대한 시각적 개요")
-
 *Alt text: 여러 HTML 파일을 동시에 처리하는 java thread pool tutorial를 보여주는 다이어그램.*
 
 ## Step 1 – 변환하려는 HTML 파일 목록 만들기  

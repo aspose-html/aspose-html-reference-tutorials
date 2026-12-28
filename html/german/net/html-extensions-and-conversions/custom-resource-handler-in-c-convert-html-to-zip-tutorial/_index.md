@@ -232,5 +232,3 @@ Bereit für den nächsten Schritt? Betten Sie CSS und Bilder in Ihr HTML ein, ex
 --- 
 
 *Abbildung, die den Ablauf eines benutzerdefinierten Ressourcen‑Handlers zeigt, der HTML in eine ZIP‑Datei verwandelt.*
-
-![custom resource handler workflow](https://example.com/placeholder-image.png "custom resource handler workflow")

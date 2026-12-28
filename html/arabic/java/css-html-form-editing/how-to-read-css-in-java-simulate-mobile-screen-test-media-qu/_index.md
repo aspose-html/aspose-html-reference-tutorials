@@ -185,8 +185,6 @@ public class SandboxTutorial {
 
 ## مرجع بصري
 
-![كيفية قراءة CSS في محاكاة صندوق الرمل](https://example.com/images/css-read-sandbox.png "كيفية قراءة CSS في محاكاة صندوق الرمل")
-
 *تُظهر لقطة الشاشة إخراج وحدة التحكم بعد تشغيل كود الدرس.*
 
 ---

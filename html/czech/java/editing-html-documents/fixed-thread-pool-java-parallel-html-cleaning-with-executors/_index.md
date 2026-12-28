@@ -306,8 +306,6 @@ Vyzkoušejte ho, upravte velikost poolu nebo přidejte další pravidla čiště
 
 ---
 
-![Ilustrace pevného thread pool java](https://example.com/fixed-thread-pool-java.png "Ilustrace pevného thread pool java")
-
 [Ilustrace pevného thread pool java](https://example.com/fixed-thread-pool-java.png "Ilustrace pevného thread pool java")
 
 **Poslední aktualizace:** 2026-06-24  

@@ -245,5 +245,3 @@ Od tego momentu możesz rozbudować rozwiązanie — przechowywać URL‑e w li�
 - **Dodaj testy jednostkowe** używając JUnit, aby zweryfikować, że Twoje wyrażenie XPath zwraca oczekiwaną liczbę linków.
 
 Miłego kodowania i nie pozwól, aby przestrzenie nazw spowalniały Cię!  
-
-![Diagram showing how the Java program reads an XHTML file, applies a namespace‑aware XPath, and prints href values – how to read xhtml file](https://example.com/images/xhtml-read-diagram.png "how to read xhtml file")

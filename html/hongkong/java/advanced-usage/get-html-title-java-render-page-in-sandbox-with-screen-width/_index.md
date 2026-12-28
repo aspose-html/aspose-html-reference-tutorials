@@ -161,5 +161,3 @@ Selenium 驅動真實瀏覽器，較為笨重且較難 sandbox。Aspose.HTML 離
 我們示範了如何透過建立 **設定螢幕寬度 Java** 的 sandbox，載入遠端頁面，然後以單一方法呼叫 **擷取頁面標題 Java**，可靠地 **取得 HTML 標題 Java**。此範例完整、即開即用，說明了控制視口對於確定性結果的重要性。  
 
 試著執行、調整螢幕尺寸，觀察不同斷點下標題的變化。熟悉後，你可以將此模式延伸至擷取 meta description、Open Graph 標籤，甚至整段 DOM。祝開發順利，願你的標題永遠正確！
-
-![取得 HTML 標題 Java 範例輸出](https://example.com/images/get-html-title-java.png "取得 HTML 標題 Java – 顯示擷取到的標題之主控台輸出")

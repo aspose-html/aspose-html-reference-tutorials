@@ -45,8 +45,6 @@ Antes de mergulharmos, certifique‑se de que você tem os pré‑requisitos a s
 
 Sem serviços externos, sem APIs web — apenas Java puro. Se você já usa Maven, está pronto; caso contrário, o trecho Gradle está no final do guia.
 
-![Converter markdown para html diagrama de processo](https://example.com/markdown-to-html.png "Converter markdown para html")  
-
 *Texto alternativo da imagem: Diagrama do processo de conversão de markdown para html*
 
 ## Etapa 1: Instalar Aspose HTML for Java – o mecanismo que **Converte Markdown para HTML**

@@ -246,8 +246,6 @@ Nếu bạn đã sẵn sàng bước tiếp, hãy cân nhắc:
 
 Chúc bạn chuyển đổi vui vẻ, và đừng ngại để lại bình luận nếu gặp bất kỳ khó khăn nào!
 
-![ví dụ đầu ra chuyển đổi html sang markdown](https://example.com/images/convert-html-to-markdown.png "ví dụ đầu ra chuyển đổi html sang markdown")
-
 ## Related Tutorials
 
 - [Markdown sang HTML Java - Chuyển đổi với Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)

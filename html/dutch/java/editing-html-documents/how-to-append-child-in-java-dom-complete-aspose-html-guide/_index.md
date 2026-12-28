@@ -164,8 +164,6 @@ Let op hoe de `<div class="greeting">` zowel verschijnt als vervanging voor `#ol
 
 ## Visueel overzicht
 
-![voorbeeld van hoe een kind toe te voegen](https://example.com/append-child-diagram.png "Diagram dat laat zien hoe een nieuw div‑element wordt toegevoegd aan de body en een oud element vervangt"){: alt="voorbeeld van hoe een kind toe te voegen"}
-
 De illustratie hierboven koppelt elk code‑segment aan de resulterende DOM‑boom, waardoor het makkelijker wordt te zien waar knooppunten worden ingevoegd, vervangen of verwijderd.
 
 ## Veelgestelde vragen & randgevallen

@@ -173,8 +173,6 @@ public class ConvertEpubToPdf {
 
 ## ملخص بصري
 
-![مخطط يوضح كيفية تضمين الخطوط أثناء تحويل EPUB إلى PDF](https://example.com/diagram-embed-fonts.png "كيفية تضمين الخطوط")
-
 *الصورة أعلاه تُظهر التدفق: EPUB → HTMLDocument → PdfSaveOptions (تضمين الخطوط + الهوامش) → Converter → PDF.*
 
 ## الخلاصة

@@ -262,8 +262,6 @@ Sonraki adım? `title` öğesini bir `<meta>` etiketiyle değiştirin ya da beti
 
 Paylaşmak istediğiniz bir yaklaşım var mı? Aşağıya yorum bırakın, mutlu kodlamalar!  
 
-![Python script that finds an element by id and changes the HTML title](https://example.com/images/find-element-by-id.png "Python script finding element by id and changing HTML title")
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakın konuları kapsayan içeriklerdir. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.

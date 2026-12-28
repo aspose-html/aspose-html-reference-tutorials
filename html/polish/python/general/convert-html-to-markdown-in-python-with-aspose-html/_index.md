@@ -40,8 +40,6 @@ W tym samouczku przeprowadzimy Cię przez kompletny, działający przykład, kt�
 
 ---
 
-![Diagram przepływu konwersji html na markdown przy użyciu Aspose.HTML](https://example.com/convert-html-to-markdown-workflow.png "przepływ konwersji html na markdown")
-
 ## Czego będziesz potrzebować
 
 - Python 3.8+ (kod działa na 3.9, 3.10 i nowszych)

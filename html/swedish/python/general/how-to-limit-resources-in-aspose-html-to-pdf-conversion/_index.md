@@ -227,8 +227,6 @@ Redo för nästa steg? Prova att kombinera denna teknik med **aspose html to pdf
 
 Har du en knepig HTML‑sida som fortfarande beter sig konstigt? Lämna en kommentar nedan så felsöker vi tillsammans. Lycka till med konverteringen! 
 
-![Diagram som illustrerar hur man begränsar resurser under Aspose HTML till PDF‑konvertering](https://example.com/limit-resources-diagram.png "hur man begränsar resurser")
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.

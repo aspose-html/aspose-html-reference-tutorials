@@ -72,8 +72,6 @@ Görüntüleri Base64 olarak gömmek, dış dosya bağımlılıklarını ortadan
 
 Bu rehberin sonunda `embedded_images.md` adlı bir dosya üreten bir betiği çalıştırabilecek durumdasınız; bu Markdown dosyası, her görüntüyü zaten Base64 veri URI'si olarak gömülü şekilde içerir.
 
-![Python ile HTML'den Markdown'a Dönüştürme sırasında Görüntüleri Gömme](https://example.com/placeholder-image.png){.align-center width=600 alt="Python ile HTML'den Markdown'a Dönüştürme sırasında Görüntüleri Gömme"}
-
 ## HTML'den Markdown'a Dönüştürürken Görüntüleri Gömme
 
 Sürecin temeli, Aspose.HTML'in görüntüleri ayrı dosyalar olarak kopyalamak yerine gömmesi gerektiğini bilmesi için **ResourceHandlingOptions** yapılandırmasıdır. Aşağıdaki bölümler iş akışını net ve mantıklı adımlara ayırır.

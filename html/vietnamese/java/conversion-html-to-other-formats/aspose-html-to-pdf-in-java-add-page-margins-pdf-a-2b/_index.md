@@ -184,8 +184,6 @@ Bây giờ bạn đã thành thạo **aspose html to pdf** với lề tùy chỉ
 
 Mỗi mục này dựa trên nền tảng chúng tôi vừa xây dựng, cho phép bạn cung cấp tài liệu mạnh mẽ, tuân thủ tiêu chuẩn từ bất kỳ ứng dụng Java nào.
 
-![ví dụ chuyển đổi aspose html sang pdf](https://example.com/images/aspose-html-to-pdf.png "ví dụ chuyển đổi aspose html sang pdf")
-
 *Ảnh chụp màn hình trên hiển thị một tệp PDF/A‑2b mẫu được tạo từ nguồn HTML, với lề 20 pt.*
 
 ### Tổng kết

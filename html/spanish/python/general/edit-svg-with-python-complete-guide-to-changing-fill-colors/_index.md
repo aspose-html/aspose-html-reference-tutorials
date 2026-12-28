@@ -224,8 +224,6 @@ Acabas de aprender cómo **edit SVG with Python** de principio a fin: cargar el 
 
 Siéntete libre de experimentar, compartir tus hallazgos, o hacer preguntas en los comentarios. ¡Feliz codificación, y disfruta del colorido mundo de la manipulación programática de SVG!
 
-![Edit SVG with Python example](https://example.com/placeholder-image.png "Edit SVG with Python example")
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

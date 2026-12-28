@@ -163,8 +163,6 @@ Om räknarna är noll, dubbelkolla din selector‑syntax och det faktiska HTML�
 
 ## Bonus: Visuell översikt (Bild)
 
-![diagram som visar hur man frågar html – laddning → CSS selector → XPath extraktion](https://example.com/images/query-html-diagram.png "diagram som visar hur man frågar html")
-
 *Alt‑texten innehåller huvudnyckelordet, vilket uppfyller SEO‑kraven för bilder.*
 
 ## Slutsats

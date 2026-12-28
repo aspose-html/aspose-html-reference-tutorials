@@ -184,8 +184,6 @@ public class SandboxTutorial {
 
 ## Visual Overview
 
-![HTML‑to‑PDF रूपांतरण के लिए सैंडबॉक्स उपयोग को दर्शाने वाला आरेख](https://example.com/placeholder.png "सैंडबॉक्स उपयोग आरेख")
-
 *छवि में प्रवाह दिखाया गया है: Java code → SandboxOptions → DocumentSandbox → Converter → PDF.*
 
 ---

@@ -195,8 +195,6 @@ Om du behöver CSS‑layoutberäkningar eller faktisk rendering behöver du fort
 
 ## Visuell översikt
 
-![Execute JavaScript Java arbetsflödesdiagram](https://example.com/execute-js-java.png "Execute JavaScript Java diagram som visar dokumentladdning → script engine → DOM‑modifiering → output")
-
 *Bildtext:* *execute javascript java diagram som illustrerar stegen för att köra JavaScript på HTML och lägga till ett element i body.*
 
 ## Slutsats

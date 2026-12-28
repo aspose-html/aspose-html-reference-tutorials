@@ -254,7 +254,6 @@ Gunakan kembali satu instance `PdfSaveOptions` untuk menghindari pembuatan objek
 
 ## Ringkasan visual
 
-![contoh mengonversi html ke pdf](https://example.com/images/convert-html-to-pdf.png "contoh mengonversi html ke pdf")
 [contoh mengonversi html ke pdf](https://example.com/images/convert-html-to-pdf.png "contoh mengonversi html ke pdf")
 
 *Gambar menunjukkan tampilan berdampingan antara HTML asli dan PDF yang dihasilkan.*

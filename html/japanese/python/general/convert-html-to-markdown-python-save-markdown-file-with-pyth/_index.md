@@ -132,8 +132,6 @@ This is **bold** text.
 
 ---
 
-![HTML入力からMarkdown出力へのフローを示す図 – convert html to markdown python](https://example.com/convert-html-to-markdown-python.png "convert html to markdown python example")
-
 *上のイラストは変換パイプラインを視覚化したものです。*
 
 ## 代替ライブラリ（Aspose が使えない場合）

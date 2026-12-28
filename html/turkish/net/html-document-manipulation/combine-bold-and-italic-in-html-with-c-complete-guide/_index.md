@@ -37,8 +37,6 @@ Bu öğreticide tüm süreci adım adım inceleyeceğiz: küçük bir HTML fragm
 
 Başka bir bağımlılık yok. Zaten bir projeniz varsa sadece NuGet paketini ekleyin, hazırsınız.
 
-![Screenshot showing combined bold and italic text in a browser – combine bold and italic](https://example.com/combine-bold-italic.png)
-
 *Görsel alt metni: combine bold and italic*
 
 ## Adım 1: HTML Parçasını Yükleyin ve Bir Document Oluşturun

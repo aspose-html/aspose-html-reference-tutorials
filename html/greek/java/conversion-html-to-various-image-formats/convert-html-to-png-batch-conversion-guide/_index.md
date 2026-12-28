@@ -73,8 +73,6 @@ url: /el/java/conversion-html-to-various-image-formats/convert-html-to-png-batch
 
 ---
 
-![Διάγραμμα που δείχνει τη ροή από φάκελο HTML → Java batch converter → φάκελο εξόδου PNG (convert html to png)](https://example.com/convert-html-to-png-flow.png "ροή μετατροπής html σε png")
-
 *Image alt text: διάγραμμα που απεικονίζει πώς να μετατρέψετε html σε png χρησιμοποιώντας μια διαδικασία Java batch.*
 
 ## Γρήγορες απαντήσεις

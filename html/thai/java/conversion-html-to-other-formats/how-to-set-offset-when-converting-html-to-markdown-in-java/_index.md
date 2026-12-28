@@ -46,8 +46,6 @@ url: /th/java/conversion-html-to-other-formats/how-to-set-offset-when-converting
 
 > **เคล็ดลับ:** Aspose มีไลเซนส์ทดลองฟรี; คุณสามารถเปลี่ยนคีย์เชิงพาณิชย์ภายหลังโดยไม่ต้องแก้ไขโค้ดใด ๆ
 
-![How to set offset in HTML to Markdown conversion](https://example.com/placeholder-image.png "how to set offset")
-
 ## วิธีตั้งค่า Offset ในกระบวนการแปลง
 
 ตำแหน่ง **หลัก** ที่คุณควบคุมระดับหัวข้อคืออ็อบเจกต์ `MarkdownSaveOptions` เมธอด `setHeadingLevelOffset(int)` ของมันช่วยให้คุณเลื่อนหัวข้อทั้งหมดขึ้นหรือลงตามจำนวนที่กำหนด อยากให้แท็ก `<h1>` ทั้งหมดกลายเป็น `##` ใน Markdown? ให้ส่งค่า `1` เป็น offset

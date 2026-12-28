@@ -224,5 +224,3 @@ class Program
 다음 단계는? 여러 페이지를 하나의 아카이브로 압축하거나, 라이브러리의 PDF 렌더링 옵션을 사용해 PNG 대신 PDF를 생성해 보세요. 또한 ZIP을 암호화하거나 버전 관리를 위한 매니페스트 파일을 추가하는 것도 고려해 볼 수 있습니다.
 
 코딩을 즐기시고, C#으로 웹 콘텐츠를 묶는 간편함을 만끽하세요! 
-
-![Diagram showing the flow from loading HTML, applying a custom handler, zipping, and rendering to PNG](https://example.com/placeholder.png "how to zip html example diagram")

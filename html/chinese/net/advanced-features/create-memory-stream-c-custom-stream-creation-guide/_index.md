@@ -143,8 +143,6 @@ public class MyHandler : ResourceHandler
 
 ## 图片说明
 
-![显示创建内存流 c# 过程的图示](https://example.com/images/create-memory-stream-diagram.png)
-
 *Alt text:* 显示创建内存流 c# 过程的图示
 
 ## 完整可运行示例

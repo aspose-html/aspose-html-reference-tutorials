@@ -195,8 +195,6 @@ Nếu bạn cần tính toán layout CSS hoặc render thực tế, vẫn cần 
 
 ## Tổng quan hình ảnh
 
-![Sơ đồ quy trình Execute JavaScript Java](https://example.com/execute-js-java.png "Sơ đồ Execute JavaScript Java hiển thị quá trình tải tài liệu → engine script → sửa đổi DOM → đầu ra")
-
 *Image alt text:* *sơ đồ execute javascript java minh họa các bước chạy JavaScript trên HTML và thêm một phần tử vào body.*
 
 ## Kết luận

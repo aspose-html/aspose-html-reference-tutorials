@@ -38,8 +38,6 @@ url: /ar/net/html-document-manipulation/create-html-from-string-in-c-custom-reso
 
 لا خدمات خارجية، لا عمليات إدخال/إخراج ملفات، فقط كود C# نقي يمكنك وضعه في أي مشروع Console أو ASP.NET.
 
-![Create HTML from string example](https://example.com/create-html-from-string.png "Create HTML from string example")
-
 *نص بديل للصورة: مثال على إنشاء HTML من سلسلة يُظهر مقتطف الكود ومخرجات وحدة التحكم.*
 
 ## المتطلبات المسبقة

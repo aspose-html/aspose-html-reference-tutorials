@@ -260,8 +260,6 @@ Var och en av dessa bygger på samma grundprincip vi utforskade: konfigurera `Pd
 
 Har du frågor eller ett knepigt scenario? Lämna en kommentar, och lycka till med kodningen! 
 
-![Diagram som illustrerar arbetsflödet för convert html to pdf med Aspose.HTML](https://example.com/convert-html-to-pdf-diagram.png "convert html to pdf workflow")
-
 ## Relaterade handledningar
 
 - [Konvertera HTML till PDF i .NET med Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)

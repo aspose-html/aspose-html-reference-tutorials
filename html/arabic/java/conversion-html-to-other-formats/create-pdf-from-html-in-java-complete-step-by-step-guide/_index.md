@@ -241,6 +241,4 @@ PDF created at C:/my-project/output.pdf
 
 ---
 
-![مخطط إنشاء PDF من HTML](https://example.com/images/create-pdf-from-html.png "مخطط يوضح تدفق تحويل HTML → PDF – إنشاء pdf من html")
-
 *نص بديل للصورة: create pdf from html*

@@ -39,8 +39,6 @@ Az alábbiakban egy teljes, futtatható programot kapsz, amely:
 
 Nem szükséges előzetes tapasztalat az Aspose.HTML-lel – elegendő egy alap Java környezet és egy HTML fájl a teszteléshez.
 
-![querySelectorAll Java használata példa](https://example.com/images/queryselectorall-java.png "querySelectorAll Java használata")
-
 ---
 
 ## Amire szükséged lesz

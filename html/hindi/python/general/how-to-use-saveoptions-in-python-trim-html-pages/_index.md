@@ -190,8 +190,6 @@ if __name__ == "__main__":
 
 नीचे एक त्वरित डायग्राम है जो फ्लो को दिखाता है—डॉक्यूमेंट लोड करने से लेकर रिसोर्स हैंडलिंग, और ट्रिम्ड रिज़ल्ट को सेव करने तक।
 
-![how to use saveoptions example](https://example.com/placeholder.png "Diagram showing how to use SaveOptions to trim HTML pages")
-
 *Alt text:* **SaveOptions का उपयोग कैसे करें उदाहरण** – लोडिंग, कॉन्फ़िगरेशन, और HTML डॉक्यूमेंट को सेव करने की तीन‑स्टेप प्रक्रिया दिखाता है।
 
 ---

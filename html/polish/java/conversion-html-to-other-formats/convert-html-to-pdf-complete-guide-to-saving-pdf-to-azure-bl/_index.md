@@ -159,8 +159,6 @@ Jeśli rozmiar wynosi zero, sprawdź ponownie ścieżkę źródłowego HTML oraz
 
 ---
 
-![konwertowanie html do pdf przy użyciu Aspose i Azure Blob](https://example.com/images/convert-html-to-pdf-azure.png "konwertowanie html do pdf przy użyciu Aspose i Azure Blob")
-
 *Tekst alternatywny obrazu:* **konwertowanie html do pdf przy użyciu Aspose i Azure Blob**
 
 ---

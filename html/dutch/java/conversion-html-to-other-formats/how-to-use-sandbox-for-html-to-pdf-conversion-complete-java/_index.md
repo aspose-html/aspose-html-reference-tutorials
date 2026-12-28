@@ -153,8 +153,6 @@ Vervang `YOUR_DIRECTORY` door het absolute of relatieve pad waar je HTML zich be
 
 Na afloop van het programma vind je `responsive.pdf` in de `output`‑map. Open het met een PDF‑viewer en je zou de exacte lay‑out van `responsive.html` moeten zien, gerenderd op een virtueel scherm van 1280 × 800 met een hoge DPI‑factor van 2.0. Alle afbeeldingen, lettertypen en CSS‑media‑queries respecteren de **ingestelde viewport‑grootte** en **aangepaste user‑agent** die we eerder hebben gedefinieerd.
 
-![voorbeeld diagram sandbox-gebruik](https://example.com/images/sandbox-diagram.png "hoe sandbox te gebruiken")
-
 *Afbeeldings‑alt‑tekst:* voorbeeld diagram sandbox‑gebruik – workflow van sandbox
 
 ## Stap 5 – Volledig werkend voorbeeld

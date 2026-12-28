@@ -51,8 +51,6 @@ Mielőtt a kódba merülnénk, győződj meg róla, hogy rendelkezel a következ
 
 Ennyi. Nincsenek extra natív függőségek, nincs parancssori eszköz, csak tiszta Java.
 
-![hogyan konvertáljunk svg-t avif-re példa](https://example.com/placeholder.png "SVG‑ről AVIF‑re konvertálási folyamat illusztrációja – hogyan konvertáljunk svg-t avif-re")
-
 ## 1. lépés: A projekt beállítása és az Aspose.HTML hozzáadása
 
 Először is hozz létre egy új Maven (vagy Gradle) projektet. Add hozzá az Aspose.HTML függőséget a **pom.xml**‑hez:

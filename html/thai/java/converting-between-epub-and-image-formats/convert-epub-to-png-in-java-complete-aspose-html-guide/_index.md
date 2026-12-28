@@ -185,8 +185,6 @@ for (int i = 1; i <= totalPages; i++) {
 
 หลังจากรันโปรแกรม คุณควรเห็นไฟล์ PNG ที่สะท้อนหน้าที่หนึ่งของ EPUB เปิดด้วยโปรแกรมดูภาพใดก็ได้—Windows Photos, macOS Preview, หรือแม้แต่เว็บเบราว์เซอร์ ขนาดภาพจะตรงกับ viewport ที่กำหนดใน CSS ของ EPUB และข้อความควรเลือกได้หากคุณทำ OCR ต่อไป
 
-![convert epub to png example output](https://example.com/images/epub-page1.png "convert epub to png example output")
-
 *ข้อความแทนภาพ:* **ตัวอย่างผลลัพธ์การแปลง epub เป็น png** แสดงหน้าหนังสืออิเล็กทรอนิกส์ที่เรนเดอร์แล้ว
 
 ---

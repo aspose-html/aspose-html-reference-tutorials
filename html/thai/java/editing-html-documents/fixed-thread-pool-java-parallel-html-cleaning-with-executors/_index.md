@@ -305,8 +305,6 @@ All files cleaned successfully!
 
 ---
 
-![ภาพประกอบ Fixed thread pool java](https://example.com/fixed-thread-pool-java.png "ภาพประกอบ Fixed thread pool java")
-
 [ภาพประกอบ Fixed thread pool java](https://example.com/fixed-thread-pool-java.png "ภาพประกอบ Fixed thread pool java")
 
 **อัปเดตล่าสุด:** 2026-06-24  

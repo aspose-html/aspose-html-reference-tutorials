@@ -175,8 +175,6 @@ Abra o PDF resultante em qualquer visualizador (Adobe Reader, Chrome ou a pré�
 * Margens uniformes ao redor do conteúdo.
 * CSS aplicado como se a página fosse impressa (graças a `setMediaType("print")`).
 
-![Exemplo de saída da conversão de HTML para PDF](https://example.com/convert-html-to-pdf-output.png "exemplo de saída da conversão de html para pdf")
-
 *O texto alternativo da imagem inclui a palavra‑chave principal para SEO.*
 
 ## Casos de borda comuns e como lidar com eles

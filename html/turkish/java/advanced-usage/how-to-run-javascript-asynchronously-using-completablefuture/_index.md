@@ -150,7 +150,6 @@ Senkron `evaluate` metodunun yerine `evaluateAsync` çağırıyoruz. Bu, JavaScr
 > **Neden `get()` çağırıyoruz:** Gerçek bir uygulamada muhtemelen başka bir yerde işlemeye devam edersiniz. Burada örneği kendi içinde tutmak için blokluyoruz.
 
 ## Görsel genel bakış
-![JavaScript'i CompletableFuture ile asenkron çalıştırmayı gösteren diyagram](https://example.com/diagram.png "JavaScript'i Çalıştırma – Asenkron Akış")
 
 [JavaScript'i CompletableFuture ile asenkron çalıştırmayı gösteren diyagram](https://example.com/diagram.png "JavaScript'i Çalıştırma – Asenkron Akış")
 

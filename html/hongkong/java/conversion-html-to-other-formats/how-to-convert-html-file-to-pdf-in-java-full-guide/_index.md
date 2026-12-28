@@ -84,8 +84,6 @@ url: /zh-hant/java/conversion-html-to-other-formats/how-to-convert-html-file-to-
 
 就這樣。如果你已具備上述三項，即可開始。
 
-![顯示如何在 Java 中將 HTML 檔案轉換為 PDF 的圖示](https://example.com/images/convert-html-to-pdf-java.png "如何在 Java 中將 HTML 檔案轉換為 PDF")
-
 *圖片說明文字：顯示如何在 Java 中將 HTML 檔案轉換為 PDF 的圖示*
 
 ---

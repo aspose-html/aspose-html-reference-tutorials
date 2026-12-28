@@ -187,5 +187,3 @@ Aspose.HTML는 JavaScript의 일부만 지원합니다. 페이지가 복잡한 �
 다음으로 `ImageConversionOptions`의 `setFormat` 속성을 바꿔 **웹 페이지를 이미지로 렌더링**을 JPEG, BMP 등 다른 형식으로 시도하거나, 동일한 라이브러리를 사용해 PDF 생성에 도전해 볼 수 있습니다. 어느 쪽이든 이제 Java에서 프로그래밍 방식으로 이미지 렌더링을 할 수 있는 탄탄한 기반을 갖추었습니다.
 
 코딩을 즐기세요, 그리고 자유롭게 실험해 보세요—때로는 sandbox 크기나 DPI 설정을 조정하는 것이 최고의 결과를 가져옵니다. 문제가 발생하면 아래에 댓글을 남겨 주세요; 기꺼이 도와드리겠습니다!
-
-![convert html to png example](https://example.com/placeholder-image.png "convert html to png result")

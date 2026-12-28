@@ -148,8 +148,6 @@ namespace AsposeHtmlToPdfDemo
 - **विज़ुअल:** एक सिंगल‑पेज PDF जिसमें हेडिंग और पैराग्राफ है। पैराग्राफ टेक्स्ट शार्प है, बिना एंटी‑एलियासिंग फ़ज़ीनेस के।  
 - **कंसोल आउटपुट:** `PDF successfully created at: output/hinted.pdf`
 
-![HTML से PDF बनाने का उदाहरण](https://example.com/images/create-pdf-from-html.png "HTML से PDF – रेंडर किया गया आउटपुट")
-
 *इमेज अल्ट टेक्स्ट:* **HTML से PDF बनाने का उदाहरण** – हिन्टेड टेक्स्ट वाला रेंडर किया गया PDF दिखाता है।
 
 ## PDF टेक्स्ट क्वालिटी सुधारें – हिन्टिंग क्यों मदद करती है

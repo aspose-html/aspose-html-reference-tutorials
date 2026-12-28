@@ -281,8 +281,6 @@ Se sei curioso di **how to filter xml** oltre i valori numerici, consulta la doc
 
 ---
 
-![Come usare Aspose HTML in Java esempio](https://example.com/images/aspose-java-xpath.png "Come usare Aspose HTML in Java – panoramica visiva")
-
 [Come usare Aspose HTML in Java esempio](https://example.com/images/aspose-java-xpath.png "Come usare Aspose HTML in Java – panoramica visiva")
 
 *Il diagramma sopra visualizza il flusso dal caricamento del documento alla stampa dei prezzi filtrati.*

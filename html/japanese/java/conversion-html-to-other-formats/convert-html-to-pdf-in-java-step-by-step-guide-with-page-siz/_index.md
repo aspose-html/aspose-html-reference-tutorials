@@ -252,7 +252,6 @@ Aspose.HTML は HTML ファイルの場所を基準に相対 URL を解決しま
 
 ## ビジュアルサマリー
 
-![convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 [convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 
 *画像は元の HTML と生成された PDF の並列表示を示しています。*

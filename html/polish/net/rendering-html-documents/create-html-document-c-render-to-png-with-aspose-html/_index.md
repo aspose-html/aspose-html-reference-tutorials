@@ -98,8 +98,6 @@ imageRenderer.Render();
 
 > **Co zobaczysz:** Po tym wywołaniu `imageRenderer` zawiera bitmapową reprezentację HTML. Możesz ją przeglądać, modyfikować lub bezpośrednio zapisać do strumienia.
 
-![create html document c# example](https://example.com/assets/create-html-document-csharp.png "create html document c# example")
-
 *Tekst alternatywny obrazu zawiera główne słowo kluczowe dla SEO.*
 
 ## Krok 5 – Zapisz wyrenderowany obraz  

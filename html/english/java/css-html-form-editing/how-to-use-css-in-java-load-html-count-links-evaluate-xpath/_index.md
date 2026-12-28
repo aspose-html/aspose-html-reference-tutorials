@@ -257,8 +257,6 @@ Ready to experiment? Try swapping the CSS selector for `section article[data-id]
 
 If you found this guide helpful, feel free to share it, star the repository, or drop a comment with your own use‑cases. Happy coding!
 
-![how to use css example diagram](https://example.com/diagram.png "how to use css example")
-
 ---
 
 ## What Should You Learn Next?

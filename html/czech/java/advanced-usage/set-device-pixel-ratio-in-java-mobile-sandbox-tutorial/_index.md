@@ -217,8 +217,6 @@ A: Každá instance `Sandbox` je izolovaná, ale měli byste se vyhnout sdílen�
 
 ## Vizualizace
 
-![Diagram ukazující nastavení poměru pixelů zařízení v mobilním sandboxu](https://example.com/images/sandbox-diagram.png "diagram nastavení poměru pixelů zařízení")
-
 [Diagram ukazující nastavení poměru pixelů zařízení v mobilním sandboxu](https://example.com/images/sandbox-diagram.png "diagram nastavení poměru pixelů zařízení")
 
 *Ilustrace výše mapuje tok od konfigurace `SandboxOptions` (včetně **nastavení šířky a výšky obrazovky** a **nastavení poměru pixelů zařízení**) po načtení URL a extrakci názvu.*

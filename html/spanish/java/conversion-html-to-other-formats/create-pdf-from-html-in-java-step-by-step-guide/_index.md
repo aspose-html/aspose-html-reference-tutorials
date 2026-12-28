@@ -203,8 +203,6 @@ Cada uno de estos escenarios se basa en el patrón central que cubrimos: *fuente
 
 ---
 
-![Create PDF from HTML output](https://example.com/placeholder-image.png "Screenshot of the generated PDF – create pdf from html")
-
 *Texto alternativo: “Captura de pantalla que muestra el PDF creado después de convertir HTML – create pdf from html”*
 
 ## Conclusión

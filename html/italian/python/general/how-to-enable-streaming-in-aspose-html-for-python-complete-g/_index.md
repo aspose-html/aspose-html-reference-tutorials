@@ -44,8 +44,6 @@ In questo tutorial percorreremo i passaggi esatti per **caricare un documento HT
 
 Se li hai, immergiamoci.
 
-![Diagramma che mostra il flusso di lavoro dello streaming – come abilitare lo streaming in Aspose HTML per Python example](https://example.com/placeholder.png "come abilitare lo streaming in Aspose HTML per Python example")
-
 ## Passo 1: Installare e importare Aspose.HTML
 
 Prima che qualsiasi codice venga eseguito è necessaria la libreria. Apri un terminale e digita:

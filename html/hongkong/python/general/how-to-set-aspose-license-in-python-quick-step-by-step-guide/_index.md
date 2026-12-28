@@ -189,8 +189,6 @@ apply_license_from_env()
 
 ---
 
-![Diagram showing the flow of applying an Aspose license in Python – how to set aspose license](https://example.com/images/aspose-license-flow.png "how to set aspose license in Python example")
-
 ## 接下來該學什麼？
 
 以下教學與本指南所示技巧密切相關，能協助你在專案中進一步運用其他 API 功能與實作方式：

@@ -221,8 +221,6 @@ PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 
 Otwórz PDF i zobaczysz wyrenderowany HTML dokładnie tak, jak go zaprojektowałeś.
 
-![Diagram ilustrujący przepływ od pliku HTML do wyjścia PDF w samouczku html to pdf](https://example.com/diagram.png "Diagram samouczka HTML do PDF")
-
 *Tekst alternatywny obrazu zawiera główne słowo kluczowe, spełniając wymogi SEO.*
 
 ## Zakończenie

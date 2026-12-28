@@ -162,5 +162,3 @@ Selenium styr en riktig webbläsare, vilket är tungt och svårare att sandboxa.
 Vi har visat hur du **get HTML title java** på ett pålitligt sätt genom att skapa en sandbox som **set screen width java**, ladda en fjärrsida och sedan **extract page title java** med ett enda metodanrop. Exemplet är komplett, körs direkt och visar varför kontroll av viewport är viktigt för deterministiska resultat.  
 
 Ge det ett försök, justera skärm‑dimensionerna och se hur titlar förändras över brytpunkter. När du känner dig bekväm, utöka mönstret för att skrapa meta‑beskrivningar, Open Graph‑taggar eller till och med hela DOM‑fragment. Lycka till med kodandet, och må dina titlar alltid vara korrekta! 
-
-![Get HTML title Java exempelutdata](https://example.com/images/get-html-title-java.png "Get HTML title Java – konsolutdata som visar den extraherade titeln")

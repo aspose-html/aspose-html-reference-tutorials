@@ -189,8 +189,6 @@ J: Gunakan `PdfConversionOptions.setPdfACompliance(PdfACompliance.PdfA_1b)` sebe
 
 ## Gambaran visual
 
-![how to compress pdf example diagram](https://example.com/images/compress-pdf-diagram.png "Diagram showing the conversion pipeline from HTML → Sandbox (custom screen) → PDF options (compress) → Output PDF")
-
 *Alt text mencakup kata kunci utama untuk memenuhi persyaratan SEO.*
 
 ## Kesimpulan

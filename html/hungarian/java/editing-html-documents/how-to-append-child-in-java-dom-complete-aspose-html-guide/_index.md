@@ -164,8 +164,6 @@ Figyeld meg, hogy a `<div class="greeting">` mind a `#oldElement` helyettesítő
 
 ## Vizuális áttekintés
 
-![how to append child example](https://example.com/append-child-diagram.png "Diagram showing how a new div is appended to the body and replaces an old element"){: alt="how to append child example"}
-
 A fenti ábra minden kódrészletet a keletkezett DOM‑fához kapcsol, megkönnyítve, hogy lásd, hol kerülnek beillesztésre, cserére vagy eltávolításra a csomópontok.
 
 ## Gyakori kérdések és széljegyek

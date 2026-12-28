@@ -71,8 +71,6 @@ Sonunda, herhangi bir Java projesinde “how to convert html” sorusuna cevap v
 
 Hepsi bu. Docker, headless Chrome veya PDF‑box gibi ek şeyler yok.
 
-![Screenshot of the generated PDF from the html to pdf tutorial](https://example.com/assets/html-to-pdf-result.png "html to pdf tutorial result preview")
-
 ## Adım 1 – Aspose.HTML'i Projenize Ekleyin
 
 İlk olarak, Maven'e Aspose kütüphanelerinin nereden alınacağını söyleyin. `pom.xml` dosyanızı açın ve `<dependencies>` bloğu içine aşağıdaki bağımlılığı ekleyin:

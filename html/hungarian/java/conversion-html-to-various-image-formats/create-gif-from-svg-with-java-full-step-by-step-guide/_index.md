@@ -195,5 +195,3 @@ Most már rendelkezel egy megbízható, teljes körű módszerrel a **create gif
 Mi a következő? Próbáld meg egy csomag SVG ikont GIF bélyegképpé konvertálni, kísérletezz különböző `ConversionOptions` beállításokkal, vagy fedezd fel a PNG vagy JPEG más raszteres formátumokba exportálást. Bármit is választasz, egy erős alapot kaptál a vektor‑raszter átalakítások Java‑ban történő kezeléséhez.
 
 Ha bármilyen problémába ütköztél, vagy van ötleted a bővítésre, nyugodtan hagyj megjegyzést alább. Boldog kódolást, és élvezd, ahogy ezek a élénk SVG‑k megosztható GIF‑ekké válnak! 
-
-![gif létrehozása svg példával](https://example.com/images/create-gif-from-svg.png "Illusztráció az SVG animáció GIF‑gé konvertálásáról")

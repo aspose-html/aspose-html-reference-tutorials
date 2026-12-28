@@ -194,8 +194,6 @@ Prêt pour l’étape suivante ? Essayez de rendre une page qui utilise une gr
 
 Si vous rencontrez des difficultés, laissez un commentaire ci‑dessous ou consultez la documentation Aspose.HTML for Java—bien que tout ce dont vous avez besoin soit déjà présenté ici. Bon codage !  
 
-![set device dpi aspose sandbox diagram](https://example.com/images/set-device-dpi-aspose.png "Diagram showing DPI and viewport configuration in Aspose.HTML sandbox")
-
 ## Que devez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos projets.

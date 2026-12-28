@@ -83,8 +83,6 @@ url: /el/net/rendering-html-documents/render-html-to-image-in-c-complete-guide/
 - Μια αναφορά στη βιβλιοθήκη απόδοσης HTML που χρησιμοποιείτε (π.χ., **HtmlRenderer**, **HtmlAgilityPack**, ή οποιαδήποτε βιβλιοθήκη που εκθέτει `HtmlRenderer.Render`).  
 - Μια υπάρχουσα παρουσία `HtmlDocument` (θα υποθέσουμε ότι έχει ήδη φορτωθεί από αρχείο ή συμβολοσειρά).
 
-![Παράδειγμα Απόδοσης HTML σε Εικόνα](https://example.com/render-html-to-image.png "Παράδειγμα Απόδοσης HTML σε Εικόνα – ένα καθαρό στιγμιότυπο PNG μιας στιλιζαρισμένης ιστοσελίδας")
-
 ## Βήμα 1 – Διαμόρφωση Επιλογών Απόδοσης Εικόνας (Antialiasing)
 
 ### Γιατί το antialiasing είναι σημαντικό

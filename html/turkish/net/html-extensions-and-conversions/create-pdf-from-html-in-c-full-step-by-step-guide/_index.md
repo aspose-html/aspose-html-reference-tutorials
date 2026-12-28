@@ -146,8 +146,6 @@ dotnet run
 
 Her şey doğru bağlandıysa, konsolda onay mesajını göreceksiniz ve aynı klasörde yeni bir **output.pdf** dosyası ortaya çıkacak.
 
-![HTML'den PDF Oluşturma örneği](https://example.com/create-pdf-from-html.png "C#'de HTML'den PDF Oluşturma")
-
 *Görsel alt metni: "output.pdf dosyasını gösteren HTML'den PDF oluşturma örnek ekran görüntüsü"*  
 
 > **Dikkat:** `FileNotFoundException` alırsanız, yol ayırıcılarını (`\` vs `/`) ve **YOUR_DIRECTORY** klasörünün gerçekten var olduğunu iki kez kontrol edin. Çalışma dizini proje kökü olmadığında göreli yollar sorun çıkarabilir.

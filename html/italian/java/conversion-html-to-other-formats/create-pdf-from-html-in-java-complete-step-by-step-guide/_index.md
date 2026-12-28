@@ -243,6 +243,4 @@ Provalo, sperimenta con diverse impostazioni di pagina, e lascia che la libreria
 
 --- 
 
-![Diagramma Creazione PDF da HTML](https://example.com/images/create-pdf-from-html.png "Diagramma che illustra il flusso di conversione HTML → PDF – crea pdf da html")
-
 *Testo alternativo immagine: crea pdf da html*

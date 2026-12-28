@@ -136,8 +136,6 @@ HTML edited and saved.
 
 닫는 `</body>` 태그 바로 앞에 새로운 `<p>` 가 삽입된 것을 확인할 수 있습니다 – 이것이 바로 **append child to body** 효과입니다.
 
-![Diagram showing a paragraph node being appended to the body element – append child to body](https://example.com/append-child-body.png "append child to body example")
-
 *Image alt text: **append child to body** illustration* → *이미지 대체 텍스트: **append child to body** 일러스트레이션*
 
 ## Common Questions & Gotchas

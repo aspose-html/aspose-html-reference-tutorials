@@ -46,8 +46,6 @@ Se li hai già, ottimo—passiamo oltre. Altrimenti, aggiungi la seguente dipend
 
 > **Consiglio:** Aspose offre una licenza di prova gratuita; potrai sostituire la chiave commerciale in seguito senza modificare il codice.
 
-![Come impostare l'offset nella conversione da HTML a Markdown](https://example.com/placeholder-image.png "come impostare l'offset")
-
 ## Come impostare l'offset nel processo di conversione
 
 Il punto **principale** in cui controlli i livelli dei titoli è l'oggetto `MarkdownSaveOptions`. Il suo metodo `setHeadingLevelOffset(int)` ti consente di spostare ogni titolo su o giù di una quantità specificata. Vuoi che tutti i tag `<h1>` diventino `##` in Markdown? Passa `1` come offset.

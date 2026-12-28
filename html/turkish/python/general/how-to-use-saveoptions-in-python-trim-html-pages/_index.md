@@ -176,8 +176,6 @@ Script'i çalıştırın, `INPUT`'u herhangi bir karmaşık HTML dosyasına yön
 
 Aşağıda, belgeyi yüklemeden kaynak işleme ve kırpılmış sonucu kaydetmeye kadar akışı gösteren hızlı bir diyagram bulunmaktadır.
 
-![saveoptions kullanım örneği](https://example.com/placeholder.png "SaveOptions kullanarak HTML sayfalarını kırpma sürecini gösteren diyagram")
-
 *Alt metin:* **saveoptions kullanım örneği** – bir HTML belgesini yükleme, yapılandırma ve kaydetme üç adımlı sürecini gösterir.
 
 ## Yaygın Sorular & Dikkat Edilmesi Gerekenler

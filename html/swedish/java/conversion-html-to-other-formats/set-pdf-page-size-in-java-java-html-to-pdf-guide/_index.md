@@ -214,5 +214,3 @@ Redo för nästa steg? Prova att byta **A4**‑storleken mot **letter**, experim
 - **Set A4 Page Size** – Fördjupa dig i anpassade siddimensioner för fakturor eller kvitton.  
 
 Om du stöter på problem, lämna en kommentar nedan. Lycka till med kodandet, och njut av dina perfekt dimensionerade PDF‑filer! 
-
-![Exempel på att sätta PDF‑sidstorlek](https://example.com/images/set-pdf-page-size.png "sätt pdf sidstorlek")

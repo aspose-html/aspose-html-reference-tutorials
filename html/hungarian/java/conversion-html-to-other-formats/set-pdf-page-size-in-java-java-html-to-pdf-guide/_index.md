@@ -215,5 +215,3 @@ Készen állsz a következő lépésre? Próbáld ki a **A4** helyett a **letter
 - **Set A4 Page Size** – Merülj el mélyebben az egyedi oldalméretekben számlák vagy nyugták esetén.  
 
 Ha bármilyen problémába ütközöl, hagyj megjegyzést alább. Boldog kódolást, és élvezd a tökéletes méretű PDF‑eket! 
-
-![PDF oldalméret beállításának példája](https://example.com/images/set-pdf-page-size.png "pdf oldalméret beállítása")

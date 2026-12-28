@@ -138,8 +138,6 @@ Et `modified.html` ressemble maintenant à ceci (extrait) :
 
 Remarquez le nouveau `<p>` juste avant la balise de fermeture `</body>` – c’est l’effet **ajouter un enfant au corps** que nous voulions obtenir.
 
-![Diagram showing a paragraph node being appended to the body element – append child to body](https://example.com/append-child-body.png "append child to body example")
-
 *Texte alternatif de l’image : **illustration ajouter un enfant au corps** *
 
 ## Questions fréquentes & Pièges

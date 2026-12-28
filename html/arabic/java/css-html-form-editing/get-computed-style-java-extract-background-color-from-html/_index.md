@@ -200,8 +200,6 @@ public class GetComputedStyleDemo {
 
 ## مرجع بصري
 
-![Get computed style java console output showing background color](https://example.com/images/get-computed-style-java.png "Get computed style java console output showing background color")
-
 *توضح اللقطة أعلاه مخرجات وحدة التحكم عندما يتم استخراج لون الخلفية بنجاح.*
 
 ---

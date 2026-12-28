@@ -252,7 +252,6 @@ pdfSaveOptions.setCustomPageSize(612, 792); // 8.5" x 11" (Letter)
 
 ## Οπτική σύνοψη
 
-![convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 [convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 
 *Η εικόνα δείχνει μια παράπλευρη προβολή του αρχικού HTML και του παραγόμενου PDF.*

@@ -182,8 +182,6 @@ class Program
 
 Het uitvoeren van dit programma geeft een vriendelijke bevestiging en levert `output.pdf` op. Open de PDF—let op de schone tekst, gladde graphics en getrouwe lettertype‑rendering. Dat is het resultaat van een goed afgestelde **convert html to pdf** pipeline.
 
-![voorbeeld van html naar pdf met Aspose](https://example.com/convert-html-to-pdf.png "voorbeeld van html naar pdf met Aspose")
-
 *(De alt‑tekst van de afbeelding is opzettelijk ingesteld op “convert html to pdf example using Aspose” om te voldoen aan SEO‑vereisten.)*
 
 ## Veelgestelde vragen & valkuilen

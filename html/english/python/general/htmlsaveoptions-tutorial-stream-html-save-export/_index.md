@@ -202,8 +202,6 @@ You should see the ✅ message once the operation finishes.
 
 ## Visual overview
 
-![htmlsaveoptions tutorial diagram](https://example.com/diagram.png "htmlsaveoptions tutorial")
-
 *Alt text:* **htmlsaveoptions tutorial diagram** – illustrates the flow from loading a large HTML file, applying resource handling, and streaming the save operation.
 
 ---

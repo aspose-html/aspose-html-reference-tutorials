@@ -176,8 +176,6 @@ public class SandboxTutorial {
 
 ## Οπτική Αναφορά
 
-![πώς να διαβάσετε css σε προσομοίωση sandbox](https://example.com/images/css-read-sandbox.png "πώς να διαβάσετε css σε προσομοίωση sandbox")
-
 *Το στιγμιότυπο οθόνης δείχνει την έξοδο της κονσόλας μετά την εκτέλεση του κώδικα του tutorial.*
 
 ## Συμπέρασμα

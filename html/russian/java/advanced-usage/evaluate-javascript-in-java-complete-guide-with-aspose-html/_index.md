@@ -114,8 +114,6 @@ Aspose.HTML поставляется с `ScriptEngine`, который реал�
 
 ---
 
-![пример evaluate javascript in java — показывает консоль Java, выводящую результаты](https://example.com/images/eval-js-in-java.png)
-
 *Текст alt изображения: пример evaluate javascript in java — показывает консоль Java, выводящую результаты*
 
 ## Общие варианты и граничные случаи

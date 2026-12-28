@@ -182,8 +182,6 @@ class Program
 
 L’exécution de ce programme affiche une confirmation conviviale et vous laisse avec `output.pdf`. Ouvrez le PDF—remarquez le texte net, les graphiques fluides et le rendu fidèle des polices. C’est le résultat d’un pipeline **convert html to pdf** bien réglé.
 
-![convert html to pdf example using Aspose](https://example.com/convert-html-to-pdf.png "convert html to pdf example using Aspose")
-
 *(Le texte alternatif de l’image est délibérément fixé à « convert html to pdf example using Aspose » pour satisfaire les exigences SEO.)*
 
 ## Questions fréquentes & Pièges

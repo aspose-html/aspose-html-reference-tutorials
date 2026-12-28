@@ -44,8 +44,6 @@ Verás por qué un **custom resource handler** suele ser la opción más flexibl
 
 ---
 
-![Diagram showing convert html to zip process](https://example.com/convert-html-to-zip-diagram.png "convert html to zip")
-
 *The illustration above visualizes the flow from an in‑memory HTML document to a ZIP file on disk.*
 
 ---

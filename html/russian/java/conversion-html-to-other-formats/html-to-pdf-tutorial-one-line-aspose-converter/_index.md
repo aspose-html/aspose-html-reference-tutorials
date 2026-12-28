@@ -222,8 +222,6 @@ PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 
 Откройте PDF — вы увидите отрендеренный HTML точно так, как вы его спроектировали.
 
-![Diagram illustrating the flow from HTML file to PDF output in the html to pdf tutorial](https://example.com/diagram.png "HTML to PDF tutorial diagram")
-
 *Текст alt‑изображения содержит основной ключевой запрос, что удовлетворяет требованиям SEO.*
 
 ## Заключение

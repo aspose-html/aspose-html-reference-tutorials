@@ -262,8 +262,6 @@ Masing‑masing ini dibangun di atas prinsip inti yang kami bahas: konfigurasika
 
 Ada pertanyaan atau skenario rumit? Tinggalkan komentar, dan selamat coding! 
 
-![Diagram yang menggambarkan alur konversi html ke pdf dengan Aspose.HTML](https://example.com/convert-html-to-pdf-diagram.png "alur konversi html ke pdf")
-
 ## Tutorial Terkait
 
 - [Konversi HTML ke PDF di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)

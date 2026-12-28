@@ -147,8 +147,6 @@ print(f"✅ HTML successfully converted to PDF: {pdf_output}")
 
 بعد تشغيل السكربت، سيحتوي `output.pdf` على تمثيل دقيق لـ `input.html`. افتحه بأي عارض PDF للتحقق من أن الخطوط والصور وفواصل الصفحات مطابقة للصفحة الأصلية على الويب.
 
-![Conversion diagram](https://example.com/conversion-diagram.png "Diagram showing conversion of HTML and EPUB files to PDF using Aspose HTML Converter")
-
 *(نص بديل للصورة: مخطط يوضح تحويل ملفات HTML وEPUB إلى PDF باستخدام Aspose HTML Converter)*
 
 ---

@@ -174,8 +174,6 @@ Abre el PDF resultante en cualquier visor (Adobe Reader, Chrome o la vista previ
 * Márgenes uniformes alrededor del contenido.
 * CSS aplicado como si la página se imprimiera (gracias a `setMediaType("print")`).
 
-![Ejemplo de salida de conversión de HTML a PDF](https://example.com/convert-html-to-pdf-output.png "ejemplo de salida de conversión de html a pdf")
-
 *El texto alternativo de la imagen incluye la palabra clave principal para SEO.*
 
 ## Casos límite comunes y cómo manejarlos

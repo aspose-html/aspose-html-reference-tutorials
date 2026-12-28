@@ -198,8 +198,6 @@ A kód futtatása Java 17‑en és Aspose HTML 23.12‑vel a várt érték
 
 ## Diagram – Visual Overview
 
-![Diagram showing get computed css process in Java](https://example.com/diagram-get-computed-css.png "Diagram showing get computed css process in Java")
-
 *Az ábra a folyamatot ábrázolja a HTML string betöltésétől a számított CSS értékek kinyeréséig.*
 
 ## Conclusion

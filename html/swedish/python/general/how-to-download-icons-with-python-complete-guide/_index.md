@@ -49,8 +49,6 @@ I den här handledningen går vi igenom **hur man laddar ner ikoner** från en H
 
 Har du allt? Bra—då kör vi.
 
-![Hur man laddar ner ikoner exempel](https://example.com/placeholder.png "hur man laddar ner ikoner exempel")
-
 ---
 
 ## Steg 1: Läs in HTML‑dokumentet i Python  

@@ -252,8 +252,6 @@ public class ParallelConversionTutorial {
 
 ## 圖示說明
 
-![convert html to pdf example](https://example.com/convert-html-to-pdf-diagram.png "Diagram showing parallel conversion of HTML files to PDF using a fixed thread pool")
-
 [convert html to pdf example](https://example.com/convert-html-to-pdf-diagram.png "Diagram showing parallel conversion of HTML files to PDF using a fixed thread pool")
 
 *此圖（替代文字包含主要關鍵字）說明每個執行緒如何挑選 HTML 檔案、執行轉換，並寫入 PDF 輸出。*

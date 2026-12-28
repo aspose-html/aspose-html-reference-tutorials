@@ -58,8 +58,6 @@ Kabar baiknya, Aspose.HTML untuk Java membuat seluruh proses menjadi sangat muda
 
 ---
 
-![Contoh cara mengonversi halaman web ke pdf](https://example.com/images/convert-webpage-to-pdf.png "Ilustrasi mengonversi halaman web ke PDF menggunakan Aspose.HTML di Java")
-
 ## Langkah 1 – Siapkan Sandbox Rendering (Kata Kunci Utama dalam Aksi)
 
 Saat Anda mengonversi halaman web yang hidup, mesin rendering perlu mengetahui dimensi viewport, rasio piksel perangkat, dan detail lingkungan lainnya. Tanpa sandbox, Anda mungkin mendapatkan konten terpotong atau gambar yang hilang.

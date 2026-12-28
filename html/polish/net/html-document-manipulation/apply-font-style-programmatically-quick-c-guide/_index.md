@@ -228,5 +228,3 @@ Co dalej? Spróbuj połączyć to podejście z ustawieniami sterowanymi przez u�
 Jeśli uznałeś ten **text formatting tutorial** za pomocny, zostaw komentarz lub podziel się własnymi wariacjami. Szczęśliwego kodowania i niech Twój UI zawsze wygląda dokładnie tak, jak zamierzałeś! 
 
 ---
-
-![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png

@@ -159,8 +159,6 @@ public class ConvertHtmlToPdfWithOptions {
 - Văn bản và hình ảnh hiển thị sắc nét nhờ cài đặt 300 DPI.  
 - Lề đồng nhất ở mọi phía, mang lại tài liệu sạch sẽ, chuyên nghiệp.
 
-![kết quả ví dụ chuyển đổi html sang pdf](https://example.com/convert-html-to-pdf.png "kết quả ví dụ chuyển đổi html sang pdf")
-
 *Ảnh chụp màn hình trên cho thấy một PDF mẫu được tạo bởi mã—lưu ý lề đồng nhất và việc render sắc nét.*
 
 ## Câu hỏi Thường gặp & Trường hợp Cạnh

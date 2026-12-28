@@ -226,8 +226,6 @@ public class SvgToAvif {
 
 > **注意:** このクラスは両方の変換を順次実行し、同じ `logo.avif` を上書きします。実務では `logo_lossy.avif` と `logo_lossless.avif` のように別ファイルに出力することを推奨します。
 
-![SVG から AVIF への変換ワークフロー図](https://example.com/convert-svg-to-avif.png "SVG ソースから AVIF 出力までの変換プロセスを示す図")
-
 *代替テキスト: 「SVG ソース、Aspose.HTML 変換ステップ、AVIF 出力を示すワークフロー図」*
 
 ## よくある質問とエッジケース

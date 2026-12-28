@@ -64,8 +64,6 @@ url: /zh/net/html-extensions-and-conversions/save-html-to-zip-complete-aspose-ht
 
 ---
 
-![Diagram showing the flow of saving HTML to zip](https://example.com/images/save-html-to-zip-diagram.png "save html to zip example diagram")
-
 ## 将 HTML 保存为 ZIP – 步骤概览
 
 以下是高级计划。每个要点对应后面的 H2 小节。

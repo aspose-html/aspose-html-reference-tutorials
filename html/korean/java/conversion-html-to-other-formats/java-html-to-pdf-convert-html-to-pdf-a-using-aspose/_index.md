@@ -191,8 +191,6 @@ Is PDF/A‑2u compliant? true
 
 ## 시각적 개요
 
-![java html to pdf 변환 흐름도](https://example.com/java-html-to-pdf-flow.png "java html to pdf 변환 다이어그램")
-
 위 다이어그램은 파이프라인을 요약합니다: **java html to pdf** → `PdfSaveOptions` 구성 → `Converter` 실행 → 선택적 검증.
 
 ## 결론

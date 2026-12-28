@@ -55,8 +55,6 @@ Aspose.HTML, **tek, iyi belgelenmiş bir API** sunar; hem CSS seçicilerini hem 
 - **Java’da öğeleri sayma** programatik olarak.  
 - Gerçek dünya senaryoları için ipuçları, tuzaklar ve varyasyonlar.
 
-![html sorgulama örneği](https://example.com/images/query-html.png "Java ile html sorgulama gösteren ekran görüntüsü")
-
 ## HTML Sorgulama – Belgeyi Yükleme
 
 Before you can ask any questions, you need a document object to interrogate. Aspose.HTML’s `HTMLDocument` class does the heavy lifting.

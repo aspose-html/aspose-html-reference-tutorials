@@ -219,8 +219,6 @@ Gotowy, aby iść dalej? Sprawdź powiązane tematy, takie jak **generowanie PDF
 
 Miłego kodowania i zachęcam do zostawienia komentarza, jeśli napotkasz jakiekolwiek problemy! 
 
-![convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.

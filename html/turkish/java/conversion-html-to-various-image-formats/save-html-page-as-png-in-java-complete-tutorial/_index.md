@@ -221,5 +221,3 @@ Bu öğreticide **HTML sayfasını PNG olarak kaydetmenin** Java ile nasıl yap�
 - `SaveFormat.PNG` yerine `SaveFormat.JPEG` ya da `SaveFormat.PDF` kullanarak JPEG ya da PDF gibi diğer dışa aktarma formatlarını keşfedin.
 
 Kodunuzu özelleştirmekten, sonuçlarınızı paylaşmaktan ya da yorumlarda sorular sormaktan çekinmeyin. İyi renderlamalar!  
-
-![Render edilmiş HTML'nin PNG olarak kaydedildiği Ekran Görüntüsü](https://example.com/placeholder.png "html sayfasını png olarak kaydetme örneği")

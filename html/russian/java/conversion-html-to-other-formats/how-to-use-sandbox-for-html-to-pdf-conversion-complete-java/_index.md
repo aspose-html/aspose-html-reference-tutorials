@@ -154,8 +154,6 @@ Conversion.convert(
 
 После завершения программы вы найдёте `responsive.pdf` в папке `output`. Откройте его в любом PDF‑просмотрщике, и вы увидите точный макет `responsive.html`, отрендеренный на виртуальном экране 1280 × 800 с фактором DPI 2.0. Все изображения, шрифты и CSS‑медиа‑запросы должны учитывать **установленный размер viewport** и **пользовательский user‑agent**, заданные ранее.
 
-![how to use sandbox example diagram](https://example.com/images/sandbox-diagram.png "how to use sandbox")
-
 *Текст альтернативы изображения:* как использовать sandbox – схема рабочего процесса sandbox
 
 ## Шаг 5 – Полный рабочий пример

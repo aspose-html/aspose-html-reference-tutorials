@@ -164,8 +164,6 @@ Observa cómo el `<div class="greeting">` aparece tanto como reemplazo de `#oldE
 
 ## Visión general visual
 
-![ejemplo de cómo agregar un hijo](https://example.com/append-child-diagram.png "Diagrama que muestra cómo un nuevo div se agrega al body y reemplaza a un elemento antiguo"){: alt="ejemplo de cómo agregar un hijo"}
-
 La ilustración anterior asigna cada segmento de código al árbol DOM resultante, facilitando la visualización de dónde se insertan, reemplazan o eliminan los nodos.
 
 ## Preguntas frecuentes y casos límite

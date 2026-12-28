@@ -153,8 +153,6 @@ Nahraďte `YOUR_DIRECTORY` absolutní nebo relativní cestou, kde se nachází v
 
 Po dokončení programu najdete `responsive.pdf` ve složce `output`. Otevřete jej libovolným PDF prohlížečem a měli byste vidět přesné rozložení `responsive.html` vykreslené na virtuálním displeji 1280 × 800 s DPI faktorem 2.0. Všechny obrázky, fonty a CSS media queries by měly respektovat **nastavenou velikost viewportu** a **vlastní user‑agent**, které jsme definovali dříve.
 
-![jak použít sandbox příklad diagram](https://example.com/images/sandbox-diagram.png "jak použít sandbox")
-
 *Image alt text:* jak použít sandbox – diagram workflow sandboxu
 
 ## Step 5 – Full Working Example

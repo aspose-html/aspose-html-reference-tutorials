@@ -259,8 +259,6 @@ Setiap topik tersebut mengikuti pola serupa: muat, konfigurasikan opsi, konversi
 
 ---
 
-![Diagram yang menunjukkan bagaimana HTML dimuat, difilter untuk tautan dan paragraf, dan disimpan sebagai Markdown – mengilustrasikan cara mengekspor tautan](https://example.com/diagram.png "Diagram cara mengekspor tautan dari HTML ke Markdown")
-
 *Teks alt gambar:* **diagram cara mengekspor tautan**
 
 ---

@@ -71,8 +71,6 @@ In questa guida percorreremo la creazione di un **gestore di risorse personalizz
 
 Tutto qui. Nessun servizio aggiuntivo, nessun browser headless, solo puro codice .NET.
 
-![Gestore di risorse personalizzato che salva le risorse renderizzate](https://example.com/assets/custom-resource-handler.png "gestore di risorse personalizzato")
-
 ## Passo 1: Creare un **Gestore di Risorse Personalizzato**
 
 La prima cosa di cui hai bisogno è una classe che erediti da `ResourceHandler`. Qui avviene la magia: ogni immagine, file CSS o font richiesto dal renderer passa attraverso il tuo handler, e tu decidi dove scriverlo.

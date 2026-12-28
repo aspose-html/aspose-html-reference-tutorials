@@ -188,8 +188,6 @@ if __name__ == "__main__":
 
 아래 다이어그램은 문서 로드 → 리소스 처리 → 트림된 결과 저장 흐름을 간략히 보여줍니다.
 
-![SaveOptions 사용 예시](https://example.com/placeholder.png "Diagram showing how to use SaveOptions to trim HTML pages")
-
 *Alt text:* **SaveOptions 사용 예시** – 로드, 구성, 저장의 3단계 프로세스를 보여줍니다.
 
 ---

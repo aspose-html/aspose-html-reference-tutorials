@@ -54,8 +54,6 @@ Vous êtes‑vous déjà demandé comment **convertir HTML en EPUB** sans vous a
 
 ---
 
-![Diagramme du pipeline de conversion](https://example.com/images/convert-html-epub.png "Diagramme montrant le flux de conversion html en epub")
-
 ## Ce que vous allez construire
 
 - **Charger un fichier HTML en Python** en utilisant les modules intégrés `pathlib` et `io`.  

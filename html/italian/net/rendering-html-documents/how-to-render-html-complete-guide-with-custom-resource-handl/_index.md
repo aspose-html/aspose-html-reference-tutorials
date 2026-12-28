@@ -138,8 +138,6 @@ File.WriteAllBytes("demo.png", pngStream.ToArray());
 
 You’ll get a `demo.png` that looks roughly like:
 
-![esempio di output di come rendere html](https://example.com/assets/render-html-output.png "esempio di output di come rendere html")
-
 *Testo alternativo:* **esempio di output di come rendere html** – una piccola bitmap che mostra lo snippet HTML renderizzato.
 
 ## Conversione da HTML a Immagine – Problemi comuni e consigli

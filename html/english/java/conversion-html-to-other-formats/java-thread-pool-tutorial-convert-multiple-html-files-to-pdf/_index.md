@@ -51,8 +51,6 @@ That’s it. No extra servers, no Docker gymnastics. Just plain Java and a solid
 
 ---
 
-![java thread pool tutorial diagram](https://example.com/thread-pool-diagram.png "java thread pool tutorial – visual overview of the parallel conversion flow")
-
 *Alt text: diagram illustrating a java thread pool tutorial that processes multiple HTML files concurrently.*
 
 ---

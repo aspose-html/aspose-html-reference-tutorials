@@ -175,8 +175,6 @@ Utwórz nową `SandboxConfiguration` z inną wartością `setDevicePixelRatio()`
 
 ## Odniesienie wizualne
 
-![jak odczytać css w symulacji sandbox](https://example.com/images/css-read-sandbox.png "jak odczytać css w symulacji sandbox")
-
 *Zrzut ekranu pokazuje wyjście konsoli po uruchomieniu kodu tutoriala.*
 
 ## Zakończenie

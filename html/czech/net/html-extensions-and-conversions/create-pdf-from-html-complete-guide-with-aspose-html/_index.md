@@ -147,8 +147,6 @@ namespace AsposeHtmlToPdfDemo
 - **Vzhled:** Jednostránkové PDF obsahující nadpis a odstavec. Text odstavce je ostrý, bez rozmazání anti‑aliasingu.  
 - **Výstup v konzoli:** `PDF successfully created at: output/hinted.pdf`
 
-![příklad vytvoření pdf z html](https://example.com/images/create-pdf-from-html.png "Vytvoření PDF z HTML – vykreslený výstup")
-
 *Alt text obrázku:* **příklad vytvoření pdf z html** – ukazuje vykreslené PDF s hintovaným textem.
 
 ## Zlepšení kvality textu v PDF – Proč pomáhá hinting

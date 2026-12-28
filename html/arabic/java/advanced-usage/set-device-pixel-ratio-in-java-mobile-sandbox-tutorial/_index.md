@@ -214,8 +214,6 @@ java -cp ".:aspose-html-23.7.jar" SandboxDemo
 
 ## نظرة بصرية
 
-![Diagram showing set device pixel ratio in mobile sandbox](https://example.com/images/sandbox-diagram.png "set device pixel ratio diagram")
-
 [Diagram showing set device pixel ratio in mobile sandbox](https://example.com/images/sandbox-diagram.png "set device pixel ratio diagram")
 
 *التوضيح أعلاه يربط تدفق تكوين `SandboxOptions` (بما في ذلك **ضبط عرض الشاشة وارتفاعها** و**ضبط نسبة بكسل الجهاز**) مع تحميل عنوان URL واستخراج العنوان.*

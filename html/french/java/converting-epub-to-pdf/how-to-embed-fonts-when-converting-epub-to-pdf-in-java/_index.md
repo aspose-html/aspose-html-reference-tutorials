@@ -210,8 +210,6 @@ Prochaines étapes ? Essayez différents formats de page comme **A4** ou une t
 
 Bon codage, et que vos PDFs ressemblent toujours exactement à ce que vous avez prévu ! 
 
-![Comment incorporer les polices lors de la conversion PDF](https://example.com/images/embed-fonts.png "Comment incorporer les polices lors de la conversion PDF")
-
 ---
 
 **Dernière mise à jour :** 2026-04-12  

@@ -140,8 +140,6 @@ Quando esegui il programma, troverai `output.pdf` accanto all'eseguibile. Aprilo
 
 ### Output previsto
 
-![crea pdf da html esempio output](https://example.com/images/pdf-output.png "crea pdf da html esempio output")
-
 *Lo screenshot mostra il PDF generato con l'intestazione “Hello, Aspose!” renderizzata nitidamente grazie al text hinting.*
 
 ## Domande comuni e casi particolari

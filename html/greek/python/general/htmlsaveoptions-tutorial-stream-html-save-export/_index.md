@@ -203,8 +203,6 @@ python stream_save_example.py
 
 ## Οπτική επισκόπηση
 
-![htmlsaveoptions tutorial diagram](https://example.com/diagram.png "htmlsaveoptions tutorial")
-
 *Κείμενο εναλλακτικού:* **htmlsaveoptions tutorial diagram** – απεικονίζει τη ροή από τη φόρτωση ενός μεγάλου αρχείου HTML, την εφαρμογή διαχείρισης πόρων, και τη ροή αποθήκευσης.
 
 ---

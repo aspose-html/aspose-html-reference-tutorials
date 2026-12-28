@@ -218,5 +218,3 @@ Redo för nästa steg? Prova att bädda in CSS och bilder i din HTML, experiment
 --- 
 
 *Bild som illustrerar flödet av en custom resource handler som omvandlar HTML till en ZIP‑fil.*
-
-![custom resource handler workflow](https://example.com/placeholder-image.png "custom resource handler workflow")

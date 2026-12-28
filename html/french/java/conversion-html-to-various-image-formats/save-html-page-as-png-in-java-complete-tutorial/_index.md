@@ -221,5 +221,3 @@ Dans ce tutoriel, nous vous avons montré **comment enregistrer une page HTML en
 - Explorez d'autres formats d'exportation comme JPEG ou PDF en remplaçant `SaveFormat.PNG` par `SaveFormat.JPEG` ou `SaveFormat.PDF`.
 
 N'hésitez pas à modifier le code, partager vos résultats ou poser des questions dans les commentaires. Bon rendu !  
-
-![Screenshot of rendered HTML saved as PNG](https://example.com/placeholder.png "save html page as png example")

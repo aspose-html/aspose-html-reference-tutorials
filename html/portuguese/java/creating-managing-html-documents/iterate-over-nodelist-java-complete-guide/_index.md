@@ -126,8 +126,6 @@ https://example.com/page2
 
 ## Bônus – Resumo Visual
 
-![Diagrama de Iterar sobre NodeList Java mostrando carregamento, registro de namespace, querySelectorAll e etapas de iteração](https://example.com/iterate-nodelist-java.png "Iterar sobre NodeList Java")
-
 *O texto alternativo inclui a palavra‑chave principal para atender ao SEO.*
 
 ---

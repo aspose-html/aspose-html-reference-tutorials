@@ -143,8 +143,6 @@ Arka planda Aspose.HTML işaretlemeyi ayrıştırır, bir DOM oluşturur, CSS’
 
 Programı IDE’nizden ya da `java -cp ...` komutuyla çalıştırın ve `output/cssGrid.png` dosyasına bakın. 400 × 200 px boyutunda, iki renkli hücre “A” ve “B” etiketiyle, 10 piksel boşlukla ayrılmış ve koyu bir kenarlıkla çevrelenmiş bir dikdörtgen görmelisiniz.
 
-![HTML'yi PNG'ye render etme örneği](https://example.com/assets/cssGrid.png "Aspose.HTML kullanarak HTML'nin PNG'ye render edilmesinin sonucu")
-
 *Alt metin:* **HTML'yi PNG'ye render etme** örneği, bir CSS Grid’in PNG olarak gösterilmesini sergiler.
 
 Görüntü beklediğiniz gibi çıkmazsa—örneğin fontlar eksikse—HTML içinde web‑fontları gömmeyi ya da `saveOptions.setFontEmbeddingMode(FontEmbeddingMode.EMBED_ALL);` kullanmayı düşünün.

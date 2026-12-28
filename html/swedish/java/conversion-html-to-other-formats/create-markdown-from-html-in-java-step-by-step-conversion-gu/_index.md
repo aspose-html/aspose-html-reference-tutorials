@@ -43,8 +43,6 @@ Att ha dessa förutsättningar på plats sparar dig från “Jag kan inte hitta 
 
 ## Översikt: Skapa markdown från html med Aspose.HTML
 
-![Diagram för skapa markdown från html](https://example.com/create-markdown-from-html.png "Diagram som visar HTML‑inmatning → Aspose.HTML‑konverter → Markdown‑utdata")
-
 Bilden ovan (alt‑texten innehåller huvudnyckelordet) illustrerar flödet:
 
 1. **Läs HTML‑filen** från disk.

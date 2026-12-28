@@ -222,8 +222,6 @@ Aspose.HTML 的渲染引擎 **不** 执行 JavaScript。对于动态内容，请
 
 ## 可视化概览
 
-![Diagram illustrating the html to image tutorial workflow – load HTML, configure options, render, and save PNG](https://example.com/placeholder.png "html to image tutorial diagram")
-
 *上图概述了本教程中描述的端到端流程。*
 
 ## 结论

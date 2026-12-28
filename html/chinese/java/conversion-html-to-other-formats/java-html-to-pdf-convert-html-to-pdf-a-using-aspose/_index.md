@@ -187,8 +187,6 @@ Is PDF/A‑2u compliant? true
 
 ## Visual Overview
 
-![java html to pdf 转换流程图](https://example.com/java-html-to-pdf-flow.png "java html to pdf 转换图示")
-
 上图概括了整个流程：**java html to pdf** → 配置 `PdfSaveOptions` → 运行 `Converter` → 可选验证。
 
 ## Conclusion

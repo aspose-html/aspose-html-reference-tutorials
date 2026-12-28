@@ -150,8 +150,6 @@ using (var zipHandler = new ZipHandler(zipFileStream))
 - `sample.html` (เอกสารหลัก)
 - รูปภาพ, ไฟล์ CSS, ไฟล์ JavaScript ที่อ้างอิงทั้งหมด ฯลฯ, คงโครงสร้างโฟลเดอร์ไว้
 
-![ตัวอย่างการบีบอัด HTML เป็น ZIP](https://example.com/placeholder.png "ตัวอย่างการบีบอัด HTML เป็น ZIP")
-
 *ภาพด้านบนแสดงโครงสร้างโฟลเดอร์ภายในไฟล์ ZIP ที่สร้างขึ้น*
 
 ---

@@ -208,8 +208,6 @@ Bây giờ bạn đã có một giải pháp hoàn chỉnh, sẵn sàng cho sả
 
 Tiếp theo, khám phá các chủ đề liên quan như **chuyển đổi tài liệu HTML sang PDF với tiêu đề/chân trang tùy chỉnh**, **nhúng PDF vào tệp đính kèm email**, hoặc **sử dụng khả năng chuyển HTML‑to‑DOCX của Aspose.HTML**. Thử nghiệm với các bố cục CSS khác nhau, bảng dữ liệu lớn và biểu đồ động để xem bộ chuyển đổi giữ nguyên độ chính xác trên nhiều loại nội dung. Chúc bạn lập trình vui vẻ!  
 
-![convert html to pdf example](https://example.com/convert-html-to-pdf.png){alt="convert html to pdf example"}
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

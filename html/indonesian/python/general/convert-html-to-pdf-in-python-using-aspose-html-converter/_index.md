@@ -150,8 +150,6 @@ print(f"✅ HTML successfully converted to PDF: {pdf_output}")
 
 Setelah menjalankan skrip, `output.pdf` akan berisi representasi yang setia dari `input.html`. Buka dengan penampil PDF apa pun untuk memverifikasi bahwa font, gambar, dan pemisah halaman cocok dengan halaman web asli.
 
-![Diagram konversi](https://example.com/conversion-diagram.png "Diagram yang menunjukkan konversi file HTML dan EPUB ke PDF menggunakan Aspose HTML Converter")
-
 *(Teks alt gambar: Diagram yang menunjukkan konversi file HTML dan EPUB ke PDF menggunakan Aspose HTML Converter)*
 
 ---

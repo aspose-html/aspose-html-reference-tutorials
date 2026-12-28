@@ -168,8 +168,6 @@ A: Tedd a kódot egy ciklusba, minden iterációban módosítsd a bemeneti/kimen
 
 ## 🎨 Vizuális áttekintés
 
-![EPUB konvertálása PDF-be nagyobb alap betűmérettel – Java illusztráció](https://example.com/convert-epub-to-pdf-diagram.png "convert epub to pdf")
-
 *A diagram a folyamatot mutatja: EPUB betöltése → CSS beillesztése → konvertálás → PDF megnövelt betűmérettel.*
 
 ## Következő lépések és kapcsolódó témák

@@ -42,8 +42,6 @@ Vi kommer också att strö in tips om *java markdown to html*-edge‑cases, och 
 
 Inga externa tjänster, inga webb‑API:er—bara ren Java. Om du redan använder Maven är du klar; annars finns Gradle‑snutten längst ner i guiden.
 
-![Diagram för konvertering av markdown till html](https://example.com/markdown-to-html.png "Konvertera markdown till html")  
-
 *Bildtext: Diagram för konvertering av markdown till html*
 
 ## Steg 1: Installera Aspose HTML för Java – motorn som **Convert Markdown to HTML**

@@ -283,8 +283,6 @@ C: Evet. `NodeList` üzerinden döndükten sonra her fiyatı bir `StringBuilder`
 
 ---
 
-![How to use Aspose HTML in Java example](https://example.com/images/aspose-java-xpath.png "How to use Aspose HTML in Java – visual overview")
-
 [How to use Aspose HTML in Java example](https://example.com/images/aspose-java-xpath.png "How to use Aspose HTML in Java – visual overview")
 
 *Yukarıdaki diyagram, belgeyi yüklemeden filtrelenmiş fiyatları yazdırmaya kadar olan akışı görselleştirir.*

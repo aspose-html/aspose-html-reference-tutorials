@@ -148,8 +148,6 @@ namespace AsposeHtmlToPdfDemo
 - **Megjelenés:** Egy egyoldalas PDF, amely tartalmaz egy címsort és egy bekezdést. A bekezdés szövege éles, anti‑aliasing zaj nélkül.
 - **Konzol kimenet:** `PDF successfully created at: output/hinted.pdf`
 
-![HTML-ből PDF létrehozása példa](https://example.com/images/create-pdf-from-html.png "HTML-ből PDF létrehozása – renderelt kimenet")
-
 *Image alt text:* **HTML-ből PDF példa** – a renderelt PDF-et mutatja hintelt szöveggel.
 
 ## PDF szövegminőség javítása – Miért segít a hinting

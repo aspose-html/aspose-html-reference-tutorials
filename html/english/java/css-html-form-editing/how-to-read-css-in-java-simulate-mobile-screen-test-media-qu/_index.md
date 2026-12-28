@@ -183,8 +183,6 @@ Create a new `SandboxConfiguration` with a different `setDevicePixelRatio()` val
 
 ## Visual Reference
 
-![how to read css in a sandbox simulation](https://example.com/images/css-read-sandbox.png "how to read css in a sandbox simulation")
-
 *The screenshot shows the console output after running the tutorial code.*
 
 ---

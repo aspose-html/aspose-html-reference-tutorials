@@ -42,8 +42,6 @@ url: /el/net/html-document-manipulation/create-html-from-string-in-c-custom-reso
 
 Χωρίς εξωτερικές υπηρεσίες, χωρίς I/O αρχείων, μόνο καθαρός κώδικας C# που μπορείτε να ενσωματώσετε σε οποιοδήποτε console ή ASP.NET project.
 
-![Create HTML from string example](https://example.com/create-html-from-string.png "Create HTML from string example")
-
 *Image alt text: Create HTML from string example showing code snippet and console output.*
 
 ## Προαπαιτούμενα

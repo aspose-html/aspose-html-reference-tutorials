@@ -40,8 +40,6 @@ V tomto tutoriálu projdeme kompletním, spustitelným příkladem, který ukazu
 
 ---
 
-![Diagram workflow převodu HTML na Markdown pomocí Aspose.HTML](https://example.com/convert-html-to-markdown-workflow.png "workflow převodu HTML na Markdown")
-
 ## Co budete potřebovat
 
 - Python 3.8+ (kód funguje na 3.9, 3.10 a novějších)

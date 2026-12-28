@@ -72,8 +72,6 @@ url: /th/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html
 
 เท่านี้แค่นั้น ไม่ต้อง Docker, ไม่ต้อง Chrome แบบ headless, ไม่ต้องการ PDF‑box gymnastics
 
-![Screenshot of the generated PDF from the html to pdf tutorial](https://example.com/assets/html-to-pdf-result.png "html to pdf tutorial result preview")
-
 ## Step 1 – Add Aspose.HTML to Your Project
 
 ขั้นแรกบอก Maven ให้ดึงไลบรารี Aspose เปิดไฟล์ `pom.xml` ของคุณแล้วแทรก dependency ต่อไปนี้ภายในบล็อก `<dependencies>`:

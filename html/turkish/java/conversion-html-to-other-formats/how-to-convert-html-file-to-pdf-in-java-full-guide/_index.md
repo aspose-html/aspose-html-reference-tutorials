@@ -88,8 +88,6 @@ Hepsi bu. Bu üç öğeye sahipseniz, hazırsınız demektir.
 
 ---
 
-![HTML dosyasını Java’da PDF’e dönüştürme diyagramı](https://example.com/images/convert-html-to-pdf-java.png "Java’da HTML Dosyasını PDF’e Dönüştürme")
-
 *Görsel alt metni: Java’da HTML dosyasını PDF’e dönüştürme diyagramı*
 
 ---

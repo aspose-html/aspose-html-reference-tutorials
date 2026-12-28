@@ -164,8 +164,6 @@ Se i conteggi sono zero, ricontrolla la sintassi del selettore e il contenuto HT
 
 ## Bonus: Panoramica visiva (Immagine)
 
-![diagramma di come interrogare html che mostra caricamento → selettore CSS → estrazione XPath](https://example.com/images/query-html-diagram.png "diagramma di come interrogare html")
-
 *Il testo alternativo include la parola chiave principale, soddisfacendo la SEO per le immagini.*
 
 ## Conclusione

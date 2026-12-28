@@ -136,8 +136,6 @@ HTML edited and saved.
 
 لاحظ الفقرة الجديدة `<p>` قبل وسم الإغلاق `</body>` – هذا هو تأثير **append child to body** الذي سعى لتحقيقه.
 
-![Diagram showing a paragraph node being appended to the body element – append child to body](https://example.com/append-child-body.png "append child to body example")
-
 *نص بديل للصورة: **append child to body** توضيح*
 
 ## أسئلة شائعة ومشكلات محتملة

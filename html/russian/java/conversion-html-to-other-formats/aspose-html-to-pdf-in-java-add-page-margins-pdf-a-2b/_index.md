@@ -188,8 +188,6 @@ public class ConvertHtmlToPdfA {
 
 ---
 
-![aspose html to pdf conversion example](https://example.com/images/aspose-html-to-pdf.png "aspose html to pdf conversion example")
-
 *На скриншоте выше показан пример PDF/A‑2b файла, сгенерированного из HTML‑источника, с полями 20 pt.*
 
 ---

@@ -159,8 +159,6 @@ public class ConvertHtmlToPdfWithOptions {
 - Tekst i obrazy są ostre dzięki ustawieniu 300 DPI.  
 - Marginesy są identyczne po wszystkich stronach, co nadaje dokumentowi czysty, profesjonalny wygląd.
 
-![przykładowy wynik konwersji html do pdf](https://example.com/convert-html-to-pdf.png "przykładowy wynik konwersji html do pdf")
-
 *Powyższy zrzut ekranu przedstawia przykładowy PDF wygenerowany przez kod — zauważ jednolite marginesy i wyraźne renderowanie.*
 
 ## Częste pytania i sytuacje brzegowe

@@ -201,8 +201,6 @@ A ✅ üzenetet kell látnod, amint a művelet befejeződik.
 
 ## Vizuális áttekintés
 
-![htmlsaveoptions oktató diagram](https://example.com/diagram.png "htmlsaveoptions oktató")
-
 *Alt szöveg:* **htmlsaveoptions oktató diagram** – ábrázolja a folyamatot a nagy HTML fájl betöltésétől, az erőforráskezelés alkalmazásáig, és a mentés stream‑eléséig.
 
 ---

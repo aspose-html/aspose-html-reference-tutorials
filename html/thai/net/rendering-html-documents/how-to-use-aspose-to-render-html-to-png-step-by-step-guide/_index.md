@@ -46,8 +46,6 @@ That’s it—no external browsers, no heavyweight rendering engines. Ready? Let
 
 เท่านี้—ไม่มีเบราว์เซอร์ภายนอก ไม่มีเอนจินการเรนเดอร์ที่หนักหน่วง พร้อมหรือยัง? ไปดำน้ำกันเลย
 
-![วิธีใช้ aspose การเรนเดอร์ ตัวอย่าง](https://example.com/placeholder.png "วิธีใช้ aspose การเรนเดอร์ ตัวอย่าง")
-
 ## ขั้นตอนที่ 1 – ติดตั้งแพคเกจ NuGet ของ Aspose.HTML
 
 First things first. Open your project’s terminal and run:

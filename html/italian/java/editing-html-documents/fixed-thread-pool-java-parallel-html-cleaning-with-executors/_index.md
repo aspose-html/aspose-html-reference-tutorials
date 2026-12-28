@@ -305,8 +305,6 @@ Provalo, modifica la dimensione del pool o aggiungi regole di pulizia extra — 
 
 ---
 
-![Illustrazione Fixed thread pool java](https://example.com/fixed-thread-pool-java.png "Illustrazione Fixed thread pool java")
-
 [Illustrazione Fixed thread pool java](https://example.com/fixed-thread-pool-java.png "Illustrazione Fixed thread pool java")
 
 **Ultimo aggiornamento:** 2026-06-24  

@@ -185,8 +185,6 @@ Každý z nich staví na základě, který jsme právě položili, a umožní v�
 
 ---
 
-![příklad konverze aspose html do pdf](https://example.com/images/aspose-html-to-pdf.png "příklad konverze aspose html do pdf")
-
 *Snímek obrazovky výše ukazuje ukázkový soubor PDF/A‑2b vygenerovaný z HTML zdroje, kompletní s 20 pt okraji.*
 
 ---

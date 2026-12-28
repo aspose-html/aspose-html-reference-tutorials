@@ -195,8 +195,6 @@ CSS yerleşim hesaplamalarına veya gerçek render'a ihtiyacınız varsa hâlâ 
 
 ## Görsel Genel Bakış
 
-![Execute JavaScript Java iş akışı diyagramı](https://example.com/execute-js-java.png "Execute JavaScript Java diyagramı, belge yüklemesini → script motorunu → DOM değişimini → çıktıyı gösterir")
-
 *Görsel alt metni:* *execute javascript java diyagramı, HTML üzerinde JavaScript çalıştırma ve gövdeye bir eleman ekleme adımlarını gösterir.*
 
 ## Sonuç

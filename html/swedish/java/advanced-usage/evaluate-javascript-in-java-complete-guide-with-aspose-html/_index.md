@@ -112,8 +112,6 @@ Till sist demonstrerar vi **set innerHTML JavaScript** genom att köra ett kodst
 > **Vad du kan förvänta dig:**  
 > Efter att `eval` har körts innehåller det minnes‑dokumentets `<body>` nu `<p>Hello</p>`. Uttrycket läser sedan `document.body.textContent`, vilket motorn returnerar till Java som en sträng. Detta visar kraften i **run JavaScript from Java** samtidigt som allt förblir typ‑säkert.
 
-![evaluate javascript in java example](https://example.com/images/eval-js-in-java.png)
-
 *Bildtext: exempel på att utvärdera javascript i java – visar en Java‑konsol som skriver ut resultat*
 
 ## Vanliga variationer & kantfall

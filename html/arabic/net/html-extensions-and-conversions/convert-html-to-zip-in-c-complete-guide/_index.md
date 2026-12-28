@@ -42,8 +42,6 @@ url: /ar/net/html-extensions-and-conversions/convert-html-to-zip-in-c-complete-g
 
 ---
 
-![مخطط يوضح عملية تحويل html إلى zip](https://example.com/convert-html-to-zip-diagram.png "تحويل html إلى zip")
-
 *التوضيح أعلاه يُظهر تدفق المستند HTML الموجود في الذاكرة إلى ملف ZIP على القرص.*
 
 ---

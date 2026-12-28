@@ -203,8 +203,6 @@ Deberías ver el mensaje ✅ una vez que la operación finalice.
 
 ## Visión general visual
 
-![diagrama del tutorial htmlsaveoptions](https://example.com/diagram.png "tutorial htmlsaveoptions")
-
 *Texto alternativo:* **diagrama del tutorial htmlsaveoptions** – ilustra el flujo desde la carga de un archivo HTML grande, la aplicación del manejo de recursos y la operación de guardado en streaming.
 
 ---

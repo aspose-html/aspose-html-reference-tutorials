@@ -150,7 +150,6 @@ Bây giờ chúng ta gắn một callback với `thenAccept` để in kết qu�
 > **Tại sao chúng ta gọi `get()`:** Trong một ứng dụng thực tế, bạn có thể tiếp tục xử lý ở nơi khác. Ở đây chúng ta chặn để giữ ví dụ tự chứa.
 
 ## Tổng quan trực quan
-![Sơ đồ cho thấy cách chạy JavaScript bất đồng bộ với CompletableFuture](https://example.com/diagram.png "Cách chạy JavaScript – Luồng bất đồng bộ")
 
 [Sơ đồ cho thấy cách chạy JavaScript bất đồng bộ với CompletableFuture](https://example.com/diagram.png "Cách chạy JavaScript – Luồng bất đồng bộ")
 

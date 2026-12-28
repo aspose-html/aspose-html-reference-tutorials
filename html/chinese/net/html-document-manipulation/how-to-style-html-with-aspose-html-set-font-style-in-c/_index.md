@@ -144,8 +144,6 @@ htmlDoc.Save(outputPath);
 
 在任意浏览器中打开 `styled.html`。你应该看到所有文本都以 **粗体和斜体** 渲染（除非被更具体的 CSS 覆盖）。如果你为 `h1` 添加了规则，则只有这些标题会显示组合样式。
 
-![如何为 HTML 设置样式示例](https://example.com/placeholder.png "如何为 HTML 设置样式示例")
-
 *图片的 alt 文本包含主要的 SEO 关键字。*
 
 ---

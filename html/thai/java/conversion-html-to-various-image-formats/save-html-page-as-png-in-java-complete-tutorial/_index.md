@@ -219,5 +219,3 @@ public class SandboxRenderTutorial {
 - สำรวจรูปแบบการส่งออกอื่น ๆ เช่น JPEG หรือ PDF โดยเปลี่ยน `SaveFormat.PNG` เป็น `SaveFormat.JPEG` หรือ `SaveFormat.PDF`
 
 อย่าลังเลที่จะแก้ไขโค้ด, แบ่งปันผลลัพธ์, หรือถามคำถามในคอมเมนต์ ขอให้เรนเดอร์อย่างสนุกสนาน!  
-
-![Screenshot of rendered HTML saved as PNG](https://example.com/placeholder.png "save html page as png example")

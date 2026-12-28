@@ -193,5 +193,3 @@ Je hebt nu een betrouwbare, end‑to‑end methode om **gif van svg te maken** m
 Wat nu? Probeer een batch SVG‑iconen naar GIF‑miniaturen te converteren, experimenteer met verschillende `ConversionOptions`‑instellingen, of verken het exporteren naar andere rasterformaten zoals PNG of JPEG. Wat je ook kiest, je hebt een stevige basis voor het omgaan met vector‑naar‑raster transformaties in Java.
 
 Als je tegen problemen aanloopt of ideeën hebt voor uitbreidingen, laat dan gerust een reactie achter. Veel plezier met coderen, en geniet van het omzetten van die levendige SVG's naar deel‑klare GIF's! 
-
-![gif van svg voorbeeld](https://example.com/images/create-gif-from-svg.png "Illustratie van SVG‑animatie die wordt geconverteerd naar GIF")

@@ -32,8 +32,6 @@ Bạn đã bao giờ tự hỏi **cách truy vấn HTML** trong Java để lấy
 
 Chúng ta sẽ sử dụng Aspose.HTML cho Java, nhưng các khái niệm—XPath, CSS selector, và việc lặp qua một `NodeList`—cũng áp dụng cho bất kỳ thư viện DOM nào. Khi đọc xong hướng dẫn này, bạn sẽ nắm vững **cách trích xuất ảnh**, biết cách **lặp qua NodeList Java**, và có một đoạn mã sẵn sàng chạy mà bạn có thể chèn vào dự án của mình.
 
-![Ví dụ cách truy vấn HTML trong Java](https://example.com/placeholder.png "Cách truy vấn HTML trong Java")
-
 ---
 
 ## Những Điều Bạn Sẽ Học

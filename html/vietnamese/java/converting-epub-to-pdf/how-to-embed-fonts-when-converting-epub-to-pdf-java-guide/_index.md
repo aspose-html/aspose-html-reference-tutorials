@@ -180,8 +180,6 @@ Chạy chương trình sẽ in ra một dòng xác nhận và tạo `output.pdf`
 
 ## Tóm tắt bằng hình ảnh
 
-![Sơ đồ minh họa cách nhúng phông chữ trong quá trình chuyển EPUB sang PDF](https://example.com/diagram-embed-fonts.png "Cách nhúng phông chữ")
-
 *Hình ảnh trên cho thấy quy trình: EPUB → HTMLDocument → PdfSaveOptions (nhúng phông chữ + lề) → Converter → PDF.*
 
 ## Kết luận

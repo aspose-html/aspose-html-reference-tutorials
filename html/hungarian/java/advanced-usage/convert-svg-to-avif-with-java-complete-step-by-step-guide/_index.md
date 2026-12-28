@@ -229,8 +229,6 @@ public class SvgToAvif {
 
 > **Megjegyzés:** Az osztály mindkét konverziót sorban hajtja végre, felülírva ugyanazt a `logo.avif` fájlt. Egy valós környezetben valószínűleg különböző fájlnevekre írnád (pl. `logo_lossy.avif` és `logo_lossless.avif`).
 
-![SVG‑ről AVIF‑re munkafolyamat diagram](https://example.com/convert-svg-to-avif.png "Diagram, amely bemutatja az SVG forrásból az AVIF kimenetig tartó konvertálási folyamatot")
-
 *Alt szöveg: “SVG‑ről AVIF‑re munkafolyamat diagram, amely ábrázolja a forrás SVG‑t, az Aspose.HTML konverziós lépéseket és az AVIF kimenetet.”*
 
 ## Gyakori kérdések és szélhelyzetek

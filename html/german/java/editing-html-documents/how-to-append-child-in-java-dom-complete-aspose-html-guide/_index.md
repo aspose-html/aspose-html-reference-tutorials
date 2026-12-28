@@ -165,8 +165,6 @@ Beachten Sie, wie das `<div class="greeting">` sowohl als Ersatz für `#oldEleme
 
 ## Visuelle Übersicht
 
-![Beispiel für das Anhängen eines Kind-Elements](https://example.com/append-child-diagram.png "Diagramm, das zeigt, wie ein neues div an den Body angehängt und ein altes Element ersetzt wird"){: alt="Beispiel für das Anhängen eines Kind-Elements"}
-
 Die obige Abbildung ordnet jedem Code‑Segment den resultierenden DOM‑Baum zu, sodass Sie leichter erkennen können, wo Knoten eingefügt, ersetzt oder entfernt werden.
 
 ## Häufige Fragen & Sonderfälle

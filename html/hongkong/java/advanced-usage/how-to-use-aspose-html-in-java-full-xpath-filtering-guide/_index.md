@@ -281,8 +281,6 @@ A: 可以。遍歷完 `NodeList` 後，你可以將每個價格寫入 `StringBui
 
 ---
 
-![如何在 Java 中使用 Aspose HTML 範例](https://example.com/images/aspose-java-xpath.png "如何在 Java 中使用 Aspose HTML – 視覺概覽")
-
 [如何在 Java 中使用 Aspose HTML 範例](https://example.com/images/aspose-java-xpath.png "如何在 Java 中使用 Aspose HTML – 視覺概覽")
 
 *上圖說明了從載入文件到列印篩選後價格的流程。*

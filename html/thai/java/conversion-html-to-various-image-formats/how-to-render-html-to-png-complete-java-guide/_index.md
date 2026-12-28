@@ -196,8 +196,6 @@ java -cp ".:path/to/aspose-html.jar" SandboxRenderExample
 
 ## ภาพตัวอย่างผลลัพธ์
 
-![how to render html result](https://example.com/output-screenshot.png "Screenshot of the rendered PNG file – how to render html")
-
 *ภาพด้านบนแสดงผลลัพธ์ทั่วไปเมื่อเรนเดอร์หน้า HTML อย่างง่าย*
 
 ---

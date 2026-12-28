@@ -201,8 +201,6 @@ All SVG files have been extracted successfully.
 
 Ниже представлена быстрая схема потока данных — от исходного HTML‑файла к отдельным SVG‑файлам на диске.
 
-![Диаграмма процесса извлечения SVG из HTML](https://example.com/diagram.png "Рабочий процесс извлечения SVG из HTML")
-
 *Alt text: Диаграмма, показывающая, как извлекать SVG из HTML с помощью Python и Aspose.HTML.*
 
 ## Расширение решения

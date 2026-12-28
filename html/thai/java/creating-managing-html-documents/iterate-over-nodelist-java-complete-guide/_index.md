@@ -124,8 +124,6 @@ https://example.com/page2
 
 ## โบนัส – สรุปภาพรวม
 
-![แผนภาพการวนซ้ำ NodeList Java แสดงขั้นตอนการโหลด, การลงทะเบียน namespace, querySelectorAll, และการวนซ้ำ](https://example.com/iterate-nodelist-java.png "การวนซ้ำ NodeList Java")
-
 *ข้อความ Alt รวมคีย์เวิร์ดหลักเพื่อให้สอดคล้องกับ SEO.*
 
 ---

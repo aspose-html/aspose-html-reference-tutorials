@@ -221,5 +221,3 @@ Hemos cubierto **cómo comprimir HTML** en C# de principio a fin: cargar un arch
 ¿Próximos pasos? Intenta comprimir varias páginas en un solo archivo, o generar PDFs en lugar de PNGs usando las opciones de renderizado PDF de la biblioteca. También podrías explorar encriptar el ZIP o agregar un archivo de manifiesto para versionado.
 
 ¡Feliz codificación y disfruta de la simplicidad de empaquetar contenido web con C#!
-
-![Diagrama que muestra el flujo desde la carga de HTML, la aplicación de un manejador personalizado, la compresión y la renderización a PNG](https://example.com/placeholder.png "diagrama de ejemplo de cómo comprimir html")

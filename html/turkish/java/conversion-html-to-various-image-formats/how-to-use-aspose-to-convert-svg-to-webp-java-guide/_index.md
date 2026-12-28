@@ -202,5 +202,3 @@ Artık SVG grafiklerini WebP görüntülerine dönüştürmek için **how to use
 Denemekten çekinmeyin: farklı kalite seviyelerini deneyin, dönüşümü bir web servisine entegre edin veya PDF oluşturma gibi diğer Aspose.HTML özellikleriyle zincirleyin. Sorularla karşılaşırsanız, Aspose forumları ve API dokümantasyonu daha derinlemesine araştırmak için mükemmel yerlerdir.
 
 İyi kodlamalar, ve artık sunacağınız daha küçük, daha hızlı görüntülerin tadını çıkarın!
-
-![aspose dönüşüm akışı nasıl kullanılır](https://example.com/images/aspose-conversion-flow.png "aspose dönüşüm akışı nasıl kullanılır")

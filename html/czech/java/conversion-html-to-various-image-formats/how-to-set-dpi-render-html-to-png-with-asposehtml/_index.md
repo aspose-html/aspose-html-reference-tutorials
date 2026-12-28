@@ -31,8 +31,6 @@ V tomto tutoriálu vezmeme živou URL, vykreslíme ji do souboru PNG, **nastaví
 
 > **Pro tip:** Pokud potřebujete jen rychlou miniaturu, můžete nechat DPI na 96 DPI (výchozí pro většinu obrazovek). Pro tiskové soubory zvyšte na 300 DPI nebo více.
 
-![příklad nastavení dpi](https://example.com/images/how-to-set-dpi.png "příklad nastavení dpi")
-
 ## Co budete potřebovat
 
 - **Java 17** (nebo jakýkoli novější JDK).  

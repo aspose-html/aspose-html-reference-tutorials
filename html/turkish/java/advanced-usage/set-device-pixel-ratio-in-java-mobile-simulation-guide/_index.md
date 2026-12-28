@@ -131,8 +131,6 @@ Sayfa mobil için koyu bir başlık kullanıyorsa, çıktı bunu yansıtacaktır
 
 ## Görsel genel bakış
 
-![set device pixel ratio, custom user agent ve viewport'un Aspose.HTML sandbox içinde nasıl birleştirildiğini gösteren diyagram, mobil cihazı simüle eder](https://example.com/images/sandbox-diagram.png)
-
 *Görselin alt metni temel anahtar kelimeyi içerir, bu da arama tarayıcıları ve ekran okuyucular için faydalıdır.*
 
 ## Yaygın tuzaklar ve nasıl önlenir

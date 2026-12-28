@@ -167,8 +167,6 @@ Converter.convertDocument(
 
 ### Przegląd wizualny
 
-![diagram szyfrowania pdf](https://example.com/images/pdf-encryption.png "diagram szyfrowania pdf")
-
 *Diagram ilustruje przepływ: HTML → Converter → PdfSaveOptions (z szyfrowaniem) → Zaszyfrowany PDF.*
 
 ---

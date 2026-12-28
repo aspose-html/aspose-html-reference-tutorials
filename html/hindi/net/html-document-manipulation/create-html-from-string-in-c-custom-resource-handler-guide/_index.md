@@ -40,8 +40,6 @@ url: /hi/net/html-document-manipulation/create-html-from-string-in-c-custom-reso
 
 कोई बाहरी सर्विस नहीं, कोई फ़ाइल I/O नहीं, सिर्फ शुद्ध C# कोड जिसे आप किसी भी कंसोल या ASP.NET प्रोजेक्ट में डाल सकते हैं।
 
-![Create HTML from string example](https://example.com/create-html-from-string.png "Create HTML from string example")
-
 *Image alt text: Create HTML from string example showing code snippet and console output.*
 
 ## Prerequisites

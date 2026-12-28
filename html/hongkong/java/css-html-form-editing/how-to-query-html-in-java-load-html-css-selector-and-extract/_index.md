@@ -160,8 +160,6 @@ Heading 2: Chapter 2 – Getting Started
 
 ## 加分：視覺概覽（圖片）
 
-![how to query html 圖解：載入 → CSS selector → XPath 抽取](https://example.com/images/query-html-diagram.png "how to query html 圖解")
-
 *Alt 文字包含主要關鍵字，符合圖片 SEO 要求。*
 
 ## 結論

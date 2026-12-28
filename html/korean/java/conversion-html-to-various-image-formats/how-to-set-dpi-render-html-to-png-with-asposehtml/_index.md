@@ -30,8 +30,6 @@ url: /ko/java/conversion-html-to-various-image-formats/how-to-set-dpi-render-htm
 
 > **Pro tip:** 빠른 썸네일만 필요하다면 DPI를 96 DPI(대부분 화면의 기본값)로 유지하면 됩니다. 인쇄용 자산이라면 300 DPI 이상으로 올려 주세요.
 
-![DPI 설정 예시](https://example.com/images/how-to-set-dpi.png "DPI 설정 예시")
-
 ## 필요 사항
 
 - **Java 17** (또는 최신 JDK).  

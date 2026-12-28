@@ -143,8 +143,6 @@ Lorsque vous exécuterez le programme, vous trouverez `output.pdf` à côté de 
 
 ### Résultat attendu  
 
-![create pdf from html example output](https://example.com/images/pdf-output.png "create pdf from html example output")
-
 *La capture d'écran montre le PDF généré avec le titre « Hello, Aspose! » rendu nettement grâce à l'optimisation du texte.*  
 
 ---  

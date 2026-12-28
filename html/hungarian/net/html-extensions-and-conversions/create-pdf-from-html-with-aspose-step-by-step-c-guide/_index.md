@@ -144,8 +144,6 @@ A program futtatása után a `output.pdf` a végrehajtható mellé kerül. Nyisd
 
 ### Várható kimenet
 
-![PDF‑kimenet példája HTML‑ből létrehozva](https://example.com/images/pdf-output.png "PDF‑kimenet példája HTML‑ből létrehozva")
-
 *A képernyőkép a generált PDF‑et mutatja a „Hello, Aspose!” címmel, amely a szöveg‑hintingnek köszönhetően élesen jelenik meg.*
 
 ---

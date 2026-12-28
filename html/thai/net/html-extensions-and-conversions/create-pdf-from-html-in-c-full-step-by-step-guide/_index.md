@@ -145,8 +145,6 @@ dotnet run
 
 หากทุกอย่างเชื่อมต่อถูกต้อง คุณจะเห็นข้อความยืนยันในคอนโซลและไฟล์ **output.pdf** ใหม่จะปรากฏในโฟลเดอร์เดียวกัน
 
-![Create PDF from HTML example](https://example.com/create-pdf-from-html.png "Create PDF from HTML in C#")
-
 *Image alt text: "create pdf from html example screenshot showing output.pdf file"*  
 
 > **Watch out:** หากเจอ `FileNotFoundException` ให้ตรวจสอบเครื่องหมายแยกเส้น (`\` vs `/`) และตรวจสอบว่า **YOUR_DIRECTORY** มีอยู่จริง เส้นทางแบบ relative อาจทำงานไม่ถูกต้องเมื่อไดเรกทอรีทำงานไม่ใช่โฟลเดอร์รากของโปรเจกต์

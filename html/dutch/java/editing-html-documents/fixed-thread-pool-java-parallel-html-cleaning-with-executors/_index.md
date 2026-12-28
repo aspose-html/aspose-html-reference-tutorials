@@ -307,8 +307,6 @@ Probeer het, pas de pool‑grootte aan, of voeg extra reinigingsregels toe – j
 
 ---
 
-![Fixed thread pool java illustratie](https://example.com/fixed-thread-pool-java.png "Fixed thread pool java")
-
 [Fixed thread pool java illustratie](https://example.com/fixed-thread-pool-java.png "Fixed thread pool java")
 
 **Laatst bijgewerkt:** 2026-06-24  

@@ -215,8 +215,6 @@ Aspose.HTML domyślnie zapisuje komunikaty diagnostyczne na konsolę. Możesz je
 
 ## Przegląd wizualny
 
-![diagram konwersji wsadowej html to pdf](https://example.com/batch-diagram.png "Diagram pokazujący, jak konwersje html to pdf, svg to png i epub do docx są kolejowane i przetwarzane razem")
-
 *Tekst alternatywny obrazu:* **html to pdf conversion** diagram konwersji wsadowej ilustrujący przetwarzanie wielu typów plików w jednym uruchomieniu.
 
 ## Zakończenie

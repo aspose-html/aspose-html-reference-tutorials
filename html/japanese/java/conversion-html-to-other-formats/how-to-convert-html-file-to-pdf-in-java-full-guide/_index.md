@@ -86,8 +86,6 @@ HTMLファイルを **PDFに変換する方法** を、何十ものコマンド�
 
 ---
 
-![Diagram showing how to convert HTML file to PDF in Java](https://example.com/images/convert-html-to-pdf-java.png "How to Convert HTML File to PDF in Java")
-
 *画像代替テキスト: JavaでHTMLファイルをPDFに変換する手順を示す図*
 
 ---

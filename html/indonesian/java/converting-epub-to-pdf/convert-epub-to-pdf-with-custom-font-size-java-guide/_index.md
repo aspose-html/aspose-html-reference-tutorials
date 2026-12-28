@@ -173,8 +173,6 @@ A: Bungkus kode dalam loop, ubah path input/output per iterasi, dan opsional gun
 
 ## 🎨 Gambaran Visual
 
-![Mengonversi EPUB ke PDF dengan ukuran font dasar yang lebih besar – Ilustrasi Java](https://example.com/convert-epub-to-pdf-diagram.png "konversi epub ke pdf")
-
 *Diagram menunjukkan alur: muat EPUB → suntikkan CSS → konversi → PDF dengan font yang ditingkatkan.*
 
 ---

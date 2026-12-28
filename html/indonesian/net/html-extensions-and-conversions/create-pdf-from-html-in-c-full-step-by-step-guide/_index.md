@@ -139,8 +139,6 @@ dotnet run
 
 Jika semuanya terhubung dengan benar, Anda akan melihat pesan konfirmasi di console, dan **output.pdf** baru akan muncul di folder yang sama.
 
-![Contoh membuat PDF dari HTML](https://example.com/create-pdf-from-html.png "Membuat PDF dari HTML di C#")
-
 *Teks alt gambar: "contoh screenshot membuat pdf dari html yang menunjukkan file output.pdf"*  
 
 > **Waspada:** Jika Anda mendapatkan `FileNotFoundException`, periksa kembali pemisah jalur (`\` vs `/`) dan pastikan **YOUR_DIRECTORY** memang ada. Jalur relatif dapat menjadi rumit ketika direktori kerja bukan root proyek.

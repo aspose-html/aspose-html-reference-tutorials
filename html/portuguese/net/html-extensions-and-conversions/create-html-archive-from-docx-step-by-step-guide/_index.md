@@ -180,8 +180,6 @@ Abra `document.html` em qualquer navegador e você verá uma réplica visual fie
 
 ---
 
-![Diagrama ilustrando o fluxo de DOCX para arquivo HTML e para arquivo ZIP](https://example.com/diagram-create-html-archive-from-docx.png "Diagrama do fluxo de criação de arquivo HTML a partir de DOCX")
-
 *Texto alternativo da imagem: "Diagrama ilustrando como criar um arquivo HTML a partir de DOCX e gerar um arquivo ZIP a partir de um documento Word."*
 
 ---

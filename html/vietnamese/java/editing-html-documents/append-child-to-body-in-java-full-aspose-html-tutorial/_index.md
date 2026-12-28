@@ -138,8 +138,6 @@ Và `modified.html` hiện trông như sau (đoạn trích):
 
 Chú ý đoạn `<p>` mới ngay trước thẻ `</body>` – đó là hiệu ứng **append child to body** mà chúng ta muốn đạt được.
 
-![Diagram showing a paragraph node being appended to the body element – append child to body](https://example.com/append-child-body.png "ví dụ append child to body")
-
 *Image alt text: **append child to body** hình minh họa*
 
 ## Câu hỏi thường gặp & Những lưu ý

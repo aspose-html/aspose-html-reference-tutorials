@@ -31,8 +31,6 @@ Už jste se někdy zamýšleli **jak dotazovat HTML** v Javě, abyste získali k
 
 Použijeme Aspose.HTML pro Javu, ale koncepty – XPath, CSS selektory a iterace přes `NodeList` – platí pro jakoukoli DOM knihovnu. Na konci tohoto průvodce budete pohodlně ovládat **jak extrahovat obrázky**, budete vědět, jak **iterovat přes NodeList v Javě**, a budete mít připravený kód, který můžete vložit do svého projektu.
 
-![Jak dotazovat HTML v Javě – příklad](https://example.com/placeholder.png "Jak dotazovat HTML v Javě")
-
 ---
 
 ## Co se naučíte

@@ -32,8 +32,6 @@ url: /hi/java/conversion-html-to-various-image-formats/how-to-set-dpi-render-htm
 
 > **Pro tip:** यदि आप केवल एक त्वरित थंबनेल चाहते हैं, तो DPI को 96 DPI (अधिकांश स्क्रीन का डिफ़ॉल्ट) पर रख सकते हैं। प्रिंट‑रेडी एसेट्स के लिए इसे 300 DPI या उससे अधिक कर दें।
 
-![DPI सेट करने का उदाहरण](https://example.com/images/how-to-set-dpi.png "DPI सेट करने का उदाहरण")
-
 ## आपको क्या चाहिए
 
 - **Java 17** (या कोई भी नया JDK)।  

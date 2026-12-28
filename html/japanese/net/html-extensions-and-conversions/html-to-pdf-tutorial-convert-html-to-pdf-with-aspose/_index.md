@@ -170,8 +170,6 @@ class Program
 
 **Expected output:** `input.html` の隣に `output.pdf` という名前のファイルが生成されます。これを開くと、元のページの忠実な PDF 表現が表示され、JavaScript で生成されたコンテンツもすべて含まれています。
 
-![HTML to PDF チュートリアル出力プレビュー](https://example.com/preview.png "HTML to PDF チュートリアル – レンダリングされた PDF 結果")
-
 *Image alt text:* **html to pdf tutorial** プレビューでレンダリングされた PDF ページを表示しています。
 
 ## 結論  

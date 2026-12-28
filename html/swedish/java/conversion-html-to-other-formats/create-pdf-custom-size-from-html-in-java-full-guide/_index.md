@@ -184,8 +184,6 @@ Kompilera klassen, kör den och öppna `output.pdf`. Du bör se HTML renderad p�
 ## Visuell referens
 Nedan är en snabb skärmdump av den genererade PDF‑filen (A5 stående). Alt‑texten innehåller medvetet huvudnyckelordet för SEO‑ändamål.
 
-![Exempel på att skapa PDF med anpassad storlek](https://example.com/images/create-pdf-custom-size.png "Exempel på att skapa PDF med anpassad storlek")
-
 ## Sammanfattning: vad vi uppnådde
 Vi **skapade ett Java‑program som konverterar HTML till PDF**, uttryckligen **ställer in en anpassad sidstorlek** och **ökar DPI** för skarpare output. Lösningen är fristående, använder endast Aspose.HTML och kan infogas i vilket Maven‑baserat projekt som helst.
 

@@ -70,8 +70,6 @@ url: /ko/net/html-extensions-and-conversions/how-to-use-ziphandler-archive-webpa
 
 그게 전부입니다. 준비되셨나요? 시작해봅시다.
 
-![Diagram illustrating how to use ZipHandler to archive a webpage as zip](https://example.com/ziphandler-diagram.png "Diagram showing how to use ZipHandler to archive a webpage as zip")
-
 ## ZipHandler 사용 방법: ZIP 아카이브 설정하기
 
 먼저 `ZipHandler` 인스턴스를 생성해야 합니다. 이것을 데이터 스트림을 받아들이는 “컨테이너”라고 생각하면 됩니다. 최종 `.zip` 파일이 저장될 파일 경로를 지정해 주세요.

@@ -196,8 +196,6 @@ Wenn Sie CSS‑Layout‑Berechnungen oder echtes Rendering benötigen, benötige
 
 ## Visual Overview
 
-![Execute JavaScript Java workflow diagram](https://example.com/execute-js-java.png "Execute JavaScript Java diagram showing document load → script engine → DOM modification → output")
-
 *Image alt text:* *execute javascript java Diagramm, das die Schritte zum Ausführen von JavaScript auf HTML und zum Anhängen eines Elements an den Body illustriert.*
 
 ## Fazit

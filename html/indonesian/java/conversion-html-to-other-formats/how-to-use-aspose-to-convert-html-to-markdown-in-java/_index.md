@@ -172,8 +172,6 @@ Markdown sendiri tidak menyertakan CSS, tetapi Aspose dapat menyematkan gaya inl
 
 ## Gambaran Visual
 
-![cara menggunakan alur konversi aspose](https://example.com/images/aspose-html-to-md.png "cara menggunakan alur konversi aspose")
-
 *​Teks alt gambar mengandung kata kunci utama, memenuhi persyaratan SEO.*
 
 ---

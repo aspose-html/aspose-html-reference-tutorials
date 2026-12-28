@@ -201,8 +201,6 @@ python stream_save_example.py
 
 ## Görsel Genel Bakış
 
-![htmlsaveoptions öğretici diyagramı](https://example.com/diagram.png "htmlsaveoptions tutorial")
-
 *Alt metin:* **htmlsaveoptions öğretici diyagramı** – büyük bir HTML dosyasını yükleme, kaynak işleme uygulama ve kaydetme işlemini akışla gerçekleştirme sürecini gösterir.
 
 ---

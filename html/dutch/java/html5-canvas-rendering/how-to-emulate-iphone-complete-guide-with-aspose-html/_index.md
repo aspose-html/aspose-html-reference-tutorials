@@ -41,8 +41,6 @@ Er zijn geen externe bibliotheken nodig naast Aspose.HTML, en de code draait in 
 
 ---
 
-![screenshot van hoe iPhone te emuleren](https://example.com/images/iphone-emulation.png "hoe iPhone te emuleren met Aspose.HTML sandbox")
-
 ## Hoe een iPhone te emuleren met Aspose.HTML Sandbox
 
 Het eerste wat we nodig hebben is een `Screen` die de fysieke afmetingen *en* de pixeldichtheid van de iPhone weergeeft. Dit is de kern van **hoe je een iPhone nauwkeurig kunt emuleren**.

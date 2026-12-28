@@ -158,8 +158,6 @@ Eğer boyut sıfır ise, kaynak HTML yolunu ve `PdfSaveOptions` ayarlarını tek
 
 ---
 
-![Aspose ve Azure Blob kullanarak html'yi pdf'ye dönüştür](https://example.com/images/convert-html-to-pdf-azure.png "Aspose ve Azure Blob kullanarak html'yi pdf'ye dönüştür")
-
 *Görsel alt metni:* **Aspose ve Azure Blob kullanarak html'yi pdf'ye dönüştür**
 
 ---

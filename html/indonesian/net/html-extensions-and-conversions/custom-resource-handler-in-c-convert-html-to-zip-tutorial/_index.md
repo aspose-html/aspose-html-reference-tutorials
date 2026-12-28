@@ -220,5 +220,3 @@ Siap untuk langkah selanjutnya? Coba sematkan CSS dan gambar dalam HTML Anda, be
 --- 
 
 *Image illustrating the flow of a custom resource handler turning HTML into a ZIP file.*
-
-![alur penangan sumber daya kustom](https://example.com/placeholder-image.png "alur penangan sumber daya kustom")

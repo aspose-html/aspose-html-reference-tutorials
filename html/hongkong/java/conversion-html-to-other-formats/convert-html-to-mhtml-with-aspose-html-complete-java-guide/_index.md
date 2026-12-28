@@ -139,8 +139,6 @@ public class HtmlToMhtml {
 
 > **Expected output:** 執行程式後，你會在 `output` 資料夾內看到 `sample.mhtml`。在瀏覽器（Chrome、Edge 或 Firefox）開啟它，應該會完整呈現儲存 HTML 時的原始頁面。
 
-![convert html to mhtml example diagram](https://example.com/convert-html-to-mhtml-diagram.png "Diagram showing the flow from HTML file to MHTML output")
-
 ---
 
 ## 如何轉換 HTML – 準備環境

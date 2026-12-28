@@ -153,8 +153,6 @@ Po zakończeniu tego bloku, `output.zip` będzie zawierać:
 - `sample.html` (główny dokument)
 - Wszystkie odwołane obrazy, pliki CSS, pliki JavaScript itp., zachowując ich hierarchię folderów.
 
-![how to zip html example](https://example.com/placeholder.png "how to zip html example")
-
 *Powyższy obraz ilustruje strukturę folderów wewnątrz wygenerowanego ZIP.*
 
 ---

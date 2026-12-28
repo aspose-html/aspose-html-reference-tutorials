@@ -50,8 +50,6 @@ url: /el/java/css-html-form-editing/how-to-read-css-in-java-step-by-step-guide/
 
 Τώρα, ας βουτήξουμε.
 
-![στιγμιότυπο πώς να διαβάσετε css](https://example.com/placeholder.png "παράδειγμα πώς να διαβάσετε css σε Java")
-
 ## Πώς να Διαβάσετε Τιμές CSS σε Java
 
 ### Βήμα 1 – Φόρτωση του Εγγράφου HTML (load html document java)

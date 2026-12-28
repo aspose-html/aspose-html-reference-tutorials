@@ -142,8 +142,6 @@ Console.WriteLine($"PDF successfully created at: {outputPath}");
 
 ### النتيجة المتوقعة
 
-![إنشاء PDF من مثال HTML](https://example.com/images/pdf-output.png "إنشاء PDF من مثال HTML")
-
 *تُظهر لقطة الشاشة ملف PDF المُولد مع العنوان “Hello, Aspose!” معروضًا بوضوح بفضل تلميحات النص.*
 
 ---

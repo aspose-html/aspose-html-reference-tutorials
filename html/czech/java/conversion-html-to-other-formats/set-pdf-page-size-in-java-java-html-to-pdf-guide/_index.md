@@ -213,5 +213,3 @@ Připraven na další krok? Zkuste vyměnit velikost **A4** za **letter**, exper
 - **Set A4 Page Size** – Ponořte se hlouběji do vlastních rozměrů stránek pro faktury nebo účtenky.  
 
 Pokud narazíte na problémy, zanechte komentář níže. Šťastné programování a užívejte si perfektně veliké PDF! 
-
-![Set PDF page size example](https://example.com/images/set-pdf-page-size.png "set pdf page size")

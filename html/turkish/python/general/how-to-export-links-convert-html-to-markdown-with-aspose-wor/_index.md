@@ -255,8 +255,6 @@ Artık **html to markdown** dönüşümünü ve **how to export links** konusunu
 
 Bu konular da aynı desen izler: yükle, seçenekleri yapılandır, dönüştür. Aspose.Words API dokümantasyonu (https://docs.aspose.com/words/python-net/) daha derinlemesine incelemeler için mükemmel bir kaynak.
 
-![HTML'nin nasıl yüklendiğini, bağlantılar ve paragraflar için nasıl filtrelendiğini ve Markdown olarak nasıl kaydedildiğini gösteren diyagram – bağlantıların nasıl dışa aktarılacağını gösterir](https://example.com/diagram.png "HTML'den Markdown'a Bağlantıların Dışa Aktarılması diyagramı")
-
 *Görsel alt metni:* **bağlantıları dışa aktarma diyagramı**
 
 ### TL;DR

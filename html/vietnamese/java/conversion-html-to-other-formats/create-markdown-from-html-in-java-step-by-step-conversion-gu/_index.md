@@ -43,8 +43,6 @@ Có sẵn những yêu cầu này sẽ giúp bạn tránh những rắc rối �
 
 ## Tổng quan: Tạo markdown từ html với Aspose.HTML
 
-![Sơ đồ tạo markdown từ html](https://example.com/create-markdown-from-html.png "Sơ đồ hiển thị đầu vào HTML → bộ chuyển đổi Aspose.HTML → đầu ra Markdown")
-
 Hình ảnh trên (văn bản thay thế bao gồm từ khóa chính) minh họa quy trình:
 
 1. **Đọc tệp HTML** từ ổ đĩa.

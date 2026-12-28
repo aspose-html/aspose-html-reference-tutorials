@@ -172,8 +172,6 @@ public class JsDomManipulation {
 
 Al abrir `table.png`, deberías ver algo como esto:
 
-![convert html to png example output](https://example.com/assets/table.png "convert html to png – rendered table")
-
 ## Problemas comunes y cómo evitarlos
 
 | Problema | Por qué ocurre | Solución |

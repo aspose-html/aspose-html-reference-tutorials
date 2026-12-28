@@ -216,8 +216,6 @@ A: Her `Sandbox` örneği izoledir, ancak birden fazla iş parçacığı arasın
 
 ## Görsel genel bakış
 
-![Diagram showing set device pixel ratio in mobile sandbox](https://example.com/images/sandbox-diagram.png "set device pixel ratio diagram")
-
 [Diagram showing set device pixel ratio in mobile sandbox](https://example.com/images/sandbox-diagram.png "set device pixel ratio diagram")
 
 *Yukarıdaki illüstrasyon, `SandboxOptions` yapılandırmasından (**ekran genişliği yüksekliği ayarlama** ve **cihaz piksel oranını ayarlama** dahil) bir URL yüklemeye ve başlığı çıkarmaya kadar olan akışı haritalar.*

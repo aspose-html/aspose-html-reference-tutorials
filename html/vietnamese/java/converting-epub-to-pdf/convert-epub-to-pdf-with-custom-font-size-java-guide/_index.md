@@ -174,8 +174,6 @@ A: Đặt mã trong một vòng lặp, thay đổi đường dẫn đầu vào/�
 
 ## 🎨 Tổng Quan Hình Ảnh
 
-![Chuyển EPUB sang PDF với kích thước phông cơ bản lớn hơn – Minh hoạ Java](https://example.com/convert-epub-to-pdf-diagram.png "chuyển epub sang pdf")
-
 *Sơ đồ cho thấy luồng xử lý: tải EPUB → chèn CSS → chuyển đổi → PDF với phông chữ được tăng kích thước.*
 
 ---

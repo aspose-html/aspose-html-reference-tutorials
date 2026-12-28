@@ -56,8 +56,6 @@ url: /th/java/conversion-html-to-other-formats/how-to-convert-webpage-to-pdf-in-
 
 ---
 
-![ตัวอย่างการแปลงหน้าเว็บเป็น pdf](https://example.com/images/convert-webpage-to-pdf.png "ภาพประกอบการแปลงหน้าเว็บเป็น PDF ด้วย Aspose.HTML ใน Java")
-
 ## ขั้นตอนที่ 1 – ตั้งค่า Rendering Sandbox (คีย์เวิร์ดหลักในแอคชัน)
 
 เมื่อคุณแปลงหน้าเว็บสด, เครื่องยนต์เรนเดอร์ต้องรู้ขนาด viewport, device pixel ratio, และรายละเอียดสภาพแวดล้อมอื่น ๆ หากไม่มี sandbox คุณอาจเจอเนื้อหาตัดหรือรูปภาพหาย

@@ -191,8 +191,6 @@ A: Use `PdfConversionOptions.setPdfACompliance(PdfACompliance.PdfA_1b)` before c
 
 ## Visual overview
 
-![how to compress pdf example diagram](https://example.com/images/compress-pdf-diagram.png "Diagram showing the conversion pipeline from HTML → Sandbox (custom screen) → PDF options (compress) → Output PDF")
-
 *Alt text includes the primary keyword to satisfy SEO requirements.*
 
 ## Conclusion

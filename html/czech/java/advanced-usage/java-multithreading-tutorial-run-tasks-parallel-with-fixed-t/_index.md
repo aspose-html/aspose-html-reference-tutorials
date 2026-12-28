@@ -35,8 +35,6 @@ Provedeme vše, co potřebujete – žádná externí dokumentace, jen čistý J
 
 ---
 
-![diagram java multithreading tutorial ukazující napájení úloh thread poolem](https://example.com/images/java-multithreading-tutorial.png "diagram java multithreading tutorial")
-
 ## java multithreading tutorial – Nastavení Fixed Thread Pool
 
 **fixed thread pool** omezuje počet současně běžících vláken, čímž zabraňuje vaší aplikaci vytvářet příliš mnoho OS vláken a vyčerpávat zdroje. Zde vytvoříme pool se čtyřmi pracovníky:

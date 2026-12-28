@@ -70,8 +70,6 @@ HTML 파일을 Markdown으로 변환하면서 **이미지를 삽입하는 방법
 
 이 가이드를 끝까지 따라 하면 `embedded_images.md` 라는 파일을 생성할 수 있습니다. 이 파일은 모든 이미지가 이미 Base64 데이터 URI 형태로 삽입된 Markdown 파일입니다.
 
-![How to embed images in HTML to Markdown conversion using Python](https://example.com/placeholder-image.png){.align-center width=600 alt="Python을 사용한 HTML‑to‑Markdown 변환 시 이미지 삽입 방법을 보여주는 스크린샷"}
-
 ## HTML을 Markdown으로 변환하면서 이미지를 삽입하는 방법
 
 이 프로세스의 핵심은 **ResourceHandlingOptions** 를 설정해 Aspose.HTML이 이미지를 별도 파일로 복사하지 않고 삽입하도록 하는 것입니다. 아래 섹션에서는 워크플로를 명확하고 논리적인 단계로 나눕니다.

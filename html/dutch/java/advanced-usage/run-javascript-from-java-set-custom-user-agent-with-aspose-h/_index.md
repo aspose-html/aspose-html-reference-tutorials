@@ -232,8 +232,6 @@ Run it, watch the console, and you’ve successfully **run JavaScript from Java*
 
 ## ## Illustratie
 
-![Run JavaScript from Java custom user-agent example](https://example.com/images/run-js-from-java.png "Run JavaScript from Java custom user-agent example")
-
 *Het diagram toont de stroom: Java → Aspose.HTML `Window` → JavaScript‑executie → Resultaat.*
 
 ---

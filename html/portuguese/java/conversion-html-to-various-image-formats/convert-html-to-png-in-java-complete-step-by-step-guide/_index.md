@@ -206,5 +206,3 @@ Cobrimos tudo que você precisa para **converter HTML para PNG** usando Aspose.H
 Em seguida, você pode explorar **renderizar página web para imagem** em outros formatos (JPEG, BMP) trocando a propriedade `setFormat` de `ImageConversionOptions`, ou mergulhar na geração de PDF usando a mesma biblioteca. De qualquer forma, agora você tem uma base sólida para renderização programática de imagens em Java.
 
 Bom código, e sinta‑se à vontade para experimentar — às vezes os melhores resultados surgem ao ajustar as dimensões do sandbox ou a configuração de DPI. Se encontrar algum obstáculo, deixe um comentário abaixo; ficarei feliz em ajudar!
-
-![exemplo de conversão de html para png](https://example.com/placeholder-image.png "resultado da conversão de html para png")

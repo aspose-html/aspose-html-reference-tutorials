@@ -200,8 +200,6 @@ python stream_save_example.py
 
 ## ภาพรวมเชิงภาพ
 
-![แผนภาพ tutorial htmlsaveoptions](https://example.com/diagram.png "tutorial htmlsaveoptions")
-
 *ข้อความแทนภาพ:* **htmlsaveoptions tutorial diagram** – แสดงกระบวนการจากการโหลดไฟล์ HTML ขนาดใหญ่ การประยุกต์ใช้การจัดการทรัพยากร และการสตรีมการบันทึก
 
 ---

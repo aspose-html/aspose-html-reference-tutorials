@@ -237,8 +237,6 @@ Exécutez‑le, et vous verrez l’ensemble du package HTML affiché dans la con
 
 ## Illustration
 
-![how to save html example](https://example.com/placeholder-image.png)
-
 *Texte alternatif :* **how to save html example** – visualise le flux mémoire contenant le HTML + les ressources.
 
 ---

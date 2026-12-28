@@ -229,8 +229,6 @@ public class SvgToAvif {
 
 > **Remarque :** La classe effectue les deux conversions séquentiellement, écrasant le même `logo.avif`. Dans un script réel, vous écririez probablement vers des noms de fichiers différents (par ex., `logo_lossy.avif` et `logo_lossless.avif`).
 
-![diagramme du flux de conversion svg en avif](https://example.com/convert-svg-to-avif.png "Diagramme montrant le processus de conversion svg en avif depuis la source SVG jusqu'à la sortie AVIF")
-
 *Texte alternatif : « diagramme du flux de conversion svg en avif illustrant le SVG source, les étapes de conversion Aspose.HTML, et la sortie AVIF. »*
 
 ## Questions fréquentes et cas particuliers

@@ -197,8 +197,6 @@ renderingOptions.setOutputFile("output/example.jpeg");
 
 ## Vizualizační potvrzení  
 
-![příklad výstupu render html to png](https://example.com/assets/rendered-example.png "příklad výstupu render html to png")
-
 *Obrázek výše ukazuje PNG vytvořené úryvkem kódu, potvrzující, že stránka byla vykreslena přesně podle očekávání.*
 
 ---

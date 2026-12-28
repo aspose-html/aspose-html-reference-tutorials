@@ -182,8 +182,6 @@ renderingOptions.setOutputFile("output/example.jpeg");
 
 ## विज़ुअल पुष्टि  
 
-![render html to png आउटपुट उदाहरण](https://example.com/assets/rendered-example.png "render html to png आउटपुट उदाहरण")
-
 *उपरोक्त इमेज कोड स्निपेट द्वारा उत्पन्न PNG को दर्शाती है, यह पुष्टि करती है कि पेज बिल्कुल अपेक्षित रूप में रेंडर हुआ था।*
 
 ## निष्कर्ष  

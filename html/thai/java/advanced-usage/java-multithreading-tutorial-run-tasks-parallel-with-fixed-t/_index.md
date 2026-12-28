@@ -34,8 +34,6 @@ url: /th/java/advanced-usage/java-multithreading-tutorial-run-tasks-parallel-wit
 
 ---
 
-![java multithreading tutorial diagram showing a thread pool feeding tasks](https://example.com/images/java-multithreading-tutorial.png "java multithreading tutorial diagram")
-
 ## java multithreading tutorial – ตั้งค่า Fixed Thread Pool
 
 **fixed thread pool** จำกัดจำนวนเธรดที่ทำงานพร้อมกัน, ป้องกันแอปพลิเคชันของคุณจากการสร้างเธรดของ OS มากเกินไปและทำให้ทรัพยากรหมด. ที่นี่เราจะสร้าง pool ที่มี worker สี่คน:

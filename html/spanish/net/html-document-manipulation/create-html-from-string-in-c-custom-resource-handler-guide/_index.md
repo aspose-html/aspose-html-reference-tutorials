@@ -41,8 +41,6 @@ En esta guía recorreremos una solución completa, de extremo a extremo, que uti
 
 Sin servicios externos, sin I/O de archivos, solo código puro de C# que puedes insertar en cualquier proyecto de consola o ASP.NET.
 
-![Ejemplo de crear HTML a partir de una cadena](https://example.com/create-html-from-string.png "Ejemplo de crear HTML a partir de una cadena")
-
 *Texto alternativo de la imagen: Ejemplo de crear HTML a partir de una cadena que muestra fragmento de código y salida de consola.*
 
 ## Requisitos previos

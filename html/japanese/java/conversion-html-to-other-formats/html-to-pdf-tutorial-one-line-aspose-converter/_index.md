@@ -220,8 +220,6 @@ PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 
 PDF を開くと、設計した通りの HTML がそのままレンダリングされていることが確認できます。
 
-![Diagram illustrating the flow from HTML file to PDF output in the html to pdf tutorial](https://example.com/diagram.png "HTML to PDF tutorial diagram")
-
 *画像の代替テキストは主要キーワードを含み、SEO 要件を満たしています。*
 
 ## 結論

@@ -307,8 +307,6 @@ Probieren Sie es aus, passen Sie die Pool‑Größe an oder fügen Sie weitere B
 
 ---
 
-![Fixed thread pool java illustration](https://example.com/fixed-thread-pool-java.png "Fixed thread pool java")
-
 [Fixed thread pool java illustration](https://example.com/fixed-thread-pool-java.png "Fixed thread pool java")
 
 **Last Updated:** 2026-06-24  

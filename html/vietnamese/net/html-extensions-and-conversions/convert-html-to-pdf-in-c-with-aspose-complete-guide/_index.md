@@ -182,8 +182,6 @@ class Program
 
 Chạy chương trình này sẽ in ra một thông báo xác nhận thân thiện và tạo ra `output.pdf`. Mở PDF—chú ý tới văn bản sạch sẽ, đồ họa mượt mà, và việc render font trung thực. Đó là kết quả của một pipeline **convert html to pdf** được tinh chỉnh tốt.
 
-![convert html to pdf example using Aspose](https://example.com/convert-html-to-pdf.png "convert html to pdf example using Aspose")
-
 *(Văn bản alt của hình ảnh được đặt cố ý là “convert html to pdf example using Aspose” để đáp ứng yêu cầu SEO.)*
 
 ## Các câu hỏi thường gặp & Lưu ý

@@ -30,8 +30,6 @@ url: /zh/java/conversion-html-to-various-image-formats/how-to-set-dpi-render-htm
 
 > **小贴士：** 如果你只需要快速生成缩略图，可以保持 DPI 为 96 DPI（大多数屏幕的默认值）。如果是用于打印的资产，请将其提升至 300 DPI 或更高。
 
-![如何设置 DPI 示例](https://example.com/images/how-to-set-dpi.png "如何设置 DPI 示例")
-
 ## 你需要准备的东西
 
 - **Java 17**（或任何近期的 JDK）。  

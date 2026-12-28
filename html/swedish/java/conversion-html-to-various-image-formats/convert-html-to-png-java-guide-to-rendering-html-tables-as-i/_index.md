@@ -172,8 +172,6 @@ public class JsDomManipulation {
 
 När du öppnar `table.png` bör du se något liknande detta:
 
-![konvertera html till png exempelutdata](https://example.com/assets/table.png "konvertera html till png – renderad tabell")
-
 Bilden visar en 5‑radig tabell med mönstret “Row 1 – Odd” … “Row 5 – Odd”, stylad med tunna ramar och marginaler.
 
 ## Vanliga fallgropar och hur du undviker dem

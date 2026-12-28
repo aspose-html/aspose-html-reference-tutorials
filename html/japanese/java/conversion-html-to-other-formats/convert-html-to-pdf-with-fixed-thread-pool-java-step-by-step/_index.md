@@ -254,8 +254,6 @@ public class ParallelConversionTutorial {
 
 ## 画像イラスト
 
-![HTML を PDF に変換する例](https://example.com/convert-html-to-pdf-diagram.png "固定スレッドプールを使用した HTML ファイルの並列変換を示す図")
-
 [HTML を PDF に変換する例](https://example.com/convert-html-to-pdf-diagram.png "固定スレッドプールを使用した HTML ファイルの並列変換を示す図")
 
 *この図（代替テキストに主要キーワードを含む）は、各スレッドが HTML ファイルを取得し、変換を実行し、PDF 出力を書き込む様子を視覚化しています。*

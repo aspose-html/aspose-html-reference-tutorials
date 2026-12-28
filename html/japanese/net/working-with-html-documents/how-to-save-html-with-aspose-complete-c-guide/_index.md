@@ -233,8 +233,6 @@ class Program
 
 ## 画像イラスト
 
-![how to save html example](https://example.com/placeholder-image.png)
-
 *Alt text:* **HTML保存例** – メモリストリームに HTML とリソースが含まれる様子を視覚化。
 
 ---

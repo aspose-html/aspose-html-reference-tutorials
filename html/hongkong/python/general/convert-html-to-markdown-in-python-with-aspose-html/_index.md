@@ -38,8 +38,6 @@ url: /zh-hant/python/general/convert-html-to-markdown-in-python-with-aspose-html
 
 ---
 
-![Diagram of convert html to markdown workflow using Aspose.HTML](https://example.com/convert-html-to-markdown-workflow.png "convert html to markdown workflow")
-
 ## 你需要的環境
 
 - Python 3.8+（此程式碼在 3.9、3.10 以及更新版本皆可執行）

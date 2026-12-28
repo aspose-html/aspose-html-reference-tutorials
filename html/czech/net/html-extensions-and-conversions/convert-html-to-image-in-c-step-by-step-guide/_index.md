@@ -269,8 +269,6 @@ Jste připraveni na další výzvu? Zkuste renderovat screenshot na celou obrazo
 
 Pokud narazíte na problém nebo máte zajímavý případ použití, zanechte komentář níže. Šťastné kódování!  
 
-![convert html to image example output](https://example.com/placeholder-output.png "convert html to image example output")
-
 ## Související tutoriály
 
 - [HTML na PNG Java – Převod HTML na PNG pomocí Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)

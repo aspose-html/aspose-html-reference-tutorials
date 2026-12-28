@@ -151,8 +151,6 @@ using (var zipHandler = new ZipHandler(zipFileStream))
 - `sample.html`（主文档）
 - 所有引用的图片、CSS 文件、JavaScript 文件等，保持原有文件夹层级。
 
-![如何压缩 HTML 示例](https://example.com/placeholder.png "如何压缩 HTML 示例")
-
 *上图展示了生成的 ZIP 内部文件夹结构。*
 
 ---

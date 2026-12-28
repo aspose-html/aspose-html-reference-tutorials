@@ -190,8 +190,6 @@ Führen Sie das Skript aus, setzen Sie `INPUT` auf eine beliebige komplexe HTML�
 
 Unten ist ein schnelles Diagramm, das den Ablauf veranschaulicht – vom Laden des Dokuments über die Ressourcenverarbeitung bis zum Speichern des gekürzten Ergebnisses.
 
-![Beispiel für die Verwendung von SaveOptions](https://example.com/placeholder.png "Diagramm, das zeigt, wie SaveOptions verwendet wird, um HTML‑Seiten zu kürzen")
-
 *Alt‑Text:* **Beispiel für die Verwendung von SaveOptions** – zeigt den dreischrittigen Prozess des Ladens, Konfigurierens und Speicherns eines HTML‑Dokuments.
 
 ---

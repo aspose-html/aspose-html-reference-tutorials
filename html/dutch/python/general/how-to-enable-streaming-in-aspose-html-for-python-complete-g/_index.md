@@ -44,8 +44,6 @@ In deze tutorial lopen we stap voor stap door hoe je **HTML‑document laden in 
 
 Als je deze hebt, laten we dan beginnen.
 
-![Diagram showing streaming workflow – how to enable streaming in Aspose HTML Python example](https://example.com/placeholder.png "how to enable streaming in Aspose HTML Python example")
-
 ## Stap 1: Installeer en importeer Aspose.HTML
 
 Voordat er code wordt uitgevoerd, heb je de bibliotheek nodig. Open een terminal en typ:

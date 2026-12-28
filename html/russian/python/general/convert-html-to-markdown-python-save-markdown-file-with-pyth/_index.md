@@ -136,8 +136,6 @@ This is **bold** text.
 
 ---
 
-![Diagram showing the flow from HTML input to Markdown output – convert html to markdown python](https://example.com/convert-html-to-markdown-python.png "convert html to markdown python example")
-
 *Иллюстрация выше визуализирует конвейер преобразования.*
 
 ## Alternative Libraries (When Aspose Isn't an Option)

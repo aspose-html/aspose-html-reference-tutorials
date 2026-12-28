@@ -97,8 +97,6 @@ imageRenderer.Render();
 
 > **Apa yang akan Anda lihat:** Setelah pemanggilan ini, `imageRenderer` menyimpan representasi bitmap dari HTML. Anda dapat memeriksanya, memanipulasinya, atau langsung menuliskannya ke stream.
 
-![create html document c# example](https://example.com/assets/create-html-document-csharp.png "create html document c# example")
-
 *Teks alt gambar mencakup kata kunci utama untuk SEO.*
 
 ## Langkah 5 – Simpan gambar yang dirender  

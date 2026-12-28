@@ -41,8 +41,6 @@ Aspose.HTML dışındaki hiçbir ek kütüphane gerekmez ve kod herhangi bir Jav
 
 ---
 
-![how to emulate iphone screenshot](https://example.com/images/iphone-emulation.png "how to emulate iphone using Aspose.HTML sandbox")
-
 ## Aspose.HTML Sandbox ile iPhone'ı Emüle Etme
 
 İlk olarak, iPhone'un fiziksel boyutlarını *ve* piksel yoğunluğunu yansıtan bir `Screen` tanımlamamız gerekiyor. Bu, **iPhone'ı nasıl emüle ederim** sorusunun doğru cevabıdır.

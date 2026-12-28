@@ -252,7 +252,6 @@ Aspose.HTML 根据 HTML 文件的位置解析相对 URL。如果 `input.html` �
 
 ## 可视化摘要
 
-![转换 html 为 pdf 示例](https://example.com/images/convert-html-to-pdf.png "转换 html 为 pdf")
 [转换 html 为 pdf 示例](https://example.com/images/convert-html-to-pdf.png "转换 html 为 pdf")
 
 *图片展示了原始 HTML 与生成的 PDF 的并排视图。*

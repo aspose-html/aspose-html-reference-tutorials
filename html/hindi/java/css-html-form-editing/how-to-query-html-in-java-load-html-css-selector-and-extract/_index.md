@@ -164,8 +164,6 @@ Heading 2: Chapter 2 – Getting Started
 
 ## बोनस: विज़ुअल ओवरव्यू (छवि)
 
-![HTML क्वेरी कैसे करें आरेख दिखाता है लोड → CSS सेलेक्टर → XPath निष्कर्षण](https://example.com/images/query-html-diagram.png "HTML क्वेरी कैसे करें आरेख")
-
 *Alt टेक्स्ट में मुख्य कीवर्ड शामिल है, जो इमेज के लिए SEO को संतुष्ट करता है।*
 
 ## निष्कर्ष

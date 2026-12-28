@@ -58,8 +58,6 @@ Hiç **how to convert webpage to pdf**'i harici hizmetlerle uğraşmadan ya da b
 
 ---
 
-![Web sayfasını pdf'e dönüştürme örneği](https://example.com/images/convert-webpage-to-pdf.png "Illustration of converting a webpage to PDF using Aspose.HTML in Java")
-
 ## Adım 1 – Render Sandbox'ı Kurma (Ana Anahtar Kelime Eylemde)
 
 Canlı bir web sayfasını dönüştürdüğünüzde, render motorunun viewport boyutlarını, cihaz piksel oranını ve diğer ortam detaylarını bilmesi gerekir. Sandbox olmadan, kesilmiş içerik veya eksik görsellerle karşılaşabilirsiniz.

@@ -53,8 +53,6 @@ url: /hi/python/general/convert-html-to-epub-in-python-complete-step-by-step-gui
 
 ---
 
-![Conversion pipeline diagram](https://example.com/images/convert-html-epub.png "Diagram showing convert html to epub workflow")
-
 ## आप क्या बनाएँगे
 
 - **Python में HTML फ़ाइल लोड करना** बिल्ट‑इन `pathlib` और `io` मॉड्यूल का उपयोग करके।  

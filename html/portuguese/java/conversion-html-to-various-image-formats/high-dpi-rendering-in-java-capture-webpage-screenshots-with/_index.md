@@ -229,5 +229,3 @@ Cobremos tudo o que você precisa para realizar **renderização em alta dpi** e
 Sinta‑se à vontade para experimentar — troque a URL, ajuste o DPI ou altere os formatos de saída. O mesmo padrão funciona para gerar miniaturas, criar PDFs ou até mesmo alimentar imagens em pipelines de aprendizado de máquina.  
 
 Tem mais perguntas? Deixe um comentário, e feliz codificação!
-
-![high dpi rendering example](https://example.com/high-dpi-rendering.png "high dpi rendering example")

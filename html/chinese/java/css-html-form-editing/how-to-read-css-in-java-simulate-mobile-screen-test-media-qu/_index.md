@@ -181,8 +181,6 @@ public class SandboxTutorial {
 
 ## 可视化参考
 
-![在沙盒模拟中读取 CSS 的方法](https://example.com/images/css-read-sandbox.png "在沙盒模拟中读取 CSS 的方法")
-
 *该截图显示了运行教程代码后的控制台输出。*
 
 ---

@@ -41,8 +41,6 @@ Avere questi prerequisiti in ordine ti salva da fastidi del tipo “Non riesco a
 
 ## Panoramica: Crea markdown da html con Aspose.HTML
 
-![Diagramma di creazione markdown da html](https://example.com/create-markdown-from-html.png "Diagramma che mostra l'input HTML → convertitore Aspose.HTML → output Markdown")
-
 L'immagine sopra (il testo alternativo include la parola chiave principale) illustra il flusso:
 
 1. **Leggi il file HTML** dal disco.

@@ -175,8 +175,6 @@ for html_file in source_dir.glob("*.html"):
 
 ## 이미지: 변환기 사용 방법 다이어그램
 
-![how to use converter example diagram](https://example.com/images/how-to-use-converter.png "how to use converter")
-
 *대체 텍스트:* **how to use converter** – HTML 로드부터 PDF 저장까지의 시각적 흐름.
 
 ## 자주 묻는 질문

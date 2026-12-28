@@ -220,8 +220,6 @@ PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 
 เปิด PDF แล้วคุณจะเห็น HTML ที่เรนเดอร์ตรงตามที่ออกแบบไว้
 
-![Diagram illustrating the flow from HTML file to PDF output in the html to pdf tutorial](https://example.com/diagram.png "HTML to PDF tutorial diagram")
-
 *ข้อความอธิบายภาพรวมถึงคีย์เวิร์ดหลัก เพื่อสนับสนุน SEO.*
 
 ## Conclusion

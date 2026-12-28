@@ -245,5 +245,3 @@ Ab hier können Sie die Lösung erweitern – die URLs in einer Liste speichern,
 - **Unit‑Tests hinzufügen** mit JUnit, um zu prüfen, dass Ihre XPath‑Expression die erwartete Anzahl von Links zurückgibt.
 
 Viel Spaß beim Coden und lassen Sie sich von Namespaces nicht ausbremsen!  
-
-![Diagramm, das zeigt, wie das Java‑Programm eine XHTML‑Datei liest, einen Namespace‑aware XPath anwendet und href‑Werte ausgibt – how to read xhtml file](https://example.com/images/xhtml-read-diagram.png "wie man xhtml-Datei liest")

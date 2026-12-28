@@ -70,8 +70,6 @@ url: /zh/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html
 
 就这么简单。无需 Docker、无无头 Chrome、也不需要 PDF‑box 的繁琐操作。
 
-![Screenshot of the generated PDF from the html to pdf tutorial](https://example.com/assets/html-to-pdf-result.png "html to pdf tutorial result preview")
-
 ## 第一步 – 将 Aspose.HTML 添加到项目中
 
 首先，告诉 Maven 从哪里获取 Aspose 库。打开你的 `pom.xml`，在 `<dependencies>` 块中插入以下依赖：

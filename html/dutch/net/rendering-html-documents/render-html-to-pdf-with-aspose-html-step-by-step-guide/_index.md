@@ -186,8 +186,6 @@ class FontStyleDemo
 
 Het uitvoeren van het programma zal een bestand genaamd `styled.pdf` op je bureaublad aanmaken. Het openen ervan moet een enkele pagina tonen met de tekst **Hello, Aspose.HTML!** in 24 px cursief Arial—precies wat de CSS heeft voorgeschreven.
 
-![voorbeeld render html naar pdf](https://example.com/render-html-to-pdf.png "Schermafbeelding van de gegenereerde PDF – render html to pdf")
-
 ---
 
 ## Veelgestelde vragen & randgevallen

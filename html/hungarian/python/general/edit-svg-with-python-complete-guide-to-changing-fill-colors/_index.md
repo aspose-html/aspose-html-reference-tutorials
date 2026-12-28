@@ -224,8 +224,6 @@ What’s next? Try extending the function to modify stroke colours, add gradient
 
 Feel free to experiment, share your findings, or ask questions in the comments. Happy coding, and enjoy the colourful world of programmatic SVG manipulation! 
 
-![Edit SVG with Python example](https://example.com/placeholder-image.png "Edit SVG with Python example")
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

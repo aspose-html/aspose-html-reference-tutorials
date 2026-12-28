@@ -179,8 +179,6 @@ styles.css   (auto‑generated stylesheet)
 
 Mở `document.html` bằng bất kỳ trình duyệt nào và bạn sẽ thấy bản sao trực quan chính xác của `input.docx`. Không thiếu hình ảnh, không liên kết bị hỏng – archive thực sự tự chứa.
 
-![Diagram illustrating the flow from DOCX to HTML archive to ZIP file](https://example.com/diagram-create-html-archive-from-docx.png "Create HTML archive from DOCX flow diagram")
-
 *Văn bản thay thế hình ảnh: "Sơ đồ minh họa quy trình chuyển DOCX thành lưu trữ HTML và tạo tệp ZIP từ tài liệu Word."*
 
 ---

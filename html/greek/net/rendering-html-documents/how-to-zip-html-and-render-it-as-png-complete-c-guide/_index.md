@@ -173,8 +173,6 @@ htmlDoc.Save("YOUR_DIRECTORY/styled_output.png", imageOptions);
 | `styled_output.zip` | Περιέχει το `index.html` συν τυχόν ενσωματωμένους πόρους (κανένας σε αυτό το απλό παράδειγμα). |
 | `styled_output.png` | PNG 800 × 600 που δείχνει την παράγραφο bold‑underlined. |
 
-![παράδειγμα εξόδου zip html](https://example.com/images/styled_output.png "παράδειγμα εξόδου zip html")
-
 *Κείμενο alt εικόνας*: **παράδειγμα εξόδου zip html**
 
 ## Βήμα 6: Ολοκλήρωση με Φιλικό Μήνυμα Console

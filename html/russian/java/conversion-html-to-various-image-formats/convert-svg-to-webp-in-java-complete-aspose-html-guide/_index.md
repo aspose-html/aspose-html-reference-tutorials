@@ -38,8 +38,6 @@ url: /ru/java/conversion-html-to-various-image-formats/convert-svg-to-webp-in-ja
 
 Вот и всё — никаких дополнительных инструментов обработки изображений, никаких нативных бинарных файлов для компиляции. Приступим.
 
-![пример конвертации svg в webp](https://example.com/placeholder.png "пример конвертации svg в webp")
-
 *Изображение выше иллюстрирует типичный конвейер конвертации SVG → WebP.*
 
 ## Шаг 1: Добавьте Aspose.HTML в ваш проект

@@ -72,8 +72,6 @@ W tym przewodniku przejdziemy krok po kroku przez budowę **custom resource hand
 
 To wszystko. Bez dodatkowych usług, bez przeglądarek headless, po prostu czysty kod .NET.
 
-![Niestandardowy obsługujący zasoby zapisujący renderowane zasoby](https://example.com/assets/custom-resource-handler.png "niestandardowy obsługujący zasoby")
-
 ## Krok 1: Zbuduj **Custom Resource Handler**
 
 Pierwszą rzeczą, której potrzebujesz, jest klasa dziedzicząca po `ResourceHandler`. To tutaj dzieje się magia: każdy obraz, plik CSS czy czcionka, o które poprosi renderer, przechodzi przez Twój handler, a Ty decydujesz, gdzie je zapisać.

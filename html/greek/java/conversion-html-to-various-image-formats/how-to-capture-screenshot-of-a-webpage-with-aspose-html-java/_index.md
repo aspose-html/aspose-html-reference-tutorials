@@ -157,5 +157,3 @@ for (String url : urls) {
 Νιώστε ελεύθεροι να πειραματιστείτε: αλλάξτε το DPI για περιουσιακά στοιχεία εκτύπωσης, αντικαταστήστε PNG με JPEG αν σας ενδιαφέρει το μέγεθος αρχείου, ή ενσωματώστε αυτόν τον κώδικα σε CI pipeline για αυτοματοποιημένες δοκιμές UI regression.  
 
 Έχετε ερωτήσεις για **how to convert html** σε άλλα περιβάλλοντα, ή χρειάζεστε βοήθεια με τεχνάσματα αυθεντικοποίησης; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!  
-
-![how to capture screenshot of a webpage using Aspose HTML Java](https://example.com/assets/screenshot-demo.png "how to capture screenshot of a webpage using Aspose HTML Java")

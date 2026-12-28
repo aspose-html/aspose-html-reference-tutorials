@@ -50,8 +50,6 @@ Innan vi dyker ner, se till att du har:
 
 Det är allt. Inga extra parsers, ingen Selenium, bara ren Java och Aspose.HTML.
 
-![iterate nodelist java example](https://example.com/iterate-nodelist-java.png "iterate nodelist java example")
-
 *Bildtext: iterate nodelist java example*
 
 ## Steg 1: Ladda HTML‑dokument Java – Öppna filen på ett säkert sätt

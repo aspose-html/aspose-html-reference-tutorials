@@ -32,8 +32,6 @@ url: /hi/java/creating-managing-html-documents/how-to-query-html-in-java-extract
 
 हम Aspose.HTML for Java का उपयोग करेंगे, लेकिन अवधारणाएँ—XPath, CSS selectors, और `NodeList` पर इटरेशन—किसी भी DOM लाइब्रेरी पर लागू होती हैं। इस गाइड के अंत तक आप **how to extract images** करने में सहज महसूस करेंगे, **iterate over NodeList Java** करना जानेंगे, और आपके प्रोजेक्ट में डालने के लिए तैयार कोड स्निपेट प्राप्त करेंगे।
 
-![जावा में HTML क्वेरी कैसे करें उदाहरण](https://example.com/placeholder.png "जावा में HTML क्वेरी कैसे करें")
-
 ---
 
 ## आप क्या सीखेंगे

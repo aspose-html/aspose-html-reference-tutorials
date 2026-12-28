@@ -254,7 +254,6 @@ Használj egyetlen `PdfSaveOptions` példányt az objektumok felesleges létreho
 
 ## Vizuális összefoglaló
 
-![convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 [convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 
 *Image shows a side‑by‑side view of the original HTML and the generated PDF.*

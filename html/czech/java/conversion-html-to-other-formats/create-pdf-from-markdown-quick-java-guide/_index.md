@@ -36,8 +36,6 @@ V tomto tutoriálu projdeme celý proces – od obyčejného markdown souboru, p
 
 To je vše. Žádné těžkopádné frameworky, žádné webové servery. Pouze textový editor a terminál.
 
-![Create PDF from Markdown example](https://example.com/create-pdf-from-markdown.png "create pdf from markdown")
-
 ## Krok 1 – Přidejte Aspose.HTML do svého projektu
 
 Nejprve řekněte svému nástroji pro sestavení, aby stáhl knihovnu Aspose.HTML. Pokud používáte Maven, vložte následující do svého `pom.xml`:

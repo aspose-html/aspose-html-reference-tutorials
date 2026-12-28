@@ -174,8 +174,6 @@ PDF created with custom layout at YOUR_DIRECTORY/output.pdf
 * Однородные поля вокруг содержимого.
 * Применённый CSS так, как если бы страница была напечатана (благодаря `setMediaType("print")`).
 
-![Пример вывода конвертации HTML в PDF](https://example.com/convert-html-to-pdf-output.png "пример вывода конвертации html в pdf")
-
 *Текст alt изображения включает основной ключевой запрос для SEO.*
 
 ## Распространённые граничные случаи и как с ними справиться

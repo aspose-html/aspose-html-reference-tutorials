@@ -135,8 +135,6 @@ public class HtmlToMhtml {
 
 > **Expected output:** 运行程序后，你会在 `output` 文件夹中找到 `sample.mhtml`。在浏览器（Chrome、Edge 或 Firefox）中打开它，应当与保存 HTML 时的原始页面完全一致。
 
-![convert html to mhtml example diagram](https://example.com/convert-html-to-mhtml-diagram.png "Diagram showing the flow from HTML file to MHTML output")
-
 ---
 
 ## 如何转换 HTML – 环境准备

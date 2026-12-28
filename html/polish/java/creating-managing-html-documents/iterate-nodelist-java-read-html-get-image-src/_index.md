@@ -48,8 +48,6 @@ W tym samouczku przeprowadzimy Cię przez cały proces: od podstaw **read html f
 
 To wszystko. Bez dodatkowych parserów, bez Selenium, tylko czysta Java i Aspose.HTML.
 
-![iterate nodelist java example](https://example.com/iterate-nodelist-java.png "iterate nodelist java example")
-
 *Tekst alternatywny obrazu: iterate nodelist java example*
 
 ## Krok 1: Ładowanie dokumentu HTML w Javie – Bezpieczne otwieranie pliku

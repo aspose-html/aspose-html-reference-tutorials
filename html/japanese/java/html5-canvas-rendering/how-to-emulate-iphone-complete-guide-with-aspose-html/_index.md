@@ -37,8 +37,6 @@ Aspose.HTML 以外の外部ライブラリは不要で、コードは任意の J
 
 ---
 
-![iPhoneエミュレーション方法のスクリーンショット](https://example.com/images/iphone-emulation.png "Aspose.HTMLサンドボックスを使用したiPhoneエミュレーション方法")
-
 ## Aspose.HTML Sandbox を使用した iPhone のエミュレーション方法
 
 最初に必要なのは、iPhone の物理的寸法 *および* ピクセル密度を反映した `Screen` です。これが **iPhoneを正確にエミュレートする** コアになります。

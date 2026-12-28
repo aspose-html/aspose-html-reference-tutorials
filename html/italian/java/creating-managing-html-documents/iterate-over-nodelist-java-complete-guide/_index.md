@@ -126,8 +126,6 @@ https://example.com/page2
 
 ## Bonus – Riepilogo visivo
 
-![Diagramma Iterate over NodeList Java che mostra il caricamento, la registrazione del namespace, querySelectorAll e i passaggi di iterazione](https://example.com/iterate-nodelist-java.png "Iterate over NodeList Java")
-
 *Il testo alternativo include la parola chiave principale per soddisfare la SEO.*
 
 ---

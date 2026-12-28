@@ -68,8 +68,6 @@ url: /ja/net/html-extensions-and-conversions/how-to-use-ziphandler-archive-webpa
 
 以上です。準備はできましたか？ それでは始めましょう。
 
-![Diagram illustrating how to use ZipHandler to archive a webpage as zip](https://example.com/ziphandler-diagram.png "Diagram showing how to use ZipHandler to archive a webpage as zip")
-
 ## ZipHandler の使用方法: ZIP アーカイブの設定
 
 最初に行うべきことは `ZipHandler` のインスタンスを作成することです。これは、データをストリームで流し込む「コンテナ」のようなものです。最終的な `.zip` ファイルが保存されるパスを指定します。

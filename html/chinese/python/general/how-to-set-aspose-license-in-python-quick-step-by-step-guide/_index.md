@@ -189,8 +189,6 @@ apply_license_from_env()
 
 ---
 
-![展示在 Python 中应用 Aspose 许可证流程的示意图 – 如何设置 Aspose 许可证](https://example.com/images/aspose-license-flow.png "在 Python 中设置 Aspose 许可证示例")
-
 ## 接下来应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在本指南演示的技巧之上。每个资源都提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。

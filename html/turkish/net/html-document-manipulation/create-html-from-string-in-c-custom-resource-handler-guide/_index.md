@@ -40,8 +40,6 @@ Bu kılavuzda, Aspose.HTML, hafif bir **özel kaynak işleyici** ve birkaç .NET
 
 Harici servisler, dosya I/O yok; sadece herhangi bir console ya da ASP.NET projesine ekleyebileceğiniz saf C# kodu.
 
-![Create HTML from string example](https://example.com/create-html-from-string.png "Create HTML from string example")
-
 *Görsel alt metni: Kod parçacığını ve konsol çıktısını gösteren dizeden HTML oluşturma örneği.*
 
 ## Ön Koşullar

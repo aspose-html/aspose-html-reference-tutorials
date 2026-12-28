@@ -235,8 +235,6 @@ class Program
 
 ## Görsel Açıklama
 
-![how to save html example](https://example.com/placeholder-image.png)
-
 *Alt metin:* **how to save html example** – HTML + kaynakları içeren bellek akışını görselleştirir.
 
 ---

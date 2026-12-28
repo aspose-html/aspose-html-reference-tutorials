@@ -226,8 +226,6 @@ else:
 
 遇到仍然异常的复杂 HTML 页面？在下方留言，我们一起排查。祝转换愉快！
 
-![Diagram illustrating how to limit resources during Aspose HTML to PDF conversion](https://example.com/limit-resources-diagram.png "如何限制资源")
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在已有技巧的基础上进一步深入。每篇资源都提供完整的可运行代码示例和逐步解释，助你掌握更多 API 功能并探索在项目中的不同实现方式。

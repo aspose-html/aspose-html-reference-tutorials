@@ -228,5 +228,3 @@ Qual o próximo passo? Experimente combinar essa abordagem com configurações c
 Se este **tutorial de formatação de texto** foi útil, deixe um comentário ou compartilhe suas próprias variações. Boa codificação, e que sua UI esteja sempre exatamente como você imaginou! 
 
 ---
-
-![Captura de tela mostrando como aplicar estilo de fonte a um label em C#](https://example.com/images/apply-font-style.png

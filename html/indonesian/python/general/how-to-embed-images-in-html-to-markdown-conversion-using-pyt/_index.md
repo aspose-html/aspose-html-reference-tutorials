@@ -72,8 +72,6 @@ Menyematkan gambar sebagai Base64 menghilangkan ketergantungan pada file ekstern
 
 Pada akhir panduan ini Anda akan dapat menjalankan skrip yang menghasilkan `embedded_images.md`, sebuah file Markdown dengan setiap gambar sudah disematkan sebagai URI data Base64.
 
-![Cara menyematkan gambar dalam konversi HTML ke Markdown menggunakan Python](https://example.com/placeholder-image.png){.align-center width=600 alt="Tangkapan layar yang menunjukkan cara menyematkan gambar dalam konversi HTML ke Markdown menggunakan Python"}
-
 ## Cara menyematkan gambar dalam konversi HTML ke Markdown
 
 Inti proses adalah mengonfigurasi **ResourceHandlingOptions** sehingga Aspose.HTML mengetahui bahwa ia harus menyematkan gambar alih‑alih menyalinnya sebagai file terpisah. Bagian‑bagian berikut memecah alur kerja menjadi langkah‑langkah yang jelas dan logis.

@@ -172,8 +172,6 @@ PDF created with custom layout at YOUR_DIRECTORY/output.pdf
 * 콘텐츠 주변에 균일한 여백
 * `setMediaType("print")` 덕분에 인쇄용 CSS가 적용된 모습
 
-![HTML을 PDF로 변환한 예시 출력](https://example.com/convert-html-to-pdf-output.png "HTML을 PDF로 변환한 예시 출력")
-
 *이미지 대체 텍스트는 SEO를 위해 주요 키워드를 포함합니다.*
 
 ## 흔히 발생하는 문제와 해결 방법

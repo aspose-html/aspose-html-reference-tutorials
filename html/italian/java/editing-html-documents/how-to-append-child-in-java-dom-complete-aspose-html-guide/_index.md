@@ -164,8 +164,6 @@ Nota come il `<div class="greeting">` appare sia come sostituzione di `#oldEleme
 
 ## Panoramica visiva
 
-![esempio di come aggiungere un figlio](https://example.com/append-child-diagram.png "Diagramma che mostra come un nuovo div viene aggiunto al body e sostituisce un elemento vecchio"){: alt="esempio di come aggiungere un figlio"}
-
 L'illustrazione sopra mappa ogni segmento di codice sull'albero DOM risultante, facilitando la visualizzazione di dove i nodi sono inseriti, sostituiti o rimossi.
 
 ## Domande comuni e casi limite

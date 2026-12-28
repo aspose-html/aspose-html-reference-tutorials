@@ -170,8 +170,6 @@ Markdown بحد ذاته لا يحمل CSS، لكن Aspose يمكنه تضمين
 
 ## نظرة بصرية عامة
 
-![مخطط تدفق تحويل Aspose](https://example.com/images/aspose-html-to-md.png "مخطط تدفق تحويل Aspose")
-
 *نص alt للصورة يحتوي على الكلمة المفتاحية الأساسية، لتلبية متطلبات SEO.*
 
 ---

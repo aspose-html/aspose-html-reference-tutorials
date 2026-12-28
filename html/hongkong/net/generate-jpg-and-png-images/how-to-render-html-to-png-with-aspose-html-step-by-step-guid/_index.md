@@ -123,8 +123,6 @@ bitmap.Save(outputPath, ImageFormat.Png);
 
 執行程式後，您應該會在指定位置找到 `output.png`。開啟它會看到一個 800 × 600 的白色畫布，中央（或依 HTML 設定左對齊）顯示粗體 **Hello**。以下是一個快速的視覺佔位圖：
 
-![如何將 HTML 轉換為 PNG 範例](https://example.com/placeholder.png "使用 Aspose.Html 將 HTML 轉換為 PNG 的範例")
-
 *圖片說明文字*: **如何渲染 HTML** – 由 Aspose.Html 產生的範例 PNG 輸出。
 
 ## Edge Cases & Common Questions

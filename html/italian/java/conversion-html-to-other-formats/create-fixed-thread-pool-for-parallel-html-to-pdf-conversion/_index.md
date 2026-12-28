@@ -35,8 +35,6 @@ Ti sei mai chiesto come **creare un pool di thread fisso** che possa *convertire
 * Un trucco rapido per **add paragraph HTML** a ogni documento così da vedere la trasformazione.  
 * I passaggi esatti per **save HTML as PDF** e pulire il pool di thread.
 
-![Create fixed thread pool diagram](https://example.com/fixed-thread-pool.png "Create fixed thread pool diagram"){alt="Create fixed thread pool diagram"}
-
 ## Passo 1: Crea un pool di thread fisso per l'elaborazione parallela
 
 La prima cosa di cui abbiamo bisogno è un pool di thread worker che corrisponda al numero di core logici della macchina. Usare `Runtime.getRuntime().availableProcessors()` garantisce di non sovraccaricare la CPU, il che rallenterebbe effettivamente.

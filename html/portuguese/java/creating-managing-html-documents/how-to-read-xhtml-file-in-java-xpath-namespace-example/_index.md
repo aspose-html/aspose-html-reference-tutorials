@@ -252,5 +252,3 @@ A partir daqui você pode estender a solução—armazenar as URLs em uma lista,
 - **Adicione testes unitários** usando JUnit para verificar se sua expressão XPath retorna a contagem esperada de links.
 
 Feliz codificação, e não deixe os namespaces te atrasarem!  
-
-![Diagrama mostrando como o programa Java lê um arquivo XHTML, aplica um XPath sensível a namespace e imprime valores href – como ler arquivo xhtml](https://example.com/images/xhtml-read-diagram.png "como ler arquivo xhtml")

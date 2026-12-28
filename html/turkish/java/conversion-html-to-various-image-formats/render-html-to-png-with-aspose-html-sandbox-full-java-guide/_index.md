@@ -197,8 +197,6 @@ renderingOptions.setOutputFile("output/example.jpeg");
 
 ## Görsel Doğrulama  
 
-![render html to png output example](https://example.com/assets/rendered-example.png "render html to png output example")
-
 *Yukarıdaki görsel, kod parçacığı tarafından üretilen PNG’yi gösterir ve sayfanın beklendiği gibi render edildiğini kanıtlar.*
 
 ---

@@ -141,8 +141,6 @@ Wenn Sie das Programm ausführen, finden Sie `output.pdf` neben der ausführbare
 
 ### Erwartete Ausgabe
 
-![Beispielausgabe PDF aus HTML erstellen](https://example.com/images/pdf-output.png "Beispielausgabe PDF aus HTML erstellen")
-
 *Der Screenshot zeigt das erzeugte PDF mit der Überschrift „Hello, Aspose!“ scharf gerendert dank Text‑Hinting.*
 
 ## Häufige Fragen & Sonderfälle

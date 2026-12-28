@@ -38,8 +38,6 @@ A to je vše — žádné další nástroje pro zpracování obrázků, žá
 
 ---
 
-![příklad převodu svg na webp](https://example.com/placeholder.png "příklad převodu svg na webp")
-
 *Obrázek výše ilustruje typický pipeline převodu SVG → WebP.*
 
 ## Krok 1: Přidejte Aspose.HTML do svého projektu

@@ -40,8 +40,6 @@ Mielőtt belevágnánk, győződj meg róla, hogy rendelkezel a következőkkel:
 
 Ennyi. Nincs nehéz keretrendszer, nincs webszerver. Csak egy szövegszerkesztő és egy terminál.
 
-![Markdownból PDF létrehozása példa](https://example.com/create-pdf-from-markdown.png "markdownból pdf létrehozása")
-
 ## 1. lépés – Add hozzá az Aspose.HTML‑t a projekthez
 
 Először mondd meg a build eszközödnek, hogy töltse le az Aspose.HTML könyvtárat. Ha Maven‑t használsz, illeszd be ezt a `pom.xml`‑be:

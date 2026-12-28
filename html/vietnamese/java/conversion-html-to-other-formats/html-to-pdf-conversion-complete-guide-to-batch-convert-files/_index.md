@@ -235,8 +235,6 @@ Aspose.HTML ghi các thông điệp chẩn đoán ra console theo mặc định.
 
 ## Tổng quan hình ảnh
 
-![sơ đồ chuyển đổi html sang pdf hàng loạt](https://example.com/batch-diagram.png "Sơ đồ cho thấy cách chuyển đổi html sang pdf, svg sang png, và epub sang docx được xếp hàng và xử lý cùng nhau")
-
 *Văn bản thay thế ảnh:* **sơ đồ chuyển đổi html sang pdf hàng loạt** mô tả việc xử lý nhiều loại tệp trong một lần chạy.
 
 ---

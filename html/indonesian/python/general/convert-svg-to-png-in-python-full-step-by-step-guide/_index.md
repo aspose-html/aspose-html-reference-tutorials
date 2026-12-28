@@ -192,8 +192,6 @@ python convert_svg.py ./assets/logo.svg ./output/logo.png
 
 Anda akan melihat tanda centang hijau dan file PNG akan muncul di `./output`.  
 
-![hasil konversi svg ke png](https://example.com/images/convert-svg-to-png.png "Hasil operasi konversi svg ke png")
-
 *Gambar di atas menunjukkan logo kecil yang awalnya SVG, kini dirasterkan menjadi PNG yang tajam.*
 
 ## Menangani Kasus Pinggir dan Kesalahan Umum

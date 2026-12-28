@@ -244,6 +244,4 @@ Essayez, expérimentez avec différents paramètres de page, et laissez la bibli
 
 --- 
 
-![Diagramme de création de PDF à partir de HTML](https://example.com/images/create-pdf-from-html.png "Diagramme illustrant le flux de conversion HTML → PDF – créer pdf à partir de html")
-
 *Texte alternatif de l'image : créer pdf à partir de html*

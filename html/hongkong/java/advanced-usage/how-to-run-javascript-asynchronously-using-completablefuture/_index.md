@@ -147,7 +147,6 @@ public class JsAsyncDemo {
 > **為什麼呼叫 `get()`：** 在真實應用中通常會繼續其他處理。此處僅為了讓範例自成一體而暫時阻塞。
 
 ## 視覺概覽
-![Diagram showing how to run JavaScript asynchronously with CompletableFuture](https://example.com/diagram.png "How to Run JavaScript – Async Flow")
 
 [Diagram showing how to run JavaScript asynchronously with CompletableFuture](https://example.com/diagram.png "How to Run JavaScript – Async Flow")
 

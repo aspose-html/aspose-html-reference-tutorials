@@ -41,8 +41,6 @@ Tutto qui—nessun tool di elaborazione immagini aggiuntivo, nessun binario nati
 
 ---
 
-![convertire svg in webp esempio](https://example.com/placeholder.png "convertire svg in webp esempio")
-
 *L’immagine sopra illustra una tipica pipeline di conversione SVG → WebP.*
 
 ## Passo 1: Aggiungere Aspose.HTML al Progetto

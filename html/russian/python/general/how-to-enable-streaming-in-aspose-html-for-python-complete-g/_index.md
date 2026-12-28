@@ -44,8 +44,6 @@ url: /ru/python/general/how-to-enable-streaming-in-aspose-html-for-python-comple
 
 Если всё готово, приступаем.
 
-![Диаграмма, показывающая потоковый рабочий процесс – как включить потоковую обработку в примере Aspose HTML Python](https://example.com/placeholder.png "как включить потоковую обработку в примере Aspose HTML Python")
-
 ## Шаг 1: Установить и импортировать Aspose.HTML
 
 Прежде чем писать код, необходимо установить библиотеку. Откройте терминал и выполните:

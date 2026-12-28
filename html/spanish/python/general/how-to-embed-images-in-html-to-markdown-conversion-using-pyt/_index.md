@@ -71,8 +71,6 @@ Incrustar imágenes como Base64 elimina dependencias de archivos externos, lo qu
 
 Al final de esta guía podrás ejecutar un script que produce `embedded_images.md`, un archivo Markdown con cada imagen ya incrustada como un URI de datos Base64.
 
-![Cómo incrustar imágenes en la conversión de HTML a Markdown usando Python](https://example.com/placeholder-image.png){.align-center width=600 alt="Captura de pantalla que muestra cómo incrustar imágenes en la conversión de HTML a Markdown usando Python"}
-
 ## Cómo incrustar imágenes en la conversión de HTML a Markdown
 
 El núcleo del proceso consiste en configurar **ResourceHandlingOptions** para que Aspose.HTML sepa que debe incrustar imágenes en lugar de copiarlas como archivos separados. Las siguientes secciones dividen el flujo de trabajo en pasos claros y lógicos.

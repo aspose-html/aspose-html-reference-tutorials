@@ -278,8 +278,6 @@ If you’re ready to take the next step, consider:
 
 変換を楽しんでください。問題があれば遠慮なくコメントを残してください！
 
-![convert html to markdown example output](https://example.com/images/convert-html-to-markdown.png "convert html to markdown example output")
-
 ## 関連チュートリアル
 
 - [Markdown to HTML Java - Aspose.HTML で変換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)

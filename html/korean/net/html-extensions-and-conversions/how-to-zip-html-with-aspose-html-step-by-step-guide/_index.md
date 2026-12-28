@@ -151,8 +151,6 @@ using (var zipHandler = new ZipHandler(zipFileStream))
 - `sample.html` (주 문서)
 - 참조된 모든 이미지, CSS 파일, JavaScript 파일 등, 폴더 구조를 유지한 채 포함됩니다.
 
-![HTML 압축 예시](https://example.com/placeholder.png "HTML 압축 예시")
-
 *위 이미지는 생성된 ZIP 내부의 폴더 구조를 보여줍니다.*
 
 ---

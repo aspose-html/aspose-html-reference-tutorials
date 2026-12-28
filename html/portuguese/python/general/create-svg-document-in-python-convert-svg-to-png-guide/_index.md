@@ -196,8 +196,6 @@ Em seguida, você pode explorar recursos mais avançados como adicionar camadas 
 
 Tem um SVG estranho que está dando dor de cabeça? Deixe um comentário e vamos solucionar juntos. Boa codificação e aproveite para transformar esses vetores em PNGs nítidos!
 
-![Diagram showing create SVG document workflow](https://example.com/images/svg-to-png-workflow.png "Diagram showing create SVG document workflow")
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.

@@ -37,8 +37,6 @@ In questo tutorial percorreremo l'intero processo: caricare un piccolo frammento
 
 Nessuna altra dipendenza. Se hai già un progetto, aggiungi semplicemente il pacchetto NuGet e sei pronto.
 
-![Screenshot showing combined bold and italic text in a browser – combine bold and italic](https://example.com/combine-bold-italic.png)
-
 *Testo alternativo dell'immagine: unire grassetto e corsivo*
 
 ## Passo 1: Carica lo snippet HTML e crea un documento

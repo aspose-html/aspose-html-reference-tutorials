@@ -199,8 +199,6 @@ Aspose.HTML cung cấp một DOM đầy đủ tính năng giống trình duyệt
 
 ## Tổng quan hình ảnh
 
-![ví dụ thay đổi văn bản h1](https://example.com/images/change-h1-text.png "Sơ đồ hiển thị trước và sau khi thay đổi văn bản h1 trong MHTML")
-
 *Văn bản thay thế ảnh: ví dụ thay đổi văn bản h1* – hình ảnh này minh họa tiêu đề trước và sau khi chạy mã Java.
 
 ## Kết luận

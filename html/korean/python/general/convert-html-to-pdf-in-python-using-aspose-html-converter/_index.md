@@ -145,8 +145,6 @@ print(f"✅ HTML successfully converted to PDF: {pdf_output}")
 
 스크립트를 실행하면 `output.pdf`에 `input.html`의 정확한 복제본이 저장됩니다. PDF 뷰어로 열어 글꼴, 이미지, 페이지 구분이 원본 웹 페이지와 일치하는지 확인하세요.
 
-![변환 다이어그램](https://example.com/conversion-diagram.png "Aspose HTML Converter를 사용하여 HTML 및 EPUB 파일을 PDF로 변환하는 과정을 보여주는 다이어그램")
-
 *(이미지 대체 텍스트: Aspose HTML Converter를 사용하여 HTML 및 EPUB 파일을 PDF로 변환하는 과정을 보여주는 다이어그램)*
 
 ---

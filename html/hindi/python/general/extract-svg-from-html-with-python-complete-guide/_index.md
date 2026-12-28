@@ -202,8 +202,6 @@ All SVG files have been extracted successfully.
 
 नीचे डेटा फ्लो का एक त्वरित आरेख दिया गया है—स्रोत HTML फ़ाइल से लेकर डिस्क पर व्यक्तिगत SVG फ़ाइलों तक।
 
-![HTML से SVG निकालने की प्रक्रिया का आरेख](https://example.com/diagram.png "HTML से SVG निकालने की कार्यप्रवाह")
-
 *Alt text: Python और Aspose.HTML का उपयोग करके HTML से SVG निकालने की प्रक्रिया दिखाता आरेख।*
 
 ## Extending the Solution

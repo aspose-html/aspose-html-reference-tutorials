@@ -42,8 +42,6 @@ Uvidíte, proč je **custom resource handler** často nejflexibilnější volbou
 
 ---
 
-![Diagram showing convert html to zip process](https://example.com/convert-html-to-zip-diagram.png "convert html to zip")
-
 *Ilustrace výše vizualizuje tok od HTML dokumentu v paměti k ZIP souboru na disku.*
 
 ---

@@ -45,8 +45,6 @@ Než se ponoříme, ujistěte se, že máte následující předpoklady:
 
 Žádné externí služby, žádné webové API—pouze čistá Java. Pokud již používáte Maven, jste připraveni; jinak je ukázka pro Gradle na konci průvodce.
 
-![Diagram procesu převodu markdown na html](https://example.com/markdown-to-html.png "Převod markdown na html")  
-
 *Image alt text: Diagram procesu převodu markdown na html*
 
 ## Krok 1: Instalace Aspose HTML pro Java – Engine, který **převádí Markdown na HTML**

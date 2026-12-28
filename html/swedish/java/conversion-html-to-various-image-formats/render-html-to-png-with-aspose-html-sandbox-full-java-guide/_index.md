@@ -195,8 +195,6 @@ renderingOptions.setOutputFile("output/example.jpeg");
 
 ## Visuell bekräftelse  
 
-![exempel på render html to png‑utdata](https://example.com/assets/rendered-example.png "exempel på render html to png‑utdata")
-
 *Bilden ovan visar PNG‑filen som producerades av kodsnutten, vilket bekräftar att sidan renderades exakt som förväntat.*
 
 ---

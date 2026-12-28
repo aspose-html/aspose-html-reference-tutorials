@@ -225,8 +225,6 @@ Sırada ne var? Fonksiyonu genişleterek stroke renklerini değiştirmeyi, degra
 
 Denemeler yapmaktan, bulgularınızı paylaşmaktan ya da yorumlarda soru sormaktan çekinmeyin. Kodlamanın tadını çıkarın ve programatik SVG manipülasyonunun renkli dünyasının keyfini sürün! 
 
-![Python ile SVG Düzenleme örneği](https://example.com/placeholder-image.png "Python ile SVG Düzenleme örneği")
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakın konuları kapsayan kaynaklardır. Her biri, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.

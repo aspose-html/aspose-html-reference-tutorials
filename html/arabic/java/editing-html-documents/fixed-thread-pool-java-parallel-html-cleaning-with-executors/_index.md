@@ -288,8 +288,6 @@ All files cleaned successfully!
 
 ---
 
-![رسم توضيحي لمجموعة مؤشرات ثابتة java](https://example.com/fixed-thread-pool-java.png "رسم توضيحي لمجموعة مؤشرات ثابتة java")
-
 [رسم توضيحي لمجموعة مؤشرات ثابتة java](https://example.com/fixed-thread-pool-java.png "رسم توضيحي لمجموعة مؤشرات ثابتة java")
 
 **آخر تحديث:** 2026-06-24  

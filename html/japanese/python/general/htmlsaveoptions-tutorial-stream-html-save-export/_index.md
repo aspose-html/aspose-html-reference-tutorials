@@ -198,8 +198,6 @@ python stream_save_example.py
 
 ## ビジュアル概要
 
-![htmlsaveoptions チュートリアル図](https://example.com/diagram.png "htmlsaveoptions チュートリアル")
-
 *Alt text:* **htmlsaveoptions チュートリアル図** – 大きなHTMLファイルのロード、リソースハンドリングの適用、ストリーミング保存のフローを示しています。
 
 ## このアプローチが推奨される理由

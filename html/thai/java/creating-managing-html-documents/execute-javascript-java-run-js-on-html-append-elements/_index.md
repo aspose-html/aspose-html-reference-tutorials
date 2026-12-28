@@ -195,8 +195,6 @@ try {
 
 ## ภาพรวมเชิงภาพ
 
-![แผนภาพการทำงาน Execute JavaScript Java](https://example.com/execute-js-java.png "แผนภาพ Execute JavaScript Java แสดงการโหลดเอกสาร → เอนจินสคริปต์ → การแก้ไข DOM → ผลลัพธ์")
-
 *ข้อความแทนภาพ:* *แผนภาพ execute javascript java แสดงขั้นตอนการรัน JavaScript บน HTML และเพิ่มองค์ประกอบลงใน body.*
 
 ## สรุป

@@ -172,8 +172,6 @@ Files.list(Paths.get("YOUR_DIRECTORY"))
 
 ## Οπτική επισκόπηση
 
-![διαγράμματα ροής μετατροπής aspose](https://example.com/images/aspose-html-to-md.png "διαγράμματα ροής μετατροπής aspose")
-
 *Το alt κείμενο της εικόνας περιέχει τη βασική λέξη‑κλειδί, ικανοποιώντας τις απαιτήσεις SEO.*
 
 ---

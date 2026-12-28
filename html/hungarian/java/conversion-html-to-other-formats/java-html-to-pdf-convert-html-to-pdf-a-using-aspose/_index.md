@@ -187,8 +187,6 @@ Ha `false`-t látsz, ellenőrizd a konzolt a hiányzó betűtípusok vagy színp
 
 ## Vizuális áttekintés
 
-![java html to pdf konverziós folyamatábra](https://example.com/java-html-to-pdf-flow.png "java html to pdf konverziós diagram")
-
 A fenti diagram összefoglalja a folyamatot: **java html to pdf** → `PdfSaveOptions` konfigurálása → `Converter` futtatása → opcionális validálás.
 
 ## Következtetés

@@ -198,8 +198,6 @@ python convert_svg.py ./assets/logo.svg ./output/logo.png
 
 आपको एक हरा चेक‑मार्क दिखना चाहिए और PNG फ़ाइल `./output` में बन जाएगी।  
 
-![convert svg to png आउटपुट](https://example.com/images/convert-svg-to-png.png "convert svg to png ऑपरेशन का परिणाम")
-
 *ऊपर की इमेज में एक छोटा लोगो दिखाया गया है जो मूल रूप से SVG था, अब एक स्पष्ट PNG में रास्टराइज़ हो गया है।*
 
 ---

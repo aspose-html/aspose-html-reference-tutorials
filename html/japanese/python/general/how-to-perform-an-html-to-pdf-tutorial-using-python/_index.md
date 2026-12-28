@@ -114,8 +114,6 @@ Success: PDF generated at /full/path/YOUR_DIRECTORY/output.pdf
 
 `output.pdf` を任意の PDF ビューアで開きます。フォント、画像、基本的な CSS スタイルが元の HTML ページと同一に表示されるはずです。
 
-![生成された PDF のプレビュー](https://example.com/images/pdf-preview.png "HTML を Python で PDF に変換したスクリーンショット"){: .center-image alt="HTML ファイルから Python で生成された PDF のスクリーンショット"}
-
 ## 手順 4: 変換のカスタマイズ（任意）
 
 基本的な **HTML から PDF へのチュートリアル** は 1 対 1 の変換を扱いますが、実務では調整が必要になることが多いです。

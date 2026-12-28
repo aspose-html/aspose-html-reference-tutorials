@@ -76,8 +76,6 @@ In this tutorial we’ll walk through a complete, ready‑to‑run solution that
 
 ---
 
-![Diagram showing the flow from HTML folder → Java batch converter → PNG output folder (convert html to png)](https://example.com/convert-html-to-png-flow.png "convert html to png flow")
-
 *Image alt text: diagram illustrating how to convert html to png using a Java batch process.*
 
 ## Quick answers

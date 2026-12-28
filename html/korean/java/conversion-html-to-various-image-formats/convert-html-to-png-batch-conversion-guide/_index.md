@@ -72,8 +72,6 @@ url: /ko/java/conversion-html-to-various-image-formats/convert-html-to-png-batch
 
 ---
 
-![HTML 폴더 → Java 배치 변환기 → PNG 출력 폴더 흐름도](https://example.com/convert-html-to-png-flow.png "html을 png로 변환 흐름")
-
 *이미지 대체 텍스트: Java 배치 프로세스를 사용하여 HTML을 PNG로 변환하는 방법을 보여주는 다이어그램.*
 
 ## 빠른 답변

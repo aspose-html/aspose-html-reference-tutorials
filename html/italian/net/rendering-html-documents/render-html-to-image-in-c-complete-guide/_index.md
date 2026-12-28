@@ -83,8 +83,6 @@ In questo tutorial vedremo un metodo semplice e pronto per la produzione per **c
 - Un riferimento alla libreria di rendering HTML che stai usando (ad es., **HtmlRenderer**, **HtmlAgilityPack**, o qualsiasi libreria che espone `HtmlRenderer.Render`).  
 - Un'istanza `HtmlDocument` esistente (supporremo sia già stata caricata da un file o da una stringa).
 
-![Esempio di rendering HTML in immagine](https://example.com/render-html-to-image.png "Render HTML to image example – a clean PNG snapshot of a styled web page")
-
 ## Passo 1 – Configurare le Opzioni di Rendering dell'Immagine (Antialiasing)
 
 ### Perché l'antialiasing è importante

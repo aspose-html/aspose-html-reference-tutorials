@@ -35,8 +35,6 @@ In this tutorial we’ll walk through the whole process: loading a tiny HTML fra
 
 No other dependencies. If you already have a project, just add the NuGet package and you’re good to go.
 
-![Screenshot showing combined bold and italic text in a browser – combine bold and italic](https://example.com/combine-bold-italic.png)
-
 *Image alt text: combine bold and italic*
 
 ## Step 1: Load the HTML Snippet and Create a Document

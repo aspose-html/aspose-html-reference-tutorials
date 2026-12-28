@@ -165,5 +165,3 @@ Tất cả những thứ này đều dựa trên cùng một khái niệm sandbo
 Chúng ta đã chỉ cho bạn cách **lấy tiêu đề HTML java** một cách đáng tin cậy bằng cách tạo sandbox **đặt độ rộng màn hình java**, tải một trang từ xa, và sau đó **trích xuất tiêu đề trang java** chỉ với một lời gọi phương thức. Ví dụ hoàn chỉnh, chạy ngay, và minh họa tại sao việc kiểm soát viewport lại quan trọng cho kết quả xác định.  
 
 Hãy thử chạy, thay đổi kích thước màn hình, và quan sát cách tiêu đề thay đổi qua các breakpoint. Khi đã quen, mở rộng mẫu này để thu thập meta description, thẻ Open Graph, hoặc thậm chí toàn bộ fragment DOM. Chúc lập trình vui vẻ, và mong tiêu đề của bạn luôn chính xác! 
-
-![Get HTML title Java example output](https://example.com/images/get-html-title-java.png "Get HTML title Java – console output showing the extracted title")

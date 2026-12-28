@@ -258,5 +258,3 @@ We’ve covered everything you need to perform **high dpi rendering** in Java, f
 URL을 바꾸거나 DPI를 조정하거나 출력 포맷을 바꾸는 등 자유롭게 실험해 보세요. 같은 패턴으로 썸네일 생성, PDF 만들기, 혹은 이미지를 머신러닝 파이프라인에 전달하는 작업도 가능합니다.  
 
 추가 질문이 있나요? 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-![high dpi rendering 예시](https://example.com/high-dpi-rendering.png "high dpi rendering 예시")

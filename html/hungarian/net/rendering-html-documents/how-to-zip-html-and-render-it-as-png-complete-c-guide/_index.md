@@ -171,8 +171,6 @@ Amikor megnyitod a `styled_output.png`‑t, a „Styled text” szöveget kell l
 | `styled_output.zip` | Tartalmazza az `index.html`‑t és minden beágyazott erőforrást (ebben az egyszerű példában nincs). |
 | `styled_output.png` | 800 × 600 PNG, amely a vastag‑aláhúzott bekezdést mutatja. |
 
-![how to zip html example output](https://example.com/images/styled_output.png "how to zip html example output")
-
 *Image alt text*: **how to zip html példakimenet**
 
 ## 6. lépés: Záró üzenet a konzolban

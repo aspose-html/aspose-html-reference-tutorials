@@ -72,8 +72,6 @@ url: /hi/python/general/how-to-embed-images-in-html-to-markdown-conversion-using
 
 इस गाइड के अंत तक आप एक स्क्रिप्ट चला सकेंगे जो `embedded_images.md` उत्पन्न करती है, एक Markdown फ़ाइल जिसमें प्रत्येक छवि पहले से ही Base64 डेटा URI के रूप में एम्बेड की गई है।
 
-![HTML को Markdown में बदलते समय Python का उपयोग करके छवियों को एम्बेड करने का तरीका](https://example.com/placeholder-image.png){.align-center width=600 alt="स्क्रीनशॉट जो दिखाता है कि HTML को Markdown में बदलते समय Python का उपयोग करके छवियों को कैसे एम्बेड किया जाए"}
-
 ## HTML को Markdown में बदलते समय छवियों को एम्बेड करने का तरीका
 
 प्रक्रिया का मूल भाग **ResourceHandlingOptions** को कॉन्फ़िगर करना है ताकि Aspose.HTML जान सके कि उसे छवियों को अलग फ़ाइलों के रूप में कॉपी करने के बजाय एम्बेड करना चाहिए। निम्नलिखित अनुभाग कार्यप्रवाह को स्पष्ट, तार्किक चरणों में विभाजित करते हैं।

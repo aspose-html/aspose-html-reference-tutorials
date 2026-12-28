@@ -194,8 +194,6 @@ Java 17과 Aspose HTML 23.12 환경에서 이 코드를 실행하면 기�
 
 ## Diagram – Visual Overview
 
-![Java에서 계산된 CSS 프로세스를 보여주는 다이어그램](https://example.com/diagram-get-computed-css.png "Java에서 계산된 CSS 프로세스를 보여주는 다이어그램")
-
 *이 이미지는 HTML 문자열을 로드하는 단계부터 계산된 CSS 값을 추출하는 단계까지의 흐름을 보여줍니다.*
 
 ## Conclusion

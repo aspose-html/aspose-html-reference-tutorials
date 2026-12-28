@@ -171,8 +171,6 @@ class Program
 
 **Output yang diharapkan:** Sebuah file bernama `output.pdf` yang berada di samping `input.html`. Buka file tersebut, dan Anda akan melihat representasi PDF yang akurat dari halaman asli, lengkap dengan konten yang dihasilkan oleh JavaScript.
 
-![Pratinjau output tutorial HTML ke PDF](https://example.com/preview.png "Tutorial HTML ke PDF – hasil PDF yang dirender")
-
 *Teks alt gambar:* **html to pdf tutorial** pratinjau yang menampilkan halaman PDF yang dirender.
 
 ## Kesimpulan  

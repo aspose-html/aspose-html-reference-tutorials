@@ -51,8 +51,6 @@ Aspose.HTML は**単一で十分に文書化された API**を提供し、CSSセ
 - **Javaで要素をカウント**する。  
 - 実務シナリオ向けのヒント、落とし穴、バリエーション。  
 
-![HTMLクエリ例](https://example.com/images/query-html.png "JavaでHTMLをクエリする方法を示すスクリーンショット")
-
 ## HTMLのクエリ方法 – ドキュメントのロード
 
 質問を投げかける前に、調査対象となるドキュメントオブジェクトが必要です。Aspose.HTML の `HTMLDocument` クラスがその重い作業を担います。

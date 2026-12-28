@@ -185,8 +185,6 @@ class FontStyleDemo
 
 Po spuštění programu se na ploše vytvoří soubor `styled.pdf`. Po otevření byste měli vidět jedinou stránku s textem **Hello, Aspose.HTML!** ve 24 px kurzívním Arial – přesně tak, jak CSS určuje.
 
-![render html to pdf example](https://example.com/render-html-to-pdf.png "Screenshot of the generated PDF – render html to pdf")
-
 ---
 
 ## Často kladené otázky a okrajové případy

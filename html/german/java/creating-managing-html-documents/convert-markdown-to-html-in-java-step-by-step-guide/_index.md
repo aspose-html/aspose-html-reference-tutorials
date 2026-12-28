@@ -236,5 +236,3 @@ Wir haben alles behandelt, was Sie benötigen, um **Markdown in HTML zu konverti
 Bereit für die nächste Herausforderung? Kombinieren Sie diese Konvertierung mit einem PDF‑Exporter oder bauen Sie einen kleinen Static‑Site‑Generator, der einen Ordner mit Markdown‑Dateien einliest und eine veröffentlichungsfertige HTML‑Website erzeugt. Der Himmel ist die Grenze – happy coding!
 
 --- 
-
-![Diagramm, das den Ablauf von einer Markdown‑Datei über Aspose.HTML zu einer HTML‑Datei zeigt – Prozess zum Konvertieren von Markdown zu HTML](https://example.com/convert-markdown-to-html-diagram.png "Diagramm zum Konvertieren von Markdown zu HTML")

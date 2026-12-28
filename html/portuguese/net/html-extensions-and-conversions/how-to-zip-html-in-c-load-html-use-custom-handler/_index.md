@@ -239,5 +239,3 @@ Cobremos **como compactar HTML** em C# do início ao fim: carregamento de um arq
 Próximos passos? Experimente compactar várias páginas em um único arquivo, ou gerar PDFs em vez de PNGs usando as opções de renderização PDF da biblioteca. Você também pode explorar a criptografia do ZIP ou a inclusão de um arquivo de manifesto para versionamento.
 
 Boa codificação e aproveite a simplicidade de agrupar conteúdo web com C#! 
-
-![Diagrama mostrando o fluxo desde o carregamento do HTML, aplicação de um manipulador personalizado, compactação e renderização para PNG](https://example.com/placeholder.png "diagrama de exemplo de como compactar html")

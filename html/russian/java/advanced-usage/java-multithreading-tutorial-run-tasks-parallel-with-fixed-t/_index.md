@@ -37,8 +37,6 @@ url: /ru/java/advanced-usage/java-multithreading-tutorial-run-tasks-parallel-wit
 
 ---
 
-![Диаграмма java multithreading tutorial, показывающая пул потоков, распределяющий задачи](https://example.com/images/java-multithreading-tutorial.png "Диаграмма java multithreading tutorial")
-
 ## java multithreading tutorial – Настройка фиксированного пула потоков
 
 **Fixed thread pool** ограничивает количество одновременно работающих потоков, предотвращая создание вашим приложением слишком большого числа потоков ОС и исчерпание ресурсов. Здесь мы создаём пул из четырёх рабочих:

@@ -144,8 +144,6 @@ Saat Anda menjalankan program, Anda akan menemukan `output.pdf` di samping execu
 
 ### Output yang Diharapkan  
 
-![contoh output pdf dari html](https://example.com/images/pdf-output.png "contoh output pdf dari html")  
-
 *Tangkap layar menunjukkan PDF yang dihasilkan dengan judul “Hello, Aspose!” yang ditampilkan tajam berkat text hinting.*  
 
 ---  

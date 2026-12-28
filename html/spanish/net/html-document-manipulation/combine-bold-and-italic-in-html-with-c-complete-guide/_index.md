@@ -37,8 +37,6 @@ En este tutorial recorreremos todo el proceso: cargar un pequeño fragmento HTML
 
 No hay otras dependencias. Si ya tienes un proyecto, solo agrega el paquete NuGet y listo.
 
-![Screenshot showing combined bold and italic text in a browser – combine bold and italic](https://example.com/combine-bold-italic.png)
-
 *Image alt text: combinar negrita y cursiva*
 
 ## Step 1: Load the HTML Snippet and Create a Document

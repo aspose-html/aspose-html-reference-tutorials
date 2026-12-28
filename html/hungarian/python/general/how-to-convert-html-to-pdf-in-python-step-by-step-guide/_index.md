@@ -77,8 +77,6 @@ Nem szükséges előzetes Aspose tapasztalat; elegendő az alap Python tudás é
 
 ---
 
-![Hogyan konvertáljunk html-t pdf-re Python példája](https://example.com/convert-html-pdf.png "Hogyan konvertáljunk html-t pdf-re Python")
-
 ## 1. lépés: Az Aspose.HTML telepítése Pythonhoz
 
 Először is szükséged van magára a könyvtárra. A csomag neve `aspose-html`. Nyiss egy terminált és futtasd:

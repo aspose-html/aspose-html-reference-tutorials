@@ -190,8 +190,6 @@ public class SandboxExample {
 
 如果遇到任何问题，欢迎在下方留言或查阅 Aspose.HTML for Java 文档——不过这里已经提供了所有必要信息。祝编码愉快！  
 
-![设置设备 DPI Aspose 沙盒示意图](https://example.com/images/set-device-dpi-aspose.png "展示 Aspose.HTML 沙盒中 DPI 与视口配置的示意图")
-
 ## 接下来你应该学习什么？
 
 以下教程与本指南紧密相关，进一步扩展所学技术。每篇资源都包含完整可运行的代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。

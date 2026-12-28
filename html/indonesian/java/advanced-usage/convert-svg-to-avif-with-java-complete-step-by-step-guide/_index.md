@@ -229,8 +229,6 @@ public class SvgToAvif {
 
 > **Catatan:** Kelas ini melakukan kedua konversi secara berurutan, menimpa `logo.avif` yang sama. Dalam skrip dunia nyata Anda mungkin akan menulis ke nama file yang berbeda (misalnya `logo_lossy.avif` dan `logo_lossless.avif`).
 
-![diagram alur mengonversi svg ke avif](https://example.com/convert-svg-to-avif.png "Diagram yang menunjukkan proses mengonversi svg ke avif dari sumber SVG hingga output AVIF")
-
 *Teks alternatif: “diagram alur mengonversi svg ke avif yang menggambarkan SVG sumber, langkah konversi Aspose.HTML, dan output AVIF.”*
 
 ## Pertanyaan Umum & Kasus Pinggir

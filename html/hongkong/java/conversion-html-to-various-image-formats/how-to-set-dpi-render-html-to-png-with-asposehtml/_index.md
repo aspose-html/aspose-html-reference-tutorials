@@ -30,8 +30,6 @@ url: /zh-hant/java/conversion-html-to-various-image-formats/how-to-set-dpi-rende
 
 > **專業提示：** 如果你只需要快速產生縮圖，可以保持 DPI 為 96 DPI（大多數螢幕的預設值）。若是列印用的素材，則建議提升至 300 DPI 或更高。
 
-![設定 DPI 範例](https://example.com/images/how-to-set-dpi.png "設定 DPI 範例")
-
 ## 您需要的環境
 
 - **Java 17**（或任何較新的 JDK）。  

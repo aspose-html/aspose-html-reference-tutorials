@@ -193,5 +193,3 @@ A: GIF 本身在顏色深度上是有損的（最多 256 色）。若需要無�
 接下來可以嘗試將一批 SVG 圖示轉成 GIF 縮圖、實驗不同的 `ConversionOptions` 設定，或探索輸出至 PNG、JPEG 等其他點陣格式。無論您選擇什麼方向，都已具備堅實的向量轉點陣基礎。
 
 如果在實作過程中遇到任何問題，或有想法想要分享，歡迎在下方留言。祝開發順利，玩得開心，將活潑的 SVG 轉換成即時可分享的 GIF 吧！
-
-![create gif from svg example](https://example.com/images/create-gif-from-svg.png "Illustration of SVG animation being converted to GIF")

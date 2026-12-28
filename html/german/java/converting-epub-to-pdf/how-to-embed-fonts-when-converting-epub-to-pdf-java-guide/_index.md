@@ -181,8 +181,6 @@ Das Ausführen des Programms gibt eine Bestätigungszeile aus und erzeugt `outpu
 
 ## Visuelle Zusammenfassung
 
-![Diagramm, das das Einbetten von Schriftarten während der EPUB‑zu‑PDF‑Konvertierung veranschaulicht](https://example.com/diagram-embed-fonts.png "Wie man Schriftarten einbettet")
-
 *Das obige Bild zeigt den Ablauf: EPUB → HTMLDocument → PdfSaveOptions (Schriftarten einbetten + Ränder) → Converter → PDF.*
 
 ---

@@ -197,8 +197,6 @@ Als Nächstes können Sie fortgeschrittene Features erkunden, etwa das Hinzufüg
 
 Haben Sie ein kniffliges SVG, das Ihnen Kopfzerbrechen bereitet? Hinterlassen Sie einen Kommentar, und wir lösen das Problem gemeinsam. Viel Spaß beim Coden und beim Umwandeln Ihrer Vektoren in gestochen scharfe PNGs! 
 
-![Diagramm, das den Workflow zum Erstellen eines SVG‑Dokuments zeigt](https://example.com/images/svg-to-png-workflow.png "Diagramm, das den Workflow zum Erstellen eines SVG‑Dokuments zeigt")
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie zusätzliche API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.

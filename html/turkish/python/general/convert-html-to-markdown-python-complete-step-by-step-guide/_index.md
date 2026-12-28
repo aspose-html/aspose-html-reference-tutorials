@@ -67,8 +67,6 @@ Ayrıca çıktı klasörünü özelleştirme veya kenar‑durum HTML parçacıkl
 
 Hepsi bu. Başka pip paketine, karmaşık komut‑satırı bayraklarına ihtiyacınız yok. Hadi başlayalım.
 
-![convert html to markdown python örneği](https://example.com/image.png "convert html to markdown python örneği")
-
 ## convert html to markdown python – Ortamı Hazırlama
 
 İlk iş: Aspose.HTML paketini kurmak. Bir terminal açın ve şu komutu çalıştırın:

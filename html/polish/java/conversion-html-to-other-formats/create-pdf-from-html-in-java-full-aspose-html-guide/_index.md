@@ -224,8 +224,6 @@ Te drobne modyfikacje pokazują, dlaczego **konwertowanie html do pdf** nie jest
 
 Poniżej prosty diagram podsumowujący przepływ od pliku HTML do pliku PDF przy użyciu Aspose.HTML.
 
-![Diagram przedstawiający przepływ tworzenia pdf z html flow](https://example.com/images/html-to-pdf-flow.png "Diagram przedstawiający przepływ tworzenia pdf z html flow")
-
 *Tekst alternatywny obrazu:* **Diagram przedstawiający przepływ tworzenia pdf z html flow** – ilustruje kroki odczytu HTML, przetwarzania zasobów i zapisu PDF.
 
 ## Testowanie wyniku

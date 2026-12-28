@@ -202,8 +202,6 @@ Vous pouvez diviser la chaîne sur les virgules, enlever les parenthèses et ana
 
 ## Référence visuelle
 
-![Sortie console du style calculé java montrant la couleur d'arrière-plan](https://example.com/images/get-computed-style-java.png "Sortie console du style calculé java montrant la couleur d'arrière-plan")
-
 *La capture d'écran ci‑dessus illustre la sortie console lorsque la couleur d'arrière-plan est correctement extraite.*
 
 ---

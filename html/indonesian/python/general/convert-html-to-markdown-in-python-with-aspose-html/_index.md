@@ -40,8 +40,6 @@ Dalam tutorial ini kami akan menelusuri contoh lengkap yang dapat dijalankan yan
 
 ---
 
-![Diagram alur konversi html ke markdown menggunakan Aspose.HTML](https://example.com/convert-html-to-markdown-workflow.png "alur konversi html ke markdown")
-
 ## Apa yang Anda Butuhkan
 
 - Python 3.8+ (kode ini bekerja pada 3.9, 3.10, dan yang lebih baru)

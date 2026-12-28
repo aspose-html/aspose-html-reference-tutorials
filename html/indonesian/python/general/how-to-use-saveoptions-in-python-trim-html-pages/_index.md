@@ -190,8 +190,6 @@ Jalankan skrip, arahkan `INPUT` ke file HTML kompleks apa pun, dan Anda akan men
 
 Berikut diagram singkat yang menggambarkan alur—dari memuat dokumen, melalui penanganan sumber daya, hingga menyimpan hasil yang dipangkas.
 
-![contoh cara menggunakan saveoptions](https://example.com/placeholder.png "Diagram yang menunjukkan cara menggunakan SaveOptions untuk memangkas halaman HTML")
-
 *Alt text:* **contoh cara menggunakan saveoptions** – menampilkan proses tiga langkah memuat, mengonfigurasi, dan menyimpan dokumen HTML.
 
 ---

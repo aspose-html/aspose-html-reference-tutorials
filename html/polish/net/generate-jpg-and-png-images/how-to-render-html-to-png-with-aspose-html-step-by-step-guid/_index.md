@@ -123,8 +123,6 @@ Jeśli katalog nie istnieje, `Save` zgłosi wyjątek — dlatego upewnij się, �
 
 Po uruchomieniu programu powinieneś znaleźć `output.png` w określonym miejscu. Po otwarciu zobaczysz białe płótno 800 × 600 z wyrazem **Hello** wyrenderowanym pogrubioną czcionką, wyśrodkowanym (lub wyrównanym do lewej w zależności od Twojego HTML). Oto szybki wizualny placeholder:
 
-![przykład renderowania html](https://example.com/placeholder.png "renderowanie html do PNG przy użyciu Aspose.Html")
-
 *Tekst alternatywny obrazu*: **how to render html** – przykładowy plik PNG wygenerowany przez Aspose.Html.
 
 ## Przypadki brzegowe i często zadawane pytania

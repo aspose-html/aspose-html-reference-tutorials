@@ -40,8 +40,6 @@ url: /ar/java/editing-html-documents/how-to-extract-html-in-java-extract-text-hi
 
 ---
 
-![مخطط كيفية استخراج html](https://example.com/placeholder.png "مثال على كيفية استخراج html")
-
 *نص بديل للصورة: مثال على كيفية استخراج html يوضح سير العمل من التحميل إلى الحفظ.*
 
 ## كيفية استخراج HTML – تحميل المستند

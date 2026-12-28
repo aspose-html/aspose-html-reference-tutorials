@@ -167,8 +167,6 @@ class Program
 
 อย่าลืมปรับแต่งตัวอย่าง, นำไปใช้ใน pipeline การสร้างเว็บของคุณ, หรือแชร์เคล็ดลับของคุณในคอมเมนต์. Happy coding! 
 
-![Screenshot showing the bold‑italic Arial text created by the tutorial – create font bold italic example](https://example.com/images/create-font-bold-italic.png "create font bold italic example")
-
 ## สิ่งต่อไปที่คุณควรเรียนรู้
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ

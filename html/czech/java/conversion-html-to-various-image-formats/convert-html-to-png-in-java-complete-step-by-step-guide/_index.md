@@ -205,5 +205,3 @@ Probrali jsme vše, co potřebujete k **převodu HTML na PNG** pomocí Aspose.HT
 Dále můžete zkusit **vykreslit webovou stránku do obrázku** v jiných formátech (JPEG, BMP) změnou vlastnosti `setFormat` v `ImageConversionOptions`, nebo se ponořit do generování PDF pomocí stejné knihovny. V každém případě máte nyní pevný základ pro programové vykreslování obrázků v Javě.
 
 Šťastné programování a nebojte se experimentovat — někdy nejlepší výsledky přicházejí úpravou rozměrů sandboxu nebo nastavením DPI. Pokud narazíte na problémy, zanechte komentář níže; rád pomohu! 
-
-![příklad převodu html na png](https://example.com/placeholder-image.png "výsledek převodu html na png")

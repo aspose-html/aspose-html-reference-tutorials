@@ -147,8 +147,6 @@ htmlDoc.Save(outputPath);
 
 Öppna `styled.html` i en webbläsare. Du bör se all text renderad **fet och kursiv** (såvida den inte överskrivs av mer specifik CSS). Om du lade till en regel för `h1`, kommer bara de rubrikerna att visa den kombinerade stilen.
 
-![how to style html example](https://example.com/placeholder.png "how to style html example")
-
 *Bildens alt‑text innehåller huvudnyckelordet för SEO.*
 
 ---

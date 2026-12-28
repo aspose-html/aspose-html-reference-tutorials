@@ -148,8 +148,6 @@ Om allt går smidigt ser du en grön bock i konsolen och en ny PDF i `YOUR_DIREC
 * Bilder visas korrekt, hämtade från mappen `pdf_resources`
 * Layout identisk med den ursprungliga HTML‑sidan (inklusive marginaler, sidhuvuden och sidfötter)
 
-![convert html to pdf result example](https://example.com/images/pdf-screenshot.png "Result of converting HTML to PDF using Python")
-
 *Alt text:* *convert html to pdf result example* – visar PDF‑utdata bredvid den ursprungliga HTML‑koden.
 
 ---

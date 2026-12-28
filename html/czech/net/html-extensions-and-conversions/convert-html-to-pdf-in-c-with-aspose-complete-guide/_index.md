@@ -179,8 +179,6 @@ class Program
 
 Spuštěním tohoto programu se vypíše přátelské potvrzení a získáte `output.pdf`. Otevřete PDF—všimněte si čistého textu, hladké grafiky a věrného vykreslení písma. To je výsledek dobře vyladěné **convert html to pdf** pipeline.
 
-![příklad převodu html do pdf pomocí Aspose](https://example.com/convert-html-to-pdf.png "příklad převodu html do pdf pomocí Aspose")
-
 *(Alt text obrázku je úmyslně nastaven na “convert html to pdf example using Aspose”, aby splňoval SEO požadavky.)*
 
 ## Časté otázky a úskalí

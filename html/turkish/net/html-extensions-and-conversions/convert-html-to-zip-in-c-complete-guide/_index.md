@@ -40,8 +40,6 @@ Bu öğreticide, **exports HTML as ZIP** yapan pratik bir çözümü adım adım
 
 Bir **custom resource handler**'ın genellikle en esnek seçim olduğunu, özellikle kaynakları arşive eklenmeden önce işlemek veya filtrelemek istediğinizde göreceksiniz.
 
-![Diagram showing convert html to zip process](https://example.com/convert-html-to-zip-diagram.png "convert html to zip")
-
 *Yukarıdaki illüstrasyon, bellek içi bir HTML belgesinden diskteki bir ZIP dosyasına akışı görselleştirir.*
 
 ## Önkoşullar

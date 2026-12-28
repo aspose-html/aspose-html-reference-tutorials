@@ -139,8 +139,6 @@ System.out.println("HTML rendered to PNG at: " + outputPath);
 
 IDE에서 혹은 `java -cp ...` 명령으로 프로그램을 실행하고 `output/cssGrid.png` 파일을 확인하세요. 400 × 200 px 크기의 사각형 안에 “A”와 “B” 라벨이 붙은 두 개의 색 셀이 10 픽셀 간격으로 배치되고, 전체가 어두운 선으로 둘러싸여 있어야 합니다.
 
-![HTML을 PNG로 렌더링하는 예시](https://example.com/assets/cssGrid.png "Aspose.HTML를 사용한 HTML을 PNG로 렌더링한 결과")
-
 *Alt 텍스트:* **HTML 렌더링 방법** 예시로 CSS Grid가 PNG로 렌더링된 모습.
 
 이미지가 이상하게 보인다면—예를 들어 폰트가 누락된 경우—HTML에 웹 폰트를 임베드하거나 `saveOptions.setFontEmbeddingMode(FontEmbeddingMode.EMBED_ALL);`를 사용해 보세요.

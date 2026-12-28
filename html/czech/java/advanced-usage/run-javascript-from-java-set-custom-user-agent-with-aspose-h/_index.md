@@ -220,8 +220,6 @@ Spusťte ji, sledujte konzoli a úspěšně jste **spustili JavaScript z Javy**,
 
 ## ## Ilustrace obrázku
 
-![Spuštění JavaScriptu z Javy s vlastním user-agentem – příklad](https://example.com/images/run-js-from-java.png "Spuštění JavaScriptu z Javy s vlastním user-agentem – příklad")
-
 *Diagram ukazuje tok: Java → Aspose.HTML `Window` → JavaScript vykonání → Výsledek.*
 
 ## ## Další kroky a související témata

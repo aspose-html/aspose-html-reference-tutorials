@@ -170,8 +170,6 @@ Markdown por si só não contém CSS, mas Aspose pode incorporar estilos inline 
 
 ## Visão geral visual
 
-![how to use aspose conversion flow diagram](https://example.com/images/aspose-html-to-md.png "how to use aspose conversion flow")
-
 *O texto alternativo da imagem contém a palavra‑chave principal, atendendo aos requisitos de SEO.*
 
 ---

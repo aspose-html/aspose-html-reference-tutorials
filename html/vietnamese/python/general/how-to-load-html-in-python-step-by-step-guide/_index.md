@@ -199,8 +199,6 @@ Chỉ cần truy cập chúng như một từ điển: `header['class']` hoặc 
 
 ## Tóm tắt hình ảnh
 
-![ví dụ cách tải html](https://example.com/placeholder-image.png "ví dụ cách tải html")
-
 *Văn bản thay thế:* ví dụ cách tải html – một sơ đồ cho thấy luồng từ việc đọc tệp đến trích xuất văn bản.
 
 ## Tóm tắt lại

@@ -185,8 +185,6 @@ Compileer de klasse, voer deze uit, en open `output.pdf`. Je zou de HTML moeten 
 ## Visuele referentie
 Hieronder een snelle screenshot van de gegenereerde PDF (A5 portret). De alt‑tekst bevat opzettelijk het belangrijkste trefwoord voor SEO‑doeleinden.
 
-![Voorbeeld PDF met aangepaste grootte maken](https://example.com/images/create-pdf-custom-size.png "Voorbeeld PDF met aangepaste grootte maken")
-
 ## Samenvatting: wat we hebben bereikt
 We **hebben een Java‑programma gemaakt dat HTML naar PDF converteert**, expliciet **een aangepast paginaformaat instelt**, en **de DPI verhoogt** voor scherper resultaat. De oplossing is zelfstandig, gebruikt alleen Aspose.HTML, en kan in elk Maven‑gebaseerd project worden geplaatst.
 

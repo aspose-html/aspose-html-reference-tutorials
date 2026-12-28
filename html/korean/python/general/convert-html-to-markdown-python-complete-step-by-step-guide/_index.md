@@ -63,8 +63,6 @@ url: /ko/python/general/convert-html-to-markdown-python-complete-step-by-step-gu
 
 그게 전부입니다. 추가 pip 패키지도 없고, 복잡한 커맨드라인 플래그도 없습니다. 시작해봅시다.
 
-![convert html to markdown python 예시](https://example.com/image.png "convert html to markdown python 예시")
-
 ## convert html to markdown python – 환경 설정
 
 먼저 해야 할 일: Aspose.HTML 패키지를 설치합니다. 터미널을 열고 다음을 실행하세요:

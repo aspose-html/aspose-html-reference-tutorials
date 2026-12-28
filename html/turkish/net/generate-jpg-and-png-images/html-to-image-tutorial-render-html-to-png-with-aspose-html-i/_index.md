@@ -226,8 +226,6 @@ Evet, ancak bellek sızıntılarını önlemek için akışları (`using` blokla
 
 ## Visual Overview
 
-![Diagram illustrating the html to image tutorial workflow – load HTML, configure options, render, and save PNG](https://example.com/placeholder.png "html to image tutorial diagram")
-
 *Yukarıdaki görsel, bu öğreticide anlatılan uçtan uca süreci özetlemektedir.*
 
 ## Conclusion

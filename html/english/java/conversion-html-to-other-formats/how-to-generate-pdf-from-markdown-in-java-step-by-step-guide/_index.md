@@ -304,7 +304,6 @@ Give it a try, experiment with your own markdown flavors, and let the generated 
 
 *Happy coding!*
 
-![how to generate pdf example](https://example.com/images/pdf-generation-diagram.png "Diagram showing markdown → HTML → PDF flow")
 [how to generate pdf example](https://example.com/images/pdf-generation-diagram.png "Diagram showing markdown → HTML → PDF flow")
 
 ## Frequently asked questions

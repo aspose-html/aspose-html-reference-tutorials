@@ -146,8 +146,6 @@ Als de grootte nul is, controleer dan de bron‑HTML‑pad en de `PdfSaveOptions
 * **Meerdere containers** – Je kunt van de ene container lezen en naar een andere schrijven door verschillende container‑namen door te geven aan `AzureBlobSource` en `AzureBlobTarget`.
 * **Serverless implementatie** – Deze code past goed in een Azure Function. Stel de container‑namen en verbindingstring bloot als omgevingsvariabelen, en laat de functie triggeren bij een nieuwe HTML‑blob.
 
-![convert html to pdf using Aspose and Azure Blob](https://example.com/images/convert-html-to-pdf-azure.png "convert html to pdf using Aspose and Azure Blob")
-
 *Afbeeldings‑alt‑tekst:* **convert html to pdf using Aspose and Azure Blob**
 
 ## Conclusie

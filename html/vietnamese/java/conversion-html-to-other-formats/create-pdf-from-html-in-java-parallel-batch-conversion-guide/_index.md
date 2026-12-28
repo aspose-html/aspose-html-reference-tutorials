@@ -230,8 +230,6 @@ Mỗi lần chuyển đổi sẽ tải toàn bộ tài liệu HTML vào bộ nh�
 
 ## Tổng quan Trực quan
 
-![Sơ đồ cho thấy các tệp HTML → ThreadPool → Aspose Conversion → các tệp PDF](https://example.com/diagram.png "quy trình tạo pdf từ html")
-
 *Văn bản thay thế hình ảnh:* **quy trình tạo pdf từ html**
 
 ---

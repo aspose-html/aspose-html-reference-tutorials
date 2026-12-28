@@ -114,8 +114,6 @@ Success: PDF generated at /full/path/YOUR_DIRECTORY/output.pdf
 
 `output.pdf` को किसी भी PDF व्यूअर से खोलें। दस्तावेज़ मूल HTML पेज जैसा ही दिखना चाहिए, जिसमें फ़ॉन्ट, इमेजेज, और बेसिक CSS स्टाइलिंग शामिल हैं।
 
-![जनरेटेड PDF प्रीव्यू](https://example.com/images/pdf-preview.png "Python का उपयोग करके HTML से जनरेटेड PDF का स्क्रीनशॉट"){: .center-image alt="HTML फ़ाइल से जनरेटेड PDF का स्क्रीनशॉट Python का उपयोग करके"}
-
 ## चरण 4: रूपांतरण को कस्टमाइज़ करना (वैकल्पिक)
 
 बेसिक **html to pdf tutorial** एक‑से‑एक रूपांतरण को कवर करता है, लेकिन वास्तविक दुनिया के परिदृश्य अक्सर समायोजन की आवश्यकता रखते हैं:

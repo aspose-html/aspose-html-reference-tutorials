@@ -222,8 +222,6 @@ pdfOptions.setPdfStandard(PdfStandard.PDF_A_1B);
 
 以下は Aspose.HTML を使用した HTML ファイルから PDF ファイルへのフローを示すシンプルな図です。
 
-![HTMLからPDFへの作成フローを示す図](https://example.com/images/html-to-pdf-flow.png "HTMLからPDFへの作成フローを示す図")
-
 *画像代替テキスト:* **HTMLからPDFへの作成フローを示す図** – HTML の読み取り、リソース処理、PDF 書き出しの手順を示しています。
 
 ## 結果のテスト

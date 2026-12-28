@@ -202,5 +202,3 @@ You now have a complete, end‑to‑end answer to **how to use aspose** for turn
 Feel free to experiment: try different quality levels, embed the conversion into a web service, or chain it with other Aspose.HTML features like PDF generation. If you run into questions, the Aspose forums and API docs are excellent places to dig deeper.
 
 Happy coding, and enjoy the smaller, faster images you’ll now be serving! 
-
-![how to use aspose conversion flow](https://example.com/images/aspose-conversion-flow.png "how to use aspose conversion flow")

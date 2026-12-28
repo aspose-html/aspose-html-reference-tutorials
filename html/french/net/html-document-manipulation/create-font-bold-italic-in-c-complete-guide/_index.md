@@ -171,8 +171,6 @@ Et ensuite ? Essayez de changer la famille `Font`, expérimentez avec `WebFont
 
 N’hésitez pas à ajuster l’exemple, l’intégrer dans un pipeline de génération web plus vaste, ou partager vos propres ajustements dans les commentaires. Bon codage !
 
-![Capture d’écran montrant le texte Arial gras‑italique créé par le tutoriel – exemple de création de police gras italique](https://example.com/images/create-font-bold-italic.png "exemple de création de police gras italique")
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.

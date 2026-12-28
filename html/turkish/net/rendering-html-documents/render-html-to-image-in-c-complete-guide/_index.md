@@ -83,8 +83,6 @@ Bu öğreticide, **convert HTML to PNG** işlemini, **improve text clarity** sa�
 - Kullandığınız HTML render kütüphanesine bir referans (ör. **HtmlRenderer**, **HtmlAgilityPack**, veya `HtmlRenderer.Render` sağlayan herhangi bir kütüphane).  
 - Mevcut bir `HtmlDocument` örneği (dosyadan ya da string’den yüklendiğini varsayacağız).
 
-![Render HTML to image example](https://example.com/render-html-to-image.png "Render HTML to image example – a clean PNG snapshot of a styled web page")
-
 ## Adım 1 – Görüntü Render Seçeneklerini (Antialiasing) Yapılandırma
 
 ### Antialiasing’in önemi

@@ -29,8 +29,6 @@ url: /zh/java/creating-managing-html-documents/how-to-query-html-in-java-extract
 
 我们使用 Aspose.HTML for Java，但其中的概念——XPath、CSS 选择器以及遍历 `NodeList`——同样适用于任何 DOM 库。阅读完本指南后，你将熟悉 **如何提取图片**、了解 **如何遍历 NodeList Java**，并拥有一段可以直接放入项目的可运行代码片段。
 
-![How to query HTML in Java example](https://example.com/placeholder.png "How to query HTML in Java")
-
 ---
 
 ## 你将学到

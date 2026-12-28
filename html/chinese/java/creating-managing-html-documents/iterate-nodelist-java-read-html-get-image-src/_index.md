@@ -48,8 +48,6 @@ url: /zh/java/creating-managing-html-documents/iterate-nodelist-java-read-html-g
 
 就这些。无需额外的解析器，也不需要 Selenium，只要纯 Java 加上 Aspose.HTML。
 
-![遍历 NodeList Java 示例](https://example.com/iterate-nodelist-java.png "遍历 NodeList Java 示例")
-
 *图片替代文字: iterate nodelist java example*
 
 ## 步骤 1：加载 HTML 文档 Java – 安全打开文件

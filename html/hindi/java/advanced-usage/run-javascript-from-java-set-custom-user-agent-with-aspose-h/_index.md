@@ -230,8 +230,6 @@ public class JsEngineFullDemo {
 
 ## ## चित्रात्मक उदाहरण
 
-![Java से JavaScript चलाने का कस्टम यूज़र‑एजेंट उदाहरण](https://example.com/images/run-js-from-java.png "Java से JavaScript चलाने का कस्टम यूज़र‑एजेंट उदाहरण")
-
 *डायग्राम प्रवाह दिखाता है: Java → Aspose.HTML `Window` → JavaScript निष्पादन → परिणाम.*
 
 ---

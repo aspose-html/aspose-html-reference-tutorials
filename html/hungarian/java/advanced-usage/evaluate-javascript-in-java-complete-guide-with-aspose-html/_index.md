@@ -116,8 +116,6 @@ Végül bemutatjuk, hogyan **állíts be innerHTML JavaScript‑et** egy olyan k
 
 ---
 
-![evaluate javascript in java example – shows a Java console printing results](https://example.com/images/eval-js-in-java.png)
-
 *Kép alternatív szövege: javascript kiértékelése Java-ban példa – Java konzol eredményeket nyomtat*
 
 ## Gyakori variációk és szélhelyzetek

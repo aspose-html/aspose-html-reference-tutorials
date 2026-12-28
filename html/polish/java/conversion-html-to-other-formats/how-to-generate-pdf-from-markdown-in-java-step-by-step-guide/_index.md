@@ -301,7 +301,6 @@ Spróbuj, eksperymentuj z własnymi wariantami markdown i pozwól, aby generowan
 
 *Miłego kodowania!*
 
-![przykład generowania pdf](https://example.com/images/pdf-generation-diagram.png "Diagram przedstawiający przepływ markdown → HTML → PDF")
 [przykład generowania pdf](https://example.com/images/pdf-generation-diagram.png "Diagram przedstawiający przepływ markdown → HTML → PDF")
 
 ## Najczęściej zadawane pytania

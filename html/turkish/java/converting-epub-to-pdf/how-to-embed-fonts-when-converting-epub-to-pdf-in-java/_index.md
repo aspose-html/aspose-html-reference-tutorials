@@ -204,8 +204,6 @@ Sonraki adımlar? **A4** gibi farklı sayfa formatlarını deneyin ya da özel 6
 
 İyi kodlamalar, ve PDF'leriniz her zaman istediğiniz gibi görünsün!
 
-![PDF dönüşümünde yazı tiplerini gömme nasıl yapılır](https://example.com/images/embed-fonts.png "PDF dönüşümünde yazı tiplerini gömme nasıl yapılır")
-
 ---
 
 **Son Güncelleme:** 2026-04-12  

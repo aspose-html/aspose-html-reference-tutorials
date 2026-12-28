@@ -141,8 +141,6 @@ Console.WriteLine($"PDF successfully created at: {outputPath}");
 
 ### Ожидаемый результат
 
-![пример вывода pdf из html](https://example.com/images/pdf-output.png "пример вывода pdf из html")
-
 *Снимок экрана показывает сгенерированный PDF с заголовком “Hello, Aspose!” чётко отрисованным благодаря хинтингу текста.*
 
 ## Часто задаваемые вопросы и особые случаи

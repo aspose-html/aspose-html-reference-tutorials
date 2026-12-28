@@ -209,5 +209,3 @@ Spusťte program (`dotnet run`) a poté otevřete `C:\Temp\Images\output.png`. P
 Klidně upravujte rozměry, zkoušejte různé HTML úryvky nebo integrujte tento úryvek do webového API, které na požádání poskytuje PNG náhledy. Možnosti jsou neomezené, když víte **jak programově vykreslit HTML**.
 
 ---
-
-![How to render HTML as PNG example](https://example.com/placeholder.png "How to render HTML as PNG – sample output")

@@ -40,8 +40,6 @@ url: /th/net/rendering-html-documents/create-html-document-c-render-html-to-png/
 
 เท่านี้—ไม่มีบริการเสริม, ไม่มี Cloud API, เพียงไลบรารีเดียวและไม่กี่บรรทัดของ C#.
 
-![ตัวอย่างการสร้างเอกสาร HTML ด้วย C#](https://example.com/placeholder.png "ตัวอย่างการสร้างเอกสาร html c#")
-
 *(ข้อความแทนภาพ: ตัวอย่างการสร้างเอกสาร html c# – แสดงย่อหน้าง่าย ๆ ที่เรนเดอร์เป็น PNG)*
 
 ## ขั้นตอนที่ 1 – สร้างเอกสาร HTML ใน C#

@@ -184,8 +184,6 @@ public class SandboxTutorial {
 
 ## Visuell översikt
 
-![Diagram som illustrerar hur man använder sandbox för HTML‑till‑PDF‑konvertering](https://example.com/placeholder.png "diagram för hur man använder sandbox")
-
 *Bilden visar flödet: Java‑kod → SandboxOptions → DocumentSandbox → Converter → PDF.*
 
 ---

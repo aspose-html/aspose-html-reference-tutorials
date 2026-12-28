@@ -49,8 +49,6 @@ url: /zh-hant/java/conversion-html-to-various-image-formats/how-to-convert-svg-t
 
 就這樣。沒有額外的原生相依、也不需要命令列工具，純粹使用 Java 即可。
 
-![如何將 SVG 轉換為 AVIF 範例](https://example.com/placeholder.png "SVG 轉 AVIF 轉換流程示意圖 – 如何將 SVG 轉換為 AVIF")
-
 ## 步驟 1：設定專案並加入 Aspose.HTML
 
 首先，建立一個新的 Maven（或 Gradle）專案。於 **pom.xml** 中加入 Aspose.HTML 相依：

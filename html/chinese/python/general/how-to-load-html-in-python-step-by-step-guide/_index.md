@@ -199,8 +199,6 @@ HTML 规范要求 ID 唯一，但实际情况有时并非如此。使用 `soup.f
 
 ## 可视化摘要
 
-![如何加载 html 示例](https://example.com/placeholder-image.png "如何加载 html 示例")
-
 *Alt text:* 如何加载 html 示例 – 展示从文件读取到文本提取的流程图。
 
 ## 小结

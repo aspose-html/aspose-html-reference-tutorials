@@ -31,8 +31,6 @@ url: /el/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-para
 
 Χωρίς εξωτερικά εργαλεία, χωρίς μαγικά σενάρια “run‑it‑once”—μόνο καθαρή Java, μερικές γραμμές κώδικα, και μια σαφής εξήγηση του *why* κάθε κομμάτι έχει σημασία.
 
-![Create fixed thread pool diagram](https://example.com/fixed-thread-pool.png "Create fixed thread pool diagram"){alt="Create fixed thread pool diagram"}
-
 ## Τι Θα Μάθετε
 
 * Γιατί ένα **fixed thread pool** είναι η ιδανική λύση για εργασία δεσμευμένη από CPU.  

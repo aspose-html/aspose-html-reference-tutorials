@@ -244,6 +244,4 @@ Experimente, teste diferentes configurações de página e deixe a biblioteca fa
 
 --- 
 
-![Create PDF from HTML diagram](https://example.com/images/create-pdf-from-html.png "Diagrama ilustrando o fluxo de conversão HTML → PDF – criar pdf a partir de html")
-
 *Texto alternativo da imagem: criar pdf a partir de html*  

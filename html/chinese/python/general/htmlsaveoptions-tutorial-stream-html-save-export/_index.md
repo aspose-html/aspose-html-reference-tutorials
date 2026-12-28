@@ -201,8 +201,6 @@ python stream_save_example.py
 
 ## 可视化概览
 
-![htmlsaveoptions tutorial diagram](https://example.com/diagram.png "htmlsaveoptions tutorial")
-
 *Alt text:* **htmlsaveoptions tutorial diagram** – 展示了从加载大型 HTML 文件、应用资源处理到流式保存操作的整体流程。
 
 ---

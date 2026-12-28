@@ -224,8 +224,6 @@ Wat nu? Probeer de functie uit te breiden om lijnkleuren (stroke) te wijzigen, v
 
 Voel je vrij om te experimenteren, je bevindingen te delen, of vragen te stellen in de reacties. Veel plezier met coderen, en geniet van de kleurrijke wereld van programmatic SVG manipulation!
 
-![Edit SVG with Python example](https://example.com/placeholder-image.png "Edit SVG with Python example")
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.

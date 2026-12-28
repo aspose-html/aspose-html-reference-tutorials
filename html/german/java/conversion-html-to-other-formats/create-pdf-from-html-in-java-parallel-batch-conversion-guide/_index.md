@@ -216,8 +216,6 @@ Jede Konvertierung lädt das gesamte HTML‑Dokument in den Speicher. Wenn Sie m
 
 ## Visuelle Übersicht
 
-![Diagramm, das HTML‑Dateien → ThreadPool → Aspose‑Konvertierung → PDF‑Dateien zeigt](https://example.com/diagram.png "PDF aus HTML erstellen Workflow")
-
 *Bild‑Alt‑Text:* **PDF aus HTML erstellen Workflow**
 
 ## Fazit

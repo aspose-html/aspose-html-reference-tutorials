@@ -224,8 +224,6 @@ Sim, mas lembre‑se de descartar streams (`using` statements) para evitar vazam
 
 ## Visão Geral Visual
 
-![Diagrama ilustrando o fluxo do tutorial de html para imagem – carregar HTML, configurar opções, renderizar e salvar PNG](https://example.com/placeholder.png "diagrama do tutorial de html para imagem")
-
 *A imagem acima descreve o processo de ponta a ponta descrito neste tutorial.*
 
 ## Conclusão

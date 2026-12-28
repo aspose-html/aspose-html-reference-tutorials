@@ -48,8 +48,6 @@ url: /zh/java/css-html-form-editing/how-to-read-css-in-java-step-by-step-guide/
 
 现在，让我们开始吧。
 
-![how to read css screenshot](https://example.com/placeholder.png "how to read css in Java example")
-
 ## 在 Java 中读取 CSS 值
 
 ### 步骤 1 – 加载 HTML 文档 (load html document java)

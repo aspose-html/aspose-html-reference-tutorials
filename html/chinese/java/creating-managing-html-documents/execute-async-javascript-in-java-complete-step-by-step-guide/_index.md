@@ -210,8 +210,6 @@ public class JsExecution {
 
 ## 效果概览  
 
-![execute async javascript result screenshot](https://example.com/placeholder.png "execute async javascript console output")
-
 *图片替代文字：* **执行异步 JavaScript 结果截图**，显示获取的标题。
 
 ---

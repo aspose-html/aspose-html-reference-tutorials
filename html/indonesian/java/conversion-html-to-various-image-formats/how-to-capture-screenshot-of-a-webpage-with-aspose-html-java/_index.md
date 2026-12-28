@@ -154,5 +154,3 @@ Anda kini memiliki solusi menyeluruh untuk **how to capture screenshot** dari ha
 Silakan bereksperimen: ubah DPI untuk aset kualitas cetak, ganti PNG dengan JPEG jika ukuran file penting, atau integrasikan kode ini ke dalam pipeline CI untuk pengujian regresi UI otomatis.  
 
 Ada pertanyaan tentang **how to convert html** di lingkungan lain, atau membutuhkan bantuan dengan trik autentikasi? Tinggalkan komentar di bawah, dan selamat coding!  
-
-![cara menangkap screenshot halaman web menggunakan Aspose HTML Java](https://example.com/assets/screenshot-demo.png "cara menangkap screenshot halaman web menggunakan Aspose HTML Java")

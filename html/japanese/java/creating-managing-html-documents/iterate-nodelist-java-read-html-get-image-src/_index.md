@@ -48,8 +48,6 @@ HTML ページから画像 URL を取得するために **iterate nodelist java*
 
 以上です。余計なパーサーや Selenium は不要、純粋な Java と Aspose.HTML だけで完結します。
 
-![iterate nodelist java example](https://example.com/iterate-nodelist-java.png "iterate nodelist java example")
-
 *画像の代替テキスト: iterate nodelist java の例*
 
 ## Step 1: Load HTML Document Java – Opening the File Safely

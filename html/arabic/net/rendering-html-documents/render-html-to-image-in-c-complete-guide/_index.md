@@ -81,8 +81,6 @@ url: /ar/net/rendering-html-documents/render-html-to-image-in-c-complete-guide/
 - إشارة إلى مكتبة عرض HTML التي تستخدمها (مثل **HtmlRenderer**، **HtmlAgilityPack**، أو أي مكتبة توفر `HtmlRenderer.Render`).  
 - وجود كائن `HtmlDocument` جاهز (سنفترض أنه تم تحميله مسبقًا من ملف أو سلسلة).
 
-![Render HTML to image example](https://example.com/render-html-to-image.png "Render HTML to image example – a clean PNG snapshot of a styled web page")
-
 ## الخطوة 1 – ضبط خيارات عرض الصورة (تنعيم الحواف)
 
 ### لماذا يُهم تنعيم الحواف

@@ -45,8 +45,6 @@ Having these prerequisites in place saves you from “I can’t find the class�
 
 ## Overview: Create markdown from html with Aspose.HTML
 
-![HTML을 마크다운으로 변환 다이어그램](https://example.com/create-markdown-from-html.png "HTML 입력 → Aspose.HTML 변환기 → 마크다운 출력")
-
 The picture above (alt text includes the primary keyword) illustrates the flow:
 
 1. **Read the HTML file** from disk.

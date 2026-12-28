@@ -199,5 +199,3 @@ public class VerifyWebp {
 盡情試驗吧：調整不同的品質等級、將轉換嵌入 Web 服務，或與其他 Aspose.HTML 功能（如 PDF 產生）串接。如有疑問，Aspose 論壇與 API 文件都是深入探索的好去處。
 
 祝開發順利，享受更小、更快的圖片帶來的效益！
-
-![如何使用 Aspose 轉換流程](https://example.com/images/aspose-conversion-flow.png "如何使用 Aspose 轉換流程")

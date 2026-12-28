@@ -63,8 +63,6 @@ Chúng ta cũng sẽ đề cập đến một vài kịch bản “nếu như”
 
 Chỉ vậy thôi. Không cần gói pip bổ sung, không có cờ dòng lệnh rắc rối. Hãy bắt đầu.
 
-![ví dụ convert html sang markdown python](https://example.com/image.png "ví dụ convert html sang markdown python")
-
 ## convert html to markdown python – Cài đặt môi trường
 
 Điều đầu tiên cần làm: cài đặt gói Aspose.HTML. Mở terminal và chạy:

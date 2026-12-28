@@ -197,8 +197,6 @@ public class JsExecution {
 
 ## Przegląd wizualny  
 
-![zrzut ekranu wyniku execute async javascript](https://example.com/placeholder.png "execute async javascript console output")
-
 *Tekst alternatywny obrazu:* **execute async javascript** konsola wyświetlająca pobrany tytuł.
 
 ## Podsumowanie  

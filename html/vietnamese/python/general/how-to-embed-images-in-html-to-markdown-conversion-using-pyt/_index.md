@@ -72,8 +72,6 @@ Việc nhúng hình ảnh dưới dạng Base64 loại bỏ sự phụ thuộc v
 
 Kết thúc hướng dẫn này, bạn sẽ có thể chạy một script tạo ra `embedded_images.md`, một tệp Markdown với mọi hình ảnh đã được nhúng dưới dạng URI dữ liệu Base64.
 
-![Cách nhúng hình ảnh trong quá trình chuyển đổi HTML sang Markdown bằng Python](https://example.com/placeholder-image.png){.align-center width=600 alt="Ảnh chụp màn hình cho thấy cách nhúng hình ảnh trong quá trình chuyển đổi HTML sang Markdown bằng Python"}
-
 ## Cách nhúng hình ảnh trong quá trình chuyển đổi HTML sang Markdown
 
 Cốt lõi của quy trình là cấu hình **ResourceHandlingOptions** để Aspose.HTML biết rằng nó phải nhúng hình ảnh thay vì sao chép chúng thành các tệp riêng biệt. Các phần sau sẽ chia quy trình thành các bước rõ ràng, logic.

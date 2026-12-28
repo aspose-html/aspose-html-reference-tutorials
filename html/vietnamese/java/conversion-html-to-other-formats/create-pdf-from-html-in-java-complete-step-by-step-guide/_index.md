@@ -244,6 +244,4 @@ Hãy thử ngay, khám phá các cài đặt trang khác nhau, và để thư vi
 
 --- 
 
-![Create PDF from HTML diagram](https://example.com/images/create-pdf-from-html.png "Diagram illustrating the HTML → PDF conversion flow – create pdf from html")
-
 *Văn bản thay thế hình ảnh: tạo pdf từ html*

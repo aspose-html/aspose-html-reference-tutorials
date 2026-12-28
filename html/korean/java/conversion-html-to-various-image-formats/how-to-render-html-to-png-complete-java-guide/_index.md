@@ -196,8 +196,6 @@ java -cp ".:path/to/aspose-html.jar" SandboxRenderExample
 
 ## 기대 결과 스크린샷
 
-![HTML 렌더링 결과](https://example.com/output-screenshot.png "렌더링된 PNG 파일의 스크린샷 – HTML 렌더링")
-
 *위 이미지는 간단한 HTML 페이지를 렌더링했을 때의 일반적인 출력 예시입니다.*
 
 ---

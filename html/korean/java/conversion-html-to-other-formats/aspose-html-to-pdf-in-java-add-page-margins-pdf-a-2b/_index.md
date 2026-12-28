@@ -186,8 +186,6 @@ public class ConvertHtmlToPdfA {
 
 ---
 
-![aspose html to pdf conversion example](https://example.com/images/aspose-html-to-pdf.png "aspose html to pdf conversion example")
-
 *위 스크린샷은 HTML 소스에서 생성된 PDF/A‑2b 샘플 파일을 보여주며, 20 pt 여백이 포함되어 있습니다.*
 
 ---

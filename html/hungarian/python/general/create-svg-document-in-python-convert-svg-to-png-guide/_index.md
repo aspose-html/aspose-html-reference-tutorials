@@ -197,8 +197,6 @@ A következő lépésben érdemes lehet fejlettebb funkciókat felfedezni, péld
 
 Van egy makacs SVG‑d, amivel gondod van? Írj egy megjegyzést, és együtt megoldjuk. Boldog kódolást, és élvezd a vektorok tiszta PNG‑vé alakítását!
 
-![Diagram a SVG dokumentum létrehozásának munkafolyamatáról](https://example.com/images/svg-to-png-workflow.png "Diagram a SVG dokumentum létrehozásának munkafolyamatáról")
-
 ## Mit érdemes még tanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra építenek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.

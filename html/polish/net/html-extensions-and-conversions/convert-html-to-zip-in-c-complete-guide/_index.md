@@ -44,8 +44,6 @@ Zobaczysz, dlaczego **niestandardowy obsługiwacz zasobów** jest często najela
 
 ---
 
-![Diagram przedstawiający proces konwersji html do zip](https://example.com/convert-html-to-zip-diagram.png "convert html to zip")
-
 *Ilustracja powyżej wizualizuje przepływ od dokumentu HTML w pamięci do pliku ZIP na dysku.*
 
 ---

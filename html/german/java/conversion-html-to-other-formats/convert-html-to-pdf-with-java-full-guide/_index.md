@@ -159,8 +159,6 @@ public class ConvertHtmlToPdfWithOptions {
 - Text und Bilder erscheinen dank der 300 DPI‑Einstellung scharf.  
 - Die Ränder sind auf allen Seiten identisch, was dem Dokument ein sauberes, professionelles Aussehen verleiht.
 
-![convert html to pdf example output](https://example.com/convert-html-to-pdf.png "convert html to pdf example output")
-
 *Der obige Screenshot zeigt ein Beispiel‑PDF, das durch den Code erzeugt wurde – beachten Sie die einheitlichen Ränder und die scharfe Darstellung.*
 
 ## Häufige Fragen & Sonderfälle

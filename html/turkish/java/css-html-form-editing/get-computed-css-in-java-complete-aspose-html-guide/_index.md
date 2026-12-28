@@ -198,8 +198,6 @@ Bu kodu Java 17 ve Aspose HTML 23.12 ile çalıştırdığınızda beklene
 
 ## Diyagram – Görsel Genel Bakış
 
-![Java’da hesaplanmış css sürecini gösteren diyagram](https://example.com/diagram-get-computed-css.png "Java’da hesaplanmış css sürecini gösteren diyagram")
-
 *Görsel, bir HTML dizesinin yüklenmesinden hesaplanmış CSS değerlerinin çıkarılmasına kadar olan akışı göstermektedir.*
 
 ## Sonuç

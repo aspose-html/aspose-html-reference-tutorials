@@ -147,8 +147,6 @@ public class MyHandler : ResourceHandler
 
 ## Minh họa hình ảnh
 
-![Diagram showing create memory stream c# process](https://example.com/images/create-memory-stream-diagram.png)
-
 *Alt text:* sơ đồ mô tả quy trình tạo memory stream c#
 
 ## Ví dụ chạy đầy đủ

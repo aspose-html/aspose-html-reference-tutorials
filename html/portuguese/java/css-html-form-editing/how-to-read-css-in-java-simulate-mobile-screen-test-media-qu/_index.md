@@ -185,8 +185,6 @@ Crie um novo `SandboxConfiguration` com um valor diferente em `setDevicePixelRat
 
 ## Referência Visual
 
-![como ler css em uma simulação de sandbox](https://example.com/images/css-read-sandbox.png "como ler css em uma simulação de sandbox")
-
 *A captura de tela mostra a saída do console após a execução do código do tutorial.*
 
 ---

@@ -126,8 +126,6 @@ https://example.com/page2
 
 ## Bonus – Tóm tắt trực quan
 
-![Sơ đồ Iterate over NodeList Java hiển thị quá trình tải, đăng ký namespace, querySelectorAll và các bước lặp](https://example.com/iterate-nodelist-java.png "Iterate over NodeList Java")
-
 *Văn bản thay thế bao gồm từ khóa chính để đáp ứng SEO.*
 
 ---

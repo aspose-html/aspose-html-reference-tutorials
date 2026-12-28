@@ -175,8 +175,6 @@ A: Inserisci il codice in un ciclo, cambia i percorsi di input/output per ogni i
 
 ## 🎨 Panoramica Visiva
 
-![Converti EPUB in PDF con dimensione base del font più grande – illustrazione Java](https://example.com/convert-epub-to-pdf-diagram.png "converti epub in pdf")
-
 *Il diagramma mostra il flusso: carica EPUB → inietta CSS → converti → PDF con font aumentato.*
 
 ---

@@ -186,8 +186,6 @@ Sekarang Anda telah menguasai **aspose html to pdf** dengan margin khusus dan ke
 
 Masing‑masing hal ini dibangun di atas fondasi yang baru saja kami buat, memungkinkan Anda menyajikan dokumen yang kuat dan sesuai standar dari aplikasi Java apa pun.
 
-![contoh konversi aspose html ke pdf](https://example.com/images/aspose-html-to-pdf.png "contoh konversi aspose html ke pdf")
-
 *Tangkapan layar di atas menunjukkan contoh file PDF/A‑2b yang dihasilkan dari sumber HTML, lengkap dengan margin 20 pt.*
 
 ---

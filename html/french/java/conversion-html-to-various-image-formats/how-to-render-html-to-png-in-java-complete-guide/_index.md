@@ -143,8 +143,6 @@ En coulisses, Aspose.HTML analyse le balisage, construit un DOM, applique le CSS
 
 Exécutez le programme depuis votre IDE ou via `java -cp ...` et regardez `output/cssGrid.png`. Vous devriez voir un rectangle de 400 × 200 px avec deux cellules colorées libellées « A » et « B », séparées par un espace de 10 pixels, le tout bordé d’une ligne sombre.
 
-![exemple de rendu HTML en PNG](https://example.com/assets/cssGrid.png "Résultat du rendu HTML en PNG avec Aspose.HTML")
-
 *Texte alternatif :* **exemple de rendu HTML** montrant un CSS Grid rendu en PNG.
 
 Si l’image semble incorrecte — par exemple si des polices manquent — envisagez d’intégrer des polices web dans le HTML ou d’utiliser `saveOptions.setFontEmbeddingMode(FontEmbeddingMode.EMBED_ALL);`.

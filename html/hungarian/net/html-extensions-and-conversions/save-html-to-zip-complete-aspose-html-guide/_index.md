@@ -68,8 +68,6 @@ Ebben az útmutatóban egy teljes, futtatható példán keresztül mutatjuk be, 
 
 ---
 
-![Diagram a HTML ZIP‑be mentés folyamatáról](https://example.com/images/save-html-to-zip-diagram.png "HTML ZIP‑be mentés példadiagramja")
-
 ## HTML mentése ZIP-be – Lépésről‑lépésre áttekintés
 
 Az alábbiakban a magas szintű terv látható. Minden pont egy későbbi H2 szekcióhoz tartozik.

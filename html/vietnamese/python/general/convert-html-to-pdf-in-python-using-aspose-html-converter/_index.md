@@ -149,8 +149,6 @@ print(f"✅ HTML successfully converted to PDF: {pdf_output}")
 
 Sau khi chạy script, `output.pdf` sẽ chứa một bản sao trung thực của `input.html`. Mở nó bằng bất kỳ trình xem PDF nào để xác nhận rằng phông chữ, hình ảnh và ngắt trang khớp với trang web gốc.
 
-![Diagram showing conversion of HTML and EPUB files to PDF using Aspose HTML Converter](https://example.com/conversion-diagram.png "Diagram showing conversion of HTML and EPUB files to PDF using Aspose HTML Converter")
-
 *(Văn bản thay thế hình ảnh: Diagram showing conversion of HTML and EPUB files to PDF using Aspose HTML Converter)*
 
 ---

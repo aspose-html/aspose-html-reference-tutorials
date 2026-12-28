@@ -98,8 +98,6 @@ public class SvgHighRes {
 
 ### Pratinjau Gambar
 
-![Cara mengatur DPI saat mengonversi SVG ke PNG](https://example.com/placeholder.png "Cara mengatur DPI saat mengonversi SVG ke PNG")
-
 *Gambar di atas menggambarkan perbedaan antara PNG DPI rendah (kiri) dan output 300 dpi (kanan).*
 
 ## Langkah 3: Mengonversi SVG ke PNG – Satu Baris Kode

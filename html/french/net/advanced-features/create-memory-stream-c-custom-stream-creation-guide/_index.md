@@ -148,8 +148,6 @@ public class MyHandler : ResourceHandler
 
 ## Illustration d'image
 
-![Diagramme montrant le processus de création d'un flux mémoire c# process](https://example.com/images/create-memory-stream-diagram.png)
-
 *Texte alternatif :* diagramme montrant le processus de création d'un flux mémoire c# process
 
 ## Exemple complet exécutable

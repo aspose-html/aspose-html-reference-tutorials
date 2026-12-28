@@ -170,8 +170,6 @@ class FontStyleDemo
 
 A program futtatása egy `styled.pdf` nevű fájlt hoz létre az asztalon. Megnyitva egyetlen oldalt kell látnod, amelyen a **Hello, Aspose.HTML!** szöveg 24 px dőlt Arial betűtípussal jelenik meg – pontosan úgy, ahogy a CSS előírta.
 
-![render html to pdf példa](https://example.com/render-html-to-pdf.png "A generált PDF képernyőképe – render html to pdf")
-
 ## Gyakran Ismételt Kérdések és Szélsőséges Esetek
 
 ### Használhatok külső betűtípusokat?

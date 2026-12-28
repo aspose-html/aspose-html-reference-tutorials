@@ -39,8 +39,6 @@ In deze tutorial lopen we een volledig, uitvoerbaar voorbeeld door dat laat zien
 
 Dat is alles—geen extra servers, geen headless browsers, slechts een paar regels schone Java.
 
-![Voorbeeld van aangepaste user agent](https://example.com/image.png "aangepaste user agent instellen in Java sandbox")
-
 ## Stap 1: Configureer de sandbox – de plek waar je **een aangepaste user agent instelt**
 
 De sandbox is een lichtgewicht, geïsoleerde omgeving die een browser nabootst. Eerst maken we een `SandboxOptions` object aan en geven we de schermgrootte en *User‑Agent* string op die we willen.

@@ -198,8 +198,6 @@ Konsolda başarı mesajını göreceksiniz ve PNG, belirttiğiniz konumda yer al
 
 ## Beklenen Sonuç Ekran Görüntüsü
 
-![HTML render sonucu](https://example.com/output-screenshot.png "Renderlanmış PNG dosyasının ekran görüntüsü – HTML render")
-
 *Yukarıdaki görüntü, basit bir HTML sayfası renderlandığında tipik bir çıktıyı gösterir.*
 
 ---

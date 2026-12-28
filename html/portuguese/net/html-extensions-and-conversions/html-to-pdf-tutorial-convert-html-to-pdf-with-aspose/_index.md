@@ -172,8 +172,6 @@ class Program
 
 **Saída esperada:** Um arquivo chamado `output.pdf` ao lado de `input.html`. Abra‑o, e você verá uma representação fiel em PDF da página original, completa com qualquer conteúdo gerado por JavaScript.
 
-![Pré‑visualização da saída do tutorial HTML para PDF](https://example.com/preview.png "Tutorial HTML para PDF – resultado PDF renderizado")
-
 *Texto alternativo da imagem:* **html to pdf tutorial** pré‑visualização mostrando a página PDF renderizada.
 
 ## Conclusão  

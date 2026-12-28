@@ -82,8 +82,6 @@ Ebben az útmutatóban végigvezetünk egy HTML dokumentum betöltésén Java-ba
 
 Ennyi—nincs nehéz böngésző, nincs Selenium, csak tiszta Java.
 
-![Képernyőkép, amely egy Java IDE-t mutat, ahogy egy HTML fájlt tölt be – hogyan olvassuk a CSS-t](https://example.com/images/java-read-css.png "hogyan olvassuk a CSS-t Java példában")
-
 ## Hogyan olvassuk a CSS-t Java-ban – Lépésről‑lépésre
 
 Az alábbiakban a folyamatot négy könnyen érthető lépésre bontjuk. Minden lépésnek van egyértelmű célja, egy kódrészlete, és egy rövid magyarázat arra, hogy *miért* fontos.

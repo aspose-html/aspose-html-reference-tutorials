@@ -47,8 +47,6 @@ url: /th/python/general/how-to-download-icons-with-python-complete-guide/
 
 มีครบหรือยัง? เยี่ยม—มาเริ่มกันเลย.
 
-![ตัวอย่างการดาวน์โหลดไอคอน](https://example.com/placeholder.png "ตัวอย่างการดาวน์โหลดไอคอน")
-
 ---
 
 ## ขั้นตอนที่ 1: โหลดเอกสาร HTML ใน Python  

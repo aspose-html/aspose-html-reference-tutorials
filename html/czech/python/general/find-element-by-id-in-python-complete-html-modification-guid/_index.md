@@ -262,8 +262,6 @@ Další kroky? Zkuste nahradit prvek `title` za `<meta>` tag, nebo rozšířit s
 
 Máte nějaký netradiční nápad, který byste chtěli sdílet? Zanechte komentář níže a šťastné kódování!  
 
-![Python skript, který najde prvek podle id a změní HTML titulek](https://example.com/images/find-element-by-id.png "Python skript nacházející prvek podle id a měnící HTML titulek")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou ovládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.

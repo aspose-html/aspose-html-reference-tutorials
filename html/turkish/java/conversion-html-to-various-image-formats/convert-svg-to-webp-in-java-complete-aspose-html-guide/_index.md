@@ -39,8 +39,6 @@ Hepsi bu—ekstra görüntü işleme aracı yok, derlenmesi gereken yerel ikili 
 
 ---
 
-![svg'yi webp'ye dönüştürme örneği](https://example.com/placeholder.png "svg'yi webp'ye dönüştürme örneği")
-
 *Yukarıdaki görsel tipik bir SVG → WebP dönüşüm hattını göstermektedir.*
 
 ## Adım 1: Aspose.HTML'i Projenize Ekleyin

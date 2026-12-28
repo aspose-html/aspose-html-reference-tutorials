@@ -194,8 +194,6 @@ Att köra den här koden på Java 17 med Aspose HTML 23.12 skriver ut de f
 
 ## Diagram – Visuell översikt
 
-![Diagram som visar processen för get computed css i Java](https://example.com/diagram-get-computed-css.png "Diagram som visar processen för get computed css i Java")
-
 *Bilden illustrerar flödet från att ladda en HTML‑sträng till att extrahera beräknade CSS‑värden.*
 
 ## Slutsats

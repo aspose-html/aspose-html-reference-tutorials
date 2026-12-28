@@ -190,8 +190,6 @@ python convert_svg.py ./assets/logo.svg ./output/logo.png
 
 Sie sollten ein grünes Häkchen sehen und die PNG‑Datei erscheint in `./output`.  
 
-![SVG zu PNG Ausgabe](https://example.com/images/convert-svg-to-png.png "Ergebnis der SVG‑zu‑PNG‑Umwandlung")
-
 *Das obige Bild zeigt ein kleines Logo, das ursprünglich ein SVG war und jetzt als scharfes PNG gerastert ist.*
 
 ## Umgang mit Sonderfällen und häufigen Fallstricken

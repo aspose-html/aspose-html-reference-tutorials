@@ -40,8 +40,6 @@ In questa guida percorreremo una soluzione completa, end‑to‑end, che utilizz
 
 Nessun servizio esterno, nessun I/O su file, solo puro codice C# che puoi inserire in qualsiasi progetto console o ASP.NET.
 
-![Create HTML from string example](https://example.com/create-html-from-string.png "Create HTML from string example")
-
 *Testo alternativo immagine: Esempio di creazione HTML da stringa che mostra snippet di codice e output della console.*
 
 ## Prerequisiti

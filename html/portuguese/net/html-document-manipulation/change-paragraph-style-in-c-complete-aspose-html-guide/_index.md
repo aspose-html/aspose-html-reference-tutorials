@@ -259,8 +259,6 @@ Experimente, e verá como o Aspose.HTML pode ser flexível para qualquer tarefa 
 
 Bom código! 🚀
 
-![Styled paragraph example – change paragraph style](https://example.com/images/change-paragraph-style.png "change paragraph style example")
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais abaixo abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.

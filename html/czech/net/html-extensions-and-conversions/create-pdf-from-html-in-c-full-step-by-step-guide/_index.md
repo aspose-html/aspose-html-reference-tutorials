@@ -139,8 +139,6 @@ dotnet run
 
 Pokud je vše správně nastaveno, uvidíte potvrzovací zprávu v konzoli a v téže složce se objeví nový **output.pdf**.
 
-![Příklad vytvoření PDF z HTML](https://example.com/create-pdf-from-html.png "Vytvoření PDF z HTML v C#")
-
 *Text alternativního obrázku: „snímek obrazovky příkladu vytvoření pdf z html zobrazující soubor output.pdf“*  
 
 > **Pozor:** Pokud získáte `FileNotFoundException`, zkontrolujte oddělovače cest (`\` vs `/`) a že **YOUR_DIRECTORY** skutečně existuje. Relativní cesty mohou být záludné, když pracovní adresář není kořen projektu.

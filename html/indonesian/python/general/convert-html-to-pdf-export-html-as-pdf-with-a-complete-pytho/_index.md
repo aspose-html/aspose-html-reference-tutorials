@@ -151,8 +151,6 @@ Buka `output.pdf` yang dihasilkan dengan penampil PDF apa pun. Anda harus meliha
 * Gambar ditampilkan dengan benar, diambil dari folder `pdf_resources`
 * Tata letak identik dengan halaman HTML asli (termasuk margin, header, dan footer)
 
-![convert html to pdf result example](https://example.com/images/pdf-screenshot.png "Result of converting HTML to PDF using Python")
-
 *Alt text:* *convert html to pdf result example* – menunjukkan output PDF di sebelah HTML asli.
 
 ---

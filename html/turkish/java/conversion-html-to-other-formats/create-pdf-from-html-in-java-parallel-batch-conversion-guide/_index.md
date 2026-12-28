@@ -230,8 +230,6 @@ Her dönüşüm tüm HTML belgesini belleğe yükler. Yüzlerce megabaytlık dev
 
 ## Görsel Özet
 
-![HTML dosyaları → ThreadPool → Aspose Dönüşümü → PDF dosyaları](https://example.com/diagram.png "HTML'den PDF oluşturma iş akışı")
-
 *Resim alt metni:* **HTML'den PDF oluşturma iş akışı**
 
 ---

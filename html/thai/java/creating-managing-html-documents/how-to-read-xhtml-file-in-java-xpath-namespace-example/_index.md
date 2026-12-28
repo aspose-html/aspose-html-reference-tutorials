@@ -243,5 +243,3 @@ System.out.println(resolved);
 - **เพิ่ม unit test** ด้วย JUnit เพื่อตรวจสอบว่า XPath expression ของคุณคืนจำนวนลิงก์ที่คาดไว้.
 
 ขอให้เขียนโค้ดอย่างสนุกสนานและอย่าให้ namespace ชะลอคุณ!
-
-![แผนภาพแสดงวิธีที่โปรแกรม Java อ่านไฟล์ XHTML, ใช้ XPath ที่รับรู้ namespace, และพิมพ์ค่า href – วิธีอ่านไฟล์ xhtml](https://example.com/images/xhtml-read-diagram.png "วิธีอ่านไฟล์ xhtml")

@@ -62,8 +62,6 @@ Không cần dịch vụ bên ngoài—chỉ cần thư viện chuẩn và gói 
 
 ---
 
-![Ảnh chụp màn hình cho thấy script Python trích xuất icon – cách trích xuất icon](https://example.com/images/extract-icons-python.png "cách trích xuất icon")
-
 *Văn bản alt hình ảnh: "cách trích xuất icon bằng script Python"*
 
 ## Yêu Cầu Trước

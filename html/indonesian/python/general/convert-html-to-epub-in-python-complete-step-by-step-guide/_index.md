@@ -51,8 +51,6 @@ Pernah bertanya-tanya bagaimana cara **mengonversi HTML ke EPUB** tanpa membuat 
 
 Pada akhir panduan, Anda akan memiliki skrip siap‑jalankan yang mengambil satu file `sample.html` dan menghasilkan baik `sample.epub` maupun `sample.mhtml`. Tidak ada misteri, hanya kode yang jelas dan penjelasan.
 
-![Diagram alur konversi](https://example.com/images/convert-html-epub.png "Diagram yang menunjukkan alur kerja mengonversi html ke epub")
-
 ## Apa yang Akan Anda Bangun
 
 - **Muat file HTML di Python** menggunakan modul bawaan `pathlib` dan `io`.  

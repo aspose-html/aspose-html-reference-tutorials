@@ -164,8 +164,6 @@ Chú ý cách `<div class="greeting">` xuất hiện vừa như phần thay th�
 
 ## Tổng Quan Hình Ảnh
 
-![ví dụ cách thêm node con](https://example.com/append-child-diagram.png "Sơ đồ minh họa cách một div mới được thêm vào body và thay thế một phần tử cũ"){: alt="ví dụ cách thêm node con"}
-
 Hình minh họa trên liên kết mỗi đoạn mã với cây DOM kết quả, giúp bạn dễ dàng nhận ra nơi các node được chèn, thay thế hoặc xóa.
 
 ## Các Câu Hỏi Thường Gặp & Trường Hợp Cạnh

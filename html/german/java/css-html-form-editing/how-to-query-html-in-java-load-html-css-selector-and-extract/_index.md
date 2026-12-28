@@ -178,8 +178,6 @@ Falls die Zähler null sind, überprüfen Sie Ihre Selektor‑Syntax und den tat
 
 ## Bonus: Visueller Überblick (Bild)
 
-![Diagramm, wie man HTML abfragt, zeigt Laden → CSS‑Selektor → XPath‑Extraktion](https://example.com/images/query-html-diagram.png "how to query html diagram")
-
 *Alt‑Text enthält das Haupt‑Keyword und erfüllt damit SEO‑Anforderungen für Bilder.*
 
 ---

@@ -128,8 +128,6 @@ Dosyayı herhangi bir PDF görüntüleyicide—Adobe Reader, Foxit veya bir tara
 
 ## Görsel Genel Bakış
 
-![HTML'den PDF oluşturma iş akışını gösteren diyagram – HTML'yi yükle, render'ı yapılandır, PDF olarak kaydet](https://example.com/images/pdf-from-html-workflow.png)
-
 *Alt metin:* **HTML'den PDF oluşturma iş akışı diyagramı**
 
 ## Özet

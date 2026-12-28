@@ -46,8 +46,6 @@ If you already have those, great—let’s move on. If not, just add the followi
 
 > **Pro tip:** Aspose offers a free trial license; you can replace the commercial key later without changing any code.
 
-![How to set offset in HTML to Markdown conversion](https://example.com/placeholder-image.png "how to set offset")
-
 ## How to Set Offset in the Conversion Process
 
 The **primary** place you control heading levels is the `MarkdownSaveOptions` object. Its `setHeadingLevelOffset(int)` method lets you shift every heading up or down by a given amount. Want all `<h1>` tags to become `##` in Markdown? Pass `1` as the offset.

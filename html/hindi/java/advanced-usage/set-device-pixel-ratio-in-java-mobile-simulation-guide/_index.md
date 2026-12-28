@@ -130,8 +130,6 @@ Header background: rgb(255, 255, 255)
 
 ## दृश्य अवलोकन
 
-![डायग्राम जो दिखाता है कि कैसे set device pixel ratio, custom user agent, और viewport Aspose.HTML सैंडबॉक्स के अंदर मिलकर मोबाइल डिवाइस को सिमुलेट करते हैं](https://example.com/images/sandbox-diagram.png)
-
 *इमेज का alt टेक्स्ट मुख्य कीवर्ड शामिल करता है, जो सर्च क्रॉलर्स और स्क्रीन रीडर्स दोनों की मदद करता है।*
 
 ## सामान्य समस्याएँ और उन्हें कैसे टालें

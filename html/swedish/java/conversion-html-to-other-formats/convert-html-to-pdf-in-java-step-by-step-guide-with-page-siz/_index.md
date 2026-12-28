@@ -252,7 +252,6 @@ Aspose.HTML löser relativa URL:er baserat på platsen för HTML‑filen. Om `in
 
 ## Visuell sammanfattning
 
-![exempel på konvertera html till pdf](https://example.com/images/convert-html-to-pdf.png "exempel på konvertera html till pdf")
 [exempel på konvertera html till pdf](https://example.com/images/convert-html-to-pdf.png "exempel på konvertera html till pdf")
 
 *Bilden visar en sida‑vid‑sida‑vy av den ursprungliga HTML‑koden och den genererade PDF‑filen.*

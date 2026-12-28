@@ -221,5 +221,3 @@ public class SandboxRenderTutorial {
 - Исследуйте другие форматы экспорта, такие как JPEG или PDF, заменив `SaveFormat.PNG` на `SaveFormat.JPEG` или `SaveFormat.PDF`.
 
 Не стесняйтесь менять код, делиться результатами или задавать вопросы в комментариях. Приятного рендеринга!  
-
-![Скриншот отрендеренного HTML, сохранённого как PNG](https://example.com/placeholder.png "пример сохранения html‑страницы как png")

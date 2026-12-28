@@ -207,8 +207,6 @@ Masz teraz kompletną, gotową do produkcji rozwiązanie do **convert HTML to PD
 
 Następnie zapoznaj się z powiązanymi tematami, takimi jak **converting HTML document to PDF with custom headers/footers**, **embedding PDFs into email attachments**, lub **using Aspose.HTML’s HTML‑to‑DOCX capabilities**. Eksperymentuj z różnymi układami CSS, dużymi tabelami danych i dynamicznymi wykresami, aby zobaczyć, jak konwerter zachowuje wierność w różnych rodzajach treści. Szczęśliwego kodowania!  
 
-![przykład konwersji html do pdf](https://example.com/convert-html-to-pdf.png){alt="przykład konwersji html do pdf"}
-
 ## Co powinieneś się nauczyć dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.

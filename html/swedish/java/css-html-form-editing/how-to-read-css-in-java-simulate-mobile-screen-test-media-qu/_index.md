@@ -184,8 +184,6 @@ Skapa en ny `SandboxConfiguration` med ett annat `setDevicePixelRatio()`‑värd
 
 ## Visuell referens
 
-![hur man läser css i en sandbox‑simulation](https://example.com/images/css-read-sandbox.png "hur man läser css i en sandbox‑simulation")
-
 *Skärmdumpen visar konsolutdata efter att ha kört handledningskoden.*
 
 ---

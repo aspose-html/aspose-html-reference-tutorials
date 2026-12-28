@@ -48,8 +48,6 @@ url: /ar/python/general/how-to-download-icons-with-python-complete-guide/
 
 هل لديك كل ذلك؟ رائع—لنبدأ.
 
-![مثال على كيفية تحميل الأيقونات](https://example.com/placeholder.png "مثال على كيفية تحميل الأيقونات")
-
 ---
 
 ## الخطوة 1: تحميل مستند HTML في بايثون  

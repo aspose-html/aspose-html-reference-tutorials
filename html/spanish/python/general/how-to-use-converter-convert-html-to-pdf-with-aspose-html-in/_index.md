@@ -171,8 +171,6 @@ for html_file in source_dir.glob("*.html"):
 
 ## Imagen: Diagrama de cómo usar el convertidor
 
-![diagrama de ejemplo de how to use converter](https://example.com/images/how-to-use-converter.png "how to use converter")
-
 *Texto alternativo:* **how to use converter** – flujo visual desde cargar HTML hasta guardar PDF.
 
 ## Preguntas frecuentes respondidas

@@ -51,8 +51,6 @@ url: /el/java/conversion-html-to-various-image-formats/how-to-convert-svg-to-avi
 
 Αυτό είναι όλο. Χωρίς επιπλέον εγγενείς εξαρτήσεις, χωρίς εργαλεία γραμμής εντολών, μόνο καθαρή Java.
 
-![παράδειγμα μετατροπής svg σε avif](https://example.com/placeholder.png "Εικονογράφηση της διαδικασίας μετατροπής SVG σε AVIF – πώς να μετατρέψετε svg σε avif")
-
 ## Βήμα 1: Ρύθμιση του Έργου και Προσθήκη Aspose.HTML
 
 Πρώτα απ' όλα, δημιουργήστε ένα νέο Maven (ή Gradle) έργο. Προσθέστε την εξάρτηση Aspose.HTML στο **pom.xml** σας:

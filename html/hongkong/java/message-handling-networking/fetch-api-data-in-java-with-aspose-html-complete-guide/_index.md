@@ -101,8 +101,6 @@ url: /zh-hant/java/message-handling-networking/fetch-api-data-in-java-with-aspos
 
 將此檔案儲存於可存取的位置，例如 `C:/temp/async-page.html`。路徑會在 Java 程式中使用。
 
-![fetch api data example](https://example.com/fetch-api-data.png "fetch api data example")
-
 *圖片說明：fetch api data example，顯示 GitHub 星星數的主控台輸出。*
 
 ## 步驟 2：在 Java 中載入 HTML 文件

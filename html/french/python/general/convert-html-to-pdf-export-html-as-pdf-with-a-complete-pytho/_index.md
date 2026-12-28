@@ -150,8 +150,6 @@ Ouvrez le `output.pdf` généré avec n'importe quel lecteur PDF. Vous devriez v
 * Images affichées correctement, provenant du dossier `pdf_resources`
 * Mise en page identique à la page HTML originale (marges, en-têtes et pieds de page inclus)
 
-![exemple de résultat de conversion html en pdf](https://example.com/images/pdf-screenshot.png "Résultat de la conversion de HTML en PDF avec Python")
-
 *Texte alternatif :* *exemple de résultat de conversion html en pdf* – montre la sortie PDF à côté du HTML original.
 
 ---

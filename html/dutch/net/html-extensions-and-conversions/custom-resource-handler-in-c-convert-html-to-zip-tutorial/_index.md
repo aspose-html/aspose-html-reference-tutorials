@@ -219,5 +219,3 @@ Klaar voor de volgende stap? Probeer CSS en afbeeldingen in je HTML in te sluite
 --- 
 
 *Afbeelding die de stroom van een custom resource handler die HTML naar een ZIP‑bestand omzet illustreert.*
-
-![custom resource handler workflow](https://example.com/placeholder-image.png "custom resource handler workflow")

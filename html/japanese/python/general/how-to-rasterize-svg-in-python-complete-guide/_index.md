@@ -74,8 +74,6 @@ url: /ja/python/general/how-to-rasterize-svg-in-python-complete-guide/
 
 以上です。重い画像処理スイートや外部CLIツールは不要です。Python と 1 つのパッケージだけで完結します。
 
-![PythonでSVGをラスター化する方法 – 変換プロセスの図](https://example.com/placeholder-image.png "PythonでSVGをラスター化する方法 – 変換プロセスの図")
-
 ## ステップ 1: Aspose.HTML のインストールとインポート
 
 まずはライブラリをマシンにインストールし、使用するクラスをインポートしましょう。

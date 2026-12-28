@@ -164,8 +164,6 @@ Perhatikan bagaimana `<div class="greeting">` muncul baik sebagai pengganti `#ol
 
 ## Gambaran Visual
 
-![contoh cara menambahkan child](https://example.com/append-child-diagram.png "Diagram yang menunjukkan bagaimana div baru ditambahkan ke body dan menggantikan elemen lama"){: alt="contoh cara menambahkan child"}
-
 Ilustrasi di atas memetakan setiap segmen kode ke pohon DOM yang dihasilkan, memudahkan melihat di mana node disisipkan, diganti, atau dihapus.
 
 ## Pertanyaan Umum & Kasus Tepi

@@ -130,8 +130,6 @@ Verwendet die Seite für mobile Geräte einen dunklen Header, wird die Ausgabe d
 
 ## Visueller Überblick
 
-![Diagramm, das zeigt, wie set device pixel ratio, custom user agent und Viewport innerhalb der Aspose.HTML‑Sandbox kombiniert werden, um ein mobiles Gerät zu simulieren](https://example.com/images/sandbox-diagram.png)
-
 *Der Alt‑Text des Bildes enthält das Haupt‑Keyword und hilft sowohl Suchmaschinen‑Crawlern als auch Bildschirmlesern.*
 
 ## Häufige Stolperfallen und wie man sie vermeidet

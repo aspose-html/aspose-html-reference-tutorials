@@ -284,8 +284,6 @@ Prêt pour le prochain défi ? Essayez de rendre une capture d’écran plein 
 
 Si vous rencontrez un problème ou avez un cas d’utilisation intéressant à partager, laissez un commentaire ci‑dessous. Bon codage !  
 
-![exemple de sortie de conversion HTML en image](https://example.com/placeholder-output.png "exemple de sortie de conversion HTML en image")
-
 ## Tutoriels associés
 
 - [HTML en PNG Java - Convertir HTML en PNG avec Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)

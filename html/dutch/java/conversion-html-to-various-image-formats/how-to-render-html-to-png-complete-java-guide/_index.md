@@ -180,8 +180,6 @@ Je ziet het console‑bericht dat succes bevestigt, en de PNG zal staan waar je 
 
 ## Verwacht resultaat screenshot
 
-![hoe html te renderen resultaat](https://example.com/output-screenshot.png "Screenshot van het gerenderde PNG‑bestand – hoe html te renderen")
-
 *De bovenstaande afbeelding toont een typische output bij het renderen van een eenvoudige HTML‑pagina.*
 
 ## Samenvatting – wat we hebben behandeld

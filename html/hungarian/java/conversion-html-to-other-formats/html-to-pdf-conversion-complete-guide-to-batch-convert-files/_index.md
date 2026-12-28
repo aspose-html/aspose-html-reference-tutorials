@@ -235,8 +235,6 @@ Az Aspose.HTML alapértelmezés szerint diagnosztikai üzeneteket ír a konzolra
 
 ## Vizuális áttekintés
 
-![html to pdf konvertálás köteg diagram](https://example.com/batch-diagram.png "Diagram, amely bemutatja, hogyan sorba állíthatók és dolgozhatók fel együtt a html to pdf conversion, svg to png conversion és epub to docx conversion")
-
 *Kép alternatív szövege:* **html to pdf konvertálás** köteg diagram, amely több fájltípust mutat be egy futtatás során.
 
 ---

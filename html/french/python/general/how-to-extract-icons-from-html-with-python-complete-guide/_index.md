@@ -63,8 +63,6 @@ Aucun service externe requis—seulement la bibliothèque standard et le populai
 
 ---
 
-![Capture d’écran montrant le script Python extrayant des icônes – comment extraire des icônes](https://example.com/images/extract-icons-python.png "comment extraire des icônes")
-
 *Texte alternatif de l’image : « comment extraire des icônes à l’aide d’un script Python »*
 
 ## Prérequis

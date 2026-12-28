@@ -171,8 +171,6 @@ public class JsDomManipulation {
 
 เมื่อคุณเปิด `table.png` คุณควรเห็นอย่างนี้:
 
-![ตัวอย่างผลลัพธ์การแปลง html เป็น png](https://example.com/assets/table.png "convert html to png – ตารางที่เรนเดอร์")
-
 ภาพแสดงตาราง 5 แถวพร้อมรูปแบบ “Row 1 – Odd” … “Row 5 – Odd” มีเส้นขอบบางและการเว้นระยะ
 
 ## ปัญหาที่พบบ่อยและวิธีหลีกเลี่ยง

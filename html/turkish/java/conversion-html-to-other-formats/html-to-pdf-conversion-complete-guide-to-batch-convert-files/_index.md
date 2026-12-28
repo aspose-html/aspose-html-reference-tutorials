@@ -235,8 +235,6 @@ Aspose.HTML varsayılan olarak tanılayıcı mesajları konsola yazar. `java.uti
 
 ## Görsel Genel Bakış
 
-![html to pdf conversion toplu diyagramı](https://example.com/batch-diagram.png "html to pdf conversion, svg to png conversion ve epub to docx conversion nasıl sıraya konulup birlikte işlendiğini gösteren diyagram")
-
 *Görsel alt metni:* **html to pdf conversion** toplu diyagramı, bir çalıştırmada işlenen birden fazla dosya tipini gösterir.
 
 ---

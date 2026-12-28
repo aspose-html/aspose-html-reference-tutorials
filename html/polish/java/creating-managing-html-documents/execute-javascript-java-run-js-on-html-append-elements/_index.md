@@ -195,8 +195,6 @@ Jeśli potrzebujesz obliczeń układu CSS lub rzeczywistego renderowania, nadal 
 
 ## Przegląd wizualny
 
-![Diagram przepływu Execute JavaScript Java](https://example.com/execute-js-java.png "Diagram Execute JavaScript Java pokazujący ładowanie dokumentu → silnik skryptu → modyfikację DOM → wynik")
-
 *Tekst alternatywny obrazu:* *diagram execute javascript java ilustrujący kroki uruchomienia JavaScript na HTML i dodania elementu do ciała.*
 
 ## Zakończenie

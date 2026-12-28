@@ -144,8 +144,6 @@ htmlDoc.Save(outputPath);
 
 任意のブラウザで `styled.html` を開きます。特定の CSS で上書きされない限り、すべてのテキストが **太字かつ斜体** で表示されるはずです。`h1` 用にルールを追加した場合は、見出しだけが結合スタイルで表示されます。
 
-![HTMLスタイル設定例](https://example.com/placeholder.png "HTMLスタイル設定例")
-
 *画像の alt テキストは SEO の主要キーワードを含んでいます。*
 
 ---

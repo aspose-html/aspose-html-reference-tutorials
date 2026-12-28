@@ -58,8 +58,6 @@ La bonne nouvelle, c’est qu’Aspose.HTML pour Java rend tout le processus sim
 
 ---
 
-![Exemple de conversion d’une page web en pdf](https://example.com/images/convert-webpage-to-pdf.png "Illustration de la conversion d’une page web en PDF avec Aspose.HTML en Java")
-
 ## Étape 1 – Configurer un sandbox de rendu (Mot‑clé principal en action)
 
 Lorsque vous convertissez une page web en direct, le moteur de rendu doit connaître les dimensions du viewport, le ratio de pixels du dispositif et d’autres détails d’environnement. Sans sandbox, vous pourriez obtenir du contenu tronqué ou des images manquantes.

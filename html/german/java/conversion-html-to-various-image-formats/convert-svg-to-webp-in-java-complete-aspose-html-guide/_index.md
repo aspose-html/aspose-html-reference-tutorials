@@ -40,8 +40,6 @@ Das war’s – keine zusätzlichen Bildverarbeitungs‑Tools, keine nativen Bin
 
 ---
 
-![SVG zu WebP Beispiel](https://example.com/placeholder.png "SVG zu WebP Beispiel")
-
 *Das obige Bild veranschaulicht eine typische SVG → WebP Konvertierungspipeline.*
 
 ## Schritt 1: Aspose.HTML zu Ihrem Build hinzufügen

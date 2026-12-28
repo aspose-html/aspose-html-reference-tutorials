@@ -195,5 +195,3 @@ A: Το GIF είναι εγγενώς lossy όσον αφορά το βάθος 
 Τι θα κάνετε στη συνέχεια; Δοκιμάστε να μετατρέψετε μια σειρά από SVG εικονίδια σε GIF thumbnail, πειραματιστείτε με διαφορετικές ρυθμίσεις `ConversionOptions`, ή εξερευνήστε εξαγωγή σε άλλες raster μορφές όπως PNG ή JPEG. Ό,τι και αν επιλέξετε, έχετε μια σταθερή βάση για μετατροπές vector‑to‑raster σε Java.
 
 Αν αντιμετωπίσατε προβλήματα ή έχετε ιδέες για επεκτάσεις, αφήστε ένα σχόλιο παρακάτω. Καλή προγραμματιστική και απολαύστε τη μετατροπή των ζωντανών SVG σε GIF έτοιμα για κοινή χρήση! 
-
-![create gif from svg example](https://example.com/images/create-gif-from-svg.png "Illustration of SVG animation being converted to GIF")

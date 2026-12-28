@@ -198,8 +198,6 @@ Uvidíte zprávu v konzoli potvrzující úspěch a PNG bude umístěno tam, kam
 
 ## Očekávaný výsledek – screenshot
 
-![výsledek renderování html](https://example.com/output-screenshot.png "Snímek obrazovky vykresleného PNG souboru – jak renderovat html")
-
 *Obrázek výše ukazuje typický výstup při renderování jednoduché HTML stránky.*
 
 ---

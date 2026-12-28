@@ -258,8 +258,6 @@ Bereit zum Experimentieren? Ersetzen Sie den CSS‑Selektor durch `section artic
 
 Wenn Ihnen dieser Leitfaden geholfen hat, teilen Sie ihn gern, geben Sie dem Repository einen Stern oder hinterlassen Sie einen Kommentar mit Ihren eigenen Anwendungsfällen. Viel Spaß beim Coden!
 
-![how to use css example diagram](https://example.com/diagram.png "how to use css example")
-
 ---
 
 ## Was sollten Sie als Nächstes lernen?

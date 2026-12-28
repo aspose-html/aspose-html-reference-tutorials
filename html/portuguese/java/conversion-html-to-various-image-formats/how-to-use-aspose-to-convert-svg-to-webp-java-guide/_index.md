@@ -201,5 +201,3 @@ Agora você tem uma solução completa, de ponta a ponta, para **como usar aspos
 Sinta‑se à vontade para experimentar: teste diferentes níveis de qualidade, incorpore a conversão em um serviço web ou encadeie‑a com outros recursos do Aspose.HTML, como geração de PDF. Se surgir alguma dúvida, os fóruns da Aspose e a documentação da API são ótimos lugares para aprofundar.
 
 Boa codificação e aproveite as imagens menores e mais rápidas que você passará a servir!
-
-![fluxo de conversão usando aspose](https://example.com/images/aspose-conversion-flow.png "fluxo de conversão usando aspose")

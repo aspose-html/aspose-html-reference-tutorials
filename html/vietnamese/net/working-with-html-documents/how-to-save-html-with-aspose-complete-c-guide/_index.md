@@ -235,8 +235,6 @@ Chạy nó, và bạn sẽ thấy toàn bộ gói HTML được in ra console. T
 
 ## Hình Minh Họa
 
-![cách lưu html ví dụ](https://example.com/placeholder-image.png)
-
 *Alt text:* **cách lưu html ví dụ** – minh họa stream bộ nhớ chứa HTML + tài nguyên.
 
 ---

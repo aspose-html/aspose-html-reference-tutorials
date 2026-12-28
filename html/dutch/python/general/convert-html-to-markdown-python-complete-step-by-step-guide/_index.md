@@ -67,8 +67,6 @@ Voordat we beginnen, zorg dat je het volgende hebt:
 
 Dat is alles. Geen extra pip‑pakketten, geen ingewikkelde command‑line‑flags. Laten we beginnen.
 
-![convert html to markdown python example](https://example.com/image.png "convert html to markdown python example")
-
 ## convert html to markdown python – Setting Up the Environment
 
 Allereerst: installeer het Aspose.HTML‑pakket. Open een terminal en voer uit:

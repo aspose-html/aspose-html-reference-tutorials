@@ -230,8 +230,6 @@ Cada conversión carga todo el documento HTML en memoria. Si trabajas con págin
 
 ## Visión general visual
 
-![Diagrama que muestra archivos HTML → ThreadPool → Conversión Aspose → archivos PDF](https://example.com/diagram.png "flujo de crear pdf a partir de html")
-
 *Texto alternativo de la imagen:* **flujo de crear pdf a partir de html**
 
 ---

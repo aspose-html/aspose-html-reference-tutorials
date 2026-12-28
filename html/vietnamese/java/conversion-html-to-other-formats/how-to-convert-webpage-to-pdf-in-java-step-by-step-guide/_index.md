@@ -58,8 +58,6 @@ Tin tốt là Aspose.HTML cho Java làm cho toàn bộ quá trình trở nên d�
 
 ---
 
-![How to convert webpage to pdf example](https://example.com/images/convert-webpage-to-pdf.png "Illustration of converting a webpage to PDF using Aspose.HTML in Java")
-
 ## Bước 1 – Thiết Lập Sandbox Render (Từ Khóa Chính Đang Hoạt Động)
 
 Khi bạn chuyển đổi một trang web thực, engine render cần biết kích thước viewport, tỷ lệ pixel thiết bị và các chi tiết môi trường khác. Nếu không có sandbox, bạn có thể gặp nội dung bị cắt hoặc hình ảnh thiếu.

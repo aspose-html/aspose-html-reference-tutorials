@@ -63,8 +63,6 @@ Nenhum serviço externo necessário — apenas a biblioteca padrão e o popular 
 
 ---
 
-![Captura de tela mostrando script Python extraindo ícones – como extrair ícones](https://example.com/images/extract-icons-python.png "como extrair ícones")
-
 *Texto alternativo da imagem: "como extrair ícones usando um script Python"*
 
 ## Pré-requisitos

@@ -200,8 +200,6 @@ Acesse‑os como um dicionário: `header['class']` ou `header['href']`. Se o atr
 
 ## Resumo Visual
 
-![exemplo de como carregar html](https://example.com/placeholder-image.png "exemplo de como carregar html")
-
 *Texto alternativo:* exemplo de como carregar html – um diagrama mostrando o fluxo da leitura do arquivo à extração de texto.
 
 ## Recapitulação

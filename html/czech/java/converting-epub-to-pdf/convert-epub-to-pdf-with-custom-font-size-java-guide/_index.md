@@ -158,8 +158,6 @@ A: Zabalte kód do smyčky, měňte vstupní/výstupní cesty při každé itera
 
 ## 🎨 Přehled vizuálu
 
-![Převod EPUB na PDF s větší základní velikostí písma – Java ilustrace](https://example.com/convert-epub-to-pdf-diagram.png "převod epub na pdf")
-
 *Diagram ukazuje tok: načíst EPUB → vložit CSS → převést → PDF se zvětšeným písmem.*
 
 ## Další kroky a související témata

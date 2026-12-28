@@ -35,8 +35,6 @@ Mindent lefedünk, amire szükséged van – nincs külső dokumentáció, csak 
 
 ---
 
-![java multithreading tutorial diagram showing a thread pool feeding tasks](https://example.com/images/java-multithreading-tutorial.png "java multithreading tutorial diagram")
-
 ## java multithreading tutorial – Fixed Thread Pool beállítása
 
 A **fixed thread pool** korlátozza a párhuzamosan futó szálak számát, megakadályozva, hogy az alkalmazás túl sok OS szálat hozzon létre és kimerítse az erőforrásokat. Itt egy négy munkásos pool-t hozunk létre:

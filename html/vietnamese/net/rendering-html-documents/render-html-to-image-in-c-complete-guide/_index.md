@@ -83,8 +83,6 @@ Trong tutorial này, chúng ta sẽ đi qua một cách đơn giản, sẵn sàn
 - Tham chiếu tới thư viện render HTML bạn đang dùng (ví dụ: **HtmlRenderer**, **HtmlAgilityPack**, hoặc bất kỳ thư viện nào cung cấp `HtmlRenderer.Render`).  
 - Một instance `HtmlDocument` đã tồn tại (giả sử nó đã được tải từ file hoặc chuỗi).
 
-![Render HTML to image example](https://example.com/render-html-to-image.png "Render HTML to image example – a clean PNG snapshot of a styled web page")
-
 ## Step 1 – Configure Image Rendering Options (Antialiasing)
 
 ### Why antialiasing matters

@@ -83,8 +83,6 @@ url: /hi/net/rendering-html-documents/render-html-to-image-in-c-complete-guide/
 - वह HTML रेंडरिंग लाइब्रेरी जिसका आप उपयोग कर रहे हैं उसका रेफ़रेंस (जैसे **HtmlRenderer**, **HtmlAgilityPack**, या कोई भी लाइब्रेरी जो `HtmlRenderer.Render` एक्सपोज़ करती है)।  
 - एक मौजूदा `HtmlDocument` इंस्टेंस (हम मानेंगे कि यह पहले से फ़ाइल या स्ट्रिंग से लोड हो चुका है)।
 
-![Render HTML to image example](https://example.com/render-html-to-image.png "Render HTML to image example – a clean PNG snapshot of a styled web page")
-
 ## चरण 1 – इमेज रेंडरिंग विकल्प कॉन्फ़िगर करें (Antialiasing)
 
 ### एंटी‑एलियासिंग क्यों महत्वपूर्ण है

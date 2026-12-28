@@ -37,8 +37,6 @@ HTML 문서에서 특정 요소를 가져와야 할 때, Java에서 querySelecto
 
 Aspose.HTML에 대한 사전 경험은 필요하지 않습니다—기본적인 Java 환경과 테스트용 HTML 파일만 있으면 됩니다.
 
-![how to use querySelectorAll in Java example](https://example.com/images/queryselectorall-java.png "how to use querySelectorAll in Java")
-
 ---
 
 ## 필요한 준비물

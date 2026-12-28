@@ -142,8 +142,6 @@ File.WriteAllBytes("demo.png", pngStream.ToArray());
 
 Obtendrás un `demo.png` que se asemeja aproximadamente a:
 
-![ejemplo de salida de cómo renderizar html](https://example.com/assets/render-html-output.png "ejemplo de salida de cómo renderizar html")
-
 *Texto alternativo:* **ejemplo de salida de cómo renderizar html** – un pequeño bitmap que muestra el fragmento HTML renderizado.
 
 ---

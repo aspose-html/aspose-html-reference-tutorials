@@ -182,8 +182,6 @@ public class ConvertEpubToPdf {
 
 ## Οπτική σύνοψη
 
-![Διάγραμμα που απεικονίζει την ενσωμάτωση γραμματοσειρών κατά τη μετατροπή EPUB σε PDF conversion](https://example.com/diagram-embed-fonts.png "Πώς να ενσωματώσετε γραμματοσειρές")
-
 *Η παραπάνω εικόνα δείχνει τη ροή: EPUB → HTMLDocument → PdfSaveOptions (ενσωμάτωση γραμματοσειρών + περιθώρια) → Converter → PDF.*
 
 ---

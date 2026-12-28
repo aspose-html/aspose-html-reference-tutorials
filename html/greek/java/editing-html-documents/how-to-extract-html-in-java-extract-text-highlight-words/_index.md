@@ -42,8 +42,6 @@ url: /el/java/editing-html-documents/how-to-extract-html-in-java-extract-text-hi
 
 ---
 
-![διάγραμμα εξαγωγής html](https://example.com/placeholder.png "παράδειγμα εξαγωγής html")
-
 *Κείμενο εναλλακτικής εικόνας: παράδειγμα εξαγωγής html που δείχνει τη ροή εργασίας από τη φόρτωση έως την αποθήκευση.*
 
 ## Πώς να Εξάγετε HTML – Φόρτωση του Εγγράφου

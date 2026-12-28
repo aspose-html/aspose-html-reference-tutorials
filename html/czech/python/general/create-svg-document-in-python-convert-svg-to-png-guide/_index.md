@@ -196,8 +196,6 @@ Dále můžete zkoumat pokročilejší funkce, jako je přidávání textových 
 
 Máte podivný SVG, se kterým máte problémy? Zanechte komentář a společně to vyřešíme. Šťastné kódování a užívejte si převod vektorů na ostré PNG!
 
-![Diagram zobrazující workflow vytvoření SVG dokumentu](https://example.com/images/svg-to-png-workflow.png "Diagram zobrazující workflow vytvoření SVG dokumentu")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.

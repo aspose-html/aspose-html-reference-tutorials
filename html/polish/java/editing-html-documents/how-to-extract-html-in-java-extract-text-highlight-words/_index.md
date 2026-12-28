@@ -42,8 +42,6 @@ Wymagania wstępne? Wystarczy aktualny JDK (8 lub nowszy) oraz biblioteka Aspo
 
 ---
 
-![how to extract html diagram](https://example.com/placeholder.png "how to extract html example")
-
 *Tekst alternatywny obrazu: przykład jak wyodrębnić html pokazujący przepływ pracy od ładowania do zapisu.*
 
 ## Jak wyodrębnić HTML – Ładowanie dokumentu

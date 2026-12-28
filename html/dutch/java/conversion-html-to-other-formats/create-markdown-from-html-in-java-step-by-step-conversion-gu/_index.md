@@ -43,8 +43,6 @@ Het hebben van deze vereisten bespaart je later “klasse niet gevonden” hoofd
 
 ## Overzicht: Markdown maken van html met Aspose.HTML
 
-![Create markdown from html diagram](https://example.com/create-markdown-from-html.png "Diagram showing HTML input → Aspose.HTML converter → Markdown output")
-
 De afbeelding hierboven (alt‑tekst bevat het primaire zoekwoord) illustreert de stroom:
 
 1. **Lees het HTML‑bestand** van de schijf.

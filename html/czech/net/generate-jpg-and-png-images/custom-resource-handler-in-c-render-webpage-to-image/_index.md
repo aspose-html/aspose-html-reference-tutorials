@@ -71,8 +71,6 @@ V tomto návodu vás provedeme tvorbou **custom resource handler** v C#, nastave
 
 A to je vše. Žádné extra služby, žádné headless prohlížeče, jen čistý .NET kód.
 
-![Custom resource handler saving rendered resources](https://example.com/assets/custom-resource-handler.png "custom resource handler")
-
 ## Krok 1: Vytvořte **Custom Resource Handler**
 
 Prvním, co potřebujete, je třída dědící z `ResourceHandler`. Zde se děje kouzlo: každý obrázek, CSS soubor nebo font, který renderer požaduje, je směrován přes váš handler, a vy rozhodujete, kam jej uložit.

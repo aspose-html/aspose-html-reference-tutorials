@@ -35,8 +35,6 @@ url: /th/net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-c
 
 ไม่มีการพึ่งพาอื่น ๆ หากคุณมีโปรเจกต์อยู่แล้ว เพียงเพิ่มแพ็กเกจ NuGet แล้วคุณก็พร้อมใช้งาน.
 
-![ภาพหน้าจอแสดงข้อความตัวหนาและตัวเอียงรวมกันในเบราว์เซอร์ – combine bold and italic](https://example.com/combine-bold-italic.png)
-
 *ข้อความแทนภาพ: combine bold and italic*
 
 ## ขั้นตอน 1: โหลดส่วนย่อยของ HTML และสร้าง Document

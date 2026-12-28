@@ -48,8 +48,6 @@ Nếu bạn chưa thêm Aspose.HTML vào dự án, hãy chèn phụ thuộc Mave
 
 Bây giờ, chúng ta cùng bắt đầu.
 
-![how to read css screenshot](https://example.com/placeholder.png "how to read css in Java example")
-
 ## Cách đọc giá trị CSS trong Java
 
 ### Bước 1 – Tải tài liệu HTML (load html document java)

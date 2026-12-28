@@ -65,8 +65,6 @@ url: /hi/python/general/convert-html-to-markdown-python-complete-step-by-step-gu
 
 बस इतना ही। कोई अतिरिक्त pip पैकेज नहीं, कोई जटिल कमांड‑लाइन फ़्लैग नहीं। चलिए शुरू करते हैं।
 
-![convert html to markdown python example](https://example.com/image.png "convert html to markdown python example")
-
 ## convert html to markdown python – पर्यावरण सेटअप
 
 सबसे पहले: Aspose.HTML पैकेज इंस्टॉल करें। टर्मिनल खोलें और चलाएँ:

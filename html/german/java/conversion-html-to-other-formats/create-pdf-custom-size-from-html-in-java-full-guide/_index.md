@@ -183,8 +183,6 @@ Kompilieren Sie die Klasse, führen Sie sie aus und öffnen Sie `output.pdf`. Si
 ## Visuelle Referenz
 Unten ist ein schneller Screenshot des erzeugten PDFs (A5 Hochformat). Der Alt‑Text enthält bewusst das Haupt‑Keyword für SEO‑Zwecke.
 
-![Beispiel für benutzerdefinierte PDF‑Größe erstellen](https://example.com/images/create-pdf-custom-size.png "Beispiel für benutzerdefinierte PDF‑Größe erstellen")
-
 ## Zusammenfassung: Was wir erreicht haben
 Wir **haben ein Java‑Programm erstellt, das HTML zu PDF konvertiert**, explizit **eine benutzerdefinierte Seitengröße festlegt** und **die DPI erhöht** für ein schärferes Ergebnis. Die Lösung ist eigenständig, verwendet nur Aspose.HTML und kann in jedes Maven‑basierte Projekt integriert werden.
 

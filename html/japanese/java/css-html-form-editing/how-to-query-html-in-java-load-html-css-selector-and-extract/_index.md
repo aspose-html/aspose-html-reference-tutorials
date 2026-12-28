@@ -159,8 +159,6 @@ Heading 2: Chapter 2 – Getting Started
 
 ## ボーナス: ビジュアル概要 (画像)
 
-![ロード → CSSセレクタ → XPath抽出 を示す how to query html 図](https://example.com/images/query-html-diagram.png "how to query html 図")
-
 *Altテキストには主要キーワードが含まれており、画像のSEO要件を満たしています。*
 
 ## 結論

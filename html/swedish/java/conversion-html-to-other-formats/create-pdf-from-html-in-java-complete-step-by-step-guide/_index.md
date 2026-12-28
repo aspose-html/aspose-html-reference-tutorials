@@ -243,6 +243,4 @@ Ge det ett försök, experimentera med olika sidinställningar, och låt bibliot
 
 --- 
 
-![Create PDF from HTML diagram](https://example.com/images/create-pdf-from-html.png "Diagram som illustrerar flödet HTML → PDF‑konvertering – skapa pdf från html")
-
 *Bildtext: skapa pdf från html*

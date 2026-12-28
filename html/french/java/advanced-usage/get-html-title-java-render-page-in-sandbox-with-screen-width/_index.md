@@ -168,5 +168,3 @@ Selenium pilote un vrai navigateur, ce qui est lourd et plus difficile à sandbo
 Nous vous avons montré comment **get HTML title java** de manière fiable en créant un bac à sable qui **set screen width java**, en chargeant une page distante, puis en **extract page title java** avec un appel de méthode unique. L’exemple est complet, fonctionne immédiatement, et démontre pourquoi contrôler le viewport est essentiel pour des résultats déterministes.  
 
 Faites‑le tourner, ajustez les dimensions de l’écran, et observez comment les titres changent selon les points de rupture. Une fois à l’aise, étendez le modèle pour extraire les méta‑descriptions, les balises Open Graph, ou même des fragments DOM complets. Bon codage, et que vos titres soient toujours précis ! 
-
-![Exemple de sortie Get HTML title Java](https://example.com/images/get-html-title-java.png "Get HTML title Java – sortie console affichant le titre extrait")

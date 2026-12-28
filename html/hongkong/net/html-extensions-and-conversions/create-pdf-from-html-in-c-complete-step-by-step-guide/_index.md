@@ -126,8 +126,6 @@ Successfully saved PDF to: C:\MyDocs\Invoice.pdf
 
 ## 視覺概覽
 
-![顯示從 HTML 建立 PDF 工作流程的圖示 – 載入 HTML、設定渲染、儲存為 PDF](https://example.com/images/pdf-from-html-workflow.png)
-
 *Alt text:* **從 HTML 建立 PDF 工作流程圖**
 
 ## 總結

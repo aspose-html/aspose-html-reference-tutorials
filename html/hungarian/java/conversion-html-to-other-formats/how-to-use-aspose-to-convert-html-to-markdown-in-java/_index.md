@@ -172,8 +172,6 @@ A markdown önmagában nem hordoz CSS‑t, de az Aspose beágyazhat inline stíl
 
 ## Vizuális áttekintés
 
-![hogyan használjuk az aspose konverziós folyamat diagramját](https://example.com/images/aspose-html-to-md.png "hogyan használjuk az aspose konverziós folyamatot")
-
 *A kép alt szövege tartalmazza az elsődleges kulcsszót, ezzel megfelelve az SEO követelményeknek.*
 
 ---

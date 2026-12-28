@@ -33,8 +33,6 @@ url: /zh/net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-c
 
 没有其他依赖。如果你已经有项目，只需添加 NuGet 包即可开始使用。
 
-![在浏览器中显示合并粗体和斜体文本的截图 – combine bold and italic](https://example.com/combine-bold-italic.png)
-
 *图片替代文字：combine bold and italic*
 
 ## 步骤 1：加载 HTML 代码片段并创建文档

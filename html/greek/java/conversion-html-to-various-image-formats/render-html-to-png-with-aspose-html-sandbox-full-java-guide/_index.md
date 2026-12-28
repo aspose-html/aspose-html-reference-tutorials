@@ -197,8 +197,6 @@ renderingOptions.setOutputFile("output/example.jpeg");
 
 ## Οπτική Επιβεβαίωση  
 
-![render html to png output example](https://example.com/assets/rendered-example.png "render html to png output example")
-
 *Η παραπάνω εικόνα δείχνει το PNG που παράγεται από το απόσπασμα κώδικα, επιβεβαιώνοντας ότι η σελίδα αποδόθηκε ακριβώς όπως αναμενόταν.*
 
 ---

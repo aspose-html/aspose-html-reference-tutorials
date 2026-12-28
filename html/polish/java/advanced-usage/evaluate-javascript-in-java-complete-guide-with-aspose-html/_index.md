@@ -112,8 +112,6 @@ Na koniec demonstrujemy **ustawianie innerHTML JavaScript** poprzez wykonanie fr
 > **Czego się spodziewać:**  
 > Po wykonaniu `eval` w pamięci dokumentu `<body>` zawiera teraz `<p>Hello</p>`. Wyrażenie następnie odczytuje `document.body.textContent`, które silnik zwraca do Javy jako ciąg znaków. To pokazuje moc **uruchamiania JavaScript z Javy**, zachowując pełne bezpieczeństwo typów.
 
-![przykład oceny javascript w java](https://example.com/images/eval-js-in-java.png)
-
 *Tekst alternatywny obrazu: przykład oceny javascript w java — pokazuje konsolę Javy wypisującą wyniki*
 
 ## Typowe warianty i przypadki brzegowe

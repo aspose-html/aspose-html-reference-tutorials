@@ -204,8 +204,6 @@ Anda seharusnya melihat pesan ✅ setelah operasi selesai.
 
 ## Gambaran Visual
 
-![diagram tutorial htmlsaveoptions](https://example.com/diagram.png "diagram tutorial htmlsaveoptions")
-
 *Teks alt:* **diagram tutorial htmlsaveoptions** – menggambarkan alur dari memuat file HTML besar, menerapkan penanganan sumber daya, dan operasi penyimpanan streaming.
 
 ---

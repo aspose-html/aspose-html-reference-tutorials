@@ -195,8 +195,6 @@ try {
 
 ## Визуальный обзор
 
-![Схема рабочего процесса Execute JavaScript Java](https://example.com/execute-js-java.png "Схема Execute JavaScript Java, показывающая загрузку документа → движок скриптов → модификацию DOM → вывод")
-
 *Текст alt изображения:* *схема execute javascript java, иллюстрирующая шаги запуска JavaScript в HTML и добавления элемента в тело.*
 
 ## Заключение

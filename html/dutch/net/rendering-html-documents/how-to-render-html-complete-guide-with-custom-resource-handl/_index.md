@@ -136,8 +136,6 @@ File.WriteAllBytes("demo.png", pngStream.ToArray());
 
 You’ll get a `demo.png` that looks roughly like:
 
-![voorbeeld van hoe html te renderen output](https://example.com/assets/render-html-output.png "voorbeeld van hoe html te renderen output")
-
 *Alt‑tekst:* **voorbeeld van hoe html te renderen output** – een klein bitmap‑beeld dat de gerenderde HTML‑snippet toont.
 
 ## HTML naar Afbeelding Conversie – Veelvoorkomende Valkuilen & Tips

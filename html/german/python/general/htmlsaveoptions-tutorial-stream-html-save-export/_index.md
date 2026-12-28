@@ -203,8 +203,6 @@ Sie sollten die ✅‑Meldung sehen, sobald die Operation abgeschlossen ist.
 
 ## Visuelle Übersicht
 
-![htmlsaveoptions tutorial diagram](https://example.com/diagram.png "htmlsaveoptions tutorial")
-
 *Alt‑Text:* **htmlsaveoptions tutorial diagram** – veranschaulicht den Ablauf vom Laden einer großen HTML‑Datei, über die Ressourcen‑Verarbeitung bis hin zum Streaming‑Speichervorgang.
 
 ---

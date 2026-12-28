@@ -98,8 +98,6 @@ imageRenderer.Render();
 
 > **Mit látsz majd:** Ez a hívás után az `imageRenderer` egy bitmap reprezentációt tartalmaz a HTML‑ről. Megvizsgálhatod, módosíthatod, vagy közvetlenül egy stream‑be írhatod.
 
-![create html document c# example](https://example.com/assets/create-html-document-csharp.png "create html document c# example")
-
 *Az alt szöveg tartalmazza a fő kulcsszót a SEO‑hoz.*
 
 ## 5. lépés – Save rendered image  

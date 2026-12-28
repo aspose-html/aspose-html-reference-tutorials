@@ -72,8 +72,6 @@ Ao final você será capaz de responder “como converter html” em qualquer pr
 
 É só isso. Sem Docker, sem Chrome headless, sem acrobacias com PDF‑box.
 
-![Captura de tela do PDF gerado a partir do tutorial html para pdf](https://example.com/assets/html-to-pdf-result.png "visualização do resultado do tutorial html para pdf")
-
 ## Etapa 1 – Adicionar Aspose.HTML ao seu projeto
 
 Primeiro, informe ao Maven onde buscar as bibliotecas Aspose. Abra seu `pom.xml` e insira a seguinte dependência dentro do bloco `<dependencies>`:

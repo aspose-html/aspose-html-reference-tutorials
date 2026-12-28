@@ -301,7 +301,6 @@ Deneyin, kendi markdown varyasyonlarınızla oynayın ve oluşturulan PDF'lerin 
 
 *Kodlamanız keyifli olsun!*
 
-![pdf oluşturma örneği](https://example.com/images/pdf-generation-diagram.png "Markdown → HTML → PDF akışını gösteren diyagram")
 [pdf oluşturma örneği](https://example.com/images/pdf-generation-diagram.png "Markdown → HTML → PDF akışını gösteren diyagram")
 
 ## Sıkça Sorulan Sorular

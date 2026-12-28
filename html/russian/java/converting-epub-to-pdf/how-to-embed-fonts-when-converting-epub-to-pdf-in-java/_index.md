@@ -210,8 +210,6 @@ A: Бесплатная оценочная лицензия подходит д�
 
 Happy coding, and may your PDFs always look exactly as you intended! 
 
-![Как внедрять шрифты при конвертации PDF](https://example.com/images/embed-fonts.png "Как внедрять шрифты при конвертации PDF")
-
 ---
 
 **Last Updated:** 2026-04-12  

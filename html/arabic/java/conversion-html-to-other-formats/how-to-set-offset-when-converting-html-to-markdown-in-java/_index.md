@@ -46,8 +46,6 @@ url: /ar/java/conversion-html-to-other-formats/how-to-set-offset-when-converting
 
 > **نصيحة احترافية:** تقدم Aspose ترخيص تجريبي مجاني؛ يمكنك استبدال المفتاح التجاري لاحقًا دون تعديل أي كود.
 
-![How to set offset in HTML to Markdown conversion](https://example.com/placeholder-image.png "how to set offset")
-
 ## كيفية ضبط الإزاحة في عملية التحويل
 
 المكان **الأساسي** الذي تتحكم فيه بمستويات العناوين هو كائن `MarkdownSaveOptions`. طريقة `setHeadingLevelOffset(int)` تسمح لك بتحريك كل عنوان للأعلى أو للأسفل بمقدار معين. هل تريد أن تتحول جميع وسوم `<h1>` إلى `##` في Markdown؟ مرّر `1` كإزاحة.

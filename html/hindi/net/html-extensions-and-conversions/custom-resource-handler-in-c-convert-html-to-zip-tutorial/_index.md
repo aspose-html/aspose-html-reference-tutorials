@@ -232,5 +232,3 @@ public class HtmlZipController : ControllerBase
 --- 
 
 *कस्टम रिसोर्स हैंडलर को HTML को ZIP फ़ाइल में बदलते हुए दिखाने वाला चित्र।*
-
-![कस्टम रिसोर्स हैंडलर वर्कफ़्लो](https://example.com/placeholder-image.png "कस्टम रिसोर्स हैंडलर वर्कफ़्लो")

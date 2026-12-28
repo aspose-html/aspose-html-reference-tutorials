@@ -42,8 +42,6 @@ Tener estos requisitos previos evita dolores de cabeza como “No puedo encontra
 
 ## Visión general: Crear markdown a partir de html con Aspose.HTML
 
-![Crear markdown a partir de html diagrama](https://example.com/create-markdown-from-html.png "Diagrama que muestra Entrada HTML → Convertidor Aspose.HTML → Salida Markdown")
-
 La imagen anterior (el texto alternativo incluye la palabra clave principal) ilustra el flujo:
 
 1. **Leer el archivo HTML** desde el disco.

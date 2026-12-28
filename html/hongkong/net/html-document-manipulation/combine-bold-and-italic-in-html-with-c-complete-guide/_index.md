@@ -33,8 +33,6 @@ url: /zh-hant/net/html-document-manipulation/combine-bold-and-italic-in-html-wit
 
 除此之外不需要其他相依套件。若已有專案，只要加入 NuGet 套件即可直接使用。
 
-![Screenshot showing combined bold and italic text in a browser – combine bold and italic](https://example.com/combine-bold-italic.png)
-
 *圖片說明文字：combine bold and italic*
 
 ## 第 1 步：載入 HTML 片段並建立 Document

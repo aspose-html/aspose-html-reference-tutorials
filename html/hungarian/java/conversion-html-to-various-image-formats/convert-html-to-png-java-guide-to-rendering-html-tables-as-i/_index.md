@@ -173,8 +173,6 @@ public class JsDomManipulation {
 
 Amikor megnyitod a `table.png`‑t, valami ilyesmit kell látnod:
 
-![convert html to png example output](https://example.com/assets/table.png "convert html to png – rendered table")
-
 A kép egy 5 soros táblázatot mutat a “Row 1 – Odd” … “Row 5 – Odd” mintával, vékony szegélyekkel és belső margóval stilizálva.
 
 ## Gyakori hibák és azok elkerülése

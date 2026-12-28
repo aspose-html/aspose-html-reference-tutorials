@@ -66,8 +66,6 @@ url: /zh/net/html-extensions-and-conversions/how-to-use-ziphandler-archive-webpa
 
 就这些。准备好了吗？让我们开始吧。
 
-![展示如何使用 ZipHandler 将网页归档为 zip 的示意图](https://example.com/ziphandler-diagram.png "展示如何使用 ZipHandler 将网页归档为 zip 的示意图")
-
 ## 如何使用 ZipHandler：设置 ZIP 归档
 
 首先，你需要创建一个 `ZipHandler` 实例。可以把它视为接收你流入数据的“容器”。你需要指定一个文件路径，让最终的 `.zip` 文件保存在那里。

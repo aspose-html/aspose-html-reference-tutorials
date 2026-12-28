@@ -174,8 +174,6 @@ Buat `SandboxConfiguration` baru dengan nilai `setDevicePixelRatio()` yang berbe
 
 ## Referensi Visual
 
-![cara membaca css dalam simulasi sandbox](https://example.com/images/css-read-sandbox.png "cara membaca css dalam simulasi sandbox")
-
 *Tangkapan layar menunjukkan output konsol setelah menjalankan kode tutorial.*
 
 ## Kesimpulan

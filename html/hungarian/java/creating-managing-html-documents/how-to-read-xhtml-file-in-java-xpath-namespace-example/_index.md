@@ -247,5 +247,3 @@ Innen továbbfejlesztheted a megoldást – tárolhatod az URL‑eket listában,
 - **Adj hozzá egységteszteket** JUnit‑tal, hogy ellenőrizd, a XPath kifejezés a várt számú linket adja vissza.
 
 Boldog kódolást, és ne engedd, hogy a névterek lelassítsanak!  
-
-![Diagram, amely bemutatja, hogyan olvassa be a Java program az XHTML fájlt, alkalmaz namespace‑érzékeny XPath‑ot, és kiírja a href értékeket – hogyan olvassunk be xhtml fájlt](https://example.com/images/xhtml-read-diagram.png "hogyan olvassunk be xhtml fájlt")

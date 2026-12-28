@@ -284,8 +284,6 @@ Klaar voor de volgende uitdaging? Probeer een full‑screen screenshot te render
 
 Als je tegen een probleem aanloopt of een cool use‑case wilt delen, laat dan een reactie achter. Veel plezier met coderen!  
 
-![voorbeeldoutput van html naar afbeelding](https://example.com/placeholder-output.png "voorbeeldoutput van html naar afbeelding")
-
 ## Gerelateerde tutorials
 
 - [HTML naar PNG Java - HTML naar PNG converteren met Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)

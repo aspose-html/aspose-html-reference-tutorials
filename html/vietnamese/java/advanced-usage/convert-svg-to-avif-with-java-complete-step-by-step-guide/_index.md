@@ -229,8 +229,6 @@ public class SvgToAvif {
 
 > **Lưu ý:** Lớp này thực hiện cả hai chuyển đổi liên tiếp, ghi đè lên cùng một tệp `logo.avif`. Trong thực tế, bạn có thể ghi ra các tên tệp khác nhau (ví dụ: `logo_lossy.avif` và `logo_lossless.avif`).
 
-![biểu đồ quy trình chuyển đổi svg sang avif](https://example.com/convert-svg-to-avif.png "Biểu đồ mô tả quy trình chuyển đổi svg sang avif từ nguồn SVG đến đầu ra AVIF")
-
 *Alt text: “biểu đồ quy trình chuyển đổi svg sang avif minh họa SVG nguồn, các bước chuyển đổi bằng Aspose.HTML, và đầu ra AVIF.”*
 
 ## Câu hỏi thường gặp & Trường hợp đặc biệt

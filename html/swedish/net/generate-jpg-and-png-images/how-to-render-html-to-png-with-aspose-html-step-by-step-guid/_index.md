@@ -123,8 +123,6 @@ Om katalogen inte finns, kommer `Save` att kasta ett undantag—så se till att 
 
 Efter att ha kört programmet bör du hitta `output.png` på den plats du angav. När du öppnar den visas en vit 800 × 600‑duk med ordet **Hello** renderat i fetstil, centrerat (eller vänsterjusterat beroende på din HTML). Här är en snabb visuell platshållare:
 
-![exempel på hur man renderar html](https://example.com/placeholder.png "hur man renderar html till PNG med Aspose.Html")
-
 *Bild‑alternativtext*: **how to render html** – exempel på PNG‑utdata genererad av Aspose.Html.
 
 ## Edge Cases & vanliga frågor

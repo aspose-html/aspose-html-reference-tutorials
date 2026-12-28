@@ -307,8 +307,6 @@ All files cleaned successfully!
 
 ---
 
-![फ़िक्स्ड थ्रेड पूल जावा चित्रण](https://example.com/fixed-thread-pool-java.png "फ़िक्स्ड थ्रेड पूल जावा")
-
 [फ़िक्स्ड थ्रेड पूल जावा चित्रण](https://example.com/fixed-thread-pool-java.png "फ़िक्स्ड थ्रेड पूल जावा")
 
 **अंतिम अपडेट:** 2026-06-24  

@@ -147,8 +147,6 @@ print(f"✅ HTML successfully converted to PDF: {pdf_output}")
 
 运行脚本后，`output.pdf` 将忠实呈现 `input.html` 的内容。使用任意 PDF 查看器打开，以验证字体、图像和分页是否与原始网页匹配。
 
-![转换示意图](https://example.com/conversion-diagram.png "展示使用 Aspose HTML Converter 将 HTML 和 EPUB 文件转换为 PDF 的示意图")
-
 *(图片替代文字：展示使用 Aspose HTML Converter 将 HTML 和 EPUB 文件转换为 PDF 的示意图)*
 
 ---

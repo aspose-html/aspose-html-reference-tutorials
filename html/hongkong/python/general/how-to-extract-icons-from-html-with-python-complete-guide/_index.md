@@ -58,8 +58,6 @@ url: /zh-hant/python/general/how-to-extract-icons-from-html-with-python-complete
 
 不需要外部服務——只需標準函式庫以及流行的 **BeautifulSoup** 套件。
 
-![顯示 Python 腳本提取圖示 – 如何提取圖示](https://example.com/images/extract-icons-python.png "如何提取圖示")
-
 *圖片替代文字: "使用 Python 腳本提取圖示"*  
 
 ## 前置條件

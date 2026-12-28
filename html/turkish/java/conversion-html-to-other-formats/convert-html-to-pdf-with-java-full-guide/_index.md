@@ -159,8 +159,6 @@ public class ConvertHtmlToPdfWithOptions {
 - 300 DPI ayarı sayesinde metin ve görseller keskin görünür.  
 - Tüm kenarlarda aynı kenar boşlukları, belgeye temiz ve profesyonel bir görünüm verir.
 
-![convert html to pdf example output](https://example.com/convert-html-to-pdf.png "convert html to pdf example output")
-
 *Yukarıdaki ekran görüntüsü, kod tarafından üretilen örnek bir PDF'i gösterir—tek tip kenar boşlukları ve keskin rendera dikkat edin.*
 
 ## Yaygın Sorular & Kenar Durumları

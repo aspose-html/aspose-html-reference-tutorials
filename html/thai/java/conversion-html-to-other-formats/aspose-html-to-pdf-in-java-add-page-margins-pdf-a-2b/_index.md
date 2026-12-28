@@ -183,8 +183,6 @@ public class ConvertHtmlToPdfA {
 
 แต่ละหัวข้อนี้ต่อยอดจากพื้นฐานที่เราตั้งไว้ ทำให้คุณสามารถส่งมอบเอกสารที่แข็งแรงและสอดคล้องมาตรฐานจากแอปพลิเคชัน Java ใดก็ได้  
 
-![ตัวอย่างการแปลง aspose html to pdf](https://example.com/images/aspose-html-to-pdf.png "ตัวอย่างการแปลง aspose html to pdf")
-
 *ภาพหน้าจอด้านบนแสดงไฟล์ PDF/A‑2b ตัวอย่างที่สร้างจากแหล่ง HTML, พร้อมขอบ 20 pt*  
 
 ### สรุป

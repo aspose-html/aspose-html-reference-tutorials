@@ -98,8 +98,6 @@ imageRenderer.Render();
 
 > **आप क्या देखेंगे:** इस कॉल के बाद, `imageRenderer` में HTML का बिटमैप प्रतिनिधित्व रहता है। आप इसे निरीक्षण कर सकते हैं, संशोधित कर सकते हैं, या सीधे एक स्ट्रीम में लिख सकते हैं।  
 
-![create html document c# उदाहरण](https://example.com/assets/create-html-document-csharp.png "create html document c# उदाहरण")
-
 *छवि का alt टेक्स्ट SEO के लिए मुख्य कीवर्ड शामिल करता है।*
 
 ## चरण 5 – रेंडर की गई इमेज सहेजें  

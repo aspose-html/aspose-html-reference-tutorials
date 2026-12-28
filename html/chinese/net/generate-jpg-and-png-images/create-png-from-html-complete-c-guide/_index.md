@@ -163,8 +163,6 @@ foreach (var file in htmlFiles)
 **问：如果我的 HTML 引用了远程字体怎么办？**  
 答：只要有网络连接，远程字体会自动下载。离线场景下，可通过 `@font-face` 使用 Base64 数据 URI 将字体嵌入。
 
-![从 HTML 创建 PNG 工作流图示](https://example.com/placeholder.png "从 HTML 创建 PNG 工作流图")
-
 *图片替代文字:* **从 HTML 创建 PNG 工作流图**
 
 ---

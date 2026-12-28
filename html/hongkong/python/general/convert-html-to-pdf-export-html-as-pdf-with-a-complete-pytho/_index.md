@@ -146,8 +146,6 @@ print(f"✅ PDF created at: {output_path}")
 * 圖片正確顯示，來源為 `pdf_resources` 資料夾
 * 版面與原始 HTML 頁面相同（包括邊距、頁首與頁腳）
 
-![convert html to pdf 結果範例](https://example.com/images/pdf-screenshot.png "使用 Python 將 HTML 轉換為 PDF 的結果")
-
 *Alt text:* *convert html to pdf result example* – 顯示 PDF 輸出與原始 HTML 的對照。
 
 ---

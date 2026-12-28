@@ -185,8 +185,6 @@ class FontStyleDemo
 
 عند تشغيل البرنامج سيُنتج ملفًا باسم `styled.pdf` على سطح المكتب. فتحه يجب أن يُظهر صفحة واحدة تحتوي على النص **Hello, Aspose.HTML!** بحجم 24 px ومائل بخط Arial—تمامًا كما حددت الـ CSS.
 
-![render html to pdf example](https://example.com/render-html-to-pdf.png "Screenshot of the generated PDF – render html to pdf")
-
 ---
 
 ## الأسئلة المتكررة والحالات الخاصة

@@ -65,8 +65,6 @@ Kami juga akan membahas beberapa skenario “bagaimana jika”, seperti menyesua
 
 Itu saja. Tidak ada paket pip tambahan, tidak ada flag baris perintah yang rumit. Mari kita mulai.
 
-![contoh convert html to markdown python](https://example.com/image.png "contoh convert html to markdown python")
-
 ## convert html to markdown python – Menyiapkan Lingkungan
 
 Hal pertama yang harus dilakukan: instal paket Aspose.HTML. Buka terminal dan jalankan:

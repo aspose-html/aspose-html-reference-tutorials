@@ -174,8 +174,6 @@ Oluşan PDF'yi herhangi bir görüntüleyicide (Adobe Reader, Chrome veya işlet
 * İçeriğin etrafında eşit kenar boşlukları.
 * `setMediaType("print")` sayesinde sayfa yazdırılmış gibi CSS uygulanmış.
 
-![HTML'yi PDF'ye Dönüştür örnek çıktısı](https://example.com/convert-html-to-pdf-output.png "HTML'yi PDF'ye dönüştür örnek çıktısı")
-
 *Görsel alt metni SEO için ana anahtar kelimeyi içerir.*
 
 ## Yaygın Kenar Durumları ve Nasıl Ele Alınır

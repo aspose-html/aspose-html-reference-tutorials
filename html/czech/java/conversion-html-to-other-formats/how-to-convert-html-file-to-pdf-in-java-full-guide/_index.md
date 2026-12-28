@@ -87,8 +87,6 @@ To je vše. Pokud máte tyto tři položky, můžete začít.
 
 ---
 
-![Diagram ukazující, jak převést soubor HTML na PDF v Javě](https://example.com/images/convert-html-to-pdf-java.png "Jak převést soubor HTML na PDF v Javě")
-
 *Text alternativy obrázku: Diagram ukazující, jak převést soubor HTML na PDF v Javě*
 
 ---

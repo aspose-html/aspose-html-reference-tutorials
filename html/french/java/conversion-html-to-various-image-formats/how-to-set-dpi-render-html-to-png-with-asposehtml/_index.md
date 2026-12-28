@@ -32,8 +32,6 @@ Dans ce tutoriel, nous prendrons une URL en direct, la rendrons en fichier PNG, 
 
 > **Astuce :** Si vous ne cherchez qu'une vignette rapide, vous pouvez garder le DPI à 96 DPI (la valeur par défaut pour la plupart des écrans). Pour des actifs prêts à l'impression, montez-le à 300 DPI ou plus.
 
-![exemple de comment définir le DPI](https://example.com/images/how-to-set-dpi.png "exemple de comment définir le DPI")
-
 ## Ce dont vous avez besoin
 
 - **Java 17** (ou tout JDK récent).  

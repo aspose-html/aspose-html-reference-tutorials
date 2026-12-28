@@ -49,8 +49,6 @@ Web プロジェクトで品質を犠牲にせず最小サイズの画像が必�
 
 以上です。追加のネイティブ依存関係やコマンドラインツールは不要で、純粋な Java だけで完結します。
 
-![SVG を AVIF に変換する例](https://example.com/placeholder.png "SVG を AVIF に変換するプロセスのイラスト – how to convert svg to avif")
-
 ## 手順 1: プロジェクトを作成し Aspose.HTML を追加
 
 まずは新しい Maven（または Gradle）プロジェクトを作成し、**pom.xml** に Aspose.HTML の依存関係を追加します。

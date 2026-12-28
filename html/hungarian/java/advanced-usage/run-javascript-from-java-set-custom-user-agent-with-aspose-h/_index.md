@@ -216,8 +216,6 @@ Futtasd, figyeld a konzolt, és sikeresen **Java‑ból JavaScript‑et futtatt�
 
 ## ## Képi illusztráció
 
-![Java‑ból JavaScript futtatása egyedi user-agent példával](https://example.com/images/run-js-from-java.png "Java‑ból JavaScript futtatása egyedi user-agent példával")
-
 *A diagram a folyamatot mutatja: Java → Aspose.HTML `Window` → JavaScript végrehajtás → Eredmény.*
 
 ## ## Következő lépések és kapcsolódó témák

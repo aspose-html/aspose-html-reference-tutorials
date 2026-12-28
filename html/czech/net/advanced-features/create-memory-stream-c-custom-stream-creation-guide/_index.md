@@ -148,8 +148,6 @@ public class MyHandler : ResourceHandler
 
 ## Ilustrační obrázek
 
-![Diagram ukazující proces vytvoření memory stream v C#](https://example.com/images/create-memory-stream-diagram.png)
-
 *Alt text:* diagram ukazující proces vytvoření memory stream v C#
 
 ## Kompletní spustitelný příklad

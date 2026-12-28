@@ -165,8 +165,6 @@ Se as contagens forem zero, verifique novamente a sintaxe do seu seletor e o con
 
 ## Bônus: Visão Geral Visual (Imagem)
 
-![diagrama de como consultar html mostrando carregamento → seletor CSS → extração XPath](https://example.com/images/query-html-diagram.png "diagrama de como consultar html")
-
 *O texto alternativo inclui a palavra‑chave principal, atendendo ao SEO para imagens.*
 
 ## Conclusão

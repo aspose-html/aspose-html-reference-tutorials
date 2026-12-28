@@ -125,8 +125,6 @@ https://example.com/page2
 
 ## Bonus – Vizualizovaný přehled
 
-![Diagram Iterate over NodeList Java zobrazující načítání, registraci jmenného prostoru, querySelectorAll a kroky iterace](https://example.com/iterate-nodelist-java.png "Iterate over NodeList Java")
-
 *Alt text obsahuje hlavní klíčové slovo pro SEO.*
 
 ---

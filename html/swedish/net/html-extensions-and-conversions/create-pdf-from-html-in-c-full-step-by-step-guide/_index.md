@@ -146,8 +146,6 @@ dotnet run
 
 Om allt är korrekt konfigurerat ser du ett bekräftelsemeddelande i konsolen, och en ny **output.pdf** dyker upp i samma mapp.
 
-![Create PDF from HTML example](https://example.com/create-pdf-from-html.png "Create PDF from HTML in C#")
-
 *Image alt text: "create pdf from html example screenshot showing output.pdf file"*  
 
 > **Watch out:** Om du får ett `FileNotFoundException`, dubbelkolla sökvägsseparatorerna (`\` vs `/`) och att **YOUR_DIRECTORY** faktiskt finns. Relativa sökvägar kan vara knepiga när arbetskatalogen inte är projektets rot.

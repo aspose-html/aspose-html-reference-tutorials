@@ -257,8 +257,6 @@ for hl in hyperlinks:
 
 ---
 
-![Diagram showing how HTML is loaded, filtered for links and paragraphs, and saved as Markdown – illustrating how to export links](https://example.com/diagram.png "How to export links from HTML to Markdown diagram")
-
 *图片说明：* **how to export links diagram**
 
 ---

@@ -42,8 +42,6 @@ Vereisten? Gewoon een recente JDK (8 of nieuwer) en de Aspose.HTML voor Java�
 
 ---
 
-![diagram hoe html te extraheren](https://example.com/placeholder.png "voorbeeld hoe html te extraheren")
-
 *Afbeeldingsalt‑tekst: voorbeeld hoe html te extraheren toont workflow van laden tot opslaan.*
 
 ## Hoe HTML te extraheren – Document laden

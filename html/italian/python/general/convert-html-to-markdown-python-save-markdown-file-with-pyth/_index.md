@@ -131,8 +131,6 @@ Questo è il risultato classico di **convert html to markdown python** usando As
 
 ---
 
-![Diagramma che mostra il flusso dall'input HTML all'output Markdown – convert html to markdown python](https://example.com/convert-html-to-markdown-python.png "esempio di convert html to markdown python")
-
 *L'illustrazione sopra visualizza il flusso di trasformazione.*
 
 ## Librerie alternative (quando Aspose non è un'opzione)

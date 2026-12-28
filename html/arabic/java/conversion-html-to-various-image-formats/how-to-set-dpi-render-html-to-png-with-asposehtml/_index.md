@@ -30,8 +30,6 @@ url: /ar/java/conversion-html-to-various-image-formats/how-to-set-dpi-render-htm
 
 > **نصيحة احترافية:** إذا كنت تحتاج فقط إلى صورة مصغرة سريعة، يمكنك إبقاء DPI عند 96 DPI (الإعداد الافتراضي لمعظم الشاشات). للأصول الجاهزة للطباعة، ارتقِ به إلى 300 DPI أو أكثر.
 
-![مثال على كيفية ضبط DPI](https://example.com/images/how-to-set-dpi.png "مثال على كيفية ضبط DPI")
-
 ## ما ستحتاجه
 
 - **Java 17** (أو أي JDK حديث).  

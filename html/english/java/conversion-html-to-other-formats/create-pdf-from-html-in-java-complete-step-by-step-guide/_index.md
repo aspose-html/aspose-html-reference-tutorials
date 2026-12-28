@@ -243,6 +243,4 @@ Give it a try, experiment with different page settings, and let the library do t
 
 --- 
 
-![Create PDF from HTML diagram](https://example.com/images/create-pdf-from-html.png "Diagram illustrating the HTML → PDF conversion flow – create pdf from html")
-
 *Image alt text: create pdf from html*

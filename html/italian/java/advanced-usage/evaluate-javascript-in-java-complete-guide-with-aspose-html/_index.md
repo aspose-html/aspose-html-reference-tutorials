@@ -114,8 +114,6 @@ Infine dimostriamo **set innerHTML JavaScript** eseguendo uno snippet che modifi
 
 ---
 
-![evaluate javascript in java example](https://example.com/images/eval-js-in-java.png)
-
 *Testo alternativo immagine: esempio di valutazione di javascript in java – mostra una console Java che stampa i risultati*
 
 ## Varianti comuni e casi limite

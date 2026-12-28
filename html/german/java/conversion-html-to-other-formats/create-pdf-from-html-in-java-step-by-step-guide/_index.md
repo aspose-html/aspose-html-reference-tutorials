@@ -205,8 +205,6 @@ All diese Szenarien bauen auf dem Kernmuster auf, das wir behandelt haben: *Quel
 
 ---
 
-![PDF aus HTML erstellen Ausgabe](https://example.com/placeholder-image.png "Screenshot des erzeugten PDFs – PDF aus HTML erstellen")
-
 *Alt‑Text: “Screenshot, der das nach der HTML‑Konvertierung erstellte PDF zeigt – PDF aus HTML erstellen”*
 
 ## Fazit

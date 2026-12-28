@@ -228,8 +228,6 @@ Yes, but remember to dispose of streams (`using` statements) to avoid memory lea
 
 ## Visual Overview
 
-![Диаграмма, иллюстрирующая workflow html to image tutorial – загрузка HTML, настройка параметров, рендеринг и сохранение PNG](https://example.com/placeholder.png "диаграмма html to image tutorial")
-
 *Изображение выше описывает сквозной процесс, изложенный в этом руководстве.*
 
 ## Conclusion

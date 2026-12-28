@@ -149,8 +149,6 @@ public class JsExecution {
 
 Att köra programmet kommer att producera en PNG som ser ungefär ut så här:
 
-![Exempel på hur man renderar html](https://example.com/assets/render-html-example.png "skärmdump av hur man renderar html")
-
 *Bildens alt‑text: “exempel på hur man renderar html”* – notera att huvudnyckelordet finns i alt‑attributet, vilket uppfyller SEO‑kraven för bilder.
 
 ## Vanliga variationer och kantfall

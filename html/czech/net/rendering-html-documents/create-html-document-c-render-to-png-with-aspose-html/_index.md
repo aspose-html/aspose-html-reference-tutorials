@@ -97,8 +97,6 @@ imageRenderer.Render();
 
 > **Co uvidíte:** Po tomto volání `imageRenderer` obsahuje bitmapovou reprezentaci HTML. Můžete ji prohlédnout, upravit nebo přímo zapsat do proudu.
 
-![příklad vytvoření html dokumentu c#](https://example.com/assets/create-html-document-csharp.png "příklad vytvoření html dokumentu c#")
-
 *Alt text obrázku obsahuje primární klíčové slovo pro SEO.*
 
 ## Krok 5 – Uložení vykresleného obrázku  

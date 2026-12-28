@@ -247,5 +247,3 @@ Bu temelden yola çıkarak; URL’leri bir listeye kaydedebilir, domaine göre f
 - **JUnit ile birim testler ekleyin**; XPath ifadenizin beklenen bağlantı sayısını döndürdüğünden emin olun.
 
 Kodlamanın tadını çıkarın ve namespace’lerin sizi yavaşlatmasına izin vermeyin!  
-
-![Diagram showing how the Java program reads an XHTML file, applies a namespace‑aware XPath, and prints href values – how to read xhtml file](https://example.com/images/xhtml-read-diagram.png "how to read xhtml file")

@@ -196,8 +196,6 @@ Chạy đoạn mã này trên Java 17 với Aspose HTML 23.12 sẽ in ra c
 
 ## Sơ đồ – Tổng quan trực quan
 
-![Diagram showing get computed css process in Java](https://example.com/diagram-get-computed-css.png "Diagram showing get computed css process in Java")
-
 *Hình ảnh minh họa quy trình từ việc tải một chuỗi HTML đến việc trích xuất các giá trị CSS đã tính toán.*
 
 ## Kết luận

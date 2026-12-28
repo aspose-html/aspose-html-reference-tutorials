@@ -172,8 +172,6 @@ class Program
 
 **Expected output:** `input.html` 옆에 `output.pdf` 파일이 생성됩니다. 열어보면 원본 페이지와 동일한 PDF가 JavaScript‑생성 콘텐츠까지 모두 포함된 모습을 확인할 수 있습니다.
 
-![HTML to PDF tutorial output preview](https://example.com/preview.png "HTML to PDF tutorial – rendered PDF result")
-
 *Image alt text:* **html to pdf tutorial** 미리보기 – 렌더링된 PDF 페이지
 
 ## Conclusion  

@@ -42,8 +42,6 @@ W tym przewodniku przejdziemy krok po kroku przez kompletną, end‑to‑end roz
 
 Bez zewnętrznych usług, bez operacji na plikach, tylko czysty kod C#, który możesz wkleić do dowolnego projektu konsolowego lub ASP.NET.
 
-![Create HTML from string example](https://example.com/create-html-from-string.png "Create HTML from string example")
-
 *Image alt text: Create HTML from string example showing code snippet and console output.*
 
 ## Wymagania wstępne

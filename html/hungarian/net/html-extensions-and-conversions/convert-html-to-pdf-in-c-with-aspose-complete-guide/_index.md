@@ -180,8 +180,6 @@ class Program
 
 A program futtatása barátságos megerősítést ír ki, és `output.pdf`-et hagy hátra. Nyisd meg a PDF-et—vedd észre a tiszta szöveget, a sima grafikát és a hűséges betűkészlet renderelést. Ez egy jól hangolt **convert html to pdf** csővezeték eredménye.
 
-![convert html to pdf example using Aspose](https://example.com/convert-html-to-pdf.png "convert html to pdf example using Aspose")
-
 *Az alt szöveg szándékosan “convert html to pdf example using Aspose”‑re van állítva a SEO követelmények teljesítése érdekében.*
 
 ## Gyakori kérdések és buktatók

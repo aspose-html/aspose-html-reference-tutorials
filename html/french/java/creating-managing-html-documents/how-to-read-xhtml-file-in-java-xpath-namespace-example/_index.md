@@ -247,5 +247,3 @@ Nous venons de démontrer **comment lire un fichier XHTML** en Java, de configur
 - **Ajouter des tests unitaires** avec JUnit pour vérifier que votre expression XPath renvoie le nombre attendu de liens.  
 
 Bonne programmation, et ne laissez pas les namespaces vous ralentir !  
-
-![Diagramme montrant comment le programme Java lit un fichier XHTML, applique un XPath sensible aux namespaces et affiche les valeurs href – comment lire un fichier xhtml](https://example.com/images/xhtml-read-diagram.png "comment lire un fichier xhtml")

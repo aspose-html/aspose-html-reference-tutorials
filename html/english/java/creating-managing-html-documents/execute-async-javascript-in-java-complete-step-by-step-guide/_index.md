@@ -210,8 +210,6 @@ public class JsExecution {
 
 ## Visual Overview  
 
-![execute async javascript result screenshot](https://example.com/placeholder.png "execute async javascript console output")
-
 *Image alt text:* **execute async javascript** console output showing the fetched title.
 
 ---

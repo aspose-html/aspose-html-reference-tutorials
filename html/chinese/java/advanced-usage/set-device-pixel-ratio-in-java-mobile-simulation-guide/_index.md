@@ -126,8 +126,6 @@ Header background: rgb(255, 255, 255)
 
 ## 可视化概览
 
-![展示 set device pixel ratio、custom user agent 与 viewport 在 Aspose.HTML 沙箱中如何组合以模拟移动设备的示意图](https://example.com/images/sandbox-diagram.png)
-
 *图片的 alt 文本包含主要关键词，有助于搜索爬虫和屏幕阅读器。*
 
 ## 常见坑点及规避方法

@@ -270,8 +270,6 @@ A: Ναι. Μετά την επανάληψη της `NodeList`, μπορείτ�
 
 ---
 
-![Πώς να χρησιμοποιήσετε το Aspose HTML σε παράδειγμα Java](https://example.com/images/aspose-java-xpath.png "Πώς να χρησιμοποιήσετε το Aspose HTML σε Java – οπτική επισκόπηση")
-
 [Παράδειγμα χρήσης Aspose HTML σε Java](https://example.com/images/aspose-java-xpath.png "Πώς να χρησιμοποιήσετε το Aspose HTML σε Java – οπτική επισκόπηση")
 
 *Το παραπάνω διάγραμμα οπτικοποιεί τη ροή από τη φόρτωση του εγγράφου έως την εκτύπωση των φιλτραρισμένων τιμών.*

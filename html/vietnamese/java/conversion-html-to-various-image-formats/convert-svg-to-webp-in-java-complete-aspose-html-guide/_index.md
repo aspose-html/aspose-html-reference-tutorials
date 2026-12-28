@@ -38,8 +38,6 @@ Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ thực tế m
 
 Chỉ vậy—không cần công cụ xử lý ảnh bổ sung, không cần biên dịch binary gốc. Hãy bắt đầu.
 
-![convert svg to webp example](https://example.com/placeholder.png "convert svg to webp example")
-
 *Hình ảnh trên minh họa một quy trình chuyển đổi SVG → WebP điển hình.*
 
 ## Bước 1: Thêm Aspose.HTML vào Build của bạn

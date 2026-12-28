@@ -189,8 +189,6 @@ Créez une nouvelle `SandboxConfiguration` avec une valeur différente de `setDe
 
 ## Référence visuelle
 
-![comment lire le css dans une simulation sandbox](https://example.com/images/css-read-sandbox.png "comment lire le css dans une simulation sandbox")
-
 *La capture d’écran montre la sortie console après l’exécution du code du tutoriel.*
 
 ---

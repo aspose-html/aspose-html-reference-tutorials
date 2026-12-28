@@ -51,8 +51,6 @@ Esto es lo que ocurre: el `ExecutorService` de Java te permite crear un **fixed 
 
 Eso es todo. Sin servidores adicionales, sin acrobacias con Docker. Solo Java puro y una base sólida de **java thread pool tutorial**.
 
-![diagrama del tutorial de java thread pool](https://example.com/thread-pool-diagram.png "java thread pool tutorial – visión general visual del flujo de conversión paralela")
-
 *Texto alternativo: diagrama que ilustra un java thread pool tutorial que procesa múltiples archivos HTML de forma concurrente.*
 
 ## Paso 1 – Lista los archivos HTML que deseas convertir  

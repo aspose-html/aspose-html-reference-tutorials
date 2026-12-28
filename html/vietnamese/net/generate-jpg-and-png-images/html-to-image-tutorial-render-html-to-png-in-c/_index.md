@@ -132,8 +132,6 @@ using (Bitmap bitmapImage = document.RenderToBitmap(renderingOptions))
 
 Sau khi chạy chương trình (`dotnet run`), bạn sẽ thấy một file có tên **hello.png** trong thư mục dự án. Khi mở, nó sẽ hiển thị một canvas trắng với tiêu đề lớn “Hello, world!” được render bằng Arial 24 pt.
 
-![Sơ đồ quy trình chuyển HTML thành hình ảnh](https://example.com/diagram.png "Quy trình chuyển HTML thành hình ảnh"){: alt="Sơ đồ quy trình chuyển HTML thành hình ảnh"}
-
 *(Văn bản alt của hình ảnh bao gồm từ khóa chính cho SEO.)*
 
 ## Bước 5: Xác minh kết quả và xử lý các trường hợp đặc biệt

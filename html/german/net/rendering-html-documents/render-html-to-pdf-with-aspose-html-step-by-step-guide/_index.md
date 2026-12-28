@@ -174,8 +174,6 @@ class FontStyleDemo
 
 Beim Ausführen des Programms wird eine Datei namens `styled.pdf` auf Ihrem Desktop erstellt. Beim Öffnen sollte eine einzelne Seite mit dem Text **Hello, Aspose.HTML!** in 24 px kursivem Arial angezeigt werden – genau das, was das CSS vorschreibt.
 
-![render html to pdf example](https://example.com/render-html-to-pdf.png "Screenshot of the generated PDF – render html to pdf")
-
 ## Häufig gestellte Fragen & Sonderfälle
 
 ### Kann ich externe Schriftarten verwenden?

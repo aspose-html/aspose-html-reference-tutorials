@@ -114,8 +114,6 @@ Aspose.HTML يزودك بـ `ScriptEngine` يتبع عقدة JSR‑223 (javax.sc
 
 ---
 
-![evaluate javascript in java example](https://example.com/images/eval-js-in-java.png)
-
 *نص بديل للصورة: مثال تقييم جافا سكريبت في جافا – يظهر وحدة تحكم جافا تطبع النتائج*
 
 ## تنوعات شائعة وحالات حافة

@@ -42,8 +42,6 @@ Vi kommer också att strö in de andra nyckelorden du kanske söker efter—**co
 
 Det är allt—inga extra tjänster, inga moln‑API:er, bara ett enda bibliotek och några rader C#.
 
-![Exempel på create HTML document C#](https://example.com/placeholder.png "exempel på create html document c# example")
-
 *(Bildtext: create html document c# example – visar ett enkelt stycke renderat som PNG)*
 
 ## Steg 1 – Skapa ett HTML‑dokument i C#

@@ -261,8 +261,6 @@ class Program
 
 有任何問題或特殊情境想討論？歡迎留言，祝開發順利！
 
-![說明 Aspose.HTML 轉換 HTML 為 PDF 工作流程的圖示](https://example.com/convert-html-to-pdf-diagram.png "convert html to pdf workflow")
-
 ## 相關教學
 
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)

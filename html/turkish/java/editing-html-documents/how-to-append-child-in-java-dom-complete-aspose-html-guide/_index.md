@@ -164,8 +164,6 @@ Programı çalıştırdığınızda `modified.html` üretilecektir. Herhangi bir
 
 ## Görsel Genel Bakış
 
-![çocuk ekleme örneği](https://example.com/append-child-diagram.png "Diagram showing how a new div is appended to the body and replaces an old element"){: alt="çocuk ekleme örneği"}
-
 Yukarıdaki illüstrasyon, her kod segmentini oluşan DOM ağacına eşleştirir ve düğümlerin nerede eklendiğini, değiştirildiğini veya kaldırıldığını görmeyi kolaylaştırır.
 
 ## Sık Sorulan Sorular & Kenar Durumları

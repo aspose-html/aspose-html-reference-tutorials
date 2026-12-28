@@ -168,8 +168,6 @@ Converter.convertDocument(
 
 ### Vue d’ensemble visuelle
 
-![schéma de chiffrement PDF](https://example.com/images/pdf-encryption.png "schéma de chiffrement PDF")
-
 *Le diagramme illustre le flux : HTML → Converter → PdfSaveOptions (avec chiffrement) → PDF chiffré.*
 
 ---

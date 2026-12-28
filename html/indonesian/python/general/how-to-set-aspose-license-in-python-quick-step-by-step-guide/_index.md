@@ -193,8 +193,6 @@ Jika Anda mengalami kendala, tinjau kembali bagian **aktivasi lisensi Aspose** a
 
 ---
 
-![Diagram yang menunjukkan alur penerapan lisensi Aspose di Python – cara mengatur lisensi aspose](https://example.com/images/aspose-license-flow.png "contoh cara mengatur lisensi aspose di Python")
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.

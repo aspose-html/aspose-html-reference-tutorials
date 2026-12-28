@@ -131,8 +131,6 @@ Se a página usar um cabeçalho escuro para mobile, a saída refletirá isso —
 
 ## Visão geral visual
 
-![Diagram showing how set device pixel ratio, custom user agent, and viewport combine inside Aspose.HTML sandbox to simulate a mobile device](https://example.com/images/sandbox-diagram.png)
-
 *O texto alternativo da imagem contém a palavra‑chave principal, ajudando tanto os rastreadores de busca quanto os leitores de tela.*
 
 ## Armadilhas comuns e como evitá‑las

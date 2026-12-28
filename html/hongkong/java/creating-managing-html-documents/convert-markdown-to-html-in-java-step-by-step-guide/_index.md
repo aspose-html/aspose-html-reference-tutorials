@@ -234,5 +234,3 @@ Aspose.HTML 提供功能受限的免費試用版。正式使用時需購買授�
 準備好接受下一個挑戰了嗎？可以嘗試將此轉換鏈接至 PDF 匯出，或打造一個小型靜態網站產生器，讀取資料夾內的多個 Markdown 檔並輸出可上線的 HTML 網站。可能性無限，祝程式開發愉快！
 
 --- 
-
-![Diagram showing the flow from a Markdown file through Aspose.HTML to an HTML file – convert markdown to html process](https://example.com/convert-markdown-to-html-diagram.png "convert markdown to html diagram")

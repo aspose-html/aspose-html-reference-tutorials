@@ -134,8 +134,6 @@ That’s the classic result of **convert html to markdown python** using Aspose.
 
 ---
 
-![顯示從 HTML 輸入到 Markdown 輸出的流程圖 – convert html to markdown python](https://example.com/convert-html-to-markdown-python.png "convert html to markdown python 範例")
-
 *上圖說明了轉換流程。*
 
 ## 替代函式庫（當無法使用 Aspose 時）

@@ -131,8 +131,6 @@ Ha az oldal mobil nézetben sötét fejlécet használ, a kimenet ezt tükrözi 
 
 ## Vizuális áttekintés
 
-![Diagram, amely bemutatja, hogyan kombinálódik a set device pixel ratio, a custom user agent és a viewport az Aspose.HTML sandboxon belül a mobil eszköz szimulálásához](https://example.com/images/sandbox-diagram.png)
-
 *The image’s alt text contains the primary keyword, helping both search crawlers and screen readers.*
 
 * A kép alt szövege tartalmazza az elsődleges kulcsszót, ami segíti a keresőrobotokat és a képernyőolvasókat is.*

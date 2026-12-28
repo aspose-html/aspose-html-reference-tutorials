@@ -307,8 +307,6 @@ A: Θα χρησιμοποιήσει τόσα νήματα όσα έχετε ρ�
 
 ---
 
-![Εικόνα Fixed thread pool java](https://example.com/fixed-thread-pool-java.png "Σταθερό σύνολο νήματος java")
-
 [Εικόνα Fixed thread pool java](https://example.com/fixed-thread-pool-java.png "Σταθερό σύνολο νήματος java")
 
 **Τελευταία Ενημέρωση:** 2026-06-24  

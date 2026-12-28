@@ -211,8 +211,6 @@ public class JsExecution {
 
 ## Visuell översikt  
 
-![execute async javascript result screenshot](https://example.com/placeholder.png "execute async javascript console output")
-
 *Bild‑alt‑text:* **execute async javascript** konsolutskrift som visar den hämtade titeln.
 
 ---

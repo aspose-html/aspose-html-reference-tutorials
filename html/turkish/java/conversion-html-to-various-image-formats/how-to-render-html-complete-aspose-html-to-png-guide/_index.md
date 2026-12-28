@@ -45,7 +45,6 @@ Bu öğreticide **HTML'yi PNG'ye dönüştürme**, **HTML'yi PNG olarak kaydetme
 
 Ek native kütüphane gerekmez, Chrome headless gerekmez, sadece Aspose işi yapar.
 
-![Diagram illustrating how to render HTML to PNG using Aspose HTML for Java](https://example.com/diagram.png "How to render HTML to PNG flowchart")
 *Görsel alt metni: Aspose HTML for Java kullanarak HTML'nin PNG'ye nasıl render edildiğini gösteren diyagram*
 
 ## Adım 1 – HTML Belgesini Yükleme (HTML'yi nasıl render ederiz)

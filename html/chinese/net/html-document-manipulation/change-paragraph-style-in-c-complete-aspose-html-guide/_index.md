@@ -255,8 +255,6 @@ paragraph.ClassName = "highlight";
 
 祝编码愉快！ 🚀
 
-![已样式化的段落示例 – 更改段落样式](https://example.com/images/change-paragraph-style.png "更改段落样式示例")
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。

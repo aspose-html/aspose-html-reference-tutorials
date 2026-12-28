@@ -74,8 +74,6 @@ Wir werden auch auf **change SVG dimensions** eingehen, diskutieren, warum Sie *
 
 Das war's. Keine schweren Bildverarbeitungs‑Suites, keine externen CLI‑Tools. Nur Python und ein einziges Paket.
 
-![How to rasterize SVG in Python – diagram of conversion process](https://example.com/placeholder-image.png "How to rasterize SVG in Python – diagram of conversion process")
-
 ## Schritt 1: Aspose.HTML installieren und importieren
 
 Zuerst das Wichtigste – wir holen die Bibliothek auf Ihren Rechner und importieren die Klassen, die wir verwenden werden.

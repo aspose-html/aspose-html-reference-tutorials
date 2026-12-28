@@ -175,8 +175,6 @@ This pattern scales nicely for automated report generation pipelines.
 
 ## Image: How to Use Converter Diagram
 
-![how to use converter example diagram](https://example.com/images/how-to-use-converter.png "how to use converter")
-
 *Alt text:* **how to use converter** – visual flow from loading HTML to saving PDF.
 
 ## Common Questions Answered

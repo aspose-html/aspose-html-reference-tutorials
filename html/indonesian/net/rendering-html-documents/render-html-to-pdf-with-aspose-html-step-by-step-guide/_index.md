@@ -184,8 +184,6 @@ class FontStyleDemo
 
 Menjalankan program akan menghasilkan file bernama `styled.pdf` di desktop Anda. Membukanya seharusnya menampilkan satu halaman dengan teks **Hello, Aspose.HTML!** berukuran 24 px italic Arial—tepat seperti yang diinstruksikan oleh CSS.
 
-![render html to pdf example](https://example.com/render-html-to-pdf.png "Screenshot of the generated PDF – render html to pdf")
-
 ---
 
 ## Pertanyaan yang Sering Diajukan & Kasus Edge

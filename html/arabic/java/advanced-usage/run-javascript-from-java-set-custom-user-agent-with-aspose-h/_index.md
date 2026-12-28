@@ -232,8 +232,6 @@ public class JsEngineFullDemo {
 
 ## ## توضيح بالصورة
 
-![تشغيل جافا سكريبت من جافا مثال وكيل مستخدم مخصص](https://example.com/images/run-js-from-java.png "تشغيل جافا سكريبت من جافا مثال وكيل مستخدم مخصص")
-
 *يوضح المخطط التدفق: Java → Aspose.HTML `Window` → تنفيذ جافا سكريبت → النتيجة.*
 
 ---

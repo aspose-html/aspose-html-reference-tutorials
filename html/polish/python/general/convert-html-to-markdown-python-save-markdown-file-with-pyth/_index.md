@@ -132,8 +132,6 @@ To klasyczny wynik **konwersji html do markdown python** przy użyciu Aspose.HTM
 
 ---
 
-![Diagram przedstawiający przepływ od wejścia HTML do wyjścia Markdown – konwersja html do markdown python](https://example.com/convert-html-to-markdown-python.png "przykład konwersji html do markdown python")
-
 *Powyższa ilustracja wizualizuje pipeline transformacji.*
 
 ## Alternatywne biblioteki (gdy Aspose nie jest dostępny)

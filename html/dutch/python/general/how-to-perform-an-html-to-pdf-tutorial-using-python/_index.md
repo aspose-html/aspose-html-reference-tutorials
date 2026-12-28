@@ -114,8 +114,6 @@ Success: PDF generated at /full/path/YOUR_DIRECTORY/output.pdf
 
 Open `output.pdf` met een PDF‑viewer. Het document zou er identiek uit moeten zien als de originele HTML‑pagina, inclusief lettertypen, afbeeldingen en basis‑CSS‑opmaak.
 
-![Voorbeeld van gegenereerde PDF](https://example.com/images/pdf-preview.png "Schermafbeelding van gegenereerde PDF vanuit HTML met Python"){: .center-image alt="Schermafbeelding van een PDF gegenereerd vanuit een HTML‑bestand met Python"}
-
 ## Stap 4: Conversie aanpassen (optioneel)
 
 De basis **html‑to‑pdf‑tutorial** behandelt een één‑op‑één conversie, maar real‑world scenario's vereisen vaak aanpassingen:

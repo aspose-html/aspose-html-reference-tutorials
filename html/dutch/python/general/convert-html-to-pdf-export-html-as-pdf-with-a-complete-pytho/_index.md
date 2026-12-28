@@ -149,8 +149,6 @@ Open de gegenereerde `output.pdf` met een PDF‑viewer. Je zou moeten zien:
 * Afbeeldingen correct weergegeven, afkomstig uit de `pdf_resources` map
 * Lay‑out identiek aan de originele HTML‑pagina (inclusief marges, kopteksten en voetteksten)
 
-![voorbeeld van html naar pdf resultaat](https://example.com/images/pdf-screenshot.png "Resultaat van het converteren van HTML naar PDF met Python")
-
 *Alt‑tekst:* *voorbeeld van html naar pdf resultaat* – toont de PDF‑output naast de originele HTML.
 
 ---

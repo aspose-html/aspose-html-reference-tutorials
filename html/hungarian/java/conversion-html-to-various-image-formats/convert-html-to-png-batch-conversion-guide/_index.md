@@ -73,8 +73,6 @@ Ebben az útmutatóban végigvezetünk egy teljes, azonnal futtatható megoldás
 
 ---
 
-![Ábra, amely a HTML mappát → Java tömeges konvertert → PNG kimeneti mappát (html png konvertálás) ábrázolja](https://example.com/convert-html-to-png-flow.png "html png konvertálás folyamata")
-
 *Kép alternatív szöveg: ábra, amely bemutatja, hogyan konvertáljunk html-t png-re egy Java tömeges folyamat segítségével.*
 
 ## Gyors válaszok

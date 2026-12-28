@@ -232,8 +232,6 @@ Jalankan, perhatikan konsol, dan Anda telah berhasil **menjalankan JavaScript da
 
 ## ## Ilustrasi Gambar
 
-![Contoh menjalankan JavaScript dari Java dengan user-agent kustom](https://example.com/images/run-js-from-java.png "Contoh menjalankan JavaScript dari Java dengan user-agent kustom")
-
 *Diagram menunjukkan alur: Java → Aspose.HTML `Window` → Eksekusi JavaScript → Hasil.*
 
 ---

@@ -177,8 +177,6 @@ Nếu số lượng bằng 0, hãy kiểm tra lại cú pháp bộ chọn và n�
 
 ## Bonus: Tổng quan trực quan (Hình ảnh)
 
-![how to query html diagram showing load → CSS selector → XPath extraction](https://example.com/images/query-html-diagram.png "how to query html diagram")
-
 *Alt text includes the primary keyword, satisfying SEO for images.*
 
 ---

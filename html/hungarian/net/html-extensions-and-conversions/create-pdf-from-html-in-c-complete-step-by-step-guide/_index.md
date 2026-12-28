@@ -129,8 +129,6 @@ Nyisd meg a fájlt bármely PDF‑nézőben – Adobe Reader, Foxit vagy akár e
 
 ## Vizuális áttekintés
 
-![Diagram a HTML‑ből PDF‑re konvertálás folyamatáról – HTML betöltése, renderelés beállítása, mentés PDF‑ként](https://example.com/images/pdf-from-html-workflow.png)
-
 *Alt szöveg:* **HTML‑ből PDF‑re munkafolyamat diagram**
 
 ## Összegzés

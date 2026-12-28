@@ -83,8 +83,6 @@ Dalam tutorial ini kita akan membahas cara sederhana dan siap produksi untuk **m
 - Referensi ke pustaka rendering HTML yang Anda gunakan (misalnya **HtmlRenderer**, **HtmlAgilityPack**, atau pustaka apa pun yang menyediakan `HtmlRenderer.Render`).  
 - Instance `HtmlDocument` yang sudah ada (kami mengasumsikan sudah dimuat dari file atau string).
 
-![Contoh render HTML ke gambar](https://example.com/render-html-to-image.png "Contoh render HTML ke gambar – snapshot PNG bersih dari halaman web yang bergaya")
-
 ## Langkah 1 – Konfigurasi Opsi Rendering Gambar (Antialiasing)
 
 ### Mengapa antialiasing penting

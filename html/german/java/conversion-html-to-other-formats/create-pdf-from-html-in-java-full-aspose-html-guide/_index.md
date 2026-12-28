@@ -223,8 +223,6 @@ Diese Anpassungen zeigen, warum **convert html to pdf** nicht nur eine Einzeiler
 
 Unten ist ein einfaches Diagramm, das den Ablauf von der HTML‑Datei zur PDF‑Datei mit Aspose.HTML zusammenfasst.
 
-![Diagramm zeigt den Ablauf PDF aus HTML erstellen](https://example.com/images/html-to-pdf-flow.png "Diagramm zeigt den Ablauf PDF aus HTML erstellen")
-
 *Image alt text:* **Diagramm zeigt den Ablauf PDF aus HTML erstellen** – veranschaulicht die Schritte des Lesens von HTML, der Verarbeitung von Ressourcen und des Schreibens von PDF.
 
 ## Das Ergebnis testen

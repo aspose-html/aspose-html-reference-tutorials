@@ -54,8 +54,6 @@ Khi hoàn thành, bạn sẽ có một script sẵn sàng chạy, nhận vào m�
 
 ---
 
-![Conversion pipeline diagram](https://example.com/images/convert-html-epub.png "Diagram showing convert html to epub workflow")
-
 ## Những gì bạn sẽ xây dựng
 
 - **Tải một tệp HTML trong Python** bằng các module tích hợp `pathlib` và `io`.  

@@ -41,8 +41,6 @@ Az Aspose.HTML‑en kívül nincs szükség külső könyvtárakra, a kód bárm
 
 ---
 
-![how to emulate iphone screenshot](https://example.com/images/iphone-emulation.png "how to emulate iphone using Aspose.HTML sandbox")
-
 ## Hogyan emuláljuk az iPhone-t az Aspose.HTML Sandbox segítségével
 
 Az első dolog, amire szükségünk van, egy `Screen`, amely tükrözi az iPhone fizikai méreteit *és* a pixel sűrűségét. Ez a **hogyan emuláljuk az iPhone-t** pontos megvalósításának a magja.

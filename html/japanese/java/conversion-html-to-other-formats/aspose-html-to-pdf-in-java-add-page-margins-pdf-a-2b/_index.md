@@ -184,8 +184,6 @@ Each of these builds on the foundation we just laid, letting you deliver robust,
 
 ---
 
-![aspose html to pdf conversion example](https://example.com/images/aspose-html-to-pdf.png "aspose html to pdf conversion example")
-
 *上のスクリーンショットは、HTML ソースから生成された PDF/A‑2b ファイルの例で、20 pt の余白が適用されています。*
 
 ---

@@ -169,8 +169,6 @@ public class SandboxTutorial {
 
 ## 視覺概覽
 
-![說明如何使用 sandbox 進行 HTML‑to‑PDF 轉換的圖示](https://example.com/placeholder.png "how to use sandbox 圖示")
-
 *此圖示顯示流程：Java 程式碼 → SandboxOptions → DocumentSandbox → Converter → PDF。*
 
 ## 重點回顧 – 本文涵蓋內容

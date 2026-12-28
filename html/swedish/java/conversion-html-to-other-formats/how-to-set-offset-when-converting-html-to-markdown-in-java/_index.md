@@ -46,8 +46,6 @@ Om du redan har detta, toppen – låt oss gå vidare. Om inte, lägg bara till 
 
 > **Proffstips:** Aspose erbjuder en gratis provlicens; du kan byta ut den kommersiella nyckeln senare utan att ändra någon kod.
 
-![How to set offset in HTML to Markdown conversion](https://example.com/placeholder-image.png "how to set offset")
-
 ## Hur man anger offset i konverteringsprocessen
 
 Den **primära** platsen där du styr rubriknivåer är `MarkdownSaveOptions`‑objektet. Dess metod `setHeadingLevelOffset(int)` låter dig flytta varje rubrik upp eller ner med ett angivet värde. Vill du att alla `<h1>`‑taggar ska bli `##` i Markdown? Skicka `1` som offset.

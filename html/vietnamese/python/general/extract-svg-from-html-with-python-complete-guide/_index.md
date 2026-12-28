@@ -199,8 +199,6 @@ Bây giờ bạn có thể mở bất kỳ tệp `.svg` nào đã tạo trong In
 
 Dưới đây là sơ đồ nhanh về luồng dữ liệu—từ tệp HTML nguồn đến các tệp SVG riêng lẻ trên đĩa.
 
-![Sơ đồ quy trình trích xuất SVG từ HTML](https://example.com/diagram.png "Quy trình trích xuất SVG từ HTML")
-
 *Alt text: Sơ đồ cho thấy cách trích xuất SVG từ HTML bằng Python và Aspose.HTML.*
 
 ## Mở rộng giải pháp

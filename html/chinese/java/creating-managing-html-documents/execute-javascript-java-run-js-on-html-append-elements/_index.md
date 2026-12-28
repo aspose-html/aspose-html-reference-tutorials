@@ -194,8 +194,6 @@ try {
 
 ## 可视化概览
 
-![Execute JavaScript Java workflow diagram](https://example.com/execute-js-java.png "Execute JavaScript Java diagram showing document load → script engine → DOM modification → output")
-
 *图片替代文字：* *execute javascript java diagram illustrating the steps to run JavaScript on HTML and append an element to the body.*
 
 ## 结论

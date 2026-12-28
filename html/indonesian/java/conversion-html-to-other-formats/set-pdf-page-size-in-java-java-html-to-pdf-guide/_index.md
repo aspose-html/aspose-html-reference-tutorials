@@ -214,5 +214,3 @@ Siap untuk langkah berikutnya? Coba ganti ukuran **A4** dengan **letter**, berek
 - **Set A4 Page Size** – Dalami dimensi halaman kustom untuk faktur atau struk.  
 
 Jika Anda mengalami kendala, tinggalkan komentar di bawah. Selamat coding, dan nikmati PDF berukuran sempurna Anda! 
-
-![Set PDF page size example](https://example.com/images/set-pdf-page-size.png "set pdf page size")

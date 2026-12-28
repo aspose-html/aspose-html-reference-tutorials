@@ -209,8 +209,6 @@ Anda kini memiliki solusi lengkap yang siap produksi untuk **mengonversi HTML ke
 
 Selanjutnya, jelajahi topik terkait seperti **mengonversi dokumen HTML ke PDF dengan header/footer khusus**, **menyematkan PDF ke lampiran email**, atau **menggunakan kemampuan Aspose.HTML untuk mengonversi HTML ke DOCX**. Bereksperimenlah dengan berbagai tata letak CSS, tabel data besar, dan grafik dinamis untuk melihat bagaimana konverter mempertahankan kesetiaan pada berbagai jenis konten. Selamat coding!  
 
-![convert html to pdf example](https://example.com/convert-html-to-pdf.png){alt="contoh mengonversi html ke pdf"}
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.

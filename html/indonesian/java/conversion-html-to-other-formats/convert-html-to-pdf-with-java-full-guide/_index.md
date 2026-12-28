@@ -159,8 +159,6 @@ public class ConvertHtmlToPdfWithOptions {
 - Teks dan gambar tampak tajam berkat pengaturan DPI 300.  
 - Margin identik di semua sisi, memberikan dokumen tampilan bersih dan profesional.
 
-![contoh output konversi html ke pdf](https://example.com/convert-html-to-pdf.png "contoh output konversi html ke pdf")
-
 *Tangkapan layar di atas menunjukkan contoh PDF yang dihasilkan oleh kode—perhatikan margin yang seragam dan rendering yang tajam.*
 
 ## Pertanyaan Umum & Kasus Tepi

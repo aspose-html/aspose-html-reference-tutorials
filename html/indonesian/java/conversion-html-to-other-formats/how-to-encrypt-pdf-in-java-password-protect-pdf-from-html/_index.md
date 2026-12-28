@@ -167,8 +167,6 @@ Converter.convertDocument(
 
 ### Gambaran Visual
 
-![diagram cara mengenkripsi pdf](https://example.com/images/pdf-encryption.png "diagram cara mengenkripsi pdf")
-
 *Diagram ini menggambarkan alur: HTML → Converter → PdfSaveOptions (dengan enkripsi) → PDF Terenkripsi.*
 
 ---

@@ -171,8 +171,6 @@ Lorsque vous ouvrirez `styled_output.png`, vous devriez voir le texte « Style
 | `styled_output.zip` | Contient `index.html` ainsi que toutes les ressources en ligne (aucune dans cet exemple simple). |
 | `styled_output.png` | PNG 800 × 600 affichant le paragraphe en gras et souligné. |
 
-![how to zip html example output](https://example.com/images/styled_output.png "how to zip html example output")
-
 *Texte alternatif de l’image* : **exemple de sortie de comment compresser html**
 
 ## Étape 6 : Conclure avec un message console convivial

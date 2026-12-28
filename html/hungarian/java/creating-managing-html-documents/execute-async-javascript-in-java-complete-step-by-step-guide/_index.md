@@ -212,8 +212,6 @@ public class JsExecution {
 
 ## Vizuális áttekintés  
 
-![execute async javascript result screenshot](https://example.com/placeholder.png "execute async javascript console output")
-
 *Kép alt szöveg:* **execute async javascript** konzol kimenet, amely a lekért címet mutatja.
 
 ---

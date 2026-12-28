@@ -42,8 +42,6 @@ url: /hi/net/html-extensions-and-conversions/convert-html-to-zip-in-c-complete-g
 
 ---
 
-![Diagram showing convert html to zip process](https://example.com/convert-html-to-zip-diagram.png "convert html to zip")
-
 *ऊपर का चित्र इन‑मेमोरी HTML दस्तावेज़ से डिस्क पर ZIP फ़ाइल तक के प्रवाह को दर्शाता है।*
 
 ---

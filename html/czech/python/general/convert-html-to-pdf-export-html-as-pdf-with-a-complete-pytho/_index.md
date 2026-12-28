@@ -147,8 +147,6 @@ Otevřete vygenerovaný `output.pdf` v libovolném PDF prohlížeči. Měli byst
 * Obrázky zobrazené správně, pocházející ze složky `pdf_resources`
 * Rozvržení identické s původní HTML stránkou (včetně okrajů, hlaviček a patiček)
 
-![příklad výsledku převodu HTML na PDF](https://example.com/images/pdf-screenshot.png "Výsledek převodu HTML na PDF pomocí Pythonu")
-
 *Alt text:* *příklad výsledku převodu HTML na PDF* – ukazuje výstup PDF vedle původního HTML.
 
 ---

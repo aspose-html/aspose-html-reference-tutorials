@@ -174,8 +174,6 @@ Mở PDF kết quả bằng bất kỳ trình xem nào (Adobe Reader, Chrome, ho
 * Lề đồng đều quanh nội dung.  
 * CSS được áp dụng như thể trang đang được in (nhờ `setMediaType("print")`).
 
-![Chuyển đổi HTML sang PDF – ví dụ đầu ra](https://example.com/convert-html-to-pdf-output.png "chuyển đổi html sang pdf ví dụ đầu ra")
-
 *Văn bản alt của hình ảnh bao gồm từ khóa chính cho SEO.*
 
 ## Các trường hợp đặc biệt thường gặp & cách xử lý

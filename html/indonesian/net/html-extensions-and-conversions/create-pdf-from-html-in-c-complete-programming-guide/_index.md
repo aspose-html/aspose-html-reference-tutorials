@@ -228,8 +228,6 @@ Menangani hal ini sejak awal menghemat banyak sesi debugging di kemudian hari.
 
 Setelah menjalankan contoh, buka `output.pdf` dengan penampil PDF apa pun. Anda akan melihat rendering yang setia dari `input.html`—judul, paragraf, dan gambar (jika ada) semua ditata pada halaman A4. Ukuran file biasanya berkisar antara 50 KB untuk teks biasa hingga beberapa ratus kilobyte untuk halaman yang banyak gambar.
 
-![create pdf from html example output](https://example.com/assets/create-pdf-from-html.png "create pdf from html example output")
-
 *Tangkapan layar di atas menunjukkan halaman HTML sederhana yang diubah menjadi PDF yang bersih.*
 
 ## Ringkasan & Selanjutnya

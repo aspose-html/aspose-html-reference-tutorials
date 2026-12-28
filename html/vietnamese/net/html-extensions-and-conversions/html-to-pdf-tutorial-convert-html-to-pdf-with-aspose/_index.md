@@ -172,8 +172,6 @@ class Program
 
 **Expected output:** A file named `output.pdf` sitting beside `input.html`. Open it, and you’ll see a faithful PDF representation of the original page, complete with any JavaScript‑generated content.
 
-![HTML to PDF tutorial output preview](https://example.com/preview.png "HTML to PDF tutorial – rendered PDF result")
-
 *Văn bản thay thế hình ảnh:* **html to pdf tutorial** preview showing the rendered PDF page.
 
 ## Kết luận  

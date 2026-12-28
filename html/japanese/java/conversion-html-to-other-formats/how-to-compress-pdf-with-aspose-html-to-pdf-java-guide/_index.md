@@ -187,8 +187,6 @@ A: `convert` を呼び出す前に `PdfConversionOptions.setPdfACompliance(PdfAC
 
 ## ビジュアル概要
 
-![how to compress pdf の例図](https://example.com/images/compress-pdf-diagram.png "HTML → Sandbox（カスタムスクリーン）→ PDF オプション（圧縮）→ 出力 PDF の変換パイプラインを示す図")
-
 *Alt テキストには SEO 要件を満たすための主要キーワードが含まれています。*
 
 ## 結論

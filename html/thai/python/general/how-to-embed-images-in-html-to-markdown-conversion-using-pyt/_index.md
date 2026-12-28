@@ -70,8 +70,6 @@ url: /th/python/general/how-to-embed-images-in-html-to-markdown-conversion-using
 
 เมื่อจบคู่มือนี้คุณจะสามารถรันสคริปต์ที่สร้างไฟล์ `embedded_images.md` ซึ่งเป็นไฟล์ Markdown ที่ฝังรูปภาพทุกภาพเป็น Data URI แบบ Base64 แล้ว
 
-![วิธีฝังรูปภาพในการแปลง HTML เป็น Markdown ด้วย Python](https://example.com/placeholder-image.png){.align-center width=600 alt="ภาพหน้าจอแสดงวิธีฝังรูปภาพในการแปลง HTML เป็น Markdown ด้วย Python"}
-
 ## วิธีฝังรูปภาพในการแปลง HTML เป็น Markdown
 
 หัวใจของกระบวนการคือการกำหนดค่า **ResourceHandlingOptions** เพื่อให้ Aspose.HTML รู้ว่าต้องฝังรูปภาพแทนการคัดลอกเป็นไฟล์แยกส่วน ส่วนต่อไปนี้จะแบ่งขั้นตอนการทำงานออกเป็นขั้นตอนที่ชัดเจนและเป็นตรรกะ

@@ -132,8 +132,6 @@ using (Bitmap bitmapImage = document.RenderToBitmap(renderingOptions))
 
 प्रोग्राम (`dotnet run`) चलाने के बाद आपको प्रोजेक्ट फ़ोल्डर में **hello.png** नाम की फ़ाइल दिखेगी। इसे खोलने पर एक सफ़ेद कैनवास पर बड़े “Hello, world!” हेडिंग को Arial 24 pt में रेंडर किया हुआ दिखेगा।
 
-![Diagram showing HTML to image conversion flow](https://example.com/diagram.png "HTML to Image Conversion Flow"){: alt="HTML को इमेज में बदलने की प्रक्रिया दिखाने वाला आरेख"}
-
 *(Image alt text includes the primary keyword for SEO.)*
 
 ## Step 5: Verify the Output and Handle Common Edge Cases

@@ -205,5 +205,3 @@ We’ve covered everything you need to **convert HTML to PNG** using Aspose.HTML
 Next, you might explore **render webpage to image** in other formats (JPEG, BMP) by swapping `ImageConversionOptions`'s `setFormat` property, or dive into PDF generation using the same library. Either way, you now have a solid foundation for programmatic image rendering in Java.
 
 Happy coding, and feel free to experiment—sometimes the best results come from tweaking the sandbox dimensions or the DPI setting. If you hit any snags, drop a comment below; I’ll be glad to help! 
-
-![convert html to png example](https://example.com/placeholder-image.png "convert html to png result")

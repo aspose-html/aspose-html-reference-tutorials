@@ -184,8 +184,6 @@ for (int i = 1; i <= totalPages; i++) {
 
 Programı çalıştırdıktan sonra, EPUB'un ilk sayfasını yansıtan bir PNG dosyası görmelisiniz. Dosyayı herhangi bir görüntü görüntüleyiciyle açın—Windows Photos, macOS Preview veya bir web tarayıcısı. Boyutlar, EPUB'un CSS'inde tanımlanan görünüm alanı (viewport) boyutuyla eşleşecek ve daha sonra bir OCR adımı çalıştırırsanız metin seçilebilir olacaktır.
 
-![convert epub to png örnek çıktısı](https://example.com/images/epub-page1.png "convert epub to png örnek çıktısı")
-
 *Alt metin:* **convert epub to png** örnek çıktısı, render edilmiş bir e‑kitap sayfasını gösterir.
 
 ---

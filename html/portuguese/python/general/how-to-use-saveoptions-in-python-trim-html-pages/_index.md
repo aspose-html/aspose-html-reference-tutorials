@@ -190,8 +190,6 @@ Execute o script, aponte `INPUT` para qualquer arquivo HTML complexo e você obt
 
 Abaixo está um diagrama rápido que ilustra o fluxo — do carregamento do documento, passando pelo tratamento de recursos, até a gravação do resultado reduzido.
 
-![how to use saveoptions example](https://example.com/placeholder.png "Diagram showing how to use SaveOptions to trim HTML pages")
-
 *Texto alternativo:* **how to use saveoptions example** – mostra o processo de três etapas de carregar, configurar e salvar um documento HTML.
 
 ---

@@ -192,8 +192,6 @@ Om du stöter på problem, gå tillbaka till avsnittet **Aspose license activati
 
 ---
 
-![Diagram som visar flödet för att applicera en Aspose‑licens i Python – hur man sätter Aspose‑licens](https://example.com/images/aspose-license-flow.png "exempel på hur man sätter Aspose‑licens i Python")
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.

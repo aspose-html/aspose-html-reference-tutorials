@@ -171,8 +171,6 @@ Qual o próximo passo? Experimente trocar a família da `Font`, brinque com `Web
 
 Sinta‑se à vontade para ajustar o exemplo, inseri‑lo em um pipeline maior de geração web, ou compartilhar suas próprias modificações nos comentários. Feliz codificação! 
 
-![Captura de tela mostrando o texto Arial negrito‑itálico criado pelo tutorial – exemplo de criar fonte negrito itálico](https://example.com/images/create-font-bold-italic.png "exemplo de criar fonte negrito itálico")
-
 ## What Should You Learn Next?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.

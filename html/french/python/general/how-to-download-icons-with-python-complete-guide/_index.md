@@ -49,8 +49,6 @@ Dans ce tutoriel, nous allons parcourir **comment télécharger des icônes** à
 
 Vous avez tout ça ? Super—plongeons‑y.
 
-![How to download icons example](https://example.com/placeholder.png "how to download icons example")
-
 ---
 
 ## Étape 1 : Charger le document HTML en Python  

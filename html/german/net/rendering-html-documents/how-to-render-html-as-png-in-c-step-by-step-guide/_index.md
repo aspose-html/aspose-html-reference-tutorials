@@ -211,5 +211,3 @@ Führen Sie das Programm aus (`dotnet run`) und öffnen Sie anschließend `C:\Te
 Passen Sie die Abmessungen nach Belieben an, probieren Sie verschiedene HTML‑Snippets aus oder integrieren Sie dieses Snippet in eine Web‑API, die PNG‑Vorschauen on‑the‑fly bereitstellt. Der Himmel ist das Limit, wenn Sie **wissen, wie man HTML** programmgesteuert rendert.
 
 ---
-
-![Beispiel für das Rendern von HTML als PNG](https://example.com/placeholder.png "HTML als PNG rendern – Beispielausgabe")

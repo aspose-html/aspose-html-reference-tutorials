@@ -228,5 +228,3 @@ Apa selanjutnya? Cobalah menggabungkan pendekatan ini dengan pengaturan yang dip
 Jika Anda menemukan **text formatting tutorial** ini berguna, silakan tinggalkan komentar atau bagikan variasi Anda sendiri. Selamat coding, dan semoga UI Anda selalu terlihat persis seperti yang Anda inginkan! 
 
 ---
-
-![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png

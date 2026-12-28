@@ -148,8 +148,6 @@ public class MyHandler : ResourceHandler
 
 ## Εικονογραφική απεικόνιση
 
-![Διάγραμμα που δείχνει τη διαδικασία create memory stream c# process](https://example.com/images/create-memory-stream-diagram.png)
-
 *Alt text:* διάγραμμα που δείχνει τη διαδικασία create memory stream c# process
 
 ## Πλήρες εκτελέσιμο παράδειγμα

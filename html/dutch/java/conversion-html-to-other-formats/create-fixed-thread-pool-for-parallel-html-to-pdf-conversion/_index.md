@@ -39,8 +39,6 @@ In de komende paar minuten behandelen we:
 
 Geen externe tools, geen magische “run‑it‑once” scripts—alleen plain Java, een handvol regels, en een duidelijke uitleg over *waarom* elk onderdeel belangrijk is.
 
-![Create fixed thread pool diagram](https://example.com/fixed-thread-pool.png "Create fixed thread pool diagram"){alt="Create fixed thread pool diagram"}
-
 ## Stap 1: Maak een vaste thread‑pool voor parallelle verwerking
 
 Het eerste wat we nodig hebben is een pool van werkthreads die overeenkomt met het aantal logische cores op de machine. Het gebruik van `Runtime.getRuntime().availableProcessors()` garandeert dat we de CPU niet oversubscriben, wat ons juist zou vertragen.

@@ -138,8 +138,6 @@ File.WriteAllBytes("demo.png", pngStream.ToArray());
 
 Anda akan mendapatkan `demo.png` yang kira‑kira terlihat seperti:
 
-![contoh output render html](https://example.com/assets/render-html-output.png "contoh output render html")
-
 *Alt text:* **contoh output render html** – sebuah bitmap kecil yang menampilkan potongan HTML yang dirender.
 
 ## Konversi HTML ke Gambar – Kesalahan Umum & Tips

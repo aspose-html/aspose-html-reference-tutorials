@@ -172,8 +172,6 @@ public class SandboxTutorial {
 
 ## Tổng Quan Trực Quan
 
-![Sơ đồ minh họa cách sử dụng sandbox để chuyển đổi HTML‑to‑PDF](https://example.com/placeholder.png "sơ đồ cách sử dụng sandbox")
-
 *Hình ảnh hiển thị luồng: Java code → SandboxOptions → DocumentSandbox → Converter → PDF.*
 
 ## Tóm Tắt – Những Điều Chúng Ta Đã Bao Quát

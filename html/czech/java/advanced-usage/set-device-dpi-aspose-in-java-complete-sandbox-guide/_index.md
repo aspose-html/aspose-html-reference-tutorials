@@ -193,8 +193,6 @@ Jste připraveni na další krok? Zkuste renderovat stránku využívající CSS
 
 Pokud narazíte na potíže, zanechte komentář níže nebo se podívejte do dokumentace Aspose.HTML for Java – všechno, co potřebujete, je už zde. Šťastné kódování!  
 
-![set device dpi aspose sandbox diagram](https://example.com/images/set-device-dpi-aspose.png "Diagram showing DPI and viewport configuration in Aspose.HTML sandbox")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.

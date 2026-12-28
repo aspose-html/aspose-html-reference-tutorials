@@ -150,7 +150,6 @@ Now we attach a callback with `thenAccept` to print the result, and we block the
 > **Γιατί καλούμε `get()`:** Σε μια πραγματική εφαρμογή πιθανότατα θα συνεχίσετε την επεξεργασία αλλού. Εδώ μπλοκάρουμε για να κρατήσουμε το παράδειγμα αυτό‑συνεκτικό.
 
 ## Οπτική επισκόπηση
-![Διάγραμμα που δείχνει πώς να εκτελέσετε JavaScript ασύγχρονα με CompletableFuture](https://example.com/diagram.png "Πώς να εκτελέσετε JavaScript – Ασύγχρονη ροή")
 
 [Διάγραμμα που δείχνει πώς να εκτελέσετε JavaScript ασύγχρονα με CompletableFuture](https://example.com/diagram.png "Πώς να εκτελέσετε JavaScript – Ασύγχρονη ροή")
 

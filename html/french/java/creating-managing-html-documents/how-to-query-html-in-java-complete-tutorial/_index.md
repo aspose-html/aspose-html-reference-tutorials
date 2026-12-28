@@ -54,8 +54,6 @@ Aspose.HTML propose une **API unique et bien documentée** qui prend en charge �
 - **Count elements java** programmatically.  
 - Conseils, pièges et variantes pour des scénarios réels.
 
-![exemple de requête html](https://example.com/images/query-html.png "Capture d’écran montrant comment interroger le HTML avec Java")
-
 ## Comment interroger le HTML – Chargement du document
 
 Avant de pouvoir poser des questions, vous avez besoin d’un objet document à interroger. La classe `HTMLDocument` d’Aspose.HTML effectue le travail lourd.

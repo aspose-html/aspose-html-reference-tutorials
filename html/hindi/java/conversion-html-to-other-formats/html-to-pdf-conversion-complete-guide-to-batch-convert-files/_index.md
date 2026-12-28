@@ -217,8 +217,6 @@ Aspose.HTML डिफ़ॉल्ट रूप से डायग्नोस�
 
 ## विज़ुअल ओवरव्यू
 
-![html to pdf conversion बैच आरेख](https://example.com/batch-diagram.png "आरेख दर्शाता है कि html to pdf conversion, svg to png conversion, और epub to docx conversion कैसे क्यू किए जाते हैं और साथ में प्रोसेस होते हैं")
-
 *Image alt text:* **html to pdf conversion** बैच आरेख जो एक रन में कई फ़ाइल प्रकारों को प्रोसेस होते दिखाता है।
 
 ## निष्कर्ष

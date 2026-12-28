@@ -210,5 +210,3 @@ Chạy chương trình (`dotnet run`), sau đó mở `C:\Temp\Images\output.png`
 Bạn có thể tự do thay đổi kích thước, thử các đoạn HTML khác nhau, hoặc tích hợp đoạn mã này vào một Web API trả về preview PNG ngay lập tức. Khi bạn đã biết **cách render HTML** bằng lập trình, không gì là không thể.
 
 ---
-
-![How to render HTML as PNG example](https://example.com/placeholder.png "How to render HTML as PNG – sample output")

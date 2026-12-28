@@ -156,5 +156,3 @@ Sie haben nun eine solide End‑zu‑End‑Lösung, um **Screenshots** beliebige
 Experimentieren Sie gern: Ändern Sie die DPI für druckfähige Assets, tauschen Sie PNG gegen JPEG aus, wenn die Dateigröße wichtig ist, oder integrieren Sie diesen Code in eine CI‑Pipeline für automatisierte UI‑Regressionstests.  
 
 Haben Sie Fragen zu **html‑Konvertierung** in anderen Umgebungen oder benötigen Sie Hilfe bei Authentifizierungs‑Tricks? Hinterlassen Sie einen Kommentar unten, und happy coding!  
-
-![how to capture screenshot of a webpage using Aspose HTML Java](https://example.com/assets/screenshot-demo.png "how to capture screenshot of a webpage using Aspose HTML Java")

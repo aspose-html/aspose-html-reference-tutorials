@@ -167,8 +167,6 @@ class Program
 
 欢迎自行调整示例，将其嵌入更大的网页生成流水线，或在评论中分享你的改进。祝编码愉快！
 
-![Screenshot showing the bold‑italic Arial text created by the tutorial – create font bold italic example](https://example.com/images/create-font-bold-italic.png "create font bold italic example")
-
 ## What Should You Learn Next?
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式，每篇资源都提供完整的可运行代码示例和逐步解释。

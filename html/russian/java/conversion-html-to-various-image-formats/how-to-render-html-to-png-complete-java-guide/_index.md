@@ -198,8 +198,6 @@ java -cp ".:path/to/aspose-html.jar" SandboxRenderExample
 
 ## Ожидаемый скриншот результата
 
-![результат рендеринга html](https://example.com/output-screenshot.png "Скриншот отрендеренного PNG‑файла – как рендерить html")
-
 *Изображение выше показывает типичный результат при рендеринге простой HTML‑страницы.*
 
 ---

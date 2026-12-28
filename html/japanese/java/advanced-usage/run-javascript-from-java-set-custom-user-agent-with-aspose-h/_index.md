@@ -230,8 +230,6 @@ public class JsEngineFullDemo {
 
 ## ## 画像イラスト
 
-![Java から JavaScript を実行 カスタム User-Agent の例](https://example.com/images/run-js-from-java.png "Java から JavaScript を実行 カスタム User-Agent の例")
-
 *この図はフローを示しています: Java → Aspose.HTML `Window` → JavaScript 実行 → 結果*
 
 ---

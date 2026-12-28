@@ -165,8 +165,6 @@ A: Igen. Változtasd meg a fájlkiterjesztést `.jpg`‑re, és opcionálisan á
 **Q: Mi van, ha a HTML‑m távoli betűtípusokra hivatkozik?**  
 A: A távoli betűtípusok automatikusan letöltődnek, ha van internetkapcsolat. Offline esetekben ágyazd be a betűtípusokat `@font-face`‑el Base64 adat‑URI‑ként.
 
-![Diagram, amely bemutatja a folyamatot: HTML fájl → Aspose.HTML renderelő motor → PNG kimenet](https://example.com/placeholder.png "PNG létrehozása HTML‑ből munkafolyamat-diagram")
-
 *Kép alternatív szövege:* **PNG létrehozása HTML‑ből munkafolyamat-diagram**
 
 ---

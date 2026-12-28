@@ -199,8 +199,6 @@ Puedes dividir la cadena por comas, recortar los paréntesis y analizar los núm
 
 ## Referencia visual
 
-![Salida de consola de get computed style java mostrando el color de fondo](https://example.com/images/get-computed-style-java.png "Salida de consola de get computed style java mostrando el color de fondo")
-
 *La captura de pantalla anterior ilustra la salida de consola cuando el color de fondo se extrae con éxito.*
 
 ---

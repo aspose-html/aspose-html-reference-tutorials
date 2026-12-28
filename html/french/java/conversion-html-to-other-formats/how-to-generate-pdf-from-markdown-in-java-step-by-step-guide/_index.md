@@ -301,7 +301,6 @@ Essayez, expérimentez avec vos propres variantes de markdown, et laissez les PD
 
 *Bonne programmation !*
 
-![exemple de génération de pdf](https://example.com/images/pdf-generation-diagram.png "Diagramme montrant le flux markdown → HTML → PDF")
 [exemple de génération de pdf](https://example.com/images/pdf-generation-diagram.png "Diagramme montrant le flux markdown → HTML → PDF")
 
 ## Questions fréquentes

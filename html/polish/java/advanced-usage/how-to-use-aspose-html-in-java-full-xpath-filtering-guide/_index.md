@@ -283,8 +283,6 @@ Jeśli interesuje Cię **how to filter xml** poza wartościami liczbowymi, zapoz
 
 ---
 
-![Jak używać Aspose HTML w Javie przykład](https://example.com/images/aspose-java-xpath.png "Jak używać Aspose HTML w Javie – przegląd wizualny")
-
 [Jak używać Aspose HTML w Javie przykład](https://example.com/images/aspose-java-xpath.png "Jak używać Aspose HTML w Javie – przegląd wizualny")
 
 *Diagram powyżej wizualizuje przepływ od ładowania dokumentu po wypisanie przefiltrowanych cen.*

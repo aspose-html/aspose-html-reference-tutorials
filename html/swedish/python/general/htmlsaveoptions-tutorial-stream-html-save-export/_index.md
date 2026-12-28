@@ -203,8 +203,6 @@ Du bör se ✅‑meddelandet när operationen är färdig.
 
 ## Visuell översikt
 
-![htmlsaveoptions tutorial diagram](https://example.com/diagram.png "htmlsaveoptions tutorial")
-
 *Alt‑text:* **htmlsaveoptions handledning diagram** – illustrerar flödet från att ladda en stor HTML‑fil, applicera resurshantering och strömma sparoperationen.
 
 ---

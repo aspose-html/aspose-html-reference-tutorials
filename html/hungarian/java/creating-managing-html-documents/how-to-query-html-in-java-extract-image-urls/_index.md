@@ -32,8 +32,6 @@ Gondolkodtál már azon, **hogyan kérdezzük le a HTML-t** Java-ban, hogy minde
 
 Az Aspose.HTML for Java-t fogjuk használni, de a koncepciók – XPath, CSS szelektorok és a `NodeList` bejárása – bármely DOM könyvtárra alkalmazhatók. A végére magabiztosan fogod tudni, **hogyan kell képeket kinyerni**, hogyan **iteráljunk a NodeList Java**-ban, és egy kész, futtatható kódrészletet kapsz, amit beilleszthetsz a projektedbe.
 
-![How to query HTML in Java example](https://example.com/placeholder.png "How to query HTML in Java")
-
 ---
 
 ## Mit fogsz megtanulni

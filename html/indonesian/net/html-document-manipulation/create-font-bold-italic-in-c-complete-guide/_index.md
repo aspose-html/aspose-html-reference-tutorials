@@ -171,8 +171,6 @@ Apa selanjutnya? Coba ganti keluarga `Font`, bereksperimen dengan `WebFontStyle.
 
 Silakan ubah contoh ini, masukkan ke dalam pipeline generasi web yang lebih besar, atau bagikan penyesuaian Anda di komentar. Selamat coding!
 
-![Screenshot showing the bold‑italic Arial text created by the tutorial – create font bold italic example](https://example.com/images/create-font-bold-italic.png "create font bold italic example")
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang terkait erat dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.

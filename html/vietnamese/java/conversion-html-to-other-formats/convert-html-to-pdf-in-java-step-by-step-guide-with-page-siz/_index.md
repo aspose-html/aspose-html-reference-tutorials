@@ -256,7 +256,6 @@ Tái sử dụng một thể hiện `PdfSaveOptions` duy nhất để tránh t�
 
 ## Tóm tắt hình ảnh
 
-![convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 [convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 
 *Hình ảnh hiển thị một cái nhìn bên cạnh nhau của HTML gốc và PDF đã tạo.*

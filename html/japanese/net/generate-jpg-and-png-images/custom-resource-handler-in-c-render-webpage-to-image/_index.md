@@ -67,8 +67,6 @@ url: /ja/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-web
 
 以上です。余計なサービスやヘッドレスブラウザは不要で、純粋な .NET コードだけで完結します。
 
-![カスタムリソースハンドラがレンダリングされたリソースを保存する様子](https://example.com/assets/custom-resource-handler.png "カスタムリソースハンドラ")
-
 ## 手順 1: **カスタムリソースハンドラ** を作成
 
 最初に必要なのは `ResourceHandler` を継承したクラスです。ここで魔法が起きます。レンダラが要求するすべての画像、CSS、フォントがこのハンドラを通過し、どこに書き込むかを自分で決められます。

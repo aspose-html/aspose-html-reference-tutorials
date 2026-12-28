@@ -202,8 +202,6 @@ Toegang is net als bij een dictionary: `header['class']` of `header['href']`. Al
 
 ## Visuele Samenvatting
 
-![how to load html example](https://example.com/placeholder-image.png "how to load html example")
-
 *Alt‑tekst:* how to load html example – een diagram dat de stroom van bestandslezen naar tekste­xtractie toont.
 
 ## Samenvatting

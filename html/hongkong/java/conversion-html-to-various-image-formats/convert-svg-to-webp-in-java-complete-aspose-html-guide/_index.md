@@ -35,8 +35,6 @@ url: /zh-hant/java/conversion-html-to-various-image-formats/convert-svg-to-webp-
 
 就是這樣——不需要額外的影像處理工具，也不需要編譯原生二進位檔。讓我們開始吧。
 
-![convert svg to webp example](https://example.com/placeholder.png "convert svg to webp example")
-
 *上圖說明了典型的 SVG → WebP 轉換流程。*
 
 ## 步驟 1：將 Aspose.HTML 加入您的建置

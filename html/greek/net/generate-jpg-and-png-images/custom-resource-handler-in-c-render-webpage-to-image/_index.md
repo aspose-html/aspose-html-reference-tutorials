@@ -71,8 +71,6 @@ url: /el/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-web
 
 Αυτό είναι όλο. Χωρίς επιπλέον υπηρεσίες, χωρίς headless browsers, μόνο καθαρός κώδικας .NET.
 
-![Αποθήκευση αποδοθέντων πόρων από προσαρμοσμένο διαχειριστή πόρων](https://example.com/assets/custom-resource-handler.png "προσαρμοσμένος διαχειριστής πόρων")
-
 ## Βήμα 1: Δημιουργία **Custom Resource Handler**
 
 Το πρώτο που χρειάζεστε είναι μια κλάση που κληρονομεί από `ResourceHandler`. Εδώ συμβαίνει η μαγεία: κάθε εικόνα, αρχείο CSS ή γραμματοσειρά που ζητά ο renderer περνάει από τον διαχειριστή σας, και εσείς αποφασίζετε πού θα το γράψετε.

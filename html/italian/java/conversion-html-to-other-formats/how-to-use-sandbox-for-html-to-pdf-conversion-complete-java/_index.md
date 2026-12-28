@@ -154,8 +154,6 @@ Sostituisci `YOUR_DIRECTORY` con il percorso assoluto o relativo dove si trova i
 
 Al termine del programma, troverai `responsive.pdf` nella cartella `output`. Aprilo con qualsiasi visualizzatore PDF e dovresti vedere esattamente il layout di `responsive.html` così come renderizzato su uno schermo virtuale 1280 × 800 con un fattore DPI alto di 2.0. Tutte le immagini, i font e le media query CSS dovrebbero rispettare la **dimensione del viewport impostata** e il **user agent personalizzato** definiti in precedenza.
 
-![esempio di utilizzo sandbox diagramma](https://example.com/images/sandbox-diagram.png "come usare sandbox")
-
 *Testo alternativo immagine:* esempio di utilizzo sandbox – diagramma del flusso sandbox
 
 ## Passo 5 – Esempio completo funzionante

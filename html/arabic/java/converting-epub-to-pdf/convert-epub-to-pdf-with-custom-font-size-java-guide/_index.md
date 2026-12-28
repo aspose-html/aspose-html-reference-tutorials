@@ -172,8 +172,6 @@ styleElement.setTextContent(
 
 ## 🎨 نظرة بصرية
 
-![تحويل EPUB إلى PDF بحجم خط أساسي أكبر – توضيح Java](https://example.com/convert-epub-to-pdf-diagram.png "تحويل epub إلى pdf")
-
 ---
 
 ## الخطوات التالية والمواضيع ذات الصلة

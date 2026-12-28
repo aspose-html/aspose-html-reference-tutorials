@@ -49,8 +49,6 @@ Jika Anda belum menambahkan Aspose.HTML ke proyek Anda, letakkan dependensi Mave
 
 Sekarang, mari kita mulai.
 
-![tangkapan layar cara membaca css](https://example.com/placeholder.png "contoh cara membaca css di Java")
-
 ## Cara Membaca Nilai CSS di Java
 
 ### Langkah 1 – Muat Dokumen HTML (load html document java)

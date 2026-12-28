@@ -112,8 +112,6 @@ Finalmente, demonstramos **definir innerHTML JavaScript** executando um trecho q
 > **O que esperar:**  
 > Após a execução do `eval`, o `<body>` do documento em memória agora contém `<p>Hello</p>`. A expressão então lê `document.body.textContent`, que o motor retorna ao Java como uma string. Isso demonstra o poder de **executar JavaScript a partir de Java** mantendo tudo com segurança de tipo.
 
-![exemplo de avaliação de javascript em java – mostra um console Java imprimindo resultados](https://example.com/images/eval-js-in-java.png)
-
 *Texto alternativo da imagem: exemplo de avaliação de javascript em java – mostra um console Java imprimindo resultados*
 
 ## Variações Comuns e Casos de Borda

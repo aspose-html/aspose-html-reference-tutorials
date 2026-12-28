@@ -39,8 +39,6 @@ V tomto průvodci projdeme kompletním, end‑to‑end řešením, které použ�
 
 Žádné externí služby, žádný souborový I/O, jen čistý C# kód, který můžete vložit do libovolné konzolové nebo ASP.NET aplikace.
 
-![Create HTML from string example](https://example.com/create-html-from-string.png "Create HTML from string example")
-
 *Image alt text: Příklad vytvoření HTML ze řetězce zobrazující úryvek kódu a výstup do konzole.*
 
 ## Požadavky

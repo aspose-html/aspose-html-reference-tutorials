@@ -39,8 +39,6 @@ CPU'nuzu zorlamadan **sabit iş parçacığı havuzu** oluşturup *HTML'yi PDF'y
 * Dönüşümü görebilmeniz için her belgeye **add paragraph HTML** eklemenin hızlı bir yolu.  
 * **HTML'yi PDF olarak kaydetme** adımları ve iş parçacığı havuzunu temizleme süreci.
 
-![Create fixed thread pool diagram](https://example.com/fixed-thread-pool.png "Create fixed thread pool diagram"){alt="Create fixed thread pool diagram"}
-
 ## Adım 1: Paralel İşlem İçin Sabit İş Parçacığı Havuzu Oluşturma
 
 İlk olarak, makinedeki mantıksal çekirdek sayısıyla eşleşen bir işçi iş parçacığı havuzuna ihtiyacımız var. `Runtime.getRuntime().availableProcessors()` kullanmak, CPU'yu aşırı yüklemememizi garanti eder; aksi takdirde performansımız düşer.

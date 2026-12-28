@@ -207,5 +207,3 @@ We hebben alles behandeld wat je nodig hebt om **HTML naar PNG te converteren** 
 Vervolgens kun je **webpagina naar afbeelding** in andere formaten (JPEG, BMP) verkennen door de `ImageConversionOptions`‑eigenschap `setFormat` te wijzigen, of duiken in PDF‑generatie met dezelfde bibliotheek. Hoe dan ook, je hebt nu een solide basis voor programmatische afbeeldingsrendering in Java.
 
 Veel programmeerplezier, en voel je vrij om te experimenteren—soms leveren de beste resultaten zich op door de sandbox‑afmetingen of de DPI‑instelling aan te passen. Als je ergens vastloopt, laat dan een reactie achter; ik help je graag! 
-
-![convert html to png example](https://example.com/placeholder-image.png "convert html to png result")

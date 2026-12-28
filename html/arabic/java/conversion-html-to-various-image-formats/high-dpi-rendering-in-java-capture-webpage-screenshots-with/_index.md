@@ -228,5 +228,3 @@ public class RenderWithSandbox {
 لا تتردد في التجربة — غيّر URL، عدّل DPI، أو بدّل صيغ الإخراج. النمط نفسه يُناسب إنشاء صور مصغرة، توليد PDFs، أو حتى تغذية الصور إلى أنابيب التعلم الآلي.  
 
 هل لديك أسئلة أخرى؟ اترك تعليقًا، ونتمنى لك برمجة سعيدة!
-
-![مثال على high dpi rendering](https://example.com/high-dpi-rendering.png "مثال على high dpi rendering")

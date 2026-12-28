@@ -65,8 +65,6 @@ url: /ar/python/general/convert-html-to-markdown-python-complete-step-by-step-gu
 
 هذا كل شيء. لا حزم pip إضافية، ولا أعلام سطر أوامر معقدة. لنبدأ.
 
-![convert html to markdown python example](https://example.com/image.png "convert html to markdown python example")
-
 ## convert html to markdown python – إعداد البيئة
 
 أولاً: تثبيت حزمة Aspose.HTML. افتح الطرفية ونفّذ:

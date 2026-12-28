@@ -198,8 +198,6 @@ Aspose.HTML은 브라우저와 유사한 완전한 DOM을 제공하므로 단순
 
 ## Visual Overview
 
-![h1 텍스트 변경 예시](https://example.com/images/change-h1-text.png "MHTML에서 h1 텍스트 변경 전후를 보여주는 다이어그램")
-
 *이미지 대체 텍스트: h1 텍스트 변경 예시* – 이 그림은 Java 코드 실행 전후의 헤딩을 보여줍니다.
 
 ## Wrap‑Up

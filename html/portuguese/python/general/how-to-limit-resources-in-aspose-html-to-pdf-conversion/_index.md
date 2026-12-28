@@ -230,8 +230,6 @@ Pronto para o próximo passo? Experimente combinar esta técnica com recursos **
 
 Tem uma página HTML complicada que ainda se comporta de forma inesperada? Deixe um comentário abaixo e vamos solucionar juntos. Boa conversão! 
 
-![Diagrama ilustrando como limitar recursos durante a conversão Aspose HTML para PDF](https://example.com/limit-resources-diagram.png "como limitar recursos")
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui código completo e funcional com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.

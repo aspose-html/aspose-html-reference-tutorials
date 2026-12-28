@@ -199,8 +199,6 @@ Jednoduše k nim přistupujte jako ke slovníku: `header['class']` nebo `header[
 
 ## Vizuální shrnutí
 
-![jak načíst html příklad](https://example.com/placeholder-image.png "jak načíst html příklad")
-
 *Alt text:* jak načíst html příklad — diagram zobrazující tok od čtení souboru po extrakci textu.
 
 ## Shrnutí

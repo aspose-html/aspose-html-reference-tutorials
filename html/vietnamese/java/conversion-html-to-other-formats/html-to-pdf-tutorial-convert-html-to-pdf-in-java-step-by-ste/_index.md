@@ -72,8 +72,6 @@ Khi kết thúc, bạn sẽ có thể trả lời “how to convert html” tron
 
 Chỉ vậy thôi. Không Docker, không Chrome không giao diện, không các thao tác phức tạp với PDF‑box.
 
-![Screenshot of the generated PDF from the html to pdf tutorial](https://example.com/assets/html-to-pdf-result.png "html to pdf tutorial result preview")
-
 ## Bước 1 – Thêm Aspose.HTML vào Dự án của Bạn
 
 Đầu tiên, cho Maven biết nơi lấy các thư viện Aspose. Mở `pom.xml` của bạn và chèn phụ thuộc sau vào trong khối `<dependencies>`:

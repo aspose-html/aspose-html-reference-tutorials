@@ -142,8 +142,6 @@ Bên trong, Aspose.HTML sẽ phân tích markup, xây dựng DOM, áp dụng CSS
 
 Chạy chương trình từ IDE hoặc qua `java -cp ...` và mở file `output/cssGrid.png`. Bạn sẽ thấy một hình chữ nhật 400 × 200 px với hai ô màu được ghi nhãn “A” và “B”, cách nhau 10 px, và được viền bởi một đường màu đậm.
 
-![ví dụ cách render html sang PNG](https://example.com/assets/cssGrid.png "Kết quả render HTML sang PNG bằng Aspose.HTML")
-
 *Văn bản thay thế:* **ví dụ cách render html** hiển thị một CSS Grid được render dưới dạng PNG.
 
 Nếu ảnh không đúng như mong đợi—có thể do phông chữ thiếu—hãy cân nhắc nhúng web‑fonts trong HTML hoặc sử dụng `saveOptions.setFontEmbeddingMode(FontEmbeddingMode.EMBED_ALL);`.

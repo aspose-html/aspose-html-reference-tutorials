@@ -227,8 +227,6 @@ Et ensuite ? Essayez d'étendre la fonction pour modifier les couleurs de trait
 
 N'hésitez pas à expérimenter, partager vos découvertes, ou poser des questions dans les commentaires. Bon codage, et profitez du monde coloré de la manipulation programmatique de SVG !
 
-![Edit SVG with Python example](https://example.com/placeholder-image.png "Edit SVG with Python example")
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.

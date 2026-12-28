@@ -123,8 +123,6 @@ Jika direktori tidak ada, `Save` akan melemparkan exception—jadi pastikan path
 
 Setelah menjalankan program, Anda harus menemukan `output.png` di lokasi yang Anda tentukan. Membukanya akan menampilkan kanvas putih 800 × 600 dengan kata **Hello** dirender tebal, terpusat (atau rata kiri tergantung HTML Anda). Berikut placeholder visual singkat:
 
-![how to render html example](https://example.com/placeholder.png "how to render html to PNG using Aspose.Html")
-
 *Teks alt gambar*: **how to render html** – contoh output PNG yang dihasilkan oleh Aspose.Html.
 
 ## Kasus Tepi & Pertanyaan Umum

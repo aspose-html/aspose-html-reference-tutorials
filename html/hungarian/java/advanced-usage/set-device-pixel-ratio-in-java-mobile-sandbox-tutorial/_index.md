@@ -216,8 +216,6 @@ A: Each `Sandbox` instance is isolated, but you should avoid sharing a single in
 
 ## Vizuális áttekintés
 
-![Diagram showing set device pixel ratio in mobile sandbox](https://example.com/images/sandbox-diagram.png "set device pixel ratio diagram")
-
 [Diagram showing set device pixel ratio in mobile sandbox](https://example.com/images/sandbox-diagram.png "set device pixel ratio diagram")
 
 *A fenti illusztráció a folyamatot mutatja a `SandboxOptions` konfigurálásától (beleértve a **set screen width height** és **set device pixel ratio** beállításokat) egy URL betöltéséig és a cím kinyeréséig.*

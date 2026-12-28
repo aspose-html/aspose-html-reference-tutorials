@@ -101,8 +101,6 @@ IDE를 떠나지 않고 **fetch api data**를 Java에서 가져오는 방법이 
 
 예를 들어 `C:/temp/async-page.html` 같은 경로에 저장합니다. 이 경로는 Java 코드에서 사용됩니다.
 
-![fetch api 데이터 예시](https://example.com/fetch-api-data.png "fetch api 데이터 예시")
-
 *이미지 대체 텍스트: fetch api 데이터 예시 – GitHub 별 개수 콘솔 출력 화면.*
 
 ## 2단계: Java에서 HTML 문서 로드

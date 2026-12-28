@@ -209,8 +209,6 @@ Volgende stappen? Probeer verschillende paginavormen zoals **A4** of een aangepa
 
 Happy coding, en moge je PDF‑bestanden altijd precies zo eruitzien als jij wilt! 
 
-![Hoe lettertypen in PDF-conversie in te sluiten](https://example.com/images/embed-fonts.png "Hoe lettertypen in PDF-conversie in te sluiten")
-
 ---
 
 **Laatst bijgewerkt:** 2026-04-12  

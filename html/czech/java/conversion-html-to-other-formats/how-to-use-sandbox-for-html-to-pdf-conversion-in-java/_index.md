@@ -172,8 +172,6 @@ public class SandboxTutorial {
 
 ## Vizualizace
 
-![Diagram ilustrující, jak používat sandbox pro konverzi HTML‑to‑PDF](https://example.com/placeholder.png "jak používat sandbox diagram")
-
 *Obrázek ukazuje tok: Java kód → SandboxOptions → DocumentSandbox → Converter → PDF.*
 
 ## Shrnutí – Co jsme probrali

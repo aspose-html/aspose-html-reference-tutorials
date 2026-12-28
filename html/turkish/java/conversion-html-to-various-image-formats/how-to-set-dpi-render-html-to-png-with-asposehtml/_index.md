@@ -32,8 +32,6 @@ Bu öğreticide canlı bir URL alıp onu PNG dosyasına render edeceğiz, **gör
 
 > **Pro ipucu:** Sadece hızlı bir küçük resim istiyorsanız DPI'yi 96 DPI (çoğu ekranın varsayılanı) olarak bırakabilirsiniz. Baskıya hazır varlıklar için DPI'yi 300 DPI ya da daha yüksek bir değere çıkarın.
 
-![dpi ayarlama örneği](https://example.com/images/how-to-set-dpi.png "dpi ayarlama örneği")
-
 ## Gerekenler
 
 - **Java 17** (veya daha yeni bir JDK).  

@@ -301,7 +301,6 @@ We’ve demonstrated **how to create pdf from markdown** using Aspose.HTML for J
 
 *Счастливого кодинга!*
 
-![пример генерации pdf](https://example.com/images/pdf-generation-diagram.png "Диаграмма, показывающая поток markdown → HTML → PDF")
 [пример генерации pdf](https://example.com/images/pdf-generation-diagram.png "Диаграмма, показывающая поток markdown → HTML → PDF")
 
 ## Часто задаваемые вопросы

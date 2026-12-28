@@ -148,8 +148,6 @@ namespace AsposeHtmlToPdfDemo
 - **Визуал:** Одностраничный PDF, содержащий заголовок и абзац. Текст абзаца выглядит чётко, без размытия от анти‑алиасинга.  
 - **Вывод в консоль:** `PDF successfully created at: output/hinted.pdf`
 
-![Пример создания PDF из HTML](https://example.com/images/create-pdf-from-html.png "Создание PDF из HTML – отрендеренный результат")
-
 *Текст alt изображения:* **create pdf from html example** – показывает отрендеренный PDF с подсказанным текстом.
 
 ## Улучшение качества текста в PDF – Почему помогает Hinting

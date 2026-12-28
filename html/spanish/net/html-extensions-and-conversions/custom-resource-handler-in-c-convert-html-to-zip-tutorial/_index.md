@@ -221,5 +221,3 @@ El patrón escala: sustituye el `MemoryStream` en memoria por un stream de blob 
 --- 
 
 *Imagen que ilustra el flujo de un custom resource handler convirtiendo HTML en un archivo ZIP.*
-
-![custom resource handler workflow](https://example.com/placeholder-image.png "custom resource handler workflow")

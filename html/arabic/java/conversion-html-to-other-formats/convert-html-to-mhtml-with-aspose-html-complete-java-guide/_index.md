@@ -140,8 +140,6 @@ public class HtmlToMhtml {
 
 > **الناتج المتوقع:** بعد تشغيل البرنامج، ستجد `sample.mhtml` داخل مجلد `output`. فتحه في متصفح (Chrome، Edge، أو Firefox) يجب أن يعرض الصفحة الأصلية تمامًا كما كانت عند حفظ HTML.
 
-![مخطط مثال تحويل HTML إلى MHTML](https://example.com/convert-html-to-mhtml-diagram.png "Diagram showing the flow from HTML file to MHTML output")
-
 ---
 
 ## كيفية تحويل HTML – إعداد بيئتك

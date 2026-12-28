@@ -66,8 +66,6 @@ V tomto tutoriálu projdeme kompletním, spustitelným příkladem, který přes
 
 ---
 
-![Diagram ukazující tok ukládání HTML do zip](https://example.com/images/save-html-to-zip-diagram.png "ukázkový diagram ukládání html do zip")
-
 ## Uložení HTML do ZIP – Přehled krok za krokem
 
 Níže je vysoká úroveň plánu. Každý bod odpovídá pozdější sekci H2.

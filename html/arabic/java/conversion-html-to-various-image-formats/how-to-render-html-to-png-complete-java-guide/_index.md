@@ -197,8 +197,6 @@ java -cp ".:path/to/aspose-html.jar" SandboxRenderExample
 
 ## لقطة شاشة للنتيجة المتوقعة
 
-![نتيجة كيفية تحويل HTML](https://example.com/output-screenshot.png "لقطة شاشة لملف PNG المُحوَّل – كيفية تحويل HTML")
-
 *الصورة أعلاه تُظهر نتيجة نموذجية عند عرض صفحة HTML بسيطة.*
 
 ---

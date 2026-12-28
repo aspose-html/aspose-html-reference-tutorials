@@ -234,8 +234,6 @@ Uruchom ją, obserwuj konsolę i udało Ci się **uruchomić JavaScript z Javy**
 
 ## ## Ilustracja obrazkowa
 
-![Run JavaScript from Java custom user-agent example](https://example.com/images/run-js-from-java.png "Run JavaScript from Java custom user-agent example")
-
 *Diagram przedstawia przepływ: Java → Aspose.HTML `Window` → Wykonanie JavaScript → Wynik.*
 
 ---

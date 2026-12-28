@@ -40,8 +40,6 @@ Neste tutorial vamos percorrer um exemplo completo e executável que mostra como
 
 É isso — sem servidores extras, sem navegadores headless, apenas algumas linhas de Java limpo.
 
-![Exemplo de agente de usuário personalizado](https://example.com/image.png "agente de usuário personalizado em sandbox Java")
-
 ## Etapa 1: Configurar o sandbox – o local onde você **define agente de usuário personalizado**
 
 O sandbox é um ambiente leve e isolado que imita um navegador. Primeiro criamos um objeto `SandboxOptions` e informamos o tamanho da tela e a string *User‑Agent* que desejamos.

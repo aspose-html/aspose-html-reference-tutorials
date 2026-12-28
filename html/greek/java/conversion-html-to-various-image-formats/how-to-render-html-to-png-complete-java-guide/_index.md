@@ -198,8 +198,6 @@ java -cp ".:path/to/aspose-html.jar" SandboxRenderExample
 
 ## Αναμενόμενη Στιγμιότυπο Αποτελέσματος
 
-![how to render html result](https://example.com/output-screenshot.png "Screenshot of the rendered PNG file – how to render html")
-
 *Η παραπάνω εικόνα δείχνει ένα τυπικό αποτέλεσμα όταν αποδίδεται μια απλή σελίδα HTML.*
 
 ---

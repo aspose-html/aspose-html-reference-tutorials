@@ -67,8 +67,6 @@ url: /hi/net/html-extensions-and-conversions/save-html-to-zip-complete-aspose-ht
 
 ---
 
-![Diagram showing the flow of saving HTML to zip](https://example.com/images/save-html-to-zip-diagram.png "save html to zip example diagram")
-
 ## Save HTML to ZIP – Step‑by‑Step Overview
 
 नीचे उच्च‑स्तरीय योजना है। प्रत्येक बुलेट बाद के H2 सेक्शन से मेल खाता है।

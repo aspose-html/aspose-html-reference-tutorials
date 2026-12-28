@@ -256,7 +256,6 @@ public class ParallelConversionTutorial {
 
 ## Kép illusztráció
 
-![html pdf konvertálás példa](https://example.com/convert-html-to-pdf-diagram.png "Diagram, amely a HTML fájlok párhuzamos PDF-re konvertálását mutatja fix szálkészlettel")
 [html pdf konvertálás példa](https://example.com/convert-html-to-pdf-diagram.png "Diagram, amely a HTML fájlok párhuzamos PDF-re konvertálását mutatja fix szálkészlettel")
 
 *A diagram (az alt szöveg tartalmazza a fő kulcsszót) szemlélteti, hogyan veszi fel minden szál a HTML fájlt, végrehajtja a konverziót, és írja a PDF kimenetet.*  

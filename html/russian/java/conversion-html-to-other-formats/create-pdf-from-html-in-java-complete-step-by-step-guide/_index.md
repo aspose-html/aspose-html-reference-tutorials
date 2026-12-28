@@ -243,6 +243,4 @@ PDF created at C:/my-project/output.pdf
 
 --- 
 
-![Create PDF from HTML diagram](https://example.com/images/create-pdf-from-html.png "Diagram illustrating the HTML → PDF conversion flow – create pdf from html")
-
 *Image alt text: Диаграмма создания PDF из HTML*

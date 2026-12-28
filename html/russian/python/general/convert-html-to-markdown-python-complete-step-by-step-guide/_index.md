@@ -65,8 +65,6 @@ url: /ru/python/general/convert-html-to-markdown-python-complete-step-by-step-gu
 
 Вот и всё. Никаких дополнительных pip‑пакетов, никаких сложных флагов командной строки. Приступим.
 
-![пример convert html to markdown python](https://example.com/image.png "пример convert html to markdown python")
-
 ## convert html to markdown python – Настройка окружения
 
 Первым делом: установить пакет Aspose.HTML. Откройте терминал и выполните:

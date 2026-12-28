@@ -202,8 +202,6 @@ Vous pouvez maintenant ouvrir n'importe lequel des fichiers `.svg` générés da
 
 Voici un diagramme rapide du flux de données—du fichier HTML source aux fichiers SVG individuels sur le disque.
 
-![Diagramme du processus d'extraction SVG à partir de HTML](https://example.com/diagram.png "Flux de travail d'extraction SVG à partir de HTML")
-
 *Texte alternatif : Diagramme montrant comment extraire SVG à partir de HTML en utilisant Python et Aspose.HTML.*
 
 ## Étendre la solution

@@ -44,8 +44,6 @@ Bạn sẽ thấy tại sao **custom resource handler** thường là lựa ch�
 
 ---
 
-![Diagram showing convert html to zip process](https://example.com/convert-html-to-zip-diagram.png "chuyển đổi html sang zip")
-
 *Hình minh hoạ trên mô tả luồng từ tài liệu HTML trong bộ nhớ đến tệp ZIP trên đĩa.*
 
 ---

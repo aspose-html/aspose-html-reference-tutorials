@@ -186,8 +186,6 @@ Pokud uvidíte `false`, zkontrolujte konzoli na chybějící fonty nebo barevné
 
 ## Vizuální přehled
 
-![diagram převodu java html to pdf](https://example.com/java-html-to-pdf-flow.png "diagram převodu java html to pdf")
-
 Diagram výše shrnuje pipeline: **java html to pdf** → nakonfigurujte `PdfSaveOptions` → spusťte `Converter` → volitelná validace.
 
 ## Závěr

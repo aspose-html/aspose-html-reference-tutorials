@@ -41,8 +41,6 @@ url: /hi/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-st
 
 बस इतना ही—कोई बाहरी ब्राउज़र नहीं, कोई भारी रेंडरिंग इंजन नहीं। तैयार हैं? चलिए शुरू करते हैं।
 
-![how to use aspose rendering example](https://example.com/placeholder.png "how to use aspose rendering example")
-
 ## चरण 1 – Aspose.HTML NuGet पैकेज इंस्टॉल करें
 
 सबसे पहले। अपने प्रोजेक्ट के टर्मिनल को खोलें और चलाएँ:

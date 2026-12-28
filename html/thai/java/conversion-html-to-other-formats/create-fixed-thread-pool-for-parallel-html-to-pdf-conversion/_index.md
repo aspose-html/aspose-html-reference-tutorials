@@ -35,8 +35,6 @@ url: /th/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-para
 * เคล็ดลับเร็ว ๆ เพื่อ **add paragraph HTML** ให้กับแต่ละเอกสารเพื่อดูการแปลง.  
 * ขั้นตอนที่แน่นอนเพื่อ **save HTML as PDF** และทำความสะอาด thread pool.
 
-![แผนภาพสร้าง Fixed Thread Pool](https://example.com/fixed-thread-pool.png "แผนภาพสร้าง Fixed Thread Pool"){alt="แผนภาพสร้าง Fixed Thread Pool"}
-
 ## ขั้นตอนที่ 1: สร้าง Fixed Thread Pool สำหรับการประมวลผลแบบขนาน
 
 สิ่งแรกที่เราต้องการคือ pool ของ worker threads ที่ตรงกับจำนวน logical cores ของเครื่อง. การใช้ `Runtime.getRuntime().availableProcessors()` รับประกันว่าเราจะไม่ทำให้ CPU ถูก overload, ซึ่งจริง ๆ แล้วจะทำให้ช้าลง.

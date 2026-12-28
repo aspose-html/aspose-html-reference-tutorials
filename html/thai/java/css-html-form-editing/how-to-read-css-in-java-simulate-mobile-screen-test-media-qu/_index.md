@@ -173,8 +173,6 @@ public class SandboxTutorial {
 
 ## อ้างอิงภาพ
 
-![วิธีอ่าน css ในการจำลอง sandbox](https://example.com/images/css-read-sandbox.png "วิธีอ่าน css ในการจำลอง sandbox")
-
 *ภาพหน้าจอแสดงผลลัพธ์คอนโซลหลังจากรันโค้ดตัวอย่าง.*
 
 ## สรุป

@@ -51,8 +51,6 @@ url: /hi/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert
 
 बस इतना ही। कोई अतिरिक्त सर्वर नहीं, कोई Docker जिम्नास्टिक नहीं। सिर्फ सादा Java और एक ठोस **java thread pool tutorial** आधार।
 
-![java thread pool tutorial आरेख](https://example.com/thread-pool-diagram.png "java thread pool tutorial – समांतर रूपांतरण प्रवाह का दृश्य अवलोकन")
-
 *Alt text: एक आरेख जो एक java thread pool tutorial को दर्शाता है जो कई HTML फ़ाइलों को समांतर रूप से प्रोसेस करता है।*
 
 ---

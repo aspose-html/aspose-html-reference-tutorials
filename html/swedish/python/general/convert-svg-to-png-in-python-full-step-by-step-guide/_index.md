@@ -197,8 +197,6 @@ python convert_svg.py ./assets/logo.svg ./output/logo.png
 
 Du bör se en grön bockmarkering och PNG‑filen kommer att visas i `./output`.  
 
-![convert svg to png output](https://example.com/images/convert-svg-to-png.png "Result of convert svg to png operation")
-
 *Bilden ovan visar en liten logotyp som ursprungligen var en SVG, nu rasteriserad som en skarp PNG.*
 
 ---

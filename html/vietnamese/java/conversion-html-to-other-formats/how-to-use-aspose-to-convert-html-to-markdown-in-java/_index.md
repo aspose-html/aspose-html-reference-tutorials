@@ -170,8 +170,6 @@ Markdown tự nó không chứa CSS, nhưng Aspose có thể nhúng kiểu inlin
 
 ## Tổng Quan Hình Ảnh
 
-![sơ đồ luồng chuyển đổi sử dụng aspose](https://example.com/images/aspose-html-to-md.png "luồng chuyển đổi sử dụng aspose")
-
 *Văn bản alt của hình ảnh chứa từ khóa chính, đáp ứng yêu cầu SEO.*
 
 ---

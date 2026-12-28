@@ -214,8 +214,6 @@ Elke conversie laadt het volledige HTML‑document in het geheugen. Als je met e
 
 ## Visueel Overzicht
 
-![Diagram dat HTML‑bestanden → ThreadPool → Aspose‑Conversie → PDF‑bestanden](https://example.com/diagram.png "workflow voor pdf maken van html")
-
 *Afbeeldings‑alt‑tekst:* **workflow voor pdf maken van html**
 
 ## Conclusie

@@ -171,8 +171,6 @@ Wenn Sie `styled_output.png` öffnen, sollten Sie den Text „Styled text“ fet
 | `styled_output.zip` | Enthält `index.html` plus alle eingebetteten Ressourcen (in diesem einfachen Beispiel keine). |
 | `styled_output.png` | 800 × 600 PNG, das den fett‑unterstrichenen Absatz zeigt. |
 
-![Beispielausgabe zum Zippen von HTML](https://example.com/images/styled_output.png "Beispielausgabe zum Zippen von HTML")
-
 *Bild-Alt-Text*: **Beispielausgabe zum Zippen von HTML**
 
 ## Schritt 6: Abschluss mit einer freundlichen Konsolennachricht

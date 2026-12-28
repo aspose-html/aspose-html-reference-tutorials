@@ -172,8 +172,6 @@ A: 코드를 루프 안에 넣고 각 반복마다 입력/출력 경로를 변�
 
 ## 🎨 시각적 개요
 
-![기본 폰트 크기를 크게 설정한 EPUB → PDF 변환 – Java 일러스트](https://example.com/convert-epub-to-pdf-diagram.png "EPUB을 PDF로 변환")
-
 *다이어그램은 흐름을 보여줍니다: EPUB 로드 → CSS 삽입 → 변환 → 폰트가 증가된 PDF.*
 
 ---

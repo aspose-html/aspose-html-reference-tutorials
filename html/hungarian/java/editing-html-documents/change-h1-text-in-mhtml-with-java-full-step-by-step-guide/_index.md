@@ -200,8 +200,6 @@ Az Aspose.HTML egy teljes funkcionalitású DOM‑ot biztosít, amely hasonló a
 
 ## Vizuális áttekintés
 
-![change h1 text example](https://example.com/images/change-h1-text.png "Diagram showing before/after of h1 text in MHTML")
-
 *Image alt text: change h1 text example* – ez a kép szemlélteti a címsor állapotát a Java kód futtatása előtt és után.
 
 ## Összegzés

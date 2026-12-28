@@ -131,8 +131,6 @@ Jeśli strona używa ciemnego nagłówka w wersji mobilnej, wynik to odzwiercied
 
 ## Przegląd wizualny
 
-![Diagram pokazujący, jak ustawiony współczynnik pikseli urządzenia, własny user agent i viewport łączą się w sandboxie Aspose.HTML, aby symulować urządzenie mobilne](https://example.com/images/sandbox-diagram.png)
-
 *Tekst alternatywny obrazu zawiera główne słowo kluczowe, pomagając zarówno robotom wyszukiwarek, jak i czytnikom ekranu.*
 
 ## Częste pułapki i jak ich unikać

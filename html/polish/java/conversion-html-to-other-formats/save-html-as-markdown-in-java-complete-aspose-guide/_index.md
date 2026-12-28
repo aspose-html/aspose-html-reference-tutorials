@@ -258,8 +258,6 @@ Pokazaliśmy Ci **jak zapisać HTML jako markdown** przy użyciu Aspose.HTML for
 
 Masz własny pomysł, którym chcesz się podzielić? Dodaj komentarz, sforkuj przykład na GitHub i otwórz pull request. Szczęśliwego kodowania!
 
-![Diagram showing HTML → Aspose.HTML → GitHub‑flavored Markdown](https://example.com/diagram.png "save html as markdown workflow")
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.

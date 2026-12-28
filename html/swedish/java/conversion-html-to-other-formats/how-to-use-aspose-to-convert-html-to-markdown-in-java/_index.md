@@ -169,8 +169,6 @@ Markdown i sig bär inte CSS, men Aspose kan bädda in inline‑stilar som HTML�
 
 ## Visuell översikt
 
-![diagram för hur man använder aspose konverteringsflöde](https://example.com/images/aspose-html-to-md.png "diagram för hur man använder aspose konverteringsflöde")
-
 *Bildens alt‑text innehåller huvudnyckelordet, vilket uppfyller SEO‑kraven.*
 
 ---

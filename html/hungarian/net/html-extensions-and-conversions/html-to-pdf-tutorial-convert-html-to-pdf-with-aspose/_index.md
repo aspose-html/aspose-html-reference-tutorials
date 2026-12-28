@@ -170,8 +170,6 @@ class Program
 
 **Várható kimenet:** Egy `output.pdf` nevű fájl, amely az `input.html` mellett helyezkedik el. Nyisd meg, és egy hű PDF ábrázolást látsz az eredeti oldalról, beleértve minden JavaScript‑ által generált tartalmat.
 
-![HTML‑PDF oktató kimenet előnézete](https://example.com/preview.png "HTML‑PDF oktató – megjelenített PDF eredmény")
-
 *Kép alternatív szövege:* **html to pdf tutorial** előnézet, amely a megjelenített PDF oldalt mutatja.
 
 ## Következtetés  

@@ -174,8 +174,6 @@ L'exécution du programme affiche une ligne de confirmation et génère `output.
 
 ## Résumé visuel
 
-![Diagramme illustrant comment intégrer des polices lors de la conversion d'EPUB en PDF](https://example.com/diagram-embed-fonts.png "Comment intégrer des polices")
-
 *L'image ci‑dessus montre le flux : EPUB → HTMLDocument → PdfSaveOptions (intégration des polices + marges) → Converter → PDF.*
 
 ## Conclusion

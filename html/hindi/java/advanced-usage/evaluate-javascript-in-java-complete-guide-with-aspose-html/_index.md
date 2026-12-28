@@ -116,8 +116,6 @@ Aspose.HTML एक `ScriptEngine` प्रदान करता है जो 
 
 ---
 
-![Java में JavaScript मूल्यांकन उदाहरण](https://example.com/images/eval-js-in-java.png)
-
 *छवि वैकल्पिक पाठ: Java में JavaScript मूल्यांकन उदाहरण – दिखाता है कि Java कंसोल में परिणाम प्रिंट हो रहे हैं*
 
 ## सामान्य विविधताएँ और किनारे के मामले

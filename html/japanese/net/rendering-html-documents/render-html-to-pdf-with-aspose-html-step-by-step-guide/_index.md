@@ -185,8 +185,6 @@ class FontStyleDemo
 
 プログラムを実行すると、デスクトップ上に `styled.pdf` という名前のファイルが生成されます。開くと 24 px イタリック体 Arial で **Hello, Aspose.HTML!** と表示された 1 ページの PDF が確認でき、CSS の指示通りにレンダリングされています。
 
-![render html to pdf example](https://example.com/render-html-to-pdf.png "Screenshot of the generated PDF – render html to pdf")
-
 ---
 
 ## FAQ とエッジケース

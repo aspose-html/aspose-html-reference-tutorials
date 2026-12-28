@@ -221,8 +221,6 @@ PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 
 Nyisd meg a PDF‑et, és látni fogod a renderelt HTML‑t pontosan úgy, ahogy megtervezted.
 
-![Diagram, amely bemutatja a HTML fájlból a PDF kimenetig tartó folyamatot az html to pdf tutorialban](https://example.com/diagram.png "HTML‑PDF oktató diagram")
-
 *A kép alt szövege tartalmazza a fő kulcsszót, ezzel megfelelve az SEO‑nak.*
 
 ## Összegzés

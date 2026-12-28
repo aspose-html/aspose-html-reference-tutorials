@@ -40,8 +40,6 @@ url: /ru/java/editing-html-documents/how-to-extract-html-in-java-extract-text-hi
 
 ---
 
-![диаграмма как извлечь html](https://example.com/placeholder.png "пример как извлечь html")
-
 *Текст alt изображения: пример как извлечь html, показывающий процесс от загрузки до сохранения.*
 
 ## Как извлечь HTML — загрузка документа

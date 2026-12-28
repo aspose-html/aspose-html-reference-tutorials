@@ -257,8 +257,6 @@ Te hemos mostrado **cómo guardar HTML como markdown** usando Aspose.HTML para J
 
 ¿Tienes una variante que te gustaría compartir? Deja un comentario, o haz fork del ejemplo en GitHub y abre un pull request. ¡Feliz codificación!
 
-![Diagrama que muestra HTML → Aspose.HTML → Markdown con sabor GitHub](https://example.com/diagram.png "flujo de trabajo para guardar html como markdown")
-
 ## ¿Qué Deberías Aprender Después?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

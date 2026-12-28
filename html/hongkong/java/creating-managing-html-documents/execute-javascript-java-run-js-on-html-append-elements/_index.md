@@ -194,8 +194,6 @@ try {
 
 ## 視覺概覽
 
-![執行 JavaScript Java 工作流程圖](https://example.com/execute-js-java.png "執行 JavaScript Java 圖示，顯示文件載入 → 腳本引擎 → DOM 修改 → 輸出")
-
 *圖片說明：* *execute javascript java 圖示說明在 HTML 上執行 JavaScript 並將元素加入 body 的步驟。*
 
 ## 結論

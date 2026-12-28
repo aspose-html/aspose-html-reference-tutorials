@@ -67,8 +67,6 @@ url: /zh/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-web
 
 就这么简单。无需额外服务、无需无头浏览器，纯 .NET 代码即可。
 
-![自定义资源处理程序保存渲染资源](https://example.com/assets/custom-resource-handler.png "自定义资源处理程序")
-
 ## 第一步：构建 **Custom Resource Handler**
 
 首先需要一个继承自 `ResourceHandler` 的类。这就是魔法发生的地方：渲染器请求的每个图像、CSS 文件或字体都会通过你的处理程序路由，你可以决定将它们写入何处。

@@ -49,8 +49,6 @@ Si vous n'avez pas encore ajouté Aspose.HTML à votre projet, insérez la dépe
 
 Maintenant, plongeons‑y.
 
-![capture d'écran de lecture du css](https://example.com/placeholder.png "exemple de lecture du css en Java")
-
 ## Comment lire les valeurs CSS en Java
 
 ### Étape 1 – Charger le document HTML (load html document java)

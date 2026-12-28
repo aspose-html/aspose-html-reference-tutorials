@@ -132,8 +132,6 @@ using (Bitmap bitmapImage = document.RenderToBitmap(renderingOptions))
 
 Po uruchomieniu programu (`dotnet run`) powinien pojawić się plik o nazwie **hello.png** w folderze projektu. Po otwarciu zobaczysz białe płótno z dużym nagłówkiem „Hello, world!” wyrenderowanym w Arial 24 pt.
 
-![Diagram przedstawiający przepływ konwersji HTML do obrazu](https://example.com/diagram.png "Przepływ konwersji HTML do obrazu"){: alt="Diagram przedstawiający przepływ konwersji HTML do obrazu"}
-
 *(Tekst alternatywny obrazu zawiera główne słowo kluczowe dla SEO.)*
 
 ## Krok 5: Zweryfikuj wynik i obsłuż typowe przypadki brzegowe

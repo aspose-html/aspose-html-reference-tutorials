@@ -49,8 +49,6 @@ Dalam tutorial ini kami akan membahas **cara mengunduh ikon** dari file HTML men
 
 Sudah siap? Bagus—mari kita mulai.
 
-![Contoh cara mengunduh ikon](https://example.com/placeholder.png "contoh cara mengunduh ikon")
-
 ---
 
 ## Langkah 1: Muat Dokumen HTML di Python  

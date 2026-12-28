@@ -63,8 +63,6 @@ Tidak memerlukan layanan eksternal—hanya pustaka standar dan paket **Beautiful
 
 ---
 
-![Screenshot showing Python script extracting icons – how to extract icons](https://example.com/images/extract-icons-python.png "cara mengekstrak ikon")
-
 *Image alt text: "cara mengekstrak ikon menggunakan skrip Python"*
 
 ## Prasyarat

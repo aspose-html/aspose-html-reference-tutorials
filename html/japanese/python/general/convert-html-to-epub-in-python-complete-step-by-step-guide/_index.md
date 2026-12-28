@@ -50,8 +50,6 @@ HTMLを **convert HTML to EPUB** したいけど、頭を抱えるほど大変�
 
 ---
 
-![Conversion pipeline diagram](https://example.com/images/convert-html-epub.png "Diagram showing convert html to epub workflow")
-
 ## 作成するもの
 
 - **Python の組み込み `pathlib` と `io` モジュール** を使って HTML ファイルをロードする方法。  

@@ -81,8 +81,6 @@ url: /th/net/rendering-html-documents/render-html-to-image-in-c-complete-guide/
 - การอ้างอิงไลบรารีการเรนเดอร์ HTML ที่คุณใช้ (เช่น **HtmlRenderer**, **HtmlAgilityPack**, หรือไลบรารีใด ๆ ที่มี `HtmlRenderer.Render`)  
 - อินสแตนซ์ `HtmlDocument` ที่มีอยู่แล้ว (สมมติว่าโหลดจากไฟล์หรือสตริงแล้ว)
 
-![Render HTML to image example](https://example.com/render-html-to-image.png "Render HTML to image example – a clean PNG snapshot of a styled web page")
-
 ## Step 1 – Configure Image Rendering Options (Antialiasing)
 
 ### Why antialiasing matters

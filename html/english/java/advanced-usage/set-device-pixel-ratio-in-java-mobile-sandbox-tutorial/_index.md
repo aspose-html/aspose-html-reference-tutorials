@@ -217,8 +217,6 @@ A: Each `Sandbox` instance is isolated, but you should avoid sharing a single in
 
 ## Visual overview
 
-![Diagram showing set device pixel ratio in mobile sandbox](https://example.com/images/sandbox-diagram.png "set device pixel ratio diagram")
-
 [Diagram showing set device pixel ratio in mobile sandbox](https://example.com/images/sandbox-diagram.png "set device pixel ratio diagram")
 
 *The illustration above maps the flow from configuring `SandboxOptions` (including **set screen width height** and **set device pixel ratio**) to loading a URL and extracting the title.*

@@ -232,8 +232,6 @@ Aspose.HTML يكتب رسائل تشخيصية إلى وحدة التحكم بش
 
 ## Visual Overview
 
-![مخطط تحويل HTML إلى PDF دفعي](https://example.com/batch-diagram.png "مخطط يوضح كيفية طابور ومعالجة تحويل HTML إلى PDF، وتحويل SVG إلى PNG، وتحويل EPUB إلى DOCX معًا")
-
 *نص بديل للصورة:* **html to pdf conversion** مخطط يوضح معالجة أنواع ملفات متعددة في تشغيل واحد.
 
 ---

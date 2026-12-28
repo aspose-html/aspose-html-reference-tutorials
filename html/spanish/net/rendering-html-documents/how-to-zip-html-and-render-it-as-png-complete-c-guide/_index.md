@@ -171,8 +171,6 @@ Al abrir `styled_output.png` deberías ver el texto “Styled text” en negrita
 | `styled_output.zip` | Contiene `index.html` más cualquier recurso en línea (ninguno en este ejemplo sencillo). |
 | `styled_output.png` | PNG de 800 × 600 que muestra el párrafo subrayado en negrita. |
 
-![how to zip html example output](https://example.com/images/styled_output.png "how to zip html example output")
-
 *Texto alternativo de la imagen*: **ejemplo de salida de cómo comprimir html**
 
 ## Paso 6: Concluir con un mensaje amigable en la consola

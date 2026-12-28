@@ -42,8 +42,6 @@ Ezeknek a feltételeknek a megléte megakadályozza a későbbi „nem találom 
 
 ## Áttekintés: HTML-ből markdown létrehozása Aspose.HTML segítségével
 
-![HTML-ből markdown létrehozásának diagramja](https://example.com/create-markdown-from-html.png "Diagram, amely bemutatja a HTML bemenet → Aspose.HTML konverter → Markdown kimenet folyamatát")
-
 A fenti kép (az alt szöveg tartalmazza az elsődleges kulcsszót) illusztrálja a folyamatot:
 
 1. **Olvasd be a HTML fájlt** a lemezről.

@@ -190,8 +190,6 @@ A: Usa `PdfConversionOptions.setPdfACompliance(PdfACompliance.PdfA_1b)` antes de
 
 ## Visión general visual
 
-![diagrama de ejemplo de cómo comprimir pdf](https://example.com/images/compress-pdf-diagram.png "Diagrama que muestra la canalización de conversión de HTML → Sandbox (pantalla personalizada) → Opciones PDF (comprimir) → PDF de salida")
-
 *El texto alternativo incluye la palabra clave principal para cumplir con los requisitos de SEO.*
 
 ## Conclusión

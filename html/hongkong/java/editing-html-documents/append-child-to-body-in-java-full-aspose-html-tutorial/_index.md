@@ -134,8 +134,6 @@ HTML edited and saved.
 
 請注意在閉合 `</body>` 標籤前新增的 `<p>`——這正是我們想要達成的 **append child to body** 效果。
 
-![示意圖：段落節點被附加至 body 元素 – append child to body](https://example.com/append-child-body.png "append child to body 範例")
-
 *圖片替代文字：**append child to body** 示意圖*
 
 ## 常見問題與注意事項

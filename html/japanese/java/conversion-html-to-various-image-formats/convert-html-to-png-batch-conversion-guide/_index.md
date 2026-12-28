@@ -71,8 +71,6 @@ In this tutorial we’ll walk through a complete, ready‑to‑run solution that
 
 ---
 
-![HTML フォルダー → Java バッチコンバータ → PNG 出力フォルダーへのフローを示す図 (convert html to png)](https://example.com/convert-html-to-png-flow.png "convert html to png フロー")
-
 *画像の代替テキスト: Java バッチプロセスを使用して html を png に変換する方法を示す図です。*
 
 ## クイック回答

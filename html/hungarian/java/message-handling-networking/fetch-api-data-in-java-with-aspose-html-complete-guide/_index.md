@@ -103,8 +103,6 @@ Először hozz létre egy minimális HTML fájlt, amely az async függvényt tar
 
 Mentse el ezt a fájlt egy elérhető helyre, például `C:/temp/async-page.html`. Az útvonalat a Java kódban fogjuk használni.
 
-![fetch api data példája](https://example.com/fetch-api-data.png "fetch api data példája")
-
 *Kép alt szöveg: fetch api data példája, amely a GitHub csillagok konzol kimenetét mutatja.*
 
 ## 2. lépés: HTML dokumentum betöltése Java-ban

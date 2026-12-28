@@ -75,8 +75,6 @@ Gondolkodtál már azon, **hogyan rasterizáljunk SVG-t Pythonban**, amikor egy 
 
 Ennyi. Nincs nehéz képfeldolgozó csomag, nincs külső CLI eszköz. Csak Python és egyetlen csomag.
 
-![Hogyan rasterizáljunk SVG-t Pythonban – átalakítási folyamat diagramja](https://example.com/placeholder-image.png "Hogyan rasterizáljunk SVG-t Pythonban – átalakítási folyamat diagramja")
-
 ## 1. lépés: Aspose.HTML telepítése és importálása
 
 Először is—szerezzük be a könyvtárat a gépedre, és importáljuk a szükséges osztályokat.

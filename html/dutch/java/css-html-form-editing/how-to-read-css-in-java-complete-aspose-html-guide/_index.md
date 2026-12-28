@@ -84,8 +84,6 @@ Voordat we beginnen, zorg dat je het volgende hebt:
 
 Dat is alles — geen zware browsers, geen Selenium, alleen pure Java.
 
-![Schermafbeelding die een Java IDE toont die een HTML‑bestand laadt – hoe CSS te lezen](https://example.com/images/java-read-css.png "voorbeeld hoe CSS te lezen in Java")
-
 ## Hoe CSS lezen in Java – Stap‑voor‑stap
 
 Hieronder splitsen we het proces op in vier hapklare stappen. Elke stap heeft een duidelijk doel, een codefragment en een korte uitleg *waarom* het belangrijk is.

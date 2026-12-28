@@ -65,8 +65,6 @@ HTML を **convert html to markdown python** したいけど、依存関係が�
 
 以上だけです。追加の pip パッケージや面倒なコマンドラインオプションは不要です。さあ、始めましょう。
 
-![convert html to markdown python example](https://example.com/image.png "convert html to markdown python example")
-
 ## convert html to markdown python – 環境設定
 
 まずは Aspose.HTML パッケージをインストールします。ターミナルを開いて次のコマンドを実行してください。

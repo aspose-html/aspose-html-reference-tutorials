@@ -243,6 +243,4 @@ Java에서 **HTML을 PDF로 생성**하는 데 필요한 모든 과정을 다루
 
 --- 
 
-![HTML에서 PDF 생성 다이어그램](https://example.com/images/create-pdf-from-html.png "HTML → PDF 변환 흐름을 보여주는 다이어그램 – create pdf from html")
-
 *이미지 대체 텍스트: create pdf from html*

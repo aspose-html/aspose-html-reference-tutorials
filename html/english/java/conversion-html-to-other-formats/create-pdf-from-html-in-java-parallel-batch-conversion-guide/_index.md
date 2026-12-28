@@ -230,8 +230,6 @@ Each conversion loads the entire HTML document into memory. If you’re dealing 
 
 ## Visual Overview
 
-![Diagram showing HTML files → ThreadPool → Aspose Conversion → PDF files](https://example.com/diagram.png "create pdf from html workflow")
-
 *Image alt text:* **create pdf from html workflow**
 
 ---

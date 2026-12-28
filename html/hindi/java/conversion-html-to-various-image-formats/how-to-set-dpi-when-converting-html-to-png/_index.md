@@ -57,8 +57,6 @@ url: /hi/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-conve
 
 ## HTML को PNG में बदलते समय DPI सेट करने का तरीका
 
-![कोड में DPI सेटिंग दिखाने वाला आरेख – HTML को PNG में बदलते समय DPI कैसे सेट करें](https://example.com/images/dpi-setting.png)
-
 इमेज की शार्पनेस को नियंत्रित करने वाला **मुख्य कदम** `ImageSaveOptions` की `Resolution` प्रॉपर्टी है। नीचे हम इस प्रक्रिया को छोटे‑छोटे चरणों में विभाजित करेंगे।
 
 ### चरण 1: इनपुट और आउटपुट पाथ परिभाषित करें (convert html to png)

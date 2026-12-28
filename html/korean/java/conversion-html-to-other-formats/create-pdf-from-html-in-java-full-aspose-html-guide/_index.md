@@ -222,8 +222,6 @@ pdfOptions.setPdfStandard(PdfStandard.PDF_A_1B);
 
 아래 다이어그램은 Aspose.HTML을 이용해 HTML 파일에서 PDF 파일로 변환되는 흐름을 간단히 요약한 것입니다.
 
-![Diagram showing create pdf from html flow](https://example.com/images/html-to-pdf-flow.png "Diagram showing create pdf from html flow")
-
 *Image alt text:* **Diagram showing create pdf from html flow** – HTML을 읽고 리소스를 처리한 뒤 PDF를 작성하는 단계들을 보여줍니다.
 
 ## 결과 테스트 방법

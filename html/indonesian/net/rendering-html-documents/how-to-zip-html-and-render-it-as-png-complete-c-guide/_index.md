@@ -173,8 +173,6 @@ Saat Anda membuka `styled_output.png` Anda akan melihat teks “Styled text” d
 | `styled_output.zip` | Berisi `index.html` plus semua sumber daya inline (tidak ada dalam contoh sederhana ini). |
 | `styled_output.png` | PNG 800 × 600 yang menampilkan paragraf bold‑underlined. |
 
-![contoh output how to zip html](https://example.com/images/styled_output.png "contoh output how to zip html")
-
 *Teks alt gambar*: **contoh output how to zip html**
 
 ## Langkah 6: Tutup dengan Pesan Konsol yang Ramah

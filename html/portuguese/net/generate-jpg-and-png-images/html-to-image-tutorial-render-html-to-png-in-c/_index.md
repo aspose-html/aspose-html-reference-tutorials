@@ -132,8 +132,6 @@ using (Bitmap bitmapImage = document.RenderToBitmap(renderingOptions))
 
 Ao executar o programa (`dotnet run`), você deverá ver um arquivo chamado **hello.png** na pasta do projeto. Ao abri‑lo, aparecerá uma tela branca com o título “Hello, world!” grande, renderizado em Arial 24 pt.
 
-![Diagram showing HTML to image conversion flow](https://example.com/diagram.png "HTML to Image Conversion Flow"){: alt="Diagram showing HTML to image conversion flow"}
-
 *(O texto alternativo da imagem inclui a palavra‑chave principal para SEO.)*
 
 ## Etapa 5: Verificar a Saída e Tratar Casos de Borda Comuns

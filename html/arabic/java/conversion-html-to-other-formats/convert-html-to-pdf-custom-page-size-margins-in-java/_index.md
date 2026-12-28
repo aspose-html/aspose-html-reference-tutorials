@@ -172,8 +172,6 @@ PDF created with custom layout at YOUR_DIRECTORY/output.pdf
 * هوامش موحدة حول المحتوى.
 * تطبيق CSS كما لو أن الصفحة مطبوعة (بفضل `setMediaType("print")`).
 
-![مثال على تحويل HTML إلى PDF](https://example.com/convert-html-to-pdf-output.png "مثال على تحويل html إلى pdf")
-
 *نص alt للصورة يتضمن الكلمة المفتاحية الأساسية لتحسين محركات البحث.*
 
 ## الحالات الخاصة الشائعة وكيفية التعامل معها

@@ -103,8 +103,6 @@ Bây giờ, chúng ta cùng khám phá mã nguồn.
 
 Lưu tệp này ở một vị trí có thể truy cập, ví dụ `C:/temp/async-page.html`. Đường dẫn sẽ được dùng trong mã Java.
 
-![fetch api data example](https://example.com/fetch-api-data.png "fetch api data example")
-
 *Văn bản thay thế ảnh: ví dụ fetch api data hiển thị đầu ra console của số sao trên GitHub.*
 
 ## Bước 2: Tải tài liệu HTML trong Java

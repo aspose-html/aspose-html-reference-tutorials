@@ -225,8 +225,6 @@ namespace HtmlToPngDemo
 
 `dotnet run`을 실행하면 콘솔에 성공이 확인됩니다. `output.png`를 열면 `input.html`의 정확한 시각적 표현을 확인할 수 있습니다.
 
-![HTML을 PNG로 렌더링 예시](https://example.com/render-html-to-png.png "HTML을 PNG로 렌더링 출력 예시")
-
 *이미지 대체 텍스트:* **HTML을 PNG로 렌더링 예시** – HTML 파일에서 생성된 PNG를 보여줍니다.
 
 ## 자주 묻는 질문

@@ -199,8 +199,6 @@ Converter.convertFromString(htmlWithStyle, pdfPath, new PdfConvertOptions());
 
 ## 視覺概覽  
 
-![Flow diagram showing convert markdown to pdf pipeline – markdown file → HTML string → PDF file](https://example.com/markdown-to-pdf-flow.png)
-
 *Alt text:* **convert markdown to pdf** 流程圖說明
 
 (此圖僅作示意；若發佈請將 URL 替換為實際圖表。)

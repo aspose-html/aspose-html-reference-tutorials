@@ -38,8 +38,6 @@ url: /ar/java/conversion-html-to-various-image-formats/convert-svg-to-webp-in-ja
 
 ---
 
-![convert svg to webp example](https://example.com/placeholder.png "convert svg to webp example")
-
 *الصورة أعلاه توضح خط أنابيب تحويل SVG → WebP النموذجي.*
 
 ## الخطوة 1: إضافة Aspose.HTML إلى عملية البناء

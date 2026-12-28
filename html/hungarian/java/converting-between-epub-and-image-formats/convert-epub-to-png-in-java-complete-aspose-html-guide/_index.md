@@ -181,8 +181,6 @@ for (int i = 1; i <= totalPages; i++) {
 
 A program futtatása után egy PNG fájlt kell látnod, amely tükrözi az EPUB első oldalát. Nyisd meg bármely képmegjelenítővel – Windows Photos, macOS Preview vagy akár egy webböngésző. A méretek megegyeznek az EPUB CSS‑ben definiált nézetablak méretével, és a szövegnek kiválaszthatónak kell lennie, ha később OCR‑lépést hajtasz végre.
 
-![convert epub to png példa kimenet](https://example.com/images/epub-page1.png "convert epub to png példa kimenet")
-
 *Alt szöveg:* **convert epub to png** példa kimenet, amely egy renderelt e‑könyv oldalt mutat.
 
 ## Összefoglalás és következő lépések

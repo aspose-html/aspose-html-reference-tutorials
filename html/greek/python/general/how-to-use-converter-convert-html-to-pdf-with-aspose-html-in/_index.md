@@ -177,8 +177,6 @@ for html_file in source_dir.glob("*.html"):
 
 ## Εικόνα: Διάγραμμα Πώς να Χρησιμοποιήσετε τον Converter
 
-![διάγραμμα παραδείγματος πώς να χρησιμοποιήσετε τον converter](https://example.com/images/how-to-use-converter.png "πώς να χρησιμοποιήσετε τον converter")
-
 *Alt text:* **πώς να χρησιμοποιήσετε τον converter** – οπτική ροή από τη φόρτωση HTML έως την αποθήκευση PDF.
 
 ## Συχνές Ερωτήσεις

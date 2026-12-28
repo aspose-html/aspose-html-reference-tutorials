@@ -181,8 +181,6 @@ Eseguendo il programma stampa una riga di conferma e produce `output.pdf` con tu
 
 ## Riepilogo visivo
 
-![Diagramma che illustra come incorporare i font durante la conversione da EPUB a PDF](https://example.com/diagram-embed-fonts.png "Come incorporare i font")
-
 *L'immagine sopra mostra il flusso: EPUB → HTMLDocument → PdfSaveOptions (incorpora font + margini) → Converter → PDF.*
 
 ---

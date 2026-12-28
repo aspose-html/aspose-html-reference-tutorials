@@ -229,8 +229,6 @@ namespace HtmlToPngDemo
 
 Futtasd a `dotnet run` parancsot, és figyeld, ahogy a konzol a sikerüzenetet jelzi. Nyisd meg a `output.png`‑t – a `input.html` pontos vizuális ábrázolását kell látnod.
 
-![render html to png example](https://example.com/render-html-to-png.png "Példa a render html to png kimenetre")
-
 *Image alt text:* **render html to png példa** – a HTML fájlból generált PNG megjelenítése.
 
 ## Gyakran Ismételt Kérdések

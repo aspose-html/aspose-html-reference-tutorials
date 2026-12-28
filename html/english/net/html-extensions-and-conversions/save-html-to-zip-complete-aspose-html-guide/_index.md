@@ -66,8 +66,6 @@ In this tutorial we’ll walk through a full, runnable example that shows exactl
 
 ---
 
-![Diagram showing the flow of saving HTML to zip](https://example.com/images/save-html-to-zip-diagram.png "save html to zip example diagram")
-
 ## Save HTML to ZIP – Step‑by‑Step Overview
 
 Below is the high‑level plan. Each bullet corresponds to a later H2 section.

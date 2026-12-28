@@ -301,7 +301,6 @@ Pruébalo, experimenta con tus propias variantes de markdown y deja que los PDFs
 
 *¡Feliz codificación!*
 
-![ejemplo de generación de pdf](https://example.com/images/pdf-generation-diagram.png "Diagrama que muestra markdown → HTML → PDF")
 [ejemplo de generación de pdf](https://example.com/images/pdf-generation-diagram.png "Diagrama que muestra markdown → HTML → PDF")
 
 ## Preguntas frecuentes

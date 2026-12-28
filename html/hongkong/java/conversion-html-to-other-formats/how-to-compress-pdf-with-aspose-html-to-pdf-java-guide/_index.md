@@ -187,8 +187,6 @@ A: 在呼叫 `convert` 之前，使用 `PdfConversionOptions.setPdfACompliance(P
 
 ## Visual overview
 
-![如何壓縮 PDF 示例圖](https://example.com/images/compress-pdf-diagram.png "顯示從 HTML → Sandbox（自訂螢幕）→ PDF 選項（壓縮）→ 輸出 PDF 的轉換流程圖")
-
 *此替代文字包含主要關鍵字，以符合 SEO 要求。*
 
 ## Conclusion

@@ -176,8 +176,6 @@ Apri il PDF risultante in qualsiasi visualizzatore (Adobe Reader, Chrome o l’a
 * Margini uniformi attorno al contenuto.  
 * CSS applicato come se la pagina fosse stampata (grazie a `setMediaType("print")`).
 
-![Convert HTML to PDF example output](https://example.com/convert-html-to-pdf-output.png "convert html to pdf example output")
-
 *Il testo alternativo dell’immagine include la parola chiave principale per la SEO.*
 
 ## Casi Limite Comuni e Come Gestirli

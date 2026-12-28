@@ -103,8 +103,6 @@ Eğer zaten bir Maven projeniz varsa, Aspose.HTML bağımlılığını ekleyin:
 
 Bu dosyayı ulaşılabilir bir yerde kaydedin, ör. `C:/temp/async-page.html`. Yol, Java kodunda kullanılacak.
 
-![fetch api data örneği](https://example.com/fetch-api-data.png "fetch api data örneği")
-
 *Resim alt metni: fetch api data örneği, GitHub yıldızlarının konsol çıktısını gösteriyor.*
 
 ## Adım 2: HTML Belgesini Java’da Yükleyin

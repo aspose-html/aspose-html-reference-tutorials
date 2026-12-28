@@ -191,5 +191,3 @@ Bạn giờ đã có một phương pháp đáng tin cậy, từ đầu đến c
 Tiếp theo bạn muốn làm gì? Hãy thử chuyển đổi một loạt biểu tượng SVG thành các thumbnail GIF, thử nghiệm các thiết lập `ConversionOptions` khác nhau, hoặc khám phá xuất ra các định dạng raster khác như PNG hoặc JPEG. Dù chọn gì, bạn đã có nền tảng vững chắc để xử lý chuyển đổi vector‑to‑raster trong Java.
 
 Nếu gặp bất kỳ khó khăn nào hoặc có ý tưởng mở rộng, đừng ngần ngại để lại bình luận bên dưới. Chúc bạn lập trình vui vẻ và tận hưởng việc biến những SVG sinh động thành GIF sẵn sàng chia sẻ!
-
-![create gif from svg example](https://example.com/images/create-gif-from-svg.png "Illustration of SVG animation being converted to GIF")

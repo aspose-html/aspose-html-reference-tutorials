@@ -204,8 +204,6 @@ Langkah selanjutnya? Coba format halaman berbeda seperti **A4** atau ukuran khus
 
 Selamat coding, dan semoga PDF Anda selalu terlihat persis seperti yang Anda inginkan! 
 
-![Cara menyematkan font dalam konversi PDF](https://example.com/images/embed-fonts.png "Cara menyematkan font dalam konversi PDF")
-
 ---
 
 **Terakhir Diperbarui:** 2026-04-12  

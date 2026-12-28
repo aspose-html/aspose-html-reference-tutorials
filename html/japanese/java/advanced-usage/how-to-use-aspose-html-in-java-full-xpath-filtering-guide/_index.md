@@ -283,8 +283,6 @@ A: はい。`NodeList` を反復処理した後、各価格を `StringBuilder` �
 
 ---
 
-![Aspose HTML を Java で使用する例](https://example.com/images/aspose-java-xpath.png "Aspose HTML を Java で使用する – ビジュアル概要")
-
 [Aspose HTML を Java で使用する例](https://example.com/images/aspose-java-xpath.png "Aspose HTML を Java で使用する – ビジュアル概要")
 
 *上の図は、ドキュメントのロードからフィルタリングされた価格の出力までのフローを視覚化しています。*

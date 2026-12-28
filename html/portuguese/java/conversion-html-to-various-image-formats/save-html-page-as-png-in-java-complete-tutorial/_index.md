@@ -219,5 +219,3 @@ Neste tutorial mostramos **como salvar página HTML como PNG** usando Java, abor
 - Explore outros formatos de exportação como JPEG ou PDF trocando `SaveFormat.PNG` por `SaveFormat.JPEG` ou `SaveFormat.PDF`.
 
 Sinta‑se à vontade para ajustar o código, compartilhar seus resultados ou fazer perguntas nos comentários. Boa renderização!  
-
-![Screenshot of rendered HTML saved as PNG](https://example.com/placeholder.png "save html page as png example")

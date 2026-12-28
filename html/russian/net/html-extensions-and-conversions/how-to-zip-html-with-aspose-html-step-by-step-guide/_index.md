@@ -153,8 +153,6 @@ using (var zipHandler = new ZipHandler(zipFileStream))
 - `sample.html` (основной документ)  
 - Все подключённые изображения, CSS‑файлы, JavaScript‑файлы и т.д., сохраняя их иерархию папок.
 
-![пример zip html](https://example.com/placeholder.png "пример zip html")
-
 *Изображение выше иллюстрирует структуру папок внутри созданного ZIP‑архива.*
 
 ---

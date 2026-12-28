@@ -94,8 +94,6 @@ imageRenderer.Render();
 
 > **你會看到:** 呼叫此方法後，`imageRenderer` 內含 HTML 的點陣圖表示。你可以檢查、操作，或直接寫入串流。
 
-![建立 HTML 文件 C# 範例](https://example.com/assets/create-html-document-csharp.png "建立 HTML 文件 C# 範例")
-
 *圖片的 alt 文字包含主要關鍵字以利 SEO。*
 
 ## 第五步 – 儲存已渲染的影像  

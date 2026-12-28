@@ -227,8 +227,6 @@ Het vroeg aanpakken van deze punten bespaart je talloze debug‑sessies later.
 
 Na het uitvoeren van het voorbeeld, open `output.pdf` met een PDF‑viewer. Je zou een getrouwe weergave van `input.html` moeten zien — koppen, alinea’s, en afbeeldingen (indien aanwezig) netjes op A4‑pagina’s. De bestandsgrootte varieert meestal van 50 KB voor platte tekst tot enkele honderden kilobytes voor afbeeldings‑zware pagina’s.
 
-![create pdf from html example output](https://example.com/assets/create-pdf-from-html.png "create pdf from html example output")
-
 *De screenshot hierboven toont een eenvoudige HTML‑pagina die is omgezet naar een nette PDF.*
 
 ## Samenvatting & Volgende stappen

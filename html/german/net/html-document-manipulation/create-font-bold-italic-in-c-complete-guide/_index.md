@@ -171,8 +171,6 @@ Was kommt als Nächstes? Probieren Sie andere `Font`‑Familien aus, experimenti
 
 Passen Sie das Beispiel gern an, integrieren Sie es in eine größere Web‑Generierungspipeline oder teilen Sie Ihre eigenen Optimierungen in den Kommentaren. Viel Spaß beim Coden! 
 
-![Screenshot, der den fett‑kursiven Arial‑Text zeigt, der im Tutorial erstellt wurde – Beispiel für fette und kursive Schrift](https://example.com/images/create-font-bold-italic.png "Beispiel für fette und kursive Schrift")
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.

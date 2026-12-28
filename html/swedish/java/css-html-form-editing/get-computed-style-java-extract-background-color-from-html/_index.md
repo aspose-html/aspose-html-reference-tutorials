@@ -192,8 +192,6 @@ Du kan dela strängen på kommatecken, trimma parenteserna och parsra siffrorna.
 
 ## Visuell referens
 
-![Utskrift i konsol som visar bakgrundsfärg för get computed style java](https://example.com/images/get-computed-style-java.png "Utskrift i konsol som visar bakgrundsfärg för get computed style java")
-
 *Skärmdumpen ovan illustrerar konsolutskriften när bakgrundsfärgen har extraherats framgångsrikt.*
 
 ---

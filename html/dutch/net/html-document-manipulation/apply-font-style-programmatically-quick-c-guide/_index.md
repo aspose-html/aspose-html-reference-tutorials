@@ -228,5 +228,3 @@ Wat nu? Probeer deze aanpak te combineren met door de gebruiker gedreven instell
 Als je deze **tekst‑opmaak‑tutorial** nuttig vond, laat dan een reactie achter of deel je eigen variaties. Happy coding, en moge je UI er altijd precies uitzien zoals jij het wilt! 
 
 ---
-
-![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png

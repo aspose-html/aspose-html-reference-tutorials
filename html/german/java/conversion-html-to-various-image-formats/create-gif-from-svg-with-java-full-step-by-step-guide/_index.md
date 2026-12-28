@@ -193,5 +193,3 @@ Sie haben nun eine zuverlässige End‑zu‑End‑Methode, um **GIF aus SVG zu e
 Was kommt als Nächstes? Versuchen Sie, einen Stapel SVG‑Icons in GIF‑Thumbnails zu konvertieren, experimentieren Sie mit verschiedenen `ConversionOptions`‑Einstellungen oder erkunden Sie den Export in andere Rasterformate wie PNG oder JPEG. Was immer Sie wählen, Sie haben eine solide Grundlage für Vektor‑zu‑Raster‑Transformationen in Java.
 
 Wenn Sie auf Probleme gestoßen sind oder Ideen für Erweiterungen haben, hinterlassen Sie gerne einen Kommentar unten. Viel Spaß beim Coden und beim Umwandeln dieser lebendigen SVGs in teilbare GIFs! 
-
-![Beispiel für GIF aus SVG erstellen](https://example.com/images/create-gif-from-svg.png "Illustration einer SVG-Animation, die in ein GIF konvertiert wird")

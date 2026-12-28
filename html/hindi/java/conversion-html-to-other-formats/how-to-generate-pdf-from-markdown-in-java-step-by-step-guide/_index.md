@@ -301,7 +301,6 @@ PDF खोलें और आपको एक टाइटल पेज *Sample
 
 *हैप्पी कोडिंग!*
 
-![how to generate pdf example](https://example.com/images/pdf-generation-diagram.png "Diagram showing markdown → HTML → PDF flow")
 [how to generate pdf example](https://example.com/images/pdf-generation-diagram.png "Diagram showing markdown → HTML → PDF flow")
 
 ## अक्सर पूछे जाने वाले प्रश्न

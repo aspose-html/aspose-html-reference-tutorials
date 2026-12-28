@@ -209,5 +209,3 @@ Esegui il programma (`dotnet run`), poi apri `C:\Temp\Images\output.png`. Se tut
 Sentiti libero di modificare le dimensioni, provare snippet HTML diversi, o integrare questo frammento in una Web API che fornisce anteprime PNG al volo. Il cielo è il limite quando sai **come rendere HTML** in modo programmatico.
 
 ---
-
-![Esempio di come rendere HTML in PNG](https://example.com/placeholder.png "Come rendere HTML in PNG – output di esempio")

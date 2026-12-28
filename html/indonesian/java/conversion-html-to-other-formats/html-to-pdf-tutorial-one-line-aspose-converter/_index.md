@@ -221,8 +221,6 @@ PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 
 Buka PDF dan Anda akan melihat HTML yang dirender persis seperti yang Anda desain.
 
-![Diagram yang menggambarkan alur dari file HTML ke output PDF dalam tutorial html ke pdf](https://example.com/diagram.png "Diagram tutorial HTML ke PDF")
-
 *Teks alt gambar mencakup kata kunci utama, memenuhi kebutuhan SEO.*
 
 ## Kesimpulan

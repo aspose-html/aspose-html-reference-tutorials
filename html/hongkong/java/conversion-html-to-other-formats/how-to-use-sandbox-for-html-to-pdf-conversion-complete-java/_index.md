@@ -150,8 +150,6 @@ Conversion.convert(
 
 程式執行完畢後，你會在 `output` 資料夾中找到 `responsive.pdf`。使用任何 PDF 檢視器開啟，你應該會看到 `responsive.html` 在 1280 × 800 虛擬螢幕、DPI 倍數 2.0 下的完整版面。所有圖片、字型與 CSS 媒體查詢皆會遵循先前**設定的視口大小**與**自訂使用者代理**。
 
-![如何使用 sandbox 範例圖示](https://example.com/images/sandbox-diagram.png "如何使用 sandbox")
-
 *圖片替代文字：* 如何使用 sandbox – sandbox 工作流程圖
 
 ## 步驟 5 – 完整可執行範例

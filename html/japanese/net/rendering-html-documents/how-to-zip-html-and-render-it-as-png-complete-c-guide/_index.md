@@ -169,8 +169,6 @@ htmlDoc.Save("YOUR_DIRECTORY/styled_output.png", imageOptions);
 | `styled_output.zip` | `index.html` とインライン リソース（このシンプルな例ではなし）を含む。 |
 | `styled_output.png` | 800 × 600 PNG、太字下線の段落が表示される。 |
 
-![how to zip html example output](https://example.com/images/styled_output.png "how to zip html example output")
-
 *画像の代替テキスト*: **how to zip html example output**
 
 ## 手順 6: フレンドリーなコンソール メッセージで完了を通知

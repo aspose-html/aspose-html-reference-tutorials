@@ -144,8 +144,6 @@ dotnet run
 
 如果一切配置正确，你将在控制台看到确认信息，并在同一文件夹中生成全新的 **output.pdf**。
 
-![Create PDF from HTML example](https://example.com/create-pdf-from-html.png "在 C# 中从 HTML 创建 PDF")
-
 *图片替代文字：“创建 PDF 的 HTML 示例截图，显示 output.pdf 文件”*  
 
 > **注意：** 如果出现 `FileNotFoundException`，请检查路径分隔符（`\` 与 `/`）以及 **YOUR_DIRECTORY** 是否真实存在。当工作目录不是项目根目录时，相对路径可能会出问题。

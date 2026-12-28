@@ -225,8 +225,6 @@ In C# können Sie das HTML auch in Abschnitte aufteilen und `AddPdfPages` wieder
 
 Nach dem Ausführen des Beispiels öffnen Sie `output.pdf` mit einem beliebigen PDF‑Betrachter. Sie sollten eine getreue Darstellung von `input.html` sehen – Überschriften, Absätze und Bilder (falls vorhanden) werden alle auf A4‑Seiten angeordnet. Die Dateigröße liegt typischerweise zwischen 50 KB für reinen Text und einigen hundert Kilobyte für bildlastige Seiten.
 
-![create pdf from html example output](https://example.com/assets/create-pdf-from-html.png "create pdf from html example output")
-
 *Der Screenshot oben zeigt eine einfache HTML‑Seite, die in ein sauberes PDF umgewandelt wurde.*
 
 ## Rückblick & Weiteres

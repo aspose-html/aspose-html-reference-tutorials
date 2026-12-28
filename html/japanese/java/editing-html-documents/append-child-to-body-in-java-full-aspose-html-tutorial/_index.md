@@ -136,8 +136,6 @@ HTML edited and saved.
 
 閉じタグ `</body>` の直前に新しい `<p>` が追加されているのが確認できます – これが **append child to body** の効果です。
 
-![Diagram showing a paragraph node being appended to the body element – append child to body](https://example.com/append-child-body.png "append child to body example")
-
 *Image alt text: **append child to body** のイラスト*
 
 ## よくある質問と落とし穴

@@ -192,8 +192,6 @@ Nếu bạn gặp bất kỳ khó khăn nào, hãy xem lại phần **kích ho�
 
 ---
 
-![Sơ đồ mô tả quy trình áp dụng giấy phép Aspose trong Python – cách đặt giấy phép aspose](https://example.com/images/aspose-license-flow.png "ví dụ cách đặt giấy phép aspose trong Python")
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

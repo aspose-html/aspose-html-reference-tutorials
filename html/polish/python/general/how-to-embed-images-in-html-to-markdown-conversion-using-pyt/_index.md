@@ -72,8 +72,6 @@ Osadzanie obrazów jako Base64 eliminuje zależności od zewnętrznych plików, 
 
 Po zakończeniu tego przewodnika będziesz w stanie uruchomić skrypt, który wygeneruje `embedded_images.md`, plik Markdown z każdym obrazem już osadzonym jako Base64 data URI.
 
-![How to embed images in HTML to Markdown conversion using Python](https://example.com/placeholder-image.png){.align-center width=600 alt="Screenshot showing how to embed images in HTML to Markdown conversion using Python"}
-
 ## Jak osadzić obrazy przy konwersji HTML do Markdown
 
 Sednem procesu jest skonfigurowanie **ResourceHandlingOptions**, aby Aspose.HTML wiedział, że ma osadzać obrazy zamiast kopiować je jako oddzielne pliki. Poniższe sekcje dzielą przepływ pracy na przejrzyste, logiczne kroki.

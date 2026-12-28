@@ -182,8 +182,6 @@ Open `document.html` in een willekeurige browser en je ziet een getrouwe visuele
 
 ---
 
-![Diagram die de stroom van DOCX naar HTML‑archief naar ZIP‑bestand illustreert](https://example.com/diagram-create-html-archive-from-docx.png "Diagram van het maken van een HTML‑archief van DOCX")
-
 *Afbeeldings‑alt‑tekst: "Diagram dat laat zien hoe je een HTML‑archief van DOCX maakt en een ZIP‑bestand genereert van een Word‑document."*
 
 ---

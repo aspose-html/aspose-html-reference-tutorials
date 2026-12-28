@@ -43,8 +43,6 @@ Emellett megosztunk tippeket a *java markdown to html* széljegyekről, és megv
 
 Nincsenek külső szolgáltatások, nincs web‑API – csak tiszta Java. Ha már Maven-t használsz, készen vagy; egyébként a Gradle kódrészlet a útmutató alján található.
 
-![Markdown konvertálása HTML-re folyamatábra](https://example.com/markdown-to-html.png "Markdown konvertálása HTML-re")  
-
 *Kép alt szöveg: Markdown konvertálása HTML-re folyamatábra*
 
 ## 1. lépés: Aspose HTML for Java telepítése – a motor, amely **konvertálja a Markdown-t HTML-re**

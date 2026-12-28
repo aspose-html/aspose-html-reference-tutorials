@@ -256,7 +256,6 @@ Tek bir `PdfSaveOptions` örneğini yeniden kullanarak gereksiz nesne oluşturma
 
 ## Görsel özet
 
-![convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 [convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 
 *Görsel, orijinal HTML ile oluşturulan PDF'nin yan yana görüntüsünü gösterir.*

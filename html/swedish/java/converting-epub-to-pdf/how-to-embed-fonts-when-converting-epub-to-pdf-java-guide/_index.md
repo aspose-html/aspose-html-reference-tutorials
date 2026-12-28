@@ -181,8 +181,6 @@ När programmet körs skrivs en bekräftelsesats ut och en `output.pdf` skapas m
 
 ## Visuell sammanfattning
 
-![Diagram som illustrerar hur man bäddar in teckensnitt under EPUB till PDF konvertering](https://example.com/diagram-embed-fonts.png "Hur man bäddar in teckensnitt")
-
 *Bilden ovan visar flödet: EPUB → HTMLDocument → PdfSaveOptions (embed fonts + margins) → Converter → PDF.*
 
 ---

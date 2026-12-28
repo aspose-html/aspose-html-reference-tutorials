@@ -164,8 +164,6 @@ Remarquez comment le `<div class="greeting">` apparaît à la fois comme remplac
 
 ## Vue d'ensemble visuelle
 
-![exemple d'ajout d'enfant](https://example.com/append-child-diagram.png "Diagramme montrant comment un nouveau div est ajouté au corps et remplace un ancien élément"){: alt="exemple d'ajout d'enfant"}
-
 L'illustration ci‑dessus associe chaque segment de code à l'arbre DOM résultant, facilitant la visualisation des emplacements où les nœuds sont insérés, remplacés ou supprimés.
 
 ## Questions fréquentes & cas limites

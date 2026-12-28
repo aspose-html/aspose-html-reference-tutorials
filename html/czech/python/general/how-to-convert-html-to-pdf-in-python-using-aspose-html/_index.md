@@ -209,8 +209,6 @@ Nyní máte kompletní, připravené řešení pro **převod HTML na PDF** v Pyt
 
 Dále prozkoumejte související témata, jako je **převod HTML dokumentu na PDF s vlastními záhlavími/patkami**, **vkládání PDF do e‑mailových příloh**, nebo **použití schopností Aspose.HTML pro převod HTML na DOCX**. Experimentujte s různými CSS rozvrženími, velkými datovými tabulkami a dynamickými grafy, abyste viděli, jak konvertor zachovává věrnost napříč různým obsahem. Šťastné kódování!  
 
-![převod html na pdf příklad](https://example.com/convert-html-to-pdf.png){alt="převod html na pdf příklad"}
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.

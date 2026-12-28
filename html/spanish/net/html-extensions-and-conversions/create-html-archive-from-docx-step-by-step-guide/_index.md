@@ -178,8 +178,6 @@ styles.css   (auto‑generated stylesheet)
 
 Abre `document.html` en cualquier navegador y verás una réplica visual fiel de `input.docx`. Sin imágenes faltantes, sin enlaces rotos – el archivo es realmente autocontenido.
 
-![Diagrama que ilustra cómo crear un archivo HTML desde DOCX y generar un archivo ZIP a partir de un documento Word](https://example.com/diagram-create-html-archive-from-docx.png "Create HTML archive from DOCX flow diagram")
-
 *Texto alternativo de la imagen: "Diagrama que ilustra cómo crear un archivo HTML desde DOCX y generar un archivo ZIP a partir de un documento Word."*
 
 ---

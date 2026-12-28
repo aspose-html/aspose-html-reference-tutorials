@@ -38,8 +38,6 @@ SVG를 **WebP로 변환**해야 할 때가 있었지만 속도와 품질을 모�
 
 ---
 
-![SVG를 WebP로 변환 예시](https://example.com/placeholder.png "SVG를 WebP로 변환 예시")
-
 *위 이미지는 일반적인 SVG → WebP 변환 파이프라인을 보여줍니다.*
 
 ## 단계 1: Aspose.HTML를 빌드에 추가

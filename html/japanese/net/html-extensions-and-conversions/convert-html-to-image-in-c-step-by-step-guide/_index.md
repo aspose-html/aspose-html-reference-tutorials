@@ -282,8 +282,6 @@ imgOptions.BackgroundColor = System.Drawing.Color.Transparent;
 
 問題が発生したり、面白いユースケースがあれば、下にコメントを残してください。コーディングを楽しんで！
 
-![convert html to image example output](https://example.com/placeholder-output.png "convert html to image example output")
-
 ## 関連チュートリアル
 
 - [HTML to PNG Java - Aspose.HTML を使用した HTML の PNG 変換](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)

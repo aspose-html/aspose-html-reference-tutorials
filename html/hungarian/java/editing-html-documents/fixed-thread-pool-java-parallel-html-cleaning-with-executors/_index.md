@@ -307,8 +307,6 @@ Próbáld ki, állítsd be a medence méretét, vagy adj hozzá további tisztí
 
 ---
 
-![Fixált szálkészlet Java illusztráció](https://example.com/fixed-thread-pool-java.png "Fixált szálkészlet Java")
-
 [Fixált szálkészlet Java illusztráció](https://example.com/fixed-thread-pool-java.png "Fixált szálkészlet Java")
 
 **Utoljára frissítve:** 2026-06-24  

@@ -142,8 +142,6 @@ Detrás de escena, Aspose.HTML analiza el marcado, construye un DOM, aplica CSS 
 
 Ejecuta el programa desde tu IDE o mediante `java -cp ...` y observa `output/cssGrid.png`. Deberías ver un rectángulo de 400 × 200 px con dos celdas coloreadas etiquetadas “A” y “B”, separadas por un espacio de 10 píxeles, todo rodeado por una línea oscura.
 
-![cómo renderizar html a PNG ejemplo](https://example.com/assets/cssGrid.png "Resultado de renderizar HTML a PNG usando Aspose.HTML")
-
 *Texto alternativo:* **cómo renderizar html** ejemplo que muestra una cuadrícula CSS renderizada como PNG.
 
 Si la imagen se ve incorrecta—quizás falten fuentes—considera incrustar fuentes web en el HTML o usar `saveOptions.setFontEmbeddingMode(FontEmbeddingMode.EMBED_ALL);`.

@@ -113,8 +113,6 @@ Success: PDF generated at /full/path/YOUR_DIRECTORY/output.pdf
 
 เปิด `output.pdf` ด้วยโปรแกรมดู PDF ใดก็ได้ เอกสารควรมีลักษณะเหมือนกับหน้า HTML ดั้งเดิม รวมถึงฟอนต์, รูปภาพ, และสไตล์ CSS พื้นฐาน
 
-![Generated PDF preview](https://example.com/images/pdf-preview.png "ภาพหน้าต่าง PDF ที่สร้างจาก HTML ด้วย Python"){: .center-image alt="ภาพหน้าต่าง PDF ที่สร้างจากไฟล์ HTML ด้วย Python"}
-
 ## ขั้นตอนที่ 4: ปรับแต่งการแปลง (ทางเลือก)
 
 **html to pdf tutorial** พื้นฐานครอบคลุมการแปลงแบบหนึ่งต่อหนึ่ง แต่สถานการณ์จริงมักต้องการการปรับแต่ง

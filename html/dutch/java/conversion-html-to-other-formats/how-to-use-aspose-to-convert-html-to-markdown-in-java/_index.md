@@ -172,8 +172,6 @@ Markdown zelf bevat geen CSS, maar Aspose kan inline‑stijlen insluiten als HTM
 
 ## Visueel overzicht
 
-![hoe aspose conversie flow diagram](https://example.com/images/aspose-html-to-md.png "hoe aspose conversie flow")
-
 *De alt‑tekst van de afbeelding bevat het primaire zoekwoord, wat voldoet aan SEO‑vereisten.*
 
 ---

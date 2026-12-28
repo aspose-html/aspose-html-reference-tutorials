@@ -260,8 +260,6 @@ element = soup.find(class_="my-class")   # note the trailing underscore
 
 有想法想分享吗？在下方留言吧，祝编码愉快！  
 
-![通过 id 查找元素并更改 HTML 标题的 Python 脚本](https://example.com/images/find-element-by-id.png "通过 id 查找元素并更改 HTML 标题的 Python 脚本")
-
 ## 接下来你应该学习什么？
 
 以下教程与本指南所示技术密切相关，帮助你进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。

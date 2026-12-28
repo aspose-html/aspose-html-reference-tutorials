@@ -79,8 +79,6 @@ url: /zh/net/rendering-html-documents/render-html-to-image-in-c-complete-guide/
 - 已引用你使用的 HTML 渲染库（例如 **HtmlRenderer**、**HtmlAgilityPack**，或任何提供 `HtmlRenderer.Render` 的库）。  
 - 已有一个 `HtmlDocument` 实例（我们假设它已经从文件或字符串加载）。
 
-![Render HTML to image example](https://example.com/render-html-to-image.png "Render HTML to image example – a clean PNG snapshot of a styled web page")
-
 ## 第一步 – 配置图像渲染选项（抗锯齿）
 
 ### 为什么抗锯齿很重要

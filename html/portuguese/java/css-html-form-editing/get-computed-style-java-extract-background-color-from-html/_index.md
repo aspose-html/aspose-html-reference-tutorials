@@ -195,8 +195,6 @@ Você pode dividir a string por vírgulas, remover os parênteses e analisar os 
 
 ## Referência Visual
 
-![Saída do console do Get computed style java mostrando a cor de fundo](https://example.com/images/get-computed-style-java.png "Saída do console do Get computed style java mostrando a cor de fundo")
-
 *A captura de tela acima ilustra a saída do console quando a cor de fundo é extraída com sucesso.*
 
 ## Conclusão

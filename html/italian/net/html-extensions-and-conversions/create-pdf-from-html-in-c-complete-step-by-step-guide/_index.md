@@ -127,8 +127,6 @@ Apri il file in qualsiasi visualizzatore PDF—Adobe Reader, Foxit o anche un br
 
 ## Panoramica visiva
 
-![Diagramma che mostra il flusso di lavoro per creare PDF da HTML – carica HTML, configura il rendering, salva come PDF](https://example.com/images/pdf-from-html-workflow.png)
-
 *Testo alternativo:* **create pdf from html workflow diagram**
 
 ## Conclusione

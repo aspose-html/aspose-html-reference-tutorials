@@ -152,5 +152,3 @@ for (String url : urls) {
 歡迎自行實驗：調整 DPI 以取得列印品質資產、若檔案大小是考量可改用 JPEG，或將此程式碼整合至 CI 流程，以自動化 UI 回歸測試。
 
 對於在其他環境 **how to convert html** 有任何疑問，或需要驗證相關技巧，請在下方留言，祝開發順利！
-
-![如何使用 Aspose HTML Java 捕捉網頁截圖](https://example.com/assets/screenshot-demo.png "如何使用 Aspose HTML Java 捕捉網頁截圖")

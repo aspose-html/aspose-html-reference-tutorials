@@ -82,8 +82,6 @@ I den här handledningen går vi igenom ett enkelt, produktionsklart sätt att *
 - En referens till det HTML‑renderingsbibliotek du använder (t.ex. **HtmlRenderer**, **HtmlAgilityPack**, eller något bibliotek som exponerar `HtmlRenderer.Render`).  
 - En befintlig `HtmlDocument`‑instans (vi antar att den redan är laddad från en fil eller en sträng).
 
-![Render HTML to image example](https://example.com/render-html-to-image.png "Render HTML to image example – a clean PNG snapshot of a styled web page")
-
 ## Step 1 – Configure Image Rendering Options (Antialiasing)
 
 ### Why antialiasing matters

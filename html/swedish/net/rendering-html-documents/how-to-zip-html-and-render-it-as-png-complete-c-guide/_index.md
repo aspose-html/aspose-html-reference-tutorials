@@ -169,8 +169,6 @@ När du öppnar `styled_output.png` bör du se texten “Styled text” i fet oc
 | `styled_output.zip` | Innehåller `index.html` samt eventuella inbäddade resurser (inga i detta enkla exempel). |
 | `styled_output.png` | 800 × 600 PNG som visar det fet‑understrukna stycket. |
 
-![exempel på hur man zippar html](https://example.com/images/styled_output.png "exempel på hur man zippar html")
-
 *Bildens alt‑text*: **exempel på hur man zippar html**
 
 ## Steg 6: Avsluta med ett vänligt konsolmeddelande

@@ -232,8 +232,6 @@ Aspose.HTML จะเขียนข้อความวินิจฉัย�
 
 ## ภาพรวมเชิงภาพ
 
-![แผนภาพการแปลง html เป็น pdf แบบชุด](https://example.com/batch-diagram.png "แผนภาพแสดงการแปลง html เป็น pdf, svg เป็น png, และ epub เป็น docx ที่ถูกจัดคิวและประมวลผลพร้อมกัน")
-
 *ข้อความแทนภาพ:* **html to pdf conversion** batch diagram แสดงหลายประเภทไฟล์ที่ถูกประมวลผลในหนึ่งรอบ.
 
 ---

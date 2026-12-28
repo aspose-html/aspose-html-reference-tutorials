@@ -148,8 +148,6 @@ print(f"✅ HTML successfully converted to PDF: {pdf_output}")
 
 Po spuštění skriptu bude `output.pdf` obsahovat věrnou reprezentaci `input.html`. Otevřete jej libovolným PDF prohlížečem a ověřte, že fonty, obrázky a zalomení stránek odpovídají původní webové stránce.
 
-![Diagram převodu](https://example.com/conversion-diagram.png "Diagram zobrazující převod souborů HTML a EPUB do PDF pomocí Aspose HTML Converter")
-
 *(Text obrázku: Diagram zobrazující převod souborů HTML a EPUB do PDF pomocí Aspose HTML Converter)*
 
 ---

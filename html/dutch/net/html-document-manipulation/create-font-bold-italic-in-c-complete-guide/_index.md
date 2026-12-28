@@ -171,8 +171,6 @@ Wat nu? Probeer de `Font`‑familie te wijzigen, experimenteer met `WebFontStyle
 
 Voel je vrij om het voorbeeld aan te passen, het in een grotere web‑generatie‑pipeline te plaatsen, of je eigen aanpassingen te delen in de reacties. Veel plezier met coderen! 
 
-![Schermafbeelding die de vet‑cursieve Arial‑tekst toont die door de tutorial is gemaakt – create font bold italic voorbeeld](https://example.com/images/create-font-bold-italic.png "create font bold italic example")
-
 ## Wat kun je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.

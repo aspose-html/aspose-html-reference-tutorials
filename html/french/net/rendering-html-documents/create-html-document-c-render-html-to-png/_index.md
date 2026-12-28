@@ -42,8 +42,6 @@ Nous ajouterons également les autres mots‑clés que vous pourriez rechercher�
 
 C’est tout — aucun service supplémentaire, aucune API cloud, juste une bibliothèque unique et quelques lignes de C#.
 
-![Create HTML document C# example](https://example.com/placeholder.png "create html document c# example")
-
 *(Texte alternatif de l’image : create html document c# example – montre un paragraphe simple rendu en PNG)*
 
 ## Étape 1 – Créer un document HTML en C#

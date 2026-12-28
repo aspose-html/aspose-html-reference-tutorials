@@ -44,8 +44,6 @@ I den här handledningen går vi igenom de exakta stegen för att **ladda HTML�
 
 Om du har det, låt oss dyka in.
 
-![Diagram som visar streaming‑arbetsflöde – hur du aktiverar streaming i Aspose HTML Python‑exempel](https://example.com/placeholder.png "hur du aktiverar streaming i Aspose HTML Python‑exempel")
-
 ## Steg 1: Installera och importera Aspose.HTML
 
 Innan någon kod körs behöver du biblioteket. Öppna en terminal och skriv:

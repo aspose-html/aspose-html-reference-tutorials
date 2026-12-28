@@ -218,8 +218,6 @@ A: Elke `Sandbox`‑instantie is geïsoleerd, maar je moet vermijden een enkele 
 
 ## Visueel overzicht
 
-![Diagram die set device pixel ratio in mobile sandbox toont](https://example.com/images/sandbox-diagram.png "set device pixel ratio diagram")
-
 [Diagram die set device pixel ratio in mobile sandbox toont](https://example.com/images/sandbox-diagram.png "set device pixel ratio diagram")
 
 *De illustratie hierboven toont de stroom van het configureren van `SandboxOptions` (inclusief **set screen width height** en **set device pixel ratio**) tot het laden van een URL en het extraheren van de title.*

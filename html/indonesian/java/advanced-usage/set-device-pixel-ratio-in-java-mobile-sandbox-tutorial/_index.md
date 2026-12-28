@@ -218,8 +218,6 @@ J: Setiap instance `Sandbox` terisolasi, tetapi Anda sebaiknya menghindari berba
 
 ## Gambaran visual
 
-![Diagram showing set device pixel ratio in mobile sandbox](https://example.com/images/sandbox-diagram.png "set device pixel ratio diagram")
-
 [Diagram yang menunjukkan set device pixel ratio dalam sandbox seluler](https://example.com/images/sandbox-diagram.png "diagram set device pixel ratio")
 
 *Ilustrasi di atas memetakan alur dari mengonfigurasi `SandboxOptions` (termasuk **set screen width height** dan **set device pixel ratio**) hingga memuat URL dan mengekstrak judul.*

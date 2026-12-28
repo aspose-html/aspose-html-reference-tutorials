@@ -88,8 +88,6 @@ url: /hi/java/conversion-html-to-other-formats/how-to-convert-html-file-to-pdf-i
 
 ---
 
-![जावा में HTML फ़ाइल को PDF में बदलने का आरेख](https://example.com/images/convert-html-to-pdf-java.png "जावा में HTML फ़ाइल को PDF में कैसे बदलें")
-
 *छवि वैकल्पिक पाठ: जावा में HTML फ़ाइल को PDF में बदलने का आरेख*
 
 ---

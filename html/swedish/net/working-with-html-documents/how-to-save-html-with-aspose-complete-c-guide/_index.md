@@ -235,8 +235,6 @@ Kör det, så ser du hela HTML‑paketet skrivet till konsolen. Byt ut URL‑en 
 
 ## Image Illustration
 
-![how to save html example](https://example.com/placeholder-image.png)
-
 *Alt‑text:* **exempel på hur man sparar html** – visualiserar minnesströmmen som innehåller HTML + resurser.
 
 ---

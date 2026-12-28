@@ -173,8 +173,6 @@ class Program
 
 **Erwartete Ausgabe:** Eine Datei namens `output.pdf`, die neben `input.html` liegt. Öffnen Sie sie, und Sie sehen eine getreue PDF‑Darstellung der Originalseite, inklusive aller durch JavaScript erzeugten Inhalte.
 
-![HTML‑zu‑PDF‑Tutorial‑Ausgabe‑Vorschau](https://example.com/preview.png "HTML‑zu‑PDF‑Tutorial – gerendertes PDF‑Ergebnis")
-
 *Bild‑Alt‑Text:* **html to pdf tutorial**‑Vorschau, die die gerenderte PDF‑Seite zeigt.
 
 ## Fazit  

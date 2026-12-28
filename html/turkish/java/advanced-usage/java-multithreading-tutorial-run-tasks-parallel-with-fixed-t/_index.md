@@ -38,8 +38,6 @@ Eğer ağ I/O'sunda bloklayan bir döngü yazdıysanız ya da aynı anda birkaç
 
 ---
 
-![java multithreading tutorial diyagramı, bir iş parçacığı havuzunun görevleri beslediğini gösterir](https://example.com/images/java-multithreading-tutorial.png "java multithreading tutorial diyagramı")
-
 ## java multithreading tutorial – Sabit İş Parçacığı Havuzu Kurulumu
 
 **fixed thread pool** aynı anda çalışan iş parçacığı sayısını sınırlar, uygulamanızın çok fazla OS iş parçacığı oluşturmasını ve kaynakların tükenmesini önler. Burada dört çalışanlı bir havuz oluşturuyoruz:

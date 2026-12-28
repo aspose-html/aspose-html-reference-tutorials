@@ -46,8 +46,6 @@ Nếu bạn đã có những thứ này, tuyệt vời — hãy tiếp tục. N�
 
 > **Mẹo:** Aspose cung cấp giấy phép dùng thử miễn phí; bạn có thể thay thế khóa thương mại sau này mà không cần thay đổi bất kỳ mã nào.
 
-![Cách đặt offset trong chuyển đổi HTML sang Markdown](https://example.com/placeholder-image.png "cách đặt offset")
-
 ## Cách Đặt Offset Trong Quá Trình Chuyển Đổi
 
 Nơi **chính** bạn kiểm soát mức tiêu đề là đối tượng `MarkdownSaveOptions`. Phương thức `setHeadingLevelOffset(int)` của nó cho phép bạn dịch mỗi tiêu đề lên hoặc xuống một lượng nhất định. Muốn tất cả các thẻ `<h1>` trở thành `##` trong Markdown? Đặt `1` làm offset.

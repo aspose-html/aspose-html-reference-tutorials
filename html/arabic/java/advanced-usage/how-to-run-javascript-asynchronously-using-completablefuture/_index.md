@@ -149,7 +149,6 @@ public class JsAsyncDemo {
 > **لماذا نستدعي `get()`:** في تطبيق حقيقي ربما تتابع المعالجة في مكان آخر. هنا نحجز الخيط لتبقى العينة مكتملة ذاتيًا.
 
 ## نظرة بصرية
-![مخطط يوضح كيفية تشغيل JavaScript بشكل غير متزامن باستخدام CompletableFuture](https://example.com/diagram.png "كيفية تشغيل JavaScript – تدفق غير متزامن")
 
 [مخطط يوضح كيفية تشغيل JavaScript بشكل غير متزامن باستخدام CompletableFuture](https://example.com/diagram.png "كيفية تشغيل JavaScript – تدفق غير متزامن")
 

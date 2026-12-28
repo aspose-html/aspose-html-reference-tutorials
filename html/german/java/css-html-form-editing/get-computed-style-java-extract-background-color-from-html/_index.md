@@ -201,8 +201,6 @@ Sie können den String an den Kommata aufteilen, die Klammern entfernen und die 
 
 ## Visuelle Referenz
 
-![Berechneter Stil in Java Konsolenausgabe, die die Hintergrundfarbe zeigt](https://example.com/images/get-computed-style-java.png "Berechneter Stil in Java Konsolenausgabe, die die Hintergrundfarbe zeigt")
-
 *Der obige Screenshot zeigt die Konsolenausgabe, wenn die Hintergrundfarbe erfolgreich extrahiert wurde.*
 
 ---

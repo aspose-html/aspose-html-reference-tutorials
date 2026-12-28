@@ -256,8 +256,6 @@ public class ParallelConversionTutorial {
 
 ## Minh họa hình ảnh
 
-![ví dụ chuyển đổi html sang pdf](https://example.com/convert-html-to-pdf-diagram.png "Sơ đồ cho thấy việc chuyển đổi song song các tệp HTML sang PDF bằng fixed thread pool")
-
 [ví dụ chuyển đổi html sang pdf](https://example.com/convert-html-to-pdf-diagram.png "Sơ đồ cho thấy việc chuyển đổi song song các tệp HTML sang PDF bằng fixed thread pool")
 
 *Sơ đồ (văn bản thay thế bao gồm từ khóa chính) minh họa cách mỗi luồng lấy một tệp HTML, thực hiện chuyển đổi và ghi ra tệp PDF.*

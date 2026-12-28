@@ -30,8 +30,6 @@ Ever wondered **how to query HTML** in Java to pull out every picture on a page?
 
 We'll use Aspose.HTML for Java, but the concepts—XPath, CSS selectors, and iterating over a `NodeList`—apply to any DOM library. By the end of this guide you'll be comfortable with **how to extract images**, know how to **iterate over NodeList Java**, and have a ready‑to‑run code snippet you can drop into your project.
 
-![How to query HTML in Java example](https://example.com/placeholder.png "How to query HTML in Java")
-
 ---
 
 ## What You'll Learn

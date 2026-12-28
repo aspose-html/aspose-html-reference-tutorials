@@ -259,8 +259,6 @@ Aspose.HTML for Java kullanarak **HTML'yi markdown olarak kaydetmenin** nasıl y
 
 Paylaşmak istediğiniz bir püf noktanız mı var? Yorum bırakın, örneği GitHub'ta fork edin ve bir pull request açın. İyi kodlamalar!
 
-![HTML → Aspose.HTML → GitHub‑flavored Markdown gösteren diyagram](https://example.com/diagram.png "HTML'yi markdown olarak kaydetme iş akışı")
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.

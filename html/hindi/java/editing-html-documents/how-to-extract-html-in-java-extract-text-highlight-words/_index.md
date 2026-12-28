@@ -42,8 +42,6 @@ url: /hi/java/editing-html-documents/how-to-extract-html-in-java-extract-text-hi
 
 ---
 
-![how to extract html diagram](https://example.com/placeholder.png "how to extract html example")
-
 *Image alt text: लोडिंग से सेविंग तक के वर्कफ़्लो को दर्शाता हुआ “how to extract html” उदाहरण।*
 
 ## How to Extract HTML – Loading the Document

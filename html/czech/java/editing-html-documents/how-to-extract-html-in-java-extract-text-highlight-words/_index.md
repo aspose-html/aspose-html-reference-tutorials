@@ -41,8 +41,6 @@ Požadavky? Pouze aktuální JDK (8 nebo novější) a knihovna Aspose.HTML pr
 
 ---
 
-![jak extrahovat html diagram](https://example.com/placeholder.png "příklad jak extrahovat html ukazující workflow od načtení po uložení")
-
 *Text obrázku: příklad jak extrahovat html ukazující workflow od načtení po uložení.*
 
 ## Jak extrahovat HTML – Načtení dokumentu

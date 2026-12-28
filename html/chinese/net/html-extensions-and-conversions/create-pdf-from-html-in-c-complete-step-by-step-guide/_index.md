@@ -126,8 +126,6 @@ Successfully saved PDF to: C:\MyDocs\Invoice.pdf
 
 ## 可视化概览
 
-![展示 create pdf from html 工作流的图示 – 加载 HTML、配置渲染、保存为 PDF](https://example.com/images/pdf-from-html-workflow.png)
-
 *Alt text:* **create pdf from html 工作流图示**
 
 ## 总结

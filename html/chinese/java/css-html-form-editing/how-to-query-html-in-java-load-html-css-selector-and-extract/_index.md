@@ -173,8 +173,6 @@ Heading 2: Chapter 2 – Getting Started
 
 ## 额外内容：可视化概览（图片）
 
-![如何查询 html 的示意图：加载 → CSS 选择器 → XPath 提取](https://example.com/images/query-html-diagram.png "how to query html diagram")
-
 *Alt 文本包含主要关键词，满足图片 SEO 要求。*
 
 ---

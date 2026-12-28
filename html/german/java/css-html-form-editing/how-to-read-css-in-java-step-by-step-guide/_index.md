@@ -49,8 +49,6 @@ Wenn Sie Aspose.HTML noch nicht zu Ihrem Projekt hinzugefügt haben, fügen Sie 
 
 Jetzt legen wir los.
 
-![Screenshot zum Auslesen von CSS](https://example.com/placeholder.png "Beispiel für CSS in Java auslesen")
-
 ## CSS-Werte in Java auslesen
 
 ### Schritt 1 – HTML-Dokument laden (load html document java)

@@ -189,8 +189,6 @@ Als je al een HTML‑pagina hebt (misschien gegenereerd door een webservice) en 
 
 ## Visueel overzicht  
 
-![Stroomdiagram dat de convert markdown to pdf‑pipeline toont – markdown‑bestand → HTML‑string → PDF‑bestand](https://example.com/markdown-to-pdf-flow.png)
-
 *Alt‑tekst:* **convert markdown to pdf** processtroomdiagram
 
 *(De afbeelding is illustratief; vervang de URL door een echt diagram bij publicatie.)*

@@ -171,8 +171,6 @@ PDF created with custom layout at YOUR_DIRECTORY/output.pdf
 * 内容四周拥有统一的边距。  
 * CSS 如同打印时一样被应用（得益于 `setMediaType("print")`）。
 
-![转换 HTML 为 PDF 示例输出](https://example.com/convert-html-to-pdf-output.png "转换 HTML 为 PDF 示例输出")
-
 *图片 alt 文本包含主要关键词，以提升 SEO 效果。*
 
 ## 常见边缘情况及处理方法

@@ -226,8 +226,6 @@ else:
 
 มีหน้า HTML ที่ซับซ้อนและยังทำงานไม่ถูกต้อง? แสดงความคิดเห็นด้านล่าง, แล้วเราจะช่วยแก้ไขร่วมกัน. ขอให้แปลงสำเร็จ! 
 
-![แผนภาพแสดงวิธีจำกัดทรัพยากรระหว่างการแปลง Aspose HTML เป็น PDF](https://example.com/limit-resources-diagram.png "วิธีจำกัดทรัพยากร")
-
 ## สิ่งที่คุณควรเรียนต่อ
 
 - [วิธีใช้ Aspose.HTML เพื่อกำหนดค่าแบบอักษรสำหรับ HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)

@@ -72,8 +72,6 @@ In this guide we’ll walk through building a **custom resource handler** in C#,
 
 Вот и всё. Никаких дополнительных сервисов, без безголовых браузеров, только чистый .NET код.
 
-![Custom resource handler saving rendered resources](https://example.com/assets/custom-resource-handler.png "custom resource handler")
-
 ## Шаг 1: Создать **Custom Resource Handler**
 
 Первое, что вам нужно, — класс, наследующий `ResourceHandler`. Здесь происходит магия: каждый запрашиваемый рендерером изображение, CSS‑файл или шрифт проходит через ваш обработчик, и вы решаете, куда их сохранять.

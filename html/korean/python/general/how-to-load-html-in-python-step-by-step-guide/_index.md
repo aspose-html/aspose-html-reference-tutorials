@@ -198,8 +198,6 @@ HTML 규격에서는 ID가 고유해야 하지만 현실은 다를 수 있습니
 
 ## 시각적 요약
 
-![HTML 로드 예시](https://example.com/placeholder-image.png "HTML 로드 예시")
-
 *Alt text:* HTML 로드 예시 – 파일 읽기부터 텍스트 추출까지의 흐름을 보여주는 다이어그램.
 
 ## 요약

@@ -235,8 +235,6 @@ Execute‑o, e você verá todo o pacote HTML impresso no console. Substitua a U
 
 ## Ilustração da Imagem
 
-![exemplo de como salvar html](https://example.com/placeholder-image.png)
-
 *Texto alternativo:* **exemplo de como salvar html** – visualiza o stream de memória contendo HTML + recursos.
 
 ---

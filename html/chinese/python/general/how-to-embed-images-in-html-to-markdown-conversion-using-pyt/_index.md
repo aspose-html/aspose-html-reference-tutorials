@@ -70,8 +70,6 @@ url: /zh/python/general/how-to-embed-images-in-html-to-markdown-conversion-using
 
 完成本指南后，您将能够运行脚本生成 `embedded_images.md`，该 Markdown 文件中的每张图片都已嵌入为 Base64 数据 URI。
 
-![如何在 HTML 转 Markdown 的过程中嵌入图片（使用 Python）](https://example.com/placeholder-image.png){.align-center width=600 alt="展示如何在 HTML 转 Markdown 的过程中嵌入图片的截图"}
-
 ## 如何在 HTML 转 Markdown 的过程中嵌入图片
 
 整个过程的核心是配置 **ResourceHandlingOptions**，让 Aspose.HTML 知道必须将图片嵌入，而不是复制为单独的文件。以下章节将工作流拆解为清晰、合乎逻辑的步骤。

@@ -103,8 +103,6 @@ url: /ru/java/message-handling-networking/fetch-api-data-in-java-with-aspose-htm
 
 Сохраните файл в доступном месте, например `C:/temp/async-page.html`. Этот путь будет использован в Java‑коде.
 
-![пример получения данных API](https://example.com/fetch-api-data.png "пример получения данных API")
-
 *Текст alt: пример получения данных API, показывающий вывод консоли со звёздами GitHub.*
 
 ## Шаг 2: Загрузите HTML‑документ в Java

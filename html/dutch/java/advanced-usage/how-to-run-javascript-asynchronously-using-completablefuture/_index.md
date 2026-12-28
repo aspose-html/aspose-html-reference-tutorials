@@ -150,7 +150,6 @@ Nu voegen we een callback toe met `thenAccept` om het resultaat af te drukken, e
 > **Waarom we `get()` aanroepen:** In een echte applicatie zou je waarschijnlijk elders doorgaan met verwerken. Hier blokkeren we om het voorbeeld zelf‑voorzienend te houden.
 
 ## Visueel overzicht
-![Diagram dat laat zien hoe JavaScript asynchroon uit te voeren met CompletableFuture](https://example.com/diagram.png "Hoe JavaScript uit te voeren – Async Flow")
 
 [Diagram dat laat zien hoe JavaScript asynchroon uit te voeren met CompletableFuture](https://example.com/diagram.png "Hoe JavaScript uit te voeren – Async Flow")
 

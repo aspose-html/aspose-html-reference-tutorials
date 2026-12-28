@@ -262,8 +262,6 @@ Si votre budget est serré, la bibliothèque open‑source **JSoup** peut égale
 
 ## 🎨 Vue d'ensemble visuelle
 
-![Read HTML file Java – diagramme d'extraction DOM](https://example.com/images/read-html-java-diagram.png "Read HTML file Java – flux étape par étape")
-
 *Texte alternatif :* **read html file java** diagramme montrant les étapes de chargement, de requête et d'extraction d'attribut.
 
 ---

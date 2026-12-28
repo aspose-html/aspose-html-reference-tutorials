@@ -242,8 +242,6 @@ This is **bold** text.
 
 祝转换愉快，如遇到任何问题，欢迎随时留言！
 
-![HTML 转 Markdown 示例输出](https://example.com/images/convert-html-to-markdown.png "HTML 转 Markdown 示例输出")
-
 ## 相关教程
 
 - [Markdown 转 HTML（Java） - 使用 Aspose.HTML 转换](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)

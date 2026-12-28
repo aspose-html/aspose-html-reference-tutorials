@@ -195,8 +195,6 @@ public class JsExecution {
 
 ## ภาพรวมโดยรวม  
 
-![execute async javascript result screenshot](https://example.com/placeholder.png "execute async javascript console output")
-
 *ข้อความแทนภาพ:* **execute async javascript** console output showing the fetched title.
 
 ## สรุป  

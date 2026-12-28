@@ -195,8 +195,6 @@ renderingOptions.setOutputFile("output/example.jpeg");
 
 ## تأكيد بصري  
 
-![render html to png output example](https://example.com/assets/rendered-example.png "render html to png output example")
-
 *الصورة أعلاه تُظهر ملف PNG الناتج عن المقتطف البرمجي، مؤكدةً أن الصفحة تم عرضها بدقة كما هو متوقع.*
 
 ---

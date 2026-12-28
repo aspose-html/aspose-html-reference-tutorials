@@ -75,8 +75,6 @@ url: /ru/python/general/how-to-convert-html-to-pdf-in-python-step-by-step-guide/
 
 ---
 
-![How to convert html to pdf in Python example](https://example.com/convert-html-pdf.png "How to convert html to pdf in Python")
-
 ## Шаг 1: Установите Aspose.HTML для Python
 
 Сначала вам нужна сама библиотека. Пакет называется `aspose-html`. Откройте терминал и выполните:

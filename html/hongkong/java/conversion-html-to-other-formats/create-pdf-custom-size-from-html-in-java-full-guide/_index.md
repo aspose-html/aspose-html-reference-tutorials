@@ -182,8 +182,6 @@ public class ConvertWithOptions {
 ## 視覺參考
 以下是一張快速截圖，展示產生的 PDF（A5 直向）。alt 文字特意包含主要關鍵字以利 SEO。
 
-![建立 PDF 自訂尺寸範例](https://example.com/images/create-pdf-custom-size.png "建立 PDF 自訂尺寸範例")
-
 ## 回顧：我們完成了什麼
 我們 **建立了一個將 HTML 轉換為 PDF 的 Java 程式**，明確 **設定自訂頁面尺寸**，並 **提升 DPI** 以獲得更銳利的輸出。此解決方案自給自足，只使用 Aspose.HTML，且可直接套用於任何基於 Maven 的專案。
 

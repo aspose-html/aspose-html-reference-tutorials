@@ -262,8 +262,6 @@ class Program
 
 कोई सवाल या जटिल स्थिति है? कमेंट छोड़ें, और कोडिंग का आनंद लें! 
 
-![Aspose.HTML के साथ HTML को PDF में बदलने की वर्कफ़्लो दर्शाने वाला डायग्राम](https://example.com/convert-html-to-pdf-diagram.png "HTML को PDF में बदलने की वर्कफ़्लो")
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.HTML के साथ .NET में HTML को PDF में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)

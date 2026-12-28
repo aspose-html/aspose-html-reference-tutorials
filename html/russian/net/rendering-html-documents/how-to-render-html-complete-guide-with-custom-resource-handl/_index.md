@@ -143,8 +143,6 @@ File.WriteAllBytes("demo.png", pngStream.ToArray());
 
 Вы получите `demo.png`, который выглядит примерно так:
 
-![how to render html output example](https://example.com/assets/render-html-output.png "how to render html output example")
-
 *Alt text:* **how to render html output example** — небольшой битмап, показывающий отрисованный фрагмент HTML.
 
 ---

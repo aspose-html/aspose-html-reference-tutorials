@@ -230,5 +230,3 @@ Omówiliśmy wszystko, co potrzebne do wykonania **high dpi rendering** w Javie 
 Śmiało eksperymentuj — zmieniaj URL, dostosowuj DPI lub zmieniaj format wyjściowy. Ten sam schemat sprawdzi się przy tworzeniu miniatur, generowaniu PDF‑ów czy nawet wprowadzaniu obrazów do pipeline’ów uczenia maszynowego.  
 
 Masz więcej pytań? zostaw komentarz, i powodzenia w kodowaniu!
-
-![high dpi rendering example](https://example.com/high-dpi-rendering.png "high dpi rendering example")

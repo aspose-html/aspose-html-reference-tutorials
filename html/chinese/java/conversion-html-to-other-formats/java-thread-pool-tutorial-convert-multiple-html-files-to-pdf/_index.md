@@ -47,8 +47,6 @@ Here’s the thing: Java’s `ExecutorService` lets you spin up a **fixed thread
 
 That’s it. No extra servers, no Docker gymnastics. Just plain Java and a solid **java thread pool tutorial** foundation.
 
-![java thread pool tutorial 图示](https://example.com/thread-pool-diagram.png "java thread pool tutorial – 并行转换流程的可视化概览")
-
 *Alt text: 该图示说明了一个 java thread pool tutorial，能够并发处理多个 HTML 文件。*
 
 ---

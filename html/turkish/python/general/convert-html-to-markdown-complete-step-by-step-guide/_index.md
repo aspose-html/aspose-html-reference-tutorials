@@ -246,8 +246,6 @@ Bir sonraki adımı atmaya hazırsanız, şunları düşünün:
 
 Mutlu dönüşümler, ve herhangi bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin! 
 
-![convert html to markdown example output](https://example.com/images/convert-html-to-markdown.png "convert html to markdown example output")
-
 ## İlgili Eğitimler
 
 - [Markdown'tan HTML'ye Java - Aspose.HTML ile Dönüştür](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)

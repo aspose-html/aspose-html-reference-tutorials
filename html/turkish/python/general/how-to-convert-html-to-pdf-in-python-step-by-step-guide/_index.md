@@ -76,8 +76,6 @@ Aspose ile ilgili önceden bir deneyim gerekmez; sadece temel Python bilgisi ve 
 
 ---
 
-![Python'da html'yi pdf'ye dönüştürme örneği](https://example.com/convert-html-pdf.png "Python'da html'yi pdf'ye dönüştürme")
-
 ## Adım 1: Aspose.HTML for Python'ı Kurun
 
 İlk olarak, kütüphaneye ihtiyacınız var. Paket adı `aspose-html`. Bir terminal açın ve şu komutu çalıştırın:

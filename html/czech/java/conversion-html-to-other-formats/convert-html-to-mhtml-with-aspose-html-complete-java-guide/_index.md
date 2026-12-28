@@ -134,8 +134,6 @@ public class HtmlToMhtml {
 
 > **Očekávaný výstup:** Po spuštění programu najdete `sample.mhtml` ve složce `output`. Otevřením v prohlížeči (Chrome, Edge nebo Firefox) by se měla zobrazit původní stránka přesně tak, jak vypadala, když jste uložili HTML.
 
-![diagram příkladu převodu html na mhtml](https://example.com/convert-html-to-mhtml-diagram.png "Diagram ukazující tok od HTML souboru k MHTML výstupu")
-
 ## Jak převést HTML – Příprava prostředí
 
 Pokud se ptáte **jak převést HTML** v prostředích jiných než jednoduchá Java aplikace, platí stejná pravidla:

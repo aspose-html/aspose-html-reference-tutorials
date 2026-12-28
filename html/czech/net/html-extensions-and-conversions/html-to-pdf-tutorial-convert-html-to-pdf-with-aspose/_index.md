@@ -170,8 +170,6 @@ class Program
 
 **Očekávaný výstup:** Soubor pojmenovaný `output.pdf` umístěný vedle `input.html`. Otevřete jej a uvidíte věrnou PDF reprezentaci původní stránky, včetně veškerého obsahu generovaného JavaScriptem.
 
-![Náhled výstupu tutoriálu HTML do PDF](https://example.com/preview.png "HTML do PDF tutoriál – vykreslený výsledek PDF")
-
 *Text alternativy obrázku:* **html to pdf tutorial** náhled ukazující vykreslenou PDF stránku.
 
 ## Conclusion  

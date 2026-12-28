@@ -130,8 +130,6 @@ If the page uses a dark header for mobile, the output will reflect that—exactl
 
 ## Visual overview
 
-![Diagram showing how set device pixel ratio, custom user agent, and viewport combine inside Aspose.HTML sandbox to simulate a mobile device](https://example.com/images/sandbox-diagram.png)
-
 *The image’s alt text contains the primary keyword, helping both search crawlers and screen readers.*
 
 ## Common pitfalls and how to avoid them

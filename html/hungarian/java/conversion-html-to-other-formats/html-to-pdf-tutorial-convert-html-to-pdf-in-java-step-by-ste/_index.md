@@ -71,8 +71,6 @@ A végére képes leszel megválaszolni a “how to convert html” kérdést b�
 
 Ennyi. Nincs Docker, nincs headless Chrome, nincs PDF‑box akrobácia.
 
-![Screenshot of the generated PDF from the html to pdf tutorial](https://example.com/assets/html-to-pdf-result.png "html to pdf tutorial result preview")
-
 ## 1. lépés – Aspose.HTML hozzáadása a projekthez
 
 Először mondd meg a Maven‑nek, hogy hol töltse le az Aspose könyvtárakat. Nyisd meg a `pom.xml`‑t, és illeszd be a következő függőséget a `<dependencies>` blokkba:

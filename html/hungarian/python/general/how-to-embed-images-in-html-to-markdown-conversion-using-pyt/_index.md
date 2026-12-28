@@ -73,8 +73,6 @@ A képek Base64‑ként való beágyazása megszünteti a külső fájlfüggős�
 
 A útmutató végére képes leszel egy olyan szkriptet futtatni, amely `embedded_images.md` fájlt hoz létre, egy Markdown fájlt, amelyben minden kép már be van ágyazva Base64 adat‑URI‑ként.
 
-![Képernyőkép, amely bemutatja a képek beágyazását HTML‑ről Markdown‑ra konvertálás során Python‑ban](https://example.com/placeholder-image.png){.align-center width=600 alt="Screenshot showing how to embed images in HTML to Markdown conversion using Python"}
-
 ## Hogyan ágyazzunk be képeket HTML‑ről Markdown‑ra konvertálás során
 
 A folyamat lényege a **ResourceHandlingOptions** beállítása, hogy az Aspose.HTML tudja, hogy a képeket külön fájlok másolása helyett be kell ágyazni. Az alábbi szakaszok a munkafolyamatot világos, logikus lépésekre bontják.

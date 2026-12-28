@@ -153,8 +153,6 @@ Thay `YOUR_DIRECTORY` bằng đường dẫn tuyệt đối hoặc tương đố
 
 Sau khi chương trình kết thúc, bạn sẽ tìm thấy `responsive.pdf` trong thư mục `output`. Mở nó bằng bất kỳ trình xem PDF nào và bạn sẽ thấy bố cục chính xác của `responsive.html` như được render trên màn hình ảo 1280 × 800 với hệ số DPI cao 2.0. Tất cả hình ảnh, phông chữ và các truy vấn media CSS sẽ tuân theo **set viewport size** và **custom user agent** mà chúng ta đã định nghĩa trước.
 
-![hình ví dụ cách sử dụng sandbox](https://example.com/images/sandbox-diagram.png "cách sử dụng sandbox")
-
 *Văn bản thay thế hình ảnh:* cách sử dụng sandbox – sơ đồ quy trình sandbox
 
 ## Bước 5 – Ví dụ hoàn chỉnh

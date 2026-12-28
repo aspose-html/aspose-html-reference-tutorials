@@ -218,5 +218,3 @@ public class HtmlZipController : ControllerBase
 --- 
 
 *صورة توضح تدفق معالج الموارد المخصص الذي يحول HTML إلى ملف ZIP.*
-
-![تدفق معالج الموارد المخصص](https://example.com/placeholder-image.png "تدفق معالج الموارد المخصص")

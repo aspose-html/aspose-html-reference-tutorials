@@ -245,6 +245,4 @@ Próbáld ki, kísérletezz különböző oldalbeállításokkal, és hagyd, hog
 
 --- 
 
-![Create PDF from HTML diagram](https://example.com/images/create-pdf-from-html.png "Diagram illustrating the HTML → PDF conversion flow – create pdf from html")
-
 *Kép alternatív szöveg: HTML‑ből PDF‑készítés*

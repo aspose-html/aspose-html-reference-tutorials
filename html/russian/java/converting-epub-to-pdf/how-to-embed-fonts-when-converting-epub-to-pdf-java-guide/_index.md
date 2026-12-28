@@ -181,8 +181,6 @@ public class ConvertEpubToPdf {
 
 ## Визуальное резюме
 
-![Диаграмма, иллюстрирующая встраивание шрифтов при конвертации EPUB в PDF](https://example.com/diagram-embed-fonts.png "Как встраивать шрифты")
-
 *На изображении показан поток: EPUB → HTMLDocument → PdfSaveOptions (встраивание шрифтов + поля) → Converter → PDF.*
 
 ---

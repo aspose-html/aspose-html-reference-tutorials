@@ -222,8 +222,6 @@ Dessa justeringar visar varför **convert html to pdf** inte bara är en enradig
 
 Nedan är ett enkelt diagram som sammanfattar flödet från HTML‑fil till PDF‑fil med hjälp av Aspose.HTML.
 
-![Diagram som visar flödet för att skapa pdf från html](https://example.com/images/html-to-pdf-flow.png "Diagram som visar flödet för att skapa pdf från html")
-
 *Bildens alt‑text:* **Diagram som visar flödet för att skapa pdf från html** – illustrerar stegen för att läsa HTML, bearbeta resurser och skriva PDF.
 
 ## Testa resultatet

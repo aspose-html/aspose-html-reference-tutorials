@@ -190,8 +190,6 @@ python convert_svg.py ./assets/logo.svg ./output/logo.png
 
 Měli byste vidět zelenou fajfku a soubor PNG se objeví v `./output`.  
 
-![convert svg to png output](https://example.com/images/convert-svg-to-png.png "Result of convert svg to png operation")
-
 *Obrázek výše ukazuje malý logo, které bylo původně SVG, nyní rasterizováno jako ostrý PNG.*
 
 ## Řešení okrajových případů a běžných úskalí

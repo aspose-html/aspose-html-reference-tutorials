@@ -142,8 +142,6 @@ Console.WriteLine($"PDF successfully created at: {outputPath}");
 
 ### 预期输出
 
-![create pdf from html example output](https://example.com/images/pdf-output.png "create pdf from html example output")
-
 *该截图展示了生成的 PDF，其中标题 “Hello, Aspose!” 因文本 hinting 而渲染得非常锐利。*
 
 ---

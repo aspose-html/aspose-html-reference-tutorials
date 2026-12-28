@@ -227,8 +227,6 @@ namespace HtmlToPngDemo
 
 شغّل `dotnet run` وسترى الرسالة التي تؤكد النجاح في الـ console. افتح `output.png`—سترى التمثيل البصري الدقيق لـ `input.html`.
 
-![render html to png example](https://example.com/render-html-to-png.png "مثال على ناتج تحويل HTML إلى PNG")
-
 *نص بديل للصورة:* **مثال على تحويل HTML إلى PNG** – يُظهر ملف PNG المُولد من ملف HTML.
 
 ## الأسئلة المتكررة

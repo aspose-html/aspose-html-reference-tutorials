@@ -167,8 +167,6 @@ styles.css   (auto‑generated stylesheet)
 
 Buka `document.html` di browser apa pun dan Anda akan melihat replika visual yang setia dari `input.docx`. Tidak ada gambar yang hilang, tidak ada tautan yang rusak – arsip tersebut benar‑benar berdiri sendiri.
 
-![Diagram yang menggambarkan alur dari DOCX ke arsip HTML hingga file ZIP](https://example.com/diagram-create-html-archive-from-docx.png "Diagram alur Membuat Arsip HTML dari DOCX")
-
 *Teks alt gambar: "Diagram yang menggambarkan cara membuat arsip HTML dari DOCX dan menghasilkan file ZIP dari dokumen Word."*
 
 ## Kesimpulan

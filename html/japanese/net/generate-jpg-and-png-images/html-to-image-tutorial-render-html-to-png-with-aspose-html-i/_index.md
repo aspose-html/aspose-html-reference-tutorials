@@ -223,8 +223,6 @@ Aspose.HTML のレンダリングエンジンは **JavaScript を実行しませ
 
 ## ビジュアル概要
 
-![Diagram illustrating the html to image tutorial workflow – load HTML, configure options, render, and save PNG](https://example.com/placeholder.png "html to image tutorial diagram")
-
 *上図は本チュートリアルで説明したエンドツーエンドのプロセスを示しています。*
 
 ## 結論

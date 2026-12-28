@@ -230,5 +230,3 @@ Ready for the next step? Try embedding CSS and images in your HTML, experiment w
 --- 
 
 *Image illustrating the flow of a custom resource handler turning HTML into a ZIP file.*
-
-![custom resource handler workflow](https://example.com/placeholder-image.png "custom resource handler workflow")

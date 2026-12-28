@@ -48,7 +48,6 @@ Takže tady je podstata: Java `ExecutorService` vám umožní vytvořit **fixed 
 
 A to je vše. Žádné extra servery, žádné Dockerové gymnastiky. Pouze čistá Java a solidní základ **java thread pool tutorial**.
 
-![java thread pool tutorial diagram](https://example.com/thread-pool-diagram.png "java thread pool tutorial – vizuální přehled paralelního toku konverze")
 *Alt text: diagram zobrazující java thread pool tutorial, který zpracovává více HTML souborů souběžně.*
 
 ## Krok 1 – Seznam HTML souborů, které chcete převést  

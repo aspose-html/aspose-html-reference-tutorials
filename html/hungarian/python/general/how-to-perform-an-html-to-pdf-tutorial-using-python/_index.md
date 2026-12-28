@@ -115,8 +115,6 @@ Success: PDF generated at /full/path/YOUR_DIRECTORY/output.pdf
 
 Nyisd meg az `output.pdf`-t bármely PDF megjelenítővel. A dokumentumnak az eredeti HTML oldalhoz hasonlóan kell kinéznie, beleértve a betűtípusokat, képeket és az alap CSS stílusokat.
 
-![Generált PDF előnézet](https://example.com/images/pdf-preview.png "Képernyőkép a Python segítségével HTML-ből generált PDF-ről"){: .center-image alt="Képernyőkép egy HTML fájlból Python segítségével generált PDF-ről"}
-
 ## 4. lépés: A konverzió testreszabása (opcionális)
 
 Az alap **html to pdf tutorial** egy egy‑az‑egy konverziót fed le, de a valós helyzetek gyakran igényelnek finomhangolásokat:

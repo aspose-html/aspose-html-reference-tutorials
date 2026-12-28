@@ -148,8 +148,6 @@ namespace AsposeHtmlToPdfDemo
 - **Görsel:** Başlık ve bir paragraf içeren tek sayfalık PDF. Paragraf metni keskin, anti‑aliasing bulanıklığı olmadan görünür.  
 - **Konsol çıktısı:** `PDF successfully created at: output/hinted.pdf`
 
-![Create PDF from HTML example](https://example.com/images/create-pdf-from-html.png "Create PDF from HTML – rendered output")
-
 *Image alt text:* **create pdf from html example** – shows the rendered PDF with hinted text.
 
 ## PDF Metin Kalitesini İyileştirme – Neden Hinting Yardımcı Olur

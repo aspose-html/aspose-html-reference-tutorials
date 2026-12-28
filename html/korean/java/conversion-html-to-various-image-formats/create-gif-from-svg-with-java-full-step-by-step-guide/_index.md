@@ -193,5 +193,3 @@ A: GIF는 색상 깊이(최대 256색) 때문에 본질적으로 손실이 있�
 다음 단계는 무엇일까요? SVG 아이콘을 배치 처리해 GIF 썸네일로 변환해 보거나, 다양한 `ConversionOptions` 설정을 실험해 보세요. 혹은 PNG나 JPEG 같은 다른 래스터 포맷으로 내보내는 방법을 탐색해도 좋습니다. 어떤 선택을 하든, 이제 Java에서 벡터‑투‑래스터 변환을 다루는 탄탄한 기반을 갖추게 되었습니다.
 
 문제가 발생하거나 확장 아이디어가 있다면 아래 댓글에 자유롭게 남겨 주세요. 즐거운 코딩 되시고, 활기찬 SVG를 공유 가능한 GIF로 변환해 보세요! 
-
-![create gif from svg example](https://example.com/images/create-gif-from-svg.png "Illustration of SVG animation being converted to GIF")

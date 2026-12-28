@@ -141,8 +141,6 @@ Console.WriteLine($"PDF successfully created at: {outputPath}");
 
 ### Expected Output
 
-![HTMLからPDF作成例の出力](https://example.com/images/pdf-output.png "HTMLからPDF作成例の出力")
-
 *このスクリーンショットは、テキスト ヒンティングのおかげで「Hello, Aspose!」という見出しが鮮明にレンダリングされた生成 PDF を示しています。*
 
 ---

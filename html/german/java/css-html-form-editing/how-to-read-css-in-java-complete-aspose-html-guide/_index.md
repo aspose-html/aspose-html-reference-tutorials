@@ -84,8 +84,6 @@ Bevor wir starten, stellen Sie sicher, dass Sie Folgendes haben:
 
 Das war’s – kein schwergewichtiger Browser, kein Selenium, nur reines Java.
 
-![Screenshot, der eine Java-IDE beim Laden einer HTML-Datei zeigt – wie man CSS liest](https://example.com/images/java-read-css.png "Beispiel: CSS in Java lesen")
-
 ## Wie man CSS in Java ausliest – Schritt für Schritt
 
 Im Folgenden teilen wir den Prozess in vier gut verdauliche Schritte. Jeder Schritt hat einen klaren Zweck, ein Code‑Snippet und eine kurze Erklärung, *warum* er wichtig ist.

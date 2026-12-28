@@ -171,8 +171,6 @@ PDF created with custom layout at YOUR_DIRECTORY/output.pdf
 * 內容四周均勻的邊距。
 * 如同列印時的 CSS 效果（感謝 `setMediaType("print")`）。
 
-![將 HTML 轉換為 PDF 範例輸出](https://example.com/convert-html-to-pdf-output.png "convert html to pdf example output")
-
 *圖片的 alt 文字包含主要關鍵字以利 SEO。*
 
 ## 常見邊緣情況與處理方式

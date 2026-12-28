@@ -224,8 +224,6 @@ Co dál? Zkuste rozšířit funkci o úpravu barev obrysů, přidání gradient�
 
 Neváhejte experimentovat, sdílet své poznatky nebo klást otázky v komentářích. Šťastné kódování a užívejte si barevný svět programové manipulace se SVG!
 
-![Příklad úpravy SVG pomocí Pythonu](https://example.com/placeholder-image.png "Příklad úpravy SVG pomocí Pythonu")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.

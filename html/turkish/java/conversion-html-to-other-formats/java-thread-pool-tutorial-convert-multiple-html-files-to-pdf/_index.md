@@ -51,8 +51,6 @@ Bir düzine HTML raporunun PDF'ye dönüşmesini beklediği bir durumda **java t
 
 Hepsi bu. Ek sunucular, Docker hileleri yok. Sadece saf Java ve sağlam bir **java thread pool tutorial** temeli.
 
-![java thread pool tutorial diyagramı](https://example.com/thread-pool-diagram.png "java thread pool tutorial – paralel dönüşüm akışının görsel özeti")
-
 *Alt metin: birden çok HTML dosyasını eşzamanlı işleyen bir java thread pool tutorial'ı gösteren diyagram.*
 
 ## Adım 1 – Dönüştürmek İstediğiniz HTML Dosyalarını Listeleyin  

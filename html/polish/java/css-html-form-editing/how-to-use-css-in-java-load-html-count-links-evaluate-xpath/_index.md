@@ -257,8 +257,6 @@ Gotowy do eksperymentów? Spróbuj zamienić selektor CSS na `section article[da
 
 Jeśli ten przewodnik okazał się pomocny, podziel się nim, dodaj gwiazdkę do repozytorium lub zostaw komentarz ze swoimi przypadkami użycia. Szczęśliwego kodowania!
 
-![how to use css example diagram](https://example.com/diagram.png "how to use css example")
-
 ---
 
 ## Co warto nauczyć się dalej?

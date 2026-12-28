@@ -170,8 +170,6 @@ A: コードをループで囲み、各イテレーションで入力/出力パ�
 
 ## 🎨 ビジュアル概要
 
-![ベースフォントサイズを大きくした EPUB から PDF への変換 – Java イラスト](https://example.com/convert-epub-to-pdf-diagram.png "convert epub to pdf")
-
 *この図はフローを示しています: EPUB をロード → CSS を注入 → 変換 → フォントが拡大された PDF*
 
 ---

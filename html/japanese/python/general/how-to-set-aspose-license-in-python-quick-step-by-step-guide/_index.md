@@ -187,8 +187,6 @@ apply_license_from_env()
 
 問題が発生した場合は、**Aspose ライセンス有効化** セクションを再確認するか、公式の Aspose ドキュメント（PDF 変換ページに「Licensing」サブセクションがあります）を参照してください。コーディングを楽しみ、完全にライセンスされた Aspose.HTML 環境の自由を満喫してください！
 
-![PythonでAsposeライセンスを適用するフローを示す図 – how to set aspose license](https://example.com/images/aspose-license-flow.png "PythonでAsposeライセンスを設定する例")
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。

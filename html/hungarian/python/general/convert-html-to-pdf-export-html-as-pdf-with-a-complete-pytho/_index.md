@@ -137,8 +137,6 @@ Nyisd meg a generált `output.pdf`-et bármely PDF‑olvasóval. A következőke
 * A képek helyesen jelennek meg, a `pdf_resources` mappából származnak
 * Az elrendezés megegyezik az eredeti HTML oldallal (beleértve a margókat, fejléceket és lábléceket)
 
-![HTML PDF konvertálás eredmény példája](https://example.com/images/pdf-screenshot.png "HTML PDF‑re konvertálás eredménye Python használatával")
-
 *Alt szöveg:* *HTML PDF konvertálás eredmény példája* – a PDF kimenetet mutatja az eredeti HTML mellett.
 
 ## Gyakori kérdések és szélsőséges esetek

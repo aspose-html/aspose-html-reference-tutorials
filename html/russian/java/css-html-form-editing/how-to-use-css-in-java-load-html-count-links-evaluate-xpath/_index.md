@@ -260,8 +260,6 @@ for (Path p : Files.newDirectoryStream(Paths.get("html_folder"), "*.html")) {
 
 Если руководство оказалось полезным, поделитесь им, поставьте звёздочку репозиторию или оставьте комментарий со своими сценариями использования. Приятного кодинга!
 
-![how to use css example diagram](https://example.com/diagram.png "how to use css example")
-
 ---
 
 ## Что изучать дальше?

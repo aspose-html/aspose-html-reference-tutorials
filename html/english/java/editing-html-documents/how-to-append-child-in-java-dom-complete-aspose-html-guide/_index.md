@@ -164,8 +164,6 @@ Notice how the `<div class="greeting">` appears both as a replacement for `#oldE
 
 ## Visual Overview
 
-![how to append child example](https://example.com/append-child-diagram.png "Diagram showing how a new div is appended to the body and replaces an old element"){: alt="how to append child example"}
-
 The illustration above maps each code segment to the resulting DOM tree, making it easier to see where nodes are inserted, replaced, or removed.
 
 ## Common Questions & Edge Cases

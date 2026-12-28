@@ -132,8 +132,6 @@ This is **bold** text.
 
 ---
 
-![HTML 입력에서 Markdown 출력으로의 흐름을 보여주는 다이어그램 – convert html to markdown python](https://example.com/convert-html-to-markdown-python.png "convert html to markdown python 예시")
-
 *위 일러스트는 변환 파이프라인을 시각화한 것입니다.*
 
 ## 대체 라이브러리 (Aspose를 사용할 수 없을 때)

@@ -37,8 +37,6 @@ Haben Sie sich jemals gefragt, wie man **einen festen Thread-Pool erstellt**, de
 * Ein schneller Trick, um **add paragraph HTML** zu jedem Dokument hinzuzufügen, damit Sie die Transformation sehen können.  
 * Die genauen Schritte, um **save HTML as PDF** auszuführen und den Thread-Pool aufzuräumen.
 
-![Diagramm des festen Thread-Pools](https://example.com/fixed-thread-pool.png "Diagramm des festen Thread-Pools"){alt="Diagramm des festen Thread-Pools"}
-
 ## Schritt 1: Erstelle einen festen Thread-Pool für parallele Verarbeitung
 
 Das Erste, was wir benötigen, ist ein Pool von Worker‑Threads, der der Anzahl logischer Kerne der Maschine entspricht. Die Verwendung von `Runtime.getRuntime().availableProcessors()` stellt sicher, dass wir die CPU nicht überlasten, was uns tatsächlich verlangsamen würde.

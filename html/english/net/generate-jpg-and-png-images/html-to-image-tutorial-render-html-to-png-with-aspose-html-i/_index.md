@@ -224,8 +224,6 @@ Yes, but remember to dispose of streams (`using` statements) to avoid memory lea
 
 ## Visual Overview
 
-![Diagram illustrating the html to image tutorial workflow – load HTML, configure options, render, and save PNG](https://example.com/placeholder.png "html to image tutorial diagram")
-
 *The image above outlines the end‑to‑end process described in this tutorial.*
 
 ## Conclusion

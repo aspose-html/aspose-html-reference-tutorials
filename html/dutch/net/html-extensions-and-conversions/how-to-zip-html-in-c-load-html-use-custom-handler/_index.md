@@ -226,5 +226,3 @@ We hebben behandeld **hoe je HTML zippen** in C# van begin tot eind: een HTML‑
 Volgende stappen? Probeer meerdere pagina’s in één archief te comprimeren, of genereer PDFs in plaats van PNG’s met de PDF‑renderopties van de bibliotheek. Je kunt ook het ZIP‑bestand versleutelen of een manifest‑bestand toevoegen voor versiebeheer.
 
 Happy coding, en geniet van de eenvoud van webcontent bundelen met C#! 
-
-![Diagram dat de stroom toont van het laden van HTML, toepassen van een aangepaste handler, zippen en renderen naar PNG](https://example.com/placeholder.png "voorbeeld diagram zip html")

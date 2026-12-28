@@ -210,8 +210,6 @@ Most már egy komplett, termelés‑kész megoldással rendelkezel a **HTML PDF-
 
 Ezután fedezd fel a kapcsolódó témákat, például **HTML dokumentum PDF-re konvertálása egyedi fejléc/lábléc beállításokkal**, **PDF‑ek beágyazása e‑mail mellékletekbe**, vagy **az Aspose.HTML HTML‑to‑DOCX képességeinek használata**. Kísérletezz különböző CSS elrendezésekkel, nagy adat táblákkal és dinamikus diagramokkal, hogy lásd, a konverter hogyan őrzi meg a hűséget a különféle tartalmak esetén. Boldog kódolást!  
 
-![HTML PDF-re konvertálás példája](https://example.com/convert-html-to-pdf.png){alt="HTML PDF-re konvertálás példája"}
-
 ## What Should You Learn Next?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.

@@ -176,8 +176,6 @@ class FontStyleDemo
 
 När programmet körs kommer det att skapa en fil med namnet `styled.pdf` på ditt skrivbord. När du öppnar den bör den visa en enda sida med texten **Hello, Aspose.HTML!** i 24 px kursiv Arial—precis vad CSS‑en instruerade.
 
-![render html to pdf example](https://example.com/render-html-to-pdf.png "Screenshot of the generated PDF – render html to pdf")
-
 ## Vanliga frågor & edge‑cases
 
 ### Kan jag använda externa typsnitt?

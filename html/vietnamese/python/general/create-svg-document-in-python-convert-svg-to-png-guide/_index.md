@@ -195,8 +195,6 @@ Tiếp theo, bạn có thể khám phá các tính năng nâng cao như thêm l�
 
 Có SVG lạ mà bạn đang gặp khó khăn? Hãy để lại bình luận, chúng tôi sẽ cùng bạn khắc phục. Chúc bạn lập trình vui vẻ và tận hưởng việc biến các vector thành PNG sắc nét!
 
-![Diagram showing create SVG document workflow](https://example.com/images/svg-to-png-workflow.png "Diagram showing create SVG document workflow")
-
 ## Bạn nên học gì tiếp theo?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

@@ -151,8 +151,6 @@ Conversion.convert(
 
 프로그램이 종료되면 `output` 폴더에 `responsive.pdf`가 생성됩니다. PDF 뷰어로 열면 1280 × 800 가상 화면에 DPI 배율 2.0을 적용해 렌더링된 `responsive.html`과 동일한 레이아웃을 확인할 수 있습니다. 모든 이미지, 폰트, CSS 미디어 쿼리는 앞서 정의한 **뷰포트 크기**와 **사용자 지정 사용자 에이전트**를 그대로 따릅니다.
 
-![샌드박스 사용 예시 다이어그램](https://example.com/images/sandbox-diagram.png "샌드박스 사용 방법")
-
 *이미지 대체 텍스트:* 샌드박스 사용 – 샌드박스 워크플로우 다이어그램
 
 ## Step 5 – 전체 작업 예제

@@ -174,8 +174,6 @@ PDF created with custom layout at YOUR_DIRECTORY/output.pdf
 * कंटेंट के चारों ओर समान मार्जिन।
 * CSS वही लागू हुआ है जैसे पेज प्रिंट किया गया हो (`setMediaType("print")` की वजह से)।
 
-![Convert HTML to PDF example output](https://example.com/convert-html-to-pdf-output.png "convert html to pdf example output")
-
 *Image alt text includes the primary keyword for SEO.*
 
 ## Common Edge Cases & How to Handle Them

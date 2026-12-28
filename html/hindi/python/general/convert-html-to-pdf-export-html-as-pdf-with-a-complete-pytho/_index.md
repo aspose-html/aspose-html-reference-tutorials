@@ -138,8 +138,6 @@ print(f"✅ PDF created at: {output_path}")
 * इमेज सही ढंग से दिख रही हैं, `pdf_resources` फ़ोल्डर से ली गई
 * लेआउट मूल HTML पेज जैसा ही है (मार्जिन, हेडर, और फुटर सहित)
 
-![convert html to pdf परिणाम उदाहरण](https://example.com/images/pdf-screenshot.png "Python का उपयोग करके HTML को PDF में बदलने का परिणाम")
-
 ## सामान्य प्रश्न और किनारे के मामलों
 
 ### 1. **यदि मैं अंत में इमेज एम्बेड करना चाहूँ?**

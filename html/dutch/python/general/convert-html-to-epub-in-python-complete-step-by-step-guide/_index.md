@@ -53,8 +53,6 @@ Aan het einde van de gids heb je een kant‑klaar script dat één `sample.html`
 
 ---
 
-![Conversiepijplijndiagram](https://example.com/images/convert-html-epub.png "Diagram dat de workflow voor html naar epub conversie toont")
-
 ## Wat je gaat bouwen
 
 - **Laad een HTML‑bestand in Python** met behulp van de ingebouwde `pathlib`‑ en `io`‑modules.  

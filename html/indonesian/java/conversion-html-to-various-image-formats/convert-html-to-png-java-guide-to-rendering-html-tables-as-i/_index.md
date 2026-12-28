@@ -172,8 +172,6 @@ public class JsDomManipulation {
 
 Saat Anda membuka `table.png`, Anda akan melihat sesuatu seperti ini:
 
-![convert html to png example output](https://example.com/assets/table.png "convert html to png – rendered table")
-
 Gambar menampilkan tabel 5‑baris dengan pola “Row 1 – Odd” … “Row 5 – Odd”, dengan gaya border tipis dan padding.
 
 ## Kesalahan umum dan cara menghindarinya

@@ -62,8 +62,6 @@ Inga externa tjänster behövs—bara standardbiblioteket och det populära **Be
 
 ---
 
-![Screenshot showing Python script extracting icons – how to extract icons](https://example.com/images/extract-icons-python.png "how to extract icons")
-
 *Image alt text: "hur man extraherar ikoner med ett Python‑skript"*
 
 ## Förutsättningar

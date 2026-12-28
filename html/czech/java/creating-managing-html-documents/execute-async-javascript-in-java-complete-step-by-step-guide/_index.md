@@ -211,8 +211,6 @@ public class JsExecution {
 
 ## Vizualizace  
 
-![snímek výsledku spuštění asynchroního JavaScriptu](https://example.com/placeholder.png "výstup konzole spuštění asynchroního JavaScriptu")
-
 *Alt text obrázku:* **spuštění asynchroního JavaScriptu** výstup konzole zobrazující načtený titulek.
 
 ---

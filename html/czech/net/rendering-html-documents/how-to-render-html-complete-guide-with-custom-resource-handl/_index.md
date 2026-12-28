@@ -136,8 +136,6 @@ File.WriteAllBytes("demo.png", pngStream.ToArray());
 
 Získáte `demo.png`, který vypadá zhruba takto:
 
-![příklad výstupu renderování html](https://example.com/assets/render-html-output.png "příklad výstupu renderování html")
-
 *Alt text:* **příklad výstupu renderování html** – malá bitmapa zobrazující vykreslený HTML úryvek.
 
 ## Převod HTML na obrázek – Časté úskalí a tipy

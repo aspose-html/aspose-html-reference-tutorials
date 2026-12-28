@@ -244,6 +244,4 @@ Cobalah, eksperimen dengan pengaturan halaman yang berbeda, dan biarkan library 
 
 --- 
 
-![Diagram Membuat PDF dari HTML](https://example.com/images/create-pdf-from-html.png "Diagram yang menggambarkan alur konversi HTML → PDF – buat pdf dari html")
-
 *Teks alt gambar: buat pdf dari html*

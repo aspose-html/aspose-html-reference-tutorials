@@ -255,8 +255,6 @@ for hl in hyperlinks:
 
 これらのトピックはすべて、ロード → オプション設定 → 変換という似たパターンに従います。Aspose.Words API ドキュメント (https://docs.aspose.com/words/python-net/) は、さらに深く学ぶための優れたリファレンスです。
 
-![HTMLがロードされ、リンクと段落でフィルタリングされ、Markdownとして保存される様子を示す図 – リンクのエクスポート方法を示す](https://example.com/diagram.png "HTMLからMarkdownへのリンクエクスポート図")
-
 *画像の代替テキスト:* **リンクエクスポート図**
 
 ### TL;DR

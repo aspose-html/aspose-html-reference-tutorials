@@ -132,8 +132,6 @@ using (Bitmap bitmapImage = document.RenderToBitmap(renderingOptions))
 
 После запуска программы (`dotnet run`) вы увидите файл **hello.png** в папке проекта. Открыв его, вы получите белый холст с крупным заголовком «Hello, world!», отрендеренным шрифтом Arial 24 pt.
 
-![Diagram showing HTML to image conversion flow](https://example.com/diagram.png "HTML to Image Conversion Flow"){: alt="Диаграмма, показывающая процесс преобразования HTML в изображение"}
-
 *(Текст alt‑изображения включает основной ключевой запрос для SEO.)*
 
 ## Шаг 5: Проверьте результат и обработайте типичные edge‑case

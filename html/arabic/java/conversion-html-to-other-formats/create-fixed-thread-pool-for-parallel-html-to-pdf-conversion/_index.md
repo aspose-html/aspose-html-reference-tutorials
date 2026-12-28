@@ -39,8 +39,6 @@ url: /ar/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-para
 
 لا أدوات خارجية، لا سكريبتات سحرية “تشغيل مرة واحدة”—فقط جافا صافية، بضع أسطر، وتفسير واضح *لسبب* أهمية كل جزء.
 
-![Create fixed thread pool diagram](https://example.com/fixed-thread-pool.png "Create fixed thread pool diagram"){alt="مخطط إنشاء مجموعة خيوط ثابتة"}
-
 ## الخطوة 1: إنشاء مجموعة خيوط ثابتة للمعالجة المتوازية
 
 أول شيء نحتاجه هو مجموعة من خيوط العمل تتطابق مع عدد الأنوية المنطقية في الجهاز. استخدام `Runtime.getRuntime().availableProcessors()` يضمن أننا لا نفرط في استهلاك وحدة المعالجة المركزية، ما قد يبطئ الأداء فعليًا.

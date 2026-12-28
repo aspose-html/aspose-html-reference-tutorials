@@ -207,8 +207,6 @@ Agora você tem uma solução completa e pronta para produção para **converter
 
 Em seguida, explore tópicos relacionados, como **converter documento HTML para PDF com cabeçalhos/rodapés personalizados**, **incorporar PDFs em anexos de e‑mail**, ou **usar os recursos de HTML‑para‑DOCX do Aspose.HTML**. Experimente diferentes layouts CSS, tabelas de dados extensas e gráficos dinâmicos para ver como o conversor preserva a fidelidade em diversos tipos de conteúdo. Boa codificação!  
 
-![convert html to pdf example](https://example.com/convert-html-to-pdf.png){alt="exemplo de conversão de html para pdf"}
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.

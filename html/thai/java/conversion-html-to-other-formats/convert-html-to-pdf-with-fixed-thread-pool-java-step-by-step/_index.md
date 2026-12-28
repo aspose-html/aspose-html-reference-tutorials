@@ -254,8 +254,6 @@ public class ParallelConversionTutorial {
 
 ## ภาพประกอบ
 
-![convert html to pdf example](https://example.com/convert-html-to-pdf-diagram.png "Diagram showing parallel conversion of HTML files to PDF using a fixed thread pool")
-
 [convert html to pdf example](https://example.com/convert-html-to-pdf-diagram.png "Diagram showing parallel conversion of HTML files to PDF using a fixed thread pool")
 
 *ภาพ (alt text มีคีย์เวิร์ดหลัก) แสดงให้เห็นว่าแต่ละเธรดรับไฟล์ HTML, ทำการแปลง, แล้วเขียนผลลัพธ์เป็น PDF*

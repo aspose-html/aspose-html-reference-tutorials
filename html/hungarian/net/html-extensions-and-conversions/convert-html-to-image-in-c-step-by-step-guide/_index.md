@@ -284,8 +284,6 @@ Készen állsz a következő kihívásra? Próbálj meg teljes képernyős képe
 
 Ha elakadsz, vagy van egy menő felhasználási eset, oszd meg a megjegyzésben. Boldog kódolást!  
 
-![HTML konvertálása képpé példa kimenet](https://example.com/placeholder-output.png "HTML konvertálása képpé példa kimenet")
-
 ## Kapcsolódó bemutatók
 
 - [HTML to PNG Java – HTML konvertálása PNG‑be Aspose.HTML‑el](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)

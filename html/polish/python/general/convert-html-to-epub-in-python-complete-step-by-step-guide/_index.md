@@ -53,8 +53,6 @@ Pod koniec przewodnika będziesz mieć gotowy do uruchomienia skrypt, który prz
 
 ---
 
-![Conversion pipeline diagram](https://example.com/images/convert-html-epub.png "Diagram showing convert html to epub workflow")
-
 ## Co zbudujesz
 
 - **Load an HTML file in Python** przy użyciu wbudowanych modułów `pathlib` i `io`.  

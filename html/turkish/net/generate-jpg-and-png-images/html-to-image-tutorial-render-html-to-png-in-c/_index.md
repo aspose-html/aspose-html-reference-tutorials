@@ -132,8 +132,6 @@ using (Bitmap bitmapImage = document.RenderToBitmap(renderingOptions))
 
 Programı (`dotnet run`) çalıştırdıktan sonra, proje klasöründe **hello.png** adlı bir dosya görmelisiniz. Açtığınızda, Arial 24 pt ile render edilmiş büyük bir “Hello, world!” başlığı içeren beyaz bir tuval görüntülenir.
 
-![HTML'den görüntü dönüşüm akışını gösteren diyagram](https://example.com/diagram.png "HTML'den Görüntü Dönüşüm Akışı"){: alt="HTML'den görüntü dönüşüm akışını gösteren diyagram"}
-
 *(Görsel alt metni SEO için anahtar kelimeyi içerir.)*  
 
 ## Adım 5: Çıktıyı Doğrulayın ve Yaygın Kenar Durumlarını Ele Alın

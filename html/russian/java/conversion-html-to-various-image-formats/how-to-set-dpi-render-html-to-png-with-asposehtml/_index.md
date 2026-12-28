@@ -32,8 +32,6 @@ url: /ru/java/conversion-html-to-various-image-formats/how-to-set-dpi-render-htm
 
 > **Совет:** Если вам нужна лишь быстрая миниатюра, можете оставить DPI на уровне 96 DPI (по умолчанию для большинства экранов). Для готовых к печати ресурсов увеличьте его до 300 DPI или выше.
 
-![пример установки dpi](https://example.com/images/how-to-set-dpi.png "пример установки dpi")
-
 ## Что понадобится
 
 - **Java 17** (или любой современный JDK).  

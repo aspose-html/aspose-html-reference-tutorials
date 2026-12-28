@@ -31,8 +31,6 @@ Trong tutorial này, chúng ta sẽ lấy một URL trực tiếp, render nó th
 
 > **Mẹo chuyên nghiệp:** Nếu bạn chỉ cần một thumbnail nhanh, bạn có thể giữ DPI ở 96 DPI (mặc định cho hầu hết màn hình). Đối với tài sản sẵn sàng in, hãy tăng lên 300 DPI hoặc cao hơn.
 
-![ví dụ cách thiết lập dpi](https://example.com/images/how-to-set-dpi.png "ví dụ cách thiết lập dpi")
-
 ## Những gì bạn cần
 
 - **Java 17** (hoặc bất kỳ JDK hiện đại nào).  

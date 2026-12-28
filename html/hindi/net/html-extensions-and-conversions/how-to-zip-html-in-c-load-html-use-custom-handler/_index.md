@@ -238,5 +238,3 @@ class Program
 अगला कदम? कई पेजों को एक ही आर्काइव में कॉम्प्रेस करना, या PNG के बजाय लाइब्रेरी के PDF रेंडरिंग विकल्पों से PDF बनाना। आप ज़िप को एन्क्रिप्ट करने या संस्करण नियंत्रण के लिए मैनिफेस्ट फ़ाइल जोड़ने पर भी विचार कर सकते हैं।
 
 कोडिंग का आनंद लें, और C# के साथ वेब कंटेंट को बंडल करने की सरलता का अनुभव करें!
-
-![Diagram showing the flow from loading HTML, applying a custom handler, zipping, and rendering to PNG](https://example.com/placeholder.png "how to zip html example diagram")

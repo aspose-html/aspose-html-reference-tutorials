@@ -72,8 +72,6 @@ url: /th/java/conversion-html-to-various-image-formats/convert-html-to-png-batch
 
 ---
 
-![แผนภาพแสดงกระบวนการจากโฟลเดอร์ HTML → ตัวแปลงชุด Java → โฟลเดอร์ผลลัพธ์ PNG (แปลง html เป็น png)](https://example.com/convert-html-to-png-flow.png "กระบวนการแปลง html เป็น png")
-
 *ข้อความอธิบายภาพ: แผนภาพแสดงวิธีแปลง html เป็น png ด้วยกระบวนการชุด Java.*
 
 ## คำตอบอย่างรวดเร็ว

@@ -235,5 +235,3 @@ class Program
 接下來的步驟？試著把多個頁面壓縮成同一個檔案，或改用函式庫的 PDF 渲染功能產生 PDF。你甚至可以探索加密 ZIP 或加入版本資訊的 manifest 檔。
 
 祝開發順利，享受用 C# 打包網頁內容的簡易與強大！
-
-![Diagram showing the flow from loading HTML, applying a custom handler, zipping, and rendering to PNG](https://example.com/placeholder.png "HTML 壓縮與 PNG 渲染流程示意圖")

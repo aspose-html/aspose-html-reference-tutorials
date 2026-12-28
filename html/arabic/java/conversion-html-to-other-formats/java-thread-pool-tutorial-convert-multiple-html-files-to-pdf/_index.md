@@ -49,8 +49,6 @@ Here’s the thing: Java’s `ExecutorService` lets you spin up a **fixed thread
 
 هذا كل شيء. لا خوادم إضافية، لا حركات Docker. مجرد Java عادي وأسّاس **java thread pool tutorial** قوي.
 
-![مخطط يوضح دليل مجموعة خيوط جافا الذي يعالج ملفات HTML متعددة بشكل متزامن](https://example.com/thread-pool-diagram.png "java thread pool tutorial – نظرة بصرية على تدفق التحويل المتوازي")
-
 *نص بديل: مخطط يوضح دليل مجموعة خيوط جافا الذي يعالج ملفات HTML متعددة بشكل متزامن.*
 
 ## الخطوة 1 – سرد ملفات HTML التي تريد تحويلها  

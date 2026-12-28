@@ -72,8 +72,6 @@ url: /ar/java/conversion-html-to-various-image-formats/convert-html-to-png-batch
 
 ---
 
-![مخطط يوضح التدفق من مجلد HTML → محول جافا الدفعي → مجلد إخراج PNG (تحويل html إلى png)](https://example.com/convert-html-to-png-flow.png "تدفق تحويل html إلى png")
-
 *نص بديل للصورة: مخطط يوضح كيفية تحويل html إلى png باستخدام عملية دفعية في Java.*
 
 ## إجابات سريعة

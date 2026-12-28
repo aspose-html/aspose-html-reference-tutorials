@@ -301,7 +301,6 @@ Vyzkoušejte to, experimentujte s vlastními variantami markdownu a nechte gener
 
 *Šťastné programování!*
 
-![how to generate pdf example](https://example.com/images/pdf-generation-diagram.png "Diagram showing markdown → HTML → PDF flow")
 [how to generate pdf example](https://example.com/images/pdf-generation-diagram.png "Diagram showing markdown → HTML → PDF flow")
 
 ## Často kladené otázky

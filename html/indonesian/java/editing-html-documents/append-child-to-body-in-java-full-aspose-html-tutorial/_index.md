@@ -138,8 +138,6 @@ Dan `modified.html` kini terlihat seperti ini (kutipan):
 
 Perhatikan `<p>` baru tepat sebelum tag penutup `</body>` – itulah efek **append child to body** yang ingin kita capai.
 
-![Diagram yang menunjukkan node paragraf ditambahkan ke elemen body – append child to body](https://example.com/append-child-body.png "contoh append child to body")
-
 *Teks alt gambar: **append child to body** ilustrasi*
 
 ## Pertanyaan Umum & Hal‑hal yang Perlu Diwaspadai

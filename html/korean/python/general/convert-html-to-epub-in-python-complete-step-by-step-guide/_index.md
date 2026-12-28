@@ -52,8 +52,6 @@ HTML을 **EPUB으로 변환**하는 방법이 궁금했나요? 여러분만 그�
 
 ---
 
-![Conversion pipeline diagram](https://example.com/images/convert-html-epub.png "Diagram showing convert html to epub workflow")
-
 ## 만들게 될 것
 
 - **파이썬 내장 `pathlib`와 `io` 모듈**을 사용해 HTML 파일을 로드합니다.  

@@ -225,8 +225,6 @@ PdfGenerator.AddPdfPages(pdf, htmlContent, PageSize.A4,
 
 После запуска примера откройте `output.pdf` в любом просмотрщике PDF. Вы должны увидеть точную визуализацию `input.html` — заголовки, абзацы и изображения (если есть) — все размещённые на страницах A4. Размер файла обычно варьируется от 50 KB для простого текста до нескольких сотен килобайт для страниц с большим количеством изображений.
 
-![create pdf from html example output](https://example.com/assets/create-pdf-from-html.png "create pdf from html example output")
-
 *Скриншот выше показывает простую HTML‑страницу, преобразованную в чистый PDF.*
 
 ## Итоги и дальше

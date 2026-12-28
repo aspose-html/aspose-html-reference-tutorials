@@ -178,8 +178,6 @@ Nyní, když máte **nastavení licence Aspose v Pythonu** za sebou, můžete pr
 
 Pokud narazíte na potíže, vraťte se k sekci **Aktivace licence Aspose** nebo si prostudujte oficiální dokumentaci Aspose (stránka o konverzi PDF má samostatnou podsekci „Licensing“). Šťastné programování a užívejte si svobodu plně licencovaného prostředí Aspose.HTML!
 
-![Diagram zobrazující tok aplikace licence Aspose v Pythonu – jak nastavit licenci Aspose](https://example.com/images/aspose-license-flow.png "příklad nastavení licence Aspose v Pythonu")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.

@@ -184,8 +184,6 @@ Sınıfı derleyin, çalıştırın ve `output.pdf` dosyasını açın. **A5 boy
 ## Görsel referans
 Aşağıda oluşturulan PDF'nin (A5 portre) hızlı bir ekran görüntüsü yer alıyor. Alt metin, SEO amaçlı anahtar kelimeyi kasıtlı olarak içeriyor.
 
-![PDF özel boyut oluşturma örneği](https://example.com/images/create-pdf-custom-size.png "PDF özel boyut oluşturma örneği")
-
 ## Özet: Neler Başardık
 **HTML'yi PDF'ye dönüştüren bir Java programı** oluşturduk, **özel bir sayfa boyutu** açıkça **ayarlandı** ve **daha keskin çıktı için DPI artırıldı**. Çözüm bağımsızdır, yalnızca Aspose.HTML kullanır ve herhangi bir Maven‑tabanlı projeye eklenebilir.
 

@@ -53,8 +53,6 @@ Az Aspose.HTML egy **egységes, jól dokumentált API-t** kínál, amely támoga
 - **Elemek számlálása Java-ban** programozott módon.  
 - Tippek, buktatók és variációk valós helyzetekhez.
 
-![how to query html example](https://example.com/images/query-html.png "Screenshot showing how to query html with Java")
-
 ## Hogyan kérdezzük le a HTML-t – Dokumentum betöltése
 
 Mielőtt bármilyen kérdést feltennél, szükséged van egy dokumentumobjektumra a vizsgálathoz. Az Aspose.HTML `HTMLDocument` osztálya végzi a nehéz munkát.

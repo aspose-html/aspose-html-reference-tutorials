@@ -37,8 +37,6 @@ Anda akan mendapatkan program lengkap yang dapat dijalankan dan dapat:
 
 Tidak diperlukan pengalaman sebelumnya dengan Aspose.HTML—hanya setup Java dasar dan file HTML untuk diuji.
 
-![contoh cara menggunakan querySelectorAll di Java](https://example.com/images/queryselectorall-java.png "contoh cara menggunakan querySelectorAll di Java")
-
 ---
 
 ## Apa yang Anda Butuhkan

@@ -231,5 +231,3 @@ Készen állsz a következő lépésre? Próbáld meg beágyazni a CSS‑t és a
 --- 
 
 *Az egyedi erőforráskezelő HTML‑t ZIP‑fájlba alakító folyamata.*
-
-![egyedi erőforráskezelő munkafolyama](https://example.com/placeholder-image.png "egyedi erőforráskezelő munkafolyama")

@@ -219,5 +219,3 @@ IDE에 복사‑붙여넣기하고 URL이나 출력 경로를 조정한 뒤 **Ru
 - `SaveFormat.PNG`를 `SaveFormat.JPEG` 또는 `SaveFormat.PDF`로 교체해 JPEG나 PDF 같은 다른 포맷으로 내보내는 방법을 탐색해 보세요.
 
 코드를 자유롭게 수정하고, 결과를 공유하거나 댓글로 질문을 남겨 주세요. 즐거운 렌더링 되세요!  
-
-![렌더링된 HTML이 PNG로 저장된 스크린샷](https://example.com/placeholder.png "HTML 페이지를 PNG로 저장한 예시")

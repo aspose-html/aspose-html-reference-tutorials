@@ -212,5 +212,3 @@ Bir sonraki adıma hazır mısınız? **A4** boyutunu **letter** ile değiştiri
 - **Set A4 Page Size** – Faturalar veya makbuzlar için özel sayfa boyutlarına daha derinlemesine bakın.  
 
 Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın. Kodlamanın tadını çıkarın ve mükemmel boyutlu PDF'lerinizin keyfini çıkarın! 
-
-![PDF sayfa boyutu ayarlama örneği](https://example.com/images/set-pdf-page-size.png "pdf sayfa boyutu ayarla")

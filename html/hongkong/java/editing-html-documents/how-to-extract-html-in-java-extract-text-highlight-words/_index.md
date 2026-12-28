@@ -40,8 +40,6 @@ url: /zh-hant/java/editing-html-documents/how-to-extract-html-in-java-extract-te
 
 ---
 
-![如何提取 html 圖示](https://example.com/placeholder.png "如何提取 html 範例")
-
 *圖片說明文字：展示從載入到儲存工作流程的如何提取 html 範例。*
 
 ## 如何提取 HTML – 載入文件

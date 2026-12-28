@@ -156,8 +156,6 @@ Converter.convertDocument(
 
 ### 視覺概覽
 
-![加密 pdf 圖解](https://example.com/images/pdf-encryption.png "加密 pdf 圖解")
-
 *此圖示說明流程：HTML → Converter → PdfSaveOptions（含加密） → 加密 PDF。*
 
 ## 步驟 5：驗證加密 PDF（次要關鍵字 – 建立加密 pdf）

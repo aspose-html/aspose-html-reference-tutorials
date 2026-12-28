@@ -39,8 +39,6 @@ Neste tutorial vamos percorrer um exemplo do mundo real que **salva a imagem com
 
 ---
 
-![convert svg to webp example](https://example.com/placeholder.png "convert svg to webp example")
-
 *The image above illustrates a typical SVG → WebP conversion pipeline.*
 
 ## Etapa 1: Adicionar Aspose.HTML ao seu Build

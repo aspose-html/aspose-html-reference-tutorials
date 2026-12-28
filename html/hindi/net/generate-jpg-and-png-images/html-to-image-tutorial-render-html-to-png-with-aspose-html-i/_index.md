@@ -227,8 +227,6 @@ Aspose.HTML का रेंडरिंग इंजन **JavaScript नही�
 
 ## Visual Overview
 
-![Diagram illustrating the html to image tutorial workflow – load HTML, configure options, render, and save PNG](https://example.com/placeholder.png "html to image tutorial diagram")
-
 *ऊपर की इमेज इस ट्यूटोरियल में वर्णित अंत‑से‑अंत प्रक्रिया को दर्शाती है।*
 
 ## Conclusion

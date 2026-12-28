@@ -171,8 +171,6 @@ class Program
 
 **Ожидаемый результат:** Файл с именем `output.pdf`, расположенный рядом с `input.html`. Откройте его, и вы увидите точное PDF‑представление оригинальной страницы, включая любой контент, сгенерированный JavaScript.
 
-![Предпросмотр результата руководства HTML в PDF](https://example.com/preview.png "Руководство HTML в PDF – отрендеренный результат PDF")
-
 *Текст alt изображения:* **html to pdf tutorial** preview showing the rendered PDF page.
 
 ## Заключение  

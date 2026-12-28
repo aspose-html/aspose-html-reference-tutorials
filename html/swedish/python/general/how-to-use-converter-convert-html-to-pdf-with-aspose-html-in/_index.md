@@ -177,8 +177,6 @@ Detta mönster skalar bra för automatiserade rapportgenererings‑pipelines.
 
 ## Bild: Så använder du Converter‑diagram
 
-![exempel på diagram för hur man använder converter](https://example.com/images/how-to-use-converter.png "hur man använder converter")
-
 *Alt‑text:* **hur man använder converter** – visuell flödesdiagram från laddning av HTML till sparande av PDF.
 
 ## Vanliga frågor besvarade

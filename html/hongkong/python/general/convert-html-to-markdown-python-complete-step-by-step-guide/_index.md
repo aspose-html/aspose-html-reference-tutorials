@@ -63,8 +63,6 @@ url: /zh-hant/python/general/convert-html-to-markdown-python-complete-step-by-st
 
 就這樣。無需額外的 pip 套件，也不需要繁雜的指令列參數。讓我們開始吧。
 
-![將 html 轉換為 markdown（Python）示例](https://example.com/image.png "將 html 轉換為 markdown（Python）示例")
-
 ## 將 html 轉換為 markdown（Python） – 環境設定
 
 首先，安裝 Aspose.HTML 套件。打開終端機並執行以下指令：

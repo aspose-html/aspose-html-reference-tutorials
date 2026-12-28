@@ -186,8 +186,6 @@ Farklı bir `setDevicePixelRatio()` değeriyle yeni bir `SandboxConfiguration` o
 
 ## Görsel Referans
 
-![sandbox simülasyonunda css okuma](https://example.com/images/css-read-sandbox.png "sandbox simülasyonunda css okuma")
-
 *Ekran görüntüsü, öğretici kodu çalıştırdıktan sonra konsol çıktısını gösterir.*
 
 ---

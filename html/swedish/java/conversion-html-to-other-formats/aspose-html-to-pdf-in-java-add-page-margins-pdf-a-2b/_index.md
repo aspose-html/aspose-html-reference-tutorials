@@ -185,8 +185,6 @@ Nu när du har bemästrat **aspose html to pdf** med anpassade marginaler och PD
 
 Var och en av dessa bygger på grunden vi just lagt, så att du kan leverera robusta, standard‑kompatibla dokument från vilken Java‑applikation som helst.
 
-![aspose html till pdf konverteringsexempel](https://example.com/images/aspose-html-to-pdf.png "aspose html till pdf konverteringsexempel")
-
 *Skärmdumpen ovan visar en exempel‑PDF/A‑2b‑fil genererad från en HTML‑källa, komplett med 20 pt‑marginaler.*
 
 ### Sammanfattning

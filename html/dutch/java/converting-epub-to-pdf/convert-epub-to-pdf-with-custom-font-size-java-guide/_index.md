@@ -174,8 +174,6 @@ A: Plaats de code in een lus, wijzig de invoer‑/uitvoer‑paden per iteratie, 
 
 ## 🎨 Visueel overzicht
 
-![EPUB naar PDF converteren met grotere basis‑lettergrootte – Java‑illustratie](https://example.com/convert-epub-to-pdf-diagram.png "convert epub to pdf")
-
 *Het diagram toont de stroom: EPUB laden → CSS injecteren → converteren → PDF met vergrote lettergrootte.*
 
 ---

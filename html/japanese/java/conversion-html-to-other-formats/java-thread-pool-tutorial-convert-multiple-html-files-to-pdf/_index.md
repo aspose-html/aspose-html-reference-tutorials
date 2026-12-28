@@ -49,8 +49,6 @@ Here’s the thing: Java’s `ExecutorService` lets you spin up a **fixed thread
 
 以上です。余計なサーバーや Docker の設定は不要です。純粋な Java と堅実な **java thread pool tutorial** の基盤だけです。
 
-![java thread pool tutorial 図](https://example.com/thread-pool-diagram.png "java thread pool tutorial – 並列変換フローの視覚的概要")
-
 *Alt text: 複数のHTMLファイルを同時に処理する java thread pool tutorial を示す図*
 
 ## Step 1 – 変換したいHTMLファイルのリスト作成  

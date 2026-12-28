@@ -186,8 +186,6 @@ Ora che hai padroneggiato **aspose html to pdf** con margini personalizzati e co
 
 Ognuno di questi si basa sulla base che abbiamo appena creato, permettendoti di fornire documenti robusti e conformi agli standard da qualsiasi applicazione Java.
 
-![esempio di conversione aspose html to pdf](https://example.com/images/aspose-html-to-pdf.png "esempio di conversione aspose html to pdf")
-
 *Lo screenshot sopra mostra un esempio di file PDF/A‑2b generato da una sorgente HTML, completo di margini di 20 pt.*
 
 ---

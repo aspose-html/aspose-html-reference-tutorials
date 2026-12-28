@@ -65,8 +65,6 @@ Také se podíváme na několik scénářů „co když“, jako je přizpůsobe
 
 To je vše. Žádné extra pip balíčky, žádné složité příkazové řádky. Pojďme začít.
 
-![příklad convert html to markdown python](https://example.com/image.png "příklad convert html to markdown python")
-
 ## convert html to markdown python – Nastavení prostředí
 
 Nejprve: nainstalujte balíček Aspose.HTML. Otevřete terminál a spusťte:

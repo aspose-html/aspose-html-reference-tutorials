@@ -221,8 +221,6 @@ PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 
 Abra o PDF e você verá o HTML renderizado exatamente como você o projetou.
 
-![Diagrama ilustrando o fluxo do arquivo HTML para a saída PDF no tutorial html to pdf](https://example.com/diagram.png "Diagrama do tutorial HTML para PDF")
-
 *O texto alternativo da imagem inclui a palavra‑chave principal, atendendo ao SEO.*
 
 ## Conclusão

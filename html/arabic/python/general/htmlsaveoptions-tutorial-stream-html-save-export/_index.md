@@ -200,8 +200,6 @@ python stream_save_example.py
 
 ## نظرة بصرية عامة
 
-![htmlsaveoptions tutorial diagram](https://example.com/diagram.png "htmlsaveoptions tutorial")
-
 *Alt text:* **مخطط دليل htmlsaveoptions** – يوضح التدفق من تحميل ملف HTML كبير، تطبيق معالجة الموارد، وتدفق عملية الحفظ.
 
 ---

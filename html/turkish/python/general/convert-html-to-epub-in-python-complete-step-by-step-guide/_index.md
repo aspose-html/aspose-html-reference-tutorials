@@ -54,8 +54,6 @@ Kılavuzun sonunda, tek bir `sample.html` dosyasını alıp hem `sample.epub` he
 
 ---
 
-![Dönüştürme boru hattı diyagramı](https://example.com/images/convert-html-epub.png "HTML'yi EPUB'a dönüştürme iş akışını gösteren diyagram")
-
 ## Oluşturacağınız Şeyler
 
 - **Python'da bir HTML dosyasını** yerleşik `pathlib` ve `io` modüllerini kullanarak yükleyin.  

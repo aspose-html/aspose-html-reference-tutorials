@@ -57,8 +57,6 @@ Web sayfasından ürettiğiniz raster görüntü için **DPI nasıl ayarlanır**
 
 ## HTML'den PNG'ye Dönüştürürken DPI Nasıl Ayarlanır
 
-![Kodda DPI ayarını gösteren diyagram – HTML'yi PNG'ye dönüştürürken DPI nasıl ayarlanır](https://example.com/images/dpi-setting.png)
-
 **Ana adım**, görüntü keskinliğini kontrol eden `ImageSaveOptions`'ın `Resolution` özelliğidir. Aşağıda süreci küçük adımlara ayıracağız.
 
 ### Adım 1: Giriş ve Çıkış Yollarını Tanımlama (convert html to png)

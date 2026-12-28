@@ -81,8 +81,6 @@ Bu rehberde, Aspose.HTML kütüphanesiyle bir HTML belgesini Java’da yüklemey
 
 Hepsi bu kadar—ağır tarayıcılar, Selenium yok, sadece saf Java.
 
-![Java IDE'sinde bir HTML dosyası yüklenirken ekran görüntüsü – CSS nasıl okunur](https://example.com/images/java-read-css.png "Java'da CSS okuma örneği")
-
 ## Java’da CSS Okuma – Adım Adım
 
 Aşağıda süreci dört sindirilebilir adıma bölüyoruz. Her adımın net bir amacı, bir kod parçacığı ve *neden* önemli olduğuna dair kısa bir açıklaması var.

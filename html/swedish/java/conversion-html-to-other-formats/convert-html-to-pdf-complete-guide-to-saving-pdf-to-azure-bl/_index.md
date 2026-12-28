@@ -146,8 +146,6 @@ Om storleken är noll, dubbelkolla käll‑HTML‑sökvägen och `PdfSaveOptions
 * **Flera behållare** – Du kan läsa från en behållare och skriva till en annan genom att skicka olika behållarnamn till `AzureBlobSource` och `AzureBlobTarget`.
 * **Serverlös distribution** – Denna kod passar bra i en Azure Function. Exponera bara behållarnamnen och anslutningssträngen som miljövariabler, och låt funktionen triggas av en ny HTML‑blob.
 
-![konvertera html till pdf med Aspose och Azure Blob](https://example.com/images/convert-html-to-pdf-azure.png "konvertera html till pdf med Aspose och Azure Blob")
-
 *Bild alt‑text:* **konvertera html till pdf med Aspose och Azure Blob**
 
 ## Slutsats

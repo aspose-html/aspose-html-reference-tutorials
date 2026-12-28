@@ -168,8 +168,6 @@ R: I font remoti vengono scaricati automaticamente se hai accesso a internet. Pe
 
 ---
 
-![Diagramma che illustra il flusso da file HTML → motore di rendering Aspose.HTML → output PNG](https://example.com/placeholder.png "Diagramma del flusso di creazione PNG da HTML")
-
 *Testo alternativo dell'immagine:* **Diagramma del flusso di creazione PNG da HTML**
 
 ---

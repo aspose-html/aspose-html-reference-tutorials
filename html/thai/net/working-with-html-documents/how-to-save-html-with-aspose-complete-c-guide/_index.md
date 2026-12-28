@@ -235,8 +235,6 @@ class Program
 
 ## ภาพประกอบ
 
-![ตัวอย่างการบันทึก html](https://example.com/placeholder-image.png)
-
 *Alt text:* **ตัวอย่างการบันทึก html** – แสดงภาพสตรีมหน่วยความจำที่บรรจุ HTML + resources.
 
 ---

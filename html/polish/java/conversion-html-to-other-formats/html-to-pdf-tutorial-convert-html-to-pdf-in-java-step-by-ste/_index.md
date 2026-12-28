@@ -72,8 +72,6 @@ Po zakończeniu będziesz w stanie odpowiedzieć „jak przekonwertować html”
 
 To wszystko. Bez Dockera, bez headless Chrome, bez akrobacji PDF‑box.
 
-![Screenshot of the generated PDF from the html to pdf tutorial](https://example.com/assets/html-to-pdf-result.png "html to pdf tutorial result preview")
-
 ## Krok 1 – Dodaj Aspose.HTML do swojego projektu
 
 Najpierw poinformuj Maven, skąd pobrać biblioteki Aspose. Otwórz swój `pom.xml` i wstaw następującą zależność wewnątrz bloku `<dependencies>`:

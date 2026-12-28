@@ -214,5 +214,3 @@ Ahora sabes cómo **establecer el tamaño de página PDF** en Java usando Aspose
 - **Set A4 Page Size** – Profundiza en dimensiones de página personalizadas para facturas o recibos.  
 
 Si encuentras algún problema, deja un comentario abajo. ¡Feliz codificación y disfruta de tus PDFs con el tamaño perfecto! 
-
-![Ejemplo de establecer tamaño de página PDF](https://example.com/images/set-pdf-page-size.png "establecer tamaño de página pdf")

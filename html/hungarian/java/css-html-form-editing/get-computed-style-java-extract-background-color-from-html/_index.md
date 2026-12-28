@@ -198,8 +198,6 @@ A stringet feloszthatod vesszők mentén, levághatod a zárójeleket, és parse
 
 ## Vizuális referencia
 
-![A computed style java konzolkimenet, amely a háttérszínt mutatja](https://example.com/images/get-computed-style-java.png "A computed style java konzolkimenet, amely a háttérszínt mutatja")
-
 *A fenti képernyőkép a konzolkimenetet szemlélteti, amikor a háttérszín sikeresen ki lett nyerve.*
 
 ---

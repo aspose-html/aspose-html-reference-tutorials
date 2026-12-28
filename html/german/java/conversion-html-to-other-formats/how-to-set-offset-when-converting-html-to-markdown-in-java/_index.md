@@ -48,8 +48,6 @@ Wenn Sie das bereits haben, großartig – weiter geht's. Wenn nicht, fügen Sie
 
 > **Pro Tipp:** Aspose bietet eine kostenlose Testlizenz an; Sie können den kommerziellen Schlüssel später ersetzen, ohne den Code zu ändern.
 
-![Wie man den Offset bei der HTML‑zu‑Markdown‑Konvertierung festlegt](https://example.com/placeholder-image.png "wie man den offset festlegt")
-
 ## Wie man den Offset im Konvertierungsprozess festlegt
 
 Der **primäre** Ort, an dem Sie die Überschriftenebenen steuern, ist das `MarkdownSaveOptions`‑Objekt. Seine Methode `setHeadingLevelOffset(int)` ermöglicht es, jede Überschrift um einen angegebenen Betrag nach oben oder unten zu verschieben. Möchten Sie, dass alle `<h1>`‑Tags zu `##` in Markdown werden? Übergeben Sie `1` als Offset.

@@ -153,8 +153,6 @@ A: Sim. Altere a extensão do arquivo para `.jpg` e, opcionalmente, defina `rend
 **Q: E se meu HTML referenciar fontes remotas?**  
 A: Fontes remotas são baixadas automaticamente se você tiver acesso à internet. Para cenários offline, incorpore as fontes via `@font-face` com um URI de dados Base64.
 
-![Diagrama ilustrando o fluxo de arquivo HTML → motor de renderização Aspose.HTML → saída PNG](https://example.com/placeholder.png "Diagrama do fluxo de criação de PNG a partir de HTML")
-
 *Texto alternativo da imagem:* **Diagrama do fluxo de criação de PNG a partir de HTML**
 
 ## Conclusão

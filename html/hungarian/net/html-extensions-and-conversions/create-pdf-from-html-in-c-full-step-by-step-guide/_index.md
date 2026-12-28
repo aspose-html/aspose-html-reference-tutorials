@@ -139,8 +139,6 @@ dotnet run
 
 Ha minden helyesen van beállítva, a konzolban megjelenik a megerősítő üzenet, és egy friss **output.pdf** fájl jelenik meg ugyanabban a mappában.
 
-![PDF létrehozása HTML‑ből példakép](https://example.com/create-pdf-from-html.png "PDF létrehozása HTML‑ből C#‑ban")
-
 > **Figyelj:** Ha `FileNotFoundException` hibát kapsz, ellenőrizd a útvonalelválasztókat (`\` vs `/`) és hogy a **YOUR_DIRECTORY** valóban létezik‑e. A relatív útvonalak trükkösek lehetnek, ha a munkakönyvtár nem a projekt gyökere.
 
 ## 5. lépés – Az eredmény ellenőrzése (Mit várhatsz)

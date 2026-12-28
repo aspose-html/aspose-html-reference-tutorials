@@ -220,8 +220,6 @@ PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 
 開啟 PDF，即可看到與設計稿完全相同的 HTML 呈現。
 
-![說明從 HTML 檔案到 PDF 輸出的流程圖（html to pdf 教學）](https://example.com/diagram.png "HTML to PDF 教學圖示")
-
 *圖片的 alt 文字包含主要關鍵字，符合 SEO 要求。*
 
 ## 結論

@@ -169,8 +169,6 @@ class Program
 
 **预期输出：** 一个名为 `output.pdf` 的文件，位于 `input.html` 旁边。打开它，你将看到原页面的忠实 PDF 表现，包括所有由 JavaScript 生成的内容。
 
-![HTML to PDF tutorial output preview](https://example.com/preview.png "HTML to PDF tutorial – rendered PDF result")
-
 *图片替代文字：* **html to pdf tutorial** 预览，显示渲染后的 PDF 页面。
 
 ## 结论

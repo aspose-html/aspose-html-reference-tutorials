@@ -226,8 +226,6 @@ public class SvgToAvif {
 
 > **注意：** 此類別會依序執行兩種轉換，覆寫同一個 `logo.avif`。在實務腳本中，你可能會寫入不同的檔名（例如 `logo_lossy.avif` 與 `logo_lossless.avif`）。
 
-![將 SVG 轉換為 AVIF 工作流程圖](https://example.com/convert-svg-to-avif.png "說明將 SVG 來源轉換為 AVIF 輸出的流程圖")
-
 *Alt text: “將 SVG 轉換為 AVIF 工作流程圖，說明 SVG 來源、Aspose.HTML 轉換步驟與 AVIF 輸出。”*
 
 ## 常見問題與邊緣案例

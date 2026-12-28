@@ -43,7 +43,6 @@ url: /ja/java/conversion-html-to-various-image-formats/how-to-render-html-comple
 
 追加のネイティブライブラリや Chrome ヘッドレスは不要です。Aspose がすべての重い処理を担います。
 
-![Diagram illustrating how to render HTML to PNG using Aspose HTML for Java](https://example.com/diagram.png "How to render HTML to PNG flowchart")
 *画像代替テキスト: Aspose HTML for Java を使用して HTML を PNG にレンダリングする流れを示す図*
 
 ## Step 1 – Load the HTML Document (How to render HTML)

@@ -223,5 +223,3 @@ Omówiliśmy **jak spakować HTML** w C# od początku do końca: ładowanie plik
 Kolejne kroki? Spróbuj skompresować wiele stron w jednym archiwum lub generować PDF‑y zamiast PNG, korzystając z opcji renderowania PDF biblioteki. Możesz także zbadać szyfrowanie ZIP‑a lub dodanie pliku manifestu w celu wersjonowania.
 
 Miłego kodowania i ciesz się prostotą pakowania treści webowych w C#!
-
-![Diagram przedstawiający przepływ od ładowania HTML, zastosowania własnego obsługującego, pakowania i renderowania do PNG](https://example.com/placeholder.png "diagram przykładu zipowania html")

@@ -231,5 +231,3 @@ Pronto per il passo successivo? Prova a incorporare CSS e immagini nel tuo HTML,
 --- 
 
 *Image illustrating the flow of a custom resource handler turning HTML into a ZIP file.*
-
-![flusso del gestore di risorse personalizzato](https://example.com/placeholder-image.png "flusso del gestore di risorse personalizzato")

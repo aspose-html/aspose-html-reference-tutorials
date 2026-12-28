@@ -50,8 +50,6 @@ Jeśli jeszcze nie dodałeś Aspose.HTML do swojego projektu, wstaw następując
 
 Teraz zanurzmy się.
 
-![zrzut ekranu jak odczytać css](https://example.com/placeholder.png "przykład jak odczytać css w Javie")
-
 ## Jak odczytać wartości CSS w Javie
 
 ### Krok 1 – Załaduj dokument HTML (load html document java)

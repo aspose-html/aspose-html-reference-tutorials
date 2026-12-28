@@ -147,8 +147,6 @@ print(f"✅ HTML successfully converted to PDF: {pdf_output}")
 
 スクリプト実行後、`output.pdf` には `input.html` の忠実な再現が格納されます。任意の PDF ビューアで開き、フォント、画像、改ページが元のウェブページと一致していることを確認してください。
 
-![Conversion diagram](https://example.com/conversion-diagram.png "Diagram showing conversion of HTML and EPUB files to PDF using Aspose HTML Converter")
-
 *(画像の代替テキスト: Aspose HTML Converter を使用して HTML および EPUB ファイルを PDF に変換する図)*
 
 ---

@@ -216,8 +216,6 @@ Conversion.convert(htmlPath, pdfPath, options);
 
 ## Визуальный обзор
 
-![Диаграмма, показывающая HTML‑файлы → ThreadPool → Aspose Conversion → PDF‑файлы](https://example.com/diagram.png "workflow создания pdf из html")
-
 *Текст alt изображения:* **workflow создания pdf из html**
 
 ## Заключение

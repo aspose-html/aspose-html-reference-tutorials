@@ -259,8 +259,6 @@ Készen állsz a kísérletezésre? Próbáld ki a CSS szelektor cseréjét `sec
 
 Ha hasznosnak találtad ezt az útmutatót, oszd meg, csillagozd a repót, vagy hagyj egy megjegyzést a saját felhasználási eseteiddel. Boldog kódolást!
 
-![hogyan használjunk css példadiagram](https://example.com/diagram.png "hogyan használjunk css példa")
-
 ---
 
 ## What Should You Learn Next?

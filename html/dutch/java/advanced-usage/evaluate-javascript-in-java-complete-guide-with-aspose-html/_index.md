@@ -116,8 +116,6 @@ Tot slot demonstreren we **innerHTML instellen met JavaScript** door een fragmen
 
 ---
 
-![voorbeeld van javascript evalueren in java](https://example.com/images/eval-js-in-java.png)
-
 *Afbeeldingsalttekst: voorbeeld van javascript evalueren in java – toont een Java‑console die resultaten afdrukt*
 
 ## Veelvoorkomende variaties & randgevallen

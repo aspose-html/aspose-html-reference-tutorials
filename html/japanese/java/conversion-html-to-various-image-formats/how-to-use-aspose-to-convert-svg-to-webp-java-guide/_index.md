@@ -199,5 +199,3 @@ public class VerifyWebp {
 ぜひ色々試してみてください。品質レベルを変えてみたり、Web サービスに組み込んだり、PDF 生成など他の Aspose.HTML 機能と組み合わせても面白いでしょう。質問があれば、Aspose フォーラムや API ドキュメントが有用です。
 
 楽しいコーディングを！そして、これから配信する画像がより小さく、より高速になることをお楽しみください。
-
-![Aspose 変換フローの使い方](https://example.com/images/aspose-conversion-flow.png "Aspose 変換フローの使い方")

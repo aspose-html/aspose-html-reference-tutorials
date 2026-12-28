@@ -279,8 +279,6 @@ A: 예. `NodeList`를 반복한 후 각 가격을 `StringBuilder`에 기록하�
 
 숫자 값 외에 **how to filter xml**에 대해 궁금하다면 Aspose 공식 XPath 함수 문서를 확인하세요. 여기서 다룬 내용에 보완되는 풍부한 예제가 가득합니다.
 
-![Java에서 Aspose HTML 사용 예시](https://example.com/images/aspose-java-xpath.png "Java에서 Aspose HTML 사용 – 시각적 개요")
-
 [Java에서 Aspose HTML 사용 예시](https://example.com/images/aspose-java-xpath.png "Java에서 Aspose HTML 사용 – 시각적 개요")
 
 *위 다이어그램은 문서 로드부터 필터링된 가격 출력까지의 흐름을 시각화합니다.*

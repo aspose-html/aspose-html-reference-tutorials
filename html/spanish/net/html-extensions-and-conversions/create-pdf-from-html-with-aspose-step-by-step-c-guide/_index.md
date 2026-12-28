@@ -142,8 +142,6 @@ Al ejecutar el programa, encontrarás `output.pdf` junto al ejecutable. Ábrelo 
 
 ### Resultado esperado
 
-![ejemplo de salida de crear pdf desde html](https://example.com/images/pdf-output.png "ejemplo de salida de crear pdf desde html")
-
 *La captura de pantalla muestra el PDF generado con el encabezado “Hello, Aspose!” renderizado nítidamente gracias al hinting de texto.*
 
 ---

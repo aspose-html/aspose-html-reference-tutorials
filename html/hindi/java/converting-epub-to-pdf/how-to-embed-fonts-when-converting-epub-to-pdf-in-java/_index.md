@@ -208,8 +208,6 @@ public class EpubToPdfDemo {
 
 कोडिंग का आनंद लें, और आपके PDFs हमेशा वही दिखें जैसा आप चाहते हैं! 
 
-![PDF रूपांतरण में फ़ॉन्ट एम्बेड करने का तरीका](https://example.com/images/embed-fonts.png "PDF रूपांतरण में फ़ॉन्ट एम्बेड करने का तरीका")
-
 ---
 
 **Last Updated:** 2026-04-12  

@@ -139,8 +139,6 @@ public class HtmlToMhtml {
 
 > **Expected output:** प्रोग्राम चलाने के बाद, आपको `output` फ़ोल्डर के अंदर `sample.mhtml` मिलेगा। इसे ब्राउज़र (Chrome, Edge, या Firefox) में खोलने पर मूल पेज वही दिखेगा जैसा आपने HTML सेव किया था।
 
-![convert html to mhtml example diagram](https://example.com/convert-html-to-mhtml-diagram.png "Diagram showing the flow from HTML file to MHTML output")
-
 ---
 
 ## How to Convert HTML – Preparing Your Environment

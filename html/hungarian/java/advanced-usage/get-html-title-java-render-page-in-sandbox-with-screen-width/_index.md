@@ -163,5 +163,3 @@ A Selenium egy valódi böngészőt irányít, ami erőforrás-igényes és nehe
 Megmutattuk, hogyan lehet **get HTML title java**-t megbízhatóan elvégezni egy sandbox létrehozásával, amely **set screen width java**-t alkalmaz, egy távoli oldal betöltésével, majd egyetlen metódushívással **extract page title java**-t hajt végre. A példa teljes, azonnal futtatható, és bemutatja, miért fontos a nézetablak vezérlése a determinisztikus eredményekhez.  
 
 Próbáld ki, módosítsd a képernyőméreteket, és nézd meg, hogyan változnak a címek a töréspontok között. Amikor már magabiztos vagy, bővítsd a mintát meta leírások, Open Graph címkék vagy akár teljes DOM fragmentumok lekérdezésére. Boldog kódolást, és legyenek a címeid mindig pontosak! 
-
-![HTML cím lekérése Java példakimenet](https://example.com/images/get-html-title-java.png "HTML cím lekérése Java – konzol kimenet, amely a kinyert címet mutatja")

@@ -230,8 +230,6 @@ class Program
 
 ## 图片示例
 
-![保存 html 示例](https://example.com/placeholder-image.png)
-
 *Alt text:* **保存 html 示例** – 可视化包含 HTML + 资源的内存流。
 
 ---

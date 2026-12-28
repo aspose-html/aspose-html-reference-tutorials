@@ -224,5 +224,3 @@ Mindezt lefedtük, ami a **convert markdown to html** Java‑ban szükséges: a 
 Készen állsz a következő kihívásra? Próbáld meg összekapcsolni ezt a konverziót egy PDF exportálóval, vagy építs egy apró statikus weboldalgenerátort, amely egy mappában lévő Markdown fájlokat olvas be, és egy közzétételre kész HTML weboldalt generál. A lehetőségek végtelenek – jó kódolást!
 
 --- 
-
-![Diagram, amely a Markdown fájlból az Aspose.HTML-en keresztül egy HTML fájlba történő folyamatot mutatja – convert markdown to html folyamat](https://example.com/convert-markdown-to-html-diagram.png "convert markdown to html diagram")

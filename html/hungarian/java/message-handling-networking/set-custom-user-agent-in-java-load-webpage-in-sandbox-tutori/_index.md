@@ -40,8 +40,6 @@ Ebben az útmutatóban végigvezetünk egy teljes, futtatható példán, amely m
 
 Ennyi—nincsenek extra szerverek, nincs headless böngésző, csak néhány sor tiszta Java.
 
-![Egyedi felhasználói ügynök beállítása példa](https://example.com/image.png "egyedi felhasználói ügynök beállítása Java sandboxban")
-
 ## 1. lépés: A sandbox konfigurálása – a hely, ahol **egyedi felhasználói ügynököt állítasz be**
 
 A sandbox egy könnyű, izolált környezet, amely egy böngészőt utánz. Először létrehozunk egy `SandboxOptions` objektumot, és megadjuk neki, milyen képernyőméretet és *User‑Agent* karakterláncot szeretnénk.

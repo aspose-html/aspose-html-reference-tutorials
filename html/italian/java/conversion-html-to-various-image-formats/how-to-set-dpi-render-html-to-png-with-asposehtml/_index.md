@@ -32,8 +32,6 @@ In questo tutorial prenderemo un URL live, lo renderizzeremo in un file PNG, **i
 
 > **Consiglio:** Se ti serve solo una miniatura veloce, puoi mantenere il DPI a 96 DPI (il valore predefinito per la maggior parte degli schermi). Per risorse pronte per la stampa, aumentalo a 300 DPI o più.
 
-![esempio di come impostare dpi](https://example.com/images/how-to-set-dpi.png "esempio di come impostare dpi")
-
 ## Cosa ti serve
 
 - **Java 17** (o qualsiasi JDK recente).  

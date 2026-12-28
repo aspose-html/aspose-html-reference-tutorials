@@ -148,8 +148,6 @@ namespace AsposeHtmlToPdfDemo
 - **Οπτικό:** Ένα PDF μονής σελίδας που περιέχει έναν τίτλο και μια παράγραφο. Το κείμενο της παραγράφου εμφανίζεται οξύ, χωρίς θολότητα anti‑aliasing.  
 - **Έξοδος κονσόλας:** `PDF successfully created at: output/hinted.pdf`
 
-![Δημιουργία PDF από HTML παράδειγμα](https://example.com/images/create-pdf-from-html.png "Δημιουργία PDF από HTML – αποδιδόμενο αποτέλεσμα")
-
 *Κείμενο alt εικόνας:* **create pdf from html example** – δείχνει το αποδοθέν PDF με κείμενο hinting.
 
 ## Βελτίωση Ποιότητας Κειμένου PDF – Γιατί Βοηθά το Hinting

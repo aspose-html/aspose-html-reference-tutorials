@@ -201,8 +201,6 @@ Pokud již máte HTML stránku (např. vygenerovanou webovou službou) a jen pot
 
 ## Vizualizace  
 
-![Diagram toku ukazující pipeline převodu markdown na pdf – soubor markdown → řetězec HTML → soubor PDF](https://example.com/markdown-to-pdf-flow.png)
-
 *Alt text:* **convert markdown to pdf** diagram toku procesu
 
 *(Obrázek je ilustrativní; pokud publikujete, nahraďte URL skutečným diagramem.)*

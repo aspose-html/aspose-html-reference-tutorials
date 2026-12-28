@@ -211,8 +211,6 @@ public class JsExecution {
 
 ## Tổng quan hình ảnh  
 
-![ảnh kết quả thực thi async javascript](https://example.com/placeholder.png "đầu ra console của execute async javascript")
-
 *Văn bản thay thế hình ảnh:* **execute async javascript** console output showing the fetched title.
 
 ---

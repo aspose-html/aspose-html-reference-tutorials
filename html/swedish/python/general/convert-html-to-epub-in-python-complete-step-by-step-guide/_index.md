@@ -53,8 +53,6 @@ När du är klar med guiden har du ett färdigt skript som tar en enda `sample.h
 
 ---
 
-![Diagram över konverteringspipeline](https://example.com/images/convert-html-epub.png "Diagram som visar arbetsflödet för att konvertera html till epub")
-
 ## Vad du kommer att bygga
 
 - **Ladda en HTML‑fil i Python** using the built‑in `pathlib` and `io` modules.  

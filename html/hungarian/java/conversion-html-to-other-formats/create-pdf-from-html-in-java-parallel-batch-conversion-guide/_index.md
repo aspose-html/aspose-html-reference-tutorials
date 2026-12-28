@@ -230,8 +230,6 @@ Minden konverzió betölti a teljes HTML dokumentumot a memóriába. Ha óriási
 
 ## Vizuális áttekintés
 
-![HTML fájlok → ThreadPool → Aspose konverzió → PDF fájlok](https://example.com/diagram.png "PDF létrehozása HTML‑ből munkafolyamat")
-
 *Image alt text:* **PDF létrehozása HTML‑ből munkafolyamat**
 
 ---

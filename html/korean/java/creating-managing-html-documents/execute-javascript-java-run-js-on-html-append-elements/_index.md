@@ -195,8 +195,6 @@ CSS 레이아웃 계산이나 실제 렌더링이 필요하면 여전히 실제 
 
 ## Visual Overview
 
-![Execute JavaScript Java workflow diagram](https://example.com/execute-js-java.png "Execute JavaScript Java diagram showing document load → script engine → DOM modification → output")
-
 *이미지 대체 텍스트:* *execute javascript java diagram illustrating the steps to run JavaScript on HTML and append an element to the body.*
 
 ## Conclusion

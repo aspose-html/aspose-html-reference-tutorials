@@ -195,5 +195,3 @@ Artık Java ve Aspose.HTML kullanarak **create gif from svg** için güvenilir, 
 Sırada ne var? SVG ikon setinizi GIF küçük resimlerine dönüştürmeyi deneyin, farklı `ConversionOptions` ayarlarıyla oynayın veya PNG ya da JPEG gibi diğer raster formatlara dışa aktarmayı keşfedin. Ne seçerseniz seçin, Java'da vektörden rastera dönüşüm için sağlam bir temele sahipsiniz.
 
 Herhangi bir sorunla karşılaşırsanız veya ek fikirleriniz varsa, aşağıya yorum bırakmaktan çekinmeyin. Kodlamanın tadını çıkarın ve canlı SVG'lerinizi paylaşılabilir GIF'lere dönüştürmenin keyfini yaşayın!
-
-![SVG'den GIF oluşturma örneği](https://example.com/images/create-gif-from-svg.png "SVG animasyonunun GIF'e dönüştürülmesinin illüstrasyonu")

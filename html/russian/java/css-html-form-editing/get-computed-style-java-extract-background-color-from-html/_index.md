@@ -195,8 +195,6 @@ You can split the string on commas, trim the parentheses, and parse the numbers.
 
 ## Визуальная ссылка
 
-![Полученный вывод консоли Java с цветом фона](https://example.com/images/get-computed-style-java.png "Get computed style java console output showing background color")
-
 *Скриншот выше иллюстрирует вывод в консоль, когда цвет фона успешно извлечён.*
 
 ---

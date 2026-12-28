@@ -198,8 +198,6 @@ Du får ett konsolmeddelande som bekräftar att allt lyckades, och PNG‑filen l
 
 ## Förväntad resultat‑skärmbild
 
-![hur man renderar html resultat](https://example.com/output-screenshot.png "Skärmbild av den renderade PNG‑filen – hur man renderar html")
-
 *Bilden ovan visar ett typiskt resultat när en enkel HTML‑sida renderas.*
 
 ---

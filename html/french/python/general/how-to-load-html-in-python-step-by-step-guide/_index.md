@@ -202,8 +202,6 @@ Accédez‑y comme à un dictionnaire : `header['class']` ou `header['href']`.
 
 ## Résumé visuel
 
-![exemple de chargement de html](https://example.com/placeholder-image.png "exemple de chargement de html")
-
 *Texte alternatif :* exemple de chargement de html – un diagramme montrant le flux depuis la lecture du fichier jusqu’à l’extraction du texte.
 
 ## Récapitulatif

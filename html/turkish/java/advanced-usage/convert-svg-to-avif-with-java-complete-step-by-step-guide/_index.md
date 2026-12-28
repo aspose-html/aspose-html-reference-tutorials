@@ -229,8 +229,6 @@ public class SvgToAvif {
 
 > **Not:** Sınıf her iki dönüşümü de sıralı olarak gerçekleştirir, aynı `logo.avif` dosyasını üzerine yazar. Gerçek bir senaryoda muhtemelen farklı dosya adlarına (ör. `logo_lossy.avif` ve `logo_lossless.avif`) yazarsınız.
 
-![svg'yi avif'e dönüştürme iş akışı diyagramı](https://example.com/convert-svg-to-avif.png "SVG kaynağından AVIF çıktısına dönüşüm sürecini gösteren diyagram")
-
 *Alt metin: “svg'yi avif'e dönüştürme iş akışı diyagramı, kaynak SVG, Aspose.HTML dönüşüm adımları ve AVIF çıktısını gösterir.”*
 
 ## Yaygın Sorular & Kenar Durumları

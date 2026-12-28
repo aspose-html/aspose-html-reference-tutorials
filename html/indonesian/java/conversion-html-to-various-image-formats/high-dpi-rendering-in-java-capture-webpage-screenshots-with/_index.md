@@ -228,5 +228,3 @@ Kami telah membahas semua yang Anda perlukan untuk melakukan **rendering DPI tin
 Silakan bereksperimen—ganti URL, ubah DPI, atau ganti format output. Pola yang sama dapat dipakai untuk membuat thumbnail, menghasilkan PDF, atau bahkan memasukkan gambar ke pipeline pembelajaran mesin.  
 
 Ada pertanyaan lain? Tinggalkan komentar, dan selamat coding!
-
-![contoh rendering dpi tinggi](https://example.com/high-dpi-rendering.png "contoh rendering dpi tinggi")

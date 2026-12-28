@@ -250,5 +250,3 @@ Vanaf hier kun je de oplossing uitbreiden—de URL's in een lijst opslaan, filte
 - **Voeg unit‑tests toe** met JUnit om te verifiëren dat je XPath‑expressie het verwachte aantal links retourneert.
 
 Veel plezier met coderen, en laat namespaces je niet vertragen!  
-
-![Diagram dat toont hoe het Java‑programma een XHTML‑bestand leest, een namespace‑bewuste XPath toepast en href‑waarden afdrukt – hoe een xhtml‑bestand te lezen](https://example.com/images/xhtml-read-diagram.png "hoe een xhtml‑bestand te lezen")

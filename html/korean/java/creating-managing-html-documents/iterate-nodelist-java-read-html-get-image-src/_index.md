@@ -49,8 +49,6 @@ HTML 페이지에서 이미지 URL을 추출하기 위해 **iterate nodelist jav
 
 이것만 있으면 됩니다. 별도의 파서나 Selenium은 필요 없으며, 순수 Java와 Aspose.HTML만으로 충분합니다.
 
-![iterate nodelist java example](https://example.com/iterate-nodelist-java.png "iterate nodelist java example")
-
 *Image alt text: iterate nodelist java example*
 
 ## Step 1: Load HTML Document Java – Opening the File Safely

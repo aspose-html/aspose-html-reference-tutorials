@@ -171,8 +171,6 @@ Vad blir nästa steg? Prova att byta `Font`‑familj, experimentera med `WebFont
 
 Känn dig fri att justera exemplet, lägga in det i en större webb‑genereringspipeline, eller dela dina egna justeringar i kommentarerna. Lycka till med kodningen! 
 
-![Screenshot showing the bold‑italic Arial text created by the tutorial – create font bold italic example](https://example.com/images/create-font-bold-italic.png "exempel på att skapa fet kursiv teckensnitt")
-
 ## Vad bör du lära dig härnäst?
 
 - [Hur man kombinerar teckensnitt programatiskt i C# – Steg‑för‑steg‑guide](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)

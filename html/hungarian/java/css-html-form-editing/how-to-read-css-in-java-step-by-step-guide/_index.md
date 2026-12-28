@@ -50,8 +50,6 @@ Ha még nem adtad hozzá az Aspose.HTML-t a projektedhez, illeszd be a következ
 
 Most merüljünk el benne.
 
-![hogyan olvassuk a css képernyőkép](https://example.com/placeholder.png "hogyan olvassuk a css Java példában")
-
 ## Hogyan olvassuk a CSS értékeket Java-ban
 
 ### 1. lépés – HTML dokumentum betöltése (load html document java)

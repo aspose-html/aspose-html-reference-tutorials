@@ -40,8 +40,6 @@ Sebelum kita mulai, pastikan Anda memiliki:
 
 Itu saja. Tanpa kerangka kerja berat, tanpa server web. Hanya editor teks dan terminal.
 
-![Contoh Membuat PDF dari Markdown](https://example.com/create-pdf-from-markdown.png "membuat pdf dari markdown")
-
 ## Langkah 1 – Tambahkan Aspose.HTML ke Proyek Anda
 
 Pertama, beri tahu alat build Anda untuk mengunduh pustaka Aspose.HTML. Jika Anda menggunakan Maven, letakkan ini di `pom.xml` Anda:

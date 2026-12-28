@@ -53,8 +53,6 @@ Aspose.HTML erbjuder ett **enkelt, väl‑dokumenterat API** som stödjer både 
 - **Count elements java** programatiskt.  
 - Tips, fallgropar och variationer för verkliga scenarier.
 
-![exempel på hur man frågar html](https://example.com/images/query-html.png "Skärmbild som visar hur man frågar html med Java")
-
 ## Hur man frågar HTML – Laddar dokumentet
 
 Innan du kan ställa några frågor behöver du ett dokumentobjekt att undersöka. Aspose.HTML:s `HTMLDocument`‑klass sköter det tunga arbetet.

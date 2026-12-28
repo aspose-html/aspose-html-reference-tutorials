@@ -116,8 +116,6 @@ Son olarak **set innerHTML JavaScript** örneğini gösteriyoruz; sayfa gövdesi
 
 ---
 
-![evaluate javascript in java example](https://example.com/images/eval-js-in-java.png)
-
 *Görsel alt metni: evaluate javascript in java example – bir Java konsolunun sonuçları yazdırdığını gösterir*
 
 ## Yaygın Varyasyonlar & Kenar Durumları

@@ -259,8 +259,6 @@ public class CssSelectorDemo {
 
 ## 🎨 ビジュアル概要
 
-![Read HTML file Java – DOM extraction flowchart](https://example.com/images/read-html-java-diagram.png "Read HTML file Java – step-by-step flow")
-
 *代替テキスト:* **read html file java** のフローチャート（ロード、クエリ、属性抽出の手順を示す）
 
 ---

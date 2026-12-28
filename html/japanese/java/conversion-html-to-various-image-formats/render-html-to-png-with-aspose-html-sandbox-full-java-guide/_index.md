@@ -195,8 +195,6 @@ renderingOptions.setOutputFile("output/example.jpeg");
 
 ## Visual Confirmation  
 
-![HTML を PNG にレンダリングした出力例](https://example.com/assets/rendered-example.png "HTML を PNG にレンダリングした出力例")
-
 *上の画像はコードスニペットで生成された PNG を示しており、ページが期待通りに正確にレンダリングされたことを確認できます。*
 
 ---

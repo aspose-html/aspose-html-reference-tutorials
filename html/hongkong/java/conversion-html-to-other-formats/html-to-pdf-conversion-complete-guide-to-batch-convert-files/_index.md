@@ -230,8 +230,6 @@ Aspose.HTML 預設會把診斷訊息寫入主控台。你可以透過設定 `jav
 
 ## 視覺化概覽
 
-![html to pdf conversion batch diagram](https://example.com/batch-diagram.png "Diagram showing how html to pdf conversion, svg to png conversion, and epub to docx conversion are queued and processed together")
-
 *圖片說明文字：* **html to pdf conversion** 批次圖示，說明多種檔案類型在一次執行中被排程與處理。
 
 ---

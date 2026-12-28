@@ -48,8 +48,6 @@ url: /hi/python/general/how-to-download-icons-with-python-complete-guide/
 
 सब तैयार? बढ़िया—चलते हैं आगे।
 
-![How to download icons example](https://example.com/placeholder.png "how to download icons example")
-
 ---
 
 ## Step 1: Load the HTML Document in Python  

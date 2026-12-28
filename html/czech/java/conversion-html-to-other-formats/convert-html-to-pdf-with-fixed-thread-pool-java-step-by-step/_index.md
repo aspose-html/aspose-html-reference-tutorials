@@ -256,8 +256,6 @@ public class ParallelConversionTutorial {
 
 ## Ilustrace obrázku
 
-![příklad převodu html na pdf](https://example.com/convert-html-to-pdf-diagram.png "Diagram ukazující paralelní převod HTML souborů na PDF pomocí pevného thread poolu")
-
 [příklad převodu html na pdf](https://example.com/convert-html-to-pdf-diagram.png "Diagram ukazující paralelní převod HTML souborů na PDF pomocí pevného thread poolu")
 
 *Diagram (alternativní text obsahuje hlavní klíčové slovo) vizualizuje, jak každé vlákno načte HTML soubor, provede převod a zapíše výstupní PDF.*

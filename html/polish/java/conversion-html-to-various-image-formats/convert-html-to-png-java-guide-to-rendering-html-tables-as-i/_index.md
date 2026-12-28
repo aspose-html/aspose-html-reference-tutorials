@@ -172,8 +172,6 @@ public class JsDomManipulation {
 
 Po otwarciu `table.png` powinieneś zobaczyć coś podobnego:
 
-![przykładowy wynik konwersji html do png](https://example.com/assets/table.png "konwersja html do png – renderowana tabela")
-
 Obraz przedstawia tabelę z 5 wierszami w schemacie „Row 1 – Odd” … „Row 5 – Odd”, stylizowaną cienkimi obramowaniami i wypełnieniem.
 
 ## Typowe pułapki i jak ich unikać

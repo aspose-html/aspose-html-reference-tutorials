@@ -138,8 +138,6 @@ En `modified.html` ziet er nu zo uit (excerpt):
 
 Merk de nieuwe `<p>` vlak voor de sluitende `</body>`‑tag op – dat is het **append child to body**‑effect dat we wilden bereiken.
 
-![Diagram showing a paragraph node being appended to the body element – append child to body](https://example.com/append-child-body.png "append child to body example")
-
 *Afbeeldings‑alt‑tekst: **illustratie van append child to body***  
 
 ## Veelgestelde vragen & valkuilen

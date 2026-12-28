@@ -72,8 +72,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua cách xây dựng một **cust
 
 Chỉ vậy thôi. Không có dịch vụ bổ sung, không có trình duyệt headless, chỉ mã .NET thuần.
 
-![Trình xử lý tài nguyên tùy chỉnh lưu các tài nguyên đã render](https://example.com/assets/custom-resource-handler.png "trình xử lý tài nguyên tùy chỉnh")
-
 ## Bước 1: Xây Dựng một **Custom Resource Handler**
 
 Điều đầu tiên bạn cần là một lớp kế thừa từ `ResourceHandler`. Đây là nơi phép thuật diễn ra: mọi hình ảnh, tệp CSS, hoặc phông chữ mà renderer yêu cầu đều được chuyển qua trình xử lý của bạn, và bạn quyết định nơi ghi chúng.

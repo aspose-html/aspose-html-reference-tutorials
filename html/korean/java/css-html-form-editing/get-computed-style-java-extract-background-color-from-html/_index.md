@@ -194,8 +194,6 @@ public class GetComputedStyleDemo {
 
 ## 시각적 참고
 
-![Get computed style java 콘솔 출력 (배경 색상 표시)](https://example.com/images/get-computed-style-java.png "Get computed style java 콘솔 출력 (배경 색상 표시)")
-
 *위 스크린샷은 배경 색상이 성공적으로 추출된 경우의 콘솔 출력을 보여줍니다.*
 
 ---

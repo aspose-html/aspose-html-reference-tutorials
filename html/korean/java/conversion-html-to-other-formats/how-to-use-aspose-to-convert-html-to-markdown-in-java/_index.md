@@ -168,8 +168,6 @@ Markdown 자체는 CSS를 포함하지 않지만, Aspose는 인라인 스타일�
 
 ## 시각적 개요
 
-![Aspose 변환 흐름도](https://example.com/images/aspose-html-to-md.png "Aspose 변환 흐름도")
-
 *이미지의 alt 텍스트에 주요 키워드가 포함되어 SEO 요구 사항을 충족합니다.*
 
 ---

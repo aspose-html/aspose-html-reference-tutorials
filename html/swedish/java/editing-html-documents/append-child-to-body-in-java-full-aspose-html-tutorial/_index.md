@@ -138,8 +138,6 @@ Och `modified.html` ser nu ut så här (utdrag):
 
 Lägg märke till det nya `<p>` precis före den avslutande `</body>`‑taggen – det är **append child to body**‑effekten vi ville uppnå.
 
-![Diagram som visar ett stycke‑nod som läggs till i body‑elementet – append child to body](https://example.com/append-child-body.png "append child to body exempel")
-
 *Bildtext: **append child to body** illustration*
 
 ## Vanliga frågor & fallgropar

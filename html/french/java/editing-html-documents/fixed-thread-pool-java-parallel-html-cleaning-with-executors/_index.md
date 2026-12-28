@@ -307,8 +307,6 @@ Essayez‑le, ajustez la taille du pool, ou ajoutez des règles de nettoyage sup
 
 ---
 
-![Illustration du Fixed thread pool java](https://example.com/fixed-thread-pool-java.png "Illustration du Fixed thread pool java")
-
 [Illustration du Fixed thread pool java](https://example.com/fixed-thread-pool-java.png "Illustration du Fixed thread pool java")
 
 **Dernière mise à jour :** 2026-06-24  

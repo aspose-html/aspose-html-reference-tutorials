@@ -198,8 +198,6 @@ java -cp ".:path/to/aspose-html.jar" SandboxRenderExample
 
 ## Expected Result Screenshot
 
-![HTML रेंडर परिणाम](https://example.com/output-screenshot.png "रेंडर किए गए PNG फ़ाइल का स्क्रीनशॉट – HTML कैसे रेंडर करें")
-
 *ऊपर की इमेज एक साधारण HTML पेज को रेंडर करने पर मिलने वाले सामान्य आउटपुट को दर्शाती है।*
 
 ---

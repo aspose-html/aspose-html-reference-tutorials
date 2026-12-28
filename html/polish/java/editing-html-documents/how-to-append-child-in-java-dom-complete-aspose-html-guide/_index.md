@@ -164,8 +164,6 @@ Zauważ, że `<div class="greeting">` pojawia się zarówno jako zamiennik `#old
 
 ## Przegląd wizualny
 
-![przykład jak dodać element potomny](https://example.com/append-child-diagram.png "Diagram pokazujący, jak nowy div jest dodawany do body i zastępuje stary element"){: alt="przykład jak dodać element potomny"}
-
 Powyższa ilustracja mapuje każdy fragment kodu na powstałe drzewo DOM, ułatwiając zobaczenie, gdzie węzły są wstawiane, zamieniane lub usuwane.
 
 ## Częste pytania i przypadki brzegowe

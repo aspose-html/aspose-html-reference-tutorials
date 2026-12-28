@@ -218,5 +218,3 @@ public class SandboxRenderTutorial {
 - 通过将 `SaveFormat.PNG` 替换为 `SaveFormat.JPEG` 或 `SaveFormat.PDF`，探索 JPEG、PDF 等其他导出格式。
 
 欢迎自行调整代码，分享你的成果，或在评论区提问。祝渲染愉快！  
-
-![Screenshot of rendered HTML saved as PNG](https://example.com/placeholder.png "save html page as png example")

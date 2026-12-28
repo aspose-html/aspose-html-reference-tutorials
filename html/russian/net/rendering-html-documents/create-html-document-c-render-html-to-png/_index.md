@@ -42,8 +42,6 @@ url: /ru/net/rendering-html-documents/create-html-document-c-render-html-to-png/
 
 И всё — без дополнительных сервисов, без облачных API, только одна библиотека и несколько строк C#.
 
-![Пример создания HTML‑документа C#](https://example.com/placeholder.png "пример создания html документа c#")
-
 *(Текст alt изображения: пример создания html документа c# – показывает простой абзац, отрендеренный в PNG)*
 
 ## Шаг 1 – Создание HTML‑документа в C#

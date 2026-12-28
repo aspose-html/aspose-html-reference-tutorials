@@ -51,7 +51,6 @@ Oto co: Java’s `ExecutorService` pozwala uruchomić **fixed thread pool java**
 
 To wszystko. Bez dodatkowych serwerów, bez akrobacji Docker. Po prostu czysta Java i solidna podstawa **java thread pool tutorial**.
 
-![java thread pool tutorial diagram](https://example.com/thread-pool-diagram.png "java thread pool tutorial – wizualny przegląd przepływu równoległej konwersji")
 *Alt text: diagram przedstawiający java thread pool tutorial, który przetwarza wiele plików HTML jednocześnie.*
 
 ## Krok 1 – Wypisz pliki HTML, które chcesz przekonwertować  

@@ -251,7 +251,6 @@ Verwenden Sie eine einzelne `PdfSaveOptions`‑Instanz wieder, um unnötige Obje
 
 ## Visuelle Zusammenfassung
 
-![Beispiel für HTML‑zu‑PDF-Konvertierung](https://example.com/images/convert-html-to-pdf.png "Beispiel für HTML‑zu‑PDF-Konvertierung")
 [Beispiel für HTML‑zu‑PDF-Konvertierung](https://example.com/images/convert-html-to-pdf.png "Beispiel für HTML‑zu‑PDF-Konvertierung")
 
 *Das Bild zeigt eine Nebeneinander‑Ansicht des ursprünglichen HTML und des erzeugten PDFs.*

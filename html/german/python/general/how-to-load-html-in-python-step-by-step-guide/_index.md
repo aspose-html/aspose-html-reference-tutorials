@@ -202,8 +202,6 @@ Greife einfach wie bei einem Dictionary zu: `header['class']` oder `header['href
 
 ## Visuelle Zusammenfassung
 
-![how to load html example](https://example.com/placeholder-image.png "how to load html example")
-
 *Alt‑Text:* how to load html example – ein Diagramm, das den Ablauf vom Dateilesen bis zur Textextraktion zeigt.
 
 ## Rückblick

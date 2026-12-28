@@ -195,8 +195,6 @@ renderingOptions.setOutputFile("output/example.jpeg");
 
 ## Vizuális ellenőrzés  
 
-![render html to png kimeneti példa](https://example.com/assets/rendered-example.png "render html to png kimeneti példa")
-
 *A fenti kép a kódrészlet által előállított PNG‑t mutatja, megerősítve, hogy az oldal pontosan úgy lett renderelve, ahogy vártuk.*
 
 ---

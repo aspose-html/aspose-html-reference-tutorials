@@ -171,8 +171,6 @@ Khi bạn mở `styled_output.png`, bạn sẽ thấy văn bản “Styled text�
 | `styled_output.zip` | Chứa `index.html` cùng bất kỳ tài nguyên nội tuyến nào (không có trong ví dụ đơn giản này). |
 | `styled_output.png` | PNG 800 × 600 hiển thị đoạn văn đậm‑gạch chân. |
 
-![how to zip html example output](https://example.com/images/styled_output.png "how to zip html example output")
-
 *Văn bản thay thế hình ảnh*: **how to zip html example output**
 
 ## Bước 6: Kết thúc với thông báo Console thân thiện

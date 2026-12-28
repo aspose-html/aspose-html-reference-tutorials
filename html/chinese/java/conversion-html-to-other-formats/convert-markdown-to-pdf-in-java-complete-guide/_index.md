@@ -199,8 +199,6 @@ Converter.convertFromString(htmlWithStyle, pdfPath, new PdfConvertOptions());
 
 ## 可视化概览  
 
-![展示 convert markdown to pdf 流程的流程图 – markdown 文件 → HTML 字符串 → PDF 文件](https://example.com/markdown-to-pdf-flow.png)
-
 *Alt text:* **convert markdown to pdf** 过程流程图
 
 （该图片仅作示例；如果发布请将 URL 替换为实际图示。）

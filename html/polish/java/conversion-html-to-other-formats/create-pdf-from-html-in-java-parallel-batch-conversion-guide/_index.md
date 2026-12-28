@@ -216,8 +216,6 @@ Każda konwersja ładuje cały dokument HTML do pamięci. Jeśli pracujesz z ogr
 
 ## Przegląd wizualny
 
-![Diagram pokazujący pliki HTML → ThreadPool → Konwersję Aspose → pliki PDF](https://example.com/diagram.png "przepływ tworzenia pdf z html")
-
 *Tekst alternatywny obrazu:* **przepływ tworzenia pdf z html**
 
 ## Zakończenie

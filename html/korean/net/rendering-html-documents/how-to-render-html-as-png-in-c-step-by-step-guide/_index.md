@@ -209,5 +209,3 @@ class Program
 차원 값을 조정하거나 다른 HTML 스니펫을 시도해 보세요. 혹은 이 코드를 웹 API에 통합해 실시간으로 PNG 미리보기를 제공할 수도 있습니다. **HTML을 프로그래밍 방식으로 렌더링**하는 방법을 알면 가능성은 무한합니다.
 
 ---
-
-![HTML을 PNG로 렌더링하는 방법 예시](https://example.com/placeholder.png "HTML을 PNG로 렌더링 – 샘플 출력")

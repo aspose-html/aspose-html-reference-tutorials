@@ -185,8 +185,6 @@ Als je `false` ziet, controleer dan de console op ontbrekende lettertypen of kle
 
 ## Visueel overzicht
 
-![java html naar pdf conversie flowchart](https://example.com/java-html-to-pdf-flow.png "java html naar pdf conversie diagram")
-
 Het diagram hierboven vat de pijplijn samen: **java html to pdf** → configureer `PdfSaveOptions` → voer `Converter` uit → optionele validatie.
 
 ## Conclusie

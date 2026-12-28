@@ -75,8 +75,6 @@ Aspose के साथ कोई पूर्व अनुभव आवश्�
 
 ---
 
-![Python में HTML को PDF में बदलने का उदाहरण](https://example.com/convert-html-pdf.png "Python में HTML को PDF में बदलने का उदाहरण")
-
 ## चरण 1: Aspose.HTML for Python इंस्टॉल करें
 
 सबसे पहले, आपको लाइब्रेरी चाहिए। पैकेज का नाम `aspose-html` है। टर्मिनल खोलें और चलाएँ:

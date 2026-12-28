@@ -195,8 +195,6 @@ public class GetComputedStyleDemo {
 
 ## 視覺參考
 
-![取得計算樣式 java 主控台輸出顯示背景顏色](https://example.com/images/get-computed-style-java.png "取得計算樣式 java 主控台輸出顯示背景顏色")
-
 *上圖說明了成功提取背景顏色時的主控台輸出。*
 
 ---

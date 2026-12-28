@@ -283,8 +283,6 @@ Redo för nästa utmaning? Prova att rendera en helskärms‑screenshot, lägga 
 
 Om du stöter på problem eller har ett coolt användningsfall att dela, lämna en kommentar nedan. Happy coding!  
 
-![exempel på konvertering av html till bild](https://example.com/placeholder-output.png "exempel på konvertering av html till bild")
-
 ## Relaterade handledningar
 
 - [HTML till PNG Java – Konvertera HTML till PNG med Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)

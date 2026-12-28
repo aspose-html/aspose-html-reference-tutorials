@@ -128,8 +128,6 @@ Open the file in any PDF viewer—Adobe Reader, Foxit, or even a browser—and y
 
 ## Визуальный обзор
 
-![Диаграмма, показывающая процесс создания pdf из html – загрузка HTML, настройка рендеринга, сохранение в PDF](https://example.com/images/pdf-from-html-workflow.png)
-
 *Alt text:* **диаграмма процесса создания pdf из html**
 
 ## Заключение

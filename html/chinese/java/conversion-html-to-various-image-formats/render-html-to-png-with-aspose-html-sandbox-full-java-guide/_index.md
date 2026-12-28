@@ -177,8 +177,6 @@ renderingOptions.setOutputFile("output/example.jpeg");
 
 ## 可视化确认  
 
-![render html to png output example](https://example.com/assets/rendered-example.png "render html to png output example")
-
 *上图展示了代码片段生成的 PNG，确认页面已按预期完整渲染。*
 
 ## 结论  

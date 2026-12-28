@@ -150,8 +150,6 @@ public class JsExecution {
 
 Menjalankan program akan menghasilkan PNG yang kira‑kira terlihat seperti ini:
 
-![Contoh screenshot cara merender html](https://example.com/assets/render-html-example.png "screenshot cara merender html")
-
 *Teks alt gambar: “contoh screenshot cara merender html”* – catat kata kunci utama muncul di atribut alt, memenuhi SEO untuk gambar.
 
 ## Variasi Umum & Kasus Edge

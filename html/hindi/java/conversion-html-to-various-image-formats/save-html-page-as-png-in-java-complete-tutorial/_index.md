@@ -219,5 +219,3 @@ public class SandboxRenderTutorial {
 - `SaveFormat.PNG` को `SaveFormat.JPEG` या `SaveFormat.PDF` से बदलकर JPEG या PDF जैसे अन्य एक्सपोर्ट फ़ॉर्मेट एक्सप्लोर करें।
 
 कोड को अपनी पसंद के अनुसार बदलें, अपने परिणाम साझा करें, या कमेंट्स में प्रश्न पूछें। Happy rendering!  
-
-![PNG के रूप में सहेजे गए रेंडर किए गए HTML का स्क्रीनशॉट](https://example.com/placeholder.png "HTML पेज को PNG के रूप में सहेजने का उदाहरण")

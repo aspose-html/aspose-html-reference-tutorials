@@ -187,8 +187,6 @@ Is PDF/A‑2u compliant? true
 
 ## نظرة بصرية
 
-![مخطط تدفق تحويل java html إلى pdf](https://example.com/java-html-to-pdf-flow.png "مخطط تحويل java html إلى pdf")
-
 الرسمة أعلاه تلخص سير العمل: **java html to pdf** → تكوين `PdfSaveOptions` → تشغيل `Converter` → التحقق الاختياري.
 
 ## الخلاصة

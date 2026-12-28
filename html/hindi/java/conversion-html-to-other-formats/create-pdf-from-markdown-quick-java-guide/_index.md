@@ -38,8 +38,6 @@ url: /hi/java/conversion-html-to-other-formats/create-pdf-from-markdown-quick-ja
 
 बस इतना ही। कोई भारी फ्रेमवर्क नहीं, कोई वेब सर्वर नहीं। सिर्फ एक टेक्स्ट एडिटर और टर्मिनल।
 
-![Create PDF from Markdown example](https://example.com/create-pdf-from-markdown.png "create pdf from markdown")
-
 ## चरण 1 – अपने प्रोजेक्ट में Aspose.HTML जोड़ें
 
 सबसे पहले, अपने बिल्ड टूल को बताएं कि वह Aspose.HTML लाइब्रेरी को फ़ेच करे। यदि आप Maven इस्तेमाल कर रहे हैं, तो इसे अपने `pom.xml` में डालें:

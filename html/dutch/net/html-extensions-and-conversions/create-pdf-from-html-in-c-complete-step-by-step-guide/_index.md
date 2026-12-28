@@ -127,8 +127,6 @@ Open het bestand in een PDF‑viewer—Adobe Reader, Foxit, of zelfs een browser
 
 ## Visueel overzicht
 
-![Diagram dat workflow voor pdf maken van html toont – HTML laden, rendering configureren, opslaan als PDF](https://example.com/images/pdf-from-html-workflow.png)
-
 *Alt‑tekst:* **workflowdiagram voor pdf maken van html**
 
 ## Afronding

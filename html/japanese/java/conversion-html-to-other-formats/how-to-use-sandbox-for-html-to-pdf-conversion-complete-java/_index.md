@@ -149,8 +149,6 @@ Conversion.convert(
 
 プログラム実行後、`output` フォルダに `responsive.pdf` が生成されます。任意の PDF ビューアで開くと、1280 × 800 の仮想スクリーン上で DPI 倍率 2.0 の高解像度でレンダリングされた `responsive.html` と同一レイアウトが確認できます。画像、フォント、CSS メディアクエリはすべて **設定したビューポートサイズ** と **カスタムユーザーエージェント** を尊重しています。
 
-![how to use sandbox example diagram](https://example.com/images/sandbox-diagram.png "how to use sandbox")
-
 *画像代替テキスト:* サンドボックスの使用例 – サンドボックスワークフロー図
 
 ## Step 5 – 完全動作サンプル

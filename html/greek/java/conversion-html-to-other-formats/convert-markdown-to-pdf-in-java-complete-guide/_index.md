@@ -201,8 +201,6 @@ Converter.convertFromString(htmlWithStyle, pdfPath, new PdfConvertOptions());
 
 ## Οπτική Επισκόπηση  
 
-![Διάγραμμα ροής που δείχνει τη διαδικασία convert markdown to pdf – αρχείο markdown → συμβολοσειρά HTML → αρχείο PDF](https://example.com/markdown-to-pdf-flow.png)
-
 *Alt text:* **convert markdown to pdf** διάγραμμα ροής διαδικασίας
 
 *(Η εικόνα είναι εικονογραφική· αντικαταστήστε το URL με ένα πραγματικό διάγραμμα αν δημοσιεύετε.)*

@@ -48,8 +48,6 @@ Om du ännu inte har lagt till Aspose.HTML i ditt projekt, lägg till följande 
 
 Nu dyker vi ner.
 
-![hur man läser css skärmdump](https://example.com/placeholder.png "hur man läser css i Java exempel")
-
 ## Hur man läser CSS‑värden i Java
 
 ### Steg 1 – Ladda HTML‑dokumentet (load html document java)

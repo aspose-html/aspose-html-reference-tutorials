@@ -252,7 +252,6 @@ Aspose.HTML은 HTML 파일 위치를 기준으로 상대 URL을 해석합니다.
 
 ## 시각적 요약
 
-![convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 [convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 
 *이미지는 원본 HTML과 생성된 PDF를 나란히 보여줍니다.*

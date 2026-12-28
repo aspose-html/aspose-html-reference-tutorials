@@ -206,5 +206,3 @@ Abbiamo coperto tutto ciò che serve per **convertire HTML in PNG** usando Aspos
 Successivamente potresti esplorare **renderizzare pagine web in immagine** in altri formati (JPEG, BMP) cambiando la proprietà `setFormat` di `ImageConversionOptions`, oppure approfondire la generazione di PDF usando la stessa libreria. In ogni caso, ora disponi di una solida base per il rendering programmatico di immagini in Java.
 
 Buon coding e sentiti libero di sperimentare—a volte i risultati migliori nascono modificando le dimensioni del sandbox o il valore DPI. Se incontri difficoltà, lascia un commento qui sotto; sarò felice di aiutarti! 
-
-![convert html to png example](https://example.com/placeholder-image.png "convert html to png result")

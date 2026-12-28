@@ -221,5 +221,3 @@ public class SandboxRenderTutorial {
 - Εξερευνήστε άλλες μορφές εξαγωγής όπως JPEG ή PDF αντικαθιστώντας το `SaveFormat.PNG` με `SaveFormat.JPEG` ή `SaveFormat.PDF`.
 
 Μη διστάσετε να τροποποιήσετε τον κώδικα, να μοιραστείτε τα αποτελέσματά σας ή να θέσετε ερωτήσεις στα σχόλια. Καλή απόδοση!  
-
-![Στιγμιότυπο HTML αποθηκευμένο ως PNG](https://example.com/placeholder.png "παράδειγμα αποθήκευσης html σε png")

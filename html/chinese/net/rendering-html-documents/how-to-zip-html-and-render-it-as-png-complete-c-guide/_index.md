@@ -169,8 +169,6 @@ htmlDoc.Save("YOUR_DIRECTORY/styled_output.png", imageOptions);
 | `styled_output.zip` | 包含 `index.html` 以及所有内联资源（此简单示例中没有额外资源）。 |
 | `styled_output.png` | 800 × 600 PNG，展示粗体下划线段落。 |
 
-![how to zip html example output](https://example.com/images/styled_output.png "how to zip html example output")
-
 *图片替代文字*: **how to zip html example output**
 
 ## 步骤 6：使用友好的控制台消息收尾

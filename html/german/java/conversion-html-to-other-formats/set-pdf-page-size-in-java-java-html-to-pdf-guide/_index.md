@@ -215,5 +215,3 @@ Bereit für den nächsten Schritt? Versuchen Sie, die **A4**‑Größe durch **L
 - **Set A4 Page Size** – Tauchen Sie tiefer in benutzerdefinierte Seitengrößen für Rechnungen oder Quittungen ein.  
 
 Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar. Viel Spaß beim Coden und genießen Sie Ihre perfekt dimensionierten PDFs! 
-
-![Set PDF page size example](https://example.com/images/set-pdf-page-size.png "set pdf page size")

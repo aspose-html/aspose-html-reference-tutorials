@@ -42,8 +42,6 @@ Előfeltételek? Csak egy friss JDK (8 vagy újabb) és az Aspose.HTML for Jav
 
 ---
 
-![how to extract html példa, amely a betöltéstől a mentésig terjedő munkafolyamatot mutatja.](https://example.com/placeholder.png "how to extract html example")
-
 *Image alt text: how to extract html example showing workflow from loading to saving.*
 
 ## Hogyan vonjunk ki HTML-t – A dokumentum betöltése

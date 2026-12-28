@@ -171,8 +171,6 @@ htmlDoc.Save("YOUR_DIRECTORY/styled_output.png", imageOptions);
 | `styled_output.zip` | `index.html` ve satır içi kaynakları (bu basit örnekte yok) içerir. |
 | `styled_output.png` | 800 × 600 PNG, kalın‑altı‑çizili paragrafı gösterir. |
 
-![how to zip html örnek çıktısı](https://example.com/images/styled_output.png "how to zip html örnek çıktısı")
-
 *Görsel alt metni*: **how to zip html örnek çıktısı**
 
 ## Adım 6: Dostça Bir Konsol Mesajı ile Sonlandırın

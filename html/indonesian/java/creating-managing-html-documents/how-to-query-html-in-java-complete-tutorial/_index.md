@@ -53,8 +53,6 @@ Aspose.HTML menawarkan **API tunggal yang terdokumentasi dengan baik** yang mend
 - **Hitung elemen java** secara programatis.  
 - Tips, jebakan, dan variasi untuk skenario dunia nyata.
 
-![how to query html example](https://example.com/images/query-html.png "Screenshot showing how to query html with Java")
-
 ## Cara Menanyakan HTML – Memuat Dokumen
 
 Sebelum Anda dapat mengajukan pertanyaan apa pun, Anda memerlukan objek dokumen untuk diinterogasi. Kelas `HTMLDocument` milik Aspose.HTML melakukan pekerjaan berat.

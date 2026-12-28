@@ -186,8 +186,6 @@ for (int i = 1; i <= totalPages; i++) {
 
 Efter att ha kört programmet bör du se en PNG‑fil som speglar EPUB‑filens första sida. Öppna den med någon bildvisare—Windows Photos, macOS Preview eller till och med en webbläsare. Dimensionerna kommer att matcha viewport‑storleken som definierats i EPUB‑filens CSS, och texten bör vara markerbar om du senare kör ett OCR‑steg.
 
-![exempel på konvertering av epub till png](https://example.com/images/epub-page1.png "exempel på konvertering av epub till png")
-
 *Alt‑text:* **convert epub to png** exempelutdata som visar en renderad e‑bokssida.
 
 ---

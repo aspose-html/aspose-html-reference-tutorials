@@ -179,8 +179,6 @@ public class ConvertEpubToPdf {
 
 ## Visual summary
 
-![Diagram illustrating how to embed fonts during EPUB to PDF conversion](https://example.com/diagram-embed-fonts.png "How to embed fonts")
-
 *위 이미지는 흐름을 보여줍니다: EPUB → HTMLDocument → PdfSaveOptions (폰트 포함 + 여백) → Converter → PDF.*
 
 ---

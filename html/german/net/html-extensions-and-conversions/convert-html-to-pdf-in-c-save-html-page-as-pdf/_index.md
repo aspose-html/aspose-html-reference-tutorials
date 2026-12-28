@@ -263,8 +263,6 @@ Jeder dieser Punkte baut auf dem gleichen Kernprinzip auf, das wir untersucht ha
 
 Haben Sie Fragen oder ein kniffliges Szenario? Hinterlassen Sie einen Kommentar, und viel Spaß beim Programmieren! 
 
-![Diagramm, das den convert html to pdf‑Workflow mit Aspose.HTML](https://example.com/convert-html-to-pdf-diagram.png "convert html to pdf Arbeitsablauf")
-
 ## Verwandte Tutorials
 
 - [HTML in PDF konvertieren in .NET mit Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)

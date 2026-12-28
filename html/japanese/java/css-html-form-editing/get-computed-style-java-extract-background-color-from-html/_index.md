@@ -196,8 +196,6 @@ public class GetComputedStyleDemo {
 
 ## ビジュアルリファレンス
 
-![背景色を示す Get computed style java のコンソール出力](https://example.com/images/get-computed-style-java.png "Get computed style java console output showing background color")
-
 *上のスクリーンショットは、背景色が正常に抽出されたときのコンソール出力例です。*
 
 ---

@@ -67,8 +67,6 @@ url: /zh-hant/net/generate-jpg-and-png-images/custom-resource-handler-in-c-rende
 
 就這樣。沒有額外服務、沒有無頭瀏覽器，純粹的 .NET 程式碼。
 
-![自訂資源處理程式儲存已渲染資源](https://example.com/assets/custom-resource-handler.png "自訂資源處理程式")
-
 ## 步驟 1：建立 **Custom Resource Handler**
 
 首先，你需要建立一個繼承自 `ResourceHandler` 的類別。這裡就是魔法發生的地方：渲染器請求的每一張圖片、CSS 檔案或字型，都會透過你的處理程式路由，你可以自行決定寫入位置。

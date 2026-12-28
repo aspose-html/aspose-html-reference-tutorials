@@ -51,8 +51,6 @@ url: /el/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert
 
 Αυτό είναι όλο. Χωρίς επιπλέον servers, χωρίς Docker ακροβατικά. Απλώς καθαρή Java και μια σταθερή βάση **java thread pool tutorial**.
 
-![java thread pool tutorial diagram](https://example.com/thread-pool-diagram.png "java thread pool tutorial – οπτική επισκόπηση της ροής παράλληλης μετατροπής")
-
 *Κείμενο εναλλακτικής περιγραφής: διάγραμμα που απεικονίζει ένα java thread pool tutorial που επεξεργάζεται πολλαπλά αρχεία HTML ταυτόχρονα.*
 
 ---

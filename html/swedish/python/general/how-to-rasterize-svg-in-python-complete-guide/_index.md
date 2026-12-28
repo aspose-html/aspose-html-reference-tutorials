@@ -77,8 +77,6 @@ Innan vi dyker ner, se till att du har:
 
 Det är allt. Inga tunga bildbehandlingssviter, inga externa CLI‑verktyg. Bara Python och ett enda paket.
 
-![Hur man rasteriserar SVG i Python – diagram över konverteringsprocessen](https://example.com/placeholder-image.png "Hur man rasteriserar SVG i Python – diagram över konverteringsprocessen")
-
 ## Steg 1: Installera och importera Aspose.HTML
 
 Först och främst – låt oss få biblioteket på din maskin och importera de klasser vi ska använda.

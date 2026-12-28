@@ -306,8 +306,6 @@ Wypróbuj to, dostosuj rozmiar puli lub dodaj dodatkowe reguły czyszczenia — 
 
 ---
 
-![Ilustracja stałej puli wątków java](https://example.com/fixed-thread-pool-java.png "Ilustracja stałej puli wątków java")
-
 [Ilustracja stałej puli wątków java](https://example.com/fixed-thread-pool-java.png "Ilustracja stałej puli wątków java")
 
 **Ostatnia aktualizacja:** 2026-06-24  

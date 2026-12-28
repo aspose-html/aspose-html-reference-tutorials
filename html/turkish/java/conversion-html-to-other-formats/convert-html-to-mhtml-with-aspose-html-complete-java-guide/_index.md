@@ -140,8 +140,6 @@ public class HtmlToMhtml {
 
 > **Beklenen çıktı:** After running the program, you’ll find `sample.mhtml` inside the `output` folder. Opening it in a browser (Chrome, Edge, or Firefox) should display the original page exactly as it looked when you saved the HTML.
 
-![convert html to mhtml example diagram](https://example.com/convert-html-to-mhtml-diagram.png "Diagram showing the flow from HTML file to MHTML output")
-
 ---
 
 ## HTML'yi Nasıl Dönüştürürsünüz – Ortamınızı Hazırlama

@@ -73,8 +73,6 @@ Dans ce tutoriel, nous parcourrons une solution complète, prête à l'exécutio
 
 ---
 
-![Diagramme montrant le flux du dossier HTML → convertisseur batch Java → dossier de sortie PNG (convertir html en png)](https://example.com/convert-html-to-png-flow.png "flux de conversion html en png")
-
 *Texte alternatif de l'image : diagramme illustrant comment convertir html en png à l'aide d'un processus batch Java.*
 
 ## Réponses rapides

@@ -181,8 +181,6 @@ styles.css   (auto‑generated stylesheet)
 
 ---
 
-![Диаграмма, иллюстрирующая поток от DOCX к HTML‑архиву и ZIP‑файлу](https://example.com/diagram-create-html-archive-from-docx.png "Диаграмма создания HTML‑архива из DOCX")
-
 *Текст alt изображения: "Диаграмма, показывающая, как создать HTML‑архив из DOCX и сгенерировать ZIP‑файл из Word‑документа."*
 
 ---

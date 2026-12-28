@@ -187,8 +187,6 @@ for (int i = 1; i <= totalPages; i++) {
 
 Setelah menjalankan program, Anda akan melihat file PNG yang mencerminkan halaman pertama EPUB. Buka dengan penampil gambar apa pun—Windows Photos, macOS Preview, atau bahkan browser web. Dimensi akan sesuai dengan ukuran viewport yang didefinisikan dalam CSS EPUB, dan teks harus dapat dipilih jika Anda kemudian menjalankan langkah OCR.
 
-![contoh output convert epub to png](https://example.com/images/epub-page1.png "contoh output convert epub to png")
-
 *Teks alternatif:* **convert epub to png** contoh output yang menampilkan halaman e‑book yang dirender.
 
 ---

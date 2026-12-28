@@ -184,8 +184,6 @@ Biên dịch lớp, thực thi nó, và mở `output.pdf`. Bạn sẽ thấy HTM
 ## Tham chiếu hình ảnh
 Dưới đây là một ảnh chụp nhanh của PDF đã tạo (A5 dọc). Văn bản alt cố ý chứa từ khóa chính để mục đích SEO.
 
-![Ví dụ tạo PDF kích thước tùy chỉnh](https://example.com/images/create-pdf-custom-size.png "Ví dụ tạo PDF kích thước tùy chỉnh")
-
 ## Tóm tắt: những gì chúng ta đã đạt được
 Chúng tôi **đã tạo một chương trình Java chuyển HTML sang PDF**, **đặt kích thước trang tùy chỉnh**, và **tăng DPI** để có đầu ra sắc nét hơn. Giải pháp tự chứa, chỉ sử dụng Aspose.HTML, và có thể đưa vào bất kỳ dự án Maven nào.
 

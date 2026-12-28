@@ -196,8 +196,6 @@ Następnie możesz zbadać bardziej zaawansowane funkcje, takie jak dodawanie wa
 
 Masz dziwny SVG, z którym masz problem? Dodaj komentarz, a pomożemy rozwiązać problem razem. Szczęśliwego kodowania i ciesz się przekształcaniem wektorów w wyraźne PNG!
 
-![Diagram przedstawiający przepływ pracy create SVG document](https://example.com/images/svg-to-png-workflow.png "Diagram przedstawiający przepływ pracy create SVG document")
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.

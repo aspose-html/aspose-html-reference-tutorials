@@ -113,8 +113,6 @@ Aspose.HTML 內建一個符合 JSR‑223（javax.script）規範的 `ScriptEngin
 
 ---
 
-![evaluate javascript in java example](https://example.com/images/eval-js-in-java.png)
-
 *圖片說明文字：evaluate javascript in java example – 顯示 Java 主控台列印結果*
 
 ## 常見變化與邊緣情況

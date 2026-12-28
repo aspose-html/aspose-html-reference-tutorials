@@ -201,8 +201,6 @@ Ha már rendelkezel egy HTML oldallal (lehet, hogy egy webszolgáltatás generá
 
 ## Vizuális áttekintés  
 
-![Folyamdiagram a markdown pdf-re konvertálási csővezetékről – markdown fájl → HTML karakterlánc → PDF fájl](https://example.com/markdown-to-pdf-flow.png)
-
 *Alt text:* **convert markdown to pdf** folyamat diagram
 
 *(A kép illusztratív; cseréld le az URL‑t egy valódi diagramra, ha közzéteszed.)*

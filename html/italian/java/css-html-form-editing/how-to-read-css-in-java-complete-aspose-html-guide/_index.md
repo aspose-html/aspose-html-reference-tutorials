@@ -82,8 +82,6 @@ In questa guida vedremo come caricare un documento HTML in Java, utilizzare un q
 
 È tutto—nessun browser pesante, nessun Selenium, solo puro Java.
 
-![Screenshot che mostra un IDE Java che carica un file HTML – come leggere CSS](https://example.com/images/java-read-css.png "esempio di come leggere CSS in Java")
-
 ## Come leggere CSS in Java – Passo‑per‑passo
 
 Di seguito suddividiamo il processo in quattro passaggi digeribili. Ogni passaggio ha uno scopo chiaro, uno snippet di codice e una breve spiegazione del *perché* è importante.

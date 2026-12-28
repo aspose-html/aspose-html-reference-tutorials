@@ -186,8 +186,6 @@ public class SandboxTutorial {
 
 ## ビジュアル概要
 
-![HTML‑to‑PDF 変換のためのサンドボックス使用方法を示す図](https://example.com/placeholder.png "how to use sandbox 図")
-
 *画像はフローを示しています：Java コード → SandboxOptions → DocumentSandbox → Converter → PDF.*
 
 ## まとめ – カバーした内容

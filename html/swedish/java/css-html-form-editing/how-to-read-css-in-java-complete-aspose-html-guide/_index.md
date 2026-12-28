@@ -81,8 +81,6 @@ I den här guiden går vi igenom hur man laddar ett HTML‑dokument i Java, anv�
 
 Det är allt—inga tunga webbläsare, ingen Selenium, bara ren Java.
 
-![Skärmbild som visar en Java‑IDE som laddar en HTML‑fil – hur man läser css](https://example.com/images/java-read-css.png "exempel på hur man läser css i Java")
-
 ## Så läser du CSS i Java – Steg‑för‑steg
 
 Nedan delar vi upp processen i fyra lättsmälta steg. Varje steg har ett tydligt syfte, ett kodexempel och en kort förklaring till *varför* det är viktigt.

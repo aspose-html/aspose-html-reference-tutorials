@@ -195,8 +195,6 @@ Jika Anda memerlukan perhitungan tata letak CSS atau rendering sebenarnya, Anda 
 
 ## Gambaran Visual
 
-![Execute JavaScript Java workflow diagram](https://example.com/execute-js-java.png "Execute JavaScript Java diagram showing document load → script engine → DOM modification → output")
-
 *Image alt text:* *execute javascript java diagram illustrating the steps to run JavaScript on HTML and append an element to the body.*
 
 ## Kesimpulan

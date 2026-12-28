@@ -262,8 +262,6 @@ Cada um desses itens se baseia no mesmo princípio central que exploramos: confi
 
 Tem dúvidas ou um cenário complicado? Deixe um comentário, e feliz codificação! 
 
-![Diagrama ilustrando o fluxo de converter html para pdf com Aspose.HTML](https://example.com/convert-html-to-pdf-diagram.png "fluxo de converter html para pdf com Aspose.HTML")
-
 ## Tutoriais Relacionados
 
 - [Converter HTML para PDF em .NET com Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)

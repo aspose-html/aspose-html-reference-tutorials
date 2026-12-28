@@ -37,8 +37,6 @@ Ever needed to **convert SVG to WebP** but weren’t sure which library would gi
 
 ---
 
-![convert svg to webp example](https://example.com/placeholder.png "convert svg to webp example")
-
 *上の画像は典型的な SVG → WebP 変換パイプラインを示しています。*
 
 ## 手順 1: Aspose.HTML をビルドに追加

@@ -141,8 +141,6 @@ System.out.println("HTML rendered to PNG at: " + outputPath);
 
 รันโปรแกรมจาก IDE หรือผ่าน `java -cp ...` แล้วเปิดดู `output/cssGrid.png`. คุณควรเห็นสี่เหลี่ยมขนาด 400 × 200 px ที่มีสองเซลล์สีต่างกันระบุ “A” และ “B”, ห่างกัน 10 px, ทั้งหมดล้อมด้วยเส้นสีเข้ม
 
-![ตัวอย่างการแปลง html เป็น PNG](https://example.com/assets/cssGrid.png "ผลลัพธ์ของการแปลง HTML เป็น PNG ด้วย Aspose.HTML")
-
 *ข้อความแทนภาพ:* **how to render html** ตัวอย่างแสดง CSS Grid ที่เรนเดอร์เป็น PNG.
 
 หากภาพดูผิดพลาด—เช่น ฟอนต์หาย—ลองฝังเว็บ‑ฟอนต์ใน HTML หรือใช้ `saveOptions.setFontEmbeddingMode(FontEmbeddingMode.EMBED_ALL);`

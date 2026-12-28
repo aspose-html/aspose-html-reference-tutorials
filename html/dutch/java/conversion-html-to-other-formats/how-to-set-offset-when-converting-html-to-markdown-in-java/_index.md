@@ -49,8 +49,6 @@ Als je die al hebt, prima — laten we doorgaan. Zo niet, voeg dan de volgende a
 
 > **Pro tip:** Aspose biedt een gratis proeflicentie; je kunt later de commerciële sleutel vervangen zonder enige code te wijzigen.
 
-![Hoe offset in te stellen bij HTML naar Markdown conversie](https://example.com/placeholder-image.png "hoe offset instellen")
-
 ## Hoe Offset In te Stellen in het Conversieproces
 
 De **primaire** plek waar je de koppen‑niveaus kunt regelen is het `MarkdownSaveOptions`‑object. De `setHeadingLevelOffset(int)`‑methode laat je elke kop omhoog of omlaag verschuiven met een opgegeven hoeveelheid. Wil je dat alle `<h1>`‑tags `##` worden in Markdown? Geef `1` door als offset.

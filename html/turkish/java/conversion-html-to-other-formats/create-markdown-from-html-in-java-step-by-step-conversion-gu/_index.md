@@ -44,8 +44,6 @@ Bu önkoşullara sahip olmak, ileride “Sınıfı bulamıyorum” baş ağrıla
 
 ## Genel Bakış: Aspose.HTML ile HTML'den Markdown Oluşturma
 
-![HTML'den markdown oluşturma diyagramı](https://example.com/create-markdown-from-html.png "HTML girişi → Aspose.HTML dönüştürücü → Markdown çıktısını gösteren diyagram")
-
 Yukarıdaki resim (alt metin birincil anahtar kelimeyi içerir) akışı gösterir:
 
 1. **HTML dosyasını oku** diskinizden.

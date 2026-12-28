@@ -40,8 +40,6 @@ That’s it—no extra image processing tools, no native binaries to compile. Le
 
 ---
 
-![convert svg to webp example](https://example.com/placeholder.png "convert svg to webp example")
-
 *The image above illustrates a typical SVG → WebP conversion pipeline.*
 
 ## Step 1: Add Aspose.HTML to Your Build

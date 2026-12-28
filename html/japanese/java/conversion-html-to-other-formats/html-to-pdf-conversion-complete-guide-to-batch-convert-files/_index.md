@@ -231,8 +231,6 @@ Aspose.HTML はデフォルトでコンソールに診断メッセージを出�
 
 ## Visual Overview
 
-![html to pdf conversion batch diagram](https://example.com/batch-diagram.png "Diagram showing how html to pdf conversion, svg to png conversion, and epub to docx conversion are queued and processed together")
-
 *Image alt text:* **html to pdf conversion** バッチ図 – 複数のファイルタイプが一度にキューイングされ、処理される様子を示しています。
 
 ---

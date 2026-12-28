@@ -48,8 +48,6 @@ V tomto tutoriálu projdeme celý proces: od základů **read html file java**, 
 
 To je vše. Žádné další parsery, žádný Selenium, jen čistá Java a Aspose.HTML.
 
-![příklad iterate nodelist java](https://example.com/iterate-nodelist-java.png "příklad iterate nodelist java")
-
 *Image alt text: příklad iterate nodelist java*
 
 ## Krok 1: Načíst HTML dokument Java – Bezpečné otevření souboru

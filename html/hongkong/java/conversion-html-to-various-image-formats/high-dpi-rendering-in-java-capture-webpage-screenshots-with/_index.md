@@ -224,5 +224,3 @@ A: 比例越高，像素數量成倍增加。例如 2× DPI 的影像大小大�
 歡迎自行實驗——更換 URL、調整 DPI，或改變輸出格式。相同的模式亦可用於產生縮圖、建立 PDF，甚至將影像餵入機器學習管線。
 
 有其他問題嗎？歡迎留言，祝開發順利！
-
-![high dpi rendering example](https://example.com/high-dpi-rendering.png "high dpi rendering example")

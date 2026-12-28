@@ -254,8 +254,6 @@ for hl in hyperlinks:
 
 Каждая из этих тем следует аналогичному шаблону: загрузить, настроить параметры, конвертировать. Документация Aspose.Words API (https://docs.aspose.com/words/python-net/) — отличный помощник для более глубокого изучения.
 
-![Диаграмма, показывающая, как HTML загружается, фильтруется по ссылкам и абзацам и сохраняется как Markdown – иллюстрирующая экспорт ссылок](https://example.com/diagram.png "Диаграмма экспорта ссылок из HTML в Markdown")
-
 *Image alt text:* **how to export links diagram**
 
 ### TL;DR

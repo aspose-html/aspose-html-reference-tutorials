@@ -123,8 +123,6 @@ Si el directorio no existe, `Save` lanzará una excepción—así que asegúrate
 
 Después de ejecutar el programa, deberías encontrar `output.png` en la ubicación que especificaste. Al abrirlo verás un lienzo blanco de 800 × 600 con la palabra **Hello** renderizada en negrita, centrada (o alineada a la izquierda según tu HTML). Aquí tienes un marcador visual rápido:
 
-![ejemplo de cómo renderizar html](https://example.com/placeholder.png "cómo renderizar html a PNG usando Aspose.Html")
-
 *Texto alternativo de la imagen*: **how to render html** – ejemplo de PNG de salida generado por Aspose.Html.
 
 ## Casos límite y preguntas frecuentes

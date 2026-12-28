@@ -141,8 +141,6 @@ System.out.println("HTML rendered to PNG at: " + outputPath);
 
 在 IDE 中或通过 `java -cp ...` 运行程序，并查看 `output/cssGrid.png`。你应该会看到一个 400 × 200 px 的矩形，内部有两个标记为 “A” 与 “B” 的彩色单元格，之间有 10 像素的间隙，整体被深色线条边框包围。
 
-![如何将 HTML 渲染为 PNG 示例](https://example.com/assets/cssGrid.png "使用 Aspose.HTML 渲染 HTML 为 PNG 的结果")
-
 *Alt text:* **how to render html** 示例，展示了 CSS Grid 渲染为 PNG 的效果。
 
 如果图像显示异常——例如缺少字体——请考虑在 HTML 中嵌入网络字体，或使用 `saveOptions.setFontEmbeddingMode(FontEmbeddingMode.EMBED_ALL);`。

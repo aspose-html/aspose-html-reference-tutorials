@@ -179,8 +179,6 @@ public class ConvertEpubToPdf {
 
 ## สรุปภาพรวม
 
-![แผนภาพแสดงวิธีฝังฟอนต์ระหว่างการแปลง EPUB เป็น PDF](https://example.com/diagram-embed-fonts.png "วิธีฝังฟอนต์")
-
 *ภาพด้านบนแสดงกระบวนการ: EPUB → HTMLDocument → PdfSaveOptions (ฝังฟอนต์ + ขอบกระดาษ) → Converter → PDF.*
 
 ---

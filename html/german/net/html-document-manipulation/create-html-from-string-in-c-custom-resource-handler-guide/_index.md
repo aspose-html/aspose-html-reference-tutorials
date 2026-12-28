@@ -40,8 +40,6 @@ In diesem Leitfaden gehen wir Schritt für Schritt durch eine komplette End‑zu
 
 Keine externen Dienste, kein Datei‑I/O, nur reiner C#‑Code, den Sie in jedes Konsolen‑ oder ASP.NET‑Projekt einbinden können.
 
-![Create HTML from string example](https://example.com/create-html-from-string.png "Create HTML from string example")
-
 *Bildbeschreibung: Beispiel für HTML aus String erstellen, das Code‑Snippet und Konsolenausgabe zeigt.*
 
 ## Voraussetzungen

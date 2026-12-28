@@ -197,8 +197,6 @@ You’ll see the console message confirming success, and the PNG will be sitting
 
 ## Expected Result Screenshot
 
-![how to render html result](https://example.com/output-screenshot.png "Screenshot of the rendered PNG file – how to render html")
-
 *The image above shows a typical output when rendering a simple HTML page.*
 
 ---

@@ -170,8 +170,6 @@ class Program
 
 **Beklenen çıktı:** `input.html` yanına yerleştirilen `output.pdf` adlı bir dosya. Açın ve orijinal sayfanın, JavaScript‑tarafından oluşturulan içerik dahil, doğru bir PDF temsiliğini göreceksiniz.
 
-![HTML'den PDF'ye eğitim çıktısı önizlemesi](https://example.com/preview.png "HTML'den PDF'ye eğitim – render edilmiş PDF sonucu")
-
 *Görsel alt metni:* **html to pdf tutorial** önizlemesi, render edilmiş PDF sayfasını gösteriyor.
 
 ## Sonuç  

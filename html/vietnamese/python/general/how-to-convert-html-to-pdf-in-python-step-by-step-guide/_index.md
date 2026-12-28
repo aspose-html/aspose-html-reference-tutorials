@@ -75,8 +75,6 @@ Bạn không cần kinh nghiệm trước với Aspose; chỉ cần kiến thứ
 
 ---
 
-![Ví dụ cách chuyển đổi html sang pdf trong Python](https://example.com/convert-html-pdf.png "How to convert html to pdf in Python")
-
 ## Bước 1: Cài Đặt Aspose.HTML cho Python
 
 Đầu tiên, bạn cần thư viện. Gói được gọi là `aspose-html`. Mở terminal và chạy:

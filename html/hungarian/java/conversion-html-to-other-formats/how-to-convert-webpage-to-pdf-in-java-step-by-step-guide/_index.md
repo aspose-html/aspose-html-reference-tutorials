@@ -58,8 +58,6 @@ A jó hír, hogy az Aspose.HTML for Java a teljes folyamatot gyerekjátékká te
 
 ---
 
-![Példa a weboldal PDF-re konvertálására](https://example.com/images/convert-webpage-to-pdf.png "Ábra a weboldal PDF-re konvertálásáról Aspose.HTML Java használatával")
-
 ## 1. lépés – Rendering Sandbox beállítása (Primary Keyword in Action)
 
 Amikor egy élő weboldalt konvertálsz, a renderelő motornak ismernie kell a viewport méreteket, az eszköz pixelarányát és egyéb környezeti részleteket. Sandbox nélkül előfordulhat, hogy a tartalom levágott vagy a képek hiányoznak.

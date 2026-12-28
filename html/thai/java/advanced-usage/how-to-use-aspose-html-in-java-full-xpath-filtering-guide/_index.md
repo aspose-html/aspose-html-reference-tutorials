@@ -279,8 +279,6 @@ If you’re curious about **how to filter xml** beyond numeric values, check out
 
 ---
 
-![ตัวอย่างการใช้ Aspose HTML ใน Java](https://example.com/images/aspose-java-xpath.png "การใช้ Aspose HTML ใน Java – ภาพรวมเชิงภาพ")
-
 [ตัวอย่างการใช้ Aspose HTML ใน Java](https://example.com/images/aspose-java-xpath.png "การใช้ Aspose HTML ใน Java – ภาพรวมเชิงภาพ")
 
 *The diagram above visualizes the flow from loading the document to printing filtered prices.*

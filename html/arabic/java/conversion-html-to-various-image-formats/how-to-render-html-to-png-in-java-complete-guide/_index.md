@@ -141,8 +141,6 @@ System.out.println("HTML rendered to PNG at: " + outputPath);
 
 شغّل البرنامج من بيئة التطوير أو عبر `java -cp ...` وتفقد `output/cssGrid.png`. يجب أن ترى مستطيل بحجم 400 × 200 بكسل يحتوي على خليتين ملونتين تحملان العلامة “A” و “B”، مفصولتين بفجوة 10 بكسل، محاطين بخط داكن.
 
-![مثال على تحويل HTML إلى PNG](https://example.com/assets/cssGrid.png "نتيجة تحويل HTML إلى PNG باستخدام Aspose.HTML")
-
 *نص بديل:* **كيفية عرض HTML** مثال يوضح شبكة CSS تم تحويلها إلى PNG.
 
 إذا بدت الصورة غير صحيحة—ربما بسبب فقدان الخطوط—فكر في تضمين خطوط ويب في HTML أو استخدم `saveOptions.setFontEmbeddingMode(FontEmbeddingMode.EMBED_ALL);`.

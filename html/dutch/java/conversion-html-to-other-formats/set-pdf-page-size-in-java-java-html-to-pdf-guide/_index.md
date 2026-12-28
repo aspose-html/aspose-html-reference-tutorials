@@ -212,5 +212,3 @@ Klaar voor de volgende stap? Probeer de **A4**‑grootte te vervangen door **let
 - **Set A4 Page Size** – Duik dieper in aangepaste paginadimensies voor facturen of bonnen.  
 
 Als je tegen problemen aanloopt, laat dan een reactie achter. Veel plezier met coderen, en geniet van je perfect formaat PDF's! 
-
-![Set PDF page size example](https://example.com/images/set-pdf-page-size.png "set pdf page size")

@@ -38,8 +38,6 @@ HTML を **Markdown に変換**したいけど、細かい制御ができるラ�
 
 ---
 
-![Diagram of convert html to markdown workflow using Aspose.HTML](https://example.com/convert-html-to-markdown-workflow.png "convert html to markdown workflow")
-
 ## 必要な環境
 
 - Python 3.8+（コードは 3.9、3.10、以降でも動作します）

@@ -32,8 +32,6 @@ url: /zh/java/advanced-usage/java-multithreading-tutorial-run-tasks-parallel-wit
 
 ---
 
-![java 多线程教程示意图，展示线程池分配任务](https://example.com/images/java-multithreading-tutorial.png "java 多线程教程示意图")
-
 ## java multithreading tutorial – 设置固定线程池
 
 **固定线程池** 限制了并发运行的线程数量，防止你的应用生成过多 OS 线程而耗尽资源。这里我们创建一个拥有四个工作线程的池：

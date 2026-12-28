@@ -68,8 +68,6 @@ url: /zh-hant/net/html-extensions-and-conversions/how-to-use-ziphandler-archive-
 
 就這樣。準備好了嗎？讓我們開始吧。
 
-![說明如何使用 ZipHandler 將網頁封存為 zip 的圖示](https://example.com/ziphandler-diagram.png "說明如何使用 ZipHandler 將網頁封存為 zip 的圖示")
-
 ## 如何使用 ZipHandler：設定 ZIP 檔案
 
 首先，你需要建立 `ZipHandler` 的實例。把它想成會接受你串流資料的「容器」。接著指定最終 `.zip` 檔案要存放的路徑。

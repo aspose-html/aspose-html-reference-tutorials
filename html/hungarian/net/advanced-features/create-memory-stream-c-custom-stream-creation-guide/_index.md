@@ -148,8 +148,6 @@ public class MyHandler : ResourceHandler
 
 ## Kép illusztráció
 
-![Diagram showing create memory stream c# process](https://example.com/images/create-memory-stream-diagram.png)
-
 *Alt text:* diagram a memory stream létrehozásának c# folyamatáról
 
 ## Teljes futtatható példa

@@ -40,8 +40,6 @@ I den här guiden går vi igenom en komplett, end‑to‑end‑lösning som anv�
 
 Inga externa tjänster, ingen fil‑I/O, bara ren C#‑kod som du kan slänga in i vilket konsol‑ eller ASP.NET‑projekt som helst.
 
-![Exempel på att skapa HTML från sträng](https://example.com/create-html-from-string.png "Exempel på att skapa HTML från sträng")
-
 *Bildtext: Exempel på att skapa HTML från sträng som visar kodsnutt och konsolutdata.*
 
 ## Förutsättningar

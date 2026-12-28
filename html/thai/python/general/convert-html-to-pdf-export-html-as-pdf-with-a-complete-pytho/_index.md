@@ -149,8 +149,6 @@ print(f"✅ PDF created at: {output_path}")
 * รูปภาพแสดงอย่างถูกต้อง, มาจากโฟลเดอร์ `pdf_resources`
 * เค้าโครงเหมือนกับหน้า HTML ดั้งเดิม (รวมถึงขอบ, ส่วนหัว, และส่วนท้าย)
 
-![ตัวอย่างผลลัพธ์การแปลง html เป็น pdf](https://example.com/images/pdf-screenshot.png "ผลลัพธ์ของการแปลง HTML เป็น PDF ด้วย Python")
-
 *ข้อความแทนภาพ:* *ตัวอย่างผลลัพธ์การแปลง html เป็น pdf* – แสดงผลลัพธ์ PDF ข้างๆ HTML ดั้งเดิม
 
 ---

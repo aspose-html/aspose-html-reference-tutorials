@@ -42,8 +42,6 @@ Meg fogjuk szórni a többi kulcsszót is, amire esetleg keresel — **convert H
 
 Ennyi—nincs extra szolgáltatás, nincs felhő‑API, csak egyetlen könyvtár és néhány C# sor.
 
-![HTML dokumentum létrehozása C# példa](https://example.com/placeholder.png "html dokumentum létrehozása c# példa")
-
 *(Kép alt szöveg: html dokumentum létrehozása c# példa – egy egyszerű bekezdést mutat PNG‑ként)*
 
 ## 1. lépés – HTML dokumentum létrehozása C#‑ben

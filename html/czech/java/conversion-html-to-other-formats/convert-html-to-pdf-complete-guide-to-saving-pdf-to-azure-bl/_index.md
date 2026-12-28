@@ -146,8 +146,6 @@ Pokud je velikost nula, zkontrolujte znovu cestu ke zdrojovému HTML a `PdfSaveO
 * **Více kontejnerů** – Můžete číst z jednoho kontejneru a zapisovat do jiného předáním různých názvů kontejnerů do `AzureBlobSource` a `AzureBlobTarget`.
 * **Serverless nasazení** – Tento kód se dobře hodí do Azure Function. Stačí zpřístupnit názvy kontejnerů a připojovací řetězec jako proměnné prostředí a nechat funkci spustit při novém HTML blobu.
 
-![převod html na pdf pomocí Aspose a Azure Blob](https://example.com/images/convert-html-to-pdf-azure.png "převod html na pdf pomocí Aspose a Azure Blob")
-
 *Alternativní text obrázku:* **převod html na pdf pomocí Aspose a Azure Blob**
 
 ## Závěr

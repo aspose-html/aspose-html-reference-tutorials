@@ -62,8 +62,6 @@ url: /ru/java/advanced-usage/convert-epub-to-docx-in-java-full-step-by-step-guid
 
 Вот и всё. Никаких тяжёлых PDF‑инструментов, никакой автоматизации Office и никаких проблем с лицензиями — Aspose.HTML for Java берёт на себя всю тяжёлую работу.
 
-![пример конвертации epub в docx](https://example.com/convert-epub-to-docx.png "Скриншот Java‑кода, конвертирующего EPUB в DOCX")
-
 *Alt text: пример конвертации epub в docx, показывающий Java‑код и полученный файл.*
 
 ## Конвертация EPUB в DOCX — Обзор

@@ -229,5 +229,3 @@ public class HtmlZipController : ControllerBase
 --- 
 
 *說明自訂資源處理程式將 HTML 轉換為 ZIP 檔案流程的圖示。*
-
-![custom resource handler workflow](https://example.com/placeholder-image.png "custom resource handler workflow")

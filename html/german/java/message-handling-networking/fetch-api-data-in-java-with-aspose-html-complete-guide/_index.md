@@ -103,8 +103,6 @@ Zuerst erstellen Sie eine minimale HTML‑Datei, die die async‑Funktion hostet
 
 Speichern Sie diese Datei an einem erreichbaren Ort, z. B. `C:/temp/async-page.html`. Der Pfad wird im Java‑Code verwendet.
 
-![Beispiel für das Abrufen von API-Daten](https://example.com/fetch-api-data.png "Beispiel für das Abrufen von API-Daten")
-
 *Bildbeschreibung: Beispiel für das Abrufen von API-Daten, das eine Konsolenausgabe der GitHub‑Sterne zeigt.*
 
 ## Schritt 2: HTML‑Dokument in Java laden

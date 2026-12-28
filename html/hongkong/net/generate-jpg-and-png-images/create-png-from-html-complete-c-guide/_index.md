@@ -163,8 +163,6 @@ A: 可以。將檔案副檔名改為 `.jpg`，並可選擇設定 `renderingOptio
 **Q: 如果我的 HTML 參考遠端字型呢？**  
 A: 若有網路連線，遠端字型會自動下載。離線情況下，請使用 `@font-face` 搭配 Base64 data URI 內嵌字型。
 
-![說明從 HTML 檔案 → Aspose.HTML 渲染引擎 → PNG 輸出的流程圖](https://example.com/placeholder.png "Create PNG from HTML 工作流程圖")
-
 *Image alt text:* **Create PNG from HTML 工作流程圖**
 
 ---

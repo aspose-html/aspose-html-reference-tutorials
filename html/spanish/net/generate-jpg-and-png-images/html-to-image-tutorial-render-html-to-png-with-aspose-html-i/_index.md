@@ -225,8 +225,6 @@ Sí, pero recuerda disponer de los streams (`using` statements) para evitar fuga
 
 ## Visión general visual
 
-![Diagrama que ilustra el flujo del tutorial de html a imagen – cargar HTML, configurar opciones, renderizar y guardar PNG](https://example.com/placeholder.png "diagrama del tutorial de html a imagen")
-
 *La imagen anterior resume el proceso de extremo a extremo descrito en este tutorial.*
 
 ## Conclusión

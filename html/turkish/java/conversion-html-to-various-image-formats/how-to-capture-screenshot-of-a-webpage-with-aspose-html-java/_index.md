@@ -155,5 +155,3 @@ Artık Aspose.HTML for Java kullanarak herhangi bir web sayfasının **how to ca
 Denemekten çekinmeyin: baskı kalitesinde varlıklar için DPI'yi değiştirin, dosya boyutu önemliyse PNG'yi JPEG ile değiştirin veya bu kodu otomatik UI regresyon testleri için bir CI boru hattına entegre edin.  
 
 **how to convert html** hakkında başka ortamlarla ilgili sorularınız varsa ya da kimlik doğrulama ipuçlarıyla ilgili yardıma ihtiyacınız varsa, aşağıya bir yorum bırakın, iyi kodlamalar!  
-
-![Aspose HTML Java kullanarak bir web sayfasının ekran görüntüsünü yakalama](https://example.com/assets/screenshot-demo.png "Aspose HTML Java kullanarak bir web sayfasının ekran görüntüsünü yakalama")

@@ -211,8 +211,6 @@ public class JsExecution {
 
 ## Gambaran Visual  
 
-![execute async javascript result screenshot](https://example.com/placeholder.png "execute async javascript console output")
-
 *Teks alt gambar:* **execute async javascript** output console yang menampilkan judul yang di‑fetch.
 
 ---

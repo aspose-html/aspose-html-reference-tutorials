@@ -200,8 +200,6 @@ All SVG files have been extracted successfully.
 
 以下是一張簡易流程圖，說明從來源 HTML 檔案到磁碟上個別 SVG 檔案的資料流向。
 
-![Extract SVG from HTML process diagram](https://example.com/diagram.png "Extract SVG from HTML workflow")
-
 *Alt text: Diagram showing how to extract SVG from HTML using Python and Aspose.HTML.*
 
 ## 延伸應用

@@ -132,8 +132,6 @@ Header background: rgb(255, 255, 255)
 
 ## Visual overview
 
-![Diagram showing how set device pixel ratio, custom user agent, and viewport combine inside Aspose.HTML sandbox to simulate a mobile device](https://example.com/images/sandbox-diagram.png)
-
 *Текст alt изображения содержит основной ключевой запрос, помогая как поисковым роботам, так и скрин‑ридерам.*
 
 ## Common pitfalls and how to avoid them

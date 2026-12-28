@@ -71,8 +71,6 @@ Att bädda in bilder som Base64 eliminerar externa filberoenden, vilket är sär
 
 I slutet av den här guiden kommer du att kunna köra ett skript som producerar `embedded_images.md`, en Markdown‑fil där varje bild redan är inbäddad som en Base64‑data‑URI.
 
-![Hur man bäddar in bilder i HTML till Markdown‑konvertering med Python](https://example.com/placeholder-image.png){.align-center width=600 alt="Skärmbild som visar hur man bäddar in bilder i HTML till Markdown‑konvertering med Python"}
-
 ## Så bäddar du in bilder i HTML‑till‑Markdown‑konvertering
 
 Kärnan i processen är att konfigurera **ResourceHandlingOptions** så att Aspose.HTML vet att den måste bädda in bilder istället för att kopiera dem som separata filer. Följande avsnitt delar upp arbetsflödet i tydliga, logiska steg.

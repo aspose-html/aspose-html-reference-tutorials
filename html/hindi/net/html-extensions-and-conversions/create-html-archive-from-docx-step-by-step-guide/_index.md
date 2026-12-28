@@ -181,8 +181,6 @@ styles.css   (auto‑generated stylesheet)
 
 ---
 
-![Diagram illustrating the flow from DOCX to HTML archive to ZIP file](https://example.com/diagram-create-html-archive-from-docx.png "Create HTML archive from DOCX flow diagram")
-
 *Image alt text: "DOCX से HTML आर्काइव बनाकर ZIP फ़ाइल बनाने की प्रक्रिया को दर्शाता आरेख"*  
 
 ---

@@ -227,5 +227,3 @@ What’s next? Try combining this approach with user‑driven settings, or exper
 If you found this **text formatting tutorial** helpful, feel free to drop a comment or share your own variations. Happy coding, and may your UI always look exactly the way you intended! 
 
 ---
-
-![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png

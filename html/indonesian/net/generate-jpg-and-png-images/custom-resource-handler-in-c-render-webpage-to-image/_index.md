@@ -71,8 +71,6 @@ Dalam panduan ini kami akan membahas cara membangun **custom resource handler** 
 
 Itu saja. Tidak ada layanan tambahan, tidak ada browser headless, hanya kode .NET murni.
 
-![Custom resource handler saving rendered resources](https://example.com/assets/custom-resource-handler.png "custom resource handler")
-
 ## Langkah 1: Buat **Custom Resource Handler**
 
 Hal pertama yang Anda perlukan adalah kelas yang mewarisi dari `ResourceHandler`. Di sinilah keajaiban terjadi: setiap gambar, file CSS, atau font yang diminta renderer akan dialihkan melalui handler Anda, dan Anda yang memutuskan ke mana menuliskannya.

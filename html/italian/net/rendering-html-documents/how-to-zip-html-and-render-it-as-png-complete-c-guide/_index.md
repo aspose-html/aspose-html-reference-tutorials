@@ -172,8 +172,6 @@ Quando apri `styled_output.png` dovresti vedere il testo “Styled text” in gr
 | `styled_output.zip` | Contiene `index.html` più eventuali risorse in‑line (nessuna in questo semplice esempio). |
 | `styled_output.png` | PNG 800 × 600 che mostra il paragrafo in grassetto sottolineato. |
 
-![how to zip html example output](https://example.com/images/styled_output.png "how to zip html example output")
-
 *Image alt text*: **how to zip html example output**
 
 ## Passo 6: Concludi con un Messaggio Console Amichevole

@@ -150,8 +150,6 @@ Quando questo blocco termina, `output.zip` conterrà:
 - `sample.html` (il documento principale)
 - Tutte le immagini, i file CSS, i file JavaScript, ecc. di riferimento, mantenendo la loro gerarchia di cartelle.
 
-![esempio di come comprimere html](https://example.com/placeholder.png "esempio di come comprimere html")
-
 *L'immagine sopra illustra la struttura delle cartelle all'interno del ZIP generato.*
 
 ---

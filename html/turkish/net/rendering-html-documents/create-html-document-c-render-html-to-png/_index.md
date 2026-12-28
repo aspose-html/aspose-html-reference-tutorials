@@ -42,8 +42,6 @@ Ayrıca aradığınız diğer anahtar kelimeleri de ekleyeceğiz—**convert HTM
 
 Bu kadar—ekstra servis yok, bulut API'si yok, sadece tek bir kütüphane ve birkaç C# satırı.
 
-![Create HTML document C# example](https://example.com/placeholder.png "html belge oluşturma c# örneği")
-
 *(Image alt text: HTML Belgesi Oluşturma C# örneği – basit bir paragrafın PNG olarak render edildiğini gösterir)*
 
 ## Step 1 – Create an HTML Document in C#

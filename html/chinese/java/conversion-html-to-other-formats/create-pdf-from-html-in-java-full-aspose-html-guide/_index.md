@@ -222,8 +222,6 @@ pdfOptions.setPdfStandard(PdfStandard.PDF_A_1B);
 
 下面是一张简易图示，总结了使用 Aspose.HTML 将 HTML 文件转换为 PDF 文件的流程。
 
-![显示从 HTML 创建 PDF 流程的图示](https://example.com/images/html-to-pdf-flow.png "显示从 HTML 创建 PDF 流程的图示")
-
 *图片替代文字:* **显示从 HTML 创建 PDF 流程的图示** – 展示了读取 HTML、处理资源以及写入 PDF 的步骤。
 
 ## 测试结果

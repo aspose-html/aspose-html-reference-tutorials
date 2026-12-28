@@ -190,8 +190,6 @@ Computed स्टाइल पहले से ही सभी लागू �
 
 ## Visual Reference
 
-![how to read css in a sandbox simulation](https://example.com/images/css-read-sandbox.png "how to read css in a sandbox simulation")
-
 *स्क्रीनशॉट में ट्यूटोरियल कोड चलाने के बाद कंसोल आउटपुट दिखाया गया है।*
 
 ---

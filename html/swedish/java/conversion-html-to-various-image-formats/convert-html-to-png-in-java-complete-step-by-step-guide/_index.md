@@ -207,5 +207,3 @@ Vi har gått igenom allt du behöver för att **konvertera HTML till PNG** med A
 Nästa steg kan vara att utforska **rendera webbsida till bild** i andra format (JPEG, BMP) genom att byta `ImageConversionOptions`‑`setFormat`‑egenskapen, eller dyka in i PDF‑generering med samma bibliotek. Oavsett vad du väljer har du nu en stabil grund för programmatisk bildrendering i Java.
 
 Lycka till med kodandet, och experimentera gärna—ibland ger de bästa resultaten sig när du justerar sandbox‑dimensionerna eller DPI‑inställningen. Om du stöter på problem, lämna en kommentar nedan; jag hjälper gärna till!
-
-![convert html to png example](https://example.com/placeholder-image.png "convert html to png result")

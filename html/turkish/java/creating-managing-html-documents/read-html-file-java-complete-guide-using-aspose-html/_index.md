@@ -262,8 +262,6 @@ Sıkı bir bütçeniz varsa, açık kaynak **JSoup** kütüphanesi benzer görev
 
 ## 🎨 Görsel Genel Bakış
 
-![Read HTML file Java – DOM extraction flowchart](https://example.com/images/read-html-java-diagram.png "Read HTML file Java – step-by-step flow")
-
 *Alt metin:* **read html file java** akış şeması, yükleme, sorgulama ve öznitelik çıkarma adımlarını gösterir.
 
 ---

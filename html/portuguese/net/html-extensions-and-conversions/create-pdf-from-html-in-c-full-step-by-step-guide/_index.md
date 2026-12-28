@@ -146,8 +146,6 @@ dotnet run
 
 Se tudo estiver configurado corretamente, você verá a mensagem de confirmação no console, e um novo **output.pdf** aparecerá na mesma pasta.
 
-![Exemplo de criação de PDF a partir de HTML](https://example.com/create-pdf-from-html.png "Criar PDF a partir de HTML em C#")
-
 *Texto alternativo da imagem: "exemplo de criação de pdf a partir de html mostrando o arquivo output.pdf"*  
 
 > **Atenção:** Se você receber uma `FileNotFoundException`, verifique novamente os separadores de caminho (`\` vs `/`) e se **YOUR_DIRECTORY** realmente existe. Caminhos relativos podem ser complicados quando o diretório de trabalho não é a raiz do projeto.

@@ -63,8 +63,6 @@ Harici hizmetlere gerek yok—sadece standart kütüphane ve popüler **Beautifu
 
 ---
 
-![Python betiği kullanarak simge çıkarma](https://example.com/images/extract-icons-python.png "simge çıkarma")
-
 *Image alt text: "Python betiği kullanarak simge çıkarma"*
 
 ## Ön Koşullar

@@ -172,8 +172,6 @@ Markdown kendisi CSS taşımaz, ancak Aspose satır içi stilleri HTML yorumlar�
 
 ## Görsel Genel Bakış
 
-![aspose dönüşüm akış diyagramı nasıl kullanılır](https://example.com/images/aspose-html-to-md.png "aspose dönüşüm akışı nasıl kullanılır")
-
 *Görselin alt metni ana anahtar kelimeyi içerir, SEO gereksinimlerini karşılar.*
 
 ---

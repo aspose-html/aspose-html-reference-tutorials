@@ -169,8 +169,6 @@ R : Les polices distantes sont téléchargées automatiquement si vous avez ac
 
 ---
 
-![Diagramme illustrant le flux du fichier HTML → moteur de rendu Aspose.HTML → sortie PNG](https://example.com/placeholder.png "Diagramme du flux Créer un PNG à partir de HTML")
-
 *Texte alternatif de l'image :* **Diagramme du flux Créer un PNG à partir de HTML**
 
 ---

@@ -229,8 +229,6 @@ Each conversion loads the entire HTML document into memory. If you’re dealing 
 
 ## Visual Overview
 
-![HTML에서 PDF 만들기 워크플로우](https://example.com/diagram.png "HTML에서 PDF 만들기 워크플로우")
-
 *Image alt text:* **HTML에서 PDF 만들기 워크플로우**
 
 ---

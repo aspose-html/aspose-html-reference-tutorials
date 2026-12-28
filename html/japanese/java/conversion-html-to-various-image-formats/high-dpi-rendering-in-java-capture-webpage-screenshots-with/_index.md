@@ -210,5 +210,3 @@ A: 比率が高くなるほどピクセル数が増えるため、2× DPI の画
 ぜひ実験してみてください——URL を変えたり、DPI を調整したり、出力形式を切り替えたり。サムネイル生成、PDF 作成、あるいは機械学習パイプラインへの画像投入など、同じパターンがさまざまなユースケースで活用できます。  
 
 質問があればコメントで教えてください。ハッピーコーディング！
-
-![high dpi rendering example](https://example.com/high-dpi-rendering.png "high dpi rendering example")

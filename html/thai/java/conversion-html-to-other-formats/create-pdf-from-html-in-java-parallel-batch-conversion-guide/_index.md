@@ -229,8 +229,6 @@ Conversion.convert(htmlPath, pdfPath, options);
 
 ## ภาพรวมเชิงภาพ
 
-![Diagram showing HTML files → ThreadPool → Aspose Conversion → PDF files](https://example.com/diagram.png "create pdf from html workflow")
-
 *ข้อความแทนภาพ:* **ขั้นตอนการสร้าง pdf จาก html**
 
 ---

@@ -140,8 +140,6 @@ public class HtmlToMhtml {
 
 > **Erwartete Ausgabe:** Nach dem Ausführen des Programms finden Sie `sample.mhtml` im Ordner `output`. Öffnen Sie es in einem Browser (Chrome, Edge oder Firefox), sollte die Originalseite exakt so angezeigt werden, wie sie beim Speichern des HTML aussah.
 
-![Beispieldiagramm für HTML‑zu‑MHTML‑Konvertierung](https://example.com/convert-html-to-mhtml-diagram.png "Diagramm, das den Ablauf von der HTML‑Datei zur MHTML‑Ausgabe zeigt")
-
 ---
 
 ## Wie man HTML konvertiert – Vorbereitung der Umgebung

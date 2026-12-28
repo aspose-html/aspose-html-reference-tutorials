@@ -86,8 +86,6 @@ url: /th/java/conversion-html-to-other-formats/how-to-convert-html-file-to-pdf-i
 
 ---
 
-![Diagram showing how to convert HTML file to PDF in Java](https://example.com/images/convert-html-to-pdf-java.png "How to Convert HTML File to PDF in Java")
-
 *ข้อความแทนรูป: แผนภาพแสดงวิธีแปลงไฟล์ HTML เป็น PDF ใน Java*
 
 ---

@@ -176,8 +176,6 @@ Mẫu này mở rộng tốt cho các pipeline tự động tạo báo cáo.
 
 ## Hình Ảnh: Sơ Đồ Cách Sử Dụng Converter
 
-![how to use converter example diagram](https://example.com/images/how-to-use-converter.png "how to use converter")
-
 *Alt text:* **how to use converter** – luồng trực quan từ việc tải HTML đến lưu PDF.
 
 ## Các Câu Hỏi Thường Gặp

@@ -190,8 +190,6 @@ A `rem` a gyökérelem betűméretéből számítódik, amelyet szintén a sandb
 
 ## Vizuális referencia
 
-![hogyan olvassuk a css-t egy sandbox szimulációban](https://example.com/images/css-read-sandbox.png "hogyan olvassuk a css-t egy sandbox szimulációban")
-
 *A képernyőkép a konzol kimenetét mutatja a tutorial kód futtatása után.*
 
 ---

@@ -226,8 +226,6 @@ C#에서는 HTML을 여러 섹션으로 나누어 `AddPdfPages`를 반복 호출
 
 샘플을 실행한 뒤 `output.pdf`를 任意의 PDF 뷰어로 열어보세요. `input.html`의 헤딩, 단락, 이미지(있는 경우) 등이 A4 페이지에 충실히 렌더링된 것을 확인할 수 있습니다. 파일 크기는 순수 텍스트 기준 50 KB에서 이미지가 많은 경우 수백 KB 정도가 일반적입니다.
 
-![create pdf from html example output](https://example.com/assets/create-pdf-from-html.png "create pdf from html example output")
-
 *위 스크린샷은 간단한 HTML 페이지가 깔끔한 PDF로 변환된 모습을 보여줍니다.*
 
 ## 요약 및 다음 단계

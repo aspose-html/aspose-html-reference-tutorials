@@ -64,8 +64,6 @@ HTML を **ZIP に保存** したいと思ったことはありますか？ど�
 
 ---
 
-![HTML を ZIP に保存するフローを示す図](https://example.com/images/save-html-to-zip-diagram.png "HTML を ZIP に保存する例の図")
-
 ## HTML を ZIP に保存 – ステップバイステップ概要
 
 以下は全体の流れです。各項目は後述の H2 セクションに対応しています。

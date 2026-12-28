@@ -199,8 +199,6 @@ A konzolon látható üzenet megerősíti a sikeres futást, és a PNG a megadot
 
 ## Várt eredmény képernyőképe
 
-![how to render html result](https://example.com/output-screenshot.png "Screenshot of the rendered PNG file – how to render html")
-
 *A fenti kép egy tipikus kimenetet mutat egy egyszerű HTML oldal renderelésekor.*
 
 ---

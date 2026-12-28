@@ -71,8 +71,6 @@ In deze gids lopen we stap voor stap door het bouwen van een **custom resource h
 
 Dat is alles. Geen extra services, geen headless browsers, alleen pure .NET‑code.
 
-![Custom resource handler saving rendered resources](https://example.com/assets/custom-resource-handler.png "custom resource handler")
-
 ## Stap 1: Bouw een **Custom Resource Handler**
 
 Het eerste wat je nodig hebt is een klasse die erft van `ResourceHandler`. Hier gebeurt de magie: elke afbeelding, CSS‑bestand of lettertype die de renderer aanvraagt, wordt via jouw handler geleid, en jij bepaalt waar het wordt weggeschreven.

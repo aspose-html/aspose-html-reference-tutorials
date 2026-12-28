@@ -170,8 +170,6 @@ Gdy otworzysz `styled_output.png`, powinieneś zobaczyć tekst „Styled text”
 | `styled_output.zip` | Zawiera `index.html` oraz wszelkie zasoby w‑linii (brak w tym prostym przykładzie). |
 | `styled_output.png` | PNG 800 × 600 pokazujący pogrubiony i podkreślony akapit. |
 
-![przykładowy wynik zip html](https://example.com/images/styled_output.png "przykładowy wynik zip html")
-
 *Tekst alternatywny obrazu*: **przykładowy wynik zip html**  
 
 ## Krok 6: Zakończ przyjaznym komunikatem konsoli

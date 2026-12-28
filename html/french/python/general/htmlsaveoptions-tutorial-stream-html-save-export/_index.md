@@ -192,8 +192,6 @@ Vous devriez voir le ✅ message une fois l’opération terminée.
 
 ## Vue d’ensemble visuelle
 
-![diagramme du tutoriel htmlsaveoptions](https://example.com/diagram.png "tutoriel htmlsaveoptions")
-
 *Texte alternatif :* **diagramme du tutoriel htmlsaveoptions** – illustre le flux depuis le chargement d’un gros fichier HTML, l’application de la gestion des ressources, jusqu’à l’enregistrement en streaming.
 
 ## Pourquoi cette approche est recommandée

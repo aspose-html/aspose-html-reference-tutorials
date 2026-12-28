@@ -214,8 +214,6 @@ Conversion.convert(htmlPath, pdfPath, options);
 
 ## 視覺概覽
 
-![顯示 HTML 檔案 → ThreadPool → Aspose 轉換 → PDF 檔案](https://example.com/diagram.png "從 HTML 建立 PDF 工作流程")
-
 *圖片替代文字:* **create pdf from html workflow**
 
 ## 結論

@@ -48,8 +48,6 @@ Dalam tutorial ini kami akan membahas seluruh proses: mulai dari dasar **read ht
 
 Itu saja. Tidak ada parser tambahan, tidak ada Selenium, hanya Java biasa dan Aspose.HTML.
 
-![contoh iterate nodelist java](https://example.com/iterate-nodelist-java.png "contoh iterate nodelist java")
-
 *Teks alt gambar: contoh iterate nodelist java*
 
 ## Langkah 1: Muat Dokumen HTML Java – Membuka File dengan Aman

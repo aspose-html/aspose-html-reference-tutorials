@@ -151,7 +151,6 @@ Conversion.convert(
 
 เมื่อโปรแกรมทำงานเสร็จ คุณจะพบ `responsive.pdf` ในโฟลเดอร์ `output`. เปิดด้วยโปรแกรมดู PDF ใดก็ได้ คุณควรเห็นเลย์เอาต์ของ `responsive.html` ที่เรนเดอร์บนหน้าจอเสมือน 1280 × 800 พร้อมค่า DPI สูง 2.0. ภาพ, ฟอนต์, และ media queries ของ CSS ควรเคารพ **ขนาด viewport** และ **user‑agent แบบกำหนดเอง** ที่เราตั้งไว้ก่อนหน้านี้
 
-![how to use sandbox example diagram](https://example.com/images/sandbox-diagram.png "how to use sandbox")  
 *ข้อความแทนภาพ:* วิธีใช้ sandbox – แผนผังการทำงานของ sandbox
 
 ## ขั้นตอนที่ 5 – ตัวอย่างเต็มที่ทำงานได้

@@ -228,5 +228,3 @@ Et après ? Essayez de combiner cette approche avec des paramètres définis p
 Si ce **tutoriel de formatage de texte** vous a été utile, n’hésitez pas à laisser un commentaire ou à partager vos propres variantes. Bon codage, et que votre UI ressemble toujours exactement à ce que vous aviez imaginé ! 
 
 ---
-
-![Capture d’écran montrant comment appliquer le style de police à un label en C#](https://example.com/images/apply-font-style.png

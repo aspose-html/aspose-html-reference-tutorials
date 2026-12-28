@@ -149,8 +149,6 @@ Wenn alles reibungslos verläuft, sehen Sie ein grünes Häkchen in der Konsole 
 * Bilder korrekt angezeigt, bezogen aus dem Ordner `pdf_resources`
 * Layout identisch zur ursprünglichen HTML‑Seite (inklusive Rändern, Kopf‑ und Fußzeilen)
 
-![Beispiel Ergebnis Konvertierung HTML zu PDF](https://example.com/images/pdf-screenshot.png "Ergebnis der Konvertierung von HTML zu PDF mit Python")
-
 *Alt‑Text:* *Beispiel Ergebnis Konvertierung HTML zu PDF* – zeigt die PDF‑Ausgabe neben dem ursprünglichen HTML.
 
 ---

@@ -123,8 +123,6 @@ Pokud adresář neexistuje, `Save` vyhodí výjimku – ujistěte se tedy, že c
 
 Po spuštění programu byste měli najít `output.png` na zadaném umístění. Po otevření uvidíte bílé plátno 800 × 600 s tučným slovem **Hello**, vycentrovaným (nebo zarovnaným vlevo podle vašich HTML). Zde je rychlý vizuální placeholder:
 
-![příklad renderování html](https://example.com/placeholder.png "renderování html do PNG pomocí Aspose.Html")
-
 *Alt text obrázku*: **renderování html** – příklad výstupního PNG vygenerovaného pomocí Aspose.Html.
 
 ## Okrajové případy a časté otázky

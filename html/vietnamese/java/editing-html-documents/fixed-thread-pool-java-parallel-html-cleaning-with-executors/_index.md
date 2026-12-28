@@ -306,8 +306,6 @@ Hãy thử nghiệm, điều chỉnh kích thước pool, hoặc thêm các quy 
 
 ---
 
-![Minh họa Fixed thread pool java](https://example.com/fixed-thread-pool-java.png "Minh họa Fixed thread pool java")
-
 [Minh họa Fixed thread pool java](https://example.com/fixed-thread-pool-java.png "Minh họa Fixed thread pool java")
 
 **Last Updated:** 2026-06-24  

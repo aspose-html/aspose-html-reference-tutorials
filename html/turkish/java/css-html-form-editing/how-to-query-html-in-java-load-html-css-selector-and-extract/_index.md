@@ -177,8 +177,6 @@ Sayılar sıfır ise, seçici sözdiziminizi ve gerçek HTML içeriğini tekrar 
 
 ## Bonus: Görsel Genel Bakış (Resim)
 
-![how to query html diagram showing load → CSS selector → XPath extraction](https://example.com/images/query-html-diagram.png "how to query html diagram")
-
 *Alt metin, birincil anahtar kelimeyi içerir ve SEO için resim açıklaması sağlar.*
 
 ---

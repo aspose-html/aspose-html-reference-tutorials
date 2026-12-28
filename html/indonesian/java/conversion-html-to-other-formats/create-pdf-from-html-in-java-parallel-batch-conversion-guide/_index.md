@@ -230,8 +230,6 @@ Setiap konversi memuat seluruh dokumen HTML ke memori. Jika Anda menangani halam
 
 ## Gambaran Visual
 
-![Diagram showing HTML files → ThreadPool → Aspose Conversion → PDF files](https://example.com/diagram.png "alur kerja membuat pdf dari html")
-
 *Teks alt gambar:* **alur kerja membuat pdf dari html**
 
 ---

@@ -38,8 +38,6 @@ url: /ru/java/creating-managing-html-documents/how-to-use-queryselectorall-in-ja
 
 Предварительный опыт работы с Aspose.HTML не требуется — достаточно базовой настройки Java и HTML‑файла для тестов.
 
-![пример использования querySelectorAll в Java](https://example.com/images/queryselectorall-java.png "пример использования querySelectorAll в Java")
-
 ---
 
 ## Что вам понадобится

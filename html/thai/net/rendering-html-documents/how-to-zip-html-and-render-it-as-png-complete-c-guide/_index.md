@@ -171,8 +171,6 @@ htmlDoc.Save("YOUR_DIRECTORY/styled_output.png", imageOptions);
 | `styled_output.zip` | มี `index.html` พร้อมทรัพยากรใน‑ไลน์ (ไม่มีในตัวอย่างง่ายนี้). |
 | `styled_output.png` | PNG ขนาด 800 × 600 แสดงย่อหน้าขีดเส้นใต้หนา. |
 
-![how to zip html example output](https://example.com/images/styled_output.png "how to zip html example output")
-
 *ข้อความแทนภาพ*: **ผลลัพธ์ตัวอย่างการบีบอัด HTML เป็น ZIP**
 
 ## ขั้นตอนที่ 6: สรุปด้วยข้อความคอนโซลที่เป็นมิตร

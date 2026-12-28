@@ -42,8 +42,6 @@ url: /hi/net/rendering-html-documents/create-html-document-c-render-html-to-png/
 
 बस इतना ही—कोई अतिरिक्त सर्विस नहीं, कोई क्लाउड API नहीं, सिर्फ एक लाइब्रेरी और कुछ ही लाइनें C# की।
 
-![HTML दस्तावेज़ C# उदाहरण बनाएं](https://example.com/placeholder.png "HTML दस्तावेज़ C# उदाहरण बनाएं")
-
 *(Image alt text: HTML दस्तावेज़ C# उदाहरण बनाएं – एक साधारण पैराग्राफ को PNG के रूप में रेंडर दिखाता है)*
 
 ## Step 1 – Create an HTML Document in C#

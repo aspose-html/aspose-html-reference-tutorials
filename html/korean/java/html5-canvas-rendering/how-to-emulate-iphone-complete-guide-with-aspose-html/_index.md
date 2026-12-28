@@ -39,8 +39,6 @@ Aspose.HTML 외에 별도의 라이브러리는 필요 없으며, 코드는 Java
 
 ---
 
-![iPhone 에뮬레이션 스크린샷](https://example.com/images/iphone-emulation.png "Aspose.HTML 샌드박스를 사용한 iPhone 에뮬레이션 방법")
-
 ## Aspose.HTML 샌드박스로 iPhone 에뮬레이션하기
 
 먼저 iPhone의 물리적 치수 *및* 픽셀 밀도를 반영하는 `Screen`이 필요합니다. 이것이 **iPhone을 정확히 에뮬레이션하는 방법**의 핵심입니다.

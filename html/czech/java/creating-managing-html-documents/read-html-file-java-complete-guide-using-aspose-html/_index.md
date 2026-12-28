@@ -254,8 +254,6 @@ Pokud máte přísný rozpočet, open‑source knihovna **JSoup** také zvládne
 
 ## 🎨 Vizualizace
 
-![Čtení HTML souboru v Javě – diagram extrakce DOM](https://example.com/images/read-html-java-diagram.png "Čtení HTML souboru v Javě – krok za krokem diagram")
-
 *Alt text:* **read html file java** diagram ukazující kroky načtení, dotazu a extrakce atributu.
 
 ## Závěr

@@ -81,8 +81,6 @@ In this tutorial we’ll walk through a straightforward, production‑ready way 
 - A reference to the HTML rendering library you’re using (e.g., **HtmlRenderer**, **HtmlAgilityPack**, or any library that exposes `HtmlRenderer.Render`).  
 - An existing `HtmlDocument` instance (we’ll assume it’s already loaded from a file or string).
 
-![Render HTML to image example](https://example.com/render-html-to-image.png "Render HTML to image example – a clean PNG snapshot of a styled web page")
-
 ## Step 1 – Configure Image Rendering Options (Antialiasing)
 
 ### Why antialiasing matters

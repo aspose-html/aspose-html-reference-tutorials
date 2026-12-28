@@ -37,8 +37,6 @@ In diesem Tutorial führen wir Sie durch den gesamten Prozess: Laden eines klein
 
 Keine weiteren Abhängigkeiten. Wenn Sie bereits ein Projekt haben, fügen Sie einfach das NuGet‑Paket hinzu und Sie können loslegen.
 
-![Screenshot, der kombinierten fett‑ und kursiven Text in einem Browser zeigt – combine bold and italic](https://example.com/combine-bold-italic.png)
-
 *Bild‑Alt‑Text: combine bold and italic*
 
 ## Schritt 1: HTML‑Snippet laden und ein Dokument erstellen

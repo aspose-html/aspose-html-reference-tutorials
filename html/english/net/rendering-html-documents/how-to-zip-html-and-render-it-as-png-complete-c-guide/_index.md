@@ -171,8 +171,6 @@ When you open `styled_output.png` you should see the text “Styled text” in b
 | `styled_output.zip` | Contains `index.html` plus any in‑line resources (none in this simple example). |
 | `styled_output.png` | 800 × 600 PNG showing the bold‑underlined paragraph. |
 
-![how to zip html example output](https://example.com/images/styled_output.png "how to zip html example output")
-
 *Image alt text*: **how to zip html example output**
 
 ## Step 6: Wrap Up with a Friendly Console Message

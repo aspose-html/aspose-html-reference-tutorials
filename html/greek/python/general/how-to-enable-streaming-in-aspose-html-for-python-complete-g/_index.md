@@ -44,8 +44,6 @@ url: /el/python/general/how-to-enable-streaming-in-aspose-html-for-python-comple
 
 Αν τα έχετε, ας βουτήξουμε.
 
-![Διάγραμμα που δείχνει τη ροή εργασίας – πώς να ενεργοποιήσετε τη ροή στο Aspose HTML Python παράδειγμα](https://example.com/placeholder.png "πώς να ενεργοποιήσετε τη ροή στο Aspose HTML Python παράδειγμα")
-
 ## Βήμα 1: Εγκατάσταση και εισαγωγή του Aspose.HTML
 
 Πριν τρέξει οποιοσδήποτε κώδικας, χρειάζεστε τη βιβλιοθήκη. Ανοίξτε ένα τερματικό και πληκτρολογήστε:

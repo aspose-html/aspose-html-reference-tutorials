@@ -113,8 +113,6 @@ Success: PDF generated at /full/path/YOUR_DIRECTORY/output.pdf
 
 افتح `output.pdf` بأي عارض PDF. يجب أن يبدو المستند مطابقًا للصفحة الأصلية HTML، بما في ذلك الخطوط، الصور، وتنسيق CSS الأساسي.
 
-![معاينة PDF المُنشأ](https://example.com/images/pdf-preview.png "لقطة شاشة لملف PDF تم إنشاؤه من ملف HTML باستخدام Python"){: .center-image alt="لقطة شاشة لملف PDF تم إنشاؤه من ملف HTML باستخدام Python"}
-
 ## الخطوة 4: تخصيص التحويل (اختياري)
 
 الدليل الأساسي **html to pdf tutorial** يغطي تحويلًا من نوع واحد إلى واحد، لكن السيناريوهات الواقعية غالبًا ما تتطلب تعديلات:

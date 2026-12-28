@@ -302,7 +302,6 @@ PDF generated – output/sample-document.pdf
 
 *Καλή κωδικοποίηση!*
 
-![παράδειγμα δημιουργίας pdf](https://example.com/images/pdf-generation-diagram.png "Διάγραμμα που δείχνει τη ροή markdown → HTML → PDF")
 [παράδειγμα δημιουργίας pdf](https://example.com/images/pdf-generation-diagram.png "Διάγραμμα που δείχνει τη ροή markdown → HTML → PDF")
 
 ## Συχνές ερωτήσεις

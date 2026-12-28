@@ -48,8 +48,6 @@ Dalam panduan ini kami akan membahas contoh lengkap **cara mengonversi SVG ke AV
 
 Itu saja. Tidak ada dependensi native tambahan, tidak ada alat baris perintah, hanya Java biasa.
 
-![how to convert svg to avif example](https://example.com/placeholder.png "Illustration of SVG to AVIF conversion process – how to convert svg to avif")
-
 ## Langkah 1: Siapkan Proyek dan Tambahkan Aspose.HTML
 
 Pertama-tama, buat proyek Maven (atau Gradle) baru. Tambahkan dependensi Aspose.HTML ke **pom.xml** Anda:

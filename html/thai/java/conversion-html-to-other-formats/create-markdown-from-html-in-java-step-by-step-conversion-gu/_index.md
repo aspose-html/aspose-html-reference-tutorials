@@ -43,8 +43,6 @@ url: /th/java/conversion-html-to-other-formats/create-markdown-from-html-in-java
 
 ## ภาพรวม: สร้าง markdown จาก html ด้วย Aspose.HTML
 
-![สร้าง markdown จาก html diagram](https://example.com/create-markdown-from-html.png "แผนภาพแสดงการแปลง HTML input → Aspose.HTML converter → Markdown output")
-
 รูปภาพด้านบน (ข้อความแทนภาพรวมถึงคีย์เวิร์ดหลัก) แสดงกระบวนการ:
 
 1. **อ่านไฟล์ HTML** จากดิสก์

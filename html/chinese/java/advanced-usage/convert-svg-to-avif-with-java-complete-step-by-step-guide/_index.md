@@ -226,8 +226,6 @@ public class SvgToAvif {
 
 > **注意：** 该类会顺序执行两种转换，覆盖同一个 `logo.avif`。在实际脚本中，你可能会将结果写入不同的文件名（例如 `logo_lossy.avif` 和 `logo_lossless.avif`）。
 
-![convert svg to avif workflow diagram](https://example.com/convert-svg-to-avif.png "Diagram showing the convert svg to avif process from SVG source to AVIF output")
-
 *Alt text: “convert svg to avif workflow diagram illustrating source SVG, Aspose.HTML conversion steps, and AVIF output.”*（转换 SVG 为 AVIF 工作流图，展示源 SVG、Aspose.HTML 转换步骤以及 AVIF 输出）
 
 ## 常见问题与边缘情况

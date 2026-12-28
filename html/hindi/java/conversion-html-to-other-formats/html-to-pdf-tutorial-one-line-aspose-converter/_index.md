@@ -221,8 +221,6 @@ PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 
 PDF खोलें और आप देखेंगे कि HTML बिल्कुल उसी तरह रेंडर हुआ है जैसा आपने डिज़ाइन किया था।
 
-![HTML फ़ाइल से PDF आउटपुट तक के प्रवाह को दर्शाता आरेख html to pdf ट्यूटोरियल में](https://example.com/diagram.png "HTML to PDF ट्यूटोरियल आरेख")
-
 *इमेज का alt टेक्स्ट मुख्य कीवर्ड शामिल करता है, जिससे SEO संतुष्ट होता है।*
 
 ## Conclusion

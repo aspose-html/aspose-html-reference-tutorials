@@ -195,8 +195,6 @@ Se ti servono calcoli di layout CSS o un rendering reale, avrai comunque bisogno
 
 ## Panoramica Visiva
 
-![Execute JavaScript Java workflow diagram](https://example.com/execute-js-java.png "Diagramma Execute JavaScript Java che mostra il caricamento del documento → motore script → modifica DOM → output")
-
 *Testo alternativo immagine:* *diagramma execute javascript java che illustra i passaggi per eseguire JavaScript su HTML e aggiungere un elemento al body.*
 
 ## Conclusione

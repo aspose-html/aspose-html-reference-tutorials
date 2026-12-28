@@ -102,8 +102,6 @@ Eerst maak je een minimaal HTML‑bestand dat de async‑functie host. Je hebt g
 
 Sla dit bestand op een bereikbare locatie op, bv. `C:/temp/async-page.html`. Het pad wordt later in de Java‑code gebruikt.
 
-![voorbeeld van fetch api data](https://example.com/fetch-api-data.png "voorbeeld van fetch api data")
-
 *Afbeeldingsalttekst: voorbeeld van fetch api data, toont een console‑uitvoer van GitHub‑sterren.*
 
 ## Stap 2: Laad het HTML‑document in Java

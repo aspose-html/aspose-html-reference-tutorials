@@ -219,8 +219,6 @@ PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 
 Open de PDF en je ziet de gerenderde HTML precies zoals je het hebt ontworpen.
 
-![Diagram dat de stroom van HTML‑bestand naar PDF‑output in de html to pdf tutorial illustreert](https://example.com/diagram.png "HTML naar PDF tutorial diagram")
-
 *De alt‑tekst van de afbeelding bevat het primaire zoekwoord, wat voldoet aan SEO.*
 
 ## Conclusie

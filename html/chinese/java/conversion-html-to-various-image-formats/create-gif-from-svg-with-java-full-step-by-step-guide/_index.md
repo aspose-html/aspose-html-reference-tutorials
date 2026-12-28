@@ -193,5 +193,3 @@ A: GIF 在色彩深度上本质上是有损的（最多 256 色）。如果需�
 接下来可以做什么？尝试将一批 SVG 图标转换为 GIF 缩略图，实验不同的 `ConversionOptions` 设置，或探索导出为 PNG、JPEG 等其他光栅格式。无论选择哪种方式，你都拥有了在 Java 中处理矢量到光栅转换的坚实基础。
 
 如果遇到任何问题或有扩展想法，欢迎在下方留言。祝编码愉快，尽情将这些活泼的 SVG 转换为可分享的 GIF！
-
-![创建 gif from svg 示例](https://example.com/images/create-gif-from-svg.png "SVG 动画转换为 GIF 的示意图")

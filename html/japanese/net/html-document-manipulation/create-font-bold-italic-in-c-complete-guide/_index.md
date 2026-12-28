@@ -167,8 +167,6 @@ class Program
 
 例を自由に改変したり、より大規模な Web 生成パイプラインに組み込んだり、コメントで独自の工夫を共有したりしてください。Happy coding!
 
-![Screenshot showing the bold‑italic Arial text created by the tutorial – create font bold italic example](https://example.com/images/create-font-bold-italic.png "create font bold italic example")
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装を試したりするのに役立ちます。

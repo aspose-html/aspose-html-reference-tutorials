@@ -209,5 +209,3 @@ class Program
 随意调整尺寸、尝试不同的 HTML 片段，或将此代码片段集成到提供 PNG 预览的 Web API 中。只要掌握了 **如何程序化渲染 HTML**，想象力就是唯一的限制。
 
 ---
-
-![HTML 渲染为 PNG 示例](https://example.com/placeholder.png "HTML 渲染为 PNG – 示例输出")

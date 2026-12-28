@@ -169,8 +169,6 @@ R: Las fuentes remotas se descargan automáticamente si tienes acceso a internet
 
 ---
 
-![Diagrama que ilustra el flujo desde archivo HTML → motor de renderizado Aspose.HTML → salida PNG](https://example.com/placeholder.png "Diagrama del flujo de crear PNG a partir de HTML")
-
 *Texto alternativo de la imagen:* **Diagrama del flujo de crear PNG a partir de HTML**
 
 ---

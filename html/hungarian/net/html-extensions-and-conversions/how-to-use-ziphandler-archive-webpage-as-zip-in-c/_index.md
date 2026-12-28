@@ -69,8 +69,6 @@ Ebben az útmutatóban egy teljes, futtatható példán keresztül vezetünk vé
 
 Ennyi. Készen állsz? Kezdjünk bele.
 
-![Diagram, amely bemutatja, hogyan használjuk a ZipHandler‑t egy weboldal ZIP‑ként történő archiválásához](https://example.com/ziphandler-diagram.png "Diagram, amely megmutatja, hogyan használjuk a ZipHandler‑t egy weboldal ZIP‑ként történő archiválásához")
-
 ## Hogyan használjuk a ZipHandler‑t: ZIP archívum előkészítése
 
 Az első dolog, amit meg kell tenned, egy `ZipHandler` példány létrehozása. Gondolj rá úgy, mint egy „konténerre”, amely a bejövő adatfolyamot fogadja. Meg kell adnod egy fájlútvonalat, ahol a végleges `.zip` tárolódik.

@@ -229,8 +229,6 @@ public class SvgToAvif {
 
 > **Note:** यह क्लास दोनों कन्वर्ज़न को क्रमिक रूप से करता है, उसी `logo.avif` को ओवरराइट करता है। वास्तविक स्क्रिप्ट में आप संभवतः अलग‑अलग फ़ाइलनाम (जैसे `logo_lossy.avif` और `logo_lossless.avif`) लिखेंगे।
 
-![convert svg to avif workflow diagram](https://example.com/convert-svg-to-avif.png "Diagram showing the convert svg to avif process from SVG source to AVIF output")
-
 *Alt text: “convert svg to avif workflow diagram illustrating source SVG, Aspose.HTML conversion steps, and AVIF output.”* का हिन्दी अनुवाद: “SVG स्रोत, Aspose.HTML परिवर्तन चरण, और AVIF आउटपुट को दर्शाने वाला कार्यप्रवाह आरेख।”
 
 ## सामान्य प्रश्न एवं किनारे के केस

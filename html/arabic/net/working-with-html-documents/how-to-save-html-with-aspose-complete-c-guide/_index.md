@@ -217,8 +217,6 @@ class Program
 
 ## توضيح بالصورة
 
-![مثال على كيفية حفظ html](https://example.com/placeholder-image.png)
-
 *نص بديل:* **how to save html example** – يوضح تدفق الذاكرة الذي يحتوي على HTML + الموارد.
 
 ## الخلاصة

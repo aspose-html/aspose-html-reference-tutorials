@@ -126,8 +126,6 @@ Open `output.pdf` with any PDF viewer. The document should look identical to the
 
 `output.pdf`를 PDF 뷰어로 열어보세요. 문서는 글꼴, 이미지 및 기본 CSS 스타일을 포함해 원본 HTML 페이지와 동일하게 보여야 합니다.
 
-![Generated PDF preview](https://example.com/images/pdf-preview.png "Screenshot of generated PDF from HTML using Python"){: .center-image alt="Python을 사용해 HTML에서 생성된 PDF 스크린샷"}
-
 ## 단계 4: 변환 맞춤 설정 (선택 사항)
 
 The basic **html to pdf tutorial** covers a one‑to‑one conversion, but real‑world scenarios often require tweaks:

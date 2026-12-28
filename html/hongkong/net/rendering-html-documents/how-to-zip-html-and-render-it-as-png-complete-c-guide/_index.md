@@ -169,8 +169,6 @@ htmlDoc.Save("YOUR_DIRECTORY/styled_output.png", imageOptions);
 | `styled_output.zip` | 包含 `index.html` 以及所有內嵌資源（此簡易範例中無其他資源）。 |
 | `styled_output.png` | 800 × 600 PNG，顯示粗體底線段落。 |
 
-![how to zip html example output](https://example.com/images/styled_output.png "how to zip html example output")
-
 *圖片替代文字*：**how to zip html example output**
 
 ## 步驟 6：以友善的 Console 訊息收尾

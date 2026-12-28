@@ -147,8 +147,6 @@ Se o tamanho for zero, verifique novamente o caminho do HTML de origem e o `PdfS
 * **Múltiplos contêineres** – Você pode ler de um contêiner e gravar em outro passando nomes de contêiner diferentes para `AzureBlobSource` e `AzureBlobTarget`.
 * **Implantação serverless** – Este código se encaixa bem em uma Azure Function. Basta expor os nomes dos contêineres e a string de conexão como variáveis de ambiente, e deixar a função ser acionada por um novo blob HTML.
 
-![converter html para pdf usando Aspose e Azure Blob](https://example.com/images/convert-html-to-pdf-azure.png "converter html para pdf usando Aspose e Azure Blob")
-
 *Texto alternativo da imagem:* **converter html para pdf usando Aspose e Azure Blob**
 
 ## Conclusão

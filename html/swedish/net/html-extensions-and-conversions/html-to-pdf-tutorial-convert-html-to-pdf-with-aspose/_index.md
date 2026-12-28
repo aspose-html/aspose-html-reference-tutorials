@@ -170,8 +170,6 @@ class Program
 
 **Förväntat resultat:** En fil med namnet `output.pdf` som ligger bredvid `input.html`. Öppna den, så ser du en trogen PDF‑representation av originalsidan, komplett med allt JavaScript‑genererat innehåll.
 
-![HTML till PDF-handledningens resultatförhandsvisning](https://example.com/preview.png "HTML till PDF-handledning – renderat PDF-resultat")
-
 *Bild alt‑text:* **html to pdf tutorial** förhandsvisning som visar den renderade PDF‑sidan.
 
 ## Slutsats  

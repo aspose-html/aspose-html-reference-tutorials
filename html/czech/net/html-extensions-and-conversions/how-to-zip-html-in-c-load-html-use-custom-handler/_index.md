@@ -219,5 +219,3 @@ Probrali jsme **jak zipovat HTML** v C# od začátku do konce: načtení HTML so
 Další kroky? Zkuste komprimovat více stránek do jednoho archivu, nebo generovat PDF místo PNG pomocí PDF renderovacích možností knihovny. Můžete také prozkoumat šifrování ZIP nebo přidání manifest souboru pro verzování.
 
 Šťastné programování a užijte si jednoduchost balení webového obsahu pomocí C#!
-
-![Diagram ukazující tok od načtení HTML, aplikace vlastního handleru, zipování a vykreslení do PNG](https://example.com/placeholder.png "příklad diagramu zipování html")

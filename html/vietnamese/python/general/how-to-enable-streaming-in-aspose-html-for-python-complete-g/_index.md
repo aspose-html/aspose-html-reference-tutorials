@@ -44,8 +44,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua các bước chính xác để
 
 Nếu bạn đã có những thứ này, hãy bắt đầu.
 
-![Diagram showing streaming workflow – how to enable streaming in Aspose HTML Python example](https://example.com/placeholder.png "Sơ đồ mô tả quy trình streaming – cách bật streaming trong ví dụ Aspose HTML Python")
-
 ## Bước 1: Cài Đặt và Nhập Aspose.HTML
 
 Trước khi bất kỳ mã nào chạy, bạn cần thư viện. Mở terminal và gõ:

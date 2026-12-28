@@ -260,8 +260,6 @@ public class CssSelectorDemo {
 
 ## 🎨 نظرة بصرية عامة
 
-![Read HTML file Java – DOM extraction flowchart](https://example.com/images/read-html-java-diagram.png "Read HTML file Java – step-by-step flow")
-
 *Alt text:* **read html file java** flowchart showing load, query, and attribute extraction steps.
 
 ---

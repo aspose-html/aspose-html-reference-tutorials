@@ -305,8 +305,6 @@ A: 使用するスレッド数は設定次第です。一般的なベストプ�
 
 ---
 
-![固定スレッドプール java のイラスト](https://example.com/fixed-thread-pool-java.png "固定スレッドプール java")
-
 [固定スレッドプール java のイラスト](https://example.com/fixed-thread-pool-java.png "固定スレッドプール java")
 
 **最終更新日:** 2026-06-24  

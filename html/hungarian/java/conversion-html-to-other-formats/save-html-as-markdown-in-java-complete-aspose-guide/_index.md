@@ -259,8 +259,6 @@ Megmutattuk, **hogyan mentheted a HTML‑t Markdown‑ba** az Aspose.HTML for Ja
 
 Van egy ötleted, amit megosztanál? Írj egy megjegyzést, vagy forkold a példát a GitHub‑on, és nyiss egy pull request‑et. Boldog kódolást!
 
-![Diagram, amely bemutatja a HTML → Aspose.HTML → GitHub‑flavored Markdown folyamatot](https://example.com/diagram.png "HTML mentése Markdown munkafolyamat")
-
 ## Mit érdemes még tanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat, és alternatív megvalósítási megközelítéseket felfedezni saját projektjeidben.

@@ -49,8 +49,6 @@ url: /zh/java/conversion-html-to-various-image-formats/how-to-convert-svg-to-avi
 
 就这么简单。无需额外的本地依赖，也不需要命令行工具，仅需纯 Java。
 
-![如何将 SVG 转换为 AVIF 示例](https://example.com/placeholder.png "SVG 转 AVIF 转换过程示意图 – 如何将 SVG 转换为 AVIF")
-
 ## 第一步：设置项目并添加 Aspose.HTML
 
 首先，创建一个新的 Maven（或 Gradle）项目。将 Aspose.HTML 依赖添加到你的 **pom.xml** 中：

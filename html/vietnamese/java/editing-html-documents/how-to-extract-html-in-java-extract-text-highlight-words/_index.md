@@ -41,8 +41,6 @@ Yêu cầu? Chỉ cần một JDK mới (8 hoặc mới hơn) và thư viện 
 
 ---
 
-![how to extract html diagram](https://example.com/placeholder.png "how to extract html example")
-
 *Văn bản thay thế hình ảnh: ví dụ cách trích xuất html thể hiện quy trình từ tải lên đến lưu.*
 
 ## Cách Trích Xuất HTML – Tải Tài Liệu

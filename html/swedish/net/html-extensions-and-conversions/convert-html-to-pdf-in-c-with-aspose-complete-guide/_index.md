@@ -181,8 +181,6 @@ class Program
 
 När du kör programmet får du en vänlig bekräftelse och en `output.pdf`. Öppna PDF‑filen – lägg märke till den rena texten, släta grafik och trogna teckensnittsrendering. Det är resultatet av en väl‑tänkt **convert html to pdf**‑pipeline.
 
-![convert html to pdf example using Aspose](https://example.com/convert-html-to-pdf.png "convert html to pdf example using Aspose")
-
 *(Bildens alt‑text är medvetet satt till “convert html to pdf example using Aspose” för att uppfylla SEO‑krav.)*
 
 ## Vanliga frågor & fallgropar

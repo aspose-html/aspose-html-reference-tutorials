@@ -216,5 +216,3 @@ public class HtmlZipController : ControllerBase
 พร้อมก้าวต่อไปหรือยัง? ลองฝัง CSS และรูปภาพใน HTML ของคุณ, ทดลองโหลดทรัพยากรระยะไกล, หรือผสานกระบวนการนี้เข้าใน Azure Function ที่คืนค่า ZIP ตามคำขอ. Happy coding!
 
 --- 
-
-![การทำงานของตัวจัดการทรัพยากรแบบกำหนดเอง](https://example.com/placeholder-image.png "การทำงานของตัวจัดการทรัพยากรแบบกำหนดเอง")

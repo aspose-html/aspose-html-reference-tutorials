@@ -41,8 +41,6 @@ Kabar baiknya, Aspose.HTML membuat seluruh proses menjadi sangat mudah. Dalam tu
 
 Itu saja—tanpa browser eksternal, tanpa mesin rendering berat. Siap? Mari kita mulai.
 
-![contoh penggunaan aspose rendering](https://example.com/placeholder.png "contoh penggunaan aspose rendering")
-
 ## Langkah 1 – Instal Paket NuGet Aspose.HTML
 
 Langkah pertama. Buka terminal proyek Anda dan jalankan:

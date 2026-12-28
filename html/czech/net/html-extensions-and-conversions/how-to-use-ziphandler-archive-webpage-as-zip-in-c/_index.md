@@ -70,8 +70,6 @@ V tomto tutoriálu projdeme kompletním, spustitelným příkladem, který přes
 
 To je vše. Připravení? Pojďme na to.
 
-![Diagram ukazující, jak používat ZipHandler k archivaci webové stránky jako zip](https://example.com/ziphandler-diagram.png "Diagram ukazující, jak používat ZipHandler k archivaci webové stránky jako zip")
-
 ## Jak používat ZipHandler: Nastavení ZIP archivu
 
 Prvním krokem je vytvořit instanci `ZipHandler`. Považujte ji za „kontejner“, který přijme data, která do něj streamujete. Nastavíte ji na cestu k souboru, kde bude finální `.zip` umístěn.

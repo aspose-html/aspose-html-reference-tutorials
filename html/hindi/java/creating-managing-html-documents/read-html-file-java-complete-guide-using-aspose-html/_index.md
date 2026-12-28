@@ -262,8 +262,6 @@ public class CssSelectorDemo {
 
 ## 🎨 दृश्य अवलोकन
 
-![HTML फ़ाइल पढ़ें Java – DOM निष्कर्षण फ्लोचार्ट](https://example.com/images/read-html-java-diagram.png "HTML फ़ाइल पढ़ें Java – चरण-दर-चरण प्रवाह")
-
 *Alt text:* **HTML फ़ाइल पढ़ें Java** फ्लोचार्ट लोड, क्वेरी, और एट्रिब्यूट एक्सट्रैक्शन चरण दिखाता है।
 
 ---

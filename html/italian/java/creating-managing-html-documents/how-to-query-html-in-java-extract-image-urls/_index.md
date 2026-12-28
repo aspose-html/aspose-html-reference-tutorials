@@ -32,8 +32,6 @@ Ti sei mai chiesto **come interrogare HTML** in Java per estrarre tutte le immag
 
 Useremo Aspose.HTML per Java, ma i concetti—XPath, selettori CSS e iterazione su un `NodeList`—si applicano a qualsiasi libreria DOM. Alla fine di questa guida sarai a tuo agio con **come estrarre immagini**, saprai **come iterare su NodeList Java** e avrai a disposizione uno snippet di codice pronto da inserire nel tuo progetto.
 
-![Come interrogare HTML in Java esempio](https://example.com/placeholder.png "Come interrogare HTML in Java")
-
 ---
 
 ## Cosa imparerai

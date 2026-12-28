@@ -221,8 +221,6 @@ PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 
 Öppna PDF‑filen så ser du den renderade HTML‑koden exakt som du designade den.
 
-![Diagram som illustrerar flödet från HTML‑fil till PDF‑output i html to pdf‑handledningen](https://example.com/diagram.png "HTML till PDF‑handledningsdiagram")
-
 *Bildens alt‑text innehåller huvudnyckelordet, vilket uppfyller SEO.*
 
 ## Slutsats

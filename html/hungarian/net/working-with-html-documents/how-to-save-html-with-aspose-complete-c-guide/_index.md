@@ -231,8 +231,6 @@ Futtassa, és a teljes HTML‑csomagot a konzolra írja ki. Cserélje le az URL�
 
 ## Képi illusztráció
 
-![how to save html example](https://example.com/placeholder-image.png)
-
 *Alt text:* **how to save html example** – a memóriastreamet ábrázolja, amely HTML‑t és erőforrásokat tartalmaz.
 
 ---

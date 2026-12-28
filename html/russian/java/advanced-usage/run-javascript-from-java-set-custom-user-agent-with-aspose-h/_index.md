@@ -233,8 +233,6 @@ public class JsEngineFullDemo {
 
 ## ## Иллюстрация
 
-![Пример запуска JavaScript из Java с пользовательским user-agent](https://example.com/images/run-js-from-java.png "Пример запуска JavaScript из Java с пользовательским user-agent")
-
 *Диаграмма показывает поток: Java → Aspose.HTML `Window` → Выполнение JavaScript → Результат.*
 
 ---

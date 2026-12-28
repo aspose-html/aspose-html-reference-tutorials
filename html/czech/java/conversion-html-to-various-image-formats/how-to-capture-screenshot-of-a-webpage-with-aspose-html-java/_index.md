@@ -154,5 +154,3 @@ Nyní máte robustní, end‑to‑end řešení pro **how to capture screenshot*
 Neváhejte experimentovat: změňte DPI pro tiskové kvality, zaměňte PNG za JPEG, pokud záleží na velikosti souboru, nebo integrujte tento kód do CI pipeline pro automatizované UI regresní testování.
 
 Máte otázky ohledně **how to convert html** v jiných prostředích, nebo potřebujete pomoc s autentizačními triky? Zanechte komentář níže a šťastné programování!
-
-![jak zachytit screenshot webové stránky pomocí Aspose HTML Java](https://example.com/assets/screenshot-demo.png "jak zachytit screenshot webové stránky pomocí Aspose HTML Java")

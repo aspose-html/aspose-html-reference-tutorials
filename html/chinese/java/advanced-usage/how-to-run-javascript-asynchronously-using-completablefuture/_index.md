@@ -147,7 +147,6 @@ public class JsAsyncDemo {
 > **Why we call `get()`:** 在真实应用中你可能会在其他地方继续处理。这里阻塞仅为使示例自包含。
 
 ## 可视化概览
-![展示如何使用 CompletableFuture 异步运行 JavaScript 的示意图](https://example.com/diagram.png "如何运行 JavaScript – 异步流程")
 
 [展示如何使用 CompletableFuture 异步运行 JavaScript 的示意图](https://example.com/diagram.png "如何运行 JavaScript – 异步流程")
 

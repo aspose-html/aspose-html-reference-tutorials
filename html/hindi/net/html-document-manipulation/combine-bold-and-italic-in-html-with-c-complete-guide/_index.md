@@ -37,8 +37,6 @@ url: /hi/net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-c
 
 कोई अन्य निर्भरताएँ नहीं। यदि आपके पास पहले से प्रोजेक्ट है, तो बस NuGet पैकेज जोड़ें और आप तैयार हैं।
 
-![Screenshot showing combined bold and italic text in a browser – combine bold and italic](https://example.com/combine-bold-italic.png)
-
 *Image alt text: बोल्ड और इटैलिक को मिलाएँ*
 
 ## चरण 1: HTML स्निपेट लोड करें और एक Document बनाएं

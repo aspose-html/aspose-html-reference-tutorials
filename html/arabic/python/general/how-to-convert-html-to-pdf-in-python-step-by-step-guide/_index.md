@@ -75,8 +75,6 @@ url: /ar/python/general/how-to-convert-html-to-pdf-in-python-step-by-step-guide/
 
 ---
 
-![مثال على كيفية تحويل html إلى pdf في بايثون](https://example.com/convert-html-pdf.png "كيفية تحويل html إلى pdf في بايثون")
-
 ## الخطوة 1: تثبيت Aspose.HTML للبايثون
 
 أولاً، تحتاج إلى المكتبة نفسها. اسم الحزمة هو `aspose-html`. افتح الطرفية ونفّذ:

@@ -209,8 +209,6 @@ Próximos passos? Experimente diferentes formatos de página como **A4** ou um t
 
 Feliz codificação, e que seus PDFs sempre tenham exatamente a aparência que você pretende!
 
-![Como incorporar fontes na conversão PDF](https://example.com/images/embed-fonts.png "Como incorporar fontes na conversão PDF")
-
 ---
 
 **Última atualização:** 2026-04-12  

@@ -202,8 +202,6 @@ All SVG files have been extracted successfully.
 
 Παρακάτω είναι ένα γρήγορο διάγραμμα της ροής δεδομένων—from το αρχείο HTML πηγής στα μεμονωμένα αρχεία SVG στο δίσκο.
 
-![Extract SVG from HTML process diagram](https://example.com/diagram.png "Extract SVG from HTML workflow")
-
 *Alt text: Diagram showing how to extract SVG from HTML using Python and Aspose.HTML.*
 
 ## Επέκταση της Λύσης

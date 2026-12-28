@@ -57,8 +57,6 @@ A jó hír, hogy az Aspose.HTML for Java-val **HTML‑t PNG‑vé konvertálni**
 
 ## Hogyan állítsuk be a DPI-t HTML PNG konverzióhoz
 
-![Diagram showing DPI setting in code – how to set dpi when converting HTML to PNG](https://example.com/images/dpi-setting.png)
-
 Az **elsődleges lépés**, amely a kép élességét szabályozza, a `Resolution` tulajdonság az `ImageSaveOptions`‑ban. Az alábbiakban a folyamatot kisebb, könnyen emészthető lépésekre bontjuk.
 
 ### 1. lépés: Bemeneti és kimeneti útvonalak meghatározása (HTML PNG-re konvertálása)

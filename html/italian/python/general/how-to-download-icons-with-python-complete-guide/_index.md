@@ -49,8 +49,6 @@ In questo tutorial vedremo **come scaricare icone** da un file HTML usando Pytho
 
 Li hai? Ottimo—tuffiamoci.
 
-![Esempio di come scaricare icone](https://example.com/placeholder.png "esempio di come scaricare icone")
-
 ---
 
 ## Passo 1: Carica il documento HTML in Python  

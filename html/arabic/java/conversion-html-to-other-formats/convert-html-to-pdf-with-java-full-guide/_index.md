@@ -158,8 +158,6 @@ public class ConvertHtmlToPdfWithOptions {
 - النص والصور تظهر بوضوح بفضل إعداد DPI بقيمة 300.  
 - الهوامش متساوية على جميع الجوانب، ما يمنح المستند مظهرًا نظيفًا واحترافيًا.
 
-![convert html to pdf example output](https://example.com/convert-html-to-pdf.png "convert html to pdf example output")
-
 *الصورة أعلاه تُظهر مثالًا لملف PDF تم إنشاؤه بالكود—لاحظ الهوامش الموحدة والنتيجة الحادة.*
 
 ## أسئلة شائعة وحالات خاصة

@@ -263,8 +263,6 @@ Ahora dispones de una receta sólida, lista para producción, para **buscar elem
 
 ¿Tienes alguna variante que quieras compartir? ¡Deja un comentario abajo y feliz codificación!  
 
-![Script de Python que busca un elemento por id y cambia el título HTML](https://example.com/images/find-element-by-id.png "Script de Python que busca un elemento por id y cambia el título HTML")
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funcionalidades adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

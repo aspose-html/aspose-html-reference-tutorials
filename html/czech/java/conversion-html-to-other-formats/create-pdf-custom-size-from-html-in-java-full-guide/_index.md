@@ -184,8 +184,6 @@ Zkompilujte třídu, spusťte ji a otevřete `output.pdf`. Měli byste vidět HT
 ## Vizuální reference
 Níže je rychlý snímek vygenerovaného PDF (A5 portrét). Alt text úmyslně obsahuje hlavní klíčové slovo pro SEO účely.
 
-![Create PDF custom size example](https://example.com/images/create-pdf-custom-size.png "Create PDF custom size example")
-
 ## Shrnutí: co jsme dosáhli
 **Vytvořili jsme Java program, který převádí HTML na PDF**, explicitně **nastavuje vlastní velikost stránky** a **zvyšuje DPI** pro ostřejší výstup. Řešení je samostatné, používá pouze Aspose.HTML a lze jej vložit do libovolného Maven‑based projektu.
 

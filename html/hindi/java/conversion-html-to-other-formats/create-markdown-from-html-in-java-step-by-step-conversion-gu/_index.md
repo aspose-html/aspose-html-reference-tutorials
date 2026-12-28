@@ -42,8 +42,6 @@ url: /hi/java/conversion-html-to-other-formats/create-markdown-from-html-in-java
 
 ## Overview: Create markdown from html with Aspose.HTML
 
-![HTML से मार्कडाउन बनाने का आरेख](https://example.com/create-markdown-from-html.png "आरेख जो HTML इनपुट → Aspose.HTML कनवर्टर → मार्कडाउन आउटपुट दिखाता है")
-
 ऊपर की तस्वीर (alt text में मुख्य कीवर्ड शामिल है) प्रवाह को दर्शाती है:
 
 1. **HTML फ़ाइल पढ़ें** डिस्क से।

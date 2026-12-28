@@ -142,8 +142,6 @@ Console.WriteLine($"PDF successfully created at: {outputPath}");
 
 ### Αναμενόμενο Αποτέλεσμα
 
-![δημιουργία pdf από html παράδειγμα εξόδου](https://example.com/images/pdf-output.png "δημιουργία pdf από html παράδειγμα εξόδου")
-
 *Το στιγμιότυπο δείχνει το παραγόμενο PDF με τον τίτλο “Hello, Aspose!” αποδομένο οξυρά χάρη στο text hinting.*
 
 ## Συχνές Ερωτήσεις & Ακραίες Περιπτώσεις

@@ -235,8 +235,6 @@ class Program
 
 ## इमेज़ चित्रण
 
-![how to save html example](https://example.com/placeholder-image.png)
-
 *Alt text:* **HTML को सहेजने का उदाहरण** – मेमोरी स्ट्रीम में HTML + रिसोर्सेज को विज़ुअलाइज़ करता है।
 
 ---

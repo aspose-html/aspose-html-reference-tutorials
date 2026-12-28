@@ -114,8 +114,6 @@ Nakonec demonstrujeme **nastavení innerHTML pomocí JavaScriptu** spuštěním 
 
 ---
 
-![příklad vyhodnocení javascriptu v jave – ukazuje výstup v konzoli Java](https://example.com/images/eval-js-in-java.png)
-
 *Image alt text: příklad vyhodnocení javascriptu v jave – ukazuje výstup v konzoli Java*
 
 ## Běžné varianty a okrajové případy

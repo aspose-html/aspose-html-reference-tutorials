@@ -72,8 +72,6 @@ Na konci budete schopni odpovědět „jak převést html“ v jakémkoli Java p
 
 To je vše. Žádný Docker, žádný headless Chrome, žádná gymnastika s PDF‑boxem.
 
-![Snímek obrazovky vygenerovaného PDF z tutoriálu html to pdf tutorial](https://example.com/assets/html-to-pdf-result.png "náhled výsledku tutoriálu html to pdf")
-
 ## Krok 1 – Přidání Aspose.HTML do vašeho projektu
 
 Nejprve řekněte Maven, kde má načíst knihovny Aspose. Otevřete svůj `pom.xml` a vložte následující závislost do bloku `<dependencies>`:

@@ -202,8 +202,6 @@ Bạn sẽ thấy biểu tượng ✅ xuất hiện khi thao tác kết thúc.
 
 ## Tổng quan trực quan
 
-![htmlsaveoptions tutorial diagram](https://example.com/diagram.png "htmlsaveoptions tutorial")
-
 *Alt text:* **sơ đồ hướng dẫn htmlsaveoptions** – minh họa luồng từ việc tải một tệp HTML lớn, áp dụng xử lý tài nguyên, và thực hiện lưu dạng stream.
 
 ---

@@ -41,8 +41,6 @@ En este tutorial recorreremos un ejemplo completo y ejecutable que muestra cómo
 
 Eso es todo—sin servidores adicionales, sin navegadores sin cabeza, solo unas pocas líneas de Java limpio.
 
-![Ejemplo de agente de usuario personalizado](https://example.com/image.png "set custom user agent in Java sandbox")
-
 ## Paso 1: Configurar el sandbox – el lugar donde **set custom user agent**
 
 El sandbox es un entorno ligero y aislado que imita a un navegador. Primero creamos un objeto `SandboxOptions` y le indicamos el tamaño de pantalla y la cadena *User‑Agent* que deseamos.

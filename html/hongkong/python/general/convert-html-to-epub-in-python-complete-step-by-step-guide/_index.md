@@ -52,8 +52,6 @@ url: /zh-hant/python/general/convert-html-to-epub-in-python-complete-step-by-ste
 
 ---
 
-![Conversion pipeline diagram](https://example.com/images/convert-html-epub.png "Diagram showing convert html to epub workflow")
-
 ## 你將會建立的功能
 
 - **在 Python 中載入 HTML 檔案**，使用內建的 `pathlib` 與 `io` 模組。  

@@ -201,8 +201,6 @@ Simplemente accede a ellos como un diccionario: `header['class']` o `header['hre
 
 ## Resumen visual
 
-![ejemplo de cómo cargar html](https://example.com/placeholder-image.png "ejemplo de cómo cargar html")
-
 *Texto alternativo:* ejemplo de cómo cargar html – un diagrama que muestra el flujo desde la lectura del archivo hasta la extracción de texto.
 
 ## Recapitulación

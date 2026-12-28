@@ -41,8 +41,6 @@ Tin tốt là Aspose.HTML làm cho toàn bộ quá trình trở nên dễ dàng.
 
 Chỉ vậy—không cần trình duyệt bên ngoài, không cần engine render nặng. Sẵn sàng? Hãy bắt đầu.
 
-![how to use aspose rendering example](https://example.com/placeholder.png "how to use aspose rendering example")
-
 ## Bước 1 – Cài Đặt Gói NuGet Aspose.HTML
 
 Đầu tiên, mở terminal của dự án và chạy:

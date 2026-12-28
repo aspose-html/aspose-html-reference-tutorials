@@ -227,8 +227,6 @@ Giải quyết những vấn đề này từ sớm sẽ giúp bạn tránh vô s
 
 Sau khi chạy mẫu, mở `output.pdf` bằng bất kỳ trình xem PDF nào. Bạn sẽ thấy bản render trung thực của `input.html` — tiêu đề, đoạn văn, và hình ảnh (nếu có) đều được bố trí trên các trang A4. Kích thước file thường dao động từ 50 KB cho văn bản thuần tới vài trăm kilobyte cho các trang có nhiều hình ảnh.
 
-![tạo pdf từ html ví dụ đầu ra](https://example.com/assets/create-pdf-from-html.png "tạo pdf từ html ví dụ đầu ra")
-
 *Ảnh chụp màn hình trên cho thấy một trang HTML đơn giản được chuyển thành PDF sạch sẽ.*
 
 ## Tóm tắt & Tiếp theo

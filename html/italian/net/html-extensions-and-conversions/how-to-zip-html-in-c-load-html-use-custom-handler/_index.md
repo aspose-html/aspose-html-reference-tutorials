@@ -239,5 +239,3 @@ Abbiamo coperto **come comprimere HTML** in C# dall’inizio alla fine: caricame
 Prossimi passi? Prova a comprimere più pagine in un unico archivio, o genera PDF invece di PNG usando le opzioni di rendering PDF della libreria. Potresti anche esplorare la crittografia dello ZIP o l’aggiunta di un file manifesto per il versionamento.
 
 Buon coding e goditi la semplicità di impacchettare contenuti web con C#!
-
-![Diagramma che mostra il flusso dal caricamento dell'HTML, all'applicazione di un gestore personalizzato, alla compressione e al rendering in PNG](https://example.com/placeholder.png "diagramma di esempio su come comprimere HTML")

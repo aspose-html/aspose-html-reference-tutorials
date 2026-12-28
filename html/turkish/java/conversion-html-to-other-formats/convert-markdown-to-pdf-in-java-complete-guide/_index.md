@@ -201,8 +201,6 @@ Zaten bir HTML sayfanız varsa (belki bir web servisi tarafından oluşturulmuş
 
 ## Görsel Genel Bakış  
 
-![Markdown'tan PDF'e dönüşüm hattını gösteren akış diyagramı – markdown dosyası → HTML dizesi → PDF dosyası](https://example.com/markdown-to-pdf-flow.png)
-
 *Alt metin:* **convert markdown to pdf** işlem akış diyagramı
 
 *(Görsel örnek amaçlıdır; yayınlarken URL'yi gerçek bir diyagramla değiştirin.)*

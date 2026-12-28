@@ -188,8 +188,6 @@ Om du ser `false`, kontrollera konsolen för saknade typsnitt eller färgprofile
 
 ## Visuell översikt
 
-![java html to pdf conversion flowchart](https://example.com/java-html-to-pdf-flow.png "java html to pdf conversion diagram")
-
 Diagrammet ovan sammanfattar pipeline: **java html to pdf** → konfigurera `PdfSaveOptions` → kör `Converter` → valfri validering.
 
 ## Slutsats

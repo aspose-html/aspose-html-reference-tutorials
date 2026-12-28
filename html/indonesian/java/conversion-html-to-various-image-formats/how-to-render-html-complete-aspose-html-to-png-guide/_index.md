@@ -45,8 +45,6 @@ Di tutorial ini kami akan menjelaskan langkah‑langkah tepat untuk **convert HT
 
 Tidak ada pustaka native tambahan, tidak ada Chrome headless, hanya Aspose yang melakukan pekerjaan berat.
 
-![Diagram yang menggambarkan cara merender HTML ke PNG menggunakan Aspose HTML untuk Java](https://example.com/diagram.png "Diagram alur cara merender HTML ke PNG")
-
 *Teks alt gambar: Diagram yang menunjukkan cara merender HTML ke PNG menggunakan Aspose HTML untuk Java*
 
 ## Langkah 1 – Memuat Dokumen HTML (Cara merender HTML)

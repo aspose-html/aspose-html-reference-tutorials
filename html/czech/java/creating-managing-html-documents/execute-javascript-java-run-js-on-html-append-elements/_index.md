@@ -195,8 +195,6 @@ Pokud potřebujete výpočty layoutu CSS nebo skutečné vykreslení, stále bud
 
 ## Vizualizace
 
-![Execute JavaScript Java workflow diagram](https://example.com/execute-js-java.png "Execute JavaScript Java diagram showing document load → script engine → DOM modification → output")
-
 *Image alt text:* *execute javascript java diagram ilustrující kroky pro spuštění JavaScriptu na HTML a připojení elementu do těla.*
 
 ## Závěr

@@ -39,8 +39,6 @@ I den här handledningen går vi igenom ett komplett, körbart exempel som visar
 
 Det är allt—inga extra servrar, inga headless‑webbläsare, bara några rader ren Java.
 
-![Exempel på anpassad user agent](https://example.com/image.png "set custom user agent i Java sandbox")
-
 ## Steg 1: Konfigurera sandboxen – platsen där du **set custom user agent**
 
 Sandboxen är en lättviktig, isolerad miljö som efterliknar en webbläsare. Först skapar vi ett `SandboxOptions`‑objekt och anger vilken skärmstorlek och *User‑Agent*-sträng vi vill ha.

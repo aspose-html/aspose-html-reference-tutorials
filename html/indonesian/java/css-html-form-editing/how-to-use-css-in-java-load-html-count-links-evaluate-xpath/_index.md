@@ -260,8 +260,6 @@ Siap bereksperimen? Coba ganti selector CSS menjadi `section article[data-id]` a
 
 Jika Anda merasa panduan ini membantu, silakan bagikan, beri bintang pada repositori, atau tinggalkan komentar dengan kasus penggunaan Anda sendiri. Selamat coding!
 
-![diagram contoh cara menggunakan css](https://example.com/diagram.png "contoh cara menggunakan css")
-
 ---
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?

@@ -47,8 +47,6 @@ url: /ko/python/general/how-to-download-icons-with-python-complete-guide/
 
 준비됐나요? 좋습니다—시작해봅시다.
 
-![아이콘 다운로드 예시](https://example.com/placeholder.png "아이콘 다운로드 예시")
-
 ---
 
 ## 1단계: Python에서 HTML 문서 로드하기  

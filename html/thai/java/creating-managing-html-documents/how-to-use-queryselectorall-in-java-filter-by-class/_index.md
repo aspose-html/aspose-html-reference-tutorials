@@ -37,8 +37,6 @@ url: /th/java/creating-managing-html-documents/how-to-use-queryselectorall-in-ja
 
 ไม่จำเป็นต้องมีประสบการณ์กับ Aspose.HTML มาก่อน—เพียงการตั้งค่า Java พื้นฐานและไฟล์ HTML สำหรับทดสอบ  
 
-![how to use querySelectorAll in Java example](https://example.com/images/queryselectorall-java.png "how to use querySelectorAll in Java")
-
 ---
 
 ## สิ่งที่คุณต้องการ

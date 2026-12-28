@@ -150,8 +150,6 @@ public class JsExecution {
 
 A program futtatása egy PNG‑t eredményez, amely nagyjából így néz ki:
 
-![How to render html example screenshot](https://example.com/assets/render-html-example.png "how to render html screenshot")
-
 *Image alt text: “how to render html example screenshot”* – vegyük észre, hogy a fő kulcsszó megjelenik az alt attribútumban, ami SEO‑szempontból előnyös a képek esetén.
 
 ## Gyakori variációk és szélsőséges esetek

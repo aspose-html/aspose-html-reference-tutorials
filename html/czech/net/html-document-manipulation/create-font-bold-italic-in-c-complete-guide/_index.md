@@ -169,8 +169,6 @@ Co dál? Zkuste změnit rodinu fontu, experimentovat s `WebFontStyle.Underline` 
 
 Neváhejte upravit příklad, vložit jej do většího pipeline pro generování webu nebo sdílet vlastní úpravy v komentářích. Šťastné programování! 
 
-![Screenshot showing the bold‑italic Arial text created by the tutorial – create font bold italic example](https://example.com/images/create-font-bold-italic.png "create font bold italic example")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.

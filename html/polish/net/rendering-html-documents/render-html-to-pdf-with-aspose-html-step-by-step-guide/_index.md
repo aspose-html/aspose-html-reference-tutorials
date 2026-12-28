@@ -186,8 +186,6 @@ class FontStyleDemo
 
 Uruchomienie programu wygeneruje plik o nazwie `styled.pdf` na pulpicie. Po otwarciu powinien wyświetlić jedną stronę z tekstem **Hello, Aspose.HTML!** w 24 px kursywie Arial — dokładnie tak, jak określił CSS.
 
-![render html to pdf example](https://example.com/render-html-to-pdf.png "Screenshot of the generated PDF – render html to pdf")
-
 ---
 
 ## Najczęściej zadawane pytania i przypadki brzegowe

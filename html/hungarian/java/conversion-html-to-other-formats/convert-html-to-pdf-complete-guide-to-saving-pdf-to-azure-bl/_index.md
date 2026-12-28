@@ -160,8 +160,6 @@ Ha a méret nulla, ellenőrizd újra a forrás HTML útvonalát és a `PdfSaveOp
 
 ---
 
-![HTML konvertálása PDF‑re Aspose és Azure Blob használatával](https://example.com/images/convert-html-to-pdf-azure.png "HTML konvertálása PDF‑re Aspose és Azure Blob használatával")
-
 *Kép alternatív szöveg:* **HTML konvertálása PDF‑re Aspose és Azure Blob használatával**
 
 ---

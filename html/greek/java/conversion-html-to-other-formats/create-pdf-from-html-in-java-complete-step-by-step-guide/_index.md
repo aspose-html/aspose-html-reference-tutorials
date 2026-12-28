@@ -245,6 +245,4 @@ PDF created at C:/my-project/output.pdf
 
 --- 
 
-![Create PDF from HTML diagram](https://example.com/images/create-pdf-from-html.png "Διάγραμμα που απεικονίζει τη ροή μετατροπής HTML → PDF – δημιουργία pdf από html")
-
 *Image alt text: διάγραμμα δημιουργίας pdf από html*

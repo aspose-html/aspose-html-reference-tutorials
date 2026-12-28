@@ -130,8 +130,6 @@ Pokud stránka používá pro mobilní verzi tmavý header, výstup to odrazí �
 
 ## Vizualizace
 
-![Diagram ukazující, jak nastavení poměru pixelů zařízení, vlastní user agent a viewport spolupracují v sandboxu Aspose.HTML k simulaci mobilního zařízení](https://example.com/images/sandbox-diagram.png)
-
 *Alt text obrázku obsahuje hlavní klíčové slovo, což pomáhá jak vyhledávačům, tak čtečkám obrazovky.*
 
 ## Časté úskalí a jak se jim vyhnout

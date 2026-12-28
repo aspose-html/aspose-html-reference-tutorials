@@ -45,8 +45,6 @@ url: /ru/java/creating-managing-html-documents/convert-markdown-to-html-in-java-
 
 Никаких внешних сервисов, никаких веб‑API — только чистый Java. Если вы уже используете Maven, всё готово; иначе фрагмент для Gradle находится внизу руководства.
 
-![Convert markdown to html process diagram](https://example.com/markdown-to-html.png "Convert markdown to html")  
-
 *Текст изображения: Convert markdown to html process diagram*
 
 ## Шаг 1: Установите Aspose HTML for Java — движок, который **Convert Markdown to HTML**

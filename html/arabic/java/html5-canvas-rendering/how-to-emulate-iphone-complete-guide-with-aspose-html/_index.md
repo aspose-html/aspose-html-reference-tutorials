@@ -39,8 +39,6 @@ url: /ar/java/html5-canvas-rendering/how-to-emulate-iphone-complete-guide-with-a
 
 ---
 
-![how to emulate iphone screenshot](https://example.com/images/iphone-emulation.png "how to emulate iphone using Aspose.HTML sandbox")
-
 ## كيفية محاكاة iPhone باستخدام Aspose.HTML Sandbox
 
 أول شيء نحتاجه هو `Screen` يعكس أبعاد iPhone الفعلية *وكثافة بكسلاته*. هذا هو جوهر **كيفية محاكاة iPhone** بدقة.

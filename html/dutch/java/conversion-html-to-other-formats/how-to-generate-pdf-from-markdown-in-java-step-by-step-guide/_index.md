@@ -301,7 +301,6 @@ Probeer het, experimenteer met je eigen markdown‑varianten, en laat de gegener
 
 *Happy coding!*
 
-![how to generate pdf example](https://example.com/images/pdf-generation-diagram.png "Diagram showing markdown → HTML → PDF flow")
 [how to generate pdf example](https://example.com/images/pdf-generation-diagram.png "Diagram showing markdown → HTML → PDF flow")
 
 ## Veelgestelde vragen

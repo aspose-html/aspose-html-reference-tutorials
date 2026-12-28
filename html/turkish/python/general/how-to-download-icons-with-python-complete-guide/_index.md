@@ -48,8 +48,6 @@ Bu öğreticide, **ikonları nasıl indireceğinizi** bir HTML dosyasından saf�
 
 Hepsi hazır mı? Harika—hadi başlayalım.
 
-![How to download icons example](https://example.com/placeholder.png "how to download icons example")
-
 ---
 
 ## Step 1: Load the HTML Document in Python  

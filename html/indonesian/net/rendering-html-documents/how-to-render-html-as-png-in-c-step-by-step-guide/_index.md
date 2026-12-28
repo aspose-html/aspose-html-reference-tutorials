@@ -211,5 +211,3 @@ Jalankan program (`dotnet run`), lalu buka `C:\Temp\Images\output.png`. Jika sem
 Silakan ubah dimensi, coba snippet HTML berbeda, atau integrasikan potongan kode ini ke dalam API web yang menyajikan preview PNG secara dinamis. Langit adalah batasnya ketika Anda tahu **bagaimana cara merender HTML** secara programatis.
 
 ---
-
-![Contoh cara merender HTML menjadi PNG](https://example.com/placeholder.png "Cara merender HTML menjadi PNG – contoh output")

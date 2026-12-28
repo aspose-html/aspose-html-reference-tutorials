@@ -163,8 +163,6 @@ Jika jumlahnya nol, periksa kembali sintaks selector Anda dan konten HTML yang s
 
 ## Bonus: Gambaran Visual (Gambar)
 
-![diagram cara mengquery html yang menunjukkan load → CSS selector → ekstraksi XPath](https://example.com/images/query-html-diagram.png "diagram cara mengquery html")
-
 *Teks alt mencakup kata kunci utama, memenuhi SEO untuk gambar.*
 
 ## Kesimpulan

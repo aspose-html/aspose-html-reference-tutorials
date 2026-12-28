@@ -38,8 +38,6 @@ url: /hi/java/conversion-html-to-various-image-formats/convert-svg-to-webp-in-ja
 
 बस इतना ही—कोई अतिरिक्त इमेज प्रोसेसिंग टूल नहीं, कोई नेटिव बाइनरी कंपाइल करने की जरूरत नहीं। चलिए शुरू करते हैं।
 
-![convert svg to webp उदाहरण](https://example.com/placeholder.png "convert svg to webp उदाहरण")
-
 *ऊपर की छवि एक सामान्य SVG → WebP रूपांतरण पाइपलाइन को दर्शाती है।*
 
 ## चरण 1: अपने बिल्ड में Aspose.HTML जोड़ें

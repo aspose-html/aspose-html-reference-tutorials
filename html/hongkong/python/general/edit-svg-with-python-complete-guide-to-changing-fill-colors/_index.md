@@ -222,8 +222,6 @@ for svg_file in svg_folder.glob("*.svg"):
 
 歡迎自行實驗、分享成果，或在留言區提出問題。祝編程愉快，盡情玩轉程式化的彩色 SVG 世界！
 
-![Edit SVG with Python example](https://example.com/placeholder-image.png "Edit SVG with Python example")
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能進一步深化你所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索不同的實作方式。

@@ -252,7 +252,6 @@ pdfSaveOptions.setCustomPageSize(612, 792); // 8.5" x 11" (Letter)
 
 ## ملخص بصري
 
-![مثال تحويل html إلى pdf](https://example.com/images/convert-html-to-pdf.png "مثال تحويل html إلى pdf")
 [مثال تحويل html إلى pdf](https://example.com/images/convert-html-to-pdf.png "مثال تحويل html إلى pdf")
 
 *الصورة تُظهر عرضًا جنبًا إلى جنب للـ HTML الأصلي والـ PDF المُولَّد.*

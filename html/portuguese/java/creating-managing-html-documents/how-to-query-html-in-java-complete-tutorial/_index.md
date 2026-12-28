@@ -53,8 +53,6 @@ Aspose.HTML oferece uma **API única e bem documentada** que suporta tanto selet
 - **Contar elementos java** programaticamente.  
 - Dicas, armadilhas e variações para cenários do mundo real.
 
-![how to query html example](https://example.com/images/query-html.png "Screenshot showing how to query html with Java")
-
 ## Como Consultar HTML – Carregando o Documento
 
 Antes de fazer qualquer pergunta, você precisa de um objeto de documento para interrogar. A classe `HTMLDocument` da Aspose.HTML faz o trabalho pesado.

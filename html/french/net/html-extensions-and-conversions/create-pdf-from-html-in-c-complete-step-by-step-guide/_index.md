@@ -129,8 +129,6 @@ Ouvrez le fichier dans n'importe quel lecteur PDF—Adobe Reader, Foxit, ou mêm
 
 ## Aperçu visuel
 
-![Diagramme montrant le flux de création de PDF à partir de HTML – charger le HTML, configurer le rendu, enregistrer en PDF](https://example.com/images/pdf-from-html-workflow.png)
-
 *Texte alternatif :* **diagramme du flux de création de PDF à partir de HTML**
 
 ## Conclusion

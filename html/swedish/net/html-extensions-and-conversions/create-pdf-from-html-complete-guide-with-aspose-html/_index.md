@@ -147,8 +147,6 @@ namespace AsposeHtmlToPdfDemo
 - **Visuell:** En enkelsidig PDF som innehåller en rubrik och ett stycke. Stycke‑texten visas skarp, utan anti‑alias‑suddighet.  
 - **Konsolutdata:** `PDF successfully created at: output/hinted.pdf`
 
-![Skapa PDF från HTML exempel](https://example.com/images/create-pdf-from-html.png "Skapa PDF från HTML – renderat resultat")
-
 *Bildens alt‑text:* **skapa pdf från html exempel** – visar den renderade PDF‑en med hinted‑text.
 
 ## Förbättra PDF‑textkvalitet – Varför hinting hjälper

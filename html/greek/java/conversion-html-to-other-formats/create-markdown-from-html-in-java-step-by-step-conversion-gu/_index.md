@@ -47,8 +47,6 @@ url: /el/java/conversion-html-to-other-formats/create-markdown-from-html-in-java
 
 ## Επισκόπηση: Δημιουργία markdown από html με Aspose.HTML
 
-![Create markdown from html diagram](https://example.com/create-markdown-from-html.png "Diagram showing HTML input → Aspose.HTML converter → Markdown output")
-
 Η εικόνα παραπάνω (alt text includes the primary keyword) απεικονίζει τη ροή:
 
 1. **Ανάγνωση του αρχείου HTML** από το δίσκο.

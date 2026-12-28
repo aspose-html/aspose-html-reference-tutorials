@@ -190,8 +190,6 @@ Chạy script, chỉ định `INPUT` tới bất kỳ tệp HTML phức tạp n�
 
 Dưới đây là một sơ đồ nhanh minh họa luồng—từ việc tải tài liệu, qua xử lý tài nguyên, đến lưu kết quả đã cắt bớt.
 
-![ví dụ cách sử dụng saveoptions](https://example.com/placeholder.png "Sơ đồ minh họa cách sử dụng SaveOptions để cắt bớt các trang HTML")
-
 *Văn bản thay thế:* **ví dụ cách sử dụng saveoptions** – hiển thị quy trình ba bước: tải, cấu hình và lưu tài liệu HTML.
 
 ---

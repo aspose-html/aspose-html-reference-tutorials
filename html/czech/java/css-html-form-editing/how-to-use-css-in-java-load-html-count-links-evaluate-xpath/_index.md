@@ -257,8 +257,6 @@ Jste připraveni experimentovat? Zkuste vyměnit CSS selektor za `section articl
 
 Pokud vám tento průvodce přišel užitečný, klidně ho sdílejte, dejte hvězdičku repozitáři nebo zanechte komentář s vašimi vlastními případy použití. Šťastné kódování!
 
-![diagram příkladu použití css](https://example.com/diagram.png "diagram příkladu použití css")
-
 ---
 
 ## Co byste se měli naučit dál?

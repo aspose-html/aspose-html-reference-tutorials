@@ -167,8 +167,6 @@ foreach (var file in htmlFiles)
 
 ---
 
-![مخطط يوضح التدفق من ملف HTML → محرك عرض Aspose.HTML → مخرج PNG](https://example.com/placeholder.png "مخطط سير عمل إنشاء PNG من HTML")
-
 *نص بديل للصورة:* **مخطط سير عمل إنشاء PNG من HTML**
 
 ---

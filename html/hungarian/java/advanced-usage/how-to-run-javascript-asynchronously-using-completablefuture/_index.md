@@ -151,7 +151,6 @@ Most csatolunk egy visszahívást a `thenAccept`‑tel, hogy kiírjuk az eredmé
 > **Miért hívjuk a `get()`‑et:** Egy valódi alkalmazásban valószínűleg máshol folytatnád a feldolgozást. Itt blokkolunk, hogy a példát önállóan működőképesen tartsuk.
 
 ## Vizuális áttekintés
-![Diagram, amely bemutatja a JavaScript aszinkron futtatását CompletableFuture-val](https://example.com/diagram.png "JavaScript futtatása – Aszinkron folyamat")
 
 [Diagram, amely bemutatja a JavaScript aszinkron futtatását CompletableFuture-val](https://example.com/diagram.png "JavaScript futtatása – Aszinkron folyamat")
 

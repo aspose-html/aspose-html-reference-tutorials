@@ -35,8 +35,6 @@ HTMLドキュメントから特定の要素を取得する必要があるとき�
 
 Aspose.HTML の事前知識は不要です—基本的な Java 環境とテスト用の HTML ファイルがあれば始められます。
 
-![JavaでquerySelectorAllを使用する例](https://example.com/images/queryselectorall-java.png "JavaでquerySelectorAllを使用する例")
-
 ---
 
 ## 必要なもの

@@ -47,8 +47,6 @@ url: /zh-hant/java/conversion-html-to-other-formats/java-thread-pool-tutorial-co
 
 就這樣。無需額外伺服器，亦不需要 Docker 雜技。只要純粹的 Java 與穩固的 **java thread pool tutorial** 基礎。
 
-![java thread pool tutorial 圖示](https://example.com/thread-pool-diagram.png "java thread pool tutorial – 平行轉換流程的視覺概覽")
-
 *Alt text: 圖示說明一個處理多個 HTML 檔案同時執行的 java thread pool tutorial。*
 
 ## Step 1 – 列出要轉換的 HTML 檔案  

@@ -44,8 +44,6 @@ Je ziet waarom een **aangepaste resourcehandler** vaak de meest flexibele keuze 
 
 ---
 
-![Diagram dat het proces van HTML naar ZIP converteren toont](https://example.com/convert-html-to-zip-diagram.png "HTML naar ZIP converteren")
-
 *De bovenstaande illustratie visualiseert de stroom van een in‑memory HTML‑document naar een ZIP‑bestand op schijf.*
 
 ---

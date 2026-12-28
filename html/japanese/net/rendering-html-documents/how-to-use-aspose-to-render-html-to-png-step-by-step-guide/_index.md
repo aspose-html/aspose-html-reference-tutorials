@@ -40,8 +40,6 @@ url: /ja/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-st
 
 以上です—外部ブラウザや重厚なレンダリングエンジンは不要です。準備はいいですか？さっそく始めましょう。
 
-![Aspose のレンダリング例の使い方](https://example.com/placeholder.png "Aspose のレンダリング例の使い方")
-
 ## ステップ 1 – Aspose.HTML NuGet パッケージのインストール
 
 まず最初に、プロジェクトのターミナルを開いて以下を実行します:

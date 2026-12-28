@@ -72,8 +72,6 @@ Dans ce guide, nous allons parcourir la création d'un **custom resource handler
 
 C’est tout. Aucun service supplémentaire, aucun navigateur sans tête, juste du code .NET pur.
 
-![Gestionnaire de ressources personnalisé enregistrant les ressources rendues](https://example.com/assets/custom-resource-handler.png "gestionnaire de ressources personnalisé")
-
 ## Étape 1 : Créer un **Custom Resource Handler**
 
 La première chose dont vous avez besoin est une classe qui hérite de `ResourceHandler`. C’est ici que la magie opère : chaque image, fichier CSS ou police que le renderer demande est acheminé via votre gestionnaire, et vous décidez où l’enregistrer.

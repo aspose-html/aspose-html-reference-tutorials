@@ -262,8 +262,6 @@ Jika Anda memiliki anggaran ketat, pustaka open‑source **JSoup** juga dapat me
 
 ## 🎨 Ikhtisar Visual
 
-![Read HTML file Java – Diagram ekstraksi DOM](https://example.com/images/read-html-java-diagram.png "Read HTML file Java – alur langkah demi langkah")
-
 *Teks Alt:* **read html file java** diagram alur yang menunjukkan langkah memuat, menanyakan, dan mengekstrak atribut.
 
 ---

@@ -160,8 +160,6 @@ Ist die Größe null, überprüfen Sie den Pfad des Quell‑HTMLs und die `PdfSa
 
 ---
 
-![convert html to pdf using Aspose and Azure Blob](https://example.com/images/convert-html-to-pdf-azure.png "convert html to pdf using Aspose and Azure Blob")
-
 *Bild‑Alt‑Text:* **convert html to pdf using Aspose and Azure Blob**
 
 ---

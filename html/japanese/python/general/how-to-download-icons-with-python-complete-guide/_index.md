@@ -50,8 +50,6 @@ In this tutorial we'll walk through **how to download icons** from an HTML file 
 
 揃いましたか？素晴らしい—それでは始めましょう。
 
-![How to download icons example](https://example.com/placeholder.png "how to download icons example")
-
 ---
 
 ## ステップ 1: PythonでHTMLドキュメントを読み込む  

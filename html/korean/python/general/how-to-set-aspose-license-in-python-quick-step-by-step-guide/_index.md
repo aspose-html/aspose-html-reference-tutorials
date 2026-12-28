@@ -191,8 +191,6 @@ apply_license_from_env()
 
 ---
 
-![Python에서 Aspose 라이선스를 적용하는 흐름을 보여주는 다이어그램 – how to set aspose license](https://example.com/images/aspose-license-flow.png "Python에서 Aspose 라이선스 설정 예시")
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.

@@ -189,8 +189,6 @@ A: Sử dụng `PdfConversionOptions.setPdfACompliance(PdfACompliance.PdfA_1b)` 
 
 ## Tổng quan trực quan
 
-![sơ đồ ví dụ cách nén pdf](https://example.com/images/compress-pdf-diagram.png "Sơ đồ minh họa quy trình chuyển đổi từ HTML → Sandbox (màn hình tùy chỉnh) → tùy chọn PDF (nén) → PDF đầu ra")
-
 *Văn bản thay thế bao gồm từ khóa chính để đáp ứng yêu cầu SEO.*
 
 ## Kết luận

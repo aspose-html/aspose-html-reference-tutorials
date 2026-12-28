@@ -63,8 +63,6 @@ url: /ru/python/general/how-to-extract-icons-from-html-with-python-complete-guid
 
 ---
 
-![Скриншот, показывающий скрипт Python, извлекающий иконки – how to extract icons](https://example.com/images/extract-icons-python.png "how to extract icons")
-
 *Текст alt изображения: "how to extract icons using a Python script"*
 
 ## Предварительные требования

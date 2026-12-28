@@ -117,8 +117,6 @@ Success: PDF generated at /full/path/YOUR_DIRECTORY/output.pdf
 
 Buka `output.pdf` dengan penampil PDF apa pun. Dokumen tersebut harus terlihat identik dengan halaman HTML asli, termasuk font, gambar, dan gaya CSS dasar.
 
-![Generated PDF preview](https://example.com/images/pdf-preview.png "Tangkapan layar PDF yang dihasilkan dari HTML menggunakan Python"){: .center-image alt="Tangkapan layar PDF yang dihasilkan dari file HTML menggunakan Python"}
-
 ## Langkah 4: Menyesuaikan konversi (opsional)
 
 Tutorial **html to pdf** dasar mencakup konversi satu‑ke‑satu, tetapi skenario dunia nyata sering memerlukan penyesuaian:

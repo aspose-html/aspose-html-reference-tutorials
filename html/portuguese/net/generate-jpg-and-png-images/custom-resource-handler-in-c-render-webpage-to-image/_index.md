@@ -71,8 +71,6 @@ Neste guia vamos percorrer a criação de um **manipulador de recurso personaliz
 
 É isso. Sem serviços extras, sem navegadores headless, apenas código puro .NET.
 
-![Custom resource handler saving rendered resources](https://example.com/assets/custom-resource-handler.png "custom resource handler")
-
 ## Etapa 1: Construir um **Manipulador de Recurso Personalizado**
 
 A primeira coisa que você precisa é uma classe que herde de `ResourceHandler`. É aqui que a mágica acontece: cada imagem, arquivo CSS ou fonte que o renderizador solicitar passa pelo seu manipulador, e você decide onde gravá‑los.

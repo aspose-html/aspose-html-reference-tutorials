@@ -98,8 +98,6 @@ public class SvgHighRes {
 
 ### Görsel Önizleme
 
-![SVG'den PNG'ye Dönüştürürken DPI Nasıl Ayarlanır](https://example.com/placeholder.png "SVG'den PNG'ye Dönüştürürken DPI Nasıl Ayarlanır")
-
 *Yukarıdaki görsel, düşük‑DPI PNG (sol) ile 300 dpi çıktısı (sağ) arasındaki farkı göstermektedir.*
 
 ## Adım 3: SVG'yi PNG'ye Dönüştür – Tek Satır

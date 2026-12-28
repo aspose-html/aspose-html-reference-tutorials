@@ -40,8 +40,6 @@ In diesem Tutorial gehen wir Schritt für Schritt durch ein vollständiges, ausf
 
 Das war’s – keine zusätzlichen Server, keine Headless‑Browser, nur ein paar Zeilen sauberen Java‑Codes.
 
-![Beispiel für benutzerdefinierten User‑Agent](https://example.com/image.png "benutzerdefinierter User‑Agent in Java Sandbox")
-
 ## Schritt 1: Sandbox konfigurieren – der Ort, an dem Sie **benutzerdefinierten User‑Agent setzen**
 
 Die Sandbox ist eine leichte, isolierte Umgebung, die einen Browser nachahmt. Zuerst erstellen wir ein `SandboxOptions`‑Objekt und geben ihm die gewünschte Bildschirmgröße und den *User‑Agent*-String.

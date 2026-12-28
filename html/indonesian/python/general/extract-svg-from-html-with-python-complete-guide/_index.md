@@ -200,8 +200,6 @@ Anda sekarang dapat membuka salah satu file `.svg` yang dihasilkan di Inkscape, 
 
 Berikut diagram singkat alur data—dari file HTML sumber ke file SVG individual di disk.
 
-![Diagram yang menunjukkan cara mengekstrak SVG dari HTML menggunakan Python dan Aspose.HTML.](https://example.com/diagram.png "Extract SVG from HTML workflow")
-
 *Teks alternatif: Diagram yang menunjukkan cara mengekstrak SVG dari HTML menggunakan Python dan Aspose.HTML.*
 
 ## Memperluas Solusi

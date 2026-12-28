@@ -185,8 +185,6 @@ Is PDF/A‑2u compliant? true
 
 ## Görsel Genel Bakış
 
-![java html to pdf dönüşüm akış şeması](https://example.com/java-html-to-pdf-flow.png "java html to pdf dönüşüm diyagramı")
-
 Yukarıdaki diyagram, akış hattını özetler: **java html to pdf** → `PdfSaveOptions` yapılandır → `Converter` çalıştır → opsiyonel doğrulama.
 
 ## Sonuç

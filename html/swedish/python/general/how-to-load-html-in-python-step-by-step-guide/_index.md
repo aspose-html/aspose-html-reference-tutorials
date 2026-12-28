@@ -200,8 +200,6 @@ Byt ut fil‑läsningslogiken mot `requests.get(url).text`. Kom ihåg att instal
 
 ## Visuell sammanfattning
 
-![exempel på hur man laddar html](https://example.com/placeholder-image.png "exempel på hur man laddar html")
-
 *Alt‑text:* exempel på hur man laddar html – ett diagram som visar flödet från filinläsning till textutdrag.
 
 ## Sammanfattning

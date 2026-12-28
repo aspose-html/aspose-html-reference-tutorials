@@ -150,8 +150,6 @@ public class JsExecution {
 
 Het uitvoeren van het programma levert een PNG op die er ongeveer zo uitziet:
 
-![Voorbeeldscreenshot van HTML renderen](https://example.com/assets/render-html-example.png "screenshot van HTML renderen")
-
 *Afbeeldings‑alt‑tekst: “voorbeeldscreenshot van HTML renderen”* – let op dat het primaire zoekwoord in het alt‑attribuut voorkomt, wat SEO voor afbeeldingen bevordert.
 
 ## Veelvoorkomende Variaties & Randgevallen

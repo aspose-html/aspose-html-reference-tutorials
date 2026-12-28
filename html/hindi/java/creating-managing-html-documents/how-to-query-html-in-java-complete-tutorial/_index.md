@@ -52,8 +52,6 @@ Aspose.HTML एक **single, well‑documented API** प्रदान कर�
 - **Count elements java** प्रोग्रामेटिकली।  
 - टिप्स, pitfalls, और variations वास्तविक‑दुनिया के परिदृश्यों के लिए।
 
-![how to query html example](https://example.com/images/query-html.png "Screenshot showing how to query html with Java")
-
 ## HTML क्वेरी कैसे करें – दस्तावेज़ लोड करना
 
 कोई भी प्रश्न पूछने से पहले, आपको एक दस्तावेज़ ऑब्जेक्ट चाहिए जिसे आप क्वेरी कर सकें। Aspose.HTML का `HTMLDocument` क्लास यह काम करता है।

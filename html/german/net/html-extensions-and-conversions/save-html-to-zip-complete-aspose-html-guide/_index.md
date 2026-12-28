@@ -67,8 +67,6 @@ In diesem Tutorial gehen wir Schritt für Schritt durch ein vollständiges, ausf
 
 ---
 
-![Diagramm, das den Ablauf des Speicherns von HTML in ein ZIP zeigt](https://example.com/images/save-html-to-zip-diagram.png "Beispieldiagramm zum Speichern von HTML in ZIP")
-
 ## HTML in ZIP speichern – Schritt‑für‑Schritt‑Übersicht
 
 Unten finden Sie den groben Plan. Jeder Punkt entspricht einem späteren H2‑Abschnitt.

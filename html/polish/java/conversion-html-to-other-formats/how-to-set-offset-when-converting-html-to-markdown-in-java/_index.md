@@ -46,8 +46,6 @@ Jeśli już masz te elementy, świetnie — przejdźmy dalej. Jeśli nie, dodaj 
 
 > **Pro tip:** Aspose oferuje darmową licencję próbną; później możesz zamienić klucz komercyjny bez zmiany kodu.
 
-![Jak ustawić offset w konwersji HTML na Markdown](https://example.com/placeholder-image.png "jak ustawić offset")
-
 ## Jak ustawić offset w procesie konwersji
 
 **Podstawowe** miejsce, w którym kontrolujesz poziomy nagłówków, to obiekt `MarkdownSaveOptions`. Jego metoda `setHeadingLevelOffset(int)` pozwala przesunąć każdy nagłówek w górę lub w dół o określoną wartość. Chcesz, aby wszystkie znaczniki `<h1>` stały się `##` w Markdown? Przekaż `1` jako offset.

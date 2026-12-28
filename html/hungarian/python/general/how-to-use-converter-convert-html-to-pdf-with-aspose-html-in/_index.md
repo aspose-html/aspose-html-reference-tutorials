@@ -175,8 +175,6 @@ for html_file in source_dir.glob("*.html"):
 
 ## Kép: Hogyan használjuk a konvertert diagram
 
-![how to use converter example diagram](https://example.com/images/how-to-use-converter.png "how to use converter")
-
 *Alt text:* **how to use converter** – vizuális folyamat a HTML betöltésétől a PDF mentéséig.
 
 ## Gyakori kérdések megválaszolva

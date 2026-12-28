@@ -230,8 +230,6 @@ Conversion.convert(htmlPath, pdfPath, options);
 
 ## Visual Overview
 
-![Diagram showing HTML files → ThreadPool → Aspose Conversion → PDF files](https://example.com/diagram.png "create pdf from html workflow")
-
 *Image alt text:* **HTML फ़ाइलें → थ्रेडपूल → Aspose कन्वर्ज़न → PDF फ़ाइलें दिखाने वाला आरेख**
 
 ---

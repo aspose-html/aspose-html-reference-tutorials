@@ -37,8 +37,6 @@ V tomto tutoriálu projdeme celý proces: načtení malého HTML fragmentu, **ú
 
 Žádné další závislosti. Pokud už máte projekt, stačí přidat NuGet balíček a můžete začít.
 
-![Screenshot showing combined bold and italic text in a browser – combine bold and italic](https://example.com/combine-bold-italic.png)
-
 *Alternativní text obrázku: kombinace tučného a kurzívního*
 
 ## Krok 1: Načtení HTML úryvku a vytvoření dokumentu

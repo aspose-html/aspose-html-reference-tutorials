@@ -45,8 +45,6 @@ En este tutorial recorreremos los pasos exactos para **convertir HTML a PNG**, *
 
 Sin bibliotecas nativas adicionales, sin Chrome headless, solo Aspose haciendo el trabajo pesado.
 
-![Diagram that shows how to render HTML to PNG using Aspose HTML for Java](https://example.com/diagram.png "Diagram of how to render HTML to PNG flowchart")
-
 *Texto alternativo de la imagen: Diagrama que muestra cómo renderizar HTML a PNG usando Aspose HTML para Java*
 
 ## Paso 1 – Cargar el documento HTML (Cómo renderizar HTML)

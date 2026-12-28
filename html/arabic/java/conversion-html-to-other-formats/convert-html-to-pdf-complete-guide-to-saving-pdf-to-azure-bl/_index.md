@@ -158,7 +158,6 @@ System.out.println("PDF size: " + pdfBlob.getProperties().getBlobSize() + " byte
 
 ---
 
-![convert html to pdf using Aspose and Azure Blob](https://example.com/images/convert-html-to-pdf-azure.png "convert html to pdf using Aspose and Azure Blob")
 *نص بديل للصورة:* **تحويل html إلى pdf باستخدام Aspose و Azure Blob**
 
 ---

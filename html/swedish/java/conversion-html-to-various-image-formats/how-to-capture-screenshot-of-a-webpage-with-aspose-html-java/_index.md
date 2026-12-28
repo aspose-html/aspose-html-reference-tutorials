@@ -155,5 +155,3 @@ Du har nu en solid, end‑to‑end‑lösning för **how to capture screenshot**
 Känn dig fri att experimentera: ändra DPI för tryckkvalitet, byt PNG mot JPEG om filstorleken spelar roll, eller integrera koden i en CI‑pipeline för automatiserad UI‑regressionstestning.  
 
 Har du frågor om **how to convert html** i andra miljöer, eller behöver hjälp med autentiseringsknep? Lämna en kommentar nedan, och lycka till med kodandet!  
-
-![hur man tar en skärmdump av en webbsida med Aspose HTML Java](https://example.com/assets/screenshot-demo.png "hur man tar en skärmdump av en webbsida med Aspose HTML Java")

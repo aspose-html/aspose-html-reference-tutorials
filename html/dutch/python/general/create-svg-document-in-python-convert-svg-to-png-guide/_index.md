@@ -197,8 +197,6 @@ Vervolgens kun je meer geavanceerde functies verkennen, zoals het toevoegen van 
 
 Heb je een eigenzinnige SVG waar je mee worstelt? Laat een reactie achter, en we lossen het samen op. Veel plezier met coderen, en geniet van het omzetten van die vectoren naar scherpe PNG's! 
 
-![Diagram dat workflow voor create SVG document toont](https://example.com/images/svg-to-png-workflow.png "Diagram dat workflow voor create SVG document toont")
-
 ## Wat kun je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.

@@ -37,8 +37,6 @@ Dalam tutorial ini kita akan melangkah melalui seluruh proses: memuat fragmen HT
 
 Tidak ada dependensi lain. Jika Anda sudah memiliki proyek, cukup tambahkan paket NuGet dan Anda siap melanjutkan.
 
-![Screenshot showing combined bold and italic text in a browser – combine bold and italic](https://example.com/combine-bold-italic.png)
-
 *Teks alt gambar: Tangkapan layar yang menampilkan teks tebal dan miring gabungan di browser – combine bold and italic*
 
 ## Langkah 1: Muat Potongan HTML dan Buat Dokumen

@@ -182,8 +182,6 @@ class Program
 
 इस प्रोग्राम को चलाने पर एक मित्रवत पुष्टि प्रिंट होगी और आपके पास `output.pdf` रहेगा। PDF खोलें—साफ़ टेक्स्ट, स्मूद ग्राफ़िक्स, और सटीक फ़ॉन्ट रेंडरिंग देखें। यही एक अच्छी तरह ट्यून किए गए **convert html to pdf** पाइपलाइन का परिणाम है।
 
-![convert html to pdf उदाहरण Aspose द्वारा](https://example.com/convert-html-to-pdf.png "convert html to pdf उदाहरण Aspose द्वारा")
-
 *(इमेज का alt टेक्स्ट जानबूझकर “convert html to pdf example using Aspose” सेट किया गया है ताकि SEO आवश्यकताओं को पूरा किया जा सके।)*
 
 ## सामान्य प्रश्न और गड़बड़ियां

@@ -69,8 +69,6 @@ In deze tutorial lopen we een compleet, uitvoerbaar voorbeeld door dat precies l
 
 Dat is alles. Klaar? Laten we beginnen.
 
-![Diagram dat laat zien hoe ZipHandler te gebruiken om een webpagina als zip te archiveren](https://example.com/ziphandler-diagram.png "Diagram dat laat zien hoe ZipHandler te gebruiken om een webpagina als zip te archiveren")
-
 ## Hoe ZipHandler te gebruiken: Het ZIP‑archief instellen
 
 Het eerste wat je moet doen is een instantie van `ZipHandler` maken. Beschouw het als de “container” die de gegevens ontvangt die je ernaar streamt. Je wijst het naar een bestandspad waar de uiteindelijke `.zip` moet komen te staan.

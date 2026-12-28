@@ -172,8 +172,6 @@ Markdown sam w sobie nie przenosi CSS, ale Aspose może osadzić style inline ja
 
 ## Przegląd wizualny
 
-![how to use aspose conversion flow diagram](https://example.com/images/aspose-html-to-md.png "how to use aspose conversion flow")
-
 *Tekst alternatywny obrazu zawiera główne słowo kluczowe, spełniając wymagania SEO.*
 
 ---

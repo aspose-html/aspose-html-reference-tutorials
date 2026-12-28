@@ -61,7 +61,6 @@ url: /el/python/general/how-to-extract-icons-from-html-with-python-complete-guid
 
 Δεν απαιτούνται εξωτερικές υπηρεσίες—μόνο η τυπική βιβλιοθήκη και το δημοφιλές πακέτο **BeautifulSoup**.
 
-![Screenshot showing Python script extracting icons – how to extract icons](https://example.com/images/extract-icons-python.png "how to extract icons")
 *Κείμενο alt εικόνας: "πώς να εξάγετε εικονίδια χρησιμοποιώντας ένα script Python"*
 
 ## Προαπαιτούμενα

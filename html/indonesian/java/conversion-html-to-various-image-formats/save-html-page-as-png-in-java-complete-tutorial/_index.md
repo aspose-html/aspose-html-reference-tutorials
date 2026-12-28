@@ -221,5 +221,3 @@ Dalam tutorial ini kami menunjukkan **cara menyimpan halaman HTML sebagai PNG** 
 - Menjelajahi format ekspor lain seperti JPEG atau PDF dengan mengganti `SaveFormat.PNG` menjadi `SaveFormat.JPEG` atau `SaveFormat.PDF`.
 
 Silakan modifikasi kode, bagikan hasil Anda, atau ajukan pertanyaan di kolom komentar. Selamat merender!  
-
-![Screenshot of rendered HTML saved as PNG](https://example.com/placeholder.png "save html page as png example")

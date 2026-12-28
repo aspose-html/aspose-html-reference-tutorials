@@ -142,8 +142,6 @@ Nos bastidores, o Aspose.HTML analisa a marcação, constrói um DOM, aplica o C
 
 Execute o programa a partir da sua IDE ou via `java -cp ...` e observe `output/cssGrid.png`. Você deverá ver um retângulo de 400 × 200 px com duas células coloridas rotuladas “A” e “B”, separadas por um espaço de 10 pixels, todas contornadas por uma linha escura.
 
-![exemplo de como renderizar html para PNG](https://example.com/assets/cssGrid.png "Resultado da renderização de HTML para PNG usando Aspose.HTML")
-
 *Texto alternativo:* **como renderizar html** exemplo mostrando um CSS Grid renderizado como PNG.
 
 Se a imagem parecer incorreta — talvez fontes estejam faltando — considere incorporar web‑fonts no HTML ou usar `saveOptions.setFontEmbeddingMode(FontEmbeddingMode.EMBED_ALL);`.

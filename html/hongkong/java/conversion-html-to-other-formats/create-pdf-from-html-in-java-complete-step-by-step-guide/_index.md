@@ -241,6 +241,4 @@ PDF created at C:/my-project/output.pdf
 
 --- 
 
-![Create PDF from HTML diagram](https://example.com/images/create-pdf-from-html.png "說明 HTML → PDF 轉換流程的圖示 – create pdf from html")
-
 *圖片替代文字：create pdf from html*

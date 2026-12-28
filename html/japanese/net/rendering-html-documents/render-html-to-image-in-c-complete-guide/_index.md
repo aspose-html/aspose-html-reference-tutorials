@@ -79,8 +79,6 @@ url: /ja/net/rendering-html-documents/render-html-to-image-in-c-complete-guide/
 - 使用している HTML レンダリングライブラリへの参照（例: **HtmlRenderer**、**HtmlAgilityPack**、または `HtmlRenderer.Render` を提供する任意のライブラリ）  
 - 既にファイルまたは文字列から読み込まれている `HtmlDocument` インスタンス
 
-![HTML を画像にレンダリングした例](https://example.com/render-html-to-image.png "HTML を画像にレンダリングした例 – スタイリングされたウェブページのクリーンな PNG スナップショット")
-
 ## Step 1 – 画像レンダリングオプションの設定（アンチエイリアシング）
 
 ### アンチエイリアシングが重要な理由

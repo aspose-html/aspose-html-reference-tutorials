@@ -165,8 +165,6 @@ C: Evet. Dosya uzantısını `.jpg` olarak değiştirin ve isteğe bağlı olara
 **S: HTML'im uzaktan fontlar referans veriyorsa ne olur?**  
 C: Uzaktan fontlar, internet erişiminiz varsa otomatik olarak indirilir. Çevrim dışı senaryolar için fontları `@font-face` ile Base64 veri URI'su olarak gömün.
 
-![HTML dosyasından → Aspose.HTML render motoru → PNG çıktısı akışını gösteren diyagram](https://example.com/placeholder.png "HTML'den PNG Oluşturma İş Akışı Diyagramı")
-
 *Görsel alt metni:* **HTML'den PNG Oluşturma İş Akışı Diyagramı**
 
 ---

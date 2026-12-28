@@ -40,8 +40,6 @@ url: /ko/java/editing-html-documents/how-to-extract-html-in-java-extract-text-hi
 
 ---
 
-![HTML 추출 예시](https://example.com/placeholder.png "HTML 추출 예시 작업 흐름")
-
 *이미지 대체 텍스트: 로드부터 저장까지의 워크플로우를 보여주는 HTML 추출 예시.*
 
 ## HTML 추출 – 문서 로드하기

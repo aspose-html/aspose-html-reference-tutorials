@@ -41,8 +41,6 @@ url: /zh-hant/java/conversion-html-to-other-formats/create-markdown-from-html-in
 
 ## 概觀：使用 Aspose.HTML 從 html 建立 markdown
 
-![Create markdown from html diagram](https://example.com/create-markdown-from-html.png "Diagram showing HTML input → Aspose.HTML converter → Markdown output")
-
 上圖（alt 文字包含主要關鍵字）說明了流程：
 
 1. **Read the HTML file** 從磁碟讀取 HTML 檔案。

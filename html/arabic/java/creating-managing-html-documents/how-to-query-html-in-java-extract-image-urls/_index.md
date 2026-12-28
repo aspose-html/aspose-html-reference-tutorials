@@ -31,8 +31,6 @@ url: /ar/java/creating-managing-html-documents/how-to-query-html-in-java-extract
 
 سنستخدم Aspose.HTML لجافا، لكن المفاهيم—XPath، محددات CSS، والتكرار على `NodeList`—تنطبق على أي مكتبة DOM. بنهاية هذا الدليل ستكون مرتاحًا مع **كيفية استخراج الصور**، وتعرف **كيفية التكرار على NodeList جافا**، وستحصل على مقطع شفرة جاهز يمكنك إدراجه في مشروعك.
 
-![مثال على استعلام HTML في جافا](https://example.com/placeholder.png "مثال على استعلام HTML في جافا")
-
 ---
 
 ## ما ستتعلمه

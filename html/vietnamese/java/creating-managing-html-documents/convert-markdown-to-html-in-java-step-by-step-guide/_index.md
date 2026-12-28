@@ -236,5 +236,3 @@ Chúng ta đã bao quát mọi thứ cần thiết để **convert markdown to h
 Bạn đã sẵn sàng cho thử thách tiếp theo? Hãy thử nối chuỗi chuyển đổi này với một bộ xuất PDF, hoặc xây dựng một trình tạo site tĩnh nhỏ đọc một thư mục các tệp Markdown và tạo ra một website HTML sẵn sàng xuất bản. Không gì là không thể—chúc bạn coding vui vẻ!
 
 --- 
-
-![Diagram showing the flow from a Markdown file through Aspose.HTML to an HTML file – convert markdown to html process](https://example.com/convert-markdown-to-html-diagram.png "convert markdown to html diagram")

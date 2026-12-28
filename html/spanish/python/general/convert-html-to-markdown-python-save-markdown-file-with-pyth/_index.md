@@ -134,8 +134,6 @@ Ese es el resultado clásico de **convert html to markdown python** usando Aspos
 
 ---
 
-![Diagrama que muestra el flujo de entrada HTML a salida Markdown – convert html to markdown python](https://example.com/convert-html-to-markdown-python.png "convert html to markdown python example")
-
 *La ilustración anterior visualiza la canalización de transformación.*
 
 ## Bibliotecas alternativas (cuando Aspose no es una opción)

@@ -35,8 +35,6 @@ CPUを圧迫せずにHTMLをPDFに変換できる **fixed thread pool を作成*
 * 各ドキュメントに **add paragraph HTML** を追加し、変換結果を確認する簡単なテクニック。  
 * **save HTML as PDF** の正確な手順とスレッドプールのクリーンアップ。
 
-![固定スレッドプール作成図](https://example.com/fixed-thread-pool.png "固定スレッドプール作成図"){alt="固定スレッドプール作成図"}
-
 ## ステップ 1: 並列処理のための固定スレッドプールの作成
 
 最初に必要なのは、マシンの論理コア数に合わせたワーカースレッドのプールです。`Runtime.getRuntime().availableProcessors()` を使用することで、CPUのオーバーサブスクライブを防ぎ、実際に速度が低下するのを防げます。

@@ -165,8 +165,6 @@ Ha a darabszámok nulla, ellenőrizd újra a szelektor szintaxisát és a tényl
 
 ## Bónusz: Vizuális áttekintés (Kép)
 
-![how to query html diagram showing load → CSS selector → XPath extraction](https://example.com/images/query-html-diagram.png "how to query html diagram")
-
 *Az alt szöveg tartalmazza az elsődleges kulcsszót, ezzel SEO szempontból megfelelő a képekhez.*
 
 ## Összegzés

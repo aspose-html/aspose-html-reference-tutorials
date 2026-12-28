@@ -199,8 +199,6 @@ Je kunt nu elk van de gegenereerde `.svg`‑bestanden openen in Inkscape, Illust
 
 Hieronder staat een snel diagram van de gegevensstroom—van het bron‑HTML‑bestand naar de individuele SVG‑bestanden op schijf.
 
-![Extract SVG from HTML process diagram](https://example.com/diagram.png "Extract SVG from HTML workflow")
-
 *Alt‑tekst: Diagram dat laat zien hoe je SVG uit HTML kunt extraheren met Python en Aspose.HTML.*
 
 ## De oplossing uitbreiden

@@ -140,8 +140,6 @@ dotnet run
 
 Nếu mọi thứ được cấu hình đúng, bạn sẽ thấy thông báo xác nhận trong console, và một tệp **output.pdf** mới sẽ xuất hiện trong cùng thư mục.
 
-![Tạo PDF từ HTML ví dụ](https://example.com/create-pdf-from-html.png "Tạo PDF từ HTML trong C#")
-
 *Image alt text: "tạo pdf từ html ví dụ màn hình hiển thị file output.pdf"*  
 
 > **Watch out:** Nếu bạn gặp `FileNotFoundException`, hãy kiểm tra lại dấu phân cách đường dẫn (`\` vs `/`) và chắc chắn **YOUR_DIRECTORY** thực sự tồn tại. Đường dẫn tương đối có thể gây rắc rối khi thư mục làm việc không phải là thư mục gốc của dự án.

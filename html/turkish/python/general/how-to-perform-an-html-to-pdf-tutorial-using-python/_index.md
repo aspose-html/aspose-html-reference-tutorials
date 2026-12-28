@@ -116,8 +116,6 @@ Success: PDF generated at /full/path/YOUR_DIRECTORY/output.pdf
 
 `output.pdf` dosyasını herhangi bir PDF görüntüleyici ile açın. Belge, orijinal HTML sayfasına, fontlara, görsellere ve temel CSS stiline bire bir benzemelidir.
 
-![Generated PDF preview](https://example.com/images/pdf-preview.png "Screenshot of generated PDF from HTML using Python"){: .center-image alt="Python kullanarak HTML'den oluşturulan PDF'in ekran görüntüsü"}
-
 ## Adım 4: Dönüşümü özelleştirme (isteğe bağlı)
 
 Temel **html'den pdf öğreticisi** tek‑bir‑tek dönüşümü kapsar, ancak gerçek dünya senaryoları genellikle ince ayarlar gerektirir:

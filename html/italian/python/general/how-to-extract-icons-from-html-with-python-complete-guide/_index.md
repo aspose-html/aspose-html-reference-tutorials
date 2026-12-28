@@ -63,8 +63,6 @@ Nessun servizio esterno richiesto—solo la libreria standard e il popolare pacc
 
 ---
 
-![Screenshot showing Python script extracting icons – how to extract icons](https://example.com/images/extract-icons-python.png "how to extract icons")
-
 *Image alt text: "how to extract icons using a Python script"*
 
 ## Prerequisiti

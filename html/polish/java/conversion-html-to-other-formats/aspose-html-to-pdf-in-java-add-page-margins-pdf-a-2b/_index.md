@@ -188,8 +188,6 @@ Każdy z tych pomysłów opiera się na fundamentach, które właśnie stworzyli
 
 ---
 
-![przykład konwersji aspose html to pdf](https://example.com/images/aspose-html-to-pdf.png "przykład konwersji aspose html to pdf")
-
 *Powyższy zrzut ekranu pokazuje przykładowy plik PDF/A‑2b wygenerowany z źródła HTML, z pełnymi marginesami 20 pt.*
 
 ---

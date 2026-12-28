@@ -221,5 +221,3 @@ C#'ta **HTML nasıl ziplenir** konusunu baştan sona ele aldık: bir HTML dosyas
 Sonraki adımlar? Birden fazla sayfayı tek bir arşive sıkıştırmayı deneyin ya da kütüphanenin PDF render seçeneklerini kullanarak PNG yerine PDF üretin. ZIP'i şifrelemeyi veya sürüm takibi için bir manifest dosyası eklemeyi de keşfedebilirsiniz.
 
 İyi kodlamalar ve C# ile web içeriğini paketlemenin sadeliğinin tadını çıkarın! 
-
-![HTML yüklemeden, özel bir işleyici uygulamaya, ziplemeye ve PNG olarak render etmeye kadar akışı gösteren diyagram](https://example.com/placeholder.png "html zipleme örnek diyagramı")

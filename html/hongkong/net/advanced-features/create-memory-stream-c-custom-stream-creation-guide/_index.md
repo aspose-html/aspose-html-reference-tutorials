@@ -144,8 +144,6 @@ public class MyHandler : ResourceHandler
 
 ## 圖片說明
 
-![顯示建立 memory stream c# 流程的圖示](https://example.com/images/create-memory-stream-diagram.png)
-
 *替代文字：* 顯示建立 memory stream c# 流程的圖示
 
 ## 完整可執行範例

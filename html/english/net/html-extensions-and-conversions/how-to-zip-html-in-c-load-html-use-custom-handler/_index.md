@@ -237,5 +237,3 @@ We’ve covered **how to zip HTML** in C# from start to finish: loading an HTML 
 Next steps? Try compressing multiple pages into one archive, or generate PDFs instead of PNGs using the library’s PDF rendering options. You might also explore encrypting the ZIP or adding a manifest file for versioning.
 
 Happy coding, and enjoy the simplicity of bundling web content with C#! 
-
-![Diagram showing the flow from loading HTML, applying a custom handler, zipping, and rendering to PNG](https://example.com/placeholder.png "how to zip html example diagram")

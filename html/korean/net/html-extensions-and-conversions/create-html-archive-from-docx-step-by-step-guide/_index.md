@@ -179,8 +179,6 @@ styles.css   (auto‑generated stylesheet)
 
 ---
 
-![DOCX에서 HTML 아카이브를 거쳐 ZIP 파일까지의 흐름을 나타낸 다이어그램](https://example.com/diagram-create-html-archive-from-docx.png "DOCX에서 HTML 아카이브 생성 흐름도")
-
 *Image alt text: "DOCX에서 HTML 아카이브를 거쳐 ZIP 파일까지의 흐름을 나타낸 다이어그램".*
 
 ---

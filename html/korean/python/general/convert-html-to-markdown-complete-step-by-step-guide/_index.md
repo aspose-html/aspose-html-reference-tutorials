@@ -244,8 +244,6 @@ Python을 이용해 **HTML을 Markdown으로 변환**하는 완전하고 프로�
 
 즐거운 변환 작업 되세요! 변환 중 문제가 발생하면 언제든 댓글로 알려 주세요. 
 
-![HTML을 Markdown으로 변환한 예시 출력](https://example.com/images/convert-html-to-markdown.png "HTML을 Markdown으로 변환한 예시 출력")
-
 ## Related Tutorials
 
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)

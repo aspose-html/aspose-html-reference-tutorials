@@ -230,8 +230,6 @@ Každá konverze načte celý HTML dokument do paměti. Pokud pracujete s obrovs
 
 ## Vizualizace
 
-![Diagram showing HTML files → ThreadPool → Aspose Conversion → PDF files](https://example.com/diagram.png "create pdf from html workflow")
-
 *Alt text obrázku:* **create pdf from html workflow**
 
 ---

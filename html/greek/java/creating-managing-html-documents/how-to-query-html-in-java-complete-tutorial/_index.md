@@ -53,8 +53,6 @@ url: /el/java/creating-managing-html-documents/how-to-query-html-in-java-complet
 - **Count elements java** προγραμματιστικά.  
 - Συμβουλές, παγίδες και παραλλαγές για πραγματικά σενάρια.  
 
-![how to query html example](https://example.com/images/query-html.png "Screenshot showing how to query html with Java")
-
 ## Πώς να Ερωτήσετε HTML – Φόρτωση του Εγγράφου
 Πριν μπορέσετε να κάνετε ερωτήσεις, χρειάζεστε ένα αντικείμενο εγγράφου για να το ερευνήσετε. Η κλάση `HTMLDocument` του Aspose.HTML κάνει τη βαριά δουλειά.
 

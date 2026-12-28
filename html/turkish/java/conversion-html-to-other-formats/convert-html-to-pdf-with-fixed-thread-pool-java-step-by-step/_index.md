@@ -256,8 +256,6 @@ public class ParallelConversionTutorial {
 
 ## Görsel açıklama
 
-![html'yi pdf'ye dönüştürme örneği](https://example.com/convert-html-to-pdf-diagram.png "Sabit iş parçacığı havuzu kullanarak HTML dosyalarının paralel PDF'ye dönüştürülmesini gösteren diyagram")
-
 [html'yi pdf'ye dönüştürme örneği](https://example.com/convert-html-to-pdf-diagram.png "Sabit iş parçacığı havuzu kullanarak HTML dosyalarının paralel PDF'ye dönüştürülmesini gösteren diyagram")
 
 *The diagram (alt text includes the primary keyword) visualizes how each thread picks up an HTML file, runs the conversion, and writes the PDF output.*

@@ -169,8 +169,6 @@ Converter.convertDocument(
 
 ### Οπτική Επισκόπηση
 
-![διάγραμμα πώς να κρυπτογραφήσετε PDF](https://example.com/images/pdf-encryption.png "διάγραμμα πώς να κρυπτογραφήσετε PDF")
-
 *Το διάγραμμα απεικονίζει τη ροή: HTML → Converter → PdfSaveOptions (με κρυπτογράφηση) → Κρυπτογραφημένο PDF.*
 
 ---

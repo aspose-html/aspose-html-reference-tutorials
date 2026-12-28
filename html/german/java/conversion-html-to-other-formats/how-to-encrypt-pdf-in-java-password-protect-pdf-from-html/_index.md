@@ -161,8 +161,6 @@ Converter.convertDocument(
 
 ### Visueller Überblick
 
-![how to encrypt pdf diagram](https://example.com/images/pdf-encryption.png "how to encrypt pdf diagram")
-
 *Das Diagramm veranschaulicht den Ablauf: HTML → Converter → PdfSaveOptions (mit Verschlüsselung) → Verschlüsseltes PDF.*
 
 ## Schritt 5: Verschlüsseltes PDF überprüfen (Sekundäres Schlüsselwort – verschlüsseltes PDF erstellen)

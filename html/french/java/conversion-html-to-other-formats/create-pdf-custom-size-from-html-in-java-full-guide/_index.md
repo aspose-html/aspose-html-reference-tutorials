@@ -188,8 +188,6 @@ Compilez la classe, exécutez‑la, puis ouvrez `output.pdf`. Vous devriez voir 
 ## Référence visuelle
 Voici une capture d’écran rapide du PDF généré (portrait A5). Le texte alternatif contient délibérément le mot‑clé principal à des fins SEO.
 
-![Exemple de création de PDF taille personnalisée](https://example.com/images/create-pdf-custom-size.png "Exemple de création de PDF taille personnalisée")
-
 ## Récapitulatif : ce que nous avons réalisé
 Nous **avons créé un programme Java qui convertit du HTML en PDF**, en définissant explicitement **une taille de page personnalisée**, et **en augmentant le DPI** pour une sortie plus nette. La solution est autonome, utilise uniquement Aspose.HTML, et peut être intégrée dans n’importe quel projet basé sur Maven.
 

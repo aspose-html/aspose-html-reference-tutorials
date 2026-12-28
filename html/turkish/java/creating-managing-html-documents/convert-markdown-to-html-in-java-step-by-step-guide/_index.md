@@ -236,5 +236,3 @@ Java’da **convert markdown to html** yapmak için ihtiyacınız olan her şeyi
 Bir sonraki zorluğa hazır mısınız? Bu dönüşümü bir PDF dışa aktarıcıyla zincirleyebilir ya da bir klasördeki Markdown dosyalarını okuyup yayınlanmaya hazır bir HTML web sitesi üreten küçük bir statik site oluşturucu inşa edebilirsiniz. Hayal gücünüzün sınırı yok—mutlu kodlamalar!
 
 --- 
-
-![Markdown dosyasından Aspose.HTML üzerinden HTML dosyasına akışı gösteren diyagram – convert markdown to html süreci](https://example.com/convert-markdown-to-html-diagram.png "convert markdown to html diagram")

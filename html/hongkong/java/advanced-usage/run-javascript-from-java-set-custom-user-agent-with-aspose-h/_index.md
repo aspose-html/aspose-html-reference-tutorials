@@ -230,8 +230,6 @@ public class JsEngineFullDemo {
 
 ## ## 圖像說明
 
-![從 Java 執行 JavaScript 自訂 user-agent 範例](https://example.com/images/run-js-from-java.png "從 Java 執行 JavaScript 自訂 user-agent 範例")
-
 *此圖示說明流程：Java → Aspose.HTML `Window` → JavaScript 執行 → 結果。*
 
 ---

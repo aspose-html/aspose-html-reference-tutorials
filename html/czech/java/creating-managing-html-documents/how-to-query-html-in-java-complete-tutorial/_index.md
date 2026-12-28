@@ -53,8 +53,6 @@ Aspose.HTML nabízí **jediné, dobře zdokumentované API**, které podporuje j
 - **Počítat prvky v Javě** programově.  
 - Tipy, úskalí a varianty pro reálné scénáře.
 
-![jak dotazovat html příklad](https://example.com/images/query-html.png "Snímek obrazovky ukazující, jak dotazovat html pomocí Javy")
-
 ## Jak dotazovat HTML – Načtení dokumentu
 
 Než můžete klást jakékoli otázky, potřebujete objekt dokumentu, který můžete prozkoumat. Třída `HTMLDocument` z Aspose.HTML vykonává těžkou práci.

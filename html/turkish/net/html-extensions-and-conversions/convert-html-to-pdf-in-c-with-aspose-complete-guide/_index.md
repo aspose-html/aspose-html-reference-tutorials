@@ -182,8 +182,6 @@ class Program
 
 Bu programı çalıştırdığınızda dostça bir onay mesajı verir ve `output.pdf` elde edersiniz. PDF'yi açın—temiz metni, yumuşak grafikleri ve doğru yazı tipi renderlamasını fark edin. Bu, iyi ayarlanmış bir **convert html to pdf** pipeline'ın sonucudur.
 
-![Aspose kullanarak html'yi pdf'ye dönüştürme örneği](https://example.com/convert-html-to-pdf.png "Aspose kullanarak html'yi pdf'ye dönüştürme örneği")
-
 *(Görsel alt metni, SEO gereksinimlerini karşılamak için kasıtlı olarak “convert html to pdf example using Aspose” olarak ayarlanmıştır.)*
 
 ## Yaygın Sorular & Tuzaklar

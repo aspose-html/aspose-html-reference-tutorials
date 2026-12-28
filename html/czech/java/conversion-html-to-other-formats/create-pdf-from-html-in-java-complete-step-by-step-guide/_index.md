@@ -243,6 +243,4 @@ Vyzkoušejte to, experimentujte s různými nastaveními stránky a nechte kniho
 
 ---
 
-![Diagram vytvoření PDF z HTML](https://example.com/images/create-pdf-from-html.png "Diagram ilustrující tok konverze HTML → PDF – create pdf from html")
-
 *Text alternativního obrázku: create pdf from html*

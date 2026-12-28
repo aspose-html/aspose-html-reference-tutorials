@@ -186,8 +186,6 @@ Wenn Sie `false` sehen, prüfen Sie die Konsole auf fehlende Schriftarten oder F
 
 ## Visuelle Übersicht
 
-![java html to pdf Konvertierungsflussdiagramm](https://example.com/java-html-to-pdf-flow.png "java html to pdf Konvertierungsdiagramm")
-
 Das obige Diagramm fasst die Pipeline zusammen: **java html to pdf** → `PdfSaveOptions` konfigurieren → `Converter` ausführen → optionale Validierung.
 
 ## Fazit

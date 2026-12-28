@@ -196,8 +196,6 @@ python convert_svg.py ./assets/logo.svg ./output/logo.png
 
 你應該會看到綠色勾勾，且 PNG 檔案會出現在 `./output`。  
 
-![convert svg to png output](https://example.com/images/convert-svg-to-png.png "Result of convert svg to png operation")
-
 *上圖顯示原本為 SVG 的小圖示，已被光柵化為清晰的 PNG。*
 
 ---

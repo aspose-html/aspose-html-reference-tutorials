@@ -171,8 +171,6 @@ A program futtatása kiír egy megerősítő sort, és létrehozza az `output.pd
 
 ## Vizuális összefoglaló
 
-![Diagram, amely bemutatja a betűtípusok beágyazását EPUB‑PDF konverzió során](https://example.com/diagram-embed-fonts.png "Hogyan ágyazzuk be a betűtípusokat")
-
 *A fenti kép a folyamatot ábrázolja: EPUB → HTMLDocument → PdfSaveOptions (betűtípusok beágyazása + margók) → Converter → PDF.*
 
 ## Következtetés

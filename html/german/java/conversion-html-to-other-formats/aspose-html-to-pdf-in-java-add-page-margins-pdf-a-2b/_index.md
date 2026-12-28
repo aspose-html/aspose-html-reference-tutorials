@@ -188,8 +188,6 @@ Jeder dieser Punkte baut auf dem gerade geschaffenen Fundament auf und ermöglic
 
 ---
 
-![aspose html to pdf konvertierungsbeispiel](https://example.com/images/aspose-html-to-pdf.png "aspose html to pdf konvertierungsbeispiel")
-
 *Der obige Screenshot zeigt eine Beispiel‑PDF/A‑2b‑Datei, die aus einer HTML‑Quelle erzeugt wurde, komplett mit 20 pt‑Rändern.*
 
 ---

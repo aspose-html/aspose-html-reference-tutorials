@@ -287,7 +287,6 @@ PDF generated – output/sample-document.pdf
 
 *祝開發順利！*
 
-![如何產生 PDF 範例](https://example.com/images/pdf-generation-diagram.png "說明 markdown → HTML → PDF 流程的圖示")
 [如何產生 PDF 範例](https://example.com/images/pdf-generation-diagram.png "說明 markdown → HTML → PDF 流程的圖示")
 
 ## 常見問答

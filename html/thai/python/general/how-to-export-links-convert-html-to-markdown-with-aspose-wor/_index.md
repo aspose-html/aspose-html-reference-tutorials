@@ -253,8 +253,6 @@ for hl in hyperlinks:
 
 หัวข้อเหล่านี้ทั้งหมดใช้รูปแบบคล้ายกัน: โหลด, กำหนดตัวเลือก, แปลง เอกสาร API ของ Aspose.Words (https://docs.aspose.com/words/python-net/) เป็นแหล่งข้อมูลที่ยอดเยี่ยมสำหรับการศึกษาเชิงลึก
 
-![แผนภาพแสดงวิธีที่ HTML ถูกโหลด, กรองลิงก์และย่อหน้า, แล้วบันทึกเป็น Markdown – แสดงวิธีส่งออกลิงก์](https://example.com/diagram.png "แผนภาพวิธีส่งออกลิงก์จาก HTML ไปเป็น Markdown")
-
 *ข้อความแทนรูปภาพ:* **how to export links diagram**
 
 ### สรุปย่อ

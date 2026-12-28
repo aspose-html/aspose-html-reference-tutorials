@@ -198,8 +198,6 @@ Aspose.HTML 提供了类似浏览器的完整 DOM，功能比单纯的字符串�
 
 ## 可视化概览
 
-![更改 h1 文本示例](https://example.com/images/change-h1-text.png "展示 MHTML 中 h1 文本前后对比的图示")
-
 *图片 alt 文本：更改 h1 文本示例* – 该图片展示了 Java 代码运行前后 h1 标题的变化。
 
 ## 小结

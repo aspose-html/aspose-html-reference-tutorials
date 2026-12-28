@@ -207,5 +207,3 @@ Mindezt lefedtük, ami a **HTML PNG‑re konvertálásához** szükséges az Asp
 A következő lépésben felfedezheted a **weboldal képpé renderelését** más formátumokban (JPEG, BMP) a `ImageConversionOptions` `setFormat` tulajdonságának cseréjével, vagy PDF generálásba mélyedhetsz ugyanazzal a könyvtárral. Akárhogy is, most már szilárd alapokkal rendelkezel a programozott képrendereléshez Java‑ban.
 
 Boldog kódolást, és nyugodtan kísérletezz – néha a legjobb eredmény a sandbox méreteinek vagy a DPI beállításának finomhangolásából származik. Ha elakadsz, írj egy megjegyzést alább; szívesen segítek!
-
-![HTML konvertálása PNG példája](https://example.com/placeholder-image.png "HTML konvertálása PNG eredménye")

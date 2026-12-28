@@ -254,7 +254,6 @@ Aspose.HTML แก้ไข URL แบบ relative ตามตำแหน่�
 
 ## สรุปภาพรวม
 
-![convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 [convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 
 *ภาพแสดงการเปรียบเทียบด้านข้างของ HTML ดั้งเดิมและ PDF ที่สร้างขึ้น*

@@ -52,8 +52,6 @@ Aspose.HTML предоставляет **единственный, хорошо 
 - **Count elements java** программно.  
 - Советы, подводные камни и варианты для реальных сценариев.
 
-![how to query html example](https://example.com/images/query-html.png "Screenshot showing how to query html with Java")
-
 ## Как выполнять запросы к HTML — загрузка документа
 
 Прежде чем задавать любые вопросы, вам нужен объект документа для опроса. Класс `HTMLDocument` из Aspose.HTML выполняет всю тяжелую работу.

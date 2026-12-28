@@ -38,8 +38,6 @@ url: /zh/net/html-document-manipulation/create-html-from-string-in-c-custom-reso
 
 无需外部服务，无需文件 I/O，仅仅是纯 C# 代码，随时可以放入任何控制台或 ASP.NET 项目中使用。
 
-![从字符串创建 HTML 示例](https://example.com/create-html-from-string.png "从字符串创建 HTML 示例")
-
 *图片说明：展示代码片段和控制台输出的从字符串创建 HTML 示例。*
 
 ## 前置条件

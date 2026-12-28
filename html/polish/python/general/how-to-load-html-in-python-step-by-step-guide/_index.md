@@ -200,8 +200,6 @@ Po prostu odwołaj się do nich jak do słownika: `header['class']` lub `header[
 
 ## Podsumowanie wizualne
 
-![przykład jak wczytać html](https://example.com/placeholder-image.png "przykład jak wczytać html")
-
 *Tekst alternatywny:* przykład jak wczytać html – diagram przedstawiający przepływ od odczytu pliku do wyodrębniania tekstu.
 
 ## Podsumowanie

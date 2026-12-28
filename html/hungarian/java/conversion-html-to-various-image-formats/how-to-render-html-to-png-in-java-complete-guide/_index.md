@@ -143,8 +143,6 @@ A háttérben az Aspose.HTML elemzi a jelölőnyelvet, felépíti a DOM‑ot, al
 
 Futtasd a programot az IDE‑dből vagy `java -cp ...` paranccsal, és nézd meg a `output/cssGrid.png` fájlt. Egy 400 × 200 px méretű téglalapot kell látnod, két színes cellával, amelyeken “A” és “B” felirat van, 10 pixel távolsággal elválasztva, mindegyik sötét vonallal keretezve.
 
-![hogyan rendereljük a html-t PNG példaként](https://example.com/assets/cssGrid.png "Az Aspose.HTML használatával HTML PNG-re renderelésének eredménye")
-
 *Alt text:* **hogyan rendereljük a HTML-t** példa, amely egy CSS Grid‑et mutat PNG‑ként.
 
 Ha a kép nem megfelelő – például hiányoznak a betűtípusok – fontold meg web‑fontok beágyazását a HTML‑ben, vagy használd a `saveOptions.setFontEmbeddingMode(FontEmbeddingMode.EMBED_ALL);` beállítást.

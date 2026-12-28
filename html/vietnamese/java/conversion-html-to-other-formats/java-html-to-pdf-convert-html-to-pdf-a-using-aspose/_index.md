@@ -188,8 +188,6 @@ Nếu bạn thấy `false`, kiểm tra console để tìm phông chữ hoặc h�
 
 ## Tổng quan Trực quan
 
-![java html to pdf conversion flowchart](https://example.com/java-html-to-pdf-flow.png "java html to pdf conversion diagram")
-
 Sơ đồ trên tóm tắt quy trình: **java html to pdf** → cấu hình `PdfSaveOptions` → chạy `Converter` → kiểm tra tùy chọn.
 
 ## Kết luận

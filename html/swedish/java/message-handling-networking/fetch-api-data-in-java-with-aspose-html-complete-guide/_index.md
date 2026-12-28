@@ -102,8 +102,6 @@ Först, skapa en minimal HTML‑fil som kommer att innehålla den async‑funkti
 
 Spara den här filen någonstans där den kan nås, t.ex. `C:/temp/async-page.html`. Sökvägen kommer att användas i Java‑koden.
 
-![exempel på fetch api data](https://example.com/fetch-api-data.png "exempel på fetch api data som visar en konsolutskrift av GitHub‑stjärnor")
-
 *Bildtext: exempel på fetch api data som visar en konsolutskrift av GitHub‑stjärnor.*
 
 ## Steg 2: Ladda HTML‑dokumentet i Java

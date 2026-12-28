@@ -244,8 +244,6 @@ Pokud jste připraveni udělat další krok, zvažte:
 
 Šťastný převod a neváhejte zanechat komentář, pokud narazíte na potíže!
 
-![convert html to markdown example output](https://example.com/images/convert-html-to-markdown.png "convert html to markdown example output")
-
 ## Související tutoriály
 
 - [Markdown na HTML Java – Převod pomocí Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)

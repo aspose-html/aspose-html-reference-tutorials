@@ -138,8 +138,6 @@ Und `modified.html` sieht jetzt (Auszug) so aus:
 
 Beachten Sie das neue `<p>` direkt vor dem schließenden `</body>`‑Tag – das ist der **append child to body**‑Effekt, den wir erreichen wollten.
 
-![Diagram, das einen Absatzknoten zeigt, der an das Body-Element angehängt wird – Kindknoten an den Body anhängen](https://example.com/append-child-body.png "Beispiel für Kindknoten an den Body anhängen")
-
 *Bildbeschreibung: **append child to body** Illustration*
 
 ## Häufige Fragen & Stolperfallen

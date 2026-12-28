@@ -134,8 +134,6 @@ htmlDoc.Save(outputPath);
 
 在任何瀏覽器中開啟 `styled.html`。你應該會看到所有文字皆以 **粗體且斜體** 呈現（除非被更具體的 CSS 覆寫）。如果你為 `h1` 加入規則，則只有那些標題會顯示結合後的樣式。
 
-![如何樣式化 HTML 範例](https://example.com/placeholder.png "如何樣式化 HTML 範例")
-
 *圖片的 alt 文字已包含主要關鍵字以利 SEO。*
 
 ## 完整可執行範例

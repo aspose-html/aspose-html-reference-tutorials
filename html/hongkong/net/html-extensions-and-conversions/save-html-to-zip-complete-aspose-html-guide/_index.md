@@ -64,8 +64,6 @@ url: /zh-hant/net/html-extensions-and-conversions/save-html-to-zip-complete-aspo
 
 ---
 
-![顯示將 HTML 儲存為 zip 流程的圖示](https://example.com/images/save-html-to-zip-diagram.png "save html to zip 範例圖示")
-
 ## 將 HTML 儲存為 ZIP – 步驟概覽
 
 以下為高層次計畫。每個項目對應稍後的 H2 章節。

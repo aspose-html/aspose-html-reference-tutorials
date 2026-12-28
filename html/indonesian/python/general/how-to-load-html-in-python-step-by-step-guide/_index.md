@@ -202,8 +202,6 @@ Cukup akses seperti kamus: `header['class']` atau `header['href']`. Jika atribut
 
 ## Ringkasan Visual
 
-![how to load html example](https://example.com/placeholder-image.png "how to load html example")
-
 *Teks alt:* how to load html example – diagram yang menunjukkan alur dari pembacaan file hingga ekstraksi teks.
 
 ## Ringkasan

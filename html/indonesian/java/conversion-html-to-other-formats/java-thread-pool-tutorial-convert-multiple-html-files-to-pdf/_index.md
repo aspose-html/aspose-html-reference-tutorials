@@ -53,8 +53,6 @@ Itu saja. Tidak perlu server tambahan, tidak ada Docker yang rumit. Hanya Java b
 
 ---
 
-![java thread pool tutorial diagram](https://example.com/thread-pool-diagram.png "java thread pool tutorial – tinjauan visual alur konversi paralel")
-
 *Alt text: diagram illustrating a java thread pool tutorial that processes multiple HTML files concurrently.*
 
 ---

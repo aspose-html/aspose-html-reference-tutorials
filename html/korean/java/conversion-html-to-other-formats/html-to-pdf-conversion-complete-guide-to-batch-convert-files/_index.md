@@ -212,8 +212,6 @@ Aspose.HTML는 기본적으로 진단 메시지를 콘솔에 출력합니다. `j
 
 ## 시각적 개요
 
-![html to pdf conversion 배치 다이어그램](https://example.com/batch-diagram.png "html to pdf conversion, svg to png conversion, 그리고 epub to docx conversion이 어떻게 큐에 들어가 함께 처리되는지를 보여주는 다이어그램")
-
 *이미지 대체 텍스트:* **html to pdf conversion** 배치 다이어그램은 한 번에 여러 파일 유형이 처리되는 모습을 보여줍니다.
 
 ## 결론

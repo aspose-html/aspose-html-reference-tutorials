@@ -150,8 +150,6 @@ public class JsExecution {
 
 Uruchomienie programu wygeneruje PNG wyglądający mniej więcej tak:
 
-![How to render html example screenshot](https://example.com/assets/render-html-example.png "how to render html screenshot")
-
 *Image alt text: “how to render html example screenshot”* – zauważ, że główne słowo kluczowe pojawia się w atrybucie alt, spełniając wymogi SEO dla obrazów.
 
 ## Typowe warianty i przypadki brzegowe

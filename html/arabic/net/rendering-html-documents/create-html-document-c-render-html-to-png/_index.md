@@ -39,8 +39,6 @@ url: /ar/net/rendering-html-documents/create-html-document-c-render-html-to-png/
 - بيئة تطوير مفضلة (Visual Studio، Rider، أو VS Code)  
 - صلاحيات كتابة إلى مجلد سيتم حفظ ملف PNG فيه
 
-![مثال إنشاء مستند HTML C#](https://example.com/placeholder.png "مثال إنشاء مستند html c#")
-
 *(نص بديل للصورة: مثال إنشاء مستند html c# – يُظهر فقرة بسيطة تم تحويلها إلى PNG)*
 
 ## الخطوة 1 – إنشاء مستند HTML في C#

@@ -174,8 +174,6 @@ Otwórz wygenerowany PDF w dowolnym przeglądarce (Adobe Reader, Chrome lub podg
 * Jednolite marginesy wokół treści.  
 * Zastosowany CSS tak, jakby strona była drukowana (dzięki `setMediaType("print")`).
 
-![Convert HTML to PDF example output](https://example.com/convert-html-to-pdf-output.png "convert html to pdf example output")
-
 *Tekst alternatywny obrazu zawiera główne słowo kluczowe dla SEO.*
 
 ## Typowe Przypadki Brzegowe i Jak Sobie z Nimi Radzić

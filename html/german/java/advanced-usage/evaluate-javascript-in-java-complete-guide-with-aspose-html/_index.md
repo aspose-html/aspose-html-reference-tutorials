@@ -116,8 +116,6 @@ Abschließend demonstrieren wir **innerHTML JavaScript setzen**, indem wir einen
 
 ---
 
-![JavaScript in Java auswerten Beispiel](https://example.com/images/eval-js-in-java.png)
-
 *Bildbeschreibung: JavaScript in Java auswerten Beispiel – zeigt eine Java‑Konsole, die Ergebnisse ausgibt*
 
 ## Häufige Variationen & Randfälle

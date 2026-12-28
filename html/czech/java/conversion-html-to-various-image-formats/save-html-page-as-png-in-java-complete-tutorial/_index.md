@@ -218,5 +218,3 @@ V tomto tutoriálu jsme vám ukázali **jak uložit HTML stránku jako PNG** pom
 - Prozkoumejte další exportní formáty jako JPEG nebo PDF výměnou `SaveFormat.PNG` za `SaveFormat.JPEG` nebo `SaveFormat.PDF`.
 
 Neváhejte kód upravit, sdílet své výsledky nebo klást otázky v komentářích. Šťastné renderování!  
-
-![Snímek renderovaného HTML uloženého jako PNG](https://example.com/placeholder.png "ukázka uložení html stránky jako png")

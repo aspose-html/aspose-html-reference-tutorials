@@ -40,8 +40,6 @@ url: /zh/net/rendering-html-documents/create-html-document-c-render-html-to-png/
 
 就这些——无需额外服务、无需云 API，只需一个库和几行 C# 代码。
 
-![Create HTML document C# example](https://example.com/placeholder.png "create html document c# example")
-
 *(Image alt text: create html document c# example – shows a simple paragraph rendered as PNG)*
 
 ## 第一步 – 在 C# 中创建 HTML 文档

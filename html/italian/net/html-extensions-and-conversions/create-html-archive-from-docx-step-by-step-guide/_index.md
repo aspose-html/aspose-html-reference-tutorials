@@ -181,8 +181,6 @@ Apri `document.html` in qualsiasi browser e vedrai una replica visiva fedele di 
 
 ---
 
-![Diagramma che illustra il flusso da DOCX a archivio HTML a file ZIP](https://example.com/diagram-create-html-archive-from-docx.png "Diagramma del flusso per creare un archivio HTML da DOCX")
-
 *Testo alternativo dell'immagine: "Diagramma che illustra come creare un archivio HTML da DOCX e generare un file ZIP da un documento Word."*
 
 ---

@@ -134,8 +134,6 @@ This is **bold** text.
 
 ---
 
-![แผนภาพแสดงการไหลจากอินพุต HTML ไปยังเอาต์พุต Markdown – แปลง html เป็น markdown python](https://example.com/convert-html-to-markdown-python.png "ตัวอย่างการแปลง html เป็น markdown python")
-
 *ภาพด้านบนแสดงกระบวนการแปลงขั้นตอนต่อขั้นตอน*
 
 ## ไลบรารีทางเลือก (เมื่อ Aspose ไม่ได้เป็นตัวเลือก)

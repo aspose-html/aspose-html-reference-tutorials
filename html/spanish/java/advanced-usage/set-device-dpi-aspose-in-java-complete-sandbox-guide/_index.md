@@ -194,8 +194,6 @@ Acabamos de recorrer una solución concisa, de extremo a extremo, que muestra c�
 
 Si encuentras algún obstáculo, deja un comentario abajo o consulta la documentación de Aspose.HTML para Java—aunque todo lo que necesitas ya está aquí. ¡Feliz codificación!  
 
-![diagrama de sandbox set device dpi aspose](https://example.com/images/set-device-dpi-aspose.png "Diagram showing DPI and viewport configuration in Aspose.HTML sandbox")
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

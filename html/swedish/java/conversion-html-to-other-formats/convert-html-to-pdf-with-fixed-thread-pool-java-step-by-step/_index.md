@@ -256,8 +256,6 @@ public class ParallelConversionTutorial {
 
 ## Bildillustration
 
-![konvertera html till pdf exempel](https://example.com/convert-html-to-pdf-diagram.png "Diagram som visar parallell konvertering av HTML‑filer till PDF med en fast trådpool")
-
 [konvertera html till pdf exempel](https://example.com/convert-html-to-pdf-diagram.png "Diagram som visar parallell konvertering av HTML‑filer till PDF med en fast trådpool")
 
 *Diagrammet (alt‑texten innehåller huvudnyckelordet) visualiserar hur varje tråd plockar upp en HTML‑fil, kör konverteringen och skriver PDF‑utdata.*

@@ -283,8 +283,6 @@ Nếu bạn tò mò về **cách lọc xml** vượt qua các giá trị số, h
 
 ---
 
-![Ví dụ sử dụng Aspose HTML trong Java](https://example.com/images/aspose-java-xpath.png "Cách sử dụng Aspose HTML trong Java – tổng quan hình ảnh")
-
 [Ví dụ sử dụng Aspose HTML trong Java](https://example.com/images/aspose-java-xpath.png "Cách sử dụng Aspose HTML trong Java – tổng quan hình ảnh")
 
 *Sơ đồ trên minh họa luồng từ việc tải tài liệu đến việc in các giá đã lọc.*

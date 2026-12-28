@@ -40,8 +40,6 @@ Dans ce tutoriel, nous parcourrons un exemple complet et exécutable qui montre 
 
 ---
 
-![Diagram of convert html to markdown workflow using Aspose.HTML](https://example.com/convert-html-to-markdown-workflow.png "convert html to markdown workflow")
-
 ## Ce dont vous avez besoin
 
 - Python 3.8+ (le code fonctionne sur 3.9, 3.10 et versions plus récentes)

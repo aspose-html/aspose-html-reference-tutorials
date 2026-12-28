@@ -48,8 +48,6 @@ In deze tutorial lopen we het volledige proces stap voor stap door: van de basis
 
 Dat is alles. Geen extra parsers, geen Selenium, alleen plain Java en Aspose.HTML.
 
-![iterate nodelist java voorbeeld](https://example.com/iterate-nodelist-java.png "iterate nodelist java voorbeeld")
-
 *Afbeeldings‑alt‑tekst: iterate nodelist java voorbeeld*
 
 ## Stap 1: HTML‑document laden Java – Het bestand veilig openen

@@ -225,8 +225,6 @@ Ja, achten Sie jedoch darauf, Streams (`using`‑Blöcke) zu disposen, um Speich
 
 ## Visuelle Übersicht
 
-![Diagramm, das den Ablauf des html to image tutorial zeigt – HTML laden, Optionen konfigurieren, rendern und PNG speichern](https://example.com/placeholder.png "html to image tutorial diagram")
-
 *Das obige Bild skizziert den End‑zu‑End‑Prozess, der in diesem Tutorial beschrieben wird.*
 
 ## Fazit

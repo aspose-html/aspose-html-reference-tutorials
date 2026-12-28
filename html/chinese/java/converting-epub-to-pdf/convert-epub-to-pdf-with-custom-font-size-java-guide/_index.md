@@ -170,8 +170,6 @@ styleElement.setTextContent(
 
 ## 🎨 可视化概览
 
-![将 EPUB 转换为 PDF 并增大基础字体大小 – Java 示意图](https://example.com/convert-epub-to-pdf-diagram.png "convert epub to pdf")
-
 *该图展示了流程：加载 EPUB → 注入 CSS → 转换 → 生成带增大字体的 PDF。*
 
 ---

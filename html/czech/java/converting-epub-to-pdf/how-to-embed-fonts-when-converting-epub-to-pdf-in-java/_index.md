@@ -206,8 +206,6 @@ Další kroky? Vyzkoušejte různé formáty stránek jako **A4** nebo vlastní 
 
 Šťastné programování a ať vaše PDF vždy vypadají přesně tak, jak jste zamýšleli! 
 
-![Jak vložit písma při konverzi PDF](https://example.com/images/embed-fonts.png "Jak vložit písma při konverzi PDF")
-
 ---
 
 **Poslední aktualizace:** 2026-04-12  

@@ -142,8 +142,6 @@ Po spuštění programu najdete `output.pdf` vedle spustitelného souboru. Otev�
 
 ### Očekávaný výstup
 
-![create pdf from html example output](https://example.com/images/pdf-output.png "create pdf from html example output")
-
 *Screenshot ukazuje vygenerované PDF s nadpisem „Hello, Aspose!“ ostře vykresleným díky textovému hintingu.*
 
 ---

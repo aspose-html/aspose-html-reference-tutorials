@@ -159,8 +159,6 @@ public class ConvertHtmlToPdfWithOptions {
 - Tekst en afbeeldingen verschijnen scherp dankzij de 300 DPI‑instelling.  
 - Marges zijn aan alle vier de zijden identiek, waardoor het document er netjes en professioneel uitziet.
 
-![voorbeeld van html naar pdf uitvoer](https://example.com/convert-html-to-pdf.png "voorbeeld van html naar pdf uitvoer")
-
 *De bovenstaande schermafbeelding toont een voorbeeld‑PDF die door de code is gegenereerd — let op de uniforme marges en de scherpe weergave.*
 
 ## Veelgestelde vragen & randgevallen

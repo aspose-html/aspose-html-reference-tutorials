@@ -306,8 +306,6 @@ Prova det, justera poolens storlek eller lägg till extra rengöringsregler – 
 
 ---
 
-![Illustration av fast trådpott java](https://example.com/fixed-thread-pool-java.png "Fast trådpott java")
-
 [Illustration av fast trådpott java](https://example.com/fixed-thread-pool-java.png "Fast trådpott java")
 
 **Senast uppdaterad:** 2026-06-24  

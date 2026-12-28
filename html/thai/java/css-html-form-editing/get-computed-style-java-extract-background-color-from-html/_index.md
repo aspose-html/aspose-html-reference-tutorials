@@ -180,8 +180,6 @@ public class GetComputedStyleDemo {
 
 ## Visual Reference
 
-![Get computed style java console output showing background color](https://example.com/images/get-computed-style-java.png "Get computed style java console output showing background color")
-
 *ภาพหน้าจอด้านบนแสดงผลคอนโซลเมื่อดึงสีพื้นหลังสำเร็จ*
 
 ## Conclusion

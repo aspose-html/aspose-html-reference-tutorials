@@ -129,8 +129,6 @@ Successfully saved PDF to: C:\MyDocs\Invoice.pdf
 
 ## विज़ुअल ओवरव्यू
 
-![create pdf from html workflow दिखाता हुआ डायग्राम – HTML लोड करें, रेंडरिंग कॉन्फ़िगर करें, PDF के रूप में सहेजें](https://example.com/images/pdf-from-html-workflow.png)
-
 *Alt text:* **HTML से PDF वर्कफ़्लो डायग्राम**
 
 ## समापन

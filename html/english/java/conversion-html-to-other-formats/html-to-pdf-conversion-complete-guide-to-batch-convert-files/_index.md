@@ -232,8 +232,6 @@ Aspose.HTML writes diagnostic messages to the console by default.  You can redir
 
 ## Visual Overview
 
-![html to pdf conversion batch diagram](https://example.com/batch-diagram.png "Diagram showing how html to pdf conversion, svg to png conversion, and epub to docx conversion are queued and processed together")
-
 *Image alt text:* **html to pdf conversion** batch diagram illustrating multiple file types processed in one run.
 
 ---

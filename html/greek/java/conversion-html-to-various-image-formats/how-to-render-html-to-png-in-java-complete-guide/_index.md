@@ -143,8 +143,6 @@ System.out.println("HTML rendered to PNG at: " + outputPath);
 
 Τρέξτε το πρόγραμμα από το IDE ή μέσω `java -cp ...` και δείτε το `output/cssGrid.png`. Θα πρέπει να δείτε ένα ορθογώνιο 400 × 200 px με δύο χρωματιστά κελιά με ετικέτες “A” και “B”, χωρισμένα με κενό 10 pixel, όλα περιτριγυρισμένα από σκούρο περίγραμμα.
 
-![πώς να αποδώσετε html σε PNG παράδειγμα](https://example.com/assets/cssGrid.png "Αποτέλεσμα απόδοσης HTML σε PNG με χρήση Aspose.HTML")
-
 *Alt text:* **πώς να αποδώσετε html** παράδειγμα που δείχνει ένα CSS Grid αποδομένο ως PNG.
 
 Αν η εικόνα φαίνεται λανθασμένη—π.χ. λείπουν γραμματοσειρές—σκεφτείτε την ενσωμάτωση web‑fonts στο HTML ή τη χρήση `saveOptions.setFontEmbeddingMode(FontEmbeddingMode.EMBED_ALL);`.

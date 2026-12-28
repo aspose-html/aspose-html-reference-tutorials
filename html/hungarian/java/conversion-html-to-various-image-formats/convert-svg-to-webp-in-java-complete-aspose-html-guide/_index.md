@@ -42,8 +42,6 @@ Ennyi – nincs szükség extra képfeldolgozó eszközökre, natív binárisok 
 
 ---
 
-![convert svg to webp example](https://example.com/placeholder.png "convert svg to webp example")
-
 *Az ábra egy tipikus SVG → WebP konverziós folyamatot szemléltet.*
 
 ## 1. lépés: Aspose.HTML hozzáadása a buildhez

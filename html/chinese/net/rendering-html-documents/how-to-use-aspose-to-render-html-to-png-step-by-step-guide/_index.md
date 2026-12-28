@@ -39,8 +39,6 @@ url: /zh/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-st
 
 就这些——无需外部浏览器，也不需要重量级渲染引擎。准备好了吗？让我们开始吧。
 
-![how to use aspose rendering example](https://example.com/placeholder.png "how to use aspose rendering example")
-
 ## 第一步 – 安装 Aspose.HTML NuGet 包
 
 首先，打开项目终端并运行：

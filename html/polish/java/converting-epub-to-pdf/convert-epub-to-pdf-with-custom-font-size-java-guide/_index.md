@@ -173,8 +173,6 @@ A: Umieść kod w pętli, zmieniaj ścieżki wejścia/wyjścia w każdej iteracj
 
 ## 🎨 Przegląd wizualny
 
-![Konwersja EPUB do PDF z większym podstawowym rozmiarem czcionki – ilustracja Java](https://example.com/convert-epub-to-pdf-diagram.png "konwertuj epub do pdf")
-
 *Diagram przedstawia przepływ: załaduj EPUB → wstrzyknij CSS → konwertuj → PDF z zwiększoną czcionką.*
 
 ---

@@ -167,8 +167,6 @@ Converter.convertDocument(
 
 ### Panoramica visiva
 
-![how to encrypt pdf diagram](https://example.com/images/pdf-encryption.png "how to encrypt pdf diagram")
-
 *Il diagramma illustra il flusso: HTML → Converter → PdfSaveOptions (con crittografia) → PDF crittografato.*
 
 ---

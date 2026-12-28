@@ -142,8 +142,6 @@ public class HtmlToMhtml {
 
 > **Output yang diharapkan:** Setelah menjalankan program, Anda akan menemukan `sample.mhtml` di dalam folder `output`. Membukanya di browser (Chrome, Edge, atau Firefox) harus menampilkan halaman asli persis seperti saat Anda menyimpan HTML.
 
-![convert html to mhtml example diagram](https://example.com/convert-html-to-mhtml-diagram.png "Diagram showing the flow from HTML file to MHTML output")
-
 ---
 
 ## Cara Mengonversi HTML – Menyiapkan Lingkungan Anda

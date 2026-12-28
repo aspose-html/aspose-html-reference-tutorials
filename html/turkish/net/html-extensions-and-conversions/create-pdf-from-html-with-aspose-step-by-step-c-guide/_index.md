@@ -144,8 +144,6 @@ Programı çalıştırdığınızda, yürütülebilir dosyanın yanında `output
 
 ### Beklenen Çıktı
 
-![HTML'den PDF oluşturma örnek çıktısı](https://example.com/images/pdf-output.png "HTML'den PDF oluşturma örnek çıktısı")
-
 *Ekran görüntüsü, “Hello, Aspose!” başlığıyla oluşturulan PDF'i, metin ipuçlaması sayesinde keskin bir şekilde render edildiğini gösterir.*
 
 ---

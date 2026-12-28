@@ -180,8 +180,6 @@ Spuštění programu vypíše potvrzovací řádek a vytvoří `output.pdf` se v
 
 ## Vizualní shrnutí
 
-![Diagram ilustrující, jak vložit písma během převodu EPUB na PDF](https://example.com/diagram-embed-fonts.png "Jak vložit písma")
-
 *Obrázek výše ukazuje tok: EPUB → HTMLDocument → PdfSaveOptions (vložit písma + okraje) → Converter → PDF.*
 
 ---

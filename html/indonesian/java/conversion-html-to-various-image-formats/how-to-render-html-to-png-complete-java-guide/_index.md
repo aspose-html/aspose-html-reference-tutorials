@@ -198,8 +198,6 @@ Anda akan melihat pesan konsol yang mengonfirmasi keberhasilan, dan PNG akan ber
 
 ## Screenshot Hasil yang Diharapkan
 
-![hasil render html](https://example.com/output-screenshot.png "Tangkapan layar file PNG yang dirender – cara merender html")
-
 *Gambar di atas menunjukkan output tipikal saat merender halaman HTML sederhana.*
 
 ---

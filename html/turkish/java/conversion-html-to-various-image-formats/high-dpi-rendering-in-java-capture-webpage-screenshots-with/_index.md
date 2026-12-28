@@ -228,5 +228,3 @@ Java’da **yüksek dpi render** gerçekleştirmek için ihtiyacınız olan her 
 Denemeler yapmaktan çekinmeyin—URL’yi değiştirin, DPI’yı ayarlayın ya da çıktı formatını değiştirin. Aynı desen, küçük resimler oluşturma, PDF üretme ya da görüntüleri makine‑öğrenmesi boru hatlarına besleme gibi görevlerde de işe yarar.  
 
 Daha fazla sorunuz mu var? Yorum bırakın, iyi kodlamalar!
-
-![yüksek dpi render örneği](https://example.com/high-dpi-rendering.png "yüksek dpi render örneği")

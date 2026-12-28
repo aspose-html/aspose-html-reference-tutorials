@@ -40,8 +40,6 @@ url: /ja/java/editing-html-documents/how-to-extract-html-in-java-extract-text-hi
 
 ---
 
-![HTML抽出のフローチャート](https://example.com/placeholder.png "HTML抽出例")
-
 *画像の代替テキスト: loading から saving までのワークフローを示す how to extract html の例です。*
 
 ## HTMLの抽出 – ドキュメントの読み込み

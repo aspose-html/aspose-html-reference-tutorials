@@ -142,8 +142,6 @@ File.WriteAllBytes("demo.png", pngStream.ToArray());
 
 `demo.png` dosyasını aşağıdaki gibi bir görünüme sahip olarak alacaksınız:
 
-![html çıktısını nasıl render eder örnek](https://example.com/assets/render-html-output.png "html çıktısını nasıl render eder örnek")
-
 *Alt metin:* **html çıktısını nasıl render eder örnek** – renderlanmış HTML snippet'ini gösteren küçük bir bitmap.
 
 ## HTML'den Görüntüye Dönüştürme – Yaygın Tuzaklar ve İpuçları

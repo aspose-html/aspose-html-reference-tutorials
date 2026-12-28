@@ -284,8 +284,6 @@ Bereit für die nächste Herausforderung? Versuchen Sie, einen Vollbild‑Screen
 
 Wenn Sie auf ein Problem stoßen oder einen coolen Anwendungsfall teilen möchten, hinterlassen Sie unten einen Kommentar. Viel Spaß beim Coden!  
 
-![Beispielausgabe der HTML‑zu‑Bild‑Konvertierung](https://example.com/placeholder-output.png "Beispielausgabe der HTML‑zu‑Bild‑Konvertierung")
-
 ## Verwandte Tutorials
 
 - [HTML zu PNG Java – HTML mit Aspose.HTML in PNG konvertieren](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)

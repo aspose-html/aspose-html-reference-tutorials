@@ -38,8 +38,6 @@ url: /ko/net/html-document-manipulation/create-html-from-string-in-c-custom-reso
 
 외부 서비스 없이, 파일 I/O 없이, 순수 C# 코드만으로 콘솔 애플리케이션이든 ASP.NET 프로젝트이든 바로 사용할 수 있습니다.
 
-![Create HTML from string example](https://example.com/create-html-from-string.png "Create HTML from string example")
-
 *Image alt text: Create HTML from string example showing code snippet and console output.*
 
 ## 사전 요구 사항

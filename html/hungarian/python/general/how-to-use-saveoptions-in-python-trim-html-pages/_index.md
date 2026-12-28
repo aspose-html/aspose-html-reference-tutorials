@@ -190,8 +190,6 @@ Futtasd a szkriptet, állítsd be az `INPUT`‑ot egy bonyolult HTML fájlra, é
 
 Az alábbi gyors diagram szemlélteti a folyamatot – a dokumentum betöltésétől, az erőforrás‑kezelésen át a levágott eredmény mentéséig.
 
-![hogyan használjuk a saveoptions példát](https://example.com/placeholder.png "Diagram, amely bemutatja, hogyan használjuk a SaveOptions‑t HTML oldalak vágásához")
-
 *Alt szöveg:* **hogyan használjuk a saveoptions példát** – a háromlépéses folyamatot mutatja: dokumentum betöltése, konfigurálása és mentése.
 
 ---

@@ -228,5 +228,3 @@ public class HtmlZipController : ControllerBase
 --- 
 
 *カスタムリソースハンドラが HTML を ZIP ファイルに変換する流れを示す画像。*
-
-![カスタムリソースハンドラのワークフロー](https://example.com/placeholder-image.png "カスタムリソースハンドラのワークフロー")

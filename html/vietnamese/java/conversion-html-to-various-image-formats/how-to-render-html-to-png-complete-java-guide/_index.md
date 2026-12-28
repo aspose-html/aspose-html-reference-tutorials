@@ -198,8 +198,6 @@ Bạn sẽ thấy thông báo trên console xác nhận thành công, và PNG s�
 
 ## Ảnh Màn Hình Kết Quả Dự Kiến
 
-![kết quả render html](https://example.com/output-screenshot.png "Ảnh chụp màn hình của tệp PNG đã render – cách render html")
-
 *Hình ảnh trên cho thấy kết quả điển hình khi render một trang HTML đơn giản.*
 
 ---

@@ -182,8 +182,6 @@ class Program
 
 Menjalankan program ini mencetak konfirmasi ramah dan menghasilkan `output.pdf`. Buka PDF—perhatikan teks yang bersih, grafik yang halus, dan rendering font yang akurat. Itulah hasil dari pipeline **convert html to pdf** yang teroptimasi dengan baik.
 
-![contoh convert html to pdf menggunakan Aspose](https://example.com/convert-html-to-pdf.png "contoh convert html to pdf menggunakan Aspose")
-
 *(Teks alt gambar sengaja diatur menjadi “convert html to pdf example using Aspose” untuk memenuhi persyaratan SEO.)*
 
 ## Pertanyaan Umum & Hal-hal yang Perlu Diwaspadai

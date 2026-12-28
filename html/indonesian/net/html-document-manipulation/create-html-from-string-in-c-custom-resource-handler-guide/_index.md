@@ -40,8 +40,6 @@ Dalam panduan ini kami akan membahas solusi lengkap dari awal hingga akhir yang 
 
 Tanpa layanan eksternal, tanpa I/O file, hanya kode C# murni yang dapat Anda sisipkan ke proyek console atau ASP.NET apa pun.
 
-![Create HTML from string example](https://example.com/create-html-from-string.png "Create HTML from string example")
-
 *Teks alt gambar: Contoh membuat HTML dari string yang menampilkan potongan kode dan output console.*
 
 ## Prasyarat

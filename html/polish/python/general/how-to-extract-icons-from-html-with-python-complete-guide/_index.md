@@ -63,8 +63,6 @@ Nie wymagane są zewnętrzne usługi — wystarczy standardowa biblioteka i popu
 
 ---
 
-![Zrzut ekranu pokazujący skrypt Pythona wyodrębniający ikony – jak wyodrębnić ikony](https://example.com/images/extract-icons-python.png "jak wyodrębnić ikony")
-
 *Tekst alternatywny obrazu: "jak wyodrębnić ikony przy użyciu skryptu Pythona"*
 
 ## Wymagania wstępne

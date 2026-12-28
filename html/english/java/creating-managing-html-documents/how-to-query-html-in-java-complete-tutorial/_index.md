@@ -52,8 +52,6 @@ Aspose.HTML offers a **single, well‑documented API** that supports both CSS se
 - **Count elements java** programmatically.  
 - Tips, pitfalls, and variations for real‑world scenarios.
 
-![how to query html example](https://example.com/images/query-html.png "Screenshot showing how to query html with Java")
-
 ## How to Query HTML – Loading the Document
 
 Before you can ask any questions, you need a document object to interrogate. Aspose.HTML’s `HTMLDocument` class does the heavy lifting.

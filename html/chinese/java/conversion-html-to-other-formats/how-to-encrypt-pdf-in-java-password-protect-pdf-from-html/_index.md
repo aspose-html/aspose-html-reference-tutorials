@@ -164,8 +164,6 @@ Converter.convertDocument(
 
 ### 可视化概览
 
-![how to encrypt pdf diagram](https://example.com/images/pdf-encryption.png "how to encrypt pdf diagram")
-
 *该图示意了流程：HTML → Converter → PdfSaveOptions（含加密） → 加密的 PDF。*
 
 ---

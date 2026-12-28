@@ -32,8 +32,6 @@ In diesem Tutorial nehmen wir eine Live‑URL, rendern sie zu einer PNG‑Datei,
 
 > **Pro‑Tipp:** Wenn Sie nur ein schnelles Thumbnail benötigen, können Sie das DPI bei 96 DPI belassen (der Standard für die meisten Bildschirme). Für druckfertige Assets erhöhen Sie es auf 300 DPI oder mehr.
 
-![Beispiel für DPI-Einstellung](https://example.com/images/how-to-set-dpi.png "Beispiel für DPI-Einstellung")
-
 ## Was Sie benötigen
 
 - **Java 17** (oder ein aktuelles JDK).  

@@ -48,8 +48,6 @@ Si vous avez déjà tout cela, super—passons à la suite. Sinon, ajoutez simpl
 
 > **Astuce :** Aspose propose une licence d’essai gratuite ; vous pouvez remplacer la clé commerciale plus tard sans modifier le code.
 
-![Comment définir le décalage dans la conversion HTML vers Markdown](https://example.com/placeholder-image.png "comment définir le décalage")
-
 ## Comment définir le décalage dans le processus de conversion
 
 L’endroit **principal** où vous contrôlez les niveaux de titres est l’objet `MarkdownSaveOptions`. Sa méthode `setHeadingLevelOffset(int)` vous permet de décaler chaque titre vers le haut ou le bas d’une valeur donnée. Vous voulez que toutes les balises `<h1>` deviennent `##` en Markdown ? Passez `1` comme décalage.

@@ -35,8 +35,6 @@ Zastanawiałeś się kiedyś, jak **create fixed thread pool** który może *con
 * Szybki trik **add paragraph HTML** do każdego dokumentu, aby zobaczyć transformację.  
 * Dokładne kroki **save HTML as PDF** i czyszczenie puli wątków.
 
-![Create fixed thread pool diagram](https://example.com/fixed-thread-pool.png "Create fixed thread pool diagram"){alt="Create fixed thread pool diagram"}
-
 ## Krok 1: Utwórz stałą pulę wątków do przetwarzania równoległego
 
 Pierwszą rzeczą, której potrzebujemy, jest pula wątków roboczych odpowiadająca liczbie logicznych rdzeni w maszynie. Użycie `Runtime.getRuntime().availableProcessors()` zapewnia, że nie przekroczymy liczby dostępnych rdzeni CPU, co w rzeczywistości spowolniłoby nas.

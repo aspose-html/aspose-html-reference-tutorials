@@ -37,8 +37,6 @@ Už jste se někdy zamýšleli, jak **vytvořit pevný thread pool**, který dok
 
 Žádné externí nástroje, žádné magické skripty „spusť‑jednou“ – jen čistá Java, pár řádků a jasné vysvětlení *proč* je každá část důležitá.
 
-![Diagram vytvoření pevného thread poolu](https://example.com/fixed-thread-pool.png "Diagram vytvoření pevného thread poolu"){alt="Diagram vytvoření pevného thread poolu"}
-
 ## Krok 1: Vytvoření pevného thread poolu pro paralelní zpracování
 
 Prvním, co potřebujeme, je pool pracovních vláken odpovídající počtu logických jader na stroji. Použití `Runtime.getRuntime().availableProcessors()` zaručuje, že nepřetížíme CPU, což by nás ve skutečnosti zpomalilo.

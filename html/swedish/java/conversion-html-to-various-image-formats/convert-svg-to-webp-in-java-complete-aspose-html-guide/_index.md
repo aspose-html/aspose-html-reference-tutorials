@@ -41,8 +41,6 @@ Det är allt—inga extra bildbehandlingsverktyg, inga inhemska binärer att kom
 
 ---
 
-![konvertera svg till webp exempel](https://example.com/placeholder.png "konvertera svg till webp exempel")
-
 *Bilden ovan illustrerar en typisk SVG → WebP‑konverteringspipeline.*
 
 ## Steg 1: Lägg till Aspose.HTML i ditt bygge

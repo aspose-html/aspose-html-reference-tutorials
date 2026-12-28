@@ -40,8 +40,6 @@ Bu öğreticide, Aspose.HTML for Python kullanarak **save markdown from html** i
 
 ---
 
-![Aspose.HTML kullanarak html'yi markdown'a dönüştürme iş akışı diyagramı](https://example.com/convert-html-to-markdown-workflow.png "html'yi markdown'a dönüştürme iş akışı")
-
 ## Gereksinimler
 
 - Python 3.8+ (kod 3.9, 3.10 ve daha yeni sürümlerde de çalışır)

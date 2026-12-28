@@ -259,8 +259,6 @@ Probieren Sie das aus, und Sie werden schnell sehen, wie flexibel Aspose.HTML f�
 
 Viel Spaß beim Coden! 🚀
 
-![Beispiel für formatierten Absatz – Paragraphstil ändern](https://example.com/images/change-paragraph-style.png "Beispiel für Paragraphstil ändern")
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.

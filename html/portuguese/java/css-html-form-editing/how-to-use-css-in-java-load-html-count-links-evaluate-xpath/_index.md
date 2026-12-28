@@ -257,8 +257,6 @@ Pronto para experimentar? Tente trocar o selector CSS por `section article[data-
 
 Se este guia foi útil, sinta‑se à vontade para compartilhá‑lo, dar uma estrela ao repositório ou deixar um comentário com seus próprios casos de uso. Feliz codificação!
 
-![exemplo de como usar css](https://example.com/diagram.png "exemplo de como usar css")
-
 ---
 
 ## O que Você Deve Aprender a Seguir?

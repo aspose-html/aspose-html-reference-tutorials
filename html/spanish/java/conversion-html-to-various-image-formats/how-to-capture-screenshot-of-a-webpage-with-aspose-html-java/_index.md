@@ -157,5 +157,3 @@ Ahora dispones de una solución sólida, de extremo a extremo, para **cómo capt
 Siéntete libre de experimentar: cambia el DPI para obtener activos de calidad de impresión, sustituye PNG por JPEG si el tamaño del archivo es crítico, o integra este código en una canalización CI para pruebas automatizadas de regresión UI.  
 
 ¿Tienes preguntas sobre **cómo convertir html** en otros entornos, o necesitas ayuda con trucos de autenticación? Deja un comentario abajo, ¡y feliz codificación!  
-
-![how to capture screenshot of a webpage using Aspose HTML Java](https://example.com/assets/screenshot-demo.png "how to capture screenshot of a webpage using Aspose HTML Java")

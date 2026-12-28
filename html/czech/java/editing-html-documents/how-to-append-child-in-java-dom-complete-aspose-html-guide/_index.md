@@ -164,8 +164,6 @@ Všimněte si, že `<div class="greeting">` se objeví jak jako náhrada za `#ol
 
 ## Vizualizace
 
-![how to append child example](https://example.com/append-child-diagram.png "Diagram showing how a new div is appended to the body and replaces an old element"){: alt="příklad jak přidat podřízený"}
-
 Ilustrace výše mapuje každý úsek kódu na výsledný DOM strom, což usnadňuje pochopení, kde jsou uzly vloženy, nahrazeny nebo odstraněny.
 
 ## Časté otázky a okrajové případy

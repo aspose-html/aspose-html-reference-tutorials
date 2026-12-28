@@ -169,8 +169,6 @@ foreach (var file in htmlFiles)
 
 ---
 
-![Διάγραμμα που απεικονίζει τη ροή από αρχείο HTML → μηχανή απόδοσης Aspose.HTML → έξοδο PNG](https://example.com/placeholder.png "Διάγραμμα ροής δημιουργίας PNG από HTML")
-
 *Κείμενο alt εικόνας:* **Διάγραμμα ροής δημιουργίας PNG από HTML**
 
 ---

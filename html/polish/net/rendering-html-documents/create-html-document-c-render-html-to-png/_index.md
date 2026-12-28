@@ -42,8 +42,6 @@ Dodamy także inne popularne frazy, które możesz wyszukiwać — **convert HTM
 
 To wszystko — żadnych dodatkowych usług, żadnych API w chmurze, tylko jedna biblioteka i kilka linii C#.
 
-![Utwórz dokument HTML C# – przykład](https://example.com/placeholder.png "utwórz dokument html c# – przykład")
-
 *(Tekst alternatywny obrazu: create html document c# example – pokazuje prosty akapit renderowany jako PNG)*
 
 ## Krok 1 — Utwórz dokument HTML w C#

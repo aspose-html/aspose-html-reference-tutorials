@@ -138,8 +138,6 @@ HTML edited and saved.
 
 Обратите внимание на новый `<p>` непосредственно перед закрывающим тегом `</body>` – это эффект **append child to body**, которого мы добивались.
 
-![Диаграмма, показывающая, как узел абзаца добавляется к элементу body – append child to body](https://example.com/append-child-body.png "пример append child to body")
-
 *Текст alt изображения: **append child to body** иллюстрация*
 
 ## Часто задаваемые вопросы и подводные камни

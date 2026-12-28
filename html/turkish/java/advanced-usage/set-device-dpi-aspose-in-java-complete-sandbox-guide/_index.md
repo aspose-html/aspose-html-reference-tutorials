@@ -193,8 +193,6 @@ Bir sonraki adıma hazır mısınız? CSS grid düzeni kullanan bir sayfayı ren
 
 Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın ya da Aspose.HTML for Java dokümantasyonuna göz atın—gereken her şey zaten burada sunulmuş durumda. Kodlamanın tadını çıkarın!  
 
-![cihaz DPI'sını ayarla aspose sandbox diyagramı](https://example.com/images/set-device-dpi-aspose.png "DPI ve viewport konfigürasyonunu gösteren diyagram Aspose.HTML sandbox içinde")
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.

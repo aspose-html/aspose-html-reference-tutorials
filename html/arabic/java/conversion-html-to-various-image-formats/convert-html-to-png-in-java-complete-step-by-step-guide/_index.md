@@ -205,5 +205,3 @@ pngOptions.setBackgroundColor(new java.awt.Color(0,0,0,0));
 بعد ذلك، يمكنك استكشاف **تحويل صفحة ويب إلى صورة** بصيغ أخرى (JPEG، BMP) عبر تغيير خاصية `setFormat` في `ImageConversionOptions`، أو الغوص في توليد PDF باستخدام نفس المكتبة. على أي حال، لديك الآن أساس قوي للرسم البرمجي للصور في Java.
 
 برمجة سعيدة، ولا تتردد في التجربة—في كثير من الأحيان تكون أفضل النتائج من تعديل أبعاد الـ sandbox أو إعداد DPI. إذا واجهت أي صعوبات، اترك تعليقًا أدناه؛ سأكون سعيدًا بالمساعدة! 
-
-![convert html to png example](https://example.com/placeholder-image.png "نتيجة تحويل html إلى png")

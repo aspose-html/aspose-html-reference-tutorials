@@ -116,8 +116,6 @@ public class JavaScriptEvalTutorial {
 
 ---
 
-![παράδειγμα αξιολόγησης javascript σε java](https://example.com/images/eval-js-in-java.png)
-
 *Κείμενο εναλλακτικής εικόνας: παράδειγμα αξιολόγησης javascript σε java – δείχνει μια κονσόλα Java που εκτυπώνει αποτελέσματα*
 
 ## Συνηθισμένες Παραλλαγές & Ακραίες Περιπτώσεις

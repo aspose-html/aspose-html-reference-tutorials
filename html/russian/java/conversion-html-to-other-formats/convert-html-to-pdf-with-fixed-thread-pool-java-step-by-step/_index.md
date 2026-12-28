@@ -256,8 +256,6 @@ public class ParallelConversionTutorial {
 
 ## Иллюстрация
 
-![convert html to pdf example](https://example.com/convert-html-to-pdf-diagram.png "Diagram showing parallel conversion of HTML files to PDF using a fixed thread pool")
-
 [convert html to pdf example](https://example.com/convert-html-to-pdf-diagram.png "Diagram showing parallel conversion of HTML files to PDF using a fixed thread pool")
 
 *Диаграмма (alt‑текст включает основной ключевой запрос) визуализирует, как каждый поток берёт HTML‑файл, выполняет конвертацию и записывает PDF‑результат.*

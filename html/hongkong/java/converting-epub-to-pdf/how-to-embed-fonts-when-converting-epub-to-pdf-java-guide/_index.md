@@ -170,8 +170,6 @@ public class ConvertEpubToPdf {
 
 ## 視覺摘要
 
-![說明在 EPUB 轉 PDF 期間如何嵌入字型的圖示](https://example.com/diagram-embed-fonts.png "如何嵌入字型")
-
 *上圖顯示了流程：EPUB → HTMLDocument → PdfSaveOptions（嵌入字型 + 邊距） → Converter → PDF。*
 
 ## 結論

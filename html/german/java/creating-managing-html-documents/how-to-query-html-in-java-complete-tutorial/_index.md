@@ -54,8 +54,6 @@ Aspose.HTML bietet eine **einzige, gut dokumentierte API**, die sowohl CSS‑Sel
 - **Elemente in Java programmgesteuert zählen**.  
 - Tipps, Stolperfallen und Varianten für reale Szenarien.
 
-![Beispiel für HTML-Abfrage](https://example.com/images/query-html.png "Screenshot, der zeigt, wie man HTML mit Java abfragt")
-
 ## Wie man HTML abfragt – Laden des Dokuments
 
 Bevor Sie Fragen stellen können, benötigen Sie ein Dokument‑Objekt zum Untersuchen. Die Klasse `HTMLDocument` von Aspose.HTML übernimmt die schwere Arbeit.

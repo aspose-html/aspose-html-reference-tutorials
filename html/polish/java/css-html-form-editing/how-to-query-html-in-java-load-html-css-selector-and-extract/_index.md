@@ -177,8 +177,6 @@ Jeśli liczby wynoszą zero, sprawdź ponownie składnię selektora i rzeczywist
 
 ## Bonus: Przegląd wizualny (obraz)
 
-![how to query html diagram showing load → CSS selector → XPath extraction](https://example.com/images/query-html-diagram.png "how to query html diagram")
-
 *Tekst alternatywny zawiera główne słowo kluczowe, spełniając wymogi SEO dla obrazów.*
 
 ---

@@ -216,8 +216,6 @@ Ready to go further? Check out related topics like **generate PDF from HTML file
 
 Happy coding, and feel free to drop a comment if you hit any snags! 
 
-![convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

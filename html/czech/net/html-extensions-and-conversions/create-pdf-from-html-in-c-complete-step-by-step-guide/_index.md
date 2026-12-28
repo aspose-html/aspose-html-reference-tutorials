@@ -127,8 +127,6 @@ Otevřete soubor v libovolném PDF prohlížeči – Adobe Reader, Foxit nebo do
 
 ## Vizuální přehled
 
-![Diagram showing create pdf from html workflow – load HTML, configure rendering, save as PDF](https://example.com/images/pdf-from-html-workflow.png)
-
 *Alt text:* **create pdf from html workflow diagram**
 
 ## Závěr

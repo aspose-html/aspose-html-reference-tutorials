@@ -190,8 +190,6 @@ A: Χρησιμοποιήστε `PdfConversionOptions.setPdfACompliance(PdfAComp
 
 ## Οπτική επισκόπηση
 
-![διάγραμμα παραδείγματος how to compress pdf](https://example.com/images/compress-pdf-diagram.png "Διάγραμμα που δείχνει τη ροή μετατροπής από HTML → Sandbox (custom screen) → PDF options (compress) → Output PDF")
-
 *Το κείμενο alt περιλαμβάνει τη βασική λέξη-κλειδί για να ικανοποιήσει τις απαιτήσεις SEO.*
 
 ## Συμπέρασμα

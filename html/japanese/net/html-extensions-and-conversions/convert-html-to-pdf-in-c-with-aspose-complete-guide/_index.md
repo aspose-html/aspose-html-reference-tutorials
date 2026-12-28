@@ -178,8 +178,6 @@ class Program
 
 このプログラムを実行すると、親切な確認メッセージが表示され、`output.pdf` が生成されます。PDF を開くと、テキストがクリアで、グラフィックが滑らか、フォントレンダリングが忠実であることが分かります。これは、最適化された **convert html to pdf** パイプラインの結果です。
 
-![convert html to pdf example using Aspose](https://example.com/convert-html-to-pdf.png "convert html to pdf example using Aspose")
-
 *(画像の alt テキストは SEO 要件を満たすために意図的に “convert html to pdf example using Aspose” と設定されています。)*
 
 ## よくある質問と落とし穴

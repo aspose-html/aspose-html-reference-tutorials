@@ -200,8 +200,6 @@ Aspose.HTML zapewnia pełnoprawny DOM podobny do przeglądarek, co jest bardziej
 
 ## Przegląd wizualny
 
-![przykład zmiany tekstu h1](https://example.com/images/change-h1-text.png "Diagram pokazujący przed/po zmianie tekstu h1 w MHTML")
-
 *Tekst alternatywny obrazu: przykład zmiany tekstu h1* – to zdjęcie ilustruje nagłówek przed i po uruchomieniu kodu Java.
 
 ## Podsumowanie

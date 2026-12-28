@@ -177,8 +177,6 @@ Heading 2: Chapter 2 – Getting Started
 
 ## مكافأة: نظرة بصرية (صورة)
 
-![how to query html diagram showing load → CSS selector → XPath extraction](https://example.com/images/query-html-diagram.png "how to query html diagram")
-
 *النص البديل يتضمن الكلمة المفتاحية الأساسية، لتلبية تحسين محركات البحث للصور.*
 
 ---

@@ -195,8 +195,6 @@ Ha CSS elrendezés számításokra vagy tényleges renderelésre van szükséged
 
 ## Vizuális áttekintés
 
-![JavaScript Java végrehajtási munkafolyamat diagram](https://example.com/execute-js-java.png "JavaScript Java diagram, amely bemutatja a dokumentum betöltését → szkript motor → DOM módosítás → kimenet")
-
 *Kép alternatív szöveg:* *execute javascript java diagram, amely bemutatja a lépéseket a JavaScript HTML-en történő futtatásához és egy elem body‑hoz való hozzáadásához.*
 
 ## Következtetés

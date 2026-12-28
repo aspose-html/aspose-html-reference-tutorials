@@ -173,8 +173,6 @@ class FontStyleDemo
 
 프로그램을 실행하면 데스크톱에 `styled.pdf` 파일이 생성됩니다. 파일을 열면 24 px 이탤릭 Arial로 표시된 **Hello, Aspose.HTML!** 텍스트가 한 페이지에 나타나며, 이는 CSS가 지정한 그대로입니다.
 
-![render html to pdf example](https://example.com/render-html-to-pdf.png "Screenshot of the generated PDF – render html to pdf")
-
 ## 자주 묻는 질문 및 엣지 케이스
 
 ### 외부 폰트를 사용할 수 있나요?

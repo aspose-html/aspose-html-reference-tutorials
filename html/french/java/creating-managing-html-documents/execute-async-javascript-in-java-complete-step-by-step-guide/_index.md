@@ -214,8 +214,6 @@ public class JsExecution {
 
 ## Vue d’ensemble visuelle  
 
-![capture d'écran du résultat de l'exécution de javascript asynchrone](https://example.com/placeholder.png "sortie console de l'exécution de javascript asynchrone")
-
 *Texte alternatif de l'image :* **execute async javascript** sortie console affichant le titre récupéré.
 
 ---

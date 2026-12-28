@@ -128,8 +128,6 @@ Buka file tersebut di penampil PDF apa pun—Adobe Reader, Foxit, atau bahkan br
 
 ## Gambaran Visual
 
-![Diagram yang menunjukkan alur kerja create pdf from html – muat HTML, konfigurasikan rendering, simpan sebagai PDF](https://example.com/images/pdf-from-html-workflow.png)
-
 *Teks alternatif:* **create pdf from html workflow diagram**
 
 ## Kesimpulan

@@ -175,8 +175,6 @@ public class SandboxTutorial {
 
 ## Visual Reference
 
-![как читать css в симуляции песочницы](https://example.com/images/css-read-sandbox.png "как читать css в симуляции песочницы")
-
 *Скриншот показывает вывод консоли после выполнения кода из руководства.*
 
 ## Conclusion

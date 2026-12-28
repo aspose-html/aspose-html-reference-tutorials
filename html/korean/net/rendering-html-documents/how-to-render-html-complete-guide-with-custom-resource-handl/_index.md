@@ -140,8 +140,6 @@ File.WriteAllBytes("demo.png", pngStream.ToArray());
 
 `demo.png` 파일이 대략 다음과 같이 생성됩니다:
 
-![how to render html output example](https://example.com/assets/render-html-output.png "how to render html output example")
-
 *Alt text:* **how to render html output example** – 렌더링된 HTML 스니펫을 보여주는 작은 비트맵.
 
 ---

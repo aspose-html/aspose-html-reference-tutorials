@@ -50,8 +50,6 @@ Voici le problème : le `ExecutorService` de Java vous permet de créer un **f
 
 C’est tout. Aucun serveur supplémentaire, aucune gymnastique Docker. Juste du Java pur et une base solide **java thread pool tutorial**.
 
-![diagramme du java thread pool tutorial](https://example.com/thread-pool-diagram.png "java thread pool tutorial – aperçu visuel du flux de conversion parallèle")
-
 *Texte alternatif : diagramme illustrant un java thread pool tutorial qui traite plusieurs fichiers HTML simultanément.*
 
 ## Étape 1 – Lister les fichiers HTML que vous souhaitez convertir  

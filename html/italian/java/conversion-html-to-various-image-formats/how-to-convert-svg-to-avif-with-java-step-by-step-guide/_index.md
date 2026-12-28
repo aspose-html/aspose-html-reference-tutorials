@@ -50,8 +50,6 @@ Prima di immergerci nel codice, assicurati di avere:
 
 È tutto. Nessuna dipendenza nativa aggiuntiva, nessuno strumento da riga di comando, solo Java puro.
 
-![esempio di come convertire svg in avif](https://example.com/placeholder.png "Illustrazione del processo di conversione da SVG a AVIF – come convertire svg in avif")
-
 ## Passo 1: Configura il Progetto e Aggiungi Aspose.HTML
 
 Prima di tutto, crea un nuovo progetto Maven (o Gradle). Aggiungi la dipendenza Aspose.HTML al tuo **pom.xml**:

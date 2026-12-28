@@ -132,8 +132,6 @@ using (Bitmap bitmapImage = document.RenderToBitmap(renderingOptions))
 
 Na het uitvoeren van het programma (`dotnet run`) zou je een bestand genaamd **hello.png** in de projectmap moeten zien. Het openen ervan toont een wit canvas met een grote “Hello, world!”‑koptekst gerenderd in Arial 24 pt.
 
-![Diagram die HTML naar afbeelding conversie stroom toont](https://example.com/diagram.png "HTML naar Afbeelding Conversiestroom"){: alt="Diagram die HTML naar afbeelding conversie stroom toont"}
-
 *(De alt‑tekst van de afbeelding bevat het primaire zoekwoord voor SEO.)*
 
 ## Stap 5: Verifieer de output en behandel veelvoorkomende randgevallen

@@ -215,8 +215,6 @@ Aspose.HTML 会自动识别 `pageNumber` 和 `totalPages` 占位符。
 
 祝编码愉快，遇到问题欢迎在评论区留言！
 
-![convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，帮助你在本教程展示的技术之上进一步提升。每篇资源都提供完整可运行的代码示例以及逐步解释，帮助你掌握更多 API 功能并探索在项目中实现的替代方案。

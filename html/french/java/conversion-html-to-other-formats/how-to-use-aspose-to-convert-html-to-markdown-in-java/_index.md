@@ -172,8 +172,6 @@ Le Markdown lui‑même ne supporte pas le CSS, mais Aspose peut intégrer les s
 
 ## Vue d’ensemble visuelle
 
-![diagramme du flux de conversion avec aspose](https://example.com/images/aspose-html-to-md.png "flux de conversion avec aspose")
-
 *Le texte alternatif de l’image contient le mot‑clé principal, répondant aux exigences SEO.*
 
 ---

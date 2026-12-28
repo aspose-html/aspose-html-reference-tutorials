@@ -198,8 +198,6 @@ python convert_svg.py ./assets/logo.svg ./output/logo.png
 
 Θα πρέπει να δείτε ένα πράσινο σημάδι ελέγχου και το αρχείο PNG θα εμφανιστεί στο `./output`.  
 
-![αποτέλεσμα μετατροπής svg σε png](https://example.com/images/convert-svg-to-png.png "Αποτέλεσμα της λειτουργίας μετατροπής svg σε png")
-
 *Η παραπάνω εικόνα δείχνει ένα μικρό λογότυπο που αρχικά ήταν SVG, τώρα ραστερική ως καθαρό PNG.*
 
 ---

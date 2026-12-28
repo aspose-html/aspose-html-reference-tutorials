@@ -48,8 +48,6 @@ V tomto tutoriálu si ukážeme **jak stáhnout ikony** z HTML souboru pomocí �
 
 Máte to? Skvělé — pojďme na to.
 
-![Příklad stažení ikon](https://example.com/placeholder.png "how to download icons example")
-
 ---
 
 ## Krok 1: Načtěte HTML dokument v Pythonu  

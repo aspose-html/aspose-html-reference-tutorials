@@ -173,8 +173,6 @@ PDF created with custom layout at YOUR_DIRECTORY/output.pdf
 * ขอบกระดาษสม่ำเสมอรอบเนื้อหา  
 * CSS ถูกนำไปใช้เหมือนกับการพิมพ์ (ขอบคุณ `setMediaType("print")`)
 
-![Convert HTML to PDF example output](https://example.com/convert-html-to-pdf-output.png "convert html to pdf example output")
-
 *ข้อความอธิบายภาพรวมถึงคีย์เวิร์ดหลักสำหรับ SEO.*
 
 ## กรณีขอบเขตที่พบบ่อยและวิธีจัดการ

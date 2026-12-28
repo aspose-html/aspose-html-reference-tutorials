@@ -132,8 +132,6 @@ This is **bold** text.
 
 ---
 
-![展示从 HTML 输入到 Markdown 输出流程的示意图 – convert html to markdown python](https://example.com/convert-html-to-markdown-python.png "convert html to markdown python 示例")
-
 *上图展示了转换流水线。*
 
 ## 替代库（当 Aspose 不可用时）

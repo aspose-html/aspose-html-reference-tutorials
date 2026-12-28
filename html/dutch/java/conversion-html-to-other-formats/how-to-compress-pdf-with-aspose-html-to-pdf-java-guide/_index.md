@@ -190,8 +190,6 @@ A: Gebruik `PdfConversionOptions.setPdfACompliance(PdfACompliance.PdfA_1b)` vó�
 
 ## Visueel overzicht
 
-![hoe pdf comprimeren voorbeeld diagram](https://example.com/images/compress-pdf-diagram.png "Diagram dat de conversiepijplijn toont van HTML → Sandbox (aangepast scherm) → PDF‑opties (compress) → Uitvoer‑PDF")
-
 *Alt‑tekst bevat het primaire zoekwoord om te voldoen aan SEO‑vereisten.*
 
 ## Conclusie

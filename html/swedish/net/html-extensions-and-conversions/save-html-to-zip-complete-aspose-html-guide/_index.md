@@ -66,8 +66,6 @@ I den här handledningen går vi igenom ett komplett, körbart exempel som visar
 
 ---
 
-![Diagram som visar flödet för att spara HTML till zip](https://example.com/images/save-html-to-zip-diagram.png "exempel på diagram för att spara html till zip")
-
 ## Spara HTML till ZIP – Steg‑för‑steg‑översikt
 
 Nedan är den övergripande planen. Varje punkt motsvarar ett senare H2‑avsnitt.

@@ -159,8 +159,6 @@ public class ConvertHtmlToPdfWithOptions {
 - Text och bilder visas skarpt tack vare 300 DPI‑inställningen.  
 - Marginalerna är identiska på alla sidor, vilket ger dokumentet ett rent, professionellt utseende.
 
-![convert html to pdf example output](https://example.com/convert-html-to-pdf.png "convert html to pdf example output")
-
 *Skärmdumpen ovan visar ett exempel‑PDF genererat av koden — märk de enhetliga marginalerna och den skarpa renderingen.*
 
 ## Vanliga frågor & edge‑cases

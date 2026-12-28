@@ -235,8 +235,6 @@ Jalankan, dan Anda akan melihat seluruh paket HTML tercetak ke konsol. Ganti URL
 
 ## Ilustrasi Gambar
 
-![how to save html example](https://example.com/placeholder-image.png)
-
 *Alt text:* **contoh cara menyimpan html** – menggambarkan memory stream yang berisi HTML + sumber daya.
 
 ---

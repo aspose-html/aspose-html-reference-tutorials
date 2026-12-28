@@ -37,8 +37,6 @@ W tym tutorialu przejdziemy przez cały proces: wczytanie małego fragmentu HTML
 
 Żadnych innych zależności. Jeśli masz już projekt, po prostu dodaj pakiet NuGet i gotowe.
 
-![Screenshot showing combined bold and italic text in a browser – combine bold and italic](https://example.com/combine-bold-italic.png)
-
 *Tekst alternatywny obrazu: połącz pogrubienie i kursywę*
 
 ## Krok 1: Wczytaj fragment HTML i utwórz dokument

@@ -35,8 +35,6 @@ url: /zh-hant/java/message-handling-networking/set-custom-user-agent-in-java-loa
 
 就這樣——不需要額外的伺服器、也不需要無頭瀏覽器，僅需幾行簡潔的 Java 程式碼。
 
-![設定自訂使用者代理範例](https://example.com/image.png "在 Java 沙盒中設定自訂使用者代理")
-
 ## 步驟 1：設定沙盒 – 這裡是你 **set custom user agent** 的地方
 
 沙盒是一個輕量且隔離的環境，模擬瀏覽器的行為。首先，我們建立一個 `SandboxOptions` 物件，並告訴它我們想要的螢幕尺寸與 *User‑Agent* 字串。

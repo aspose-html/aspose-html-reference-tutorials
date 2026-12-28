@@ -56,8 +56,6 @@ url: /ar/java/conversion-html-to-other-formats/how-to-convert-webpage-to-pdf-in-
 
 ---
 
-![مثال على كيفية تحويل صفحة ويب إلى PDF](https://example.com/images/convert-webpage-to-pdf.png "توضيح تحويل صفحة ويب إلى PDF باستخدام Aspose.HTML في جافا")
-
 ## الخطوة 1 – إعداد بيئة Sandbox للتصيير (الكلمة المفتاحية الأساسية في التنفيذ)
 
 عند تحويل صفحة ويب حية، يحتاج محرك التصيير إلى معرفة أبعاد نافذة العرض (viewport)، نسبة بكسل الجهاز، وغيرها من تفاصيل البيئة. بدون sandbox، قد تحصل على محتوى مقطّع أو صور مفقودة.

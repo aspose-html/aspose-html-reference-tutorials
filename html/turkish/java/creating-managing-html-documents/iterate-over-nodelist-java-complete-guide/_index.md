@@ -126,8 +126,6 @@ https://example.com/page2
 
 ## Bonus – Görsel Özet
 
-![NodeList Java Üzerinde Döngü diyagramı, yükleme, namespace kaydı, querySelectorAll ve iterasyon adımlarını gösterir](https://example.com/iterate-nodelist-java.png "NodeList Java Üzerinde Döngü")
-
 *Alt metin, SEO'yu karşılamak için ana anahtar kelimeyi içerir.*
 
 ---

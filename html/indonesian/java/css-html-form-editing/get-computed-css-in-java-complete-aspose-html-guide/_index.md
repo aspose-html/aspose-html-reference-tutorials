@@ -196,8 +196,6 @@ Menjalankan kode ini pada Java 17 dengan Aspose HTML 23.12 mencetak nilai 
 
 ## Diagram – Gambaran Visual
 
-![Diagram showing get computed css process in Java](https://example.com/diagram-get-computed-css.png "Diagram showing get computed css process in Java")
-
 *Gambar ini menggambarkan alur dari memuat string HTML hingga mengekstrak nilai CSS terhitung.*
 
 ## Kesimpulan

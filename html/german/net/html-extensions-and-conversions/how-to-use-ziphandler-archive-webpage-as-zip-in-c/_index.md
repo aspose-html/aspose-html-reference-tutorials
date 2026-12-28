@@ -70,8 +70,6 @@ In diesem Tutorial führen wir Sie durch ein vollständiges, ausführbares Beisp
 
 Das war's. Bereit? Dann legen wir los.
 
-![Diagramm, das zeigt, wie man ZipHandler verwendet, um eine Webseite als ZIP zu archivieren](https://example.com/ziphandler-diagram.png "Diagramm, das zeigt, wie man ZipHandler verwendet, um eine Webseite als ZIP zu archivieren")
-
 ## Wie man ZipHandler verwendet: Einrichten des ZIP‑Archivs
 
 Das Erste, was Sie tun müssen, ist, eine Instanz von `ZipHandler` zu erstellen. Betrachten Sie sie als den „Container“, der die Daten empfängt, die Sie hinein streamen. Sie geben ihr einen Dateipfad, an dem die endgültige `.zip`‑Datei abgelegt werden soll.

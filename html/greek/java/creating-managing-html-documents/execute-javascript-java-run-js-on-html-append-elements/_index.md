@@ -196,8 +196,6 @@ try {
 
 ## Οπτική Επισκόπηση
 
-![Διάγραμμα ροής Execute JavaScript Java](https://example.com/execute-js-java.png "Διάγραμμα Execute JavaScript Java που δείχνει τη φόρτωση εγγράφου → μηχανή script → τροποποίηση DOM → έξοδο")
-
 *Κείμενο alt εικόνας:* *διάγραμμα execute javascript java που απεικονίζει τα βήματα για την εκτέλεση JavaScript σε HTML και την προσθήκη ενός στοιχείου στο body.*
 
 ## Συμπέρασμα

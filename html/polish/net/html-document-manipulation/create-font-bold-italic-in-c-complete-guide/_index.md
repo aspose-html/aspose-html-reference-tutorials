@@ -171,8 +171,6 @@ Co dalej? Spróbuj zamienić rodzinę `Font`, poeksperymentuj z `WebFontStyle.Un
 
 Śmiało modyfikuj przykład, wstawiaj go do większego potoku generowania stron lub podziel się własnymi usprawnieniami w komentarzach. Powodzenia w kodowaniu! 
 
-![Zrzut ekranu pokazujący pogrubiony‑pochylony tekst Arial utworzony w samouczku – przykład tworzenia pogrubionej kursywy czcionki](https://example.com/images/create-font-bold-italic.png "przykład tworzenia pogrubionej kursywy czcionki")
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.

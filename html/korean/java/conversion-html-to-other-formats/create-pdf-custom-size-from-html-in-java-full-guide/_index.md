@@ -184,8 +184,6 @@ public class ConvertWithOptions {
 ## 시각적 참고
 아래는 생성된 PDF(A5 세로)의 빠른 스크린샷입니다. SEO 목적을 위해 주요 키워드를 alt 텍스트에 포함했습니다.
 
-![PDF 맞춤 크기 생성 예시](https://example.com/images/create-pdf-custom-size.png "PDF 맞춤 크기 생성 예시")
-
 ## 요약: 달성한 내용
 우리는 **HTML을 PDF로 변환하는 Java 프로그램**을 만들고, **맞춤 페이지 크기를 명시적으로 설정**했으며, **더 선명한 출력을 위해 DPI를 높였습니다**. 이 솔루션은 독립형이며 Aspose.HTML만 사용하고, Maven 기반 프로젝트에 바로 삽입할 수 있습니다.
 

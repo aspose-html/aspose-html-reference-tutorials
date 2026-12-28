@@ -84,8 +84,6 @@ url: /ar/java/css-html-form-editing/how-to-read-css-in-java-complete-aspose-html
 
 هذا كل شيء — لا متصفحات ثقيلة، لا Selenium، فقط Java صافية.
 
-![Screenshot showing a Java IDE loading an HTML file – how to read css](https://example.com/images/java-read-css.png "how to read css in Java example")
-
 ## كيفية قراءة CSS في Java – خطوة بخطوة
 
 سنقسم العملية إلى أربع خطوات قابلة للهضم. كل خطوة لها هدف واضح، ومقتطف كود، وتفسير قصير *لماذا* هي مهمة.

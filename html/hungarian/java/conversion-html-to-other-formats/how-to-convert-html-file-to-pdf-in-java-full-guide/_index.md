@@ -88,8 +88,6 @@ Ennyi. Ha megvan ez a három dolog, már indulhatsz.
 
 ---
 
-![Diagram showing how to convert HTML file to PDF in Java](https://example.com/images/convert-html-to-pdf-java.png "How to Convert HTML File to PDF in Java")
-
 *Image alt text: Diagram showing how to convert HTML file to PDF in Java* → *Kép alternatív szövege: Diagram, amely bemutatja, hogyan konvertáljunk HTML fájlt PDF‑re Java‑ban*
 
 ---

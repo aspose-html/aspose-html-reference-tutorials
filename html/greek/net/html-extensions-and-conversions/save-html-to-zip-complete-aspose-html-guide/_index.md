@@ -68,8 +68,6 @@ url: /el/net/html-extensions-and-conversions/save-html-to-zip-complete-aspose-ht
 
 ---
 
-![Διάγραμμα που δείχνει τη ροή αποθήκευσης HTML σε zip](https://example.com/images/save-html-to-zip-diagram.png "διάγραμμα παραδείγματος αποθήκευσης html σε zip")
-
 ## Αποθήκευση HTML σε ZIP – Επισκόπηση Βήμα‑Βήμα
 
 Παρακάτω είναι το υψηλού επιπέδου σχέδιο. Κάθε κουκίδα αντιστοιχεί σε μια ενότητα H2 παρακάτω.

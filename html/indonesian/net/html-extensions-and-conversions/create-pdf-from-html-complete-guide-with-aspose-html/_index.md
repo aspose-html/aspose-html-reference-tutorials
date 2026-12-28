@@ -147,8 +147,6 @@ namespace AsposeHtmlToPdfDemo
 - **Visual:** PDF satu halaman yang berisi judul dan paragraf. Teks paragraf tampak tajam, tanpa keburaman anti‑aliasing.  
 - **Output console:** `PDF successfully created at: output/hinted.pdf`
 
-![contoh membuat pdf dari html](https://example.com/images/create-pdf-from-html.png "Buat PDF dari HTML – tampilan hasil")
-
 *Image alt text:* **contoh membuat pdf dari html** – menampilkan PDF yang dirender dengan teks yang di‑hint.
 
 ## Tingkatkan Kualitas Teks PDF – Mengapa Hinting Membantu

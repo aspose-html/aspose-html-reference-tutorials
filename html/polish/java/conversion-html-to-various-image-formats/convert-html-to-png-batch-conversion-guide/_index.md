@@ -73,8 +73,6 @@ W tym samouczku przeprowadzimy Cię przez kompletną, gotową do uruchomienia r
 
 ---
 
-![Diagram przedstawiający przepływ z folderu HTML → konwertera wsadowego Java → folderu wyjściowego PNG (convert html to png)](https://example.com/convert-html-to-png-flow.png "przepływ convert html to png")
-
 *Tekst alternatywny obrazu: diagram ilustrujący, jak convert html to png przy użyciu procesu wsadowego Java.*
 
 ## Szybkie odpowiedzi

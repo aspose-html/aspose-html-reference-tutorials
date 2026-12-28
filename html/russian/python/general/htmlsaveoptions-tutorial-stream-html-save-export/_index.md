@@ -189,8 +189,6 @@ python stream_save_example.py
 
 ## Визуальный обзор
 
-![htmlsaveoptions tutorial diagram](https://example.com/diagram.png "htmlsaveoptions tutorial")
-
 *Alt text:* **htmlsaveoptions tutorial diagram** – иллюстрирует поток от загрузки большого HTML‑файла, применения обработки ресурсов и потокового сохранения.
 
 ## Почему этот подход рекомендуется

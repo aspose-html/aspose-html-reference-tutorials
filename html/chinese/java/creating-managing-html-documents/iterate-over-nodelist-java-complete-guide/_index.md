@@ -124,8 +124,6 @@ https://example.com/page2
 
 ## Bonus – Visual Summary
 
-![遍历 NodeList Java 图示，展示加载、命名空间注册、querySelectorAll 和迭代步骤](https://example.com/iterate-nodelist-java.png "遍历 NodeList Java")
-
 *Alt text includes the primary keyword to satisfy SEO.*
 
 ---

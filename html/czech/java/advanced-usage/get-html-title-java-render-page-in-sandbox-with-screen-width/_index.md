@@ -165,5 +165,3 @@ Všechny tyto příklady staví na stejném konceptu sandboxu, takže kódové v
 Ukázali jsme vám, jak spolehlivě **get HTML title java** vytvořením sandboxu, který **set screen width java**, načtením vzdálené stránky a následným **extract page title java** jedním voláním metody. Příklad je kompletní, funguje hned po vybalení a demonstruje, proč je kontrola viewportu důležitá pro deterministické výsledky.  
 
 Vyzkoušejte to, upravte rozměry obrazovky a sledujte, jak se titulky mění napříč breakpointy. Jakmile budete spokojeni, rozšiřte vzor o získávání meta popisků, Open Graph tagů nebo dokonce celých DOM fragmentů. Šťastné kódování a ať jsou vaše titulky vždy přesné! 
-
-![Get HTML title Java example output](https://example.com/images/get-html-title-java.png "Get HTML title Java – console output showing the extracted title")

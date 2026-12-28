@@ -45,8 +45,6 @@ Trong hướng dẫn này, chúng tôi sẽ đi qua các bước chính xác đ�
 
 Không cần thư viện gốc bổ sung, không Chrome headless, chỉ có Aspose thực hiện công việc nặng.
 
-![Sơ đồ minh họa cách render HTML sang PNG bằng Aspose HTML for Java](https://example.com/diagram.png "Sơ đồ quy trình render HTML sang PNG")
-
 *Văn bản thay thế hình ảnh: Sơ đồ cho thấy cách render HTML sang PNG bằng Aspose HTML for Java*
 
 ## Bước 1 – Tải tài liệu HTML (How to render HTML)

@@ -173,8 +173,6 @@ class FontStyleDemo
 
 เมื่อรันโปรแกรม จะสร้างไฟล์ชื่อ `styled.pdf` บนเดสก์ท็อปของคุณ การเปิดไฟล์นี้ควรแสดงหน้าเดียวที่มีข้อความ **Hello, Aspose.HTML!** ขนาด 24 px ตัวเอียง Arial—ตรงตามที่ CSS กำหนด.
 
-![render html to pdf example](https://example.com/render-html-to-pdf.png "Screenshot of the generated PDF – render html to pdf")
-
 ## คำถามที่พบบ่อยและกรณีขอบ
 
 ### ฉันสามารถใช้ฟอนต์ภายนอกได้หรือไม่?

@@ -262,8 +262,6 @@ Mỗi mục này dựa trên nguyên tắc cốt lõi mà chúng ta đã khám p
 
 Có câu hỏi hoặc tình huống khó khăn? Để lại bình luận, và chúc bạn lập trình vui vẻ! 
 
-![Diagram illustrating the convert html to pdf workflow with Aspose.HTML](https://example.com/convert-html-to-pdf-diagram.png "convert html to pdf workflow")
-
 ## Hướng dẫn liên quan
 
 - [Chuyển đổi HTML sang PDF trong .NET với Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)

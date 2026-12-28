@@ -66,8 +66,6 @@ url: /th/net/html-extensions-and-conversions/save-html-to-zip-complete-aspose-ht
 
 ---
 
-![แผนภาพแสดงกระบวนการบันทึก HTML เป็น zip](https://example.com/images/save-html-to-zip-diagram.png "แผนภาพตัวอย่างการบันทึก html เป็น zip")
-
 ## บันทึก HTML เป็น ZIP – ภาพรวมขั้นตอน
 
 ด้านล่างเป็นแผนภาพระดับสูง แต่ละหัวข้อสอดคล้องกับส่วน H2 ที่จะตามมา

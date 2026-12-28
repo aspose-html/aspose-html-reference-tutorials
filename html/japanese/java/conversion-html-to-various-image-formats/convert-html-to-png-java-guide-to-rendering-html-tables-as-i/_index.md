@@ -170,8 +170,6 @@ public class JsDomManipulation {
 
 `table.png` を開くと、次のような画像が表示されます。
 
-![convert html to png example output](https://example.com/assets/table.png "convert html to png – rendered table")
-
 画像は、5 行のテーブルで「Row 1 – Odd」…「Row 5 – Odd」パターンが薄い枠線とパディングで整形されています。
 
 ## よくある落とし穴と回避策

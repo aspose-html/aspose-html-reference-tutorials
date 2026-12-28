@@ -170,8 +170,6 @@ public class JsDomManipulation {
 
 開啟 `table.png` 後，你應該會看到類似以下的畫面：
 
-![convert html to png 範例輸出](https://example.com/assets/table.png "convert html to png – 渲染表格")
-
 此影像顯示一個 5 列的表格，呈現 “Row 1 – Odd” … “Row 5 – Odd” 的模式，並以細框線與內距樣式化。
 
 ## 常見陷阱與避免方法

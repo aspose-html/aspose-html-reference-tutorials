@@ -153,8 +153,6 @@ Amikor ez a blokk befejeződik, az `output.zip` a következőket tartalmazza:
 - `sample.html` (a fő dokumentum)
 - Minden hivatkozott kép, CSS fájl, JavaScript fájl stb., megőrizve a mappaszerkezetet.
 
-![hogyan zip‑eljük a html példát](https://example.com/placeholder.png "hogyan zip‑eljük a html példát")
-
 *A fenti kép szemlélteti a generált ZIP‑en belüli mappaszerkezetet.*
 
 ---

@@ -184,8 +184,6 @@ Yukarıdakini çalıştırdığınızda *“Conversion completed successfully!�
 
 Bu adımlar, az önce kurduğumuz temelin üzerine inşa edilerek, herhangi bir Java uygulamasından sağlam, standart‑uyumlu belgeler sunmanızı sağlar.
 
-![aspose html to pdf dönüşüm örneği](https://example.com/images/aspose-html-to-pdf.png "aspose html to pdf dönüşüm örneği")
-
 *Yukarıdaki ekran görüntüsü, HTML kaynağından oluşturulmuş örnek bir PDF/A‑2b dosyasını, 20 pt kenar boşluklarıyla birlikte göstermektedir.*
 
 ### Özet

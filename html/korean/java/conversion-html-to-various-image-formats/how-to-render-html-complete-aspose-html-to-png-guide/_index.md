@@ -44,8 +44,6 @@ HTML을 **렌더링**해서 깔끔한 이미지로 만들고 싶었지만 머리
 
 추가 네이티브 라이브러리, Chrome headless 등은 필요 없으며, Aspose만으로 모든 작업을 수행합니다.
 
-![Aspose HTML for Java를 사용해 HTML을 PNG로 렌더링하는 흐름도](https://example.com/diagram.png "HTML을 PNG로 렌더링하는 흐름도")
-
 *이미지 대체 텍스트: Aspose HTML for Java를 사용해 HTML을 PNG로 렌더링하는 흐름도*
 
 ## 1단계 – HTML 문서 로드 (How to render HTML)

@@ -257,8 +257,6 @@ Ti abbiamo mostrato **come salvare HTML come markdown** usando Aspose.HTML per J
 
 Hai un trucco da condividere? Lascia un commento, oppure fork dell'esempio su GitHub e apri una pull request. Buon coding!
 
-![Diagram showing HTML → Aspose.HTML → GitHub‑flavored Markdown](https://example.com/diagram.png "save html as markdown workflow")
-
 ## Cosa Dovresti Imparare Dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.

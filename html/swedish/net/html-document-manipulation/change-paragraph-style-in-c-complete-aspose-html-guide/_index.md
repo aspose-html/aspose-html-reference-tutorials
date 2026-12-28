@@ -258,8 +258,6 @@ Prova dessa och du kommer snabbt att se hur flexibel Aspose.HTML är för alla t
 
 Happy coding! 🚀
 
-![Exempel på formaterat stycke – ändra styckeformat](https://example.com/images/change-paragraph-style.png "exempel på ändra styckeformat")
-
 ## Vad du bör lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.

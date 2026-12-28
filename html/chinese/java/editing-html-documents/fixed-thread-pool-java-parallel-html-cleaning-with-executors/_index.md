@@ -305,8 +305,6 @@ Give it a spin, tweak the pool size, or add extra cleaning rules—your next HTM
 
 ---
 
-![固定线程池 Java 插图](https://example.com/fixed-thread-pool-java.png "固定线程池 Java")
-
 [固定线程池 Java 插图](https://example.com/fixed-thread-pool-java.png "固定线程池 Java")
 
 **Last Updated:** 2026-06-24  

@@ -200,8 +200,6 @@ HTML 規範要求 ID 必須唯一，但實務上有時會違規。使用 `soup.f
 
 ## 視覺摘要
 
-![如何載入 HTML 範例](https://example.com/placeholder-image.png "如何載入 HTML 範例")
-
 *替代文字：* 如何載入 HTML 範例 – 示意圖說明從檔案讀取到文字擷取的流程。
 
 ## 重點回顧

@@ -103,8 +103,6 @@ url: /el/java/message-handling-networking/fetch-api-data-in-java-with-aspose-htm
 
 Αποθηκεύστε αυτό το αρχείο κάπου προσβάσιμο, π.χ., `C:/temp/async-page.html`. Η διαδρομή θα χρησιμοποιηθεί στον κώδικα Java.
 
-![παράδειγμα fetch api data](https://example.com/fetch-api-data.png "παράδειγμα fetch api data")
-
 *Κείμενο εναλλακτικού κειμένου εικόνας: παράδειγμα fetch api data που δείχνει μια έξοδο κονσόλας με τα αστέρια του GitHub.*
 
 ## Βήμα 2: Φόρτωση του HTML Εγγράφου στη Java

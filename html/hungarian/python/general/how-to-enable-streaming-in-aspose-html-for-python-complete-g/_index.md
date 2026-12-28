@@ -45,8 +45,6 @@ Ebben az útmutatóban lépésről‑lépésre végigvezetünk a **HTML dokument
 
 Ha ezek megvannak, vágjunk bele.
 
-![Diagram a streaming munkafolyamatáról – hogyan engedélyezzük a streaminget az Aspose HTML Python példában](https://example.com/placeholder.png "hogyan engedélyezzük a streaminget az Aspose HTML Python példában")
-
 ## 1. lépés: Aspose.HTML telepítése és importálása
 
 Mielőtt bármilyen kód futna, szükséged van a könyvtárra. Nyiss egy terminált és írd be:

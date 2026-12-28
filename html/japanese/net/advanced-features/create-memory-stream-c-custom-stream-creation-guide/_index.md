@@ -149,8 +149,6 @@ public class MyHandler : ResourceHandler
 
 ## 画像イラスト
 
-![create memory stream c# プロセスを示す図](https://example.com/images/create-memory-stream-diagram.png)
-
 *Alt text:* create memory stream c# プロセスを示す図
 
 ## 完全な実行可能サンプル

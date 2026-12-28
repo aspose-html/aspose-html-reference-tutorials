@@ -130,8 +130,6 @@ Jika halaman menggunakan header gelap untuk mobile, output akan mencerminkannyaâ
 
 ## Visual overview
 
-![Diagram yang menunjukkan bagaimana set device pixel ratio, custom user agent, dan viewport digabungkan di dalam Aspose.HTML sandbox untuk mensimulasikan perangkat seluler](https://example.com/images/sandbox-diagram.png)
-
 *Alt teks gambar berisi kata kunci utama, membantu perayap pencarian dan pembaca layar.*
 
 ## Common pitfalls and how to avoid them

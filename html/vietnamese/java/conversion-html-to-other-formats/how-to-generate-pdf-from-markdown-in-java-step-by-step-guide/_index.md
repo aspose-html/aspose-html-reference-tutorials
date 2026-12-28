@@ -301,7 +301,6 @@ Hãy thử, thực nghiệm với các biến thể markdown của bạn, và đ
 
 *Chúc lập trình vui!*
 
-![how to generate pdf example](https://example.com/images/pdf-generation-diagram.png "Diagram showing markdown → HTML → PDF flow")
 [how to generate pdf example](https://example.com/images/pdf-generation-diagram.png "Diagram showing markdown → HTML → PDF flow")
 
 ## Câu hỏi thường gặp

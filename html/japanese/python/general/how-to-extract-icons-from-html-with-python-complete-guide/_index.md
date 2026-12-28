@@ -59,8 +59,6 @@ url: /ja/python/general/how-to-extract-icons-from-html-with-python-complete-guid
 
 外部サービスは不要です—標準ライブラリと人気の **BeautifulSoup** パッケージだけで完結します。
 
-![Pythonスクリプトでアイコンを抽出する様子のスクリーンショット – アイコン抽出方法](https://example.com/images/extract-icons-python.png "アイコン抽出方法")
-
 *画像の代替テキスト: "Pythonスクリプトを使用したアイコン抽出方法"*
 
 ## 前提条件

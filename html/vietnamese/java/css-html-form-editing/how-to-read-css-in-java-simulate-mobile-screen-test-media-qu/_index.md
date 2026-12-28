@@ -189,8 +189,6 @@ Tạo một `SandboxConfiguration` mới với giá trị `setDevicePixelRatio()
 
 ## Visual Reference
 
-![how to read css in a sandbox simulation](https://example.com/images/css-read-sandbox.png "how to read css in a sandbox simulation")
-
 *Ảnh chụp màn hình cho thấy đầu ra console sau khi chạy mã hướng dẫn.*
 
 ---

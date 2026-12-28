@@ -173,8 +173,6 @@ Executar o programa imprime uma linha de confirmação e produz `output.pdf` com
 
 ## Resumo visual
 
-![Diagrama ilustrando como incorporar fontes durante a conversão de EPUB para PDF](https://example.com/diagram-embed-fonts.png "Como incorporar fontes")
-
 *A imagem acima mostra o fluxo: EPUB → HTMLDocument → PdfSaveOptions (incorporar fontes + margens) → Converter → PDF.*
 
 ## Conclusão

@@ -138,8 +138,6 @@ Ve `modified.html` artık şu şekilde (alıntı):
 
 Yeni `<p>` öğesinin kapanış `</body>` etiketinden hemen önce göründüğüne dikkat – işte **append child to body** etkisini elde ettik.
 
-![Diagram showing a paragraph node being appended to the body element – append child to body](https://example.com/append-child-body.png "append child to body örneği")
-
 *Görsel alt metni: **append child to body** illustration*
 
 ## Common Questions & Gotchas

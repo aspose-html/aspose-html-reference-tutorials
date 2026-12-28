@@ -42,8 +42,6 @@ url: /zh/python/general/how-to-enable-streaming-in-aspose-html-for-python-comple
 
 如果你已经具备上述条件，下面开始吧。
 
-![展示流式处理工作流的示意图 – 如何在 Aspose HTML Python 示例中启用流式处理](https://example.com/placeholder.png "如何在 Aspose HTML Python 示例中启用流式处理")
-
 ## 步骤 1：安装并导入 Aspose.HTML
 
 在运行任何代码之前，需要先获取库。打开终端并输入：

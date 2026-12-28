@@ -38,8 +38,6 @@ In this guide we’ll walk through a complete, end‑to‑end solution that uses
 
 No external services, no file I/O, just pure C# code that you can drop into any console or ASP.NET project.
 
-![Create HTML from string example](https://example.com/create-html-from-string.png "Create HTML from string example")
-
 *Image alt text: Create HTML from string example showing code snippet and console output.*
 
 ## Prerequisites

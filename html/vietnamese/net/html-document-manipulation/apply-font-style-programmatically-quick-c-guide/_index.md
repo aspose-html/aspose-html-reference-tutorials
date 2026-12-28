@@ -227,5 +227,3 @@ Tiếp theo bạn muốn làm gì? Hãy thử kết hợp cách tiếp cận nà
 Nếu bạn thấy **bài hướng dẫn định dạng văn bản** này hữu ích, hãy để lại bình luận hoặc chia sẻ các biến thể của bạn. Chúc lập trình vui vẻ, và mong UI của bạn luôn hiển thị đúng như mong muốn!
 
 ---
-
-![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png

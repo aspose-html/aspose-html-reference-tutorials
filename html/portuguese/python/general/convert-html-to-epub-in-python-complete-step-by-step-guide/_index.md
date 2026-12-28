@@ -54,8 +54,6 @@ Ao final do guia você terá um script pronto‑para‑executar que recebe um ú
 
 ---
 
-![Diagrama do pipeline de conversão](https://example.com/images/convert-html-epub.png "Diagrama mostrando o fluxo de conversão de html para epub")
-
 ## O Que Você Vai Construir
 
 - **Carregar um arquivo HTML em Python** usando os módulos internos `pathlib` e `io`.  

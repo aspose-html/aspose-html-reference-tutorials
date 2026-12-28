@@ -42,8 +42,6 @@ A jó hír, hogy az Aspose.HTML a teljes folyamatot gyerekjátékra változtatja
 
 Ennyi—nincs külső böngésző, nincs nehéz renderelő motor. Készen állsz? Merüljünk el.
 
-![hogyan használjuk az aspose renderelési példát](https://example.com/placeholder.png "hogyan használjuk az aspose renderelési példát")
-
 ## 1. lépés – Az Aspose.HTML NuGet csomag telepítése
 
 Először is nyisd meg a projekt terminálját, és futtasd:

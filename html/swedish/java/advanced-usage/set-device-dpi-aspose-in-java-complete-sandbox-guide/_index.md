@@ -193,8 +193,6 @@ Redo för nästa steg? Prova att rendera en sida som använder CSS‑grid‑layo
 
 Om du stöter på problem, lämna en kommentar nedan eller kolla Aspose.HTML för Java‑dokumentationen—allt du behöver finns redan här. Lycka till med kodandet!  
 
-![set device dpi aspose sandbox-diagram](https://example.com/images/set-device-dpi-aspose.png "Diagram som visar DPI- och viewport‑konfiguration i Aspose.HTML sandbox")
-
 ## Vad bör du lära dig härnäst?
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.

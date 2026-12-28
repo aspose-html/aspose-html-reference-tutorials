@@ -51,8 +51,6 @@ Here’s the thing: Java’s `ExecutorService` lets you spin up a **fixed thread
 
 Dat is alles. Geen extra servers, geen Docker‑gymnastiek. Gewoon plain Java en een solide **java thread pool tutorial**‑basis.
 
-![java thread pool tutorial diagram](https://example.com/thread-pool-diagram.png "java thread pool tutorial – visueel overzicht van de parallelle conversiestroom")
-
 *Alt-tekst: diagram dat een java thread pool tutorial illustreert die meerdere HTML‑bestanden gelijktijdig verwerkt.*
 
 ## Stap 1 – Lijst de HTML‑bestanden die je wilt converteren  

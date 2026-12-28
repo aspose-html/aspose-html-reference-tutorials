@@ -174,8 +174,6 @@ Nyisd meg a keletkezett PDF‑et bármely nézőben (Adobe Reader, Chrome vagy a
 * Egységes margók a tartalom körül.
 * A CSS alkalmazva, mintha a lap nyomtatásra lenne (köszönhetően a `setMediaType("print")`-nek).
 
-![HTML PDF konvertálás példa kimenet](https://example.com/convert-html-to-pdf-output.png "HTML PDF konvertálás példa kimenet")
-
 *A kép alt szövege tartalmazza az elsődleges kulcsszót a SEO‑hoz.*
 
 ## Gyakori szélsőséges esetek és megoldások

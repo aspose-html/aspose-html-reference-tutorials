@@ -97,8 +97,6 @@ imageRenderer.Render();
 
 > **Vad du kommer att se:** Efter detta anrop innehåller `imageRenderer` en bitmap‑representation av HTML‑en. Du kan inspektera den, manipulera den eller skriva den direkt till en ström.
 
-![exempel på skapa html-dokument c#](https://example.com/assets/create-html-document-csharp.png "exempel på skapa html-dokument c#")
-
 *Bildens alt‑text innehåller huvudnyckelordet för SEO.*
 
 ## Steg 5 – Save rendered image  

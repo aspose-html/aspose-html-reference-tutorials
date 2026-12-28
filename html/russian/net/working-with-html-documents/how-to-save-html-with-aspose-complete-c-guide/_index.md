@@ -231,8 +231,6 @@ class Program
 
 ## Иллюстрация
 
-![how to save html example](https://example.com/placeholder-image.png)
-
 *Alt text:* **пример сохранения html** – визуализирует поток памяти, содержащий HTML + ресурсы.
 
 ---

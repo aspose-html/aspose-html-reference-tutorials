@@ -219,5 +219,3 @@ Ebben az útmutatóban bemutattuk, hogyan **mentheted el az HTML oldalt PNG‑k�
 - Fedezd fel a többi export formátumot, például JPEG vagy PDF, a `SaveFormat.PNG` helyettesítésével `SaveFormat.JPEG`‑re vagy `SaveFormat.PDF`‑re.
 
 Nyugodtan módosítsd a kódot, oszd meg az eredményeidet, vagy tegyél fel kérdéseket a megjegyzésekben. Boldog renderelést!  
-
-![A renderelt HTML PNG‑ként mentett képernyőképe](https://example.com/placeholder.png "html oldal mentése png példaként")

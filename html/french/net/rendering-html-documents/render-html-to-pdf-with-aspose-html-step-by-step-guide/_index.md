@@ -186,8 +186,6 @@ class FontStyleDemo
 
 L'exécution du programme générera un fichier nommé `styled.pdf` sur votre bureau. L'ouvrir affichera une page unique avec le texte **Hello, Aspose.HTML!** en Arial italique 24 px—exactement ce que le CSS indique.
 
-![render html to pdf example](https://example.com/render-html-to-pdf.png "Screenshot of the generated PDF – render html to pdf")
-
 ---
 
 ## Questions fréquentes & cas particuliers

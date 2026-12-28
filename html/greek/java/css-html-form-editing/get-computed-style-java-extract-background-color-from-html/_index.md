@@ -203,8 +203,6 @@ public class GetComputedStyleDemo {
 
 ## Οπτική Αναφορά
 
-![Έξοδος κονσόλας του get computed style java που εμφανίζει το χρώμα φόντου](https://example.com/images/get-computed-style-java.png "Έξοδος κονσόλας του get computed style java που εμφανίζει το χρώμα φόντου")
-
 *Το παραπάνω screenshot απεικονίζει την έξοδο της κονσόλας όταν το χρώμα φόντου εξάγεται επιτυχώς.*
 
 ---

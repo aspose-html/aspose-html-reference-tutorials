@@ -228,5 +228,3 @@ Chúng ta đã bao quát mọi thứ cần thiết để thực hiện **kết x
 Hãy thoải mái thử nghiệm — thay đổi URL, điều chỉnh DPI, hoặc chuyển đổi định dạng đầu ra. Cùng một mẫu mã này cũng có thể dùng để tạo thumbnail, tạo PDF, hoặc thậm chí đưa ảnh vào các pipeline machine‑learning.  
 
 Có câu hỏi nào thêm? Để lại bình luận, chúc bạn lập trình vui vẻ!
-
-![ví dụ kết xuất dpi cao](https://example.com/high-dpi-rendering.png "ví dụ kết xuất dpi cao")

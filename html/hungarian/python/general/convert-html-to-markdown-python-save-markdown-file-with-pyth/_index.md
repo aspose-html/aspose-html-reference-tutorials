@@ -133,8 +133,6 @@ Ez a klasszikus eredmény a **convert html to markdown python** használatával 
 
 ---
 
-![Diagram, amely bemutatja a HTML bemenet és a Markdown kimenet közötti folyamatot – convert html to markdown python](https://example.com/convert-html-to-markdown-python.png "convert html to markdown python példa")
-
 *The illustration above visualizes the transformation pipeline.*  
 *A fenti illusztráció a transzformációs folyamatot ábrázolja.*
 

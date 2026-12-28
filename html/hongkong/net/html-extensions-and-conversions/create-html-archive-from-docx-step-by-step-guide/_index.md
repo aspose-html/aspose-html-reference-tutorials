@@ -179,8 +179,6 @@ styles.css   (auto‑generated stylesheet)
 
 ---
 
-![Diagram illustrating the flow from DOCX to HTML archive to ZIP file](https://example.com/diagram-create-html-archive-from-docx.png "Create HTML archive from DOCX flow diagram")
-
 *圖片替代文字：「說明如何從 DOCX 建立 HTML 壓縮檔，並將 Word 文件產生 ZIP 檔的流程圖。」*
 
 ---

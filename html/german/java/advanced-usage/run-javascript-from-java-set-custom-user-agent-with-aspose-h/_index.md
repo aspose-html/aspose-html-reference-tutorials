@@ -234,8 +234,6 @@ Führen Sie sie aus, beobachten Sie die Konsole, und Sie haben erfolgreich **Jav
 
 ## ## Bildillustration
 
-![JavaScript aus Java ausführen – Beispiel für benutzerdefinierten User‑Agent](https://example.com/images/run-js-from-java.png "JavaScript aus Java ausführen – Beispiel für benutzerdefinierten User‑Agent")
-
 *Das Diagramm zeigt den Ablauf: Java → Aspose.HTML `Window` → JavaScript‑Ausführung → Ergebnis.*
 
 ---

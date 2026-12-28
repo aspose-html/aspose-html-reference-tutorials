@@ -157,8 +157,6 @@ public class ConvertHtmlToPdfWithOptions {
 - 文字與圖像因 300 DPI 設定而顯得清晰銳利。  
 - 四邊頁邊距相同，使文件呈現乾淨、專業的外觀。
 
-![convert html to pdf example output](https://example.com/convert-html-to-pdf.png "convert html to pdf example output")
-
 *上圖顯示程式產生的範例 PDF——請留意統一的頁邊距與清晰的渲染效果。*
 
 ## 常見問題與邊緣案例

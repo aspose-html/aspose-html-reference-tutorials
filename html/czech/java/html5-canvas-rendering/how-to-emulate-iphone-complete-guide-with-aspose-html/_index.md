@@ -41,8 +41,6 @@ Nejsou potřeba žádné externí knihovny kromě Aspose.HTML a kód běží v l
 
 ---
 
-![jak emulovat iPhone screenshot](https://example.com/images/iphone-emulation.png "jak emulovat iPhone pomocí Aspose.HTML sandbox")
-
 ## Jak emulovat iPhone s Aspose.HTML Sandbox
 
 Prvním krokem je vytvořit `Screen`, který odráží fyzické rozměry iPhone *a* jeho hustotu pixelů. To je jádro **jak emulovat iPhone** přesně.

@@ -38,8 +38,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ đầy đủ, c
 
 Chỉ vậy thôi—không cần máy chủ phụ, không cần trình duyệt không giao diện, chỉ vài dòng Java sạch sẽ.
 
-![Ví dụ đặt custom user agent](https://example.com/image.png "đặt custom user agent trong sandbox Java")
-
 ## Bước 1: Cấu hình sandbox – nơi bạn **set custom user agent**
 
 Sandbox là một môi trường nhẹ, cô lập mô phỏng trình duyệt. Đầu tiên chúng ta tạo một đối tượng `SandboxOptions` và chỉ định kích thước màn hình và chuỗi *User‑Agent* mà chúng ta muốn.

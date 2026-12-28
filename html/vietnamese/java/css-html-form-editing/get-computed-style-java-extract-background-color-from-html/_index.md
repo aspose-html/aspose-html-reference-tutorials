@@ -198,8 +198,6 @@ Bạn có thể tách chuỗi bằng dấu phẩy, loại bỏ dấu ngoặc, v�
 
 ## Tham chiếu hình ảnh
 
-![Get computed style java console output showing background color](https://example.com/images/get-computed-style-java.png "Get computed style java console output showing background color")
-
 *Ảnh chụp màn hình trên minh họa kết quả console khi màu nền được trích xuất thành công.*
 
 ---

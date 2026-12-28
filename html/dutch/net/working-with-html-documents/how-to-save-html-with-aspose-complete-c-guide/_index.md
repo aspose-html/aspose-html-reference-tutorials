@@ -235,8 +235,6 @@ Voer het uit, en je ziet het volledige HTML‑pakket naar de console geprint. Ve
 
 ## Illustratie
 
-![voorbeeld van hoe html op te slaan](https://example.com/placeholder-image.png)
-
 *Alt‑tekst:* **voorbeeld van hoe html op te slaan** – visualiseert de memory stream die HTML + resources bevat.
 
 ---

@@ -181,8 +181,6 @@ public class SandboxTutorial {
 
 ## 視覺參考
 
-![how to read css in a sandbox simulation](https://example.com/images/css-read-sandbox.png "how to read css in a sandbox simulation")
-
 *此截圖顯示執行教學程式後的主控台輸出。*
 
 ---

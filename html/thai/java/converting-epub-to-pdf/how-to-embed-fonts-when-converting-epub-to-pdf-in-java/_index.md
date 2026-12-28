@@ -206,8 +206,6 @@ A: ใบอนุญาตประเมินฟรีใช้ได้ส�
 
 Happy coding, and may your PDFs always look exactly as you intended! 
 
-![วิธีฝังฟอนต์ในการแปลง PDF](https://example.com/images/embed-fonts.png "วิธีฝังฟอนต์ในการแปลง PDF")
-
 ---
 
 **Last Updated:** 2026-04-12  

@@ -37,8 +37,6 @@ url: /ru/net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-c
 
 Больше никаких зависимостей. Если у вас уже есть проект, просто добавьте пакет NuGet — и всё готово.
 
-![Screenshot showing combined bold and italic text in a browser – combine bold and italic](https://example.com/combine-bold-italic.png)
-
 *Текст alt‑изображения: combine bold and italic*
 
 ## Step 1: Load the HTML Snippet and Create a Document

@@ -196,8 +196,6 @@ public class ComputedStyleDemo {
 
 ## Диаграмма — визуальный обзор
 
-![Diagram showing get computed css process in Java](https://example.com/diagram-get-computed-css.png "Diagram showing get computed css process in Java")
-
 *Изображение иллюстрирует процесс от загрузки HTML‑строки до извлечения вычисленных CSS‑значений.*
 
 ## Заключение

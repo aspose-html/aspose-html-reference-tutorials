@@ -198,8 +198,6 @@ Aspose.HTML gives you a full‑featured DOM similar to browsers, which is more p
 
 ## Visual Overview
 
-![change h1 text example](https://example.com/images/change-h1-text.png "Diagram showing before/after of h1 text in MHTML")
-
 *Image alt text: change h1 text example* – this picture illustrates the heading before and after the Java code runs.
 
 ## Wrap‑Up

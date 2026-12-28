@@ -245,5 +245,3 @@ From here you can extend the solution—store the URLs in a list, filter by doma
 - **Add unit tests** using JUnit to verify that your XPath expression returns the expected count of links.
 
 Happy coding, and don’t let namespaces slow you down!  
-
-![Diagram showing how the Java program reads an XHTML file, applies a namespace‑aware XPath, and prints href values – how to read xhtml file](https://example.com/images/xhtml-read-diagram.png "how to read xhtml file")

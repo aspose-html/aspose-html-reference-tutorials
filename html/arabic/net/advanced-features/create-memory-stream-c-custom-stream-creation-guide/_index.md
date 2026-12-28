@@ -147,8 +147,6 @@ public class MyHandler : ResourceHandler
 
 ## توضيح الصورة
 
-![مخطط يوضح عملية إنشاء تدفق الذاكرة c#](https://example.com/images/create-memory-stream-diagram.png)
-
 *Alt text:* مخطط يوضح عملية إنشاء تدفق الذاكرة c#
 
 ## مثال كامل قابل للتنفيذ

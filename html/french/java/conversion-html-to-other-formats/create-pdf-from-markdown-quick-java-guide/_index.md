@@ -40,8 +40,6 @@ Avant de commencer, assurez‑vous d’avoir :
 
 C’est tout. Pas de frameworks lourds, pas de serveurs web. Juste un éditeur de texte et un terminal.
 
-![Exemple de création de PDF à partir de Markdown](https://example.com/create-pdf-from-markdown.png "créer pdf à partir de markdown")
-
 ## Étape 1 – Ajouter Aspose.HTML à votre projet
 
 Tout d’abord, indiquez à votre outil de construction de télécharger la bibliothèque Aspose.HTML. Si vous utilisez Maven, ajoutez ceci dans votre `pom.xml` :

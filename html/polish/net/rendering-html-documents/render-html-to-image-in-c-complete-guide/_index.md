@@ -82,8 +82,6 @@ W tym tutorialu przeprowadzimy Cię przez prostą, gotową do produkcji metodę 
 - Odwołanie do biblioteki renderującej HTML, której używasz (np. **HtmlRenderer**, **HtmlAgilityPack** lub dowolna biblioteka udostępniająca `HtmlRenderer.Render`).  
 - Istniejąca instancja `HtmlDocument` (zakładamy, że jest już wczytana z pliku lub ciągu znaków).
 
-![Przykład renderowania HTML do obrazu](https://example.com/render-html-to-image.png "Przykład renderowania HTML do obrazu – czysty zrzut PNG stylowanej strony internetowej")
-
 ## Krok 1 – Konfiguracja opcji renderowania obrazu (Wygładzanie)
 
 ### Dlaczego wygładzanie ma znaczenie

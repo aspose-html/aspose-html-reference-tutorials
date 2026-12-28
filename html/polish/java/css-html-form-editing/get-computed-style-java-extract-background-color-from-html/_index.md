@@ -202,8 +202,6 @@ Możesz podzielić ciąg po przecinkach, usunąć nawiasy i sparsować liczby. K
 
 ## Odniesienie Wizualne
 
-![Wyjście konsoli get computed style java pokazujące kolor tła](https://example.com/images/get-computed-style-java.png "Wyjście konsoli get computed style java pokazujące kolor tła")
-
 *Powyższy zrzut ekranu ilustruje wyjście w konsoli, gdy kolor tła został pomyślnie wyodrębniony.*
 
 ---

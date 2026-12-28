@@ -75,8 +75,6 @@ No se requiere experiencia previa con Aspose; solo conocimientos básicos de Pyt
 
 ---
 
-![Cómo convertir html a pdf en Python ejemplo](https://example.com/convert-html-pdf.png "Cómo convertir html a pdf en Python")
-
 ## Paso 1: Instalar Aspose.HTML para Python
 
 Primero, necesitas la propia biblioteca. El paquete se llama `aspose-html`. Abre una terminal y ejecuta:

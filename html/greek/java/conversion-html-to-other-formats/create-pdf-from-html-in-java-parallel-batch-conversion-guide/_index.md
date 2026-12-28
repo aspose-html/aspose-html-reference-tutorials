@@ -230,8 +230,6 @@ Conversion.convert(htmlPath, pdfPath, options);
 
 ## Οπτική Επισκόπηση
 
-![Διάγραμμα που δείχνει αρχεία HTML → ThreadPool → Μετατροπή Aspose → αρχεία PDF](https://example.com/diagram.png "δημιουργία pdf από html workflow")
-
 *Image alt text:* **δημιουργία pdf από html workflow**
 
 ---

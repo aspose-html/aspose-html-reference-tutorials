@@ -222,8 +222,6 @@ C# では HTML をセクションに分割し、`AddPdfPages` を繰り返し呼
 
 サンプルを実行したら、任意の PDF ビューアで `output.pdf` を開きます。`input.html` の忠実なレンダリングが表示されるはずです—見出し、段落、画像（ある場合）すべてが A4 ページに配置されます。ファイルサイズは、プレーンテキストで約 50 KB、画像が多いページで数百キロバイト程度です。
 
-![create pdf from html example output](https://example.com/assets/create-pdf-from-html.png "create pdf from html example output")
-
 *上のスクリーンショットは、シンプルな HTML ページがきれいな PDF に変換された様子を示しています。*
 
 ## まとめ & 次へ

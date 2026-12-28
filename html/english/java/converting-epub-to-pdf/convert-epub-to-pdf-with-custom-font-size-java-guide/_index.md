@@ -172,8 +172,6 @@ A: Wrap the code in a loop, change the input/output paths per iteration, and opt
 
 ## 🎨 Visual Overview
 
-![Convert EPUB to PDF with larger base font size – Java illustration](https://example.com/convert-epub-to-pdf-diagram.png "convert epub to pdf")
-
 *The diagram shows the flow: load EPUB → inject CSS → convert → PDF with increased font.*
 
 ---

@@ -239,5 +239,3 @@ Chúng ta đã bao quát **cách nén HTML** trong C# từ đầu đến cuối:
 Bước tiếp theo? Hãy thử nén nhiều trang vào một archive, hoặc tạo PDF thay vì PNG bằng các tùy chọn render PDF của thư viện. Bạn cũng có thể khám phá việc mã hoá ZIP hoặc thêm file manifest để quản lý phiên bản.
 
 Chúc bạn lập trình vui vẻ, và tận hưởng sự đơn giản khi đóng gói nội dung web bằng C#!
-
-![Diagram showing the flow from loading HTML, applying a custom handler, zipping, and rendering to PNG](https://example.com/placeholder.png "how to zip html example diagram")

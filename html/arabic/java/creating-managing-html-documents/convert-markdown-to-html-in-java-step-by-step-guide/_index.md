@@ -234,5 +234,3 @@ Aspose.HTML تقدم نسخة تجريبية مجانية بميزات محدو�
 هل أنت مستعد للتحدي التالي؟ جرّب ربط هذا التحويل بمُصدِّر PDF، أو ابنِ مولد موقع ثابت صغير يقرأ مجلدًا من ملفات Markdown ويُنتج موقع HTML جاهز للنشر. السماء هي الحد—برمجة سعيدة!
 
 --- 
-
-![مخطط يوضح تدفق ملف Markdown عبر Aspose.HTML إلى ملف HTML – عملية تحويل markdown إلى html](https://example.com/convert-markdown-to-html-diagram.png "مخطط تحويل markdown إلى html")

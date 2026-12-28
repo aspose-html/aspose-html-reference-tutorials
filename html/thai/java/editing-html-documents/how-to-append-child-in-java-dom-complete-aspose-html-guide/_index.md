@@ -162,8 +162,6 @@ public class DomManipulationTutorial {
 
 ## ภาพรวมแบบภาพ
 
-![how to append child example](https://example.com/append-child-diagram.png "Diagram showing how a new div is appended to the body and replaces an old element"){: alt="how to append child example"}
-
 ภาพด้านบนเชื่อมโยงแต่ละส่วนของโค้ดกับ DOM tree ที่ได้ผลลัพธ์ ทำให้เห็นได้ชัดเจนว่าโหนดใดถูกแทรก, แทนที่ หรือ ลบออก
 
 ## คำถามที่พบบ่อย & กรณีขอบ

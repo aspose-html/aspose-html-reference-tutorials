@@ -123,8 +123,6 @@ https://example.com/page2
 
 ## Bonus – ビジュアルサマリー
 
-![NodeList Java の反復を示す図（ロード、名前空間登録、querySelectorAll、反復ステップ）](https://example.com/iterate-nodelist-java.png "NodeList Java の反復")
-
 *Alt text includes the primary keyword to satisfy SEO.*
 
 ---

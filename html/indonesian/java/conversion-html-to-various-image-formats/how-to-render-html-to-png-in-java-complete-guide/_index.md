@@ -143,8 +143,6 @@ Di balik layar Aspose.HTML mem-parsing markup, membangun DOM, menerapkan CSS, da
 
 Jalankan program dari IDE Anda atau via `java -cp ...` dan lihat `output/cssGrid.png`. Anda harus melihat persegi panjang 400 × 200 px dengan dua sel berwarna berlabel “A” dan “B”, dipisahkan oleh celah 10 pixel, semua dibatasi oleh garis gelap.
 
-![contoh cara merender html ke PNG](https://example.com/assets/cssGrid.png "Hasil merender HTML ke PNG menggunakan Aspose.HTML")
-
 *Teks alternatif:* **cara merender html** contoh yang menunjukkan CSS Grid yang dirender sebagai PNG.
 
 Jika gambar terlihat tidak tepat—mungkin font hilang—pertimbangkan untuk menyematkan web‑font dalam HTML atau menggunakan `saveOptions.setFontEmbeddingMode(FontEmbeddingMode.EMBED_ALL);`.

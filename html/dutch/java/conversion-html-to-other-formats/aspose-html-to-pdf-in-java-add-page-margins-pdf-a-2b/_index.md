@@ -188,8 +188,6 @@ Al deze uitbreidingen bouwen voort op de basis die we net hebben gelegd, zodat j
 
 ---
 
-![aspose html naar pdf conversie voorbeeld](https://example.com/images/aspose-html-to-pdf.png "aspose html naar pdf conversie voorbeeld")
-
 *De screenshot hierboven toont een voorbeeld‑PDF/A‑2b‑bestand gegenereerd vanuit een HTML‑bron, compleet met 20 pt marges.*
 
 ---

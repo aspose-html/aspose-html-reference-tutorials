@@ -103,8 +103,6 @@ url: /hi/java/message-handling-networking/fetch-api-data-in-java-with-aspose-htm
 
 इस फ़ाइल को किसी पहुँच योग्य स्थान पर सेव करें, उदाहरण के लिए `C:/temp/async-page.html`। इस पाथ का उपयोग Java कोड में किया जाएगा।
 
-![fetch api data example](https://example.com/fetch-api-data.png "fetch api data example")
-
 *Image alt text: fetch api data example showing a console output of GitHub stars.*
 
 ## Step 2: Load the HTML Document in Java

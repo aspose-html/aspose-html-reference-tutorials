@@ -83,8 +83,6 @@ En este tutorial recorreremos una forma sencilla y lista para producción de **c
 - Una referencia a la biblioteca de renderizado HTML que estés usando (p. ej., **HtmlRenderer**, **HtmlAgilityPack**, o cualquier biblioteca que exponga `HtmlRenderer.Render`).  
 - Una instancia existente de `HtmlDocument` (supondremos que ya está cargada desde un archivo o una cadena).
 
-![Ejemplo de renderizado de HTML a imagen](https://example.com/render-html-to-image.png "Ejemplo de renderizado de HTML a imagen – una captura PNG limpia de una página web con estilo")
-
 ## Paso 1 – Configurar Opciones de Renderizado de Imagen (Antialiasing)
 
 ### Por qué el antialiasing es importante

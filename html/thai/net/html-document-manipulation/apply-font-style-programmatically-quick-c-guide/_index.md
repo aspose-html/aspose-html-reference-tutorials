@@ -226,5 +226,3 @@ namespace FontStyleDemo
 หากคุณพบว่า **บทแนะนำการจัดรูปแบบข้อความ** นี้เป็นประโยชน์ อย่าลังเลที่จะแสดงความคิดเห็นหรือแชร์วิธีของคุณเอง ขอให้เขียนโค้ดอย่างสนุกสนานและ UI ของคุณดูตรงตามที่คุณต้องการเสมอ!
 
 ---
-
-![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png

@@ -139,8 +139,6 @@ public class HtmlToMhtml {
 
 > **Expected output:** プログラム実行後、`output` フォルダ内に `sample.mhtml` が生成されます。Chrome、Edge、Firefox などのブラウザで開くと、保存時の HTML と同一のページが表示されます。
 
-![HTML を MHTML に変換する例の図](https://example.com/convert-html-to-mhtml-diagram.png "HTML ファイルから MHTML 出力へのフローを示す図")
-
 ---
 
 ## How to Convert HTML – Preparing Your Environment

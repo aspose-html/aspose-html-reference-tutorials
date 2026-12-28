@@ -150,7 +150,6 @@ Sekarang kami menempelkan callback dengan `thenAccept` untuk mencetak hasil, dan
 > **Mengapa kami memanggil `get()`:** Dalam aplikasi nyata Anda mungkin melanjutkan pemrosesan di tempat lain. Di sini kami memblokir untuk menjaga contoh tetap mandiri.
 
 ## Gambaran Visual
-![Diagram yang menunjukkan cara menjalankan JavaScript secara asynchronous dengan CompletableFuture](https://example.com/diagram.png "Cara Menjalankan JavaScript – Alur Async")
 
 [Diagram yang menunjukkan cara menjalankan JavaScript secara asynchronous dengan CompletableFuture](https://example.com/diagram.png "Cara Menjalankan JavaScript – Alur Async")
 

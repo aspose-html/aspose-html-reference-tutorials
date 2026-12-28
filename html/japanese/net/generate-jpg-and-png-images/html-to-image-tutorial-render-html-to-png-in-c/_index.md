@@ -130,8 +130,6 @@ using (Bitmap bitmapImage = document.RenderToBitmap(renderingOptions))
 
 プログラムを実行（`dotnet run`）すると、プロジェクトフォルダーに **hello.png** という名前のファイルが生成されます。開くと、白いキャンバス上に Arial 24pt で「Hello, world!」という大きな見出しが描画されています。
 
-![HTML を画像に変換するフロー図](https://example.com/diagram.png "HTML を画像に変換するフロー図"){: alt="HTML を画像に変換するフロー図"}
-
 *(画像の alt テキストは SEO 用の主要キーワードを含んでいます。)*
 
 ## Step 5: 出力の検証と一般的なエッジケースの対処

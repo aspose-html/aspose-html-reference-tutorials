@@ -187,8 +187,6 @@ A: 在调用 `convert` 之前使用 `PdfConversionOptions.setPdfACompliance(PdfA
 
 ## 可视化概览
 
-![how to compress pdf example diagram](https://example.com/images/compress-pdf-diagram.png "Diagram showing the conversion pipeline from HTML → Sandbox (custom screen) → PDF options (compress) → Output PDF")
-
 *Alt 文本包含主要关键词，以满足 SEO 要求。*
 
 ## 结论

@@ -138,8 +138,6 @@ dotnet run
 
 すべてが正しく接続されていれば、コンソールに確認メッセージが表示され、同じフォルダーに新しい **output.pdf** が作成されます。
 
-![HTML から PDF を作成する例](https://example.com/create-pdf-from-html.png "C# で HTML から PDF を作成")
-
 *画像の代替テキスト: 「output.pdf ファイルを示す HTML から PDF を作成する例のスクリーンショット」*  
 
 > **Watch out:** `FileNotFoundException` が発生した場合は、パス区切り文字（`\` と `/`）と **YOUR_DIRECTORY** が実際に存在するかを再確認してください。作業ディレクトリがプロジェクトのルートでない場合、相対パスはトリッキーになることがあります。

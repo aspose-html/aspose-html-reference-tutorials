@@ -54,8 +54,6 @@ Aspose.HTML oferuje **jedno, dobrze udokumentowane API**, które obsługuje zar�
 - **Policz elementy w Javie** programowo.  
 - Wskazówki, pułapki i warianty w rzeczywistych scenariuszach.
 
-![przykład zapytania HTML](https://example.com/images/query-html.png "Zrzut ekranu pokazujący, jak zapytać HTML przy użyciu Javy")
-
 ## Jak zapytać HTML – Ładowanie dokumentu
 
 Zanim będziesz mógł zadawać jakiekolwiek pytania, potrzebujesz obiektu dokumentu do interrogacji. Klasa `HTMLDocument` z Aspose.HTML wykonuje ciężką pracę.

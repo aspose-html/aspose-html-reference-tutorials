@@ -168,8 +168,6 @@ Markdown 本身不包含 CSS，但 Aspose 可以将内联样式嵌入为 HTML �
 
 ## 可视化概览
 
-![如何使用 aspose 转换流程图](https://example.com/images/aspose-html-to-md.png "如何使用 aspose 转换流程")
-
 *图片的 alt 文本包含主要关键词，满足 SEO 要求。*
 
 ---

@@ -142,8 +142,6 @@ File.WriteAllBytes("demo.png", pngStream.ToArray());
 
 Bạn sẽ nhận được một `demo.png` trông tương tự như:
 
-![how to render html output example](https://example.com/assets/render-html-output.png "how to render html output example")
-
 *Văn bản thay thế:* **how to render html output example** – một bitmap nhỏ hiển thị đoạn HTML đã render.
 
 ## Chuyển HTML sang Image – Những Cạm Bẫy Thường Gặp & Mẹo

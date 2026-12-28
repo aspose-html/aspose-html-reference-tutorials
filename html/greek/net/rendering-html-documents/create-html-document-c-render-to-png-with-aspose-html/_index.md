@@ -98,8 +98,6 @@ imageRenderer.Render();
 
 > **Τι θα δείτε:** Μετά από αυτήν την κλήση, το `imageRenderer` περιέχει μια bitmap αναπαράσταση του HTML. Μπορείτε να το εξετάσετε, να το επεξεργαστείτε ή να το γράψετε απευθείας σε stream.
 
-![δημιουργία εγγράφου html c# παράδειγμα](https://example.com/assets/create-html-document-csharp.png "δημιουργία εγγράφου html c# παράδειγμα")
-
 *Το κείμενο alt της εικόνας περιλαμβάνει τη βασική λέξη-κλειδί για SEO.*
 
 ## Βήμα 5 – Save rendered image  

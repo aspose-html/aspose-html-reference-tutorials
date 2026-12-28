@@ -189,8 +189,6 @@ A: Använd `PdfConversionOptions.setPdfACompliance(PdfACompliance.PdfA_1b)` inna
 
 ## Visuell översikt
 
-![hur man komprimerar pdf exempel diagram](https://example.com/images/compress-pdf-diagram.png "Diagram som visar konverteringspipeline från HTML → Sandbox (anpassad skärm) → PDF‑alternativ (compress) → Utdata‑PDF")
-
 *Alt‑texten innehåller det primära nyckelordet för att uppfylla SEO‑krav.*
 
 ## Slutsats

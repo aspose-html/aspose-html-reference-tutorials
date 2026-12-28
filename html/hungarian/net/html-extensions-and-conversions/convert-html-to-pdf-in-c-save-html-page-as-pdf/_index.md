@@ -263,8 +263,6 @@ Mindegyik az általunk feltárt alapelvre épül: állítsd be a `PdfSaveOptions
 
 Van kérdésed vagy bonyolult helyzeted? Írj egy megjegyzést, és jó kódolást! 
 
-![Diagram illustrating the convert html to pdf workflow with Aspose.HTML](https://example.com/convert-html-to-pdf-diagram.png "convert html to pdf workflow")
-
 ## Kapcsolódó oktatóanyagok
 
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)

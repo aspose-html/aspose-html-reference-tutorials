@@ -268,8 +268,6 @@ Gotowy na kolejne wyzwanie? Spróbuj renderować zrzut pełnoekranowy, dodać zn
 
 Jeśli napotkasz problem lub masz ciekawy przypadek użycia do podzielenia się, zostaw komentarz poniżej. Szczęśliwego kodowania!  
 
-![przykładowy wynik konwersji html do obrazu](https://example.com/placeholder-output.png "przykładowy wynik konwersji html do obrazu")
-
 ## Powiązane samouczki
 
 - [HTML do PNG Java - Konwertuj HTML do PNG przy użyciu Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)

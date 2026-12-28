@@ -28,8 +28,6 @@ url: /ja/java/creating-managing-html-documents/how-to-query-html-in-java-extract
 
 本稿では Aspose.HTML for Java を使用しますが、XPath、CSSセレクタ、`NodeList` のイテレーションといった概念は任意の DOM ライブラリでも適用できます。このガイドの最後までに、**画像を抽出する方法** に慣れ、**NodeList を Java でイテレートする方法** を理解し、プロジェクトにすぐ組み込める実行可能なコードスニペットを手に入れることができます。
 
-![JavaでHTMLをクエリする例](https://example.com/placeholder.png "JavaでHTMLをクエリする例")
-
 ---
 
 ## 学べること

@@ -39,8 +39,6 @@ url: /zh-hant/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-p
 
 就這樣——不需要外部瀏覽器，也不需要龐大的渲染引擎。準備好了嗎？讓我們開始吧。
 
-![如何使用 aspose 渲染範例](https://example.com/placeholder.png "如何使用 aspose 渲染範例")
-
 ## 第一步 – 安裝 Aspose.HTML NuGet 套件
 
 首先，打開專案的終端機並執行：

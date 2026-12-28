@@ -45,8 +45,6 @@ Ebben a bemutatóban lépésről‑lépésre végigvezetünk a **HTML‑t PNG‑
 
 Nincs szükség extra natív könyvtárakra, Chrome headless‑re – csak az Aspose végzi a nehéz munkát.
 
-![HTML-t PNG-re renderelésének ábrája az Aspose HTML for Java használatával](https://example.com/diagram.png "HTML-t PNG-re renderelésének folyamatábra")
-
 *Image alt text: Diagram showing how to render HTML to PNG using Aspose HTML for Java*
 
 ## 1. lépés – HTML dokumentum betöltése (Hogyan renderelj HTML‑t)

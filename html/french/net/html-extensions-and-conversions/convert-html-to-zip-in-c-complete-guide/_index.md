@@ -44,8 +44,6 @@ Vous verrez pourquoi un **gestionnaire de ressources personnalisé** est souvent
 
 ---
 
-![Diagramme montrant le processus de conversion HTML en ZIP](https://example.com/convert-html-to-zip-diagram.png "convertir html en zip")
-
 *L’illustration ci‑dessus visualise le flux d’un document HTML en mémoire vers un fichier ZIP sur le disque.*
 
 ---

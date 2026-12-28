@@ -227,8 +227,6 @@ Abordar esses pontos cedo economiza inúmeras sessões de depuração depois.
 
 Depois de executar o exemplo, abra `output.pdf` com qualquer visualizador de PDF. Você deverá ver uma renderização fiel de `input.html` — títulos, parágrafos e imagens (se houver) todos dispostos em páginas A4. O tamanho do arquivo normalmente varia de 50 KB para texto simples a algumas centenas de kilobytes para páginas com muitas imagens.
 
-![exemplo de saída de criar pdf a partir de html](https://example.com/assets/create-pdf-from-html.png "exemplo de saída de criar pdf a partir de html")
-
 *A captura de tela acima mostra uma página HTML simples transformada em um PDF limpo.*
 
 ## Recapitulação & Próximos

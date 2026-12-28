@@ -198,8 +198,6 @@ Aspose.HTML poskytuje plnohodnotný DOM podobný prohlížečům, což je výkon
 
 ## Vizualní přehled
 
-![příklad změny textu h1](https://example.com/images/change-h1-text.png "Diagram ukazující před/po změně textu h1 v MHTML")
-
 *Alt text obrázku: change h1 text example* – tento obrázek ilustruje nadpis před a po spuštění Java kódu.
 
 ## Závěr

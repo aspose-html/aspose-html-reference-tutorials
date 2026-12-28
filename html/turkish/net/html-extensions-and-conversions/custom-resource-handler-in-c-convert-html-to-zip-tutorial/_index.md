@@ -219,5 +219,3 @@ Bir sonraki adıma hazır mısınız? HTML'nize CSS ve görseller gömün, uzakt
 --- 
 
 *Özel bir kaynak işleyicisinin HTML'yi ZIP dosyasına dönüştürme akışını gösteren görsel.*
-
-![Özel kaynak işleyici akışı](https://example.com/placeholder-image.png "Özel kaynak işleyici akışı")

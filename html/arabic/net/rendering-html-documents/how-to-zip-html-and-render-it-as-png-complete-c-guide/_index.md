@@ -171,8 +171,6 @@ htmlDoc.Save("YOUR_DIRECTORY/styled_output.png", imageOptions);
 | `styled_output.zip` | يحتوي على `index.html` بالإضافة إلى أي موارد مضمنة (لا توجد موارد في هذا المثال البسيط). |
 | `styled_output.png` | صورة PNG بحجم 800 × 600 تُظهر الفقرة بخط عريض ومُسطّر. |
 
-![مثال على كيفية ضغط html](https://example.com/images/styled_output.png "مثال على كيفية ضغط html")
-
 *نص بديل للصورة*: **مثال على كيفية ضغط html**
 
 ## الخطوة 6: اختتام برسالة Console ودية

@@ -68,8 +68,6 @@ HTML ファイルを Markdown に変換する際に画像を埋め込む必要�
 
 このガイドの最後まで読むと、`embedded_images.md` という、すべての画像が Base64 データ URI として埋め込まれた Markdown ファイルを生成するスクリプトを実行できるようになります。
 
-![HTML を Markdown に変換する際の画像埋め込み方法（Python）](https://example.com/placeholder-image.png){.align-center width=600 alt="HTML を Markdown に変換する際の画像埋め込み方法を示すスクリーンショット（Python）"}
-
 ## HTML を Markdown に変換する際の画像埋め込み方法
 
 このプロセスの核心は **ResourceHandlingOptions** を設定し、Aspose.HTML に画像を別ファイルとしてコピーせずに埋め込むよう指示することです。以下のセクションでワークフローを明確かつ論理的に分解します。

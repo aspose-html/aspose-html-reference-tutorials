@@ -130,8 +130,6 @@ Nếu trang sử dụng header tối cho di động, đầu ra sẽ phản ánh 
 
 ## Tổng quan trực quan
 
-![Sơ đồ cho thấy cách set device pixel ratio, custom user agent và viewport kết hợp trong sandbox của Aspose.HTML để mô phỏng một thiết bị di động](https://example.com/images/sandbox-diagram.png)
-
 *Văn bản alt của hình ảnh chứa từ khóa chính, giúp cả công cụ tìm kiếm và trình đọc màn hình.*
 
 ## Những cạm bẫy thường gặp và cách tránh

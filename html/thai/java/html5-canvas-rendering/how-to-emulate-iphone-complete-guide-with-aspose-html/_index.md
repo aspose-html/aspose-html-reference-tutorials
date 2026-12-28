@@ -39,8 +39,6 @@ url: /th/java/html5-canvas-rendering/how-to-emulate-iphone-complete-guide-with-a
 
 ---
 
-![ภาพหน้าจอการจำลอง iPhone](https://example.com/images/iphone-emulation.png "การจำลอง iPhone ด้วย sandbox ของ Aspose.HTML")
-
 ## วิธีจำลอง iPhone ด้วย Aspose.HTML Sandbox
 
 สิ่งแรกที่เราต้องการคือ `Screen` ที่สะท้อนมิติทางกายภาพของ iPhone *และ* ความหนาแน่นของพิกเซล นี่คือหัวใจของ **how to emulate iPhone** อย่างแม่นยำ.

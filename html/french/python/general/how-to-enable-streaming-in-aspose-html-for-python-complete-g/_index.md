@@ -44,8 +44,6 @@ Dans ce tutoriel, nous parcourrons les étapes exactes pour **charger un documen
 
 Si vous avez tout cela, plongeons‑y.
 
-![Diagramme montrant le flux de travail du streaming – comment activer le streaming dans l’exemple Aspose HTML Python](https://example.com/placeholder.png "comment activer le streaming dans l’exemple Aspose HTML Python")
-
 ## Étape 1 : Installer et importer Aspose.HTML
 
 Avant d’exécuter du code, vous avez besoin de la bibliothèque. Ouvrez un terminal et tapez :

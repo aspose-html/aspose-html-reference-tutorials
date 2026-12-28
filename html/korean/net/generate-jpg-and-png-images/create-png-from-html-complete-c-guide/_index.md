@@ -167,8 +167,6 @@ A: Remote fonts are downloaded automatically if you have internet access. For of
 
 ---
 
-![Diagram illustrating the flow from HTML file → Aspose.HTML rendering engine → PNG output](https://example.com/placeholder.png "Create PNG from HTML workflow diagram")
-
 *Image alt text:* **Create PNG from HTML workflow diagram**
 
 ---

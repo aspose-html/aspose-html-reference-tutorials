@@ -42,8 +42,6 @@ url: /th/python/general/how-to-enable-streaming-in-aspose-html-for-python-comple
 
 หากคุณมีทั้งหมดนี้แล้ว, ไปต่อกันเลย.
 
-![แผนภาพแสดงกระบวนการสตรีม – วิธีเปิดใช้งานการสตรีมใน Aspose HTML ตัวอย่าง Python](https://example.com/placeholder.png "วิธีเปิดใช้งานการสตรีมใน Aspose HTML ตัวอย่าง Python")
-
 ## ขั้นตอนที่ 1: ติดตั้งและนำเข้า Aspose.HTML
 
 ก่อนที่โค้ดใดจะทำงาน คุณต้องมีไลบรารีนี้ เปิดเทอร์มินัลและพิมพ์:

@@ -239,5 +239,3 @@ Wir haben gezeigt, **wie man HTML in C# zippt** – von Anfang bis Ende: Laden e
 Nächste Schritte? Versuchen Sie, mehrere Seiten in ein Archiv zu komprimieren, oder PDFs anstelle von PNGs zu erzeugen, indem Sie die PDF‑Render‑Optionen der Bibliothek nutzen. Vielleicht möchten Sie das ZIP verschlüsseln oder eine Manifest‑Datei für Versionierung hinzufügen.
 
 Viel Spaß beim Coden und genießen Sie die Einfachheit, Web‑Inhalte mit C# zu bündeln!
-
-![Diagramm, das den Ablauf vom Laden des HTML, über das Anwenden eines benutzerdefinierten Handlers, das Zippen und das Rendern zu PNG zeigt](https://example.com/placeholder.png "Beispieldiagramm zum Zippen von HTML")

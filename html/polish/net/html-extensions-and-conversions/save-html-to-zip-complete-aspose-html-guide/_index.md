@@ -66,8 +66,6 @@ W tym tutorialu przejdziemy przez pełny, gotowy do uruchomienia przykład, któ
 
 ---
 
-![Diagram przedstawiający przepływ zapisywania HTML do zip](https://example.com/images/save-html-to-zip-diagram.png "przykładowy diagram zapisywania html do zip")
-
 ## Zapisz HTML do ZIP – przegląd krok po kroku
 
 Poniżej plan wysokiego poziomu. Każda pozycja odpowiada późniejszej sekcji H2.

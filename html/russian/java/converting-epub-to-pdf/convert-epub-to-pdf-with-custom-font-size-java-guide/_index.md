@@ -175,8 +175,6 @@ styleElement.setTextContent(
 
 ## 🎨 Обзор визуально
 
-![Конвертация EPUB в PDF с увеличенным базовым размером шрифта – иллюстрация на Java](https://example.com/convert-epub-to-pdf-diagram.png "конвертация epub в pdf")
-
 *Диаграмма показывает поток: загрузка EPUB → внедрение CSS → конвертация → PDF с увеличенным шрифтом.*
 
 ---

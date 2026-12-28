@@ -67,8 +67,6 @@ Dalam tutorial ini kami akan membahas contoh lengkap yang dapat dijalankan yang 
 
 ---
 
-![Diagram yang menunjukkan alur menyimpan HTML ke zip](https://example.com/images/save-html-to-zip-diagram.png "diagram contoh menyimpan html ke zip")
-
 ## Simpan HTML ke ZIP – Ikhtisar Langkah‑per‑Langkah
 
 Berikut adalah rencana tingkat tinggi. Setiap poin sesuai dengan bagian H2 selanjutnya.

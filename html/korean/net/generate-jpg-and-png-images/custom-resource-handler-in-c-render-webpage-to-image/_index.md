@@ -69,8 +69,6 @@ url: /ko/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-web
 
 그게 전부입니다. 별도의 서비스나 헤드리스 브라우저 없이 순수 .NET 코드만으로 가능합니다.
 
-![렌더링된 리소스를 저장하는 커스텀 리소스 핸들러](https://example.com/assets/custom-resource-handler.png "커스텀 리소스 핸들러")
-
 ## 단계 1: **커스텀 리소스 핸들러** 만들기
 
 먼저 `ResourceHandler`를 상속받는 클래스를 만들어야 합니다. 여기서 마법이 일어나는데, 렌더러가 요청하는 모든 이미지, CSS 파일, 폰트가 이 핸들러를 통해 라우팅되며, 여러분은 파일을 어디에 쓸지 결정합니다.

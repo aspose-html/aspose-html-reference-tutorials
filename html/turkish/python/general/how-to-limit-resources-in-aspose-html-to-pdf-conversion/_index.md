@@ -228,8 +228,6 @@ Bir sonraki adıma hazır mısınız? Bu tekniği **aspose html to pdf** özelli
 
 Hâlâ sorun çıkaran karmaşık bir HTML sayfanız mı var? Aşağıya yorum bırakın, birlikte sorun giderelim. İyi dönüşümler! 
 
-![Aspose HTML'den PDF dönüşümü sırasında kaynakları nasıl sınırlayacağını gösteren diyagram](https://example.com/limit-resources-diagram.png "kaynakları nasıl sınırlarsınız")
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.

@@ -52,8 +52,6 @@ By the end of the guide you'll have a ready‑to‑run script that takes a singl
 
 ---
 
-![Conversion pipeline diagram](https://example.com/images/convert-html-epub.png "Diagram showing convert html to epub workflow")
-
 ## What You'll Build
 
 - **Load an HTML file in Python** using the built‑in `pathlib` and `io` modules.  

@@ -233,8 +233,6 @@ Ejecuta, observa la consola, y habrás **ejecutado JavaScript desde Java**, esta
 
 ## ## Ilustración de imagen
 
-![Ejemplo de ejecución de JavaScript desde Java con user-agent personalizado](https://example.com/images/run-js-from-java.png "Ejemplo de ejecución de JavaScript desde Java con user-agent personalizado")
-
 *El diagrama muestra el flujo: Java → Aspose.HTML `Window` → Ejecución de JavaScript → Resultado.*
 
 ---

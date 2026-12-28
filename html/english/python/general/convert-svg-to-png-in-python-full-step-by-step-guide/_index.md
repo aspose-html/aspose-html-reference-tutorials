@@ -196,8 +196,6 @@ python convert_svg.py ./assets/logo.svg ./output/logo.png
 
 You should see a green check‑mark and the PNG file will appear in `./output`.  
 
-![convert svg to png output](https://example.com/images/convert-svg-to-png.png "Result of convert svg to png operation")
-
 *The image above shows a tiny logo that was originally an SVG, now rasterized as a crisp PNG.*
 
 ---

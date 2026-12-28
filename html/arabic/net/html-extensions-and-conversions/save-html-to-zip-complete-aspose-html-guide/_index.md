@@ -66,8 +66,6 @@ url: /ar/net/html-extensions-and-conversions/save-html-to-zip-complete-aspose-ht
 
 ---
 
-![مخطط يوضح تدفق حفظ HTML إلى zip](https://example.com/images/save-html-to-zip-diagram.png "مخطط مثال حفظ html إلى zip")
-
 ## نظرة عامة خطوة‑بخطوة على حفظ HTML إلى ZIP
 
 فيما يلي الخطة العامة. كل نقطة تتCorrespond إلى قسم H2 لاحق.

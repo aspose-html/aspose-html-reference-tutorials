@@ -245,6 +245,4 @@ Deneyin, farklı sayfa ayarlarıyla oynayın ve kütüphanenin işi yapmasına i
 
 --- 
 
-![HTML'den PDF Oluşturma diyagramı](https://example.com/images/create-pdf-from-html.png "HTML → PDF dönüşüm akışını gösteren diyagram – create pdf from html")
-
 *Görsel alt metni: create pdf from html*

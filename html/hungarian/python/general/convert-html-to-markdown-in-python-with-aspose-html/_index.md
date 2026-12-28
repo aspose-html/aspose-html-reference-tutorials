@@ -40,8 +40,6 @@ Ebben az útmutatóban egy teljes, futtatható példán keresztül mutatjuk be, 
 
 ---
 
-![Ábra a html konvertálása markdown munkafolyamatról az Aspose.HTML használatával](https://example.com/convert-html-to-markdown-workflow.png "convert html to markdown workflow")
-
 ## Amit szükséged lesz
 
 - Python 3.8+ (a kód működik 3.9, 3.10 és újabb verziókon)

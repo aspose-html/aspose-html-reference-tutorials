@@ -146,8 +146,6 @@ namespace AsposeHtmlToPdfDemo
 - **مرئي:** PDF صفحة واحدة يحتوي على عنوان وفقرة. يظهر نص الفقرة حادًا، دون أي تشويش نتيجة مضاد التسنين.  
 - **مخرجات الكونسول:** `PDF successfully created at: output/hinted.pdf`
 
-![مثال إنشاء PDF من HTML](https://example.com/images/create-pdf-from-html.png "إنشاء PDF من HTML – النتيجة المعروضة")
-
 *نص بديل للصورة:* **مثال إنشاء pdf من html** – يُظهر PDF المُعرض مع نص مُحسّن.
 
 ## تحسين جودة نص PDF – لماذا يساعد الـ Hinting

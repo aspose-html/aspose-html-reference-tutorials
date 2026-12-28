@@ -126,8 +126,6 @@ https://example.com/page2
 
 ## Бонус – Визуальное резюме
 
-![Диаграмма Iterate over NodeList Java, показывающая загрузку, регистрацию пространства имён, querySelectorAll и шаги итерации](https://example.com/iterate-nodelist-java.png "Итерация по NodeList Java")
-
 *Alt text включает основной ключевой запрос для SEO.*
 
 ---

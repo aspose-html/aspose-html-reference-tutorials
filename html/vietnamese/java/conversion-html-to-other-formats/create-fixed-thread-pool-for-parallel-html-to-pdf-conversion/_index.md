@@ -39,8 +39,6 @@ Trong vài phút tới, chúng ta sẽ đề cập tới:
 
 Không có công cụ bên ngoài, không có script “run‑it‑once” ma thuật—chỉ là Java thuần, một vài dòng code, và giải thích rõ ràng *tại sao* mỗi phần lại quan trọng.
 
-![Create fixed thread pool diagram](https://example.com/fixed-thread-pool.png "Create fixed thread pool diagram"){alt="Create fixed thread pool diagram"}
-
 ## Bước 1: Tạo Fixed Thread Pool cho Xử Lý Song Song
 
 Điều đầu tiên chúng ta cần là một pool các worker thread tương ứng với số core logic trên máy. Sử dụng `Runtime.getRuntime().availableProcessors()` đảm bảo chúng ta không gây quá tải CPU, điều mà thực tế lại làm chậm tiến trình.

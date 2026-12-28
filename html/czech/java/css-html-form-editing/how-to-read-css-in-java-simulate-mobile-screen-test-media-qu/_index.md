@@ -188,8 +188,6 @@ Vytvořte novou `SandboxConfiguration` s jinou hodnotou `setDevicePixelRatio()` 
 
 ## Vizuální reference
 
-![jak číst css v sandbox simulaci](https://example.com/images/css-read-sandbox.png "jak číst css v sandbox simulaci")
-
 *Snímek obrazovky ukazuje výstup do konzole po spuštění kódu z tutoriálu.*
 
 ---

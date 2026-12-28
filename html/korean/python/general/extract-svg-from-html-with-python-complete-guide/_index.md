@@ -200,8 +200,6 @@ All SVG files have been extracted successfully.
 
 아래는 데이터 흐름을 보여주는 간단한 다이어그램입니다—소스 HTML 파일에서 개별 SVG 파일이 디스크에 저장되는 과정입니다.
 
-![Extract SVG from HTML process diagram](https://example.com/diagram.png "HTML에서 SVG 추출 워크플로우")
-
 *Alt text: Python과 Aspose.HTML을 사용해 HTML에서 SVG를 추출하는 과정을 보여주는 다이어그램.*
 
 ## 솔루션 확장하기

@@ -152,8 +152,6 @@ Conversion.convert(
 
 प्रोग्राम समाप्त होने के बाद, आपको `output` फ़ोल्डर में `responsive.pdf` मिलेगा। इसे किसी भी PDF व्यूअर से खोलें और आपको `responsive.html` का वही लेआउट दिखेगा जो 1280 × 800 वर्चुअल स्क्रीन पर DPI फ़ैक्टर 2.0 के साथ रेंडर हुआ था। सभी इमेजेज़, फ़ॉन्ट्स, और CSS मीडिया क्वेरीज़ **सेट किए गए व्यूपोर्ट आकार** और **कस्टम यूज़र एजेंट** का सम्मान करेंगे।
 
-![how to use sandbox – diagram of sandbox workflow](https://example.com/images/sandbox-diagram.png "how to use sandbox")
-
 *Image alt text:* सैंडबॉक्स का उपयोग – सैंडबॉक्स वर्कफ़्लो का आरेख
 
 ## चरण 5 – पूर्ण कार्यशील उदाहरण

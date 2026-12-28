@@ -180,8 +180,6 @@ Running the program prints a confirmation line and produces `output.pdf` with ev
 
 ## Visual summary
 
-![Diagram illustrating how to embed fonts during EPUB to PDF conversion](https://example.com/diagram-embed-fonts.png "How to embed fonts")
-
 *The image above shows the flow: EPUB → HTMLDocument → PdfSaveOptions (embed fonts + margins) → Converter → PDF.*
 
 ---

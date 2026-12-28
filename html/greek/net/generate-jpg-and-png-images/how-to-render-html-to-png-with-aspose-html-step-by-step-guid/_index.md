@@ -123,8 +123,6 @@ bitmap.Save(outputPath, ImageFormat.Png);
 
 Μετά την εκτέλεση του προγράμματος, θα πρέπει να βρείτε το `output.png` στην τοποθεσία που καθορίσατε. Ανοίγοντάς το θα δείτε έναν λευκό καμβά 800 × 600 με τη λέξη **Hello** αποδομένη σε έντονη γραφή, κεντραρισμένη (ή αριστερά ευθυγραμμισμένη ανάλογα με το HTML σας). Εδώ είναι ένας γρήγορος οπτικός placeholder:
 
-![how to render html example](https://example.com/placeholder.png "how to render html to PNG using Aspose.Html")
-
 *Image alt text*: **how to render html** – παράδειγμα εξόδου PNG που δημιουργήθηκε από το Aspose.Html.
 
 ## Περιπτώσεις Άκρων & Συχνές Ερωτήσεις

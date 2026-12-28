@@ -32,8 +32,6 @@ Haben Sie sich schon einmal gefragt, **wie man HTML** in Java abfragt, um jedes 
 
 Wir verwenden Aspose.HTML für Java, aber die Konzepte – XPath, CSS‑Selektoren und das Durchlaufen einer `NodeList` – gelten für jede DOM‑Bibliothek. Am Ende dieses Leitfadens sind Sie sicher im **Extrahieren von Bildern**, wissen, **wie man über NodeList Java iteriert**, und haben einen einsatzbereiten Code‑Snippet, den Sie in Ihr Projekt übernehmen können.
 
-![How to query HTML in Java example](https://example.com/placeholder.png "How to query HTML in Java")
-
 ---
 
 ## Was Sie lernen werden

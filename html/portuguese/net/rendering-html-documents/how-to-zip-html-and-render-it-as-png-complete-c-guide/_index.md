@@ -171,8 +171,6 @@ Ao abrir `styled_output.png` você deverá ver o texto “Styled text” em negr
 | `styled_output.zip` | Contém `index.html` mais quaisquer recursos embutidos (nenhum neste exemplo simples). |
 | `styled_output.png` | PNG 800 × 600 mostrando o parágrafo em negrito‑sublinhado. |
 
-![exemplo de saída de zip html](https://example.com/images/styled_output.png "exemplo de saída de zip html")
-
 *Texto alternativo da imagem*: **exemplo de saída de zip html**  
 
 ## Etapa 6: Concluir com uma Mensagem Amigável no Console  

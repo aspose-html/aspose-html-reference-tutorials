@@ -225,8 +225,6 @@ Tiếp theo bạn sẽ làm gì? Hãy thử mở rộng hàm để sửa màu st
 
 Hãy thoải mái thử nghiệm, chia sẻ phát hiện của bạn, hoặc đặt câu hỏi trong phần bình luận. Chúc bạn lập trình vui vẻ và tận hưởng thế giới màu sắc của việc thao tác SVG một cách lập trình!
 
-![Edit SVG with Python example](https://example.com/placeholder-image.png "Edit SVG with Python example")
-
 ## What Should You Learn Next?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

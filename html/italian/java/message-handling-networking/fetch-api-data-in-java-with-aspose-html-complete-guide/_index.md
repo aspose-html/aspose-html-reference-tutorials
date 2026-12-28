@@ -102,8 +102,6 @@ Per prima cosa, crea un file HTML minimale che ospiterà la funzione async. Non 
 
 Salva questo file in una posizione accessibile, ad esempio `C:/temp/async-page.html`. Il percorso sarà usato nel codice Java.
 
-![esempio di fetch api data](https://example.com/fetch-api-data.png "esempio di fetch api data")
-
 *Testo alternativo dell'immagine: esempio di fetch api data che mostra l'output della console delle stelle di GitHub.*
 
 ## Passo 2: Caricare il documento HTML in Java

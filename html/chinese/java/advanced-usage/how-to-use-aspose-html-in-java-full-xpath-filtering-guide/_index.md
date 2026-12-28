@@ -273,8 +273,6 @@ A: 可以。遍历 `NodeList` 后，你可以将每个价格写入 `StringBuilde
 
 如果你对超出数值的 **how to filter xml** 感兴趣，请查看 Aspose 官方的 XPath 函数文档。那里有大量示例，补充了本教程的内容。
 
-![在 Java 中使用 Aspose HTML 示例](https://example.com/images/aspose-java-xpath.png "在 Java 中使用 Aspose HTML – 可视概览")
-
 [在 Java 中使用 Aspose HTML 示例](https://example.com/images/aspose-java-xpath.png "在 Java 中使用 Aspose HTML – 可视概览")
 
 *上图展示了从加载文档到打印过滤后价格的流程。*

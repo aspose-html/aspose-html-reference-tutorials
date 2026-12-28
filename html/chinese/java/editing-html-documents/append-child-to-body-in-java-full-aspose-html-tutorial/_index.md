@@ -136,8 +136,6 @@ HTML edited and saved.
 
 请注意，新 `<p>` 正好位于闭合的 `</body>` 标签之前——这正是我们期望的 **append child to body** 效果。
 
-![append child to body 示例图](https://example.com/append-child-body.png "append child to body 示例")
-
 *图片 alt 文本：**append child to body** 示意图*
 
 ## 常见问题与注意事项

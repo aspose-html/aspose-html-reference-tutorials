@@ -42,8 +42,6 @@ Voraussetzungen? Nur ein aktuelles JDK (8 oder neuer) und die Aspose.HTML für
 
 ---
 
-![wie man html extrahiert Diagramm](https://example.com/placeholder.png "wie man html extrahiert Beispiel")
-
 *Bildbeschreibung: how to extract html Beispiel, das den Arbeitsablauf vom Laden bis zum Speichern zeigt.*
 
 ## Wie man HTML extrahiert – Laden des Dokuments

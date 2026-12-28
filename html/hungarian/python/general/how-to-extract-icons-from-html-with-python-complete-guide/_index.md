@@ -61,7 +61,6 @@ Ebben az útmutatóban végigvezetünk egy HTML‑fájl Python‑ban történő 
 
 Nincs szükség külső szolgáltatásokra – csak a standard könyvtár és a népszerű **BeautifulSoup** csomag.
 
-![Képernyőkép, amely a Python‑szkript ikonjainak kinyerését mutatja – hogyan vonjunk ki ikonokat](https://example.com/images/extract-icons-python.png "hogyan vonjunk ki ikonokat")
 *Kép alternatív szövege: "hogyan vonjunk ki ikonokat egy Python‑szkripttel"*
 
 ## Előfeltételek

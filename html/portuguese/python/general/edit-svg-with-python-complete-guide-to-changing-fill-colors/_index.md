@@ -224,8 +224,6 @@ Qual o próximo passo? Experimente estender a função para modificar cores de s
 
 Sinta‑se à vontade para experimentar, compartilhar suas descobertas ou fazer perguntas nos comentários. Boa codificação e aproveite o mundo colorido da manipulação programática de SVG!
 
-![Edit SVG with Python example](https://example.com/placeholder-image.png "Edit SVG with Python example")
-
 ## What Should You Learn Next?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.

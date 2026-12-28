@@ -189,8 +189,6 @@ Falls Sie auf Probleme stoßen, schauen Sie erneut im Abschnitt **Aspose license
 
 ---
 
-![Diagramm, das den Ablauf der Anwendung einer Aspose‑Lizenz in Python zeigt – wie man die Aspose‑Lizenz festlegt](https://example.com/images/aspose-license-flow.png "wie man die Aspose‑Lizenz in Python festlegt Beispiel")
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.

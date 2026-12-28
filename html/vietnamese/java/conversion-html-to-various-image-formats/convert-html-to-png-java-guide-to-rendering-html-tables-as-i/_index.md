@@ -172,8 +172,6 @@ public class JsDomManipulation {
 
 Khi bạn mở `table.png`, bạn sẽ thấy một hình như sau:
 
-![convert html to png example output](https://example.com/assets/table.png "convert html to png – rendered table")
-
 Hình ảnh hiển thị một bảng 5‑hàng với mẫu “Row 1 – Odd” … “Row 5 – Odd”, được style với viền mỏng và padding.
 
 ## Common pitfalls and how to avoid them

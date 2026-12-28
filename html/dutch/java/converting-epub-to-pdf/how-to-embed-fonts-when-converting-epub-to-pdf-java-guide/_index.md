@@ -175,8 +175,6 @@ Het uitvoeren van het programma print een bevestigingsregel en produceert `outpu
 
 ## Visuele samenvatting
 
-![Diagram dat laat zien hoe je lettertypen inbedt tijdens EPUB naar PDF conversie](https://example.com/diagram-embed-fonts.png "Hoe lettertypen inbedden")
-
 *De bovenstaande afbeelding toont de stroom: EPUB → HTMLDocument → PdfSaveOptions (lettertypen inbedden + marges) → Converter → PDF.*
 
 ## Conclusie

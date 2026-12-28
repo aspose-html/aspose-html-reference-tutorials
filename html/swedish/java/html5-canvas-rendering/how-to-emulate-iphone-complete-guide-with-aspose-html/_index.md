@@ -41,8 +41,6 @@ Inga externa bibliotek utöver Aspose.HTML behövs, och koden körs i vilken Jav
 
 ---
 
-![skärmdump av hur man emulerar iPhone](https://example.com/images/iphone-emulation.png "hur man emulerar iPhone med Aspose.HTML sandbox")
-
 ## Så här emulerar du iPhone med Aspose.HTML Sandbox
 
 Det första vi behöver är en `Screen` som återger iPhone‑ens fysiska dimensioner *och* dess pixeldensitet. Detta är kärnan i **hur man emulerar iPhone** på ett exakt sätt.

@@ -44,8 +44,6 @@ Anda akan melihat mengapa **custom resource handler** sering menjadi pilihan pal
 
 ---
 
-![Diagram showing convert html to zip process](https://example.com/convert-html-to-zip-diagram.png "convert html to zip")
-
 *Ilustrasi di atas memvisualisasikan alur dari dokumen HTML dalam memori ke file ZIP di disk.*
 
 ---

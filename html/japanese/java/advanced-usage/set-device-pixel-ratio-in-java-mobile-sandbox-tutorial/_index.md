@@ -212,8 +212,6 @@ A: 各 `Sandbox` インスタンスは独立していますが、単一インス
 
 ## ビジュアル概要
 
-![モバイルサンドボックスでデバイスピクセル比を設定する図](https://example.com/images/sandbox-diagram.png "デバイスピクセル比設定図")
-
 [モバイルサンドボックスでデバイスピクセル比を設定する図](https://example.com/images/sandbox-diagram.png "デバイスピクセル比設定図")
 
 *上図は、`SandboxOptions`（**画面幅と高さ** と **デバイスピクセル比** を含む）を構成し、URL をロードしてタイトルを取得するフローを示しています。*

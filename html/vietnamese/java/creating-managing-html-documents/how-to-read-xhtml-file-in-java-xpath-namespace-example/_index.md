@@ -250,5 +250,3 @@ Từ đây bạn có thể mở rộng giải pháp—lưu các URL vào danh s�
 - **Thêm các bài kiểm tra đơn vị** bằng JUnit để xác minh biểu thức XPath của bạn trả về số lượng liên kết mong đợi.
 
 Chúc lập trình vui vẻ, và đừng để namespace làm chậm bạn!  
-
-![Sơ đồ mô tả cách chương trình Java đọc tệp XHTML, áp dụng XPath có nhận thức namespace và in các giá trị href – cách đọc tệp xhtml](https://example.com/images/xhtml-read-diagram.png "cách đọc tệp xhtml")

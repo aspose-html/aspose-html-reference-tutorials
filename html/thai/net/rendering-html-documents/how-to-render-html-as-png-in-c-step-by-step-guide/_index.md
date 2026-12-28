@@ -209,5 +209,3 @@ class Program
 อย่าลังเลที่จะปรับขนาด, ทดลอง snippet HTML ต่าง ๆ, หรือรวมโค้ดนี้เข้าไปใน Web API ที่ให้บริการพรีวิว PNG แบบเรียลไทม์. ท้องฟ้าคือขอบเขตเมื่อคุณรู้ **วิธีแปลง HTML** ด้วยโปรแกรม.
 
 ---
-
-![ตัวอย่างการแปลง HTML เป็น PNG](https://example.com/placeholder.png "How to render HTML as PNG – sample output")

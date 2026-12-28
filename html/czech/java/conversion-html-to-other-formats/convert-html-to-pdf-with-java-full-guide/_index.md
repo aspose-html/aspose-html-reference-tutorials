@@ -160,8 +160,6 @@ public class ConvertHtmlToPdfWithOptions {
 - Text a obrázky jsou ostré díky nastavení 300 DPI.  
 - Okraje jsou na všech stranách identické, což dává dokumentu čistý, profesionální vzhled.
 
-![convert html to pdf example output](https://example.com/convert-html-to-pdf.png "convert html to pdf example output")
-
 *Výše uvedený snímek obrazovky ukazuje ukázkový PDF vygenerovaný kódem—všimněte si jednotných okrajů a ostrého vykreslení.*
 
 ## Časté otázky a okrajové případy

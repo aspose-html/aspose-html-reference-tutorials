@@ -255,8 +255,6 @@ for (Path p : Files.newDirectoryStream(Paths.get("html_folder"), "*.html")) {
 
 如果你覺得本指南對你有幫助，歡迎分享、為倉庫加星，或留下你的使用案例評論。祝開發順利！
 
-![如何使用 CSS 範例圖示](https://example.com/diagram.png "如何使用 CSS 範例")
-
 ---
 
 ## 接下來該學什麼？

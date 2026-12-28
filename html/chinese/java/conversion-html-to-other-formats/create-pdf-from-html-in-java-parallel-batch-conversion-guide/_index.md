@@ -228,8 +228,6 @@ Conversion.convert(htmlPath, pdfPath, options);
 
 ## 可视化概览
 
-![显示 HTML 文件 → ThreadPool → Aspose Conversion → PDF 文件的流程图](https://example.com/diagram.png "从 HTML 创建 PDF 工作流")
-
 *图片替代文字：* **从 HTML 创建 PDF 工作流**
 
 ---

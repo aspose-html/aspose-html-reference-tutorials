@@ -140,8 +140,6 @@ File.WriteAllBytes("demo.png", pngStream.ToArray());
 
 Erhalten Sie ein `demo.png`, das ungefähr so aussieht:
 
-![Beispiel für die HTML-Renderausgabe](https://example.com/assets/render-html-output.png "Beispiel für die HTML-Renderausgabe")
-
 *Alt‑Text:* **Beispiel für die HTML-Renderausgabe** – ein kleines Bitmap, das das gerenderte HTML‑Snippet zeigt.
 
 ---

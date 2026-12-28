@@ -227,8 +227,6 @@ Igen, de ne felejtsd el a stream‑ek megfelelő lezárását (`using` blokkok) 
 
 ## Visual Overview
 
-![Diagram illustrating the html to image tutorial workflow – load HTML, configure options, render, and save PNG](https://example.com/placeholder.png "html to image tutorial diagram")
-
 *A fenti kép vázolja a tutorialban leírt vég‑től‑végig folyamatot.*
 
 ## Conclusion

@@ -72,8 +72,6 @@ url: /zh/java/conversion-html-to-various-image-formats/convert-html-to-png-batch
 
 ---
 
-![显示 HTML 文件夹 → Java 批量转换器 → PNG 输出文件夹 流程图 (convert html to png)](https://example.com/convert-html-to-png-flow.png "convert html to png 流程")
-
 *图片替代文字：展示如何使用 Java 批处理将 html 转换为 png 的示意图。*
 
 ## 快速答案

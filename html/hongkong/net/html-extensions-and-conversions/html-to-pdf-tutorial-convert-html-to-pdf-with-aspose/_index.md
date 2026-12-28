@@ -169,8 +169,6 @@ class Program
 
 **預期輸出：** 會產生一個名為 `output.pdf` 的檔案，與 `input.html` 同目錄。開啟後，你會看到與原始頁面忠實對應的 PDF，且包含所有由 JavaScript 產生的內容。
 
-![HTML to PDF 教學輸出預覽](https://example.com/preview.png "HTML to PDF 教學 – 呈現的 PDF 結果")
-
 *圖片替代文字：* **html to pdf tutorial** 預覽，顯示渲染後的 PDF 頁面。
 
 ## 結論  

@@ -164,8 +164,6 @@ Lägg märke till hur `<div class="greeting">` visas både som ersättning för 
 
 ## Visual Overview
 
-![how to append child example](https://example.com/append-child-diagram.png "Diagram showing how a new div is appended to the body and replaces an old element"){: alt="exempel på hur man lägger till ett barn"}
-
 Illustrationen ovan mappar varje kodsegment till det resulterande DOM‑trädet, vilket gör det enklare att se var noder infogas, ersätts eller tas bort.
 
 ## Common Questions & Edge Cases

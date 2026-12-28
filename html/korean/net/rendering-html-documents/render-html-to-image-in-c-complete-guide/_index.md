@@ -81,8 +81,6 @@ url: /ko/net/rendering-html-documents/render-html-to-image-in-c-complete-guide/
 - 사용 중인 HTML 렌더링 라이브러리에 대한 참조 (예: **HtmlRenderer**, **HtmlAgilityPack**, 혹은 `HtmlRenderer.Render`를 제공하는 라이브러리)  
 - 이미 로드된 `HtmlDocument` 인스턴스 (파일이나 문자열에서 로드된 것으로 가정)
 
-![HTML을 이미지로 렌더링 예시](https://example.com/render-html-to-image.png "HTML을 이미지로 렌더링 예시 – 스타일이 적용된 웹 페이지의 깔끔한 PNG 스냅샷")
-
 ## 단계 1 – 이미지 렌더링 옵션 구성 (안티앨리어싱)
 
 ### 안티앨리어싱이 중요한 이유

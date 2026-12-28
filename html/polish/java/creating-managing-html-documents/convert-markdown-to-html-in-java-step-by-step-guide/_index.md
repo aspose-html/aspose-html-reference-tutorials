@@ -220,5 +220,3 @@ Omówiliśmy wszystko, co potrzebne, aby **convert markdown to html** w Javie: �
 Gotowy na kolejne wyzwanie? Spróbuj połączyć tę konwersję z eksporterem PDF lub zbudować mały generator statycznych stron, który odczytuje folder z plikami Markdown i generuje gotową do publikacji stronę HTML. Nie ma ograniczeń — miłego kodowania!
 
 --- 
-
-![Diagram showing the flow from a Markdown file through Aspose.HTML to an HTML file – convert markdown to html process](https://example.com/convert-markdown-to-html-diagram.png "convert markdown to html diagram")

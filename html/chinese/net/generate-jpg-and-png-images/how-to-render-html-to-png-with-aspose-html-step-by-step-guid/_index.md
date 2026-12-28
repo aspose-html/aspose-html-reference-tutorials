@@ -123,8 +123,6 @@ bitmap.Save(outputPath, ImageFormat.Png);
 
 运行程序后，您应在指定位置看到 `output.png`。打开它会显示一个 800 × 600 的白色画布，居中（或左对齐，取决于您的 HTML）渲染出加粗的 **Hello** 单词。以下是快速的视觉占位示例：
 
-![如何渲染 html 示例](https://example.com/placeholder.png "使用 Aspose.Html 将 html 渲染为 PNG")
-
 *图片 alt 文本*: **how to render html** – 由 Aspose.Html 生成的示例输出 PNG。
 
 ## 边缘情况与常见问题

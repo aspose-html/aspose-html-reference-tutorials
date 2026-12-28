@@ -175,8 +175,6 @@ Ten wzorzec dobrze skaluje się w automatycznych pipeline’ach generowania rapo
 
 ## Obraz: Diagram Jak używać konwertera
 
-![przykładowy diagram jak używać konwertera](https://example.com/images/how-to-use-converter.png "jak używać konwertera")
-
 *Alt text:* **jak używać konwertera** – wizualny przepływ od ładowania HTML do zapisu PDF.
 
 ## Często zadawane pytania

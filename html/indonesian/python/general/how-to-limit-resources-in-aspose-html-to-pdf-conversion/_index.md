@@ -230,8 +230,6 @@ Siap untuk langkah selanjutnya? Cobalah menggabungkan teknik ini dengan fitur **
 
 Memiliki halaman HTML yang rumit dan masih bermasalah? Tinggalkan komentar di bawah, dan kami akan membantu memecahkannya bersama. Selamat mengonversi! 
 
-![Diagram yang menggambarkan cara membatasi sumber daya selama konversi Aspose HTML ke PDF](https://example.com/limit-resources-diagram.png "cara membatasi sumber daya")
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.

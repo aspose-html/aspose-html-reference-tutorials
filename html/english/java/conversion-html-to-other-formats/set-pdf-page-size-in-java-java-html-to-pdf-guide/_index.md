@@ -213,5 +213,3 @@ Ready for the next step? Try swapping the **A4** size for **letter**, experiment
 - **Set A4 Page Size** – Dive deeper into custom page dimensions for invoices or receipts.  
 
 If you hit any snags, drop a comment below. Happy coding, and enjoy your perfectly sized PDFs! 
-
-![Set PDF page size example](https://example.com/images/set-pdf-page-size.png "set pdf page size")

@@ -143,8 +143,6 @@ Khi chạy chương trình, bạn sẽ thấy `output.pdf` nằm cạnh file th�
 
 ### Kết Quả Mong Đợi
 
-![create pdf from html example output](https://example.com/images/pdf-output.png "create pdf from html example output")
-
 *Ảnh chụp màn hình cho thấy PDF được tạo với tiêu đề “Hello, Aspose!” render sắc nét nhờ text hinting.*
 
 ---

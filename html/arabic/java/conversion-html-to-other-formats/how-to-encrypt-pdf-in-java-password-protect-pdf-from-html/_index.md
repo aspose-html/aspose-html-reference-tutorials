@@ -166,8 +166,6 @@ Converter.convertDocument(
 
 ### نظرة بصرية
 
-![مخطط كيفية تشفير PDF](https://example.com/images/pdf-encryption.png "مخطط كيفية تشفير PDF")
-
 *المخطط يوضح التدفق: HTML → Converter → PdfSaveOptions (مع التشفير) → PDF مشفر.*
 
 ---

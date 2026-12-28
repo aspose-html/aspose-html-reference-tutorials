@@ -249,5 +249,3 @@ System.out.println(resolved);
 - **加入單元測試**，使用 JUnit 驗證你的 XPath 表達式返回預期的連結數量。  
 
 祝程式開發順利，別讓命名空間拖慢你的腳步！  
-
-![示意圖說明 Java 程式如何讀取 XHTML 檔案、套用具命名空間感知的 XPath，並列印 href 值 – 如何讀取 XHTML 檔案](https://example.com/images/xhtml-read-diagram.png "如何讀取 XHTML 檔案")

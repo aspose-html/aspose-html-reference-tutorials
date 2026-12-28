@@ -70,8 +70,6 @@ url: /zh-hant/java/conversion-html-to-various-image-formats/convert-html-to-png-
 
 ---
 
-![示意圖顯示從 HTML 資料夾 → Java 批次轉換器 → PNG 輸出資料夾的流程（convert html to png）](https://example.com/convert-html-to-png-flow.png "convert html to png 流程")
-
 *圖片說明文字：示意圖說明如何使用 Java 批次處理將 html 轉換為 png。*
 
 ## 快速回答

@@ -301,7 +301,6 @@ Cobalah, eksperimen dengan varian markdown Anda sendiri, dan biarkan PDF yang di
 
 *Selamat coding!*
 
-![contoh cara menghasilkan pdf](https://example.com/images/pdf-generation-diagram.png "Diagram yang menunjukkan alur markdown → HTML → PDF")
 [contoh cara menghasilkan pdf](https://example.com/images/pdf-generation-diagram.png "Diagram yang menunjukkan alur markdown → HTML → PDF")
 
 ## Pertanyaan yang sering diajukan

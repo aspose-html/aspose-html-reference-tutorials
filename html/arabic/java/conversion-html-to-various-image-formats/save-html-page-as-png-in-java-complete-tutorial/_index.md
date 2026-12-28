@@ -217,5 +217,3 @@ public class SandboxRenderTutorial {
 - استكشف صيغ تصدير أخرى مثل JPEG أو PDF عبر استبدال `SaveFormat.PNG` بـ `SaveFormat.JPEG` أو `SaveFormat.PDF`.
 
 لا تتردد في تعديل الشيفرة، مشاركة نتائجك، أو طرح أسئلة في التعليقات. نتمنى لك عرضًا سعيدًا!  
-
-![Screenshot of rendered HTML saved as PNG](https://example.com/placeholder.png "save html page as png example")

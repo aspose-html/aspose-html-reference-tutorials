@@ -244,8 +244,6 @@ public class CssSelectorDemo {
 
 ## 🎨 可视化概览
 
-![读取 HTML 文件 Java – DOM 提取流程图](https://example.com/images/read-html-java-diagram.png "读取 HTML 文件 Java – 步骤流程")
-
 *Alt 文本:* **read html file java** 流程图，展示加载、查询和属性提取步骤。
 
 ## 结论

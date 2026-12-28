@@ -206,8 +206,6 @@ Next steps? Try different page formats like **A4** or a custom 6×9 size, explor
 
 Happy coding, and may your PDFs always look exactly as you intended! 
 
-![How to embed fonts in PDF conversion](https://example.com/images/embed-fonts.png "How to embed fonts in PDF conversion")
-
 ---
 
 **Last Updated:** 2026-04-12  

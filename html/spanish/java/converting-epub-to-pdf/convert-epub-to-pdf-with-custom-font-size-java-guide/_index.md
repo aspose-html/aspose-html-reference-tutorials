@@ -174,8 +174,6 @@ R: Envuelve el código en un bucle, cambia las rutas de entrada/salida en cada i
 
 ## 🎨 Visión General Visual
 
-![Convertir EPUB a PDF con tamaño de fuente base mayor – ilustración Java](https://example.com/convert-epub-to-pdf-diagram.png "convert epub to pdf")
-
 *El diagrama muestra el flujo: cargar EPUB → inyectar CSS → convertir → PDF con fuente aumentada.*
 
 ---

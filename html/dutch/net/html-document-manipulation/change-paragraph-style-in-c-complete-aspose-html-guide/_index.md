@@ -247,8 +247,6 @@ Probeer ze uit, en je zult snel zien hoe flexibel Aspose.HTML kan zijn voor elke
 
 Veel plezier met coderen! 🚀
 
-![Voorbeeld van gestylede alinea – paragraafstijl wijzigen](https://example.com/images/change-paragraph-style.png "voorbeeld van paragraafstijl wijzigen")
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.

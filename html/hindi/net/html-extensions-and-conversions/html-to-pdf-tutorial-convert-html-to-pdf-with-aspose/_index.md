@@ -172,8 +172,6 @@ class Program
 
 **Expected output:** `output.pdf` नाम की फ़ाइल `input.html` के बगल में स्थित है। इसे खोलें, और आपको मूल पेज का एक सटीक PDF प्रतिनिधित्व दिखेगा, जिसमें कोई भी JavaScript‑जनित कंटेंट शामिल होगा।
 
-![HTML से PDF ट्यूटोरियल आउटपुट प्रीव्यू](https://example.com/preview.png "HTML से PDF ट्यूटोरियल – रेंडर किया गया PDF परिणाम")
-
 *छवि वैकल्पिक पाठ:* **html to pdf tutorial** प्रीव्यू जो रेंडर किए गए PDF पेज को दिखा रहा है।
 
 ## निष्कर्ष  

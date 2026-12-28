@@ -76,8 +76,6 @@ Before we dive, make sure you have:
 
 To je vše. Žádné těžké balíky pro zpracování obrazu, žádné externí CLI nástroje. Pouze Python a jeden balíček.
 
-![Jak rasterizovat SVG v Pythonu – diagram procesu konverze](https://example.com/placeholder-image.png "Jak rasterizovat SVG v Pythonu – diagram procesu konverze")
-
 ## Krok 1: Instalace a import Aspose.HTML
 
 Nejprve – nainstalujte knihovnu na svůj počítač a importujte třídy, které budeme používat.

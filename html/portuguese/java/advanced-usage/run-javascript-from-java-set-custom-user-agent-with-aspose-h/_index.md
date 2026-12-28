@@ -234,8 +234,6 @@ Execute‑a, observe o console, e você terá **executado JavaScript a partir de
 
 ## ## Ilustração da Imagem
 
-![Execute JavaScript a partir de Java com exemplo de user-agent personalizado](https://example.com/images/run-js-from-java.png "Execute JavaScript a partir de Java com exemplo de user-agent personalizado")
-
 *O diagrama mostra o fluxo: Java → Aspose.HTML `Window` → Execução de JavaScript → Resultado.*
 
 ---

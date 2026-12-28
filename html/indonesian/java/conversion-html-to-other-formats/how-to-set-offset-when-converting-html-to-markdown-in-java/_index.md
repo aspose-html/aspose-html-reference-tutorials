@@ -46,8 +46,6 @@ Jika Anda sudah memiliki semuanya, bagus—mari lanjutkan. Jika belum, cukup tam
 
 > **Pro tip:** Aspose menawarkan lisensi percobaan gratis; Anda dapat mengganti kunci komersial nanti tanpa mengubah kode apa pun.
 
-![Cara mengatur offset dalam konversi HTML ke Markdown](https://example.com/placeholder-image.png "cara mengatur offset")
-
 ## Cara Mengatur Offset dalam Proses Konversi
 
 Tempat **utama** Anda mengontrol level judul adalah objek `MarkdownSaveOptions`. Metode `setHeadingLevelOffset(int)`-nya memungkinkan Anda menggeser setiap judul naik atau turun sejumlah tertentu. Ingin semua tag `<h1>` menjadi `##` dalam Markdown? Berikan `1` sebagai offset.

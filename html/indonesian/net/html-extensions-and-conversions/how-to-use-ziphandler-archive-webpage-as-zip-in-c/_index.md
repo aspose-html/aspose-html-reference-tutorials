@@ -72,8 +72,6 @@ Sebelum kita menyelam lebih dalam, pastikan Anda memiliki:
 
 Itu saja. Siap? Mari kita mulai.
 
-![Diagram yang menggambarkan cara menggunakan ZipHandler untuk mengarsipkan halaman web sebagai zip](https://example.com/ziphandler-diagram.png "Diagram yang menunjukkan cara menggunakan ZipHandler untuk mengarsipkan halaman web sebagai zip")
-
 ## Cara Menggunakan ZipHandler: Menyiapkan Arsip ZIP
 
 Hal pertama yang harus Anda lakukan adalah membuat sebuah instance `ZipHandler`. Anggaplah itu sebagai “kontainer” yang akan menerima data yang Anda alirkan ke dalamnya. Anda akan menunjukkannya ke jalur file di mana `.zip` akhir akan disimpan.

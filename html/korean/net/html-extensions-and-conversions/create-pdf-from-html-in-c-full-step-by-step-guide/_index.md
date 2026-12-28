@@ -145,8 +145,6 @@ dotnet run
 
 모든 설정이 올바르게 연결되었다면 콘솔에 확인 메시지가 표시되고, 동일한 폴더에 새 **output.pdf** 파일이 생성됩니다.
 
-![Create PDF from HTML example](https://example.com/create-pdf-from-html.png "Create PDF from HTML in C#")
-
 *이미지 대체 텍스트: "create pdf from html example screenshot showing output.pdf file"*  
 
 > **Watch out:** `FileNotFoundException`이 발생하면 경로 구분자(`\` vs `/`)와 **YOUR_DIRECTORY**가 실제로 존재하는지 다시 확인하세요. 작업 디렉터리가 프로젝트 루트가 아닐 때 상대 경로는 까다로울 수 있습니다.

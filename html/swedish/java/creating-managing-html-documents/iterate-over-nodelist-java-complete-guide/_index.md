@@ -126,8 +126,6 @@ https://example.com/page2
 
 ## Bonus – Visuell sammanfattning
 
-![Diagram som visar iterera över NodeList Java med laddning, namnrymdsregistrering, querySelectorAll och itereringssteg](https://example.com/iterate-nodelist-java.png "Iterera över NodeList Java")
-
 *Alt‑texten innehåller huvudnyckelordet för att uppfylla SEO.*
 
 ---

@@ -123,8 +123,6 @@ Si le répertoire n’existe pas, `Save` lèvera une exception—assurez‑vous 
 
 Après avoir exécuté le programme, vous devriez trouver `output.png` à l’emplacement que vous avez indiqué. L’ouvrir affichera une toile blanche de 800 × 600 avec le mot **Hello** rendu en gras, centré (ou aligné à gauche selon votre HTML). Voici un petit aperçu visuel :
 
-![exemple de rendu html](https://example.com/placeholder.png "rendu html en PNG avec Aspose.Html")
-
 *Texte alternatif de l’image* : **comment rendre du html** – exemple de PNG généré par Aspose.Html.
 
 ## Cas limites & Questions fréquentes

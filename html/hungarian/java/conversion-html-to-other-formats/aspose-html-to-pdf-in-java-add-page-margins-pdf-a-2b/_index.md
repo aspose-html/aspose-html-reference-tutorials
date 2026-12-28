@@ -185,8 +185,6 @@ Miután elsajátítottad a **aspose html to pdf**-t egyedi margókkal és PDF/A 
 
 Ezek mind a most felépített alapokra épülnek, lehetővé téve, hogy bármely Java‑alkalmazásból robusztus, szabványosnak megfelelő dokumentumokat szállíts.
 
-![aspose html to pdf conversion example](https://example.com/images/aspose-html-to-pdf.png "aspose html to pdf conversion example")
-
 *A fenti képernyőkép egy minta PDF/A‑2b fájlt mutat, amely HTML forrásból lett generálva, 20 pt margókkal.*
 
 ### Összegzés

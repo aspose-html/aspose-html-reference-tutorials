@@ -196,8 +196,6 @@ public class ComputedStyleDemo {
 
 ## Diagram – Visual Overview
 
-![แผนภาพแสดงกระบวนการ get computed css ใน Java](https://example.com/diagram-get-computed-css.png "แผนภาพแสดงกระบวนการ get computed css ใน Java")
-
 *The image illustrates the flow from loading an HTML string to extracting computed CSS values.*
 
 ## Conclusion

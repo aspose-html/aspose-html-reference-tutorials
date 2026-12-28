@@ -73,8 +73,6 @@ url: /el/python/general/how-to-embed-images-in-html-to-markdown-conversion-using
 
 Στο τέλος αυτού του οδηγού θα μπορείτε να εκτελέσετε ένα script που παράγει το `embedded_images.md`, ένα αρχείο Markdown με κάθε εικόνα ήδη ενσωματωμένη ως Base64 data URI.
 
-![How to embed images in HTML to Markdown conversion using Python](https://example.com/placeholder-image.png){.align-center width=600 alt="Στιγμιότυπο που δείχνει πώς να ενσωματώσετε εικόνες στη μετατροπή HTML σε Markdown χρησιμοποιώντας Python"}
-
 ## Πώς να ενσωματώσετε εικόνες στη μετατροπή HTML σε Markdown
 
 Ο πυρήνας της διαδικασίας είναι η διαμόρφωση του **ResourceHandlingOptions** ώστε το Aspose.HTML να γνωρίζει ότι πρέπει να ενσωματώνει τις εικόνες αντί να τις αντιγράφει ως ξεχωριστά αρχεία. Τα παρακάτω τμήματα χωρίζουν τη ροή εργασίας σε σαφή, λογικά βήματα.

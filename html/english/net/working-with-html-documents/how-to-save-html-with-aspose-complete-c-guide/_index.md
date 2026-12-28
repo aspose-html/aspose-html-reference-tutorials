@@ -235,8 +235,6 @@ Run it, and you’ll see the entire HTML package printed to the console. Replace
 
 ## Image Illustration
 
-![how to save html example](https://example.com/placeholder-image.png)
-
 *Alt text:* **how to save html example** – visualizes the memory stream containing HTML + resources.
 
 ---

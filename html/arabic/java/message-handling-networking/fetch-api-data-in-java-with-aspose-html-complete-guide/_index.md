@@ -102,8 +102,6 @@ url: /ar/java/message-handling-networking/fetch-api-data-in-java-with-aspose-htm
 
 احفظ هذا الملف في مكان يمكن الوصول إليه، مثلاً `C:/temp/async-page.html`. سيُستخدم المسار في شيفرة Java.
 
-![مثال على جلب بيانات API](https://example.com/fetch-api-data.png "مثال على جلب بيانات API")
-
 *نص بديل الصورة: مثال على جلب بيانات API يظهر مخرجات وحدة التحكم لعدد نجوم GitHub.*
 
 ## الخطوة 2: تحميل مستند HTML في Java

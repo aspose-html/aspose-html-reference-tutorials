@@ -84,8 +84,6 @@ url: /el/java/conversion-html-to-other-formats/how-to-convert-html-file-to-pdf-i
 
 Αυτό είναι όλο. Αν έχετε αυτά τα τρία στοιχεία, είστε έτοιμοι να ξεκινήσετε.
 
-![Διάγραμμα που δείχνει πώς να μετατρέψετε αρχείο HTML σε PDF με Java](https://example.com/images/convert-html-to-pdf-java.png "Πώς να Μετατρέψετε Αρχείο HTML σε PDF με Java")
-
 *Κείμενο alt εικόνας: Διάγραμμα που δείχνει πώς να μετατρέψετε αρχείο HTML σε PDF με Java*
 
 ## Βήμα 1: Προσθέστε το Aspose.HTML για Java στο Έργο Σας  

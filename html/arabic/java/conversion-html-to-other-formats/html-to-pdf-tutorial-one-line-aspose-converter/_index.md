@@ -219,8 +219,6 @@ public class ConvertHtmlToPdfOneLine {
 PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 ```
 
-![مخطط يوضح التدفق من ملف HTML إلى مخرجات PDF في دليل html إلى pdf](https://example.com/diagram.png "مخطط دليل HTML إلى PDF")
-
 *نص بديل الصورة يتضمن الكلمة الرئيسية، مما يلبي متطلبات تحسين محركات البحث.*
 
 ## الخاتمة

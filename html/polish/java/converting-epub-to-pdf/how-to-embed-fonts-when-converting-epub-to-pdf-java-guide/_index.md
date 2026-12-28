@@ -181,8 +181,6 @@ Uruchomienie programu wypisuje linię potwierdzającą i tworzy `output.pdf` ze 
 
 ## Podsumowanie wizualne
 
-![Diagram illustrating how to embed fonts during EPUB to PDF conversion](https://example.com/diagram-embed-fonts.png "How to embed fonts")
-
 *Powyższy obrazek przedstawia przepływ: EPUB → HTMLDocument → PdfSaveOptions (osadzanie czcionek + marginesy) → Converter → PDF.*
 
 ---

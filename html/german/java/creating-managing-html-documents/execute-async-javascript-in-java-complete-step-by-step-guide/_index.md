@@ -211,8 +211,6 @@ public class JsExecution {
 
 ## Visuelle Übersicht  
 
-![Ausgabe des async JavaScript ausführen Screenshot](https://example.com/placeholder.png "Konsolenausgabe des async JavaScript")
-
 *Bildbeschreibung:* **execute async javascript** Konsolenausgabe, die den abgerufenen Titel zeigt.
 
 ---

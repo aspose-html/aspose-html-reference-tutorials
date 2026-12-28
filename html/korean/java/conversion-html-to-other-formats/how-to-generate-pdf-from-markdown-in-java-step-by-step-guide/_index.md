@@ -287,7 +287,6 @@ Aspose.HTML for Java를 사용해 **마크다운에서 PDF 만들기**를 시연
 
 *코딩 즐겁게!*
 
-![how to generate pdf example](https://example.com/images/pdf-generation-diagram.png "Diagram showing markdown → HTML → PDF flow")
 [how to generate pdf example](https://example.com/images/pdf-generation-diagram.png "Diagram showing markdown → HTML → PDF flow")
 
 ## 자주 묻는 질문

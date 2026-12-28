@@ -225,8 +225,6 @@ PdfGenerator.AddPdfPages(pdf, htmlContent, PageSize.A4,
 
 Αφού εκτελέσετε το παράδειγμα, ανοίξτε το `output.pdf` με οποιονδήποτε προβολέα PDF. Θα πρέπει να δείτε μια ακριβή απόδοση του `input.html`—τιτλοί, παράγραφοι και εικόνες (αν υπάρχουν) όλα τοποθετημένα σε σελίδες A4. Το μέγεθος του αρχείου κυμαίνεται συνήθως από 50 KB για απλό κείμενο έως μερικές εκατοντάδες kilobytes για σελίδες με πολλές εικόνες.
 
-![create pdf from html example output](https://example.com/assets/create-pdf-from-html.png "create pdf from html example output")
-
 *Το παραπάνω στιγμιότυπο δείχνει μια απλή σελίδα HTML που μετατράπηκε σε καθαρό PDF.*
 
 ## Σύνοψη & Επόμενα

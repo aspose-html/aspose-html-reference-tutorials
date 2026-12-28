@@ -132,8 +132,6 @@ Se la pagina utilizza un'intestazione scura per il mobile, l'output lo rifletter
 
 ## Panoramica visiva
 
-![Diagramma che mostra come impostare il rapporto pixel del dispositivo, user agent personalizzato e viewport si combinano all'interno del sandbox Aspose.HTML per simulare un dispositivo mobile](https://example.com/images/sandbox-diagram.png)
-
 *Il testo alternativo dell'immagine contiene la parola chiave principale, aiutando sia i crawler di ricerca sia gli screen reader.*
 
 ## Problemi comuni e come evitarli

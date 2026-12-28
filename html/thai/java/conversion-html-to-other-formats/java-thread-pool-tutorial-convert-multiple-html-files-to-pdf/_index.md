@@ -51,8 +51,6 @@ url: /th/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert
 
 ---
 
-![java thread pool tutorial diagram](https://example.com/thread-pool-diagram.png "java thread pool tutorial – visual overview of the parallel conversion flow")
-
 *Alt text: แผนภาพที่แสดง java thread pool tutorial ที่ประมวลผลไฟล์ HTML หลายไฟล์พร้อมกัน*
 
 ---

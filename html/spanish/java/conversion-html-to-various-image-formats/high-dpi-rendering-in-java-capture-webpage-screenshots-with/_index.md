@@ -230,5 +230,3 @@ Hemos cubierto todo lo necesario para realizar **renderizado de alta DPI** en Ja
 Siéntete libre de experimentar—cambia la URL, ajusta el DPI o modifica los formatos de salida. El mismo patrón funciona para generar miniaturas, crear PDFs o incluso alimentar imágenes a pipelines de aprendizaje automático.  
 
 ¿Tienes más preguntas? Deja un comentario, ¡y feliz codificación!
-
-![high dpi rendering example](https://example.com/high-dpi-rendering.png "high dpi rendering example")

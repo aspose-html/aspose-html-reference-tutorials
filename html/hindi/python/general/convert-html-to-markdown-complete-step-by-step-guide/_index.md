@@ -244,8 +244,6 @@ This is **bold** text.
 
 खुशहाल रूपांतरण, और यदि कोई समस्या आती है तो टिप्पणी करके बताएं! 
 
-![HTML को Markdown में बदलने का उदाहरण आउटपुट](https://example.com/images/convert-html-to-markdown.png "HTML को Markdown में बदलने का उदाहरण आउटपुट")
-
 ## संबंधित ट्यूटोरियल
 
 - [Markdown से HTML Java - Aspose.HTML के साथ बदलें](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)

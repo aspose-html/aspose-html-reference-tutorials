@@ -164,8 +164,6 @@ Observe como o `<div class="greeting">` aparece tanto como substituição para `
 
 ## Visão Geral Visual
 
-![exemplo de como adicionar um filho](https://example.com/append-child-diagram.png "Diagrama mostrando como um novo div é adicionado ao body e substitui um elemento antigo"){: alt="exemplo de como adicionar um filho"}
-
 A ilustração acima mapeia cada segmento de código para a árvore DOM resultante, facilitando a visualização de onde os nós são inseridos, substituídos ou removidos.
 
 ## Perguntas Frequentes & Casos de Borda

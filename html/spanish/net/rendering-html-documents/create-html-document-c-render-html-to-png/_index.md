@@ -42,8 +42,6 @@ También incluiremos otras palabras clave que podrías estar buscando—**conver
 
 Eso es todo—sin servicios extra, sin APIs en la nube, solo una única biblioteca y unas pocas líneas de C#.
 
-![Ejemplo de crear documento HTML C#](https://example.com/placeholder.png "ejemplo de crear documento html c#")
-
 *(Texto alternativo de la imagen: ejemplo de crear documento html c# – muestra un párrafo simple renderizado como PNG)*
 
 ## Paso 1 – Crear un documento HTML en C#

@@ -228,5 +228,3 @@ Was kommt als Nächstes? Kombinieren Sie diesen Ansatz mit benutzergesteuerten E
 Wenn Ihnen dieses **text formatting tutorial** gefallen hat, hinterlassen Sie gern einen Kommentar oder teilen Sie Ihre eigenen Varianten. Viel Spaß beim Coden, und möge Ihre UI immer genau so aussehen, wie Sie es beabsichtigen!
 
 ---
-
-![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png

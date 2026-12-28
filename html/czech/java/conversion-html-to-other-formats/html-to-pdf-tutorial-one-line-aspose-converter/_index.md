@@ -219,8 +219,6 @@ public class ConvertHtmlToPdfOneLine {
 PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 ```
 
-![Diagram znázorňující tok od HTML souboru k PDF výstupu v html to pdf tutoriálu](https://example.com/diagram.png "Diagram tutoriálu HTML na PDF")
-
 *Alt text obrázku obsahuje hlavní klíčové slovo, což splňuje SEO.*
 
 ## Závěr

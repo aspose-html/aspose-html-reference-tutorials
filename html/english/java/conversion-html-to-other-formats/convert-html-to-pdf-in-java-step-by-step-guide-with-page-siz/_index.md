@@ -255,7 +255,6 @@ Reuse a single `PdfSaveOptions` instance to avoid unnecessary object creation, w
 
 ## Visual summary
 
-![convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 [convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 
 *Image shows a side‑by‑side view of the original HTML and the generated PDF.*

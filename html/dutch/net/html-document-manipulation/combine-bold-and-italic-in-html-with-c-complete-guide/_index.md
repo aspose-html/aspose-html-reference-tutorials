@@ -37,8 +37,6 @@ In deze tutorial lopen we het volledige proces door: het laden van een klein HTM
 
 Geen andere afhankelijkheden. Als je al een project hebt, voeg dan gewoon het NuGet‑pakket toe en je bent klaar om te gaan.
 
-![Schermafbeelding die gecombineerde vet‑en‑cursieve tekst in een browser toont – combine bold and italic](https://example.com/combine-bold-italic.png)
-
 *Afbeeldings‑alt‑tekst: combine bold and italic*
 
 ## Stap 1: Laad het HTML‑fragment en maak een Document

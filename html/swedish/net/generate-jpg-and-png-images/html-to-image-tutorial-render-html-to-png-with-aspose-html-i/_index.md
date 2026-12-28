@@ -229,8 +229,6 @@ Ja, men kom ihåg att disponera strömmar (`using`‑satser) för att undvika mi
 
 ## Visual Overview
 
-![Diagram som illustrerar html till bild handledningens arbetsflöde – ladda HTML, konfigurera alternativ, rendera och spara PNG](https://example.com/placeholder.png "html till bild handledning diagram")
-
 *Bilden ovan visar det end‑to‑end‑process som beskrivs i den här handledningen.*
 
 ## Conclusion

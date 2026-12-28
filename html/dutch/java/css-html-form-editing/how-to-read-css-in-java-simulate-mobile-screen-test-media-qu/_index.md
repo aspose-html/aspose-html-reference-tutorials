@@ -175,8 +175,6 @@ Maak een nieuwe `SandboxConfiguration` met een andere `setDevicePixelRatio()`‑
 
 ## Visuele referentie
 
-![hoe css te lezen in een sandbox simulatie](https://example.com/images/css-read-sandbox.png "hoe css te lezen in een sandbox simulatie")
-
 *De screenshot toont de console‑output na het uitvoeren van de tutorial‑code.*
 
 ## Conclusie

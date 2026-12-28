@@ -262,8 +262,6 @@ Każdy z tych pomysłów bazuje na tej samej zasadzie: skonfiguruj `PdfSaveOptio
 
 Masz pytania lub trudny scenariusz? zostaw komentarz i powodzenia w kodowaniu! 
 
-![Diagram ilustrujący przepływ konwersji html do pdf przy użyciu Aspose.HTML](https://example.com/convert-html-to-pdf-diagram.png "diagram przepływu konwersji html do pdf")
-
 ## Powiązane samouczki
 
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)

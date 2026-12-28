@@ -30,8 +30,6 @@ url: /ko/java/creating-managing-html-documents/how-to-query-html-in-java-extract
 
 우리는 Aspose.HTML for Java를 사용할 것이지만, XPath, CSS 선택자, `NodeList` 반복 등 개념은 어떤 DOM 라이브러리에도 적용됩니다. 이 가이드를 마치면 **이미지를 추출하는 방법**에 익숙해지고, **NodeList Java 반복** 방법을 알게 되며, 프로젝트에 바로 넣을 수 있는 실행 가능한 코드 스니펫을 얻게 됩니다.
 
-![How to query HTML in Java example](https://example.com/placeholder.png "How to query HTML in Java")
-
 ---
 
 ## 배울 내용

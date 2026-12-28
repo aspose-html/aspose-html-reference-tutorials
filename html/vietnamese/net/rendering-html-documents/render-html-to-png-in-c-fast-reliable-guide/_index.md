@@ -229,8 +229,6 @@ namespace HtmlToPngDemo
 
 Chạy `dotnet run` và quan sát console xác nhận thành công. Mở `output.png`—bạn sẽ thấy hình ảnh đại diện chính xác của `input.html`.
 
-![ví dụ render html sang png](https://example.com/render-html-to-png.png "Ví dụ về đầu ra render html sang png")
-
 *Image alt text:* **ví dụ render html sang png** – hiển thị PNG được tạo từ một file HTML.
 
 ## Câu hỏi thường gặp

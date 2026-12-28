@@ -32,8 +32,6 @@ Pernah bertanya-tanya **cara menanyakan HTML** di Java untuk mengambil setiap ga
 
 Kami akan menggunakan Aspose.HTML untuk Java, tetapi konsep—XPath, selector CSS, dan iterasi atas `NodeList`—berlaku untuk perpustakaan DOM apa pun. Pada akhir panduan ini Anda akan merasa nyaman dengan **cara mengekstrak gambar**, mengetahui cara **mengiterasi NodeList Java**, dan memiliki potongan kode siap‑jalankan yang dapat Anda masukkan ke dalam proyek Anda.
 
-![Contoh cara menanyakan HTML di Java](https://example.com/placeholder.png "Cara menanyakan HTML di Java")
-
 ---
 
 ## Apa yang Akan Anda Pelajari

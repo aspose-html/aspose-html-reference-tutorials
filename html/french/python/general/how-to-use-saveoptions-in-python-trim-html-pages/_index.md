@@ -190,8 +190,6 @@ Exécutez le script, pointez `INPUT` vers n’importe quel fichier HTML complexe
 
 Voici un petit diagramme illustrant le flux—du chargement du document, à la gestion des ressources, jusqu’à l’enregistrement du résultat réduit.
 
-![exemple d'utilisation de saveoptions](https://example.com/placeholder.png "Diagramme montrant comment utiliser SaveOptions pour réduire les pages HTML")
-
 *Texte alternatif :* **exemple d'utilisation de saveoptions** – montre le processus en trois étapes de chargement, configuration et enregistrement d’un document HTML.
 
 ---

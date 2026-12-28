@@ -173,8 +173,6 @@ for html_file in source_dir.glob("*.html"):
 
 ## 图片：如何使用转换器示意图
 
-![how to use converter example diagram](https://example.com/images/how-to-use-converter.png "how to use converter")
-
 *Alt text:* **how to use converter** – 从加载 HTML 到保存 PDF 的可视化流程。
 
 ## 常见问题解答

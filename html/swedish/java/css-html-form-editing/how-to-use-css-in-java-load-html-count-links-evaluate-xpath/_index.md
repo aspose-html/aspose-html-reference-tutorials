@@ -255,8 +255,6 @@ Redo att experimentera? Prova att byta CSS‑selektorn till `section article[dat
 
 Om du fann den här guiden hjälpsam, dela gärna den, ge stjärna till repot, eller lämna en kommentar med dina egna användningsfall. Lycka till med kodandet!
 
-![how to use css example diagram](https://example.com/diagram.png "how to use css example")
-
 ---
 
 ## Vad bör du lära dig härnäst?

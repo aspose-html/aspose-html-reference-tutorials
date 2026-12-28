@@ -49,8 +49,6 @@ Ebben az útmutatóban végigvezetünk a **hogyan töltsünk le ikonokat** folya
 
 Megvan mind? Remek—merüljünk el.
 
-![Ikonok letöltésének példája](https://example.com/placeholder.png "ikonok letöltésének példája")
-
 ---
 
 ## 1. lépés: HTML dokumentum betöltése Python‑ban  

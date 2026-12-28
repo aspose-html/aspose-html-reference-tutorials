@@ -94,8 +94,6 @@ imageRenderer.Render();
 
 > **What you’ll see:** この呼び出しの後、`imageRenderer` には HTML のビットマップ表現が保持されます。検査したり、加工したり、直接ストリームに書き出したりできます。
 
-![create html document c# example](https://example.com/assets/create-html-document-csharp.png "create html document c# example")
-
 *画像の代替テキストは SEO 用の主要キーワードを含んでいます。*
 
 ## Step 5 – Save rendered image  

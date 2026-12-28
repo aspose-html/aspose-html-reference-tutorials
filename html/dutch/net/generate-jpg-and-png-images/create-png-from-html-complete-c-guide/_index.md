@@ -152,8 +152,6 @@ A: Ja. Verander de bestandsextensie naar `.jpg` en stel eventueel `renderingOpti
 **Q: Wat als mijn HTML verwijst naar externe lettertypen?**  
 A: Externe lettertypen worden automatisch gedownload als je internettoegang hebt. Voor offline scenario's, embed de lettertypen via `@font-face` met een Base64‑data‑URI.
 
-![Diagram dat de stroom van HTML‑bestand → Aspose.HTML‑renderengine → PNG‑output illustreert](https://example.com/placeholder.png "Werkstroomdiagram PNG maken van HTML")
-
 *Afbeeldings‑alt‑tekst:* **Werkstroomdiagram PNG maken van HTML**
 
 ## Samenvatting

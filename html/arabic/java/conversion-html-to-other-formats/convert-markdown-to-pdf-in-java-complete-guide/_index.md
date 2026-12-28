@@ -188,8 +188,6 @@ Converter.convertFromString(htmlWithStyle, pdfPath, new PdfConvertOptions());
 
 ## نظرة بصرية  
 
-![مخطط تدفق يوضح خط أنابيب تحويل markdown إلى pdf – ملف markdown → سلسلة HTML → ملف PDF](https://example.com/markdown-to-pdf-flow.png)
-
 *نص بديل:* مخطط تدفق عملية **convert markdown to pdf**
 
 (الصورة توضيحية؛ استبدل URL برسم تخطيطي فعلي إذا تم النشر.)

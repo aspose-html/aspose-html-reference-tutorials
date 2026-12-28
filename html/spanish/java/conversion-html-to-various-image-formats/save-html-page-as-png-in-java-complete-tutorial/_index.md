@@ -220,5 +220,3 @@ En este tutorial te mostramos **cómo guardar página HTML como PNG** usando Jav
 - Explora otros formatos de exportación como JPEG o PDF cambiando `SaveFormat.PNG` por `SaveFormat.JPEG` o `SaveFormat.PDF`.
 
 Siéntete libre de modificar el código, compartir tus resultados o hacer preguntas en los comentarios. ¡Feliz renderizado!  
-
-![Captura de pantalla del HTML renderizado guardado como PNG](https://example.com/placeholder.png "ejemplo de guardar página html como png")

@@ -64,8 +64,6 @@ url: /th/python/general/convert-html-to-markdown-python-complete-step-by-step-gu
 
 แค่นั้นแหละ ไม่ต้องติดตั้งแพ็กเกจ pip เพิ่มเติม ไม่ต้องใช้ flag คำสั่งที่ซับซ้อน มาเริ่มกันเลย
 
-![แปลง html เป็น markdown python ตัวอย่าง](https://example.com/image.png "แปลง html เป็น markdown python ตัวอย่าง")
-
 ## แปลง html เป็น markdown python – การตั้งค่าสภาพแวดล้อม
 
 อันดับแรก: ติดตั้งแพ็กจ Aspose.HTML เปิดเทอร์มินัลและรัน:

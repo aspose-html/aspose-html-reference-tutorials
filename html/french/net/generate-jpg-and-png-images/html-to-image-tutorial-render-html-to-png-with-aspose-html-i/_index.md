@@ -226,8 +226,6 @@ Oui, mais pensez à libérer les flux (`using` statements) pour éviter les fuit
 
 ## Vue d’ensemble visuelle
 
-![Diagram illustrating the html to image tutorial workflow – load HTML, configure options, render, and save PNG](https://example.com/placeholder.png "html to image tutorial diagram")
-
 *L’image ci‑dessus résume le processus de bout en bout décrit dans ce tutoriel.*
 
 ## Conclusion

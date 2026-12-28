@@ -234,8 +234,6 @@ batchConverter.addConversion("report.html", "report.pdf", pdfOpts);
 
 ## Visual Overview
 
-![Διάγραμμα μαζικής μετατροπής html σε pdf](https://example.com/batch-diagram.png "Διάγραμμα που δείχνει πώς η μετατροπή html σε pdf, η μετατροπή svg σε png και η μετατροπή epub σε docx γίνονται σε σειρά και επεξεργάζονται μαζί")
-
 *Image alt text:* **Διάγραμμα μαζικής μετατροπής html σε pdf** που απεικονίζει πολλαπλούς τύπους αρχείων που επεξεργάζονται σε μία εκτέλεση.
 
 ---

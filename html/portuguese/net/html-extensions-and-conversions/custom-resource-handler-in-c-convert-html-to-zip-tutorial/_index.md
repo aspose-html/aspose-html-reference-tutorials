@@ -232,5 +232,3 @@ Pronto para o próximo passo? Experimente incorporar CSS e imagens no seu HTML, 
 --- 
 
 *Imagem ilustrando o fluxo de um manipulador de recurso personalizado transformando HTML em um arquivo ZIP.*
-
-![fluxo do manipulador de recurso personalizado](https://example.com/placeholder-image.png "fluxo do manipulador de recurso personalizado")

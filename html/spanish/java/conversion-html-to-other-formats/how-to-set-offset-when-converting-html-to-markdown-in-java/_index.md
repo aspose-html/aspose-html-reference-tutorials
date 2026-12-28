@@ -46,8 +46,6 @@ Si ya los tienes, genial—continuemos. Si no, solo agrega la siguiente dependen
 
 > **Consejo profesional:** Aspose ofrece una licencia de prueba gratuita; puedes reemplazar la clave comercial más adelante sin cambiar ningún código.
 
-![Cómo establecer el desplazamiento en la conversión de HTML a Markdown](https://example.com/placeholder-image.png "cómo establecer el desplazamiento")
-
 ## Cómo establecer el desplazamiento en el proceso de conversión
 
 El lugar **principal** donde controlas los niveles de encabezado es el objeto `MarkdownSaveOptions`. Su método `setHeadingLevelOffset(int)` te permite desplazar cada encabezado hacia arriba o hacia abajo una cantidad determinada. ¿Quieres que todas las etiquetas `<h1>` se conviertan en `##` en Markdown? Pasa `1` como desplazamiento.

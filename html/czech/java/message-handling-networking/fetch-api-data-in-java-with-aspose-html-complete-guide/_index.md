@@ -103,8 +103,6 @@ Nejprve vytvořte minimální HTML soubor, který bude hostovat async funkci. Ne
 
 Uložte tento soubor na nějaké přístupné místo, např. `C:/temp/async-page.html`. Tato cesta bude použita v Javě.
 
-![fetch api data example](https://example.com/fetch-api-data.png "fetch api data example")
-
 *Alt text obrázku: fetch api data example ukazující výstup konzole s počtem hvězd na GitHubu.*
 
 ## Krok 2: Načtěte HTML dokument v Javě

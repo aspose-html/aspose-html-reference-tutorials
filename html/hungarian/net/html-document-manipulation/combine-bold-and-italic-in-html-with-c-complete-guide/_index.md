@@ -37,8 +37,6 @@ Ebben a tutorialban végigvezetünk a teljes folyamaton: egy kis HTML töredék 
 
 Nincs más függőség. Ha már van projekted, csak add hozzá a NuGet csomagot, és már indulhat is.
 
-![Képernyőkép, amely a böngészőben megjelenő kombinált félkövér és dőlt szöveget mutat – combine bold and italic](https://example.com/combine-bold-italic.png)
-
 *Kép alternatív szöveg: combine bold and italic*
 
 ## 1. lépés: HTML részlet betöltése és dokumentum létrehozása

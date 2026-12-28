@@ -194,8 +194,6 @@ public class EpubToPdfDemo {
 
 祝编码愉快，愿您的 PDF 始终如您所愿！
 
-![在 PDF 转换中嵌入字体的方法](https://example.com/images/embed-fonts.png "在 PDF 转换中嵌入字体的方法")
-
 ---
 
 **最后更新：** 2026-04-12  

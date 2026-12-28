@@ -232,8 +232,6 @@ public class JsEngineFullDemo {
 
 ## ## Εικονογραφική Παράσταση
 
-![Run JavaScript from Java custom user-agent example](https://example.com/images/run-js-from-java.png "Run JavaScript from Java custom user-agent example")
-
 *Το διάγραμμα δείχνει τη ροή: Java → Aspose.HTML `Window` → Εκτέλεση JavaScript → Αποτέλεσμα.*
 
 ---

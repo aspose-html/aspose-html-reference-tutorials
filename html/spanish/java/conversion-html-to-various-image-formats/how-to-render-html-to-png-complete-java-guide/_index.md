@@ -178,8 +178,6 @@ Verás el mensaje en la consola confirmando el éxito, y el PNG estará en la ub
 
 ## Captura de Pantalla del Resultado Esperado
 
-![resultado de cómo renderizar html](https://example.com/output-screenshot.png "Captura de pantalla del archivo PNG renderizado – cómo renderizar html")
-
 *La imagen anterior muestra una salida típica al renderizar una página HTML simple.*
 
 ## Recapitulación – Lo que Cubrimos

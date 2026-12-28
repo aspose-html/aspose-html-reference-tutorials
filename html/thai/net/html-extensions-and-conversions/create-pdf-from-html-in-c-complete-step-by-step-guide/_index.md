@@ -127,8 +127,6 @@ Successfully saved PDF to: C:\MyDocs\Invoice.pdf
 
 ## ภาพรวมเชิงภาพ
 
-![Diagram showing create pdf from html workflow – load HTML, configure rendering, save as PDF](https://example.com/images/pdf-from-html-workflow.png)
-
 *ข้อความแทนภาพ:* **create pdf from html workflow diagram**
 
 ## สรุป

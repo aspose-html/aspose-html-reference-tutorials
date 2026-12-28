@@ -172,8 +172,6 @@ Otevřete výsledné PDF v libovolném prohlížeči (Adobe Reader, Chrome nebo 
 * Jednotné okraje kolem obsahu.
 * CSS aplikované, jako by stránka byla tištěna (díky `setMediaType("print")`).
 
-![Příklad výstupu převodu HTML do PDF](https://example.com/convert-html-to-pdf-output.png "příklad výstupu převodu html do pdf")
-
 *Alt text obrázku obsahuje primární klíčové slovo pro SEO.*
 
 ## Běžné okrajové případy a jak je řešit

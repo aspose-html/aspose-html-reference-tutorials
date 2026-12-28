@@ -257,8 +257,6 @@ A: 使用 `mdOpts.setFlavor(MarkdownFlavor.COMMONMARK);`。Aspose 內建支援�
 
 有想法或技巧想分享嗎？留下評論，或在 GitHub 上 fork 範例並提交 Pull Request。祝開發愉快！
 
-![Diagram showing HTML → Aspose.HTML → GitHub‑flavored Markdown](https://example.com/diagram.png "save html as markdown workflow")
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能幫助你進一步掌握 API 功能，或探索其他實作方式：

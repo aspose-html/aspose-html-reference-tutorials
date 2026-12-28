@@ -48,8 +48,6 @@ Bu rehberde **Aspose HTML for Java** kullanarak tam bir **SVG'yi AVIF'e nasıl d
 
 Hepsi bu. Ek yerel bağımlılıklar yok, komut satırı araçları yok, sadece saf Java.
 
-![how to convert svg to avif example](https://example.com/placeholder.png "Illustration of SVG to AVIF conversion process – how to convert svg to avif")
-
 ## Adım 1: Projeyi Kurun ve Aspose.HTML'yi Ekleyin
 
 İlk olarak, yeni bir Maven (veya Gradle) projesi oluşturun. Aspose.HTML bağımlılığını **pom.xml** dosyanıza ekleyin:

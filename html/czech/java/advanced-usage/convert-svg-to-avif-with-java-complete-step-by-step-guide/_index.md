@@ -229,8 +229,6 @@ public class SvgToAvif {
 
 > **Poznámka:** Třída provádí obě konverze sekvenčně, přepisuje stejný `logo.avif`. Ve skutečném skriptu byste pravděpodobně zapisovali do různých názvů souborů (např. `logo_lossy.avif` a `logo_lossless.avif`).
 
-![diagram pracovního postupu převodu svg na avif](https://example.com/convert-svg-to-avif.png "Diagram zobrazující proces převodu svg na avif od zdrojového SVG po výstup AVIF")
-
 ## Časté otázky a okrajové případy
 
 ### 1️⃣ Mohu dávkově zpracovat složku SVG souborů?

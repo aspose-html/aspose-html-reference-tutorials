@@ -256,7 +256,6 @@ Reutiliza una única instancia de `PdfSaveOptions` para evitar la creación inne
 
 ## Resumen visual
 
-![ejemplo de conversión de html a pdf](https://example.com/images/convert-html-to-pdf.png "ejemplo de conversión de html a pdf")
 [ejemplo de conversión de html a pdf](https://example.com/images/convert-html-to-pdf.png "ejemplo de conversión de html a pdf")
 
 *La imagen muestra una vista lado a lado del HTML original y el PDF generado.*

@@ -223,8 +223,6 @@ for svg_file in svg_folder.glob("*.svg"):
 
 ลองทดลอง, แบ่งปันผลลัพธ์, หรือถามคำถามในคอมเมนต์ได้เลย ขอให้สนุกกับการเขียนโค้ดและสนุกกับโลกสีสันของการจัดการ SVG แบบโปรแกรมมิ่ง!
 
-![Edit SVG with Python example](https://example.com/placeholder-image.png "Edit SVG with Python example")
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

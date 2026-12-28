@@ -130,8 +130,6 @@ Header background: rgb(255, 255, 255)
 
 ## نظرة بصرية عامة
 
-![مخطط يوضح كيفية دمج set device pixel ratio و custom user agent و viewport داخل sandbox الخاص بـ Aspose.HTML لمحاكاة جهاز محمول](https://example.com/images/sandbox-diagram.png)
-
 *نص alt للصورة يحتوي على الكلمة المفتاحية الأساسية، مما يساعد كل من عناكب البحث وقارئات الشاشة.*
 
 ## الأخطاء الشائعة وكيفية تجنبها

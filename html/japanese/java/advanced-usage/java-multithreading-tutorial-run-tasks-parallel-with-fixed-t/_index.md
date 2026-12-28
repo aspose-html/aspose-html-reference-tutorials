@@ -32,8 +32,6 @@ Javaで低レベルのスレッド管理に悩まされずに **タスクを並�
 
 ---
 
-![java multithreading tutorial diagram showing a thread pool feeding tasks](https://example.com/images/java-multithreading-tutorial.png "java multithreading tutorial diagram")
-
 ## java multithreading tutorial – 固定スレッドプールの設定
 
 **固定スレッドプール** は同時に実行できるスレッド数を上限付けし、アプリケーションが過剰に OS スレッドを生成してリソースを枯渇させるのを防ぎます。ここでは 4 つのワーカーでプールを作成します:

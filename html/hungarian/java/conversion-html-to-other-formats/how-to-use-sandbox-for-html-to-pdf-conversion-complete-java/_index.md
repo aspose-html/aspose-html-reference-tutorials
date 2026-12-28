@@ -153,8 +153,6 @@ Replace `YOUR_DIRECTORY` with the absolute or relative path where your HTML live
 
 After the program finishes, you’ll find `responsive.pdf` in the `output` folder. Open it with any PDF viewer and you should see the exact layout of `responsive.html` as rendered on a 1280 × 800 virtual screen with a high‑DPI factor of 2.0. All images, fonts, and CSS media queries should respect the **set viewport size** and **custom user agent** we defined earlier.
 
-![how to use sandbox example diagram](https://example.com/images/sandbox-diagram.png "how to use sandbox")
-
 *Image alt text:* how to use sandbox – diagram of sandbox workflow
 
 ## 5. lépés – Teljes működő példa

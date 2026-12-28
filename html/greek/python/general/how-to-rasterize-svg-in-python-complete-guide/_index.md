@@ -77,8 +77,6 @@ url: /el/python/general/how-to-rasterize-svg-in-python-complete-guide/
 
 Αυτό είναι όλο. Χωρίς βαριά πακέτα επεξεργασίας εικόνας, χωρίς εξωτερικά εργαλεία CLI. Μόνο Python και ένα πακέτο.
 
-![How to rasterize SVG in Python – diagram of conversion process](https://example.com/placeholder-image.png "How to rasterize SVG in Python – diagram of conversion process")
-
 ## Βήμα 1: Εγκατάσταση και Εισαγωγή του Aspose.HTML
 
 Πρώτα απ' όλα—ας εγκαταστήσουμε τη βιβλιοθήκη στο μηχάνημά σας και ας εισάγουμε τις κλάσεις που θα χρησιμοποιήσουμε.

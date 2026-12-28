@@ -114,8 +114,6 @@ Cuối cùng chúng ta minh họa **đặt innerHTML bằng JavaScript** bằng 
 
 ---
 
-![ví dụ evaluate javascript trong java](https://example.com/images/eval-js-in-java.png)
-
 *Văn bản thay thế hình ảnh: ví dụ evaluate javascript trong java – hiển thị console Java in ra kết quả*
 
 ## Các biến thể phổ biến & trường hợp góc cạnh

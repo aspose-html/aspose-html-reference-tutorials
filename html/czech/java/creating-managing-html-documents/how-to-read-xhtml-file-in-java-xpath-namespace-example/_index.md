@@ -230,5 +230,3 @@ Odtud můžete řešení rozšířit – uložit URL do seznamu, filtrovat podle
 - **Přidejte jednotkové testy** pomocí JUnit k ověření, že váš XPath výraz vrací očekávaný počet odkazů.
 
 Šťastné kódování a nenechte namespace vás zpomalovat!  
-
-![Diagram ukazující, jak Java program čte soubor XHTML, aplikuje namespace‑aware XPath a vypisuje hodnoty href – jak číst soubor xhtml](https://example.com/images/xhtml-read-diagram.png "jak číst soubor xhtml")

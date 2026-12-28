@@ -40,8 +40,6 @@ url: /el/java/creating-managing-html-documents/how-to-use-queryselectorall-in-ja
 
 Δεν απαιτείται προηγούμενη εμπειρία με το Aspose.HTML—απλώς μια βασική εγκατάσταση Java και ένα αρχείο HTML για δοκιμή.
 
-![πώς να χρησιμοποιήσετε το querySelectorAll στη Java παράδειγμα](https://example.com/images/queryselectorall-java.png "πώς να χρησιμοποιήσετε το querySelectorAll στη Java")
-
 ---
 
 ## Τι Θα Χρειαστείτε

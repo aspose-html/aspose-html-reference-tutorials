@@ -140,8 +140,6 @@ File.WriteAllBytes("demo.png", pngStream.ToArray());
 
 ستحصل على ملف `demo.png` يبدو تقريبًا هكذا:
 
-![مثال على إخراج render html](https://example.com/assets/render-html-output.png "مثال على إخراج render html")
-
 *النص البديل:* **مثال على إخراج render html** – صورة نقطية صغيرة تُظهر مقتطف HTML المصوّر.
 
 ---

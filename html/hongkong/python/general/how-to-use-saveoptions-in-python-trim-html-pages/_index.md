@@ -186,8 +186,6 @@ if __name__ == "__main__":
 
 以下是一張快速示意圖，說明從載入文件、資源處理到儲存修剪結果的流程。
 
-![如何使用 SaveOptions 範例](https://example.com/placeholder.png "示意圖：展示如何使用 SaveOptions 修剪 HTML 頁面")
-
 *Alt text:* **如何使用 SaveOptions 範例** – 顯示載入、設定與儲存 HTML 文件的三步驟流程。
 
 ---

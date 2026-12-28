@@ -219,8 +219,6 @@ PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 
 打开 PDF，你将看到渲染后的 HTML 与设计完全一致。
 
-![Diagram illustrating the flow from HTML file to PDF output in the html to pdf tutorial](https://example.com/diagram.png "HTML to PDF tutorial diagram")
-
 *图片 alt 文本包含主要关键词，满足 SEO 要求。*
 
 ## 结论

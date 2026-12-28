@@ -170,8 +170,6 @@ public class JsDomManipulation {
 
 `table.png`를 열면 다음과 같은 화면이 표시됩니다:
 
-![convert html to png 예시 출력](https://example.com/assets/table.png "convert html to png – 렌더링된 테이블")
-
 이미지는 얇은 테두리와 패딩이 적용된 5행 테이블을 보여주며, “Row 1 – Odd” … “Row 5 – Odd” 패턴이 적용됩니다.
 
 ## 일반적인 함정 및 회피 방법

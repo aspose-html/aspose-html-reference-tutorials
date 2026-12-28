@@ -37,8 +37,6 @@ CPU를 과부하 시키지 않고 **create fixed thread pool**을 사용해 *con
 
 외부 도구도, 마법 같은 “run‑it‑once” 스크립트도 없습니다—그냥 순수 Java와 몇 줄의 코드, 그리고 각 부분이 왜 중요한지에 대한 명확한 설명만 있습니다.
 
-![고정 스레드 풀 다이어그램](https://example.com/fixed-thread-pool.png "고정 스레드 풀 다이어그램"){alt="고정 스레드 풀 다이어그램"}
-
 ## 단계 1: 병렬 처리를 위한 고정 스레드 풀 생성
 
 우리가 먼저 필요로 하는 것은 머신의 논리 코어 수와 일치하는 작업자 스레드 풀입니다. `Runtime.getRuntime().availableProcessors()`를 사용하면 CPU를 과도하게 할당하지 않으므로 실제로 속도가 느려지는 일을 방지할 수 있습니다.

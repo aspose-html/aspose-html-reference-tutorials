@@ -41,8 +41,6 @@ Không cần thư viện bên ngoài nào ngoài Aspose.HTML, và mã chạy tr�
 
 ---
 
-![cách mô phỏng iPhone screenshot](https://example.com/images/iphone-emulation.png "cách mô phỏng iPhone bằng sandbox Aspose.HTML")
-
 ## Cách mô phỏng iPhone với Aspose.HTML Sandbox
 
 Điều đầu tiên chúng ta cần là một `Screen` phản ánh kích thước vật lý của iPhone *và* mật độ pixel của nó. Đây là cốt lõi của **cách mô phỏng iPhone** một cách chính xác.

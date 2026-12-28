@@ -138,8 +138,6 @@ htmlDoc.Save(outputPath);
 
 Nyisd meg a `styled.html` fájlt bármely böngészőben. Minden szövegrésznek **félkövér és dőlt** kell megjelenni (kivéve, ha egy specifikusabb CSS felülírja). Ha hozzáadtál egy szabályt a `h1`-hez, csak azok a címsorok mutatják a kombinált stílust.
 
-![HTML stílus példája](https://example.com/placeholder.png "HTML stílus példája")
-
 *A kép alt szövege tartalmazza az elsődleges kulcsszót a SEO érdekében.*
 
 ## Teljes működő példa

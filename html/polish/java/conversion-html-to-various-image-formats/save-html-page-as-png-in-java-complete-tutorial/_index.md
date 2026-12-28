@@ -219,5 +219,3 @@ W tym poradniku pokazaliśmy Ci **how to save HTML page as PNG** przy użyciu Ja
 - Zbadaj inne formaty eksportu, takie jak JPEG lub PDF, zamieniając `SaveFormat.PNG` na `SaveFormat.JPEG` lub `SaveFormat.PDF`.
 
 Śmiało modyfikuj kod, udostępniaj wyniki lub zadawaj pytania w komentarzach. Szczęśliwego renderowania!  
-
-![Screenshot of rendered HTML saved as PNG](https://example.com/placeholder.png "save html page as png example")

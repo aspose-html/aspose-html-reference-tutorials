@@ -185,8 +185,6 @@ public class ConvertHtmlToPdfA {
 
 ---
 
-![aspose html to pdf conversion example](https://example.com/images/aspose-html-to-pdf.png "aspose html to pdf conversion example")
-
 *上图展示了从 HTML 源文件生成的 PDF/A‑2b 示例文件，包含 20 pt 边距。*
 
 ---

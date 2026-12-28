@@ -200,5 +200,3 @@ public class VerifyWebp {
 다양한 품질 레벨을 실험해 보거나, 변환 로직을 웹 서비스에 통합하거나, PDF 생성 등 다른 Aspose.HTML 기능과 체인해 보세요. 질문이 있으면 Aspose 포럼과 API 문서가 좋은 참고 자료가 됩니다.
 
 즐거운 코딩 되시고, 이제 더 작고 빠른 이미지를 서비스해 보세요! 
-
-![Aspose 변환 흐름](https://example.com/images/aspose-conversion-flow.png "Aspose 변환 흐름")

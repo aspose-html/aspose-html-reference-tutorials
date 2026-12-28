@@ -179,8 +179,6 @@ renderingOptions.setOutputFile("output/example.jpeg");
 
 ## Xác nhận trực quan  
 
-![ví dụ đầu ra render html sang png](https://example.com/assets/rendered-example.png "ví dụ đầu ra render html sang png")
-
 *Hình ảnh trên hiển thị PNG được tạo bởi đoạn mã, xác nhận rằng trang đã được render chính xác như mong đợi.*
 
 ## Kết luận  

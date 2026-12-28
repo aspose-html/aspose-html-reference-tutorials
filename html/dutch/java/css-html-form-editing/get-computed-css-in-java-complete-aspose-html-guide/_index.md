@@ -193,8 +193,6 @@ Het uitvoeren van deze code op Java 17 met Aspose HTML 23.12 geeft de verw
 
 ## Diagram – Visueel overzicht
 
-![Diagram showing get computed css process in Java](https://example.com/diagram-get-computed-css.png "Diagram showing get computed css process in Java")
-
 *De afbeelding illustreert de stroom van het laden van een HTML‑string tot het extraheren van berekende CSS‑waarden.*
 
 ## Conclusie

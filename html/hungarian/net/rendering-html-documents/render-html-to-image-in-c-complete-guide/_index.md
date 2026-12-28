@@ -83,8 +83,6 @@ Ebben az oktatóanyagban lépésről‑lépésre bemutatunk egy egyszerű, terme
 - Hivatkozás a használt HTML renderelő könyvtárra (pl. **HtmlRenderer**, **HtmlAgilityPack**, vagy bármely könyvtár, amely biztosítja a `HtmlRenderer.Render` metódust).  
 - Egy meglévő `HtmlDocument` példány (feltételezzük, hogy már be lett töltve fájlból vagy szövegből).
 
-![Render HTML to image example](https://example.com/render-html-to-image.png "Render HTML to image example – a clean PNG snapshot of a styled web page")
-
 ## 1. lépés – Kép renderelési beállítások konfigurálása (Antialiasing)
 
 ### Miért fontos az antialiasing

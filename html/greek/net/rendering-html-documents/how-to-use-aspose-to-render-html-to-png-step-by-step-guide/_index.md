@@ -42,8 +42,6 @@ url: /el/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-st
 
 Αυτό είναι όλο—χωρίς εξωτερικά προγράμματα περιήγησης, χωρίς βαριά μηχανές απόδοσης. Έτοιμοι; Ας ξεκινήσουμε.
 
-![πώς να χρησιμοποιήσετε το aspose rendering παράδειγμα](https://example.com/placeholder.png "πώς να χρησιμοποιήσετε το aspose rendering παράδειγμα")
-
 ## Βήμα 1 – Εγκατάσταση του πακέτου NuGet Aspose.HTML
 
 Πρώτα απ' όλα. Ανοίξτε το τερματικό του έργου σας και εκτελέστε:

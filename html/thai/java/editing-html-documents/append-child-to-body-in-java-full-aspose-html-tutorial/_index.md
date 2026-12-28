@@ -136,8 +136,6 @@ HTML edited and saved.
 
 สังเกต `<p>` ใหม่ที่อยู่ก่อนแท็กปิด `</body>` – นั่นคือผลของ **append child to body** ที่เราตั้งเป้าหมายไว้
 
-![Diagram showing a paragraph node being appended to the body element – append child to body](https://example.com/append-child-body.png "append child to body example")
-
 *Image alt text: **append child to body** illustration*
 
 ## Common Questions & Gotchas

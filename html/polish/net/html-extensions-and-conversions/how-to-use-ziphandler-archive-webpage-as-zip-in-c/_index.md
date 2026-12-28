@@ -70,8 +70,6 @@ W tym samouczku przeprowadzimy Cię przez kompletny, działający przykład, kt�
 
 To wszystko. Gotowy? Zaczynajmy.
 
-![Diagram ilustrujący, jak używać ZipHandler do archiwizacji strony internetowej jako zip](https://example.com/ziphandler-diagram.png "Diagram pokazujący, jak używać ZipHandler do archiwizacji strony internetowej jako zip")
-
 ## Jak używać ZipHandler: Konfigurowanie archiwum ZIP
 
 Pierwszą rzeczą, którą musisz zrobić, jest utworzenie instancji `ZipHandler`. Traktuj ją jako „kontener”, który odbierze dane, które do niego strumieniujesz. Wskażesz ją na ścieżkę pliku, w której ma znajdować się ostateczny `.zip`.

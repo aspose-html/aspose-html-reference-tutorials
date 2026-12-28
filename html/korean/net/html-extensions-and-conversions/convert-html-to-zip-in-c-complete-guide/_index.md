@@ -42,8 +42,6 @@ HTML을 **ZIP으로 변환**해야 할 때 어디서 시작해야 할지 몰라 
 
 ---
 
-![Diagram showing convert html to zip process](https://example.com/convert-html-to-zip-diagram.png "convert html to zip")
-
 *위 일러스트는 메모리 내 HTML 문서에서 디스크상의 ZIP 파일로 흐르는 과정을 시각화합니다.*
 
 ---

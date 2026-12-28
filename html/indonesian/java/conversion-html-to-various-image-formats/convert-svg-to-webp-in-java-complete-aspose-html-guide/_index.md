@@ -41,8 +41,6 @@ Itu saja—tanpa alat pemrosesan gambar tambahan, tanpa binary native yang harus
 
 ---
 
-![mengonversi svg ke webp contoh](https://example.com/placeholder.png "mengonversi svg ke webp contoh")
-
 *Gambar di atas menggambarkan alur kerja konversi tipikal SVG → WebP.*
 
 ## Langkah 1: Tambahkan Aspose.HTML ke Build Anda

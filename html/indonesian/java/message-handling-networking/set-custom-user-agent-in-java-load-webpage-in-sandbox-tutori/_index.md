@@ -39,8 +39,6 @@ Dalam tutorial ini kami akan menelusuri contoh lengkap yang dapat dijalankan yan
 
 Itu saja—tidak ada server tambahan, tidak ada browser headless, hanya beberapa baris Java yang bersih.
 
-![Contoh set custom user agent](https://example.com/image.png "set custom user agent di sandbox Java")
-
 ## Langkah 1: Konfigurasikan sandbox – tempat Anda **set custom user agent**
 
 Sandbox adalah lingkungan ringan dan terisolasi yang meniru browser. Pertama kami membuat objek `SandboxOptions` dan memberi tahu ukuran layar serta string *User‑Agent* yang diinginkan.

@@ -54,8 +54,6 @@ Aspose.HTML biedt een **enkele, goed gedocumenteerde API** die zowel CSS‑selec
 - **Elementen java tellen** programmatically.  
 - Tips, valkuilen en variaties voor real‑world scenario’s.
 
-![how to query html example](https://example.com/images/query-html.png "Screenshot showing how to query html with Java")
-
 ## Hoe HTML te queryen – Het document laden
 
 Voordat je vragen kunt stellen, heb je een documentobject nodig om te onderzoeken. Aspose.HTML’s `HTMLDocument`‑klasse doet het zware werk.

@@ -229,5 +229,3 @@ public class HtmlZipController : ControllerBase
 --- 
 
 *展示自定义资源处理程序将 HTML 转换为 ZIP 文件流程的示意图。*
-
-![自定义资源处理程序工作流](https://example.com/placeholder-image.png "自定义资源处理程序工作流")

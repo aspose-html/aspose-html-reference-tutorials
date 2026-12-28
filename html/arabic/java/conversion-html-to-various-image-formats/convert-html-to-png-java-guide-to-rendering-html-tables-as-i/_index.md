@@ -171,8 +171,6 @@ public class JsDomManipulation {
 
 عند فتح `table.png`، يجب أن ترى شيئًا مشابهًا لهذا:
 
-![مثال على convert html to png](https://example.com/assets/table.png "convert html to png – جدول مُصوَّر")
-
 الصورة تعرض جدولًا من 5 صفوف بنمط “Row 1 – Odd” … “Row 5 – Odd”، مع حدود رقيقة وتباعد.
 
 ## المشكلات الشائعة وكيفية تجنّبها

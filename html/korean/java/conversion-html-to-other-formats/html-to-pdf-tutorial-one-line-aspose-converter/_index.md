@@ -220,8 +220,6 @@ PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 
 PDF를 열면 설계한 대로 HTML이 정확히 렌더링된 것을 확인할 수 있습니다.
 
-![HTML 파일에서 PDF 출력으로 흐름을 보여주는 다이어그램](https://example.com/diagram.png "HTML to PDF 튜토리얼 다이어그램")
-
 *이미지 alt 텍스트에 주요 키워드가 포함되어 SEO를 만족합니다.*
 
 ## 결론

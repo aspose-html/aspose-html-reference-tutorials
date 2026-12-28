@@ -183,8 +183,6 @@ public class SandboxTutorial {
 
 ## 可视化概览
 
-![展示如何使用沙盒进行 HTML‑to‑PDF 转换的示意图](https://example.com/placeholder.png "how to use sandbox 示意图")
-
 *该图展示了流程：Java 代码 → SandboxOptions → DocumentSandbox → Converter → PDF。*
 
 ---

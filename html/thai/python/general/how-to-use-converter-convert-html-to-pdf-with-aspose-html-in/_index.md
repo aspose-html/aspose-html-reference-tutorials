@@ -173,8 +173,6 @@ for html_file in source_dir.glob("*.html"):
 
 ## รูปภาพ: แผนภาพวิธีใช้ Converter
 
-![แผนภาพตัวอย่างวิธีใช้ converter](https://example.com/images/how-to-use-converter.png "วิธีใช้ converter")
-
 *ข้อความแทน:* **how to use converter** – การไหลของภาพจากการโหลด HTML ไปยังการบันทึก PDF.
 
 ## คำถามที่พบบ่อย

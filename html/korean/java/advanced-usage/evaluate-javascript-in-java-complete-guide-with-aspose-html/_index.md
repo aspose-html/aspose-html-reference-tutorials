@@ -114,8 +114,6 @@ Aspose.HTML은 JSR‑223(`javax.script`) 계약을 따르는 `ScriptEngine`을 �
 
 ---
 
-![Java에서 JavaScript 평가 예시](https://example.com/images/eval-js-in-java.png)
-
 *이미지 설명: Java에서 JavaScript 평가 예시 – Java 콘솔에 결과가 출력되는 모습을 보여줍니다*
 
 ## Common Variations & Edge Cases

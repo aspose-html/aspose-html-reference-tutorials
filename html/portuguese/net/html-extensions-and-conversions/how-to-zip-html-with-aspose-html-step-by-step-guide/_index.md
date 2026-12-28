@@ -152,8 +152,6 @@ Quando este bloco terminar, `output.zip` conterá:
 - `sample.html` (o documento principal)  
 - Todas as imagens, arquivos CSS, JavaScript, etc. referenciados, preservando a hierarquia de pastas.
 
-![exemplo de como compactar html](https://example.com/placeholder.png "exemplo de como compactar html")
-
 *A imagem acima ilustra a estrutura de pastas dentro do ZIP gerado.*
 
 ---

@@ -226,8 +226,6 @@ Készen állsz a következő lépésre? Próbáld ki ezt a technikát **aspose h
 
 Van egy nehéz HTML‑oldalad, ami még mindig problémát okoz? Írj egy megjegyzést alább, és együtt megoldjuk. Boldog konvertálást! 
 
-![Az Aspose HTML‑PDF konverzió során az erőforrások korlátozását ábrázoló diagram](https://example.com/limit-resources-diagram.png "erőforrások korlátozása")
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.

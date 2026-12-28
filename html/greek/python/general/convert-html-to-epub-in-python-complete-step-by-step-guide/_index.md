@@ -54,8 +54,6 @@ url: /el/python/general/convert-html-to-epub-in-python-complete-step-by-step-gui
 
 ---
 
-![Διάγραμμα ροής μετατροπής](https://example.com/images/convert-html-epub.png "Διάγραμμα που δείχνει τη ροή μετατροπής html σε epub")
-
 ## Τι Θα Δημιουργήσετε
 
 - **Φορτώστε ένα αρχείο HTML σε Python** χρησιμοποιώντας τα ενσωματωμένα modules `pathlib` και `io`.  

@@ -243,6 +243,4 @@ Probieren Sie es aus, experimentieren Sie mit verschiedenen Seiteneinstellungen 
 
 --- 
 
-![Create PDF from HTML diagram](https://example.com/images/create-pdf-from-html.png "Diagram illustrating the HTML → PDF conversion flow – create pdf from html")
-
 *Image alt text: create pdf from html*

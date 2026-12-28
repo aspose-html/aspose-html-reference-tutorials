@@ -199,8 +199,6 @@ All SVG files have been extracted successfully.
 
 以下は、データフローの簡易図です—ソース HTML ファイルから個別の SVG ファイルがディスクに生成されるまでの流れを示しています。
 
-![HTMLからSVGを抽出するプロセス図](https://example.com/diagram.png "HTMLからSVGを抽出するワークフロー")
-
 *Alt text: Python と Aspose.HTML を使用して HTML から SVG を抽出する方法を示す図。*
 
 ## Extending the Solution

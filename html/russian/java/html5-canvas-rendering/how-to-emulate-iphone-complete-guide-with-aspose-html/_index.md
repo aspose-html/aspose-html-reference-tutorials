@@ -41,8 +41,6 @@ url: /ru/java/html5-canvas-rendering/how-to-emulate-iphone-complete-guide-with-a
 
 ---
 
-![how to emulate iphone screenshot](https://example.com/images/iphone-emulation.png "how to emulate iphone using Aspose.HTML sandbox")
-
 ## Как эмулировать iPhone с помощью Aspose.HTML Sandbox
 
 Первое, что нам нужно, — это `Screen`, отражающий физические размеры iPhone *и* его плотность пикселей. Это ядро **как эмулировать iPhone** точно.

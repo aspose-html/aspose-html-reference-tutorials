@@ -149,8 +149,6 @@ print(f"✅ PDF created at: {output_path}")
 * `pdf_resources` 폴더에서 불러온 이미지가 올바르게 표시
 * 원본 HTML 페이지와 동일한 레이아웃 (여백, 헤더, 푸터 포함)
 
-![HTML을 PDF로 변환 결과 예시](https://example.com/images/pdf-screenshot.png "Python을 사용하여 HTML을 PDF로 변환한 결과")
-
 *Alt text:* *HTML을 PDF로 변환 결과 예시* – PDF 출력이 원본 HTML 옆에 표시됩니다.
 
 ---

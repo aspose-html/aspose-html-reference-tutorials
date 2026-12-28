@@ -254,8 +254,6 @@ Agora que você dominou a conversão **html to markdown** e **how to export link
 
 Cada um desses tópicos segue um padrão semelhante: carregar, configurar opções, converter. A documentação da API Aspose.Words (https://docs.aspose.com/words/python-net/) é um excelente recurso para aprofundamentos.
 
-![Diagrama mostrando como o HTML é carregado, filtrado por links e parágrafos, e salvo como Markdown – ilustrando como exportar links](https://example.com/diagram.png "Diagrama de como exportar links de HTML para Markdown")
-
 *Texto alternativo da imagem:* **how to export links diagram**
 
 ### TL;DR

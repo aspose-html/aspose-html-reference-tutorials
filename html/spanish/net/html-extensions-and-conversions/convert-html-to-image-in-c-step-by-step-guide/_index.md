@@ -284,8 +284,6 @@ Acabamos de mostrarte cómo **convertir HTML a imagen** en C# con unas pocas lí
 
 Si encuentras algún problema o tienes un caso de uso interesante para compartir, deja un comentario abajo. ¡Feliz codificación!  
 
-![ejemplo de salida de conversión de html a imagen](https://example.com/placeholder-output.png "ejemplo de salida de conversión de html a imagen")
-
 ## Tutoriales Relacionados
 
 - [HTML a PNG Java - Convertir HTML a PNG con Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)

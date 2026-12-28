@@ -220,8 +220,6 @@ Running this code on Java 17 with Aspose HTML 23.12 prints the expected va
 
 ステップ – Diagram – Visual Overview
 
-![Javaで get computed css プロセスを示す図](https://example.com/diagram-get-computed-css.png "Javaで get computed css プロセスを示す図")
-
 *この画像は、HTML 文字列のロードから計算済み CSS 値の抽出までのフローを示しています。*
 
 ## Conclusion

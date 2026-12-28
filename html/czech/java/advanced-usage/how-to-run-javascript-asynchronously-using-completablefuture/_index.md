@@ -150,7 +150,6 @@ Nyní připojíme zpětné volání pomocí `thenAccept`, aby se výsledek vytis
 > **Proč voláme `get()`:** Ve skutečné aplikaci byste pravděpodobně pokračovali v zpracování jinde. Zde blokujeme, aby byl příklad samostatný.
 
 ## Vizualizace
-![Diagram showing how to run JavaScript asynchronously with CompletableFuture](https://example.com/diagram.png "How to Run JavaScript – Async Flow")
 
 [Diagram showing how to run JavaScript asynchronously with CompletableFuture](https://example.com/diagram.png "How to Run JavaScript – Async Flow")
 

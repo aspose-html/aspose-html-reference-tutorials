@@ -243,5 +243,3 @@ System.out.println(resolved);
 - **使用 JUnit 编写单元测试**，验证 XPath 表达式返回的链接数量是否符合预期。
 
 祝编码愉快，别让命名空间拖慢你的脚步！
-
-![Diagram showing how the Java program reads an XHTML file, applies a namespace‑aware XPath, and prints href values – how to read xhtml file](https://example.com/images/xhtml-read-diagram.png "如何读取 XHTML 文件")

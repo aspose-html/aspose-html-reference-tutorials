@@ -186,8 +186,6 @@ Skompiluj klasę, uruchom ją i otwórz `output.pdf`. Powinieneś zobaczyć HTML
 ## Odniesienie wizualne
 Poniżej znajduje się szybki zrzut ekranu wygenerowanego PDF (portret A5). Tekst alternatywny celowo zawiera główne słowo kluczowe dla celów SEO.
 
-![Przykład tworzenia PDF o niestandardowym rozmiarze](https://example.com/images/create-pdf-custom-size.png "Przykład tworzenia PDF o niestandardowym rozmiarze")
-
 ## Podsumowanie: co osiągnęliśmy
 Stworzyliśmy **program Java, który konwertuje HTML do PDF**, wyraźnie **ustawia niestandardowy rozmiar strony** oraz **zwiększa DPI** dla wyraźniejszego wyniku. Rozwiązanie jest samodzielne, używa wyłącznie Aspose.HTML i może być wstawione do dowolnego projektu opartego na Maven.
 

@@ -149,8 +149,6 @@ htmlDoc.Save(outputPath);
 
 `styled.html` dosyasını herhangi bir tarayıcıda açın. Daha spesifik bir CSS tarafından geçersiz kılınmadığı sürece, tüm metnin **kalın ve italik** olarak render edildiğini görmelisiniz. `h1` için bir kural eklediyseniz, sadece o başlıklar birleşik stili gösterecektir.
 
-![HTML'i stilize etme örneği](https://example.com/placeholder.png "HTML'i stilize etme örneği")
-
 *Görselin alt metni SEO için ana anahtar kelimeyi içerir.*
 
 ---

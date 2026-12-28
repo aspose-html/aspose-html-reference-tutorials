@@ -195,8 +195,6 @@ Als je CSS‑lay‑outberekeningen of daadwerkelijke weergave nodig hebt, heb je
 
 ## Visueel overzicht
 
-![Werkstroomdiagram JavaScript uitvoeren met Java](https://example.com/execute-js-java.png "Execute JavaScript Java diagram dat document laden → script engine → DOM-modificatie → output")
-
 *Afbeeldings‑alt‑tekst:* *werkstroomdiagram JavaScript uitvoeren met Java dat de stappen toont om JavaScript op HTML uit te voeren en een element aan de body toe te voegen.*
 
 ## Conclusie

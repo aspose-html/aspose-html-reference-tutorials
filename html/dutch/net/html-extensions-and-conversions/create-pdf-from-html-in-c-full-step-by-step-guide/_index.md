@@ -140,8 +140,6 @@ dotnet run
 
 Als alles correct is ingesteld, zie je het bevestigingsbericht in de console, en verschijnt er een nieuwe **output.pdf** in dezelfde map.
 
-![Voorbeeld PDF maken van HTML](https://example.com/create-pdf-from-html.png "PDF maken van HTML in C#")
-
 *Afbeeldingsalt‑tekst: "voorbeeld van pdf maken van html screenshot die output.pdf‑bestand toont"*  
 
 > **Let op:** Als je een `FileNotFoundException` krijgt, controleer dan de pad‑scheidingstekens (`\` vs `/`) en of **YOUR_DIRECTORY** daadwerkelijk bestaat. Relatieve paden kunnen lastig zijn wanneer de werkmap niet de project‑root is.

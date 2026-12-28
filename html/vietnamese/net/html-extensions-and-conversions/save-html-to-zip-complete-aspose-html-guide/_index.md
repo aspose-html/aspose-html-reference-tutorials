@@ -66,8 +66,6 @@ Trong tutorial này, chúng ta sẽ đi qua một ví dụ đầy đủ, có th�
 
 ---
 
-![Diagram showing the flow of saving HTML to zip](https://example.com/images/save-html-to-zip-diagram.png "save html to zip example diagram")
-
 ## Lưu HTML thành ZIP – Tổng quan từng bước
 
 Dưới đây là kế hoạch cấp cao. Mỗi mục tương ứng với một phần H2 sau.

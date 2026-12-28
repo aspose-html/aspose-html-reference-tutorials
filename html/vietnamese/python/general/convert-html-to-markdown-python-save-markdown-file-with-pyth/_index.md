@@ -135,8 +135,6 @@ This is **bold** text.
 
 ---
 
-![Sơ đồ hiển thị luồng từ đầu vào HTML đến đầu ra Markdown – chuyển đổi html sang markdown python](https://example.com/convert-html-to-markdown-python.png "ví dụ chuyển đổi html sang markdown python")
-
 *Hình minh họa trên trực quan hoá quy trình chuyển đổi.*
 
 ## Alternative Libraries (When Aspose Isn't an Option)

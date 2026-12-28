@@ -132,8 +132,6 @@ using (Bitmap bitmapImage = document.RenderToBitmap(renderingOptions))
 
 Nach dem Ausführen des Programms (`dotnet run`) sollten Sie eine Datei namens **hello.png** im Projektordner sehen. Beim Öffnen wird eine weiße Leinwand mit einer großen „Hello, world!“-Überschrift in Arial 24 pt angezeigt.
 
-![Diagramm, das den HTML‑zu‑Bild‑Konvertierungsablauf zeigt](https://example.com/diagram.png "HTML‑zu‑Bild‑Konvertierungsablauf"){: alt="Diagramm, das den HTML‑zu‑Bild‑Konvertierungsablauf zeigt"}
-
 *(Der Alt‑Text des Bildes enthält das Haupt‑Keyword für SEO.)*
 
 ## Schritt 5: Ausgabe überprüfen und gängige Randfälle behandeln

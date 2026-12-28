@@ -41,8 +41,6 @@ Tidak ada pustaka eksternal selain Aspose.HTML yang diperlukan, dan kode dapat d
 
 ---
 
-![how to emulate iphone screenshot](https://example.com/images/iphone-emulation.png "how to emulate iphone using Aspose.HTML sandbox")
-
 ## Cara Meniru iPhone dengan Aspose.HTML Sandbox
 
 Hal pertama yang kita butuhkan adalah `Screen` yang mencerminkan dimensi fisik iPhone *dan* kepadatan pikselnya. Inilah inti dari **bagaimana cara meniru iPhone** secara akurat.

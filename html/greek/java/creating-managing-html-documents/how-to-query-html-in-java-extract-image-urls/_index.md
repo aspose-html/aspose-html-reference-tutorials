@@ -32,8 +32,6 @@ url: /el/java/creating-managing-html-documents/how-to-query-html-in-java-extract
 
 Θα χρησιμοποιήσουμε το Aspose.HTML for Java, αλλά οι έννοιες—XPath, CSS selectors, και η επανάληψη πάνω σε ένα `NodeList`—εφαρμόζονται σε οποιαδήποτε βιβλιοθήκη DOM. Στο τέλος αυτού του οδηγού θα είστε άνετοι με **πώς να εξάγετε εικόνες**, θα ξέρετε πώς να **επανεξετάζετε NodeList Java**, και θα έχετε ένα έτοιμο‑για‑εκτέλεση απόσπασμα κώδικα που μπορείτε να ενσωματώσετε στο πρόγραμμά σας.
 
-![How to query HTML in Java example](https://example.com/placeholder.png "Πώς να αναζητήσετε HTML σε Java")
-
 ---
 
 ## Τι Θα Μάθετε

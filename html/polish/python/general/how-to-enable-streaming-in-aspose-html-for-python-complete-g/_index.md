@@ -43,8 +43,6 @@ W tym samouczku przeprowadzimy Cię krok po kroku przez **ładowanie dokumentu H
 
 Jeśli masz to wszystko, zanurzmy się w temat.
 
-![Diagram przedstawiający przepływ strumieniowania – jak włączyć strumieniowanie w przykładzie Aspose HTML dla Pythona](https://example.com/placeholder.png "jak włączyć strumieniowanie w przykładzie Aspose HTML dla Pythona")
-
 ## Krok 1: Instalacja i import Aspose.HTML
 
 Zanim uruchomisz jakikolwiek kod, potrzebujesz biblioteki. Otwórz terminal i wpisz:

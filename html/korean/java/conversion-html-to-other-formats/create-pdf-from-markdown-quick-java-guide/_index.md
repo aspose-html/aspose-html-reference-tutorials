@@ -38,8 +38,6 @@ Markdown에서 PDF를 **생성**해야 할 때, 어느 라이브러리가 그 �
 
 그게 전부입니다. 무거운 프레임워크도, 웹 서버도 필요 없습니다. 텍스트 편집기와 터미널만 있으면 됩니다.
 
-![Markdown에서 PDF 만들기 예시](https://example.com/create-pdf-from-markdown.png "markdown에서 pdf 만들기")
-
 ## Step 1 – 프로젝트에 Aspose.HTML 추가
 
 먼저 빌드 도구에 Aspose.HTML 라이브러리를 가져오도록 설정합니다. Maven을 사용한다면 `pom.xml`에 다음을 추가하세요:

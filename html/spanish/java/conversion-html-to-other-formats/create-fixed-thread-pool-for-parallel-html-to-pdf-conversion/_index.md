@@ -35,8 +35,6 @@ url: /es/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-para
 * Un truco rápido para **añadir párrafo HTML** a cada documento y ver la transformación.  
 * Los pasos exactos para **guardar HTML como PDF** y limpiar el pool de hilos.
 
-![Create fixed thread pool diagram](https://example.com/fixed-thread-pool.png "Create fixed thread pool diagram"){alt="Create fixed thread pool diagram"}
-
 ## Paso 1: Crear un pool de hilos fijo para el procesamiento paralelo
 
 Lo primero que necesitamos es un pool de hilos de trabajo que coincida con el número de núcleos lógicos de la máquina. Usar `Runtime.getRuntime().availableProcessors()` garantiza que no sobrecarguemos la CPU, lo que en realidad nos ralentizaría.

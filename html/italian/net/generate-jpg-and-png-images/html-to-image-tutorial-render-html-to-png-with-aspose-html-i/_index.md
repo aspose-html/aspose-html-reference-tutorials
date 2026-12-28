@@ -231,8 +231,6 @@ Sì, ma ricorda di rilasciare gli stream (`using` statements) per evitare perdit
 
 ## Panoramica visiva
 
-![Diagramma che illustra il flusso di lavoro del tutorial html to image – carica HTML, configura le opzioni, renderizza e salva PNG](https://example.com/placeholder.png "diagramma tutorial html to image")
-
 *L'immagine sopra descrive il processo end‑to‑end illustrato in questo tutorial.*
 
 ## Conclusione

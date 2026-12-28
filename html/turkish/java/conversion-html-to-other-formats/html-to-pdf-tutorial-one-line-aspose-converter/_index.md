@@ -221,8 +221,6 @@ PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 
 PDF'i açın ve tasarladığınız gibi render edilmiş HTML'i göreceksiniz.
 
-![HTML dosyasından PDF çıktısına akışı gösteren diyagram](https://example.com/diagram.png "HTML'den PDF'ye öğretici diyagramı")
-
 *Görsel alt metni ana anahtar kelimeyi içerir, SEO'yu karşılar.*
 
 ## Sonuç

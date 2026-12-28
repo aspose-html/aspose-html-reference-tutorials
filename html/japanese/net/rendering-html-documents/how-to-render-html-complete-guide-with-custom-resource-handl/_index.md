@@ -140,8 +140,6 @@ File.WriteAllBytes("demo.png", pngStream.ToArray());
 
 以下のような `demo.png` が生成されます（概略）：
 
-![HTML をレンダリングした出力例](https://example.com/assets/render-html-output.png "HTML をレンダリングした出力例")
-
 *Alt text:* **HTML をレンダリングした出力例** – レンダリングされた HTML スニペットを示す小さなビットマップ。
 
 ---

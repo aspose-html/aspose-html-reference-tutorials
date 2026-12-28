@@ -86,8 +86,6 @@ Geen externe services, geen headless browsers—gewoon pure Java‑code die je i
 
 Dat is alles. Als je deze drie zaken hebt, kun je van start.
 
-![Diagram die laat zien hoe je een HTML‑bestand naar PDF converteert in Java](https://example.com/images/convert-html-to-pdf-java.png "Hoe HTML‑bestand naar PDF te converteren in Java")
-
 *Image alt text: Diagram dat laat zien hoe je een HTML‑bestand naar PDF converteert in Java*
 
 ---

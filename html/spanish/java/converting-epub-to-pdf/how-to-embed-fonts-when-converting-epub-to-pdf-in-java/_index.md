@@ -208,8 +208,6 @@ Ahora sabes **cómo establecer el tamaño de página PDF** y **incrustar fuentes
 
 ¡Feliz codificación, y que tus PDFs siempre se vean exactamente como lo deseas! 
 
-![Cómo incrustar fuentes en la conversión a PDF](https://example.com/images/embed-fonts.png "Cómo incrustar fuentes en la conversión a PDF")
-
 ---
 
 **Última actualización:** 2026-04-12  

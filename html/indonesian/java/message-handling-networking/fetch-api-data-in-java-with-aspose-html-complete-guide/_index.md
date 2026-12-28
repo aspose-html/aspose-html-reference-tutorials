@@ -103,8 +103,6 @@ Pertama, buat file HTML minimal yang akan menampung fungsi async. Anda tidak mem
 
 Simpan file ini di lokasi yang dapat dijangkau, misalnya `C:/temp/async-page.html`. Path tersebut akan digunakan dalam kode Java.
 
-![contoh fetch api data](https://example.com/fetch-api-data.png "contoh fetch api data")
-
 *Teks alt gambar: contoh fetch api data yang menampilkan output konsol bintang GitHub.*
 
 ## Langkah 2: Muat Dokumen HTML di Java

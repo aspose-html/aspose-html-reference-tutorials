@@ -43,8 +43,6 @@ Prérequis ? Un JDK récent (8 ou supérieur) et la bibliothèque Aspose.HTM
 
 ---
 
-![diagramme comment extraire du html](https://example.com/placeholder.png "exemple de comment extraire du html")
-
 *Texte alternatif de l’image : exemple de comment extraire du html montrant le flux de travail du chargement à l’enregistrement.*
 
 ## Comment extraire du HTML – Chargement du document

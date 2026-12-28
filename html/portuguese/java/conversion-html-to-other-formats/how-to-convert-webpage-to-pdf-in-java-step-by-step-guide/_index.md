@@ -58,8 +58,6 @@ A boa notícia é que o Aspose.HTML para Java torna todo o processo muito fácil
 
 ---
 
-![Como converter página web em pdf exemplo](https://example.com/images/convert-webpage-to-pdf.png "Ilustração da conversão de uma página web em PDF usando Aspose.HTML em Java")
-
 ## Etapa 1 – Configurar uma Sandbox de Renderização (Palavra‑chave Principal em Ação)
 
 Ao converter uma página web ao vivo, o motor de renderização precisa conhecer as dimensões da viewport, a proporção de pixels do dispositivo e outros detalhes do ambiente. Sem uma sandbox, você pode obter conteúdo cortado ou imagens ausentes.

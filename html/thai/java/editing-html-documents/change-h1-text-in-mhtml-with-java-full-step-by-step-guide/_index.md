@@ -198,8 +198,6 @@ Aspose.HTML ให้ DOM ที่ครบถ้วนเหมือนใน
 
 ## Visual Overview
 
-![change h1 text example](https://example.com/images/change-h1-text.png "Diagram showing before/after of h1 text in MHTML")
-
 *ข้อความแทนรูป: ตัวอย่างการเปลี่ยนข้อความ h1* – ภาพนี้แสดงหัวเรื่องก่อนและหลังที่โค้ด Java ทำงาน.
 
 ## Wrap‑Up

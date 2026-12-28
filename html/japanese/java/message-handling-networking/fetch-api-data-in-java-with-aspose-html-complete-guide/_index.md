@@ -101,8 +101,6 @@ Maven プロジェクトが既にある場合は、Aspose.HTML の依存関係�
 
 例: `C:/temp/async-page.html` のようにアクセス可能な場所に保存します。このパスは後の Java コードで使用します。
 
-![fetch API データ例](https://example.com/fetch-api-data.png "fetch API データ例")
-
 *画像の代替テキスト: fetch API データ例（GitHub のスター数がコンソールに出力されている様子）*
 
 ## Step 2: Load the HTML Document in Java

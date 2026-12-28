@@ -51,8 +51,6 @@ Ennyi. Nincs szükség extra szerverekre, Docker‑trükkökre. Csak tiszta Java
 
 ---
 
-![java thread pool tutorial diagram](https://example.com/thread-pool-diagram.png "java thread pool tutorial – vizuális áttekintés a párhuzamos konverziós folyamatról")
-
 *Alt szöveg: diagram, amely egy java thread pool tutorial‑t ábrázol, amely több HTML fájlt dolgoz fel egyszerre.*
 
 ---

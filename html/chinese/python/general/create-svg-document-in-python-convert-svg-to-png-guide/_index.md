@@ -193,8 +193,6 @@ print("Custom rectangle PNG created.")
 
 遇到奇怪的 SVG 无法转换？欢迎留言，我们一起排查。祝编码愉快，尽情将矢量图转为清晰的 PNG 吧！
 
-![创建 SVG 文档工作流示意图](https://example.com/images/svg-to-png-workflow.png "创建 SVG 文档工作流示意图")
-
 ## What Should You Learn Next?
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在已有技巧的基础上进一步深入。每篇资源都提供完整可运行的代码示例和逐步解释，帮助你掌握更多 API 功能并探索项目中的替代实现方案。

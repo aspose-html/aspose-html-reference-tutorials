@@ -192,8 +192,6 @@ Als je ergens vastloopt, bekijk dan opnieuw de sectie **Aspose licentie‑activa
 
 ---
 
-![Diagram dat de stroom van het toepassen van een Aspose-licentie in Python toont – hoe een Aspose-licentie in te stellen](https://example.com/images/aspose-license-flow.png "voorbeeld hoe een Aspose-licentie in Python in te stellen")
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.

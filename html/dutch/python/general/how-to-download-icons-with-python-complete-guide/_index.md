@@ -49,8 +49,6 @@ In deze tutorial lopen we stap voor stap **hoe je iconen** uit een HTML‑bestan
 
 Heb je dat? Geweldig—laten we beginnen.
 
-![Voorbeeld van iconen downloaden](https://example.com/placeholder.png "voorbeeld van iconen downloaden")
-
 ---
 
 ## Stap 1: Laad het HTML‑Document in Python  

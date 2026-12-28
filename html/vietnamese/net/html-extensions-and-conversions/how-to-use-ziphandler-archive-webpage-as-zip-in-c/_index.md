@@ -72,8 +72,6 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 
 Đó là tất cả. Sẵn sàng chưa? Hãy bắt đầu.
 
-![Diagram illustrating how to use ZipHandler to archive a webpage as zip](https://example.com/ziphandler-diagram.png "Diagram showing how to use ZipHandler to archive a webpage as zip")
-
 ## How to Use ZipHandler: Setting Up the ZIP Archive
 
 Điều đầu tiên bạn cần làm là tạo một thể hiện của `ZipHandler`. Hãy nghĩ nó như “container” sẽ nhận dữ liệu bạn truyền vào. Bạn sẽ chỉ định đường dẫn file nơi file `.zip` cuối cùng sẽ được lưu.

@@ -187,8 +187,6 @@ If you see `false`, check the console for missing fonts or color profiles and ad
 
 ## Visual Overview
 
-![java html to pdf conversion flowchart](https://example.com/java-html-to-pdf-flow.png "java html to pdf conversion diagram")
-
 The diagram above summarizes the pipeline: **java html to pdf** → configure `PdfSaveOptions` → run `Converter` → optional validation.
 
 ## Conclusion

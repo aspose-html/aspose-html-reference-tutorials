@@ -38,8 +38,6 @@ url: /ar/java/conversion-html-to-other-formats/create-pdf-from-markdown-quick-ja
 
 هذا كل شيء. لا أطر ثقيلة، لا خوادم ويب. فقط محرر نصوص وواجهة طرفية.
 
-![مثال على إنشاء PDF من Markdown](https://example.com/create-pdf-from-markdown.png "إنشاء pdf من markdown")
-
 ## الخطوة 1 – إضافة Aspose.HTML إلى مشروعك
 
 أولًا، أخبر أداة البناء الخاصة بك بجلب مكتبة Aspose.HTML. إذا كنت تستخدم Maven، ضع هذا في ملف `pom.xml` الخاص بك:

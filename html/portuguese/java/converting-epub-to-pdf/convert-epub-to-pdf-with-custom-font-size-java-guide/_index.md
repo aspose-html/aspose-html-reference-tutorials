@@ -173,8 +173,6 @@ A: Envolva o código em um loop, altere os caminhos de entrada/saída a cada ite
 
 ## 🎨 Visão Geral Visual
 
-![Converter EPUB para PDF com tamanho de fonte base maior – ilustração Java](https://example.com/convert-epub-to-pdf-diagram.png "converter epub para pdf")
-
 *O diagrama mostra o fluxo: carregar EPUB → injetar CSS → converter → PDF com fonte aumentada.*
 
 ---

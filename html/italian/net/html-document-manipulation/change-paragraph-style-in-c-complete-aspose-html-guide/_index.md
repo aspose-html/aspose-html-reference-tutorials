@@ -259,8 +259,6 @@ Prova queste opzioni, e vedrai rapidamente quanto sia flessibile Aspose.HTML per
 
 Buon coding! 🚀
 
-![Esempio di paragrafo stilizzato – cambia lo stile del paragrafo](https://example.com/images/change-paragraph-style.png "esempio di cambio dello stile del paragrafo")
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.

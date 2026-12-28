@@ -153,8 +153,6 @@ Conversion.convert(
 
 Program tamamlandığında, `output` klasöründe `responsive.pdf` dosyasını bulacaksınız. Herhangi bir PDF görüntüleyici ile açın; 1280 × 800 sanal ekran ve 2.0 yüksek DPI faktörüyle render edilen `responsive.html` dosyasının tam düzenini görmelisiniz. Tüm görseller, fontlar ve CSS medya sorguları, daha önce tanımladığımız **set viewport size** ve **custom user agent** ayarlarına saygı gösterecektir.
 
-![sandbox kullanım örneği diyagramı](https://example.com/images/sandbox-diagram.png "sandbox nasıl kullanılır")
-
 *Görsel alt metni:* sandbox nasıl kullanılır – sandbox iş akışı diyagramı
 
 ## Adım 5 – Tam Çalışan Örnek

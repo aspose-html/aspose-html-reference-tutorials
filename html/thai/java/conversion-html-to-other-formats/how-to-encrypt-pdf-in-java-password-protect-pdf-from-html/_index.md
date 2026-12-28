@@ -166,8 +166,6 @@ Converter.convertDocument(
 
 ### ภาพรวมเชิงภาพ
 
-![แผนภาพการเข้ารหัส pdf](https://example.com/images/pdf-encryption.png "แผนภาพการเข้ารหัส pdf")
-
 *แผนภาพแสดงกระบวนการ: HTML → Converter → PdfSaveOptions (พร้อมการเข้ารหัส) → Encrypted PDF.*
 
 ---

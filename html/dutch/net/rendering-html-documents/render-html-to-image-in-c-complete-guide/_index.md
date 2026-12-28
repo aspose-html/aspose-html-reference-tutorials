@@ -83,8 +83,6 @@ In deze tutorial lopen we stap voor stap een eenvoudige, productie‑klare manie
 - Een referentie naar de HTML‑renderbibliotheek die je gebruikt (bijv. **HtmlRenderer**, **HtmlAgilityPack**, of elke bibliotheek die `HtmlRenderer.Render` exposeert).  
 - Een bestaand `HtmlDocument`‑object (we gaan ervan uit dat het al is geladen vanuit een bestand of string).
 
-![Render HTML naar afbeelding voorbeeld](https://example.com/render-html-to-image.png "Render HTML naar afbeelding voorbeeld – een schone PNG‑snapshot van een gestylede webpagina")
-
 ## Stap 1 – Configureer afbeeldingsrenderopties (Antialiasing)
 
 ### Waarom antialiasing belangrijk is

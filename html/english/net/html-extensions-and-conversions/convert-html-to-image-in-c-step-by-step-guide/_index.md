@@ -282,8 +282,6 @@ Ready for the next challenge? Try rendering a full‑screen screenshot, adding a
 
 If you hit a snag or have a cool use‑case to share, drop a comment below. Happy coding!  
 
-![convert html to image example output](https://example.com/placeholder-output.png "convert html to image example output")
-
 ## Related Tutorials
 
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)

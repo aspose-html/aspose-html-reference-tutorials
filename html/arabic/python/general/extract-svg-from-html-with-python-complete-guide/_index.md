@@ -200,8 +200,6 @@ All SVG files have been extracted successfully.
 
 فيما يلي مخطط سريع لتدفق البيانات—from ملف HTML المصدر إلى ملفات SVG الفردية على القرص.
 
-![Extract SVG from HTML process diagram](https://example.com/diagram.png "Extract SVG from HTML workflow")
-
 *نص بديل: مخطط يوضح كيفية استخراج SVG من HTML باستخدام Python و Aspose.HTML.*
 
 ## توسيع الحل

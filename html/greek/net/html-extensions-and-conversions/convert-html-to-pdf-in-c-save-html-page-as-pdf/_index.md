@@ -249,8 +249,6 @@ class Program
 
 Έχετε ερωτήσεις ή ένα δύσκολο σενάριο; Αφήστε ένα σχόλιο, και καλή προγραμματιστική!
 
-![Diagram illustrating the convert html to pdf workflow with Aspose.HTML](https://example.com/convert-html-to-pdf-diagram.png "convert html to pdf workflow")
-
 ## Σχετικά Μαθήματα
 
 - [Μετατροπή HTML σε PDF σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)

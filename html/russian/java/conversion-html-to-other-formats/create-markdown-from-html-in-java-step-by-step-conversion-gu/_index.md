@@ -45,8 +45,6 @@ url: /ru/java/conversion-html-to-other-formats/create-markdown-from-html-in-java
 
 ## Обзор: Создание markdown из html с помощью Aspose.HTML
 
-![Диаграмма создания markdown из html](https://example.com/create-markdown-from-html.png "Диаграмма, показывающая ввод HTML → конвертер Aspose.HTML → вывод Markdown")
-
 Картинка выше (alt text includes the primary keyword) иллюстрирует процесс:
 
 1. **Read the HTML file** from disk.

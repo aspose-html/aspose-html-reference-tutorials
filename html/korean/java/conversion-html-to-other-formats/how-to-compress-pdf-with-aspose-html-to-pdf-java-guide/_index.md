@@ -187,8 +187,6 @@ A: Use `PdfConversionOptions.setPdfACompliance(PdfACompliance.PdfA_1b)` before c
 
 ## Visual overview
 
-![PDF 압축 예시 다이어그램](https://example.com/images/compress-pdf-diagram.png "HTML → Sandbox(맞춤 화면) → PDF 옵션(압축) → 출력 PDF 변환 파이프라인을 보여주는 다이어그램")
-
 *Alt text includes the primary keyword to satisfy SEO requirements.*
 
 ## Conclusion

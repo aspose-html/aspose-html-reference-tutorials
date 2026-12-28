@@ -232,8 +232,6 @@ public class JsEngineFullDemo {
 
 ## ## 이미지 설명
 
-![Java에서 JavaScript 실행 사용자 지정 User-Agent 예시](https://example.com/images/run-js-from-java.png "Java에서 JavaScript 실행 사용자 지정 User-Agent 예시")
-
 *다이어그램은 흐름을 보여줍니다: Java → Aspose.HTML `Window` → JavaScript 실행 → 결과.*
 
 ---

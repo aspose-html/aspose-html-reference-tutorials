@@ -147,8 +147,6 @@ namespace AsposeHtmlToPdfDemo
 - **Visueel:** Een één‑pagina‑PDF met een koptekst en een alinea. De alinea‑tekst verschijnt scherp, zonder anti‑aliasing‑vazigheid.  
 - **Console‑output:** `PDF successfully created at: output/hinted.pdf`
 
-![Voorbeeld PDF maken van HTML](https://example.com/images/create-pdf-from-html.png "PDF maken van HTML – gerenderde output")
-
 *Afbeeldings‑alt‑tekst:* **voorbeeld pdf maken van html** – toont de gerenderde PDF met hinted text.
 
 ## PDF‑tekstkwaliteit verbeteren – Waarom hinting helpt

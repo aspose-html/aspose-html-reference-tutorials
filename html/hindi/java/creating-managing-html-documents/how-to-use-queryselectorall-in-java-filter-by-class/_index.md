@@ -38,8 +38,6 @@ Java में querySelectorAll का उपयोग करना महत्
 
 Aspose.HTML का कोई पूर्व अनुभव आवश्यक नहीं—सिर्फ एक बेसिक Java सेटअप और परीक्षण के लिए एक HTML फ़ाइल।
 
-![Java में querySelectorAll का उपयोग कैसे करें उदाहरण](https://example.com/images/queryselectorall-java.png "Java में querySelectorAll का उपयोग कैसे करें")
-
 ---
 
 ## आपको क्या चाहिए

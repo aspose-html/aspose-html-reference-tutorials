@@ -202,5 +202,3 @@ Masz teraz kompletną, end‑to‑end odpowiedź na **how to use aspose** do prz
 Śmiało eksperymentuj: wypróbuj różne poziomy jakości, wbuduj konwersję w usługę webową lub połącz ją z innymi funkcjami Aspose.HTML, takimi jak generowanie PDF. Jeśli napotkasz pytania, fora Aspose i dokumentacja API są doskonałymi miejscami, aby zagłębić się dalej.
 
 Miłego kodowania i ciesz się mniejszymi, szybszymi obrazami, które teraz będziesz serwować! 
-
-![przebieg konwersji aspose](https://example.com/images/aspose-conversion-flow.png "przebieg konwersji aspose")

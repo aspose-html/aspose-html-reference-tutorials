@@ -201,5 +201,3 @@ Bây giờ bạn đã có một giải pháp hoàn chỉnh, đầu‑từ‑đ�
 Hãy thử nghiệm: thay đổi mức chất lượng, nhúng chuyển đổi vào một dịch vụ web, hoặc kết hợp với các tính năng khác của Aspose.HTML như tạo PDF. Nếu gặp thắc mắc, diễn đàn Aspose và tài liệu API là những nơi tuyệt vời để tìm hiểu sâu hơn.
 
 Chúc bạn lập trình vui vẻ, và tận hưởng những hình ảnh nhỏ hơn, nhanh hơn mà bạn sẽ cung cấp ngay bây giờ!
-
-![cách sử dụng luồng chuyển đổi aspose](https://example.com/images/aspose-conversion-flow.png "cách sử dụng luồng chuyển đổi aspose")

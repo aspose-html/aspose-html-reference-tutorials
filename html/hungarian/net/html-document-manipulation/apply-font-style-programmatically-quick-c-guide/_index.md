@@ -228,5 +228,3 @@ Mi a következő lépés? Próbáld meg kombinálni ezt a megközelítést felha
 Ha hasznosnak találtad ezt a **szövegformázási oktatóanyagot**, nyugodtan hagyj megjegyzést vagy oszd meg saját variációidat. Boldog kódolást, és legyen a UI‑d mindig úgy, ahogy elképzelted!
 
 ---
-
-![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png

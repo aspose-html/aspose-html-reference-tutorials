@@ -194,8 +194,6 @@ Készen állsz a következő lépésre? Próbálj meg egy CSS grid‑et használ
 
 Ha elakadsz, írj kommentet alább, vagy nézd meg az Aspose.HTML for Java dokumentációt — bár minden, amire szükséged van, már itt van. Boldog kódolást!  
 
-![set device dpi aspose sandbox diagram](https://example.com/images/set-device-dpi-aspose.png "Diagram showing DPI and viewport configuration in Aspose.HTML sandbox")
-
 ## What Should You Learn Next?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy további API funkciókat saját projektjeidben is elsajátíthasd és alternatív megvalósítási módokat felfedezhess.

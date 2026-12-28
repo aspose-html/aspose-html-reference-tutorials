@@ -60,8 +60,6 @@ url: /zh/python/general/how-to-extract-icons-from-html-with-python-complete-guid
 
 ---
 
-![展示 Python 脚本提取图标的截图 – 如何提取图标](https://example.com/images/extract-icons-python.png "如何提取图标")
-
 *图片 alt 文本：“使用 Python 脚本提取图标”*
 
 ## 前置条件

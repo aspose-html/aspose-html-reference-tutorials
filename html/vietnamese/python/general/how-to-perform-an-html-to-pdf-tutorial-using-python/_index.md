@@ -116,8 +116,6 @@ Success: PDF generated at /full/path/YOUR_DIRECTORY/output.pdf
 
 Mở `output.pdf` bằng bất kỳ trình xem PDF nào. Tài liệu sẽ trông giống hệt trang HTML gốc, bao gồm phông chữ, hình ảnh và kiểu CSS cơ bản.
 
-![Generated PDF preview](https://example.com/images/pdf-preview.png "Screenshot of generated PDF from HTML using Python"){: .center-image alt="Screenshot of a PDF generated from an HTML file using Python"}
-
 ## Bước 4: Tùy chỉnh quá trình chuyển đổi (tùy chọn)
 
 **html to pdf tutorial** cơ bản chỉ thực hiện chuyển đổi một‑đối‑một, nhưng trong thực tế thường cần tinh chỉnh:

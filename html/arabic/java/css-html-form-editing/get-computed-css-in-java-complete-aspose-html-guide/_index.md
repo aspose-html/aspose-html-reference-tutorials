@@ -196,8 +196,6 @@ public class ComputedStyleDemo {
 
 ## المخطط – نظرة بصرية عامة
 
-![مخطط يوضح عملية الحصول على CSS المحسوب في Java](https://example.com/diagram-get-computed-css.png "مخطط يوضح عملية الحصول على CSS المحسوب في Java")
-
 *الصورة توضح التدفق من تحميل سلسلة HTML إلى استخراج قيم CSS المحسوبة.*
 
 ## الخلاصة

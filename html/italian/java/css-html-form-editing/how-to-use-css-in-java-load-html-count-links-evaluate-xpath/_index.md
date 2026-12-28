@@ -257,8 +257,6 @@ Pronto a sperimentare? Prova a sostituire il selettore CSS con `section article[
 
 Se hai trovato utile questa guida, sentiti libero di condividerla, mettere una stella al repository, o lasciare un commento con i tuoi casi d'uso. Buon coding!
 
-![diagramma esempio di utilizzo CSS](https://example.com/diagram.png "esempio di utilizzo CSS")
-
 ---
 
 ## Cosa dovresti imparare dopo?

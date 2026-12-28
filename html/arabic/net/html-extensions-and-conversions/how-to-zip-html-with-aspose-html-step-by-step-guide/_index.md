@@ -134,8 +134,6 @@ using (var zipHandler = new ZipHandler(zipFileStream))
 - `sample.html` (المستند الرئيسي)
 - جميع الصور، ملفات CSS، ملفات JavaScript، إلخ، مع الحفاظ على هيكل المجلدات.
 
-![مثال على كيفية ضغط HTML](https://example.com/placeholder.png "مثال على كيفية ضغط HTML")
-
 *الصورة أعلاه توضح بنية المجلدات داخل ملف ZIP المُنشأ.*
 
 ## الخطوة 5: التحقق من محتويات ZIP – *Convert HTML to ZIP* Check

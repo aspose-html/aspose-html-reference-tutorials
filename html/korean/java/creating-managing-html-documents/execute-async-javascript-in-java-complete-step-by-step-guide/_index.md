@@ -210,8 +210,6 @@ public class JsExecution {
 
 ## 시각적 개요  
 
-![비동기 JavaScript 실행 결과 스크린샷](https://example.com/placeholder.png "비동기 JavaScript 콘솔 출력")
-
 *이미지 대체 텍스트:* **비동기 JavaScript** 콘솔 출력에서 가져온 제목을 보여줍니다.
 
 ---

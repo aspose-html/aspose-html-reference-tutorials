@@ -80,8 +80,6 @@ Java 코드를 작성하면서 HTML 파일에서 **CSS를 읽는 방법**을 궁
 
 그게 전부입니다—무거운 브라우저도, Selenium도 필요 없으며 순수 Java만 사용합니다.
 
-![Java IDE에서 HTML 파일을 로드하는 스크린샷 – CSS 읽기](https://example.com/images/java-read-css.png "Java 예제에서 CSS 읽기")
-
 ## Java에서 CSS 읽기 – 단계별 안내
 
 아래에서는 이 과정을 네 개의 이해하기 쉬운 단계로 나눕니다. 각 단계마다 명확한 목적, 코드 스니펫, 그리고 *왜* 중요한지에 대한 짧은 설명이 포함됩니다.

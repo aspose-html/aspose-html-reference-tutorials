@@ -44,8 +44,6 @@ Látni fogod, miért gyakran a **egyedi erőforráskezelő** a legflexibilisebb 
 
 ---
 
-![Diagram showing convert html to zip process](https://example.com/convert-html-to-zip-diagram.png "HTML konvertálása ZIP-re folyamat")
-
 *A fenti ábra a memóriában lévő HTML‑dokumentumtól a lemezen lévő ZIP‑fájlig tartó folyamatot szemlélteti.*
 
 ---

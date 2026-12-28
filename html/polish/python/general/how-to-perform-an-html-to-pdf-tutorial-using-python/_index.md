@@ -116,8 +116,6 @@ Success: PDF generated at /full/path/YOUR_DIRECTORY/output.pdf
 
 Otwórz `output.pdf` w dowolnym przeglądarce PDF. Dokument powinien wyglądać identycznie jak oryginalna strona HTML, łącznie z czcionkami, obrazami i podstawowym formatowaniem CSS.
 
-![Podgląd wygenerowanego PDF](https://example.com/images/pdf-preview.png "Zrzut ekranu wygenerowanego PDF z HTML przy użyciu Pythona"){: .center-image alt="Zrzut ekranu PDF wygenerowanego z pliku HTML przy użyciu Pythona"}
-
 ## Krok 4: Dostosowywanie konwersji (opcjonalnie)
 
 Podstawowy **html to pdf tutorial** obejmuje konwersję jeden‑do‑jeden, ale w rzeczywistych scenariuszach często potrzebne są dodatkowe modyfikacje:

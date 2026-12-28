@@ -114,8 +114,6 @@ Finally we demonstrate **set innerHTML JavaScript** by executing a snippet that 
 
 ---
 
-![evaluate javascript in java example](https://example.com/images/eval-js-in-java.png)
-
 *Image alt text: evaluate javascript in java example – shows a Java console printing results*
 
 ## Common Variations & Edge Cases

@@ -50,8 +50,6 @@ url: /ru/java/css-html-form-editing/how-to-read-css-in-java-step-by-step-guide/
 
 А теперь погрузимся.
 
-![скриншот как читать css](https://example.com/placeholder.png "пример как читать css в Java")
-
 ## Как читать значения CSS в Java
 
 ### Шаг 1 – Загрузка HTML‑документа (load html document java)

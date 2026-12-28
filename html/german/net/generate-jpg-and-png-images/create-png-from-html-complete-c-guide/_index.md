@@ -169,7 +169,6 @@ A: Entfernte Schriftarten werden automatisch heruntergeladen, sofern Internetzug
 
 ---
 
-![Diagram illustrating the flow from HTML file → Aspose.HTML rendering engine → PNG output](https://example.com/placeholder.png "Create PNG from HTML workflow diagram")
 *Bild‑Alt‑Text:* **Diagramm, das den Ablauf von HTML‑Datei → Aspose.HTML‑Rendering‑Engine → PNG‑Ausgabe veranschaulicht**
 
 ---

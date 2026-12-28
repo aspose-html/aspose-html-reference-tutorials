@@ -224,8 +224,6 @@ Ano, ale nezapomeňte uvolňovat streamy (`using` bloky), aby nedošlo k úniků
 
 ## Visual Overview
 
-![Diagram illustrating the html to image tutorial workflow – load HTML, configure options, render, and save PNG](https://example.com/placeholder.png "html to image tutorial diagram")
-
 *Obrázek výše znázorňuje end‑to‑end proces popsaný v tomto tutoriálu.*
 
 ## Conclusion

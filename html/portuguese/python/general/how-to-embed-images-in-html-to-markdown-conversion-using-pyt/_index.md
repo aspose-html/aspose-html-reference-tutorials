@@ -71,8 +71,6 @@ Incorporar imagens como Base64 elimina dependências de arquivos externos, o que
 
 Ao final deste guia, você será capaz de executar um script que produz `embedded_images.md`, um arquivo Markdown com todas as imagens já incorporadas como um URI de dados Base64.
 
-![Como incorporar imagens na conversão de HTML para Markdown usando Python](https://example.com/placeholder-image.png){.align-center width=600 alt="Captura de tela mostrando como incorporar imagens na conversão de HTML para Markdown usando Python"}
-
 ## Como incorporar imagens na conversão de HTML para Markdown
 
 O núcleo do processo consiste em configurar **ResourceHandlingOptions** para que o Aspose.HTML saiba que deve incorporar as imagens em vez de copiá‑las como arquivos separados. As seções a seguir dividem o fluxo de trabalho em etapas claras e lógicas.

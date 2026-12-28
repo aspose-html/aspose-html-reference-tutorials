@@ -125,8 +125,6 @@ Se la directory non esiste, `Save` lancerà un'eccezione—quindi assicurati che
 
 Dopo aver eseguito il programma, dovresti trovare `output.png` nella posizione specificata. Aprendolo vedrai una tela bianca 800 × 600 con la parola **Hello** renderizzata in grassetto, centrata (o allineata a sinistra a seconda del tuo HTML). Ecco un rapido segnaposto visivo:
 
-![how to render html example](https://example.com/placeholder.png "how to render html to PNG using Aspose.Html")
-
 *Testo alternativo immagine*: **how to render html** – esempio di output PNG generato da Aspose.Html.
 
 ## Casi limite e domande frequenti

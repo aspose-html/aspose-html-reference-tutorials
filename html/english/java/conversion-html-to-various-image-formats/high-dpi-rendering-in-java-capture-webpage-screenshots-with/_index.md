@@ -227,5 +227,3 @@ We’ve covered everything you need to perform **high dpi rendering** in Java, f
 Feel free to experiment—swap the URL, tweak the DPI, or switch output formats. The same pattern works for generating thumbnails, creating PDFs, or even feeding images into machine‑learning pipelines.  
 
 Got more questions? Drop a comment, and happy coding!
-
-![high dpi rendering example](https://example.com/high-dpi-rendering.png "high dpi rendering example")

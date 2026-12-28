@@ -207,5 +207,3 @@ Pronto per il passo successivo? Prova a sostituire la dimensione **A4** con **le
 - **Set A4 Page Size** – Approfondisci le dimensioni di pagina personalizzate per fatture o ricevute.  
 
 Se incontri problemi, lascia un commento qui sotto. Buon coding e goditi i tuoi PDF perfettamente dimensionati! 
-
-![Esempio di impostazione della dimensione della pagina PDF](https://example.com/images/set-pdf-page-size.png "imposta dimensione pdf")

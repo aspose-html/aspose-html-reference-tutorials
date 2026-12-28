@@ -66,8 +66,6 @@ In deze tutorial lopen we een volledig, uitvoerbaar voorbeeld door dat precies l
 
 ---
 
-![Diagram die de stroom van HTML opslaan naar zip toont](https://example.com/images/save-html-to-zip-diagram.png "voorbeeld diagram html naar zip opslaan")
-
 ## HTML opslaan naar ZIP – Stapsgewijze overzicht
 
 Hieronder staat het high‑level plan. Elk punt correspondeert met een later H2‑gedeelte.

@@ -147,8 +147,6 @@ print(f"✅ HTML successfully converted to PDF: {pdf_output}")
 
 Efter att ha kört skriptet kommer `output.pdf` att innehålla en trogen återgivning av `input.html`. Öppna den med någon PDF‑visare för att verifiera att typsnitt, bilder och sidbrytningar matchar den ursprungliga webbsidan.
 
-![Konverteringsdiagram](https://example.com/conversion-diagram.png "Diagram som visar konvertering av HTML‑ och EPUB‑filer till PDF med Aspose HTML Converter")
-
 *(Bildtext: Diagram som visar konvertering av HTML‑ och EPUB‑filer till PDF med Aspose HTML Converter)*
 
 ## Generera PDF från HTML med anpassade inställningar

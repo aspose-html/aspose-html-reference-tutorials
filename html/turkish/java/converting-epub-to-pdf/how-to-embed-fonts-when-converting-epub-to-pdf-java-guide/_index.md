@@ -181,8 +181,6 @@ Programı çalıştırmak bir onay satırı yazdırır ve `output.pdf` dosyasın
 
 ## Görsel özet
 
-![EPUB'tan PDF dönüşümü sırasında yazı tiplerinin nasıl gömüleceğini gösteren diyagram](https://example.com/diagram-embed-fonts.png "Yazı tiplerini nasıl gömmek")
-
 *Yukarıdaki görsel akışı gösterir: EPUB → HTMLDocument → PdfSaveOptions (yazı tiplerini gömme + kenar boşlukları) → Converter → PDF.*
 
 ---

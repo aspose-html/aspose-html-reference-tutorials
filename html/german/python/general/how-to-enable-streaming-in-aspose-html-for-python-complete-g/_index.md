@@ -44,8 +44,6 @@ In diesem Tutorial führen wir Sie Schritt für Schritt durch das **Laden eines 
 
 Wenn Sie das haben, legen wir los.
 
-![Diagramm, das den Streaming‑Arbeitsablauf zeigt – wie man Streaming in Aspose HTML Python Beispiel aktiviert](https://example.com/placeholder.png "wie man Streaming in Aspose HTML Python Beispiel aktiviert")
-
 ## Schritt 1: Aspose.HTML installieren und importieren
 
 Bevor irgendein Code ausgeführt wird, benötigen Sie die Bibliothek. Öffnen Sie ein Terminal und geben Sie ein:

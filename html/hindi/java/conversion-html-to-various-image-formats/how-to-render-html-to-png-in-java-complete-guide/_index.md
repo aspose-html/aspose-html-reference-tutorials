@@ -143,8 +143,6 @@ System.out.println("HTML rendered to PNG at: " + outputPath);
 
 अपने IDE से या `java -cp ...` कमांड से प्रोग्राम चलाएँ और `output/cssGrid.png` देखें। आपको 400 × 200 px का एक आयताकार आकार दिखना चाहिए जिसमें दो रंगीन सेल “A” और “B” लेबल के साथ हों, 10‑पिक्सेल गैप से अलग, और सभी के चारों ओर एक डार्क लाइन हो।
 
-![how to render html to PNG example](https://example.com/assets/cssGrid.png "Result of rendering HTML to PNG using Aspose.HTML")
-
 *Alt text:* **how to render html** उदाहरण जो CSS Grid को PNG के रूप में रेंडर दिखाता है।
 
 यदि इमेज में कोई गड़बड़ी दिखे—शायद फ़ॉन्ट्स गायब हों—तो HTML में वेब‑फ़ॉन्ट एम्बेड करने या `saveOptions.setFontEmbeddingMode(FontEmbeddingMode.EMBED_ALL);` उपयोग करने पर विचार करें।

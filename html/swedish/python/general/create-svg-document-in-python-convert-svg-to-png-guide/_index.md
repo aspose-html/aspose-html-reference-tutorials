@@ -196,8 +196,6 @@ Nästa steg kan vara att utforska mer avancerade funktioner som att lägga till 
 
 Har du en knasig SVG du kämpar med? Kommentera så hjälper vi varandra att felsöka. Lycka till med kodandet, och njut av att förvandla vektorer till skarpa PNG‑bilder! 
 
-![Diagram som visar arbetsflöde för att skapa SVG‑dokument](https://example.com/images/svg-to-png-workflow.png "Diagram som visar arbetsflöde för att skapa SVG‑dokument")
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.

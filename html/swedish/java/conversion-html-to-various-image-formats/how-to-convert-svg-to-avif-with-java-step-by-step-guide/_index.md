@@ -48,8 +48,6 @@ I den här guiden går vi igenom ett komplett **how to convert SVG to AVIF**‑e
 
 Det är allt. Inga extra inhemska beroenden, inga kommandoradsverktyg, bara ren Java.
 
-![how to convert svg to avif example](https://example.com/placeholder.png "Illustration of SVG to AVIF conversion process – how to convert svg to avif")
-
 ## Steg 1: Ställ in projektet och lägg till Aspose.HTML
 
 Först och främst, skapa ett nytt Maven‑ (eller Gradle‑) projekt. Lägg till Aspose.HTML‑beroendet i din **pom.xml**:

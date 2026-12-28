@@ -47,8 +47,6 @@ Ha már megvannak ezek, nagyszerű—lépjünk tovább. Ha nem, egyszerűen add 
 
 > **Pro tipp:** Az Aspose ingyenes próbalicencet kínál; később a kereskedelmi kulcsot lecserélheted anélkül, hogy módosítanád a kódot.
 
-![Hogyan állítsuk be az eltolást HTML‑ról Markdown‑ra konvertáláskor](https://example.com/placeholder-image.png "hogyan állítsuk be az eltolást")
-
 ## Hogyan állítsuk be az eltolást a konverziós folyamatban
 
 A **elsődleges** hely, ahol a címsorok szintjét szabályozhatod, a `MarkdownSaveOptions` objektum. Az `setHeadingLevelOffset(int)` metódusa lehetővé teszi, hogy minden címsort egy adott értékkel felfelé vagy lefelé mozdíts. Szeretnéd, hogy minden `<h1>` cím `##`‑ként jelenjen meg a Markdown‑ban? Add meg a `1`‑et eltolásként.

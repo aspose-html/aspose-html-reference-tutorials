@@ -165,8 +165,6 @@ styles.css   (auto‑generated stylesheet)
 
 Nyisd meg a `document.html`‑t bármely böngészőben, és egy hiteles vizuális másolatot látsz az `input.docx`‑ről. Nincsenek hiányzó képek, nincs törött hivatkozás – az archívum valóban önálló.
 
-![Diagram, amely bemutatja a DOCX‑ből HTML archívumba, majd ZIP fájlba történő folyamatot](https://example.com/diagram-create-html-archive-from-docx.png "HTML archívum létrehozása DOCX‑ből folyamatábra")
-
 *Kép alternatív szöveg: „Diagram, amely bemutatja, hogyan hozhatsz létre HTML archívumot DOCX‑ből, és hogyan generálj ZIP fájlt egy Word dokumentumból.”*
 
 ## Összegzés

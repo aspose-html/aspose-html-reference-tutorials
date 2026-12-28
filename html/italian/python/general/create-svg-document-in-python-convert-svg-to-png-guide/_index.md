@@ -195,8 +195,6 @@ Successivamente potresti esplorare funzionalità più avanzate come l’aggiunta
 
 Hai un SVG strano con cui stai avendo problemi? Lascia un commento e lo risolveremo insieme. Buon coding e divertiti a trasformare quei vettori in PNG nitidi! 
 
-![Diagramma che mostra il flusso di lavoro per creare documento SVG](https://example.com/images/svg-to-png-workflow.png "Diagramma che mostra il flusso di lavoro per creare documento SVG")
-
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑a‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.

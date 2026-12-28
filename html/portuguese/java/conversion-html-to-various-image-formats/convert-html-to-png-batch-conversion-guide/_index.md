@@ -73,8 +73,6 @@ Neste tutorial, percorreremos uma solução completa, pronta‑para‑executar, 
 
 ---
 
-![Diagrama mostrando o fluxo da pasta HTML → conversor em lote Java → pasta de saída PNG (convert html to png)](https://example.com/convert-html-to-png-flow.png "fluxo de convert html to png")
-
 *Texto alternativo da imagem: diagrama ilustrando como converter html to png usando um processo em lote Java.*
 
 ## Respostas rápidas

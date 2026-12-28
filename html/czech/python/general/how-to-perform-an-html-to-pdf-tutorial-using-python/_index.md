@@ -115,8 +115,6 @@ Success: PDF generated at /full/path/YOUR_DIRECTORY/output.pdf
 
 Otevřete `output.pdf` v libovolném PDF prohlížeči. Dokument by měl vypadat identicky jako původní HTML stránka, včetně fontů, obrázků a základního CSS stylování.
 
-![Náhled vygenerovaného PDF](https://example.com/images/pdf-preview.png "Snímek obrazovky vygenerovaného PDF z HTML pomocí Pythonu"){: .center-image alt="Snímek obrazovky PDF vygenerovaného z HTML souboru pomocí Pythonu"}
-
 ## Krok 4: Přizpůsobení konverze (volitelné)
 
 Základní **html to pdf tutorial** pokrývá jednosměrnou konverzi, ale reálné scénáře často vyžadují úpravy:

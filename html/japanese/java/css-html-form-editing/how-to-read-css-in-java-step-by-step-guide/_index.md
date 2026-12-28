@@ -58,8 +58,6 @@ Now, let’s dive in.
 
 さあ、始めましょう。
 
-![CSS読み取りスクリーンショット](https://example.com/placeholder.png "JavaでCSSを読む例")
-
 ## JavaでCSS値を読む方法
 
 ### Step 1 – Load the HTML Document (load html document java)

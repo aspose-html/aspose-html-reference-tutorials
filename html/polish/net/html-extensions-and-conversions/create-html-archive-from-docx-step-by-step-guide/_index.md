@@ -177,8 +177,6 @@ styles.css   (auto‑generated stylesheet)
 
 Otwórz `document.html` w dowolnej przeglądarce, a zobaczysz wierną wizualną replikę `input.docx`. Brak brakujących obrazów, brak zepsutych linków – archiwum jest naprawdę samodzielne.
 
-![Diagram ilustrujący przepływ od DOCX do archiwum HTML do pliku ZIP](https://example.com/diagram-create-html-archive-from-docx.png "Diagram przepływu tworzenia archiwum HTML z DOCX")
-
 *Tekst alternatywny obrazu: "Diagram ilustrujący, jak utworzyć archiwum HTML z DOCX i wygenerować plik ZIP z dokumentu Word."*
 
 ---

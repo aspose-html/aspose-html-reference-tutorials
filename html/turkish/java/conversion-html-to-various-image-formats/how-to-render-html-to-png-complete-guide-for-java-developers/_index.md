@@ -150,8 +150,6 @@ public class JsExecution {
 
 Programı çalıştırmak, aşağıdaki gibi bir PNG üretecektir:
 
-![HTML render örnek ekran görüntüsü](https://example.com/assets/render-html-example.png "HTML render ekran görüntüsü")
-
 *Görsel alt metni: “HTML render örnek ekran görüntüsü”* – anahtar kelimenin alt özniteliğinde yer aldığını, görüntüler için SEO'yu sağladığını unutmayın.
 
 ## Yaygın Varyasyonlar ve Kenar Durumları

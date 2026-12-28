@@ -60,8 +60,6 @@ V tomto tutoriálu si projdeme načtení HTML souboru v Pythonu, parsování HTM
 
 Nejsou potřeba žádné externí služby – jen standardní knihovna a populární balíček **BeautifulSoup**.
 
-![Snímek obrazovky ukazující Python skript extrahující ikony – jak extrahovat ikony](https://example.com/images/extract-icons-python.png "jak extrahovat ikony")
-
 *Text alternativy obrázku: "jak extrahovat ikony pomocí Python skriptu"*
 
 ## Požadavky

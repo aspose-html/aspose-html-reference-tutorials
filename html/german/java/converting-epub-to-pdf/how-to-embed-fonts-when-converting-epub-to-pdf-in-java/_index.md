@@ -208,8 +208,6 @@ Nächste Schritte? Probieren Sie verschiedene Seitenformate wie **A4** oder eine
 
 Viel Spaß beim Programmieren, und möge Ihr PDF immer genau so aussehen, wie Sie es beabsichtigt haben! 
 
-![Wie man Schriftarten bei der PDF-Konvertierung einbettet](https://example.com/images/embed-fonts.png "Wie man Schriftarten bei der PDF-Konvertierung einbettet")
-
 ---
 
 **Zuletzt aktualisiert:** 2026-04-12  

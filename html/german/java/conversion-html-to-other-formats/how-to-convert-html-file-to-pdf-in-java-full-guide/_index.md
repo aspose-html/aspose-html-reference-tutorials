@@ -86,8 +86,6 @@ Keine externen Dienste, keine Headless‑Browser – nur reiner Java‑Code, den
 
 Das war's. Wenn Sie diese drei Punkte haben, können Sie loslegen.
 
-![Diagramm, das zeigt, wie man HTML-Datei in PDF in Java konvertiert](https://example.com/images/convert-html-to-pdf-java.png "Wie man HTML-Datei in PDF in Java konvertiert")
-
 *Bildbeschreibung: Diagramm, das zeigt, wie man HTML-Datei in PDF in Java konvertiert*
 
 ---

@@ -73,8 +73,6 @@ Bu öğreticide, **toplu dönüştürmenin nasıl yapılacağını** anlatan, sa
 
 ---
 
-![Diagram showing the flow from HTML folder → Java batch converter → PNG output folder (convert html to png)](https://example.com/convert-html-to-png-flow.png "convert html to png flow")
-
 *Görsel alt metni: Java toplu işlemi kullanarak html'yi png'ye nasıl dönüştüreceğinizi gösteren diyagram.*
 
 ## Hızlı Yanıtlar

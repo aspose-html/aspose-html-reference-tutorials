@@ -171,8 +171,6 @@ class Program
 
 **Verwachte output:** Een bestand genaamd `output.pdf` naast `input.html`. Open het, en je ziet een getrouwe PDF‑weergave van de originele pagina, inclusief eventuele door JavaScript gegenereerde inhoud.
 
-![HTML naar PDF tutorial uitvoer voorbeeld](https://example.com/preview.png "HTML naar PDF tutorial – gerenderd PDF‑resultaat")
-
 *Afbeeldings‑alt‑tekst:* **html to pdf tutorial** voorbeeld dat de gerenderde PDF‑pagina toont.
 
 ## Conclusie  

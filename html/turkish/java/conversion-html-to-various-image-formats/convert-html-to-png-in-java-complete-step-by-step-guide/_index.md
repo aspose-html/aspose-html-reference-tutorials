@@ -207,5 +207,3 @@ Aspose.HTML kullanarak Java'da **HTML'yi PNG'ye dönüştürmek** için ihtiyac�
 Sonraki adımda, aynı kütüphaneyi kullanarak `ImageConversionOptions`'ın `setFormat` özelliğini değiştirerek **web sayfasını görüntüye render** etme (JPEG, BMP vb.) ya da PDF üretimine geçiş yapabilirsiniz. Her iki durumda da Java'da programatik görüntü render'ı için sağlam bir temele sahipsiniz.
 
 Kodlamanın tadını çıkarın ve denemeler yapmaktan çekinmeyin—bazen en iyi sonuçlar sandbox boyutlarını veya DPI ayarını ince ayar yapmaktan çıkar. Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın; yardımcı olmaktan memnuniyet duyarım! 
-
-![html'yi png'ye dönüştürme örneği](https://example.com/placeholder-image.png "html'yi png'ye dönüştürme sonucu")

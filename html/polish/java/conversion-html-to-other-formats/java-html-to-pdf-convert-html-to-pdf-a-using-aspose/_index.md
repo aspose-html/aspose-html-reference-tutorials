@@ -188,8 +188,6 @@ Jeśli zobaczysz `false`, sprawdź konsolę pod kątem brakujących czcionek lub
 
 ## Przegląd wizualny
 
-![schemat konwersji java html to pdf](https://example.com/java-html-to-pdf-flow.png "diagram konwersji java html to pdf")
-
 Powyższy diagram podsumowuje pipeline: **java html to pdf** → skonfiguruj `PdfSaveOptions` → uruchom `Converter` → opcjonalna walidacja.
 
 ## Podsumowanie

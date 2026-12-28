@@ -67,8 +67,6 @@ url: /el/python/general/convert-html-to-markdown-python-complete-step-by-step-gu
 
 Αυτό είναι όλο. Χωρίς επιπλέον πακέτα pip, χωρίς περίπλοκες επιλογές γραμμής εντολών. Ας ξεκινήσουμε.
 
-![παράδειγμα μετατροπής html σε markdown python](https://example.com/image.png "παράδειγμα μετατροπής html σε markdown python")
-
 ## μετατροπή html σε markdown python – Ρύθμιση Περιβάλλοντος
 
 Πρώτο πράγμα: εγκαταστήστε το πακέτο Aspose.HTML. Ανοίξτε ένα τερματικό και τρέξτε:

@@ -184,8 +184,6 @@ for (int i = 1; i <= totalPages; i++) {
 
 執行程式後，你應該會看到一個與 EPUB 首頁相同的 PNG 檔案。使用任何影像檢視器開啟它——Windows Photos、macOS Preview，或甚至是網頁瀏覽器。尺寸會符合 EPUB CSS 中定義的視口大小，若之後執行 OCR 步驟，文字亦應可被選取。
 
-![convert epub to png 範例輸出](https://example.com/images/epub-page1.png "convert epub to png 範例輸出")
-
 *Alt text:* **convert epub to png** 範例輸出，顯示渲染後的電子書頁面。
 
 ---

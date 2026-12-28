@@ -225,8 +225,6 @@ Was kommt als Nächstes? Versuchen Sie, die Funktion zu erweitern, um Strich‑F
 
 Fühlen Sie sich frei zu experimentieren, Ihre Erkenntnisse zu teilen oder Fragen in den Kommentaren zu stellen. Viel Spaß beim Coden und genießen Sie die farbenfrohe Welt der programmatischen SVG‑Manipulation! 
 
-![Beispiel für SVG mit Python bearbeiten](https://example.com/placeholder-image.png "Beispiel für SVG mit Python bearbeiten")
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.

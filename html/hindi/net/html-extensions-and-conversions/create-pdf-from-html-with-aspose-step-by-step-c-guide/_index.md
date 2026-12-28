@@ -144,8 +144,6 @@ Console.WriteLine($"PDF successfully created at: {outputPath}");
 
 ### Expected Output
 
-![HTML से PDF बनाने का उदाहरण आउटपुट](https://example.com/images/pdf-output.png "HTML से PDF बनाने का उदाहरण आउटपुट")
-
 *स्क्रीनशॉट में जनरेट किया गया PDF दिखाया गया है, जिसमें “Hello, Aspose!” हेडिंग टेक्स्ट हिन्टिंग के कारण तेज़ी से रेंडर हुई है।*
 
 ---

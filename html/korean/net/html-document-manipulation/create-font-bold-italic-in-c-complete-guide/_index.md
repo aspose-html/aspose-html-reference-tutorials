@@ -169,8 +169,6 @@ class Program
 
 예제를 자유롭게 수정하고, 더 큰 웹 생성 파이프라인에 통합하거나, 댓글에 여러분만의 팁을 공유해 주세요. 즐거운 코딩 되세요! 
 
-![Screenshot showing the bold‑italic Arial text created by the tutorial – create font bold italic example](https://example.com/images/create-font-bold-italic.png "create font bold italic example")
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.

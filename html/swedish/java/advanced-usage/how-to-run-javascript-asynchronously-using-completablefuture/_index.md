@@ -149,7 +149,6 @@ Nu fäster vi en callback med `thenAccept` för att skriva ut resultatet, och vi
 > **Varför vi anropar `get()`:** I en riktig applikation skulle du sannolikt fortsätta bearbeta någon annanstans. Här blockerar vi för att hålla exemplet självständigt.
 
 ## Visuell översikt
-![Diagram showing how to run JavaScript asynchronously with CompletableFuture](https://example.com/diagram.png "How to Run JavaScript – Async Flow")
 
 [Diagram showing how to run JavaScript asynchronously with CompletableFuture](https://example.com/diagram.png "How to Run JavaScript – Async Flow")
 

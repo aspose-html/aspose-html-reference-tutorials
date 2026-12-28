@@ -209,5 +209,3 @@ Programı çalıştırın (`dotnet run`), ardından `C:\Temp\Images\output.png` 
 Boyutları istediğiniz gibi ayarlamaktan, farklı HTML snippet'leri denemekten veya bu snippet'i anlık PNG önizlemeleri sunan bir web API'sine entegre etmekten çekinmeyin. **HTML'yi programlı olarak nasıl render'layacağınızı** bildiğinizde sınır yoktur.
 
 ---
-
-![HTML'yi PNG olarak render etme örneği](https://example.com/placeholder.png "HTML'yi PNG olarak render etme – örnek çıktı")

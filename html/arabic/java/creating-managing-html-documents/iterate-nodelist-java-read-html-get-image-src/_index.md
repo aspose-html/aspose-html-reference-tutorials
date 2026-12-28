@@ -47,8 +47,6 @@ url: /ar/java/creating-managing-html-documents/iterate-nodelist-java-read-html-g
 
 هذا كل شيء. لا محولات إضافية، لا Selenium، فقط Java عادي و Aspose.HTML.
 
-![مثال على iterate nodelist java](https://example.com/iterate-nodelist-java.png "مثال على iterate nodelist java")
-
 *نص بديل للصورة: مثال على iterate nodelist java*
 
 ## الخطوة 1: تحميل مستند HTML في Java – فتح الملف بأمان

@@ -115,8 +115,6 @@ Akhirnya kami mendemonstrasikan **set innerHTML JavaScript** dengan mengeksekusi
 
 ---
 
-![evaluate javascript in java example](https://example.com/images/eval-js-in-java.png)
-
 *Teks alt gambar: contoh evaluasi javascript di java – menampilkan konsol Java yang mencetak hasil*
 
 ## Variasi Umum & Kasus Tepi

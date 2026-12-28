@@ -49,8 +49,6 @@ url: /hi/java/css-html-form-editing/how-to-read-css-in-java-step-by-step-guide/
 
 अब, चलिए शुरू करते हैं।
 
-![CSS पढ़ने का स्क्रीनशॉट](https://example.com/placeholder.png "जावा में CSS पढ़ने का उदाहरण")
-
 ## जावा में CSS मान पढ़ना
 
 ### चरण 1 – HTML दस्तावेज़ लोड करें (load html document java)

@@ -240,5 +240,3 @@ Kami telah membahas **cara mengompres HTML** di C# dari awal hingga akhir: memua
 Langkah selanjutnya? Coba kompres beberapa halaman menjadi satu arsip, atau hasilkan PDF alih‑alih PNG menggunakan opsi rendering PDF perpustakaan. Anda juga dapat mengeksplorasi enkripsi ZIP atau menambahkan file manifest untuk versioning.
 
 Selamat coding, dan nikmati kemudahan mengemas konten web dengan C#!
-
-![Diagram yang menunjukkan alur mulai dari memuat HTML, menerapkan custom handler, mengompres, dan merender ke PNG](https://example.com/placeholder.png "diagram contoh cara mengompres html")

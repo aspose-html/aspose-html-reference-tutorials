@@ -153,5 +153,3 @@ for (String url : urls) {
 ぜひ試してみてください。DPI を変更して印刷品質のアセットを作ったり、ファイルサイズが重要な場合は PNG を JPEG に置き換えたり、CI パイプラインに組み込んで UI 回帰テストを自動化したりできます。
 
 **他の環境での html 変換** や認証に関する質問があれば、下のコメント欄にどうぞ。 happy coding!
-
-![ウェブページのスクリーンショットを Aspose HTML Java で取得する方法](https://example.com/assets/screenshot-demo.png "ウェブページのスクリーンショットを Aspose HTML Java で取得する方法")

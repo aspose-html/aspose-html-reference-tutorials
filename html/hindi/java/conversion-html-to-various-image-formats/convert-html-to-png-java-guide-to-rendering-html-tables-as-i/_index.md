@@ -173,8 +173,6 @@ public class JsDomManipulation {
 
 जब आप `table.png` खोलेंगे, तो आपको कुछ इस तरह दिखना चाहिए:
 
-![convert html to png example output](https://example.com/assets/table.png "convert html to png – rendered table")
-
 छवि में 5‑पंक्तियों वाली तालिका दिखेगी जिसमें “Row 1 – Odd” … “Row 5 – Odd” पैटर्न होगा, पतले बॉर्डर और पैडिंग के साथ स्टाइल किया हुआ।
 
 ## Common pitfalls and how to avoid them

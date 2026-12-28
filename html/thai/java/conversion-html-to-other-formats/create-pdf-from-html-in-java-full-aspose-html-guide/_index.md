@@ -222,8 +222,6 @@ pdfOptions.setPdfStandard(PdfStandard.PDF_A_1B);
 
 ด้านล่างเป็นแผนภาพง่าย ๆ ที่สรุปกระบวนการจากไฟล์ HTML ไปยังไฟล์ PDF ด้วย Aspose.HTML
 
-![แผนภาพแสดงกระบวนการสร้าง pdf จาก html](https://example.com/images/html-to-pdf-flow.png "แผนภาพแสดงกระบวนการสร้าง pdf จาก html")
-
 *ข้อความแทนภาพ:* **แผนภาพแสดงกระบวนการสร้าง pdf จาก html** – แสดงขั้นตอนการอ่าน HTML, ประมวลผลทรัพยากร, และเขียน PDF
 
 ## การทดสอบผลลัพธ์

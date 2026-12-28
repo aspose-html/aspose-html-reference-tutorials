@@ -226,5 +226,3 @@ namespace FontStyleDemo
 이 **텍스트 포맷팅 튜토리얼**이 도움이 되었다면 댓글을 남기거나 직접 변형한 예제를 공유해 주세요. 즐거운 코딩 되시고, UI가 언제나 원하는 대로 보이길 바랍니다!
 
 ---
-
-![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png

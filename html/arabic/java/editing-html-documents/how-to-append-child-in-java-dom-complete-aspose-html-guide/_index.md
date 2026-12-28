@@ -162,8 +162,6 @@ public class DomManipulationTutorial {
 
 ## نظرة بصرية عامة
 
-![how to append child example](https://example.com/append-child-diagram.png "Diagram showing how a new div is appended to the body and replaces an old element"){: alt="مثال على كيفية إلحاق عنصر فرعي"}
-
 الرسم التوضيحي أعلاه يربط كل جزء من الشيفرة بشجرة DOM الناتجة، مما يسهل رؤية أين تُدرج العقد، أو تُستبدل، أو تُزال.
 
 ## أسئلة شائعة وحالات حافة

@@ -150,8 +150,6 @@ using (var zipHandler = new ZipHandler(zipFileStream))
 - `sample.html`（メイン ドキュメント）
 - 参照されているすべての画像、CSS、JavaScript など、フォルダー階層を保持したまま
 
-![HTML を ZIP にする例](https://example.com/placeholder.png "HTML を ZIP にする例")
-
 *上の画像は生成された ZIP 内のフォルダー構造を示しています。*
 
 ---

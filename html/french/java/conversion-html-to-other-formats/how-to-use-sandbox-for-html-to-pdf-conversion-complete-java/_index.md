@@ -154,8 +154,6 @@ Remplacez `YOUR_DIRECTORY` par le chemin absolu ou relatif où se trouve votre H
 
 Après l’exécution du programme, vous trouverez `responsive.pdf` dans le dossier `output`. Ouvrez‑le avec n’importe quel lecteur PDF et vous devriez voir la mise en page exacte de `responsive.html` telle qu’elle a été rendue sur un écran virtuel 1280 × 800 avec un facteur DPI élevé de 2.0. Toutes les images, polices et requêtes CSS media doivent respecter la **taille du viewport définie** et le **user‑agent personnalisé** que nous avons spécifiés plus haut.
 
-![how to use sandbox example diagram](https://example.com/images/sandbox-diagram.png "how to use sandbox")
-
 *Texte alternatif de l’image :* comment utiliser le bac à sable – diagramme du flux de travail du bac à sable
 
 ## Étape 5 – Exemple complet fonctionnel

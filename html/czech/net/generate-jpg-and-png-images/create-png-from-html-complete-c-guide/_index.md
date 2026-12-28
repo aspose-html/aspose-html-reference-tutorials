@@ -166,8 +166,6 @@ A: Vzdálená písma se stáhnou automaticky, pokud máte přístup k internetu.
 
 ---
 
-![Diagram znázorňující tok od HTML souboru → Aspose.HTML renderovací engine → PNG výstup](https://example.com/placeholder.png "Diagram pracovního postupu Vytvoření PNG z HTML")
-
 *Text alternativního obrázku:* **Diagram pracovního postupu Vytvoření PNG z HTML**
 
 ---

@@ -171,8 +171,6 @@ for html_file in source_dir.glob("*.html"):
 
 ## 圖片：How to Use Converter 圖解
 
-![how to use converter 範例圖](https://example.com/images/how-to-use-converter.png "how to use converter")
-
 *Alt text:* **how to use converter** – 從載入 HTML 到儲存 PDF 的視覺流程。
 
 ## 常見問題解答

@@ -223,8 +223,6 @@ Những tinh chỉnh này cho thấy tại sao **convert html to pdf** không ch
 
 Dưới đây là một sơ đồ đơn giản tóm tắt luồng từ tệp HTML đến tệp PDF bằng Aspose.HTML.
 
-![Diagram showing create pdf from html flow](https://example.com/images/html-to-pdf-flow.png "Diagram showing create pdf from html flow")
-
 *Văn bản thay thế hình ảnh:* **Diagram showing create pdf from html flow** – mô tả các bước đọc HTML, xử lý tài nguyên và ghi PDF.
 
 ## Kiểm tra kết quả

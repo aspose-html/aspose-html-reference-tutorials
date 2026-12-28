@@ -130,8 +130,6 @@ using (Bitmap bitmapImage = document.RenderToBitmap(renderingOptions))
 
 After running the program (`dotnet run`), you should see a file named **hello.png** in the project folder. Opening it will display a white canvas with a large “Hello, world!” heading rendered in Arial 24 pt.
 
-![Diagram showing HTML to image conversion flow](https://example.com/diagram.png "HTML to Image Conversion Flow"){: alt="Diagram showing HTML to image conversion flow"}
-
 *(Image alt text includes the primary keyword for SEO.)*
 
 ## Step 5: Verify the Output and Handle Common Edge Cases

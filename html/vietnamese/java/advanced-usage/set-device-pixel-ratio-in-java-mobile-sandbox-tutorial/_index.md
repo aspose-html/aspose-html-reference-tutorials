@@ -217,8 +217,6 @@ A: Mỗi thể hiện `Sandbox` là cô lập, nhưng bạn nên tránh chia s�
 
 ## Tổng quan trực quan
 
-![Sơ đồ hiển thị thiết lập tỷ lệ pixel thiết bị trong sandbox di động](https://example.com/images/sandbox-diagram.png "sơ đồ thiết lập tỷ lệ pixel thiết bị")
-
 [Sơ đồ hiển thị thiết lập tỷ lệ pixel thiết bị trong sandbox di động](https://example.com/images/sandbox-diagram.png "sơ đồ thiết lập tỷ lệ pixel thiết bị")
 
 *Hình minh họa trên mô tả luồng từ việc cấu hình `SandboxOptions` (bao gồm **thiết lập chiều rộng và chiều cao màn hình** và **thiết lập tỷ lệ pixel thiết bị**) đến việc tải URL và trích xuất tiêu đề.*

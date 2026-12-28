@@ -101,8 +101,6 @@ First, create a minimal HTML file that will host the async function. You don’t
 
 Save this file somewhere reachable, e.g., `C:/temp/async-page.html`. The path will be used in the Java code.
 
-![fetch api data example](https://example.com/fetch-api-data.png "fetch api data example")
-
 *Image alt text: fetch api data example showing a console output of GitHub stars.*
 
 ## Step 2: Load the HTML Document in Java

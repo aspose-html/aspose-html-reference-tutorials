@@ -226,8 +226,6 @@ Hemos cubierto **cómo limitar recursos** cuando **conviertes html a pdf** con A
 
 ¿Tienes una página HTML complicada que sigue comportándose mal? Deja un comentario abajo y lo solucionaremos juntos. ¡Feliz conversión!
 
-![Diagrama que ilustra cómo limitar recursos durante la conversión de Aspose HTML a PDF](https://example.com/limit-resources-diagram.png "cómo limitar recursos")
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

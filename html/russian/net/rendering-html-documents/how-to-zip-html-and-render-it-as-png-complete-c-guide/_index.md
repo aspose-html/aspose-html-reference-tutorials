@@ -172,8 +172,6 @@ htmlDoc.Save("YOUR_DIRECTORY/styled_output.png", imageOptions);
 | `styled_output.zip` | Содержит `index.html` и любые встроенные ресурсы (в этом простом примере их нет). |
 | `styled_output.png` | PNG 800 × 600 с абзацем, оформленным жирным подчёркиванием. |
 
-![пример вывода zip html](https://example.com/images/styled_output.png "пример вывода zip html")
-
 *Текст alt изображения*: **пример вывода zip html**
 
 ## Шаг 6: Завершение дружеским сообщением в консоли

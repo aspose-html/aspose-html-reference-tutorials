@@ -263,8 +263,6 @@ Each of these builds on the same core principle we explored: configure `PdfSaveO
 
 Got questions or a tricky scenario? Drop a comment, and happy coding! 
 
-![Diagramme illustrant le flux de conversion html en pdf avec Aspose.HTML](https://example.com/convert-html-to-pdf-diagram.png "flux de conversion html en pdf")
-
 ## Tutoriels associés
 
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)

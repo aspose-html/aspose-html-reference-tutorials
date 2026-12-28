@@ -262,8 +262,6 @@ element = soup.find(class_="my-class")   # note the trailing underscore
 
 특별히 공유하고 싶은 팁이 있나요? 아래 댓글에 남겨 주세요. 즐거운 코딩 되세요!  
 
-![Python script that finds an element by id and changes the HTML title](https://example.com/images/find-element-by-id.png "Python script finding element by id and changing HTML title")
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예시와 단계별 설명을 포함하고 있어, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.

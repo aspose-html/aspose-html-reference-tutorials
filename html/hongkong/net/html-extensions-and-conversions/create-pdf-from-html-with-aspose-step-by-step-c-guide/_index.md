@@ -142,8 +142,6 @@ Console.WriteLine($"PDF successfully created at: {outputPath}");
 
 ### 預期輸出
 
-![create pdf from html example output](https://example.com/images/pdf-output.png "create pdf from html example output")
-
 *此截圖顯示產生的 PDF，標題「Hello, Aspose!」因文字提示而呈現銳利。*
 
 ---

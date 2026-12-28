@@ -50,8 +50,6 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 Đó là tất cả. Không cần bộ phân tích phụ, không cần Selenium, chỉ cần Java thuần và Aspose.HTML.
 
-![iterate nodelist java example](https://example.com/iterate-nodelist-java.png "iterate nodelist java example")
-
 *Văn bản thay thế hình ảnh: ví dụ iterate nodelist java*
 
 ## Bước 1: Tải tài liệu HTML Java – Mở tệp một cách an toàn

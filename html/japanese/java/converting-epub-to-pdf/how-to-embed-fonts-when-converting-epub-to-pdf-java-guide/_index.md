@@ -179,8 +179,6 @@ public class ConvertEpubToPdf {
 
 ## ビジュアルサマリー
 
-![Diagram illustrating how to embed fonts during EPUB to PDF conversion](https://example.com/diagram-embed-fonts.png "How to embed fonts")
-
 *上の画像はフローを示しています：EPUB → HTMLDocument → PdfSaveOptions（フォント埋め込み＋余白） → Converter → PDF。*
 
 ---

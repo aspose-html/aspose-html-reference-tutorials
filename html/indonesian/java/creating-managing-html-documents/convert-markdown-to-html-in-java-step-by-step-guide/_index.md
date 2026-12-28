@@ -236,5 +236,3 @@ Kami telah membahas semua yang Anda perlukan untuk **convert markdown to html** 
 Siap untuk tantangan berikutnya? Coba rangkaikan konversi ini dengan pengekspor PDF, atau bangun generator situs statis kecil yang membaca folder berisi file Markdown dan menghasilkan situs HTML siap terbit. Tidak ada batasan—selamat coding!
 
 --- 
-
-![Diagram showing the flow from a Markdown file through Aspose.HTML to an HTML file – convert markdown to html process](https://example.com/convert-markdown-to-html-diagram.png "convert markdown to html diagram")

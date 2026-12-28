@@ -302,7 +302,6 @@ Próbáld ki, kísérletezz a saját markdown variációiddal, és hagyd, hogy a
 
 *Boldog kódolást!*
 
-![hogyan generáljunk pdf példát](https://example.com/images/pdf-generation-diagram.png "Diagram a markdown → HTML → PDF folyamatról")
 [hogyan generáljunk pdf példát](https://example.com/images/pdf-generation-diagram.png "Diagram a markdown → HTML → PDF folyamatról")
 
 ## Gyakran feltett kérdések

@@ -199,8 +199,6 @@ Aspose.HTML ger dig ett fullständigt DOM likt webbläsare, vilket är kraftfull
 
 ## Visuell översikt
 
-![change h1 text example](https://example.com/images/change-h1-text.png "Diagram showing before/after of h1 text in MHTML")
-
 *Image alt text: change h1 text example* – den här bilden visar rubriken före och efter att Java‑koden har körts.
 
 ## Avslutning

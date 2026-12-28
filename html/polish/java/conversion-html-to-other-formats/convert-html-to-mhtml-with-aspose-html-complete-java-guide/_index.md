@@ -138,8 +138,6 @@ public class HtmlToMhtml {
 
 > **Oczekiwany wynik:** Po uruchomieniu programu znajdziesz `sample.mhtml` w folderze `output`. Otworzenie go w przeglądarce (Chrome, Edge lub Firefox) powinno wyświetlić oryginalną stronę dokładnie tak, jak wyglądała po zapisaniu HTML.
 
-![przykładowy diagram konwersji html do mhtml](https://example.com/convert-html-to-mhtml-diagram.png "Diagram pokazujący przepływ od pliku HTML do wyjścia MHTML")
-
 ## Jak konwertować HTML – przygotowanie środowiska
 
 Jeśli zastanawiasz się **jak konwertować HTML** w środowiskach innych niż prosta aplikacja Java, obowiązują te same zasady:

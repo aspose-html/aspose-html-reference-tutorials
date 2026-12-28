@@ -139,8 +139,6 @@ public class HtmlToMhtml {
 
 > **Verwachte output:** Na het uitvoeren van het programma vind je `sample.mhtml` in de `output`‑map. Het openen in een browser (Chrome, Edge of Firefox) zou de originele pagina exact moeten weergeven zoals deze eruitzag toen je de HTML opsloeg.
 
-![voorbeeld diagram HTML naar MHTML conversie](https://example.com/convert-html-to-mhtml-diagram.png "Diagram dat de stroom van HTML‑bestand naar MHTML‑output toont")
-
 ---
 
 ## Hoe HTML te converteren – Je omgeving voorbereiden

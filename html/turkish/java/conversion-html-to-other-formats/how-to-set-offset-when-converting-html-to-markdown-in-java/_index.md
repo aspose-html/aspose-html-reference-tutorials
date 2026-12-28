@@ -46,8 +46,6 @@ Eğer bunlara sahipseniz harika—devam edelim. Yoksa, `pom.xml` dosyanıza aşa
 
 > **İpucu:** Aspose ücretsiz deneme lisansı sunar; daha sonra ticari anahtarı kodu değiştirmeden değiştirebilirsiniz.
 
-![HTML'den Markdown'e dönüşümde ofset nasıl ayarlanır](https://example.com/placeholder-image.png "ofset nasıl ayarlanır")
-
 ## Dönüştürme Sürecinde Ofset Nasıl Ayarlanır
 
 Başlık seviyelerini kontrol ettiğiniz **ana** yer `MarkdownSaveOptions` nesnesidir. `setHeadingLevelOffset(int)` metodu, her başlığı belirli bir miktarda yukarı ya da aşağı kaydırmanıza olanak tanır. Tüm `<h1>` etiketlerinin Markdown'da `##` olmasını mı istiyorsunuz? Ofset olarak `1` geçirin.

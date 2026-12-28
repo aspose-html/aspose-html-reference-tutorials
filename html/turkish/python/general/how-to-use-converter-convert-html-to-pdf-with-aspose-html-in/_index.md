@@ -173,8 +173,6 @@ for html_file in source_dir.glob("*.html"):
 
 ## Görsel: Dönüştürücüyü Kullanma Diyagramı
 
-![how to use converter example diagram](https://example.com/images/how-to-use-converter.png "how to use converter")
-
 *Alt metin:* **how to use converter** – HTML yüklemeden PDF kaydetmeye kadar görsel akış.
 
 ## Sık Sorulan Sorular

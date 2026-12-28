@@ -69,8 +69,6 @@ url: /ar/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-web
 
 هذا كل شيء. لا خدمات إضافية، لا متصفحات بدون رأس، مجرد كود .NET نقي.
 
-![Custom resource handler saving rendered resources](https://example.com/assets/custom-resource-handler.png "custom resource handler")
-
 ## الخطوة 1: بناء **Custom Resource Handler**
 
 أول شيء تحتاجه هو فئة ترث من `ResourceHandler`. هنا يحدث السحر: كل صورة، ملف CSS، أو خط يطلبه العارض يمر عبر المعالج الخاص بك، وتقرر أين تكتبها.

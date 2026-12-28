@@ -163,8 +163,6 @@ Si los recuentos son cero, verifica nuevamente la sintaxis de tu selector y el c
 
 ## Bonus: Vista general visual (Imagen)
 
-![diagrama de cómo consultar html mostrando carga → selector CSS → extracción XPath](https://example.com/images/query-html-diagram.png "diagrama de cómo consultar html")
-
 *El texto alternativo incluye la palabra clave principal, cumpliendo con SEO para imágenes.*
 
 ## Conclusión

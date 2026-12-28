@@ -148,8 +148,6 @@ print(f"✅ PDF created at: {output_path}")
 * 画像が `pdf_resources` フォルダーから正しく読み込まれ、表示される
 * 元の HTML ページと同一レイアウト（余白、ヘッダー、フッターを含む）
 
-![HTML を PDF に変換した結果例](https://example.com/images/pdf-screenshot.png "Python で HTML を PDF に変換した結果")
-
 *Alt text:* *HTML を PDF に変換した結果例* – PDF 出力が元の HTML と並んで表示されています。
 
 ---

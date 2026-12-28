@@ -39,8 +39,6 @@ Neste guia vamos percorrer uma solução completa, de ponta a ponta, que usa Asp
 
 Sem serviços externos, sem I/O de arquivos, apenas código C# puro que você pode inserir em qualquer projeto console ou ASP.NET.
 
-![Create HTML from string example](https://example.com/create-html-from-string.png "Create HTML from string example")
-
 *Texto alternativo da imagem: Exemplo de criar HTML a partir de string mostrando trecho de código e saída no console.*
 
 ## Pré‑requisitos

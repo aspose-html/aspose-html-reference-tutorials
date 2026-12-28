@@ -198,8 +198,6 @@ Exécuter ce code sous Java 17 avec Aspose HTML 23.12 affiche les valeurs 
 
 ## Diagramme – Vue d’ensemble visuelle
 
-![Diagram showing get computed css process in Java](https://example.com/diagram-get-computed-css.png "Diagram showing get computed css process in Java")
-
 *L’image illustre le flux depuis le chargement d’une chaîne HTML jusqu’à l’extraction des valeurs CSS calculées.*
 
 ## Conclusion

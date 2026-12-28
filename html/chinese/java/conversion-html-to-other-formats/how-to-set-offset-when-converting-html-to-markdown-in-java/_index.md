@@ -45,8 +45,6 @@ url: /zh/java/conversion-html-to-other-formats/how-to-set-offset-when-converting
 
 > **专业提示：** Aspose 提供免费试用许可证；你可以在以后替换商业密钥，而无需更改任何代码。
 
-![在 HTML 转换为 Markdown 时如何设置偏移量](https://example.com/placeholder-image.png "如何设置偏移")
-
 ## 在转换过程中设置偏移量
 
 控制标题级别的 **主要** 位置是 `MarkdownSaveOptions` 对象。其 `setHeadingLevelOffset(int)` 方法允许你将每个标题上移或下移一定的量。想让所有 `<h1>` 标签在 Markdown 中变为 `##` 吗？将 `1` 作为偏移量传入即可。

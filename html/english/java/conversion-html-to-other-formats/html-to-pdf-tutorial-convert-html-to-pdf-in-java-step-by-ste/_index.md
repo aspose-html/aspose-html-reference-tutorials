@@ -72,8 +72,6 @@ By the end you’ll be able to answer “how to convert html” in any Java proj
 
 That’s it. No Docker, no headless Chrome, no PDF‑box gymnastics.
 
-![Screenshot of the generated PDF from the html to pdf tutorial](https://example.com/assets/html-to-pdf-result.png "html to pdf tutorial result preview")
-
 ## Step 1 – Add Aspose.HTML to Your Project
 
 First, tell Maven where to fetch the Aspose libraries. Open your `pom.xml` and insert the following dependency inside the `<dependencies>` block:

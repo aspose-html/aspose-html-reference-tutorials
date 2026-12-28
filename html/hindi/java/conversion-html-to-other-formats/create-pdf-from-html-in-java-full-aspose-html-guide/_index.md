@@ -224,8 +224,6 @@ pdfOptions.setPdfStandard(PdfStandard.PDF_A_1B);
 
 नीचे एक सरल डायग्राम है जो Aspose.HTML का उपयोग करके HTML फ़ाइल से PDF फ़ाइल तक के फ्लो को सारांशित करता है।
 
-![HTML से PDF बनाने की प्रक्रिया दिखाता डायग्राम](https://example.com/images/html-to-pdf-flow.png "HTML से PDF बनाने की प्रक्रिया दिखाता डायग्राम")
-
 *Image alt text:* **HTML से PDF बनाने की प्रक्रिया दिखाता डायग्राम** – यह चरणों को दर्शाता है: HTML पढ़ना, रिसोर्सेज़ प्रोसेस करना, और PDF लिखना।
 
 ## परिणाम का परीक्षण

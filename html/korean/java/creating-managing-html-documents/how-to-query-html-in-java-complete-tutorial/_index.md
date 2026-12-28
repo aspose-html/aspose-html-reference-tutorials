@@ -53,8 +53,6 @@ Aspose.HTML offers a **single, well‑documented API** that supports both CSS se
 - **Count elements java** programmatically.  
 - Tips, pitfalls, and variations for real‑world scenarios.
 
-![HTML 쿼리 예시](https://example.com/images/query-html.png "Java로 HTML을 쿼리하는 방법을 보여주는 스크린샷")
-
 ## HTML 쿼리 방법 – 문서 로드
 
 Before you can ask any questions, you need a document object to interrogate. Aspose.HTML’s `HTMLDocument` class does the heavy lifting.

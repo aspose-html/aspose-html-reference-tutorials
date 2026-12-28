@@ -66,8 +66,6 @@ HTML을 ZIP으로 **저장**해야 하는데 어떤 API를 사용해야 할지 �
 
 ---
 
-![Diagram showing the flow of saving HTML to zip](https://example.com/images/save-html-to-zip-diagram.png "save html to zip example diagram")
-
 ## Save HTML to ZIP – Step‑by‑Step Overview
 
 아래는 전체 흐름을 한눈에 보여주는 고수준 계획입니다. 각 항목은 이후 H2 섹션과 대응됩니다.

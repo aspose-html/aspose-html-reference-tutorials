@@ -113,8 +113,6 @@ Aspose.HTML には JSR‑223（javax.script）契約に従う `ScriptEngine` が
 
 ---
 
-![JavaでJavaScriptを評価する例](https://example.com/images/eval-js-in-java.png)
-
 *画像の代替テキスト: JavaでJavaScriptを評価する例 – Javaコンソールに結果が出力される様子を示す*
 
 ## Common Variations & Edge Cases

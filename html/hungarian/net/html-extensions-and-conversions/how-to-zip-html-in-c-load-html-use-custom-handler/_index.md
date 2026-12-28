@@ -239,5 +239,3 @@ Igen – állítsd be a `renderingOptions.Width` és `renderingOptions.Height` �
 Mi a következő lépés? Próbáld meg több oldalt egy archívumba tömöríteni, vagy PDF‑eket generálni PNG helyett a könyvtár PDF renderelési opcióival. Továbbá felfedezheted a ZIP titkosítását vagy egy manifest fájl hozzáadását a verziókezeléshez.
 
 Boldog kódolást, és élvezd a webtartalom C#‑os csomagolásának egyszerűségét! 
-
-![Diagram showing the flow from loading HTML, applying a custom handler, zipping, and rendering to PNG](https://example.com/placeholder.png "hogyan zip‑eljük a html példadiagram")

@@ -216,5 +216,3 @@ public class HtmlZipController : ControllerBase
 다음 단계가 준비되셨나요? HTML에 CSS와 이미지를 삽입해 보고, 원격 리소스 로딩을 실험하거나, 이 흐름을 Azure Function에 통합해 요청 시 ZIP을 반환하도록 해보세요. 즐거운 코딩 되세요!
 
 --- 
-
-![사용자 정의 리소스 핸들러 워크플로](https://example.com/placeholder-image.png "사용자 정의 리소스 핸들러 워크플로")

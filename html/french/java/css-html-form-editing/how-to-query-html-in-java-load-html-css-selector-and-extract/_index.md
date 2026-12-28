@@ -178,7 +178,6 @@ Si les décomptes sont à zéro, revérifiez la syntaxe de votre sélecteur et l
 
 ## Bonus : Vue d'ensemble visuelle (Image)
 
-![diagramme comment interroger le html montrant le chargement → sélecteur CSS → extraction XPath](https://example.com/images/query-html-diagram.png "diagramme comment interroger le html")
 *Le texte alternatif inclut le mot‑clé principal, satisfaisant le SEO pour les images.*
 
 ---

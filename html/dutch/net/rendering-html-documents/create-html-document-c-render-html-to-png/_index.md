@@ -42,8 +42,6 @@ We strooien ook de andere zoekwoorden door die je misschien gebruikt—**convert
 
 Dat is alles—geen extra services, geen cloud‑API’s, alleen één bibliotheek en een paar regels C#.
 
-![Voorbeeld van HTML-document maken in C#](https://example.com/placeholder.png "voorbeeld van html document c# voorbeeld")
-
 *(Afbeeldings‑alt‑tekst: voorbeeld van html document c# – toont een eenvoudige alinea gerenderd als PNG)*
 
 ## Stap 1 – Maak een HTML‑document in C#

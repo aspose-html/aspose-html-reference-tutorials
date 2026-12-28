@@ -228,8 +228,6 @@ Conversion.convert(htmlPath, pdfPath, options);
 
 ## Visual Overview
 
-![HTMLファイル → ThreadPool → Aspose変換 → PDFファイルの図](https://example.com/diagram.png "HTMLからPDF作成ワークフロー")
-
 *Image alt text:* **HTMLからPDF作成ワークフロー**
 
 ---

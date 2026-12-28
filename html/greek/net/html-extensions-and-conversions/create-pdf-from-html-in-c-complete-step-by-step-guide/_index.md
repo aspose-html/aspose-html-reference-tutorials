@@ -129,8 +129,6 @@ Successfully saved PDF to: C:\MyDocs\Invoice.pdf
 
 ## Οπτική Επισκόπηση
 
-![Διάγραμμα που δείχνει τη ροή δημιουργίας pdf από html – φόρτωση HTML, ρύθμιση rendering, αποθήκευση ως PDF](https://example.com/images/pdf-from-html-workflow.png)
-
 *Alt text:* **διάγραμμα ροής δημιουργίας pdf από html**
 
 ## Συμπεράσματα

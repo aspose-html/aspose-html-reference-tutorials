@@ -162,8 +162,6 @@ public class DomManipulationTutorial {
 
 ## 可视化概览
 
-![如何追加子节点示例](https://example.com/append-child-diagram.png "展示新 div 如何追加到 body 并替换旧元素的示意图"){: alt="如何追加子节点示例"}
-
 上图将每段代码映射到生成的 DOM 树，帮助你直观看出节点的插入、替换或删除位置。
 
 ## 常见问题与边缘情况

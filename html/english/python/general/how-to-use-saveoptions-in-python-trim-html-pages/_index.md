@@ -188,8 +188,6 @@ Run the script, point `INPUT` at any complex HTML file, and you’ll get a leane
 
 Below is a quick diagram that illustrates the flow—from loading the document, through resource handling, to saving the trimmed result.
 
-![how to use saveoptions example](https://example.com/placeholder.png "Diagram showing how to use SaveOptions to trim HTML pages")
-
 *Alt text:* **how to use saveoptions example** – shows the three‑step process of loading, configuring, and saving an HTML document.
 
 ---

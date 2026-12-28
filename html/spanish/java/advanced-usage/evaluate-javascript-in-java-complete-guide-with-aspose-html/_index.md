@@ -114,8 +114,6 @@ Finalmente demostramos **set innerHTML JavaScript** ejecutando un fragmento que 
 
 ---
 
-![ejemplo de evaluar javascript en java](https://example.com/images/eval-js-in-java.png)
-
 *Texto alternativo de la imagen: ejemplo de evaluar javascript en java – muestra una consola Java imprimiendo resultados*
 
 ## Variaciones comunes y casos límite

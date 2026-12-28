@@ -42,8 +42,6 @@ Prasyarat? Hanya JDK terbaru (8 atau lebih baru) dan pustaka Aspose.HTML untuk
 
 ---
 
-![diagram cara mengekstrak html](https://example.com/placeholder.png "contoh cara mengekstrak html")
-
 *Teks alt gambar: contoh cara mengekstrak html yang menunjukkan alur kerja dari memuat hingga menyimpan.*
 
 ## Cara Mengekstrak HTML – Memuat Dokumen

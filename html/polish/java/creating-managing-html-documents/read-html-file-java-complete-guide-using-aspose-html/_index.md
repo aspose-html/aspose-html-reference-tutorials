@@ -246,8 +246,6 @@ Jeśli masz ograniczony budżet, otwarto‑źródłowa biblioteka **JSoup** rów
 
 ## 🎨 Przegląd wizualny
 
-![Odczyt pliku HTML – diagram ekstrakcji DOM](https://example.com/images/read-html-java-diagram.png "Odczyt pliku HTML – diagram krok po kroku")
-
 *Alt text:* **read html file java** diagram pokazujący kroki ładowania, zapytań i wyodrębniania atrybutów.
 
 ## Zakończenie

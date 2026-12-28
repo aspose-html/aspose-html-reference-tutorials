@@ -224,8 +224,6 @@ Aspose.HTML의 렌더링 엔진은 JavaScript를 **실행하지** 않습니다. 
 
 ## Visual Overview
 
-![Diagram illustrating the html to image tutorial workflow – load HTML, configure options, render, and save PNG](https://example.com/placeholder.png "html to image tutorial diagram")
-
 *위 이미지는 이 튜토리얼에서 설명한 전체 프로세스를 한눈에 보여줍니다.*
 
 ## Conclusion

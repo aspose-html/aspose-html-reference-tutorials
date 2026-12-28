@@ -157,8 +157,6 @@ public class ConvertHtmlToPdfWithOptions {
 - ข้อความและภาพคมชัดด้วยการตั้งค่า 300 DPI  
 - ระยะขอบเท่ากันทุกด้าน ทำให้เอกสารดูสะอาดและเป็นมืออาชีพ
 
-![convert html to pdf example output](https://example.com/convert-html-to-pdf.png "convert html to pdf example output")
-
 *ภาพหน้าจอด้านบนแสดงตัวอย่าง PDF ที่สร้างจากโค้ด — สังเกตระยะขอบที่สม่ำเสมอและการเรนเดอร์ที่คมชัด*
 
 ## คำถามทั่วไป & กรณีขอบ

@@ -190,8 +190,6 @@ Voer het script uit, wijs `INPUT` naar elk complex HTML‑bestand, en je krijgt 
 
 Hieronder staat een snel diagram dat de stroom illustreert—van het laden van het document, via resource‑handling, tot het opslaan van het ingekorte resultaat.
 
-![voorbeeld van hoe saveoptions te gebruiken](https://example.com/placeholder.png "Diagram dat laat zien hoe SaveOptions te gebruiken om HTML-pagina's te trimmen")
-
 *Alt‑tekst:* **voorbeeld van hoe saveoptions te gebruiken** – toont het drie‑stappenproces van laden, configureren en opslaan van een HTML‑document.
 
 ---

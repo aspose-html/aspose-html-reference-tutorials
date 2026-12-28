@@ -198,8 +198,6 @@ Sie sehen eine Konsolennachricht, die den Erfolg bestätigt, und das PNG liegt d
 
 ## Erwarteter Ergebnis‑Screenshot
 
-![wie man html rendert Ergebnis](https://example.com/output-screenshot.png "Screenshot der gerenderten PNG‑Datei – wie man html rendert")
-
 *Das obige Bild zeigt ein typisches Ergebnis beim Rendern einer einfachen HTML‑Seite.*
 
 ---

@@ -96,8 +96,6 @@ imageRenderer.Render();
 
 > **ما ستراه:** بعد هذا الاستدعاء، يحتوي `imageRenderer` على تمثيل نقطي للـ HTML. يمكنك فحصه، تعديلّه، أو كتابته مباشرة إلى تدفق (stream).
 
-![create html document c# example](https://example.com/assets/create-html-document-csharp.png "create html document c# example")
-
 *نص alt للصورة يتضمن الكلمة المفتاحية الأساسية لتحسين محركات البحث.*
 
 ## الخطوة 5 – حفظ الصورة المرسومة  

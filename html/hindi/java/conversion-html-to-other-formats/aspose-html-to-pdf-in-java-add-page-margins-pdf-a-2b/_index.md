@@ -188,8 +188,6 @@ public class ConvertHtmlToPdfA {
 
 ---
 
-![aspose html to pdf रूपांतरण उदाहरण](https://example.com/images/aspose-html-to-pdf.png "aspose html to pdf रूपांतरण उदाहरण")
-
 *ऊपर का स्क्रीनशॉट एक नमूना PDF/A‑2b फ़ाइल दिखाता है जो HTML स्रोत से जेनरेट हुई है, जिसमें 20 pt मार्जिन शामिल हैं।*
 
 ---

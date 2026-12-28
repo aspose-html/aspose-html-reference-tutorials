@@ -79,8 +79,6 @@ Ever wondered **how to read CSS** from an HTML file while you’re writing Java 
 
 以上です — 重いブラウザや Selenium は不要で、純粋な Java だけです。
 
-![Java IDE が HTML ファイルをロードしている様子のスクリーンショット – CSS の読み取り方法](https://example.com/images/java-read-css.png "Java の例で CSS を読む方法")
-
 ## JavaでCSSを読む方法 – ステップバイステップ
 
 以下では、プロセスを4つの分かりやすいステップに分けて説明します。各ステップには明確な目的、コードスニペット、そして *なぜ* 重要なのかという短い説明があります。

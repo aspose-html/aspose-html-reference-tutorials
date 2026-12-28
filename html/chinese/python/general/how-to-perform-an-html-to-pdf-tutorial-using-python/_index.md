@@ -112,8 +112,6 @@ Success: PDF generated at /full/path/YOUR_DIRECTORY/output.pdf
 
 使用任意 PDF 查看器打开 `output.pdf`。文档应与原始 HTML 页面完全相同，包括字体、图片和基本的 CSS 样式。
 
-![生成的 PDF 预览](https://example.com/images/pdf-preview.png "使用 Python 从 HTML 生成的 PDF 截图"){: .center-image alt="使用 Python 从 HTML 生成的 PDF 截图"}
-
 ## 步骤 4：自定义转换（可选）
 
 基础的 **html to pdf tutorial** 只涵盖一对一转换，但实际场景常常需要微调：

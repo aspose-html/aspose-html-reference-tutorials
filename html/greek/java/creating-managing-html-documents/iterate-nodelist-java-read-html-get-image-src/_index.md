@@ -49,8 +49,6 @@ url: /el/java/creating-managing-html-documents/iterate-nodelist-java-read-html-g
 
 Αυτό είναι όλο. Χωρίς επιπλέον parsers, χωρίς Selenium, μόνο καθαρή Java και Aspose.HTML.
 
-![iterate nodelist java example](https://example.com/iterate-nodelist-java.png "iterate nodelist java example")
-
 *Κείμενο alt εικόνας: iterate nodelist java example*
 
 ## Βήμα 1: Φόρτωση Εγγράφου HTML Java – Ασφαλής Άνοιγμα Αρχείου

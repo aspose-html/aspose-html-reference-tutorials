@@ -36,8 +36,6 @@ I den här handledningen går vi igenom hela processen—från en enkel markdown
 
 Det är allt. Inga tunga ramverk, inga webbservrar. Bara en textredigerare och en terminal.
 
-![Exempel på att skapa PDF från Markdown](https://example.com/create-pdf-from-markdown.png "skapa pdf från markdown")
-
 ## Steg 1 – Lägg till Aspose.HTML i ditt projekt
 
 Först, låt ditt byggverktyg hämta Aspose.HTML‑biblioteket. Om du använder Maven, lägg till detta i din `pom.xml`:

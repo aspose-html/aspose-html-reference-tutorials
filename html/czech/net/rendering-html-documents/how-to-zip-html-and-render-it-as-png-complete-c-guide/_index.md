@@ -171,8 +171,6 @@ Když otevřete `styled_output.png`, měli byste vidět text „Styled text“ t
 | `styled_output.zip` | Obsahuje `index.html` plus jakékoli vložené zdroje (žádné v tomto jednoduchém příkladu). |
 | `styled_output.png` | 800 × 600 PNG zobrazující odstavce s tučným podtržením. |
 
-![příklad výstupu zip html](https://example.com/images/styled_output.png "příklad výstupu zip html")
-
 *Text alternativního obrázku*: **příklad výstupu zip html**
 
 ## Krok 6: Uzavřete s přátelskou zprávou v konzoli

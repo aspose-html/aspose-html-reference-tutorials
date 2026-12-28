@@ -32,8 +32,6 @@ Dalam tutorial ini kami akan mengambil URL langsung, merendernya ke file PNG, **
 
 > **Pro tip:** Jika hanya menginginkan thumbnail cepat, Anda dapat mempertahankan DPI pada 96 DPI (default untuk kebanyakan layar). Untuk aset siap cetak, naikkan ke 300 DPI atau lebih tinggi.
 
-![contoh cara mengatur dpi](https://example.com/images/how-to-set-dpi.png "contoh cara mengatur dpi")
-
 ## Apa yang Anda Butuhkan
 
 - **Java 17** (atau JDK terbaru lainnya).  

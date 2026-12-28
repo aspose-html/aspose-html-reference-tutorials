@@ -45,8 +45,6 @@ Having these prerequisites in place saves you from “I can’t find the class�
 
 ## Overview: Create markdown from html with Aspose.HTML
 
-![Create markdown from html diagram](https://example.com/create-markdown-from-html.png "Diagram showing HTML input → Aspose.HTML converter → Markdown output")
-
 The picture above (alt text includes the primary keyword) illustrates the flow:
 
 1. **Read the HTML file** from disk.

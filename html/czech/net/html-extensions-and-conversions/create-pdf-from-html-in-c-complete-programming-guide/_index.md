@@ -227,8 +227,6 @@ V C# můžete také rozdělit HTML na sekce a opakovaně volat `AddPdfPages`, co
 
 Po spuštění ukázky otevřete `output.pdf` v libovolném PDF prohlížeči. Měli byste vidět věrné vykreslení `input.html` – nadpisy, odstavce a obrázky (pokud jsou) rozloženy na A4 stránkách. Velikost souboru se obvykle pohybuje od 50 KB pro čistý text až po několik stovek kilobajtů pro stránky s mnoha obrázky.
 
-![create pdf from html example output](https://example.com/assets/create-pdf-from-html.png "create pdf from html example output")
-
 *Výše uvedený snímek obrazovky ukazuje jednoduchou HTML stránku převedenou na čisté PDF.*
 
 ## Shrnutí & Další kroky

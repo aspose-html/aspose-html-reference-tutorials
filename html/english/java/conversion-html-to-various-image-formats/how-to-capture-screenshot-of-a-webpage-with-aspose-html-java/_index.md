@@ -154,5 +154,3 @@ You now have a solid, end‑to‑end solution for **how to capture screenshot** 
 Feel free to experiment: change the DPI for print‑quality assets, swap PNG for JPEG if file size matters, or integrate this code into a CI pipeline for automated UI regression testing.  
 
 Got questions about **how to convert html** in other environments, or need help with authentication tricks? Drop a comment below, and happy coding!  
-
-![how to capture screenshot of a webpage using Aspose HTML Java](https://example.com/assets/screenshot-demo.png "how to capture screenshot of a webpage using Aspose HTML Java")

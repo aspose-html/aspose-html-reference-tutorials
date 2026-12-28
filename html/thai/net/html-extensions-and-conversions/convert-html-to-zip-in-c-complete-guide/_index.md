@@ -39,8 +39,6 @@ url: /th/net/html-extensions-and-conversions/convert-html-to-zip-in-c-complete-g
 
 คุณจะเห็นว่าทำไม **custom resource handler** จึงมักเป็นตัวเลือกที่ยืดหยุ่นที่สุด โดยเฉพาะเมื่อคุณต้องการจัดการหรือกรองทรัพยากรก่อนที่จะถูกบรรจุลงในไฟล์ archive
 
-![แผนภาพแสดงกระบวนการแปลง html เป็น zip](https://example.com/convert-html-to-zip-diagram.png "แปลง html เป็น zip")
-
 *ภาพประกอบด้านบนแสดงภาพรวมของกระบวนการจากเอกสาร HTML ในหน่วยความจำไปยังไฟล์ ZIP บนดิสก์*
 
 ## ข้อกำหนดเบื้องต้น

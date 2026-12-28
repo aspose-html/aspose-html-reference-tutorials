@@ -102,8 +102,6 @@ url: /th/java/message-handling-networking/fetch-api-data-in-java-with-aspose-htm
 
 บันทึกไฟล์นี้ไว้ในตำแหน่งที่เข้าถึงได้, เช่น `C:/temp/async-page.html`. พาธนี้จะถูกใช้ในโค้ด Java
 
-![fetch api data example](https://example.com/fetch-api-data.png "fetch api data example")
-
 *ข้อความแทนภาพ: ตัวอย่างการดึงข้อมูล API แสดงผลลัพธ์คอนโซลของ GitHub stars.*
 
 ## ขั้นตอนที่ 2: โหลดเอกสาร HTML ใน Java

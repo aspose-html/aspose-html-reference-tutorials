@@ -199,8 +199,6 @@ Aspose.HTML biedt een volledige DOM vergelijkbaar met browsers, wat krachtiger i
 
 ## Visueel overzicht
 
-![change h1 text example](https://example.com/images/change-h1-text.png "Diagram dat vóór/na het wijzigen van h1‑tekst in MHTML toont")
-
 *Afbeeldings‑alt‑tekst: voorbeeld van h1‑tekst wijzigen* – deze afbeelding illustreert de koptekst vóór en na het uitvoeren van de Java‑code.
 
 ## Afronding

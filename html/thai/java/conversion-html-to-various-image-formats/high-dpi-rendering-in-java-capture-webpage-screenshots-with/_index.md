@@ -227,5 +227,3 @@ A: อัตราส่วนที่สูงกว่าจะคูณจ�
 ลองทดลองดู—เปลี่ยน URL, ปรับ DPI, หรือสลับรูปแบบเอาต์พุต. รูปแบบเดียวกันนี้ใช้ได้กับการสร้าง thumbnail, สร้าง PDF, หรือแม้กระทั่งป้อนภาพเข้าสู่ pipeline ของ machine‑learning.
 
 มีคำถามเพิ่มเติม? แสดงความคิดเห็นได้เลย, และขอให้สนุกกับการเขียนโค้ด!
-
-![high dpi rendering example](https://example.com/high-dpi-rendering.png "high dpi rendering example")

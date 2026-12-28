@@ -147,8 +147,6 @@ namespace AsposeHtmlToPdfDemo
 - **Visuell:** Ein einseitiges PDF, das eine Überschrift und einen Absatz enthält. Der Absatztext erscheint scharf, ohne Anti‑Aliasing‑Verwischung.  
 - **Konsolenausgabe:** `PDF successfully created at: output/hinted.pdf`
 
-![Beispiel PDF aus HTML erstellen](https://example.com/images/create-pdf-from-html.png "PDF aus HTML erstellen – gerenderte Ausgabe")
-
 *Bild‑Alt‑Text:* **create pdf from html example** – zeigt das gerenderte PDF mit hinted‑Text.
 
 ## PDF‑Textqualität verbessern – Warum Hinting hilft

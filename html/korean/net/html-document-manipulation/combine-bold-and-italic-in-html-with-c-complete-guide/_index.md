@@ -35,8 +35,6 @@ url: /ko/net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-c
 
 다른 의존성은 없습니다. 이미 프로젝트가 있다면 NuGet 패키지만 추가하면 바로 시작할 수 있습니다.
 
-![Screenshot showing combined bold and italic text in a browser – combine bold and italic](https://example.com/combine-bold-italic.png)
-
 *Image alt text: combine bold and italic*
 
 ## Step 1: HTML 스니펫 로드 및 Document 생성

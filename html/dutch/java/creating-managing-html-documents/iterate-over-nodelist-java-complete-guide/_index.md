@@ -126,8 +126,6 @@ https://example.com/page2
 
 ## Bonus – Visuele samenvatting
 
-![Diagram van itereren over NodeList Java dat laden, namespace‑registratie, querySelectorAll en iteratiestappen toont](https://example.com/iterate-nodelist-java.png "Itereren over NodeList Java")
-
 *Alt‑tekst bevat het primaire zoekwoord om aan SEO‑vereisten te voldoen.*
 
 ---

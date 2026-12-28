@@ -256,7 +256,6 @@ Réutilisez une seule instance de `PdfSaveOptions` pour éviter la création d'o
 
 ## Résumé visuel
 
-![exemple de conversion html en pdf](https://example.com/images/convert-html-to-pdf.png "exemple de conversion html en pdf")
 [exemple de conversion html en pdf](https://example.com/images/convert-html-to-pdf.png "exemple de conversion html en pdf")
 
 *L'image montre une vue côte à côte du HTML original et du PDF généré.*

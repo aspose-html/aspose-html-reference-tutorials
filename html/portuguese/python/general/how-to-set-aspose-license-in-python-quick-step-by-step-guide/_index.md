@@ -192,8 +192,6 @@ Se você encontrar algum problema, revisite a seção **ativação da licença A
 
 ---
 
-![Diagrama mostrando o fluxo de aplicação de uma licença Aspose em Python – como definir a licença aspose](https://example.com/images/aspose-license-flow.png "como definir licença aspose em Python exemplo")
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.

@@ -57,8 +57,6 @@ Kabar baiknya, Aspose.HTML for Java memudahkan **mengonversi HTML ke PNG**, dan 
 
 ## Cara Mengatur DPI untuk Konversi HTML ke PNG
 
-![Diagram showing DPI setting in code – how to set dpi when converting HTML to PNG](https://example.com/images/dpi-setting.png)
-
 Langkah **utama** yang mengontrol ketajaman gambar adalah properti `Resolution` dari `ImageSaveOptions`. Di bawah ini kami akan memecah proses menjadi langkah‑langkah kecil.
 
 ### Langkah 1: Tentukan Jalur Input dan Output (convert html to png)

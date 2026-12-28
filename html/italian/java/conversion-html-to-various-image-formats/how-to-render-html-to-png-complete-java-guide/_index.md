@@ -198,8 +198,6 @@ Vedrai il messaggio di conferma nella console e il PNG sarà nella posizione ind
 
 ## Screenshot del risultato atteso
 
-![risultato della renderizzazione html](https://example.com/output-screenshot.png "Screenshot del file PNG renderizzato – come renderizzare html")
-
 *L'immagine sopra mostra un output tipico quando si renderizza una semplice pagina HTML.*
 
 ---

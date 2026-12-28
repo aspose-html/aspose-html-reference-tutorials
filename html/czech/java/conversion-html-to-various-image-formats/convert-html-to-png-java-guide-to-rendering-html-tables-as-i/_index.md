@@ -172,8 +172,6 @@ public class JsDomManipulation {
 
 When you open `table.png`, you should see something like this:
 
-![příklad výstupu převodu html na png](https://example.com/assets/table.png "convert html to png – rendered table")
-
 The image displays a 5‑row table with the “Row 1 – Odd” … “Row 5 – Odd” pattern, styled with thin borders and padding.
 
 ## Common pitfalls and how to avoid them

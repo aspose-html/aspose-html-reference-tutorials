@@ -39,8 +39,6 @@ url: /hi/java/message-handling-networking/set-custom-user-agent-in-java-load-web
 
 बस इतना ही—कोई अतिरिक्त सर्वर नहीं, कोई हेडलेस ब्राउज़र नहीं, सिर्फ कुछ ही लाइनों का साफ़ Java।
 
-![Set custom user agent example](https://example.com/image.png "set custom user agent in Java sandbox")
-
 ## Step 1: Configure the sandbox – the place where you **set custom user agent**
 
 सैंडबॉक्स एक हल्का, अलगाव वाला वातावरण है जो ब्राउज़र की नकल करता है। पहले हम एक `SandboxOptions` ऑब्जेक्ट बनाते हैं और उसे स्क्रीन साइज तथा *User‑Agent* स्ट्रिंग बताते हैं जो हमें चाहिए।

@@ -57,8 +57,6 @@ url: /ru/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-conve
 
 ## Как установить DPI при конвертации HTML в PNG
 
-![Diagram showing DPI setting in code – how to set dpi when converting HTML to PNG](https://example.com/images/dpi-setting.png)
-
 **Первый шаг**, который контролирует чёткость изображения, — это свойство `Resolution` класса `ImageSaveOptions`. Ниже мы разберём процесс на небольшие шаги.
 
 ### Шаг 1: Определите пути ввода и вывода (convert html to png)

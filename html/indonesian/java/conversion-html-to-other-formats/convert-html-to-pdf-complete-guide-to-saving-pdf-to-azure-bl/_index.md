@@ -159,8 +159,6 @@ Jika ukuran file nol, periksa kembali jalur HTML sumber dan `PdfSaveOptions`. Ke
 
 ---
 
-![convert html to pdf using Aspose and Azure Blob](https://example.com/images/convert-html-to-pdf-azure.png "convert html to pdf using Aspose and Azure Blob")
-
 *Teks alt gambar:* **convert html to pdf using Aspose and Azure Blob**
 
 ---

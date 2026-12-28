@@ -186,8 +186,6 @@ Each of these builds on the foundation we just laid, letting you deliver robust,
 
 ---
 
-![aspose html to pdf conversion example](https://example.com/images/aspose-html-to-pdf.png "aspose html to pdf conversion example")
-
 *The screenshot above shows a sample PDF/A‑2b file generated from an HTML source, complete with 20 pt margins.*
 
 ---

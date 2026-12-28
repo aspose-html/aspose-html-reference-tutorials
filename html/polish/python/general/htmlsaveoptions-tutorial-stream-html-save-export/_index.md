@@ -203,8 +203,6 @@ Powinieneś zobaczyć ✅ komunikat po zakończeniu operacji.
 
 ## Visual overview
 
-![diagram tutorial htmlsaveoptions](https://example.com/diagram.png "tutorial htmlsaveoptions")
-
 *Alt text:* **diagram tutorial htmlsaveoptions** – ilustruje przepływ od wczytania dużego pliku HTML, przez zastosowanie obsługi zasobów, po strumieniowy zapis.
 
 ---

@@ -130,8 +130,6 @@ Si la page utilise un en‑tête sombre pour le mobile, la sortie le reflétera 
 
 ## Vue d'ensemble visuelle
 
-![Diagramme montrant comment set device pixel ratio, custom user agent et viewport se combinent à l'intérieur du sandbox Aspose.HTML pour simuler un appareil mobile](https://example.com/images/sandbox-diagram.png)
-
 *Le texte alternatif de l'image contient le mot‑clé principal, aidant à la fois les robots de recherche et les lecteurs d'écran.*
 
 ## Pièges courants et comment les éviter

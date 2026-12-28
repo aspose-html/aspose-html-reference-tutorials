@@ -39,8 +39,6 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 Đó là tất cả. Không cần framework nặng, không cần máy chủ web. Chỉ cần một trình soạn thảo văn bản và một terminal.
 
-![Ví dụ tạo PDF từ Markdown](https://example.com/create-pdf-from-markdown.png "tạo pdf từ markdown")
-
 ## Bước 1 – Thêm Aspose.HTML vào dự án của bạn
 
 Đầu tiên, hãy yêu cầu công cụ build của bạn tải thư viện Aspose.HTML. Nếu bạn dùng Maven, chèn đoạn này vào `pom.xml` của bạn:

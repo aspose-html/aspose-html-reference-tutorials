@@ -244,8 +244,6 @@ This is **bold** text.
 
 Καλή μετατροπή, και μη διστάσετε να αφήσετε ένα σχόλιο αν αντιμετωπίσετε δυσκολίες!
 
-![convert html to markdown example output](https://example.com/images/convert-html-to-markdown.png "convert html to markdown example output")
-
 ## Σχετικά Μαθήματα
 
 - [Markdown σε HTML Java - Μετατροπή με Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)

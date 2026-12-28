@@ -181,8 +181,6 @@ styles.css   (auto‑generated stylesheet)
 
 ---
 
-![DOCX'ten HTML arşivi oluşturma ve bir Word belgesinden ZIP dosyası üretme akış diyagramı](https://example.com/diagram-create-html-archive-from-docx.png "DOCX'ten HTML arşivi oluşturma akış diyagramı")
-
 *Resim alt metni: "DOCX'ten HTML arşivi oluşturma ve bir Word belgesinden ZIP dosyası üretme sürecini gösteren diyagram."*
 
 ---

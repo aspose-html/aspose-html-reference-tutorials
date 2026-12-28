@@ -48,8 +48,6 @@ Ever wondered **how to read css** from an HTML file while you’re writing Java 
 
 이제 시작해 봅시다.
 
-![CSS 읽기 스크린샷](https://example.com/placeholder.png "Java에서 CSS 읽기 예시")
-
 ## Java에서 CSS 값 읽기
 
 ### Step 1 – Load the HTML Document (load html document java)

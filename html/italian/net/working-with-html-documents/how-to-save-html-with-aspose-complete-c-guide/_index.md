@@ -235,8 +235,6 @@ Eseguilo e vedrai l’intero pacchetto HTML stampato sulla console. Sostituisci 
 
 ## Illustrazione
 
-![how to save html example](https://example.com/placeholder-image.png)
-
 *Alt text:* **how to save html example** – visualizza lo stream di memoria contenente HTML + risorse.
 
 ---

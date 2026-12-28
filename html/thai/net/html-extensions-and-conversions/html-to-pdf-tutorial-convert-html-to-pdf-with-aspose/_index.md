@@ -170,8 +170,6 @@ class Program
 
 **ผลลัพธ์ที่คาดหวัง:** ไฟล์ชื่อ `output.pdf` อยู่ข้างๆ `input.html`. เปิดไฟล์นั้น, คุณจะเห็นการแสดงผล PDF ที่ตรงกับหน้าเดิมอย่างครบถ้วน, รวมถึงเนื้อหาที่สร้างโดย JavaScript.
 
-![ตัวอย่างผลลัพธ์การสอน HTML to PDF](https://example.com/preview.png "HTML to PDF tutorial – ผลลัพธ์ PDF ที่เรนเดอร์")
-
 *ข้อความแทนภาพ:* **html to pdf tutorial** preview แสดงหน้า PDF ที่เรนเดอร์
 
 ## สรุป  

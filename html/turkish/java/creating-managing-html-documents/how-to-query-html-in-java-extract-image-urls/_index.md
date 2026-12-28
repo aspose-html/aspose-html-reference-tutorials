@@ -32,8 +32,6 @@ Hiç **Java’da HTML nasıl sorgulanır** diye merak ettiniz mi ve bir sayfadak
 
 Aspose.HTML for Java'ı kullanacağız, ancak kavramlar—XPath, CSS seçicileri ve bir `NodeList` üzerinde yineleme—herhangi bir DOM kütüphanesine uygulanabilir. Bu rehberin sonunda **görselleri nasıl çıkaracağınızı** rahatça yapabilecek, **NodeList Java üzerinde nasıl yineleme yapılacağını** bilecek ve projenize ekleyebileceğiniz hazır‑kod parçacığına sahip olacaksınız.
 
-![Java’da HTML sorgulama örneği](https://example.com/placeholder.png "Java’da HTML sorgulama")
-
 ---
 
 ## Öğrenecekleriniz

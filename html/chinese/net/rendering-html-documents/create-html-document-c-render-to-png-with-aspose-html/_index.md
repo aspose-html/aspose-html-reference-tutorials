@@ -94,8 +94,6 @@ imageRenderer.Render();
 
 > **你会看到什么：** 调用完毕后，`imageRenderer` 中保存了 HTML 的位图表示。你可以检查、修改，或直接写入流中。
 
-![create html document c# example](https://example.com/assets/create-html-document-csharp.png "create html document c# example")
-
 *图片的 alt 文本包含了主要关键词，以利 SEO。*
 
 ## 第五步 – 保存渲染后的图像  

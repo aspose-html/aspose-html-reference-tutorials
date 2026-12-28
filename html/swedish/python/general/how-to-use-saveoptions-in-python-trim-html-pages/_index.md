@@ -190,8 +190,6 @@ Kör skriptet, peka `INPUT` på någon komplex HTML‑fil, så får du en slanka
 
 Nedan är ett snabbt diagram som illustrerar flödet—from loading the document, through resource handling, to saving the trimmed result.
 
-![how to use saveoptions example](https://example.com/placeholder.png "Diagram som visar hur man använder SaveOptions för att trimma HTML‑sidor")
-
 *Alt‑text:* **exempel på hur man använder saveoptions** – visar den tre‑stegsprocess som innebär att ladda, konfigurera och spara ett HTML‑dokument.
 
 ---

@@ -45,8 +45,6 @@ url: /zh-hant/python/general/how-to-download-icons-with-python-complete-guide/
 
 都有了嗎？太好了——讓我們開始吧。
 
-![How to download icons example](https://example.com/placeholder.png "how to download icons example")
-
 ---
 
 ## 步驟 1：在 Python 中載入 HTML 文件  

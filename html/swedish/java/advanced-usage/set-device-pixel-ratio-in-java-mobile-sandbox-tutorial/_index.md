@@ -214,8 +214,6 @@ A: Varje `Sandbox`‑instans är isolerad, men du bör undvika att dela en enda 
 
 ## Visuell översikt
 
-![Diagram som visar hur man ställer in device pixel ratio i mobil sandbox](https://example.com/images/sandbox-diagram.png "diagram för device pixel ratio")
-
 [Diagram som visar hur man ställer in device pixel ratio i mobil sandbox](https://example.com/images/sandbox-diagram.png "diagram för device pixel ratio")
 
 *Illustrationen ovan visar flödet från konfiguration av `SandboxOptions` (inklusive **set screen width height** och **set device pixel ratio**) till att ladda en URL och extrahera titeln.*

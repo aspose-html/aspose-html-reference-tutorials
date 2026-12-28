@@ -40,8 +40,6 @@ url: /zh-hant/net/html-extensions-and-conversions/convert-html-to-zip-in-c-compl
 
 ---
 
-![顯示將 HTML 轉換為 ZIP 流程的圖示](https://example.com/convert-html-to-zip-diagram.png "convert html to zip")
-
 *上圖說明了從記憶體中的 HTML 文件到磁碟上 ZIP 檔案的整個流程。*
 
 ---

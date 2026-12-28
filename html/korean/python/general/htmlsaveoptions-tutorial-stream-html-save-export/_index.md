@@ -200,8 +200,6 @@ python stream_save_example.py
 
 ## 시각적 개요
 
-![htmlsaveoptions 튜토리얼 다이어그램](https://example.com/diagram.png "htmlsaveoptions 튜토리얼")
-
 *Alt text:* **htmlsaveoptions 튜토리얼 다이어그램** – 대용량 HTML 파일 로드, 리소스 처리 적용, 스트리밍 저장 흐름을 보여줍니다.
 
 ---

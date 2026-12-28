@@ -40,8 +40,6 @@ V tomto tutoriálu vás provedeme kompletním, spustitelným příkladem, který
 
 To je vše—žádné extra servery, žádné headless prohlížeče, jen pár řádků čisté Javy.
 
-![Příklad nastavení vlastního uživatelského agenta](https://example.com/image.png "nastavení vlastního uživatelského agenta v Javě sandbox")
-
 ## Krok 1: Nakonfigurujte sandbox – místo, kde **set custom user agent**
 
 Sandbox je lehké, izolované prostředí, které napodobuje prohlížeč. Nejprve vytvoříme objekt `SandboxOptions` a řekneme mu, jakou velikost obrazovky a řetězec *User‑Agent* chceme.

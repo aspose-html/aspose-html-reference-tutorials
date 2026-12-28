@@ -40,8 +40,6 @@ We’ll also sprinkle in the other buzzwords you might be searching for—**conv
 
 That’s it—no extra services, no cloud APIs, just a single library and a few lines of C#.
 
-![Create HTML document C# example](https://example.com/placeholder.png "create html document c# example")
-
 *(Image alt text: create html document c# example – shows a simple paragraph rendered as PNG)*
 
 ## Step 1 – Create an HTML Document in C#

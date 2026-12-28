@@ -189,8 +189,6 @@ C: `convert` çağrısından önce `PdfConversionOptions.setPdfACompliance(PdfAC
 
 ## Görsel Genel Bakış
 
-![pdf nasıl sıkıştırılır örnek diyagramı](https://example.com/images/compress-pdf-diagram.png "HTML → Sandbox (özel ekran) → PDF seçenekleri (sıkıştırma) → Çıktı PDF dönüşüm hattını gösteren diyagram")
-
 *Alt metin, SEO gereksinimlerini karşılamak için ana anahtar kelimeyi içerir.*
 
 ## Sonuç

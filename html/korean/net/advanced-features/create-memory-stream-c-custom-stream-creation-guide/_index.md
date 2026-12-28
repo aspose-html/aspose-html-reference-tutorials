@@ -154,8 +154,6 @@ public class MyHandler : ResourceHandler
 
 ## 이미지 일러스트레이션
 
-![Create memory stream c# 프로세스를 보여주는 다이어그램](https://example.com/images/create-memory-stream-diagram.png)
-
 *대체 텍스트:* Create memory stream c# 프로세스를 보여주는 다이어그램
 
 ## 전체 실행 가능한 예제

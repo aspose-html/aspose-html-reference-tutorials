@@ -142,8 +142,6 @@ When you run the program, you’ll find `output.pdf` next to the executable. Ope
 
 ### Expected Output
 
-![create pdf from html example output](https://example.com/images/pdf-output.png "create pdf from html example output")
-
 *The screenshot shows the generated PDF with the heading “Hello, Aspose!” rendered sharply thanks to text hinting.*
 
 ---

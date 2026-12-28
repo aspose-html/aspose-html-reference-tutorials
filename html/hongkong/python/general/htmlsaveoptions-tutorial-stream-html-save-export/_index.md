@@ -201,8 +201,6 @@ python stream_save_example.py
 
 ## 視覺概覽
 
-![htmlsaveoptions tutorial diagram](https://example.com/diagram.png "htmlsaveoptions tutorial")
-
 *替代文字:* **htmlsaveoptions 教學圖解** – 說明從載入大型 HTML 檔案、套用資源處理，到串流儲存操作的整體流程。
 
 ---

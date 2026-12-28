@@ -45,8 +45,6 @@ Mít tyto předpoklady připravené vám ušetří pozdější „nemohu najít 
 
 ## Přehled: Vytvoření markdownu z HTML s Aspose.HTML
 
-![Diagram vytvoření markdownu z HTML](https://example.com/create-markdown-from-html.png "Diagram ukazující vstup HTML → konvertor Aspose.HTML → výstup Markdown")
-
 Obrázek výše (alternativní text obsahuje primární klíčové slovo) ilustruje tok:
 
 1. **Načtení HTML souboru** z disku.

@@ -229,8 +229,6 @@ Připraven na další krok? Zkuste spojit tuto techniku s funkcemi **aspose html
 
 Máte obtížnou HTML stránku, která stále nefunguje? Zanechte komentář níže a společně to vyřešíme. Šťastnou konverzi! 
 
-![Diagram ukazující, jak omezit zdroje během konverze Aspose HTML do PDF](https://example.com/limit-resources-diagram.png "jak omezit zdroje")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.

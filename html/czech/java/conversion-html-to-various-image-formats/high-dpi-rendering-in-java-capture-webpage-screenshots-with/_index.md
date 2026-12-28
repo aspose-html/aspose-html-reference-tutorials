@@ -229,5 +229,3 @@ Pokrývali jsme vše, co potřebujete k provedení **high dpi rendering** v Jav�
 Klidně experimentujte – změňte URL, upravte DPI nebo přepněte výstupní formáty. Stejný vzor funguje pro generování náhledových obrázků, tvorbu PDF nebo dokonce pro předávání obrázků do strojového učení.  
 
 Máte další otázky? Zanechte komentář a šťastné programování!
-
-![high dpi rendering example](https://example.com/high-dpi-rendering.png "high dpi rendering example")

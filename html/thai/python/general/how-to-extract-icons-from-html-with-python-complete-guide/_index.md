@@ -59,8 +59,6 @@ url: /th/python/general/how-to-extract-icons-from-html-with-python-complete-guid
 
 No external services required—just the standard library and the popular **BeautifulSoup** package.
 
-![ภาพหน้าจอแสดงสคริปต์ Python ดึงไอคอน – วิธีดึงไอคอน](https://example.com/images/extract-icons-python.png "วิธีดึงไอคอน")
-
 *ข้อความแทนภาพ: "วิธีดึงไอคอนโดยใช้สคริปต์ Python"*
 
 ## ข้อกำหนดเบื้องต้น

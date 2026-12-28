@@ -215,8 +215,6 @@ Aspose.HTML écrit les messages de diagnostic sur la console par défaut. Vous p
 
 ## Visual Overview
 
-![diagramme de conversion html en pdf par lots](https://example.com/batch-diagram.png "Diagramme montrant comment la conversion html en pdf, la conversion svg en png et la conversion epub en docx sont mises en file d’attente et traitées ensemble")
-
 *Texte alternatif de l’image :* **html to pdf conversion** diagramme par lots illustrant plusieurs types de fichiers traités en une exécution.
 
 ## Conclusion

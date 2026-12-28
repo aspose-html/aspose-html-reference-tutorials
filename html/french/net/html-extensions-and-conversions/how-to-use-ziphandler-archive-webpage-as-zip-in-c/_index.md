@@ -71,8 +71,6 @@ Avant de commencer, assurez‑vous d’avoir :
 
 C’est tout. Prêt ? C’est parti.
 
-![Diagram illustrating how to use ZipHandler to archive a webpage as zip](https://example.com/ziphandler-diagram.png "Diagram showing how to use ZipHandler to archive a webpage as zip")
-
 ## Comment utiliser ZipHandler : configuration de l’archive ZIP
 
 La première chose à faire est de créer une instance de `ZipHandler`. Pensez‑y comme le « conteneur » qui recevra les données que vous y diffuserez. Vous indiquerez le chemin de fichier où le `.zip` final doit être créé.

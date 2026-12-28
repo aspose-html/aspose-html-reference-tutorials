@@ -165,5 +165,3 @@ Todos esses se baseiam no mesmo conceito de sandbox, então você encontrará os
 Mostramos como **get HTML title java** de forma confiável criando um sandbox que **set screen width java**, carregando uma página remota e, em seguida, **extract page title java** com uma única chamada de método. O exemplo está completo, funciona fora da caixa e demonstra por que controlar o viewport é importante para resultados determinísticos.  
 
 Experimente, ajuste as dimensões da tela e veja como os títulos mudam entre breakpoints. Quando estiver confortável, expanda o padrão para extrair meta‑descriptions, tags Open Graph ou até fragmentos completos do DOM. Boa codificação, e que seus títulos estejam sempre corretos! 
-
-![Get HTML title Java example output](https://example.com/images/get-html-title-java.png "Get HTML title Java – console output showing the extracted title")

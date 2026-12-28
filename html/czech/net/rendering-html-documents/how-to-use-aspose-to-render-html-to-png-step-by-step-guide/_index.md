@@ -41,8 +41,6 @@ Dobrou zprávou je, že Aspose.HTML dělá celý proces hračkou. V tomto tutori
 
 To je vše — žádné externí prohlížeče, žádné těžké renderovací enginy. Připravení? Pojďme na to.
 
-![jak použít aspose renderovací příklad](https://example.com/placeholder.png "jak použít aspose renderovací příklad")
-
 ## Krok 1 – Instalace NuGet balíčku Aspose.HTML
 
 Nejprve otevřete terminál projektu a spusťte:

@@ -217,8 +217,6 @@ Ahora dispones de un ejemplo sólido y listo para producción que muestra exacta
 
 ¡Feliz codificación, y no dudes en dejar un comentario si encuentras algún obstáculo!
 
-![convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf
-
 ## ¿Qué Deberías Aprender a Continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

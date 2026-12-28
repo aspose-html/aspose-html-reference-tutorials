@@ -81,8 +81,6 @@ V tomto tutoriálu vás provedeme jednoduchým, připraveným pro produkci způs
 - Reference na knihovnu pro renderování HTML, kterou používáte (např. **HtmlRenderer**, **HtmlAgilityPack** nebo jakoukoli knihovnu, která poskytuje `HtmlRenderer.Render`).  
 - Existující instance `HtmlDocument` (předpokládáme, že je již načtena ze souboru nebo řetězce).
 
-![Příklad renderování HTML do obrázku](https://example.com/render-html-to-image.png "Příklad renderování HTML do obrázku – čistý PNG snímek stylované webové stránky")
-
 ## Krok 1 – Konfigurace možností renderování obrázku (Antialiasing)
 
 ### Proč je antialiasing důležitý

@@ -130,8 +130,6 @@ using (Bitmap bitmapImage = document.RenderToBitmap(renderingOptions))
 
 بعد تشغيل البرنامج (`dotnet run`)، يجب أن ترى ملفًا باسم **hello.png** في مجلد المشروع. عند فتحه سيظهر لوحة بيضاء مع عنوان كبير “Hello, world!” مرسوم بخط Arial بحجم 24 pt.
 
-![مخطط يوضح عملية تحويل HTML إلى صورة](https://example.com/diagram.png "تحويل HTML إلى صورة"){: alt="مخطط يوضح عملية تحويل HTML إلى صورة"}
-
 *(نص alt للصورة يتضمن الكلمة المفتاحية الأساسية لتحسين محركات البحث.)*
 
 ## الخطوة 5: التحقق من النتيجة ومعالجة الحالات الشائعة

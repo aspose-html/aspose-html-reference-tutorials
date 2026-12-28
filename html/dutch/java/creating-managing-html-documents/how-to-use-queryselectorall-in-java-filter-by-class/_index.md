@@ -37,8 +37,6 @@ Je eindigt met een compleet, uitvoerbaar programma dat:
 
 Ervaring met Aspose.HTML is niet vereist—alleen een basis Java‑omgeving en een HTML‑bestand om tegen te testen.
 
-![hoe querySelectorAll in Java te gebruiken voorbeeld](https://example.com/images/queryselectorall-java.png "hoe querySelectorAll in Java te gebruiken")
-
 ---
 
 ## Wat je nodig hebt

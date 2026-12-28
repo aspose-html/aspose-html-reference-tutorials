@@ -74,8 +74,6 @@ url: /zh-hant/python/general/how-to-convert-html-to-pdf-in-python-step-by-step-g
 
 ---
 
-![如何在 Python 中將 HTML 轉換為 PDF 範例](https://example.com/convert-html-pdf.png "如何在 Python 中將 HTML 轉換為 PDF")
-
 ## 步驟 1：安裝 Aspose.HTML for Python
 
 首先，你需要安裝此函式庫。套件名稱為 `aspose-html`。打開終端機並執行以下指令：

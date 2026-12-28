@@ -217,8 +217,6 @@ Redo att gå vidare? Kolla in relaterade ämnen som **generera PDF från HTML‑
 
 Lycka till med kodandet, och lämna gärna en kommentar om du stöter på problem! 
 
-![konvertera html till pdf exempel](https://example.com/images/convert-html-to-pdf.png "konvertera html till pdf
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.

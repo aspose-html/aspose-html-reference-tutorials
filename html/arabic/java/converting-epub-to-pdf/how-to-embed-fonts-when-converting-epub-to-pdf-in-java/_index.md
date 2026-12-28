@@ -204,8 +204,6 @@ public class EpubToPdfDemo {
 
 برمجة سعيدة، ولتظهر ملفات PDF الخاصة بك دائمًا كما تريد!
 
-![كيفية تضمين الخطوط في تحويل PDF](https://example.com/images/embed-fonts.png "كيفية تضمين الخطوط في تحويل PDF")
-
 ---
 
 **آخر تحديث:** 2026-04-12  

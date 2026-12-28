@@ -42,8 +42,6 @@ url: /ar/python/general/how-to-enable-streaming-in-aspose-html-for-python-comple
 
 إذا كان لديك هذه المتطلبات، لنبدأ.
 
-![مخطط يوضح سير عمل البث – كيفية تمكين البث في مثال Aspose HTML للبايثون](https://example.com/placeholder.png "كيفية تمكين البث في مثال Aspose HTML للبايثون")
-
 ## الخطوة 1: تثبيت واستيراد Aspose.HTML
 
 قبل تشغيل أي كود تحتاج إلى المكتبة. افتح الطرفية واكتب:

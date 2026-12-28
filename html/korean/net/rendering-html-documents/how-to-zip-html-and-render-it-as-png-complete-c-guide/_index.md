@@ -171,8 +171,6 @@ htmlDoc.Save("YOUR_DIRECTORY/styled_output.png", imageOptions);
 | `styled_output.zip` | `index.html`와 인라인 리소스(이 간단한 예제에는 없음)를 포함합니다. |
 | `styled_output.png` | 굵은 밑줄이 적용된 단락을 보여주는 800 × 600 PNG. |
 
-![HTML을 ZIP하는 예시 출력](https://example.com/images/styled_output.png "HTML을 ZIP하는 예시 출력")
-
 *이미지 대체 텍스트*: **HTML을 ZIP하는 예시 출력**
 
 ## 단계 6: 친절한 콘솔 메시지로 마무리

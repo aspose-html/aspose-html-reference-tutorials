@@ -146,8 +146,6 @@ namespace AsposeHtmlToPdfDemo
 - **ビジュアル:** 見出しと段落を含む1ページの PDF。段落のテキストは鮮明で、アンチエイリアシングのぼやけがありません。  
 - **コンソール出力:** `PDF successfully created at: output/hinted.pdf`
 
-![HTMLからPDFを作成する例](https://example.com/images/create-pdf-from-html.png "HTMLからPDFを作成 – レンダリング結果")
-
 *画像の代替テキスト:* **HTMLからPDFを作成する例** – ヒンティングされたテキストが表示されたレンダリング済み PDF を示しています。
 
 ## PDF テキスト品質の向上 – ヒンティングが有効な理由

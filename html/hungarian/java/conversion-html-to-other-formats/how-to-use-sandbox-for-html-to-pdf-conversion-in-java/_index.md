@@ -186,8 +186,6 @@ public class SandboxTutorial {
 
 ## Vizuális áttekintés
 
-![Diagram, amely bemutatja a sandbox használatát HTML‑PDF konverzióhoz](https://example.com/placeholder.png "sandbox használata diagram")
-
 *A kép a folyamatot mutatja: Java kód → SandboxOptions → DocumentSandbox → Converter → PDF.*
 
 ---

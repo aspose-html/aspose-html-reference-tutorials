@@ -225,8 +225,6 @@ Yes, but remember to dispose of streams (`using` statements) to avoid memory lea
 
 ## Visual Overview
 
-![Sơ đồ minh họa quy trình hướng dẫn html sang hình ảnh – tải HTML, cấu hình tùy chọn, render và lưu PNG](https://example.com/placeholder.png "sơ đồ hướng dẫn html sang hình ảnh")
-
 *Hình ảnh trên mô tả quy trình từ đầu đến cuối được trình bày trong hướng dẫn này.*
 
 ## Conclusion

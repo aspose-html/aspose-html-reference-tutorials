@@ -283,8 +283,6 @@ NodeList priceNodes = htmlDoc.evaluateXPath(
 
 ---
 
-![Пример использования Aspose HTML в Java](https://example.com/images/aspose-java-xpath.png "Как использовать Aspose HTML в Java – визуальный обзор")
-
 [Пример использования Aspose HTML в Java](https://example.com/images/aspose-java-xpath.png "Как использовать Aspose HTML в Java – визуальный обзор")
 
 *Диаграмма выше визуализирует процесс от загрузки документа до вывода отфильтрованных цен.*

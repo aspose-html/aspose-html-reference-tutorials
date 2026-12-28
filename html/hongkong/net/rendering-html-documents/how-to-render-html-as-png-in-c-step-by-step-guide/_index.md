@@ -209,5 +209,3 @@ class Program
 隨意調整尺寸、嘗試不同的 HTML 片段，或將此程式碼整合至即時提供 PNG 預覽的 Web API。只要掌握 **如何程式化渲染 HTML**，就沒有做不到的事。
 
 ---
-
-![如何將 HTML 渲染為 PNG 範例](https://example.com/placeholder.png "如何將 HTML 渲染為 PNG – 範例輸出")

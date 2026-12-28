@@ -49,8 +49,6 @@ In diesem Tutorial zeigen wir Ihnen **wie man Icons** aus einer HTML‑Datei mit
 
 Alles bereit? Super – dann legen wir los.
 
-![How to download icons example](https://example.com/placeholder.png "how to download icons example")
-
 ---
 
 ## Schritt 1: Das HTML‑Dokument in Python laden  

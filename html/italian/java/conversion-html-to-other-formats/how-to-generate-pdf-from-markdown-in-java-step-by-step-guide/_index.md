@@ -301,7 +301,6 @@ Give it a try, experiment with your own markdown flavors, and let the generated 
 
 *Buon coding!*
 
-![come generare pdf esempio](https://example.com/images/pdf-generation-diagram.png "Diagramma che mostra markdown → HTML → PDF flow")
 [come generare pdf esempio](https://example.com/images/pdf-generation-diagram.png "Diagramma che mostra markdown → HTML → PDF flow")
 
 ## Domande frequenti

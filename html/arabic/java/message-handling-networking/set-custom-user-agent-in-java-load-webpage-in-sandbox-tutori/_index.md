@@ -37,8 +37,6 @@ url: /ar/java/message-handling-networking/set-custom-user-agent-in-java-load-web
 
 هذا كل ما تحتاجه—لا خوادم إضافية، لا متصفحات بدون رأس، فقط بضع أسطر من Java النظيف.
 
-![مثال على تعيين وكيل مستخدم مخصص](https://example.com/image.png "set custom user agent in Java sandbox")
-
 ## الخطوة 1: ضبط صندوق الرمل – المكان الذي **set custom user agent** فيه
 
 صندوق الرمل هو بيئة خفيفة ومعزولة تحاكي المتصفح. أولاً نقوم بإنشاء كائن `SandboxOptions` ونخبره بحجم الشاشة وسلسلة *User‑Agent* التي نريدها.

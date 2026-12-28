@@ -216,5 +216,3 @@ Vad blir nästa steg? Prova att kombinera detta tillvägagångssätt med använd
 Om du fann denna **text formatting tutorial** hjälpsam, tveka inte att lämna en kommentar eller dela dina egna varianter. Lycklig kodning, och må ditt UI alltid se exakt ut som du tänkt!
 
 ---
-
-![Skärmdump som visar hur man applicerar teckensnittsstil på en etikett i C#](https://example.com/images/apply-font-style.png

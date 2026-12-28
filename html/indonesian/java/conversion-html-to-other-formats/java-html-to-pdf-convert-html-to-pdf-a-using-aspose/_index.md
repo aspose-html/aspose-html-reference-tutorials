@@ -187,8 +187,6 @@ Jika Anda melihat `false`, periksa konsol untuk font atau profil warna yang hila
 
 ## Gambaran Visual
 
-![diagram alur konversi java html ke pdf](https://example.com/java-html-to-pdf-flow.png "diagram konversi java html ke pdf")
-
 Diagram di atas merangkum alur kerja: **java html to pdf** → konfigurasikan `PdfSaveOptions` → jalankan `Converter` → validasi opsional.
 
 ## Kesimpulan

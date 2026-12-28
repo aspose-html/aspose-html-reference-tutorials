@@ -163,5 +163,3 @@ Title: Example Domain
 Σας δείξαμε πώς να **get HTML title java** αξιόπιστα δημιουργώντας ένα sandbox που **set screen width java**, φορτώνοντας μια απομακρυσμένη σελίδα, και στη συνέχεια **extract page title java** με μια μόνο κλήση μεθόδου. Το παράδειγμα είναι πλήρες, εκτελείται αμέσως, και δείχνει γιατί ο έλεγχος του viewport είναι σημαντικός για καθοριστικά αποτελέσματα.
 
 Δοκιμάστε το, τροποποιήστε τις διαστάσεις της οθόνης, και δείτε πώς οι τίτλοι αλλάζουν ανάμεσα στα breakpoints. Όταν νιώσετε άνετα, επεκτείνετε το μοτίβο για να εξάγετε meta descriptions, Open Graph tags, ή ακόμη και πλήρη DOM fragments. Καλή προγραμματιστική, και οι τίτλοι σας να είναι πάντα ακριβείς! 
-
-![Get HTML title Java example output](https://example.com/images/get-html-title-java.png "Get HTML title Java – console output showing the extracted title")

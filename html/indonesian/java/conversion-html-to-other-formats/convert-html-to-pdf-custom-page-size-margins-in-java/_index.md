@@ -174,8 +174,6 @@ Buka PDF yang dihasilkan di penampil apa pun (Adobe Reader, Chrome, atau pratinj
 * Margin seragam di sekitar konten.
 * CSS diterapkan seolah halaman dicetak (berkat `setMediaType("print")`).
 
-![Contoh output Convert HTML ke PDF](https://example.com/convert-html-to-pdf-output.png "contoh output convert html to pdf")
-
 *Teks alt gambar mencakup kata kunci utama untuk SEO.*
 
 ## Kasus Edge Umum & Cara Menanganinya

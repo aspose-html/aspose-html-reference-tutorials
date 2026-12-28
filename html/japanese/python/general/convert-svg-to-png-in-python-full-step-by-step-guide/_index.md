@@ -188,8 +188,6 @@ python convert_svg.py ./assets/logo.svg ./output/logo.png
 
 緑のチェックマークが表示され、PNGファイルが `./output` に作成されます。  
 
-![SVGをPNGに変換した出力](https://example.com/images/convert-svg-to-png.png "SVGをPNGに変換した結果")
-
 *上の画像は、元はSVGだった小さなロゴが、鮮明なPNGにラスタライズされたものです。*
 
 ## エッジケースと一般的な落とし穴の対処

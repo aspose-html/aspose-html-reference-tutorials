@@ -32,8 +32,6 @@ url: /zh-hant/java/advanced-usage/java-multithreading-tutorial-run-tasks-paralle
 
 ---
 
-![java multithreading tutorial diagram showing a thread pool feeding tasks](https://example.com/images/java-multithreading-tutorial.png "java multithreading tutorial diagram")
-
 ## java 多執行緒教學 – 設定固定執行緒池
 
 **fixed thread pool** 會限制同時執行的執行緒數量，避免你的應用程式產生過多 OS 執行緒而耗盡資源。以下我們建立一個有四個工作者的池：

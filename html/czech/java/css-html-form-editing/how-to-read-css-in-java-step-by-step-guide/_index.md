@@ -48,8 +48,6 @@ Pokud jste ještě nepřidali Aspose.HTML do svého projektu, vložte následuj�
 
 Teď se ponořme dál.
 
-![snímek obrazovky jak číst CSS](https://example.com/placeholder.png "příklad jak číst CSS v Javě")
-
 ## Jak číst CSS hodnoty v Javě
 
 ### Krok 1 – Načtení HTML dokumentu (load html document java)

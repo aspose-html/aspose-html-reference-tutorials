@@ -307,8 +307,6 @@ Cobalah, sesuaikan ukuran pool, atau tambahkan aturan pembersihan tambahan—pet
 
 ---
 
-![Ilustrasi Fixed thread pool java](https://example.com/fixed-thread-pool-java.png "Ilustrasi Fixed thread pool java")
-
 [Ilustrasi Fixed thread pool java](https://example.com/fixed-thread-pool-java.png "Ilustrasi Fixed thread pool java")
 
 **Terakhir Diperbarui:** 2026-06-24  

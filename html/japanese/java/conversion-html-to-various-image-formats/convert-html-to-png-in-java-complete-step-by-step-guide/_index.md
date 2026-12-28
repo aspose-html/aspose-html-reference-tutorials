@@ -203,5 +203,3 @@ Aspose.HTML は JavaScript のサブセットをサポートしています。�
 次のステップとして、`ImageConversionOptions` の `setFormat` プロパティを変更すれば JPEG や BMP など他のフォーマットにも対応できますし、同じライブラリで PDF 生成に挑戦することも可能です。いずれにせよ、Java でプログラム的に画像を生成するための堅実な基盤が手に入りました。
 
 コーディングを楽しんで、sandbox のサイズや DPI 設定を微調整してみてください。問題が発生したらコメントで教えてください。喜んでサポートします！
-
-![convert html to png example](https://example.com/placeholder-image.png "convert html to png result")

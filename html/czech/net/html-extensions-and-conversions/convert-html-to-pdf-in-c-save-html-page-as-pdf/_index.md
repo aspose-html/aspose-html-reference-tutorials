@@ -243,8 +243,6 @@ Každý z nich staví na stejném základním principu, který jsme probrali: na
 
 Máte otázky nebo složitý scénář? Zanechte komentář a hodně štěstí při programování! 
 
-![Diagram znázorňující workflow převodu html na pdf s Aspose.HTML](https://example.com/convert-html-to-pdf-diagram.png "workflow převodu html na pdf")
-
 ## Související tutoriály
 
 - [Převod HTML na PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)

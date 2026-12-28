@@ -244,8 +244,6 @@ Ha készen állsz a következő lépésre, fontold meg:
 
 Boldog konvertálást, és nyugodtan hagyj megjegyzést, ha elakadsz!
 
-![convert html to markdown example output](https://example.com/images/convert-html-to-markdown.png "convert html to markdown example output")
-
 ## Kapcsolódó oktatóanyagok
 
 - [Markdown to HTML Java – Konvertálás Aspose.HTML‑vel](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)

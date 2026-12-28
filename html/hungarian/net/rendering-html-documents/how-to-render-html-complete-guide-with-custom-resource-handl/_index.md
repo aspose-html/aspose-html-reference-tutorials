@@ -138,8 +138,6 @@ File.WriteAllBytes("demo.png", pngStream.ToArray());
 
 Kapni fogsz egy `demo.png` fájlt, amely nagyjából így néz ki:
 
-![hogyan renderelj html kimenet példája](https://example.com/assets/render-html-output.png "hogyan renderelj html kimenet példája")
-
 *Alt szöveg:* **hogyan renderelj html kimenet példája** – egy apró bitmap, amely a renderelt HTML részletet mutatja.
 
 ## HTML kép konvertálás – Gyakori buktatók és tippek

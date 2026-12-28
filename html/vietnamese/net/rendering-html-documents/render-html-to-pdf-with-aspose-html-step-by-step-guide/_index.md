@@ -173,8 +173,6 @@ class FontStyleDemo
 
 Chạy chương trình sẽ tạo ra một tệp có tên `styled.pdf` trên desktop của bạn. Mở nó sẽ hiển thị một trang duy nhất với văn bản **Hello, Aspose.HTML!** với phông Arial italic 24 px—đúng như CSS đã chỉ định.
 
-![ví dụ render html sang pdf](https://example.com/render-html-to-pdf.png "Ảnh chụp màn hình PDF đã tạo – render html sang pdf")
-
 ## Câu hỏi thường gặp & Các trường hợp đặc biệt
 
 ### Tôi có thể sử dụng phông chữ bên ngoài không?

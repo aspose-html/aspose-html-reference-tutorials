@@ -52,8 +52,6 @@ url: /th/python/general/convert-html-to-epub-in-python-complete-step-by-step-gui
 
 ---
 
-![Conversion pipeline diagram](https://example.com/images/convert-html-epub.png "Diagram showing convert html to epub workflow")
-
 ## สิ่งที่คุณจะสร้าง
 
 - **โหลดไฟล์ HTML ใน Python** ด้วยโมดูลในตัว `pathlib` และ `io`  

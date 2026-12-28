@@ -236,5 +236,3 @@ Vi har gått igenom allt du behöver för att **konvertera markdown till html** 
 Redo för nästa utmaning? Prova att kedja den här konverteringen med en PDF‑exportör, eller bygg en liten statisk‑sidgenerator som läser en mapp med Markdown‑filer och spottar ut en färdig‑att‑publicera HTML‑webbplats. Himlen är gränsen—lycka till med kodandet!
 
 --- 
-
-![Diagram som visar flödet från en Markdown‑fil genom Aspose.HTML till en HTML‑fil – konvertera markdown till html‑process](https://example.com/convert-markdown-to-html-diagram.png "konvertera markdown till html‑diagram")

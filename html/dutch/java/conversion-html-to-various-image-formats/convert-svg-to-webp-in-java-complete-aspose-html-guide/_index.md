@@ -42,8 +42,6 @@ Dat is alles—geen extra beeldverwerkingstools, geen native binaries om te comp
 
 ---
 
-![svg naar webp voorbeeld](https://example.com/placeholder.png "svg naar webp voorbeeld")
-
 *De afbeelding hierboven illustreert een typische SVG → WebP‑conversiepijplijn.*
 
 ## Stap 1: Aspose.HTML toevoegen aan je build

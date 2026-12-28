@@ -202,8 +202,6 @@ Sie können nun jede der erzeugten `.svg`‑Dateien in Inkscape, Illustrator ode
 
 Unten sehen Sie ein kurzes Diagramm des Datenflusses – von der Quell‑HTML‑Datei zu den einzelnen SVG‑Dateien auf der Festplatte.
 
-![Extract SVG from HTML process diagram](https://example.com/diagram.png "Extract SVG from HTML workflow")
-
 *Alt‑Text: Diagramm, das zeigt, wie SVG aus HTML mit Python und Aspose.HTML extrahiert wird.*
 
 ## Die Lösung erweitern

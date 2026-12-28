@@ -149,7 +149,6 @@ public class JsAsyncDemo {
 > **ทำไมเราถึงเรียก `get()`:** ในแอปพลิเคชันจริงคุณอาจดำเนินการต่อที่อื่น. ที่นี่เราบล็อกเพื่อให้ตัวอย่างเป็นอิสระ.
 
 ## ภาพรวมเชิงภาพ
-![แผนภาพแสดงวิธีรัน JavaScript แบบอะซิงโครนัสด้วย CompletableFuture](https://example.com/diagram.png "How to Run JavaScript – Async Flow")
 
 [แผนภาพแสดงวิธีรัน JavaScript แบบอะซิงโครนัสด้วย CompletableFuture](https://example.com/diagram.png "How to Run JavaScript – Async Flow")
 

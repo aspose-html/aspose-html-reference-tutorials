@@ -256,7 +256,6 @@ Reutilize uma única instância de `PdfSaveOptions` para evitar criação desnec
 
 ## Resumo visual
 
-![exemplo de conversão de html para pdf](https://example.com/images/convert-html-to-pdf.png "exemplo de conversão de html para pdf")
 [exemplo de conversão de html para pdf](https://example.com/images/convert-html-to-pdf.png "exemplo de conversão de html para pdf")
 
 *Imagem mostra uma visualização lado a lado do HTML original e do PDF gerado.*

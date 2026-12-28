@@ -149,8 +149,6 @@ print(f"✅ PDF created at: {output_path}")
 * الصور معروضة بشكل صحيح، مأخوذة من مجلد `pdf_resources`
 * التخطيط مطابق تمامًا لصفحة HTML الأصلية (بما في ذلك الهوامش، الرؤوس، والتذييلات)
 
-![convert html to pdf result example](https://example.com/images/pdf-screenshot.png "Result of converting HTML to PDF using Python")
-
 *نص بديل:* *convert html to pdf result example* – يُظهر ناتج الـ PDF بجانب HTML الأصلي.
 
 ---

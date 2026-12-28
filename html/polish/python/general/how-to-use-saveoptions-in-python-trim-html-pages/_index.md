@@ -190,8 +190,6 @@ Uruchom skrypt, wskaż `INPUT` na dowolny złożony plik HTML i otrzymasz lżejs
 
 Poniżej znajduje się szybki diagram ilustrujący przepływ — od załadowania dokumentu, przez obsługę zasobów, po zapis przyciętego wyniku.
 
-![przykład użycia saveoptions](https://example.com/placeholder.png "Diagram pokazujący, jak używać SaveOptions do przycinania stron HTML")
-
 *Tekst alternatywny:* **przykład użycia saveoptions** – pokazuje trzyetapowy proces ładowania, konfigurowania i zapisywania dokumentu HTML.
 
 ---

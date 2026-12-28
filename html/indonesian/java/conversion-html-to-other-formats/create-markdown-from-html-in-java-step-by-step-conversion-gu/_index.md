@@ -44,8 +44,6 @@ Memiliki prasyarat ini akan menghindarkan Anda dari masalah “Tidak dapat menem
 
 ## Gambaran Umum: Membuat markdown dari html dengan Aspose.HTML
 
-![Diagram membuat markdown dari html](https://example.com/create-markdown-from-html.png "Diagram yang menunjukkan Input HTML → Konverter Aspose.HTML → Output Markdown")
-
 Gambar di atas (teks alt mencakup kata kunci utama) menggambarkan alur:
 
 1. **Baca file HTML** dari disk.

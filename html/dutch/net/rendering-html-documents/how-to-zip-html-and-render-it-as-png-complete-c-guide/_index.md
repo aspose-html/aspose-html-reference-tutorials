@@ -171,8 +171,6 @@ Wanneer je `styled_output.png` opent, zou je de tekst “Styled text” vet en o
 | `styled_output.zip` | Bevat `index.html` plus eventuele inline resources (geen in dit eenvoudige voorbeeld). |
 | `styled_output.png` | 800 × 600 PNG die de vet‑onderstreepte alinea toont. |
 
-![voorbeeldoutput hoe html zippen](https://example.com/images/styled_output.png "voorbeeldoutput hoe html zippen")
-
 *Afbeeldings‑alt‑tekst*: **how to zip html example output**
 
 ## Stap 6: Rond af met een vriendelijke console‑melding

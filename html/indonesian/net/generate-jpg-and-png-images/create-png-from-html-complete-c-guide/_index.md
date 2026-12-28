@@ -169,8 +169,6 @@ J: Font remote akan diunduh secara otomatis jika Anda memiliki akses internet. U
 
 ---
 
-![Diagram yang menggambarkan alur dari file HTML → mesin rendering Aspose.HTML → output PNG](https://example.com/placeholder.png "Diagram alur Membuat PNG dari HTML")
-
 *Teks alt gambar:* **Diagram alur Membuat PNG dari HTML**
 
 ---

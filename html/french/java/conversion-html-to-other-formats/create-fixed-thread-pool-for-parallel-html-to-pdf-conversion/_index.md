@@ -41,8 +41,6 @@ Dans les prochaines minutes, nous aborderons :
 
 Pas d’outils externes, pas de scripts magiques « run‑it‑once » — juste du Java pur, quelques lignes, et une explication claire du *pourquoi* de chaque élément.
 
-![Diagramme de création d'un pool de threads fixe](https://example.com/fixed-thread-pool.png "Diagramme de création d'un pool de threads fixe"){alt="Diagramme de création d'un pool de threads fixe"}
-
 ## Étape 1 : Créer un pool de threads fixe pour le traitement parallèle
 
 La première chose dont nous avons besoin est un pool de threads de travail qui corresponde au nombre de cœurs logiques de la machine. Utiliser `Runtime.getRuntime().availableProcessors()` garantit que nous ne surchargeons pas le CPU, ce qui le ralentirait en réalité.

@@ -73,8 +73,6 @@ Trong hướng dẫn này, chúng tôi sẽ hướng dẫn một giải pháp ho
 
 ---
 
-![Sơ đồ mô tả luồng từ thư mục HTML → bộ chuyển đổi Java hàng loạt → thư mục đầu ra PNG (convert html to png)](https://example.com/convert-html-to-png-flow.png "luồng convert html to png")
-
 *Văn bản thay thế hình ảnh: sơ đồ minh họa cách convert html to png bằng quy trình Java hàng loạt.*
 
 ## Câu trả lời nhanh

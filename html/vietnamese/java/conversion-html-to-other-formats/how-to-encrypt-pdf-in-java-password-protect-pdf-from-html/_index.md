@@ -166,8 +166,6 @@ Converter.convertDocument(
 
 ### Tổng Quan Trực Quan
 
-![sơ đồ cách mã hoá pdf](https://example.com/images/pdf-encryption.png "sơ đồ cách mã hoá pdf")
-
 *Biểu đồ minh họa luồng: HTML → Converter → PdfSaveOptions (với mã hoá) → PDF Đã Mã Hoá.*
 
 ---

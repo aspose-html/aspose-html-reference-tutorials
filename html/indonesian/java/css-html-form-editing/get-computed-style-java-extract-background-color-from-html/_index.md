@@ -199,8 +199,6 @@ Anda dapat memisahkan string berdasarkan koma, memangkas tanda kurung, dan mengu
 
 ## Referensi Visual
 
-![Get computed style java console output showing background color](https://example.com/images/get-computed-style-java.png "Get computed style java console output showing background color")
-
 *Tangkapan layar di atas menggambarkan output konsol ketika warna latar belakang berhasil diekstrak.*
 
 ---

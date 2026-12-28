@@ -258,8 +258,6 @@ Ezek a témák mind hasonló mintát követnek: betöltés, opciók beállítás
 
 ---
 
-![Diagram, amely bemutatja, hogyan töltődik be a HTML, szűrődik a hivatkozások és bekezdések szerint, és mentődik Markdownként – a hivatkozások exportálásának illusztrációja](https://example.com/diagram.png "Hogyan exportáljunk hivatkozásokat HTML‑ról Markdownra diagram")
-
 *Kép alt szöveg:* **hivatkozások exportálása diagram**
 
 ### TL;DR

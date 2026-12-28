@@ -120,8 +120,6 @@ bitmap.Save(outputPath, ImageFormat.Png);
 
 プログラムを実行すると、指定した場所に `output.png` が生成されます。開くと 800 × 600 の白いキャンバスに **Hello** が太字で中央（または HTML の指定に応じて左寄せ）に描画されているはずです。以下はイメージのプレースホルダーです：
 
-![HTML をレンダリングする例](https://example.com/placeholder.png "Aspose.Html を使用して HTML を PNG にレンダリングする方法")
-
 *画像の代替テキスト*: **HTML をレンダリングする方法** – Aspose.Html が生成したサンプル出力 PNG。
 
 ## エッジケースとよくある質問

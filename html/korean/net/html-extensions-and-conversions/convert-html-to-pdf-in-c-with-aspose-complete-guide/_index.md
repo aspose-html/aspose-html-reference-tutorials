@@ -180,8 +180,6 @@ class Program
 
 프로그램을 실행하면 친절한 확인 메시지가 출력되고 `output.pdf`가 생성됩니다. PDF를 열어 보면 깨끗한 텍스트, 부드러운 그래픽, 정확한 폰트 렌더링을 확인할 수 있습니다. 이것이 잘 튜닝된 **convert html to pdf** 파이프라인의 결과입니다.
 
-![convert html to pdf example using Aspose](https://example.com/convert-html-to-pdf.png "convert html to pdf example using Aspose")
-
 *(이미지 alt 텍스트는 SEO 요구사항을 만족시키기 위해 “convert html to pdf example using Aspose”로 고정했습니다.)*
 
 ## Common Questions & Gotchas

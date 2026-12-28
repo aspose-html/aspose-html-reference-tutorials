@@ -40,8 +40,6 @@ In deze gids lopen we stap voor stap door een complete, end‑to‑end‑oplossi
 
 Geen externe services, geen bestands‑I/O, alleen pure C#‑code die je in elke console‑ of ASP.NET‑project kunt gebruiken.
 
-![Voorbeeld van HTML maken vanuit string, toont codefragment en console‑uitvoer](https://example.com/create-html-from-string.png "Voorbeeld van HTML maken vanuit string")
-
 *Image alt text: Voorbeeld van HTML maken vanuit string, toont codefragment en console‑uitvoer.*
 
 ## Vereisten

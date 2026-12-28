@@ -173,8 +173,6 @@ A: Lägg koden i en loop, ändra in‑/ut‑sökvägarna per iteration, och åte
 
 ## 🎨 Visuell översikt
 
-![Konvertera EPUB till PDF med större basteckenstorlek – Java‑illustration](https://example.com/convert-epub-to-pdf-diagram.png "konvertera epub to pdf")
-
 *Diagrammet visar flödet: ladda EPUB → injicera CSS → konvertera → PDF med ökad teckenstorlek.*
 
 ---

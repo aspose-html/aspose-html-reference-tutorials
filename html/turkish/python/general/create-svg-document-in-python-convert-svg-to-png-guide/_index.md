@@ -195,8 +195,6 @@ Sonra, metin katmanları ekleme, görüntü gömme veya SVG'lerden çok sayfalı
 
 Zorlandığınız garip bir SVG'niz mi var? Yorum bırakın, birlikte sorun giderelim. Kodlamanın tadını çıkarın ve bu vektörleri net PNG'lere dönüştürmenin keyfini yaşayın! 
 
-![SVG belgesi oluşturma iş akışını gösteren diyagram](https://example.com/images/svg-to-png-workflow.png "SVG belgesi oluşturma iş akışını gösteren diyagram")
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.

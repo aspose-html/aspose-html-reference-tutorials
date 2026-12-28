@@ -193,5 +193,3 @@ Nyní máte spolehlivou, end‑to‑end metodu pro **create gif from svg** pomoc
 Co dál? Zkuste převést dávku SVG ikon na GIF náhledy, experimentujte s různými nastaveními `ConversionOptions`, nebo prozkoumejte export do dalších rastrových formátů jako PNG či JPEG. Ať už zvolíte jakýkoli směr, máte pevný základ pro práci s vektor‑na‑raster transformacemi v Javě.
 
 Pokud narazíte na problémy nebo máte nápady na rozšíření, neváhejte zanechat komentář níže. Šťastné kódování a užívejte si převod těch živých SVG do sdílených GIFů! 
-
-![create gif from svg example](https://example.com/images/create-gif-from-svg.png "Illustration of SVG animation being converted to GIF")

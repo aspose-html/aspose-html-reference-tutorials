@@ -167,8 +167,6 @@ Converter.convertDocument(
 
 ### Görsel Genel Bakış
 
-![pdf şifreleme diyagramı](https://example.com/images/pdf-encryption.png "pdf şifreleme diyagramı")
-
 *Diyagram akışı gösterir: HTML → Converter → PdfSaveOptions (şifreleme ile) → Şifreli PDF.*
 
 ---

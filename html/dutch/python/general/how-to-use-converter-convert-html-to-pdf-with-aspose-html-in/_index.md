@@ -176,8 +176,6 @@ Dit patroon schaalt goed voor geautomatiseerde rapport‑generatie‑pipelines.
 
 ## Image: How to Use Converter Diagram
 
-![how to use converter example diagram](https://example.com/images/how-to-use-converter.png "how to use converter")
-
 *Alt‑tekst:* **how to use converter** – visuele stroom van het laden van HTML tot het opslaan van PDF.
 
 ## Common Questions Answered

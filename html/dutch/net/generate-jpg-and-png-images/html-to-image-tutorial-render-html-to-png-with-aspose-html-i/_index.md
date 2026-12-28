@@ -231,8 +231,6 @@ Ja, maar vergeet niet streams te disposen (`using`‑statements) om geheugenlekk
 
 ## Visueel overzicht
 
-![Diagram dat de html naar afbeelding tutorial workflow illustreert – HTML laden, opties configureren, renderen en PNG opslaan](https://example.com/placeholder.png "html naar afbeelding tutorial diagram")
-
 *De afbeelding hierboven schetst het end‑to‑end proces dat in deze tutorial wordt beschreven.*
 
 ## Conclusie

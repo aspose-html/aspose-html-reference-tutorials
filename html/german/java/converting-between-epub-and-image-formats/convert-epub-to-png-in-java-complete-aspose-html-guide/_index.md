@@ -176,8 +176,6 @@ for (int i = 1; i <= totalPages; i++) {
 
 Nach dem Ausführen des Programms sollten Sie eine PNG‑Datei sehen, die die erste Seite des EPUBs widerspiegelt. Öffnen Sie sie mit einem beliebigen Bildbetrachter – Windows Photos, macOS Preview oder sogar einem Webbrowser. Die Abmessungen entsprechen der im EPUB‑CSS definierten Viewport‑Größe, und der Text sollte auswählbar sein, wenn Sie später einen OCR‑Schritt ausführen.
 
-![convert epub to png Beispielausgabe](https://example.com/images/epub-page1.png "convert epub to png Beispielausgabe")
-
 *Alt-Text:* **convert epub to png** Beispielausgabe, die eine gerenderte E‑Book‑Seite zeigt.
 
 ## Zusammenfassung & nächste Schritte

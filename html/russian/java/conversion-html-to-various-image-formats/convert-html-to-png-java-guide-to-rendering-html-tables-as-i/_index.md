@@ -172,8 +172,6 @@ public class JsDomManipulation {
 
 При открытии `table.png` вы должны увидеть примерно следующее:
 
-![convert html to png example output](https://example.com/assets/table.png "convert html to png – rendered table")
-
 Изображение показывает таблицу из 5 строк с шаблоном «Row 1 – Odd» … «Row 5 – Odd», стилизованную тонкими границами и отступами.
 
 ## Common pitfalls and how to avoid them

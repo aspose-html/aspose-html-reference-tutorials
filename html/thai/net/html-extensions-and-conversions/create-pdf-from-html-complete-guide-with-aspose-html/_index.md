@@ -146,8 +146,6 @@ namespace AsposeHtmlToPdfDemo
 - **ภาพ:** PDF หน้าหนึ่งที่มีหัวเรื่องและย่อหน้า ย่อหน้าข้อความแสดงผลคมชัด, ไม่มีการเบลอจาก anti‑aliasing  
 - **ข้อความคอนโซล:** `PDF successfully created at: output/hinted.pdf`
 
-![Create PDF from HTML example](https://example.com/images/create-pdf-from-html.png "Create PDF from HTML – rendered output")
-
 *ข้อความแทนภาพ:* **ตัวอย่างการสร้าง pdf จาก html** – แสดง PDF ที่เรนเดอร์พร้อมข้อความที่ใช้ hinting
 
 ## ปรับปรุงคุณภาพข้อความใน PDF – ทำไม Hinting ถึงช่วยได้

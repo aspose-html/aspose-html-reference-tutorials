@@ -170,8 +170,6 @@ class Program
 
 **Oczekiwany wynik:** Plik o nazwie `output.pdf` znajdujący się obok `input.html`. Otwórz go, a zobaczysz wierną reprezentację PDF oryginalnej strony, wraz ze wszelką zawartością generowaną przez JavaScript.
 
-![Podgląd wyniku tutorialu HTML do PDF](https://example.com/preview.png "Poradnik HTML do PDF – wyrenderowany wynik PDF")
-
 *Tekst alternatywny obrazu:* **html to pdf tutorial** podgląd pokazujący wyrenderowaną stronę PDF.
 
 ## Zakończenie  

@@ -209,5 +209,3 @@ Kör programmet (`dotnet run`), och öppna sedan `C:\Temp\Images\output.png`. Om
 Känn dig fri att justera dimensionerna, prova olika HTML‑snuttar, eller integrera detta kodexempel i ett web‑API som levererar PNG‑förhandsvisningar i realtid. Himlen är gränsen när du vet **hur man renderar HTML** programatiskt.
 
 ---
-
-![Exempel på hur man renderar HTML som PNG](https://example.com/placeholder.png "Hur man renderar HTML som PNG – exempeloutput")

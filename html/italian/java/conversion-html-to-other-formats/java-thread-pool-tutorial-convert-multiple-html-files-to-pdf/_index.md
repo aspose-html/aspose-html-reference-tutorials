@@ -51,8 +51,6 @@ Ecco la questione: il `ExecutorService` di Java ti permette di avviare un **fixe
 
 È tutto. Nessun server aggiuntivo, nessuna acrobazia Docker. Solo Java puro e una solida base **java thread pool tutorial**.
 
-![diagramma del tutorial java thread pool](https://example.com/thread-pool-diagram.png "java thread pool tutorial – panoramica visiva del flusso di conversione parallela")
-
 *Testo alternativo: diagramma che illustra un java thread pool tutorial che elabora più file HTML contemporaneamente.*
 
 ## Passo 1 – Elenca i file HTML da convertire  

@@ -152,5 +152,3 @@ for (String url : urls) {
 欢迎尝试：为打印质量的资产调整 DPI，若文件大小是关键可将 PNG 换成 JPEG，或将此代码集成到 CI 流水线，实现自动化 UI 回归测试。
 
 如果你在其他环境下 **how to convert html** 时遇到问题，或需要身份验证的技巧，欢迎在下方留言。祝编码愉快！
-
-![how to capture screenshot of a webpage using Aspose HTML Java](https://example.com/assets/screenshot-demo.png "how to capture screenshot of a webpage using Aspose HTML Java")

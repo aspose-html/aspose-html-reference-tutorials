@@ -283,8 +283,6 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử render ảnh toàn màn hì
 
 Nếu gặp khó khăn hoặc có trường hợp sử dụng thú vị muốn chia sẻ, hãy để lại bình luận bên dưới. Chúc bạn lập trình vui vẻ!  
 
-![chuyển đổi html sang hình ảnh ví dụ đầu ra](https://example.com/placeholder-output.png "convert html to image example output")
-
 ## Các tutorial liên quan
 
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)

@@ -156,5 +156,3 @@ Bây giờ bạn đã có một giải pháp toàn diện, đầu‑cuối cho *
 Hãy thoải mái thử nghiệm: thay đổi DPI để có tài sản chất lượng in, đổi PNG sang JPEG nếu kích thước tệp quan trọng, hoặc tích hợp đoạn mã này vào pipeline CI để tự động kiểm thử UI regression.  
 
 Có câu hỏi về **cách chuyển đổi html** trong các môi trường khác, hoặc cần trợ giúp về các thủ thuật xác thực? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!  
-
-![cách chụp ảnh màn hình của một trang web bằng Aspose HTML Java](https://example.com/assets/screenshot-demo.png "cách chụp ảnh màn hình của một trang web bằng Aspose HTML Java")

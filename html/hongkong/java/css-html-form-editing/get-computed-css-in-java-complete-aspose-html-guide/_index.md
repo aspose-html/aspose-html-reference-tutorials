@@ -193,8 +193,6 @@ public class ComputedStyleDemo {
 
 ## 圖表 – 視覺概覽
 
-![顯示在 Java 中取得計算後 CSS 流程的圖示](https://example.com/diagram-get-computed-css.png "Diagram showing get computed css process in Java")
-
 *此圖示說明了從載入 HTML 字串到擷取計算後 CSS 值的流程。*
 
 ## 結論

@@ -148,8 +148,6 @@ public class JsExecution {
 
 프로그램을 실행하면 다음과 유사한 PNG가 생성됩니다:
 
-![HTML 렌더링 예시 스크린샷](https://example.com/assets/render-html-example.png "HTML 렌더링 스크린샷")
-
 *이미지 대체 텍스트: “HTML 렌더링 예시 스크린샷”* – 주요 키워드가 alt 속성에 포함되어 이미지 SEO를 만족합니다.
 
 ## 일반 변형 및 엣지 케이스

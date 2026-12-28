@@ -227,8 +227,6 @@ namespace HtmlToPngDemo
 
 运行 `dotnet run`，控制台会确认成功。打开 `output.png`——你应当看到与 `input.html` 完全一致的视觉呈现。
 
-![渲染 html 为 png 示例](https://example.com/render-html-to-png.png "渲染 html 为 png 输出示例")
-
 *图片替代文字:* **render html to png example** – 显示从 HTML 文件生成的 PNG。
 
 ## 常见问题

@@ -251,8 +251,6 @@ Pruébalos, y verás rápidamente cuán flexible puede ser Aspose.HTML para cual
 
 ¡Feliz codificación! 🚀
 
-![Ejemplo de párrafo con estilo – cambiar estilo del párrafo](https://example.com/images/change-paragraph-style.png "ejemplo de cambiar estilo del párrafo")
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

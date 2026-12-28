@@ -191,8 +191,6 @@ A: Verwenden Sie `PdfConversionOptions.setPdfACompliance(PdfACompliance.PdfA_1b)
 
 ## Visueller Überblick
 
-![Beispiel-Diagramm zum Komprimieren von PDF](https://example.com/images/compress-pdf-diagram.png "Diagramm, das die Konvertierungspipeline von HTML → Sandbox (benutzerdefinierter Bildschirm) → PDF‑Optionen (Komprimierung) → Ausgabepdf zeigt")
-
 *Der Alt‑Text enthält das Hauptkeyword, um SEO‑Anforderungen zu erfüllen.*
 
 ## Fazit

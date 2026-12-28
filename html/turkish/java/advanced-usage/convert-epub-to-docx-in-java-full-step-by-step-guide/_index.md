@@ -61,8 +61,6 @@ Orijinal düzeni kaybetmeden **how to convert EPUB** dosyalarını düzenlenebil
 
 Hepsi bu. Ağır PDF araçları, Office otomasyonu ve lisans sıkıntıları yok—Aspose.HTML for Java sizin için ağır işi hallediyor.
 
-![convert epub to docx örneği](https://example.com/convert-epub-to-docx.png "EPUB'u DOCX'e dönüştüren Java kodunun ekran görüntüsü")
-
 *Alt metin: convert epub to docx örneği, Java kodu ve çıktı dosyasını gösteriyor.*
 
 ## EPUB'u DOCX'e Dönüştür – Genel Bakış

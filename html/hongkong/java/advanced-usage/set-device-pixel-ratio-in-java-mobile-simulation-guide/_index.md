@@ -126,8 +126,6 @@ Header background: rgb(255, 255, 255)
 
 ## 視覺概覽
 
-![示意圖說明在 Aspose.HTML sandbox 中，設定裝置像素比率、自訂 User Agent 與視口如何結合以模擬行動裝置](https://example.com/images/sandbox-diagram.png)
-
 *圖片的 alt 文字包含主要關鍵字，有助於搜尋爬蟲與螢幕閱讀器。*
 
 ## 常見陷阱與避免方法

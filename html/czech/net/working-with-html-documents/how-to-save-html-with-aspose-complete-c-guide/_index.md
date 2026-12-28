@@ -231,8 +231,6 @@ Spusťte jej a uvidíte celý HTML balíček vytištěný do konzole. Nahraďte 
 
 ## Ilustrace obrázku
 
-![how to save html example](https://example.com/placeholder-image.png)
-
 *Alt text:* **how to save html example** – vizualizuje paměťový stream obsahující HTML + zdroje.
 
 ---

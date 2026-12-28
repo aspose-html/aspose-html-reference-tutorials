@@ -36,8 +36,6 @@ Cubrirémos todo lo que necesitas—sin documentación externa, solo código Jav
 
 ---
 
-![diagrama del tutorial de multihilos en java que muestra un pool de hilos alimentando tareas](https://example.com/images/java-multithreading-tutorial.png "diagrama del tutorial de multihilos en java")
-
 ## java multithreading tutorial – Configura un Fixed Thread Pool
 
 Un **fixed thread pool** limita la cantidad de hilos que se ejecutan concurrentemente, evitando que tu aplicación genere demasiados hilos del SO y agote los recursos. Aquí creamos un pool con cuatro trabajadores:

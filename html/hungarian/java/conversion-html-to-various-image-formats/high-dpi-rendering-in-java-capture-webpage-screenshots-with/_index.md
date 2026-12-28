@@ -229,5 +229,3 @@ A: A magasabb arányok megsokszorozzák a pixel számot, így egy 2× DPI‑s k�
 Nyugodtan kísérletezz – cseréld ki az URL‑t, módosítsd a DPI‑t, vagy válts más kimeneti formátumra. Ugyanez a minta használható bélyegképek, PDF‑készítés vagy akár képek gépi tanulási csővezetékekbe való betáplálásához is.  
 
 Van még kérdésed? Írj egy megjegyzést, és jó kódolást kívánunk!
-
-![high dpi rendering example](https://example.com/high-dpi-rendering.png "high dpi rendering example")

@@ -226,8 +226,6 @@ PdfGenerator.AddPdfPages(pdf, htmlContent, PageSize.A4,
 
 运行示例后，使用任意 PDF 阅读器打开 `output.pdf`。你应该能看到 `input.html` 的忠实渲染——标题、段落以及图片（若有）都整齐地排布在 A4 页面上。文件大小通常在 50 KB（纯文本）到几百 KB（图片密集）之间。
 
-![create pdf from html example output](https://example.com/assets/create-pdf-from-html.png "create pdf from html example output")
-
 *上图展示了一个简单的 HTML 页面被转换为整洁的 PDF。*
 
 ## 小结与后续

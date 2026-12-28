@@ -195,8 +195,6 @@ Se você precisar de cálculos de layout CSS ou renderização real, ainda preci
 
 ## Visão Geral Visual
 
-![Diagrama de fluxo de Execute JavaScript Java](https://example.com/execute-js-java.png "Diagrama Execute JavaScript Java mostrando carregamento do documento → motor de script → modificação do DOM → saída")
-
 *Texto alternativo da imagem:* *diagrama execute javascript java ilustrando os passos para executar JavaScript em HTML e anexar um elemento ao body.*
 
 ## Conclusão

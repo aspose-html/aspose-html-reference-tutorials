@@ -40,8 +40,6 @@ url: /ar/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-st
 
 هذا كل شيء—بدون متصفحات خارجية، بدون محركات عرض ثقيلة. هل أنت مستعد؟ لنبدأ.
 
-![كيفية استخدام مثال عرض aspose](https://example.com/placeholder.png "كيفية استخدام مثال عرض aspose")
-
 ## الخطوة 1 – تثبيت حزمة NuGet الخاصة بـ Aspose.HTML
 
 أولًا وقبل كل شيء. افتح الطرفية الخاصة بمشروعك وشغّل:

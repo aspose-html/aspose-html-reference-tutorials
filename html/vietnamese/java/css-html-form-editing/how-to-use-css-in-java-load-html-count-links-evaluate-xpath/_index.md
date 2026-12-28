@@ -257,8 +257,6 @@ Bạn đã sẵn sàng thử nghiệm? Hãy thay selector CSS bằng `section ar
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy chia sẻ, star repository, hoặc để lại bình luận với các trường hợp sử dụng của bạn. Chúc lập trình vui vẻ!
 
-![ví dụ cách sử dụng css diagram](https://example.com/diagram.png "ví dụ cách sử dụng css diagram")
-
 ---
 
 ## Bạn Nên Học Gì Tiếp Theo?

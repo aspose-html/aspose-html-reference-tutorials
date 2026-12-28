@@ -258,8 +258,6 @@ Denemeye hazır mısınız? CSS seçiciyi `section article[data-id]` olarak değ
 
 Bu rehberi faydalı bulduysanız, paylaşın, depoyu yıldızlayın veya kendi kullanım senaryolarınızı yorum olarak bırakın. İyi kodlamalar!
 
-![css örneği kullanım diyagramı](https://example.com/diagram.png "css örneği")
-
 ---
 
 ## What Should You Learn Next?

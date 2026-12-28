@@ -254,7 +254,6 @@ Aspose.HTML HTML फ़ाइल के स्थान के आधार प�
 
 ## विज़ुअल सारांश
 
-![convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 [convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 
 *छवि मूल HTML और जेनरेटेड PDF का साइड‑बाय‑साइड दृश्य दिखाती है।*

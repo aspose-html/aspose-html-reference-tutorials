@@ -69,8 +69,6 @@ url: /th/net/html-extensions-and-conversions/how-to-use-ziphandler-archive-webpa
 
 แค่นั้นเอง พร้อมหรือยัง? ไปเริ่มกันเลย
 
-![Diagram illustrating how to use ZipHandler to archive a webpage as zip](https://example.com/ziphandler-diagram.png "Diagram showing how to use ZipHandler to archive a webpage as zip")
-
 ## How to Use ZipHandler: Setting Up the ZIP Archive
 
 สิ่งแรกที่คุณต้องทำคือสร้างอินสแตนซ์ของ `ZipHandler` คิดว่าเป็น “คอนเทนเนอร์” ที่จะรับข้อมูลที่คุณสตรีมเข้าไป คุณจะระบุเส้นทางไฟล์ที่ไฟล์ `.zip` สุดท้ายควรอยู่

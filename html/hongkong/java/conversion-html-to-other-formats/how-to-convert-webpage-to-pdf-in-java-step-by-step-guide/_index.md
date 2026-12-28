@@ -56,8 +56,6 @@ url: /zh-hant/java/conversion-html-to-other-formats/how-to-convert-webpage-to-pd
 
 ---
 
-![如何將網頁轉換為 PDF 範例](https://example.com/images/convert-webpage-to-pdf.png "使用 Aspose.HTML 在 Java 中將網頁轉換為 PDF 的示意圖")
-
 ## 第一步 – 設定渲染 Sandbox（主要關鍵字實作）
 
 當你轉換即時網頁時，渲染引擎需要了解視口尺寸、裝置像素比率以及其他環境細節。若沒有 sandbox，可能會出現內容被裁切或圖片遺失的情況。

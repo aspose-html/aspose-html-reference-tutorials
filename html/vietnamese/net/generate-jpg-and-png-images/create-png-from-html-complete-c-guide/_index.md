@@ -169,8 +169,6 @@ foreach (var file in htmlFiles)
 
 ---
 
-![Sơ đồ minh họa luồng từ tệp HTML → engine render Aspose.HTML → đầu ra PNG](https://example.com/placeholder.png "Sơ đồ quy trình tạo PNG từ HTML")
-
 *Văn bản thay thế ảnh:* **Sơ đồ quy trình tạo PNG từ HTML**
 
 ---

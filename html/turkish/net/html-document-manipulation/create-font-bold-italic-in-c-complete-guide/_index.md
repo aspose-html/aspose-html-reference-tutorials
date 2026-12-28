@@ -171,8 +171,6 @@ Sırada ne var? `Font` familyasını değiştirin, `WebFontStyle.Underline` ile 
 
 Örneği istediğiniz gibi özelleştirmekten, daha büyük bir web‑üretim hattına eklemekten veya yorumlarda kendi ayarlamalarınızı paylaşmaktan çekinmeyin. Kodlamanın tadını çıkarın! 
 
-![Eğitimde oluşturulan kalın‑italik Arial metnini gösteren ekran görüntüsü – create font bold italic örneği](https://example.com/images/create-font-bold-italic.png "create font bold italic örneği")
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.

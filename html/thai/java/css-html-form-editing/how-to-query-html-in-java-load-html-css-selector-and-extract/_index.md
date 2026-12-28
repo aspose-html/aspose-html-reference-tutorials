@@ -176,8 +176,6 @@ Heading 2: Chapter 2 – Getting Started
 
 ## โบนัส: ภาพรวมเชิงภาพ (Image)
 
-![แผนภาพวิธี query html แสดงขั้นตอน load → CSS selector → การสกัดด้วย XPath](https://example.com/images/query-html-diagram.png "แผนภาพวิธี query html แสดงขั้นตอน load → CSS selector → การสกัดด้วย XPath")
-
 *ข้อความแทนภาพ (Alt text) มีคีย์เวิร์ดหลักเพื่อสนับสนุน SEO สำหรับรูปภาพ*
 
 ---

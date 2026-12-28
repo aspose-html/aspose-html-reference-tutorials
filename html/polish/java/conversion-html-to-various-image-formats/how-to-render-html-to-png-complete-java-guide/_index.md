@@ -198,8 +198,6 @@ Zobaczysz komunikat w konsoli potwierdzający sukces, a PNG pojawi się w miejsc
 
 ## Zrzut ekranu oczekiwanego wyniku
 
-![jak renderować wynik html](https://example.com/output-screenshot.png "Zrzut ekranu renderowanego pliku PNG – jak renderować html")
-
 *Powyższy obraz przedstawia typowy wynik przy renderowaniu prostej strony HTML.*
 
 ---

@@ -175,8 +175,6 @@ styles.css   (auto‑generated stylesheet)
 
 任意のブラウザーで `document.html` を開くと、`input.docx` と同等のビジュアルが忠実に再現されます。画像が欠けていたりリンクが切れていたりすることはなく、アーカイブは完全に自己完結しています。
 
-![DOCX から HTML アーカイブ、ZIP ファイルへのフローを示す図](https://example.com/diagram-create-html-archive-from-docx.png "DOCX から HTML アーカイブを作成するフローダイアグラム")
-
 *画像の代替テキスト: 「DOCX から HTML アーカイブを作成し、Word ドキュメントから ZIP ファイルを生成する方法を示す図」*
 
 ---

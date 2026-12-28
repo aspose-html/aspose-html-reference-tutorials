@@ -56,8 +56,6 @@ url: /zh/java/conversion-html-to-other-formats/how-to-convert-webpage-to-pdf-in-
 
 ---
 
-![如何将网页转换为 PDF 示例](https://example.com/images/convert-webpage-to-pdf.png "使用 Aspose.HTML 在 Java 中将网页转换为 PDF 的示意图")
-
 ## 第一步 – 设置渲染沙箱（核心关键词实践）
 
 在转换实时网页时，渲染引擎需要了解视口尺寸、设备像素比以及其他环境细节。没有沙箱，你可能会得到被裁剪的内容或缺失的图片。

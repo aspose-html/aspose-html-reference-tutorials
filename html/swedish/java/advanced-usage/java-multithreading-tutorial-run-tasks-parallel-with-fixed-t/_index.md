@@ -35,8 +35,6 @@ Vi kommer att täcka allt du behöver—inga externa dokument, bara ren Java‑k
 
 ---
 
-![java multithreading tutorial-diagram som visar en trådpool som matar upp uppgifter](https://example.com/images/java-multithreading-tutorial.png "java multithreading tutorial diagram")
-
 ## java multithreading tutorial – Skapa en Fixed Thread Pool
 
 En **fixed thread pool** begränsar antalet samtidigt körande trådar, vilket förhindrar att din applikation skapar för många OS‑trådar och uttömmer resurser. Här skapar vi en pool med fyra arbetare:

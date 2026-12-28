@@ -148,8 +148,6 @@ public class MyHandler : ResourceHandler
 
 ## Görsel açıklama
 
-![create memory stream c# sürecini gösteren diyagram](https://example.com/images/create-memory-stream-diagram.png)
-
 *Alt metin:* create memory stream c# sürecini gösteren diyagram
 
 ## Tam Çalıştırılabilir Örnek

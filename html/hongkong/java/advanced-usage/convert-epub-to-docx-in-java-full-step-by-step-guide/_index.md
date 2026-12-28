@@ -60,8 +60,6 @@ We’ll cover everything you need: the required Maven dependency, a complete cod
 
 就這些。無需繁重的 PDF 工具、Office 自動化，也不會有授權困擾——Aspose.HTML for Java 會為你處理所有繁雜工作。
 
-![將 EPUB 轉換為 DOCX 範例](https://example.com/convert-epub-to-docx.png "Java 程式碼將 EPUB 轉換為 DOCX 的螢幕截圖")
-
 *Alt text: 將 EPUB 轉換為 DOCX 範例，顯示 Java 程式碼與輸出檔案。*
 
 ## Convert EPUB to DOCX – Overview

@@ -251,8 +251,6 @@ public class ParallelConversionTutorial {
 
 ## 图片示例
 
-![将 HTML 转换为 PDF 示例](https://example.com/convert-html-to-pdf-diagram.png "展示使用固定线程池并行将 HTML 文件转换为 PDF 的示意图")
-
 [将 HTML 转换为 PDF 示例](https://example.com/convert-html-to-pdf-diagram.png "展示使用固定线程池并行将 HTML 文件转换为 PDF 的示意图")
 
 *该示意图（alt 文本包含主要关键词）展示了每个线程如何获取 HTML 文件、执行转换并写入 PDF 输出。*  

@@ -141,8 +141,6 @@ System.out.println("HTML rendered to PNG at: " + outputPath);
 
 IDE からまたは `java -cp ...` でプログラムを実行し、`output/cssGrid.png` を確認してください。400 × 200 px の矩形が表示され、2 つの色付きセルが “A” と “B” のラベル付きで、10 ピクセルの隙間で分かれ、すべてが濃い線で囲まれているはずです。
 
-![HTML を PNG にレンダリングする例](https://example.com/assets/cssGrid.png "Aspose.HTML を使用した HTML の PNG へのレンダリング結果")
-
 *代替テキスト:* **HTML をレンダリングする方法** の例で、CSS Grid が PNG としてレンダリングされています。
 
 画像がずれているように見える場合—フォントが欠けている可能性があります—HTML にウェブフォントを埋め込むか、`saveOptions.setFontEmbeddingMode(FontEmbeddingMode.EMBED_ALL);` を使用することを検討してください。

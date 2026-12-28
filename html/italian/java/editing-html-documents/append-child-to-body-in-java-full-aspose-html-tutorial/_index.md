@@ -138,8 +138,6 @@ E `modified.html` ora appare così (estratto):
 
 Nota il nuovo `<p>` subito prima del tag di chiusura `</body>` – è l'effetto **aggiungere figlio al body** che volevamo ottenere.
 
-![Diagramma che mostra un nodo paragrafo aggiunto all'elemento body – aggiungere figlio al body](https://example.com/append-child-body.png "esempio di aggiungere figlio al body")
-
 *Testo alternativo immagine: **append child to body** illustrazione*
 
 ## Domande frequenti e insidie

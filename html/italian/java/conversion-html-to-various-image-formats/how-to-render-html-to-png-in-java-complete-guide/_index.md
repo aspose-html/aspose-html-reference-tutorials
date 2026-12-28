@@ -142,8 +142,6 @@ Dietro le quinte Aspose.HTML analizza il markup, costruisce un DOM, applica il C
 
 Esegui il programma dal tuo IDE o via `java -cp ...` e apri `output/cssGrid.png`. Dovresti vedere un rettangolo di 400 × 200 px con due celle colorate etichettate “A” e “B”, separate da uno spazio di 10 pixel, tutte bordate da una linea scura.
 
-![come rendere html in PNG esempio](https://example.com/assets/cssGrid.png "Risultato del rendering di HTML in PNG usando Aspose.HTML")
-
 *Testo alternativo:* **come rendere html** esempio che mostra un CSS Grid renderizzato come PNG.
 
 Se l'immagine appare sbagliata—ad esempio i font mancano—considera di incorporare web‑font nell'HTML o di usare `saveOptions.setFontEmbeddingMode(FontEmbeddingMode.EMBED_ALL);`.

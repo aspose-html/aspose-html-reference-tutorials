@@ -149,8 +149,6 @@ print(f"✅ HTML successfully converted to PDF: {pdf_output}")
 
 Betik çalıştırıldıktan sonra `output.pdf`, `input.html` dosyasının sadık bir temsilini içerir. Fontların, görsellerin ve sayfa sonlarının orijinal web sayfasıyla eşleştiğini doğrulamak için herhangi bir PDF görüntüleyicide açın.
 
-![Conversion diagram](https://example.com/conversion-diagram.png "HTML ve EPUB dosyalarının Aspose HTML Converter kullanılarak PDF’e dönüştürülmesini gösteren diyagram")
-
 *(Görsel alt metni: HTML ve EPUB dosyalarının Aspose HTML Converter kullanılarak PDF’e dönüştürülmesini gösteren diyagram)*
 
 ---

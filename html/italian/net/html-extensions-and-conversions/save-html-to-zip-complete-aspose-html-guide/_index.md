@@ -67,8 +67,6 @@ In questo tutorial percorreremo un esempio completo, eseguibile, che mostra esat
 
 ---
 
-![Diagramma che mostra il flusso di salvataggio HTML in zip](https://example.com/images/save-html-to-zip-diagram.png "diagramma esempio salvataggio html in zip")
-
 ## Salva HTML in ZIP – Panoramica Passo‑Passo
 
 Di seguito il piano ad alto livello. Ogni punto corrisponde a una sezione H2 successiva.

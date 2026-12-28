@@ -69,8 +69,6 @@ In this guide we’ll walk through building a **custom resource handler** in C#,
 
 That’s it. No extra services, no headless browsers, just pure .NET code.
 
-![Custom resource handler saving rendered resources](https://example.com/assets/custom-resource-handler.png "custom resource handler")
-
 ## Step 1: Build a **Custom Resource Handler**
 
 The first thing you need is a class that inherits from `ResourceHandler`. This is where the magic happens: every image, CSS file, or font the renderer requests gets routed through your handler, and you decide where to write it.

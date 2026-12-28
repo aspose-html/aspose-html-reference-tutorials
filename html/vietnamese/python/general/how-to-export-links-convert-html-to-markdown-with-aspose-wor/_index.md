@@ -258,8 +258,6 @@ Mỗi chủ đề này đều theo mẫu tương tự: tải, cấu hình tùy c
 
 ---
 
-![Diagram showing how HTML is loaded, filtered for links and paragraphs, and saved as Markdown – illustrating how to export links](https://example.com/diagram.png "How to export links from HTML to Markdown diagram")
-
 *Văn bản thay thế hình ảnh:* **how to export links diagram**
 
 ---

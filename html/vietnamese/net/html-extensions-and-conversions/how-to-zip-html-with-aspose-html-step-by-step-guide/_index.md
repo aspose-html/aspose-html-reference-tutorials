@@ -152,8 +152,6 @@ Khi khối này hoàn thành, `output.zip` sẽ chứa:
 - `sample.html` (tài liệu chính)  
 - Tất cả các hình ảnh, tệp CSS, tệp JavaScript được tham chiếu, giữ nguyên cấu trúc thư mục của chúng.
 
-![ví dụ cách nén html](https://example.com/placeholder.png "ví dụ cách nén html")
-
 *Hình ảnh trên minh họa cấu trúc thư mục bên trong ZIP được tạo ra.*
 
 ---

@@ -262,8 +262,6 @@ Si tu presupuesto es limitado, la biblioteca de código abierto **JSoup** tambi�
 
 ## 🎨 Visión general visual
 
-![Read HTML file Java – DOM extraction flowchart](https://example.com/images/read-html-java-diagram.png "Read HTML file Java – step-by-step flow")
-
 *Texto alternativo:* **read html file java** diagrama de flujo que muestra los pasos de carga, consulta y extracción de atributos.
 
 ---

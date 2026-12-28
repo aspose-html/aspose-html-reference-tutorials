@@ -262,8 +262,6 @@ Om du har en strikt budget kan det öppna källkods‑biblioteket **JSoup** ocks
 
 ## 🎨 Visuell översikt
 
-![Läs HTML-fil Java – DOM‑extraktionsflödesschema](https://example.com/images/read-html-java-diagram.png "Läs HTML-fil Java – steg‑för‑steg flöde")
-
 *Alt‑text:* **read html file java** flödesschema som visar laddning, frågan och extrahering av attribut.
 
 ---

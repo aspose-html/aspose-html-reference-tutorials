@@ -166,8 +166,6 @@ Converter.convertDocument(
 
 ### Visuell översikt
 
-![hur man krypterar pdf diagram](https://example.com/images/pdf-encryption.png "hur man krypterar pdf diagram")
-
 *Diagrammet illustrerar flödet: HTML → Converter → PdfSaveOptions (med kryptering) → Krypterad PDF.*
 
 ---

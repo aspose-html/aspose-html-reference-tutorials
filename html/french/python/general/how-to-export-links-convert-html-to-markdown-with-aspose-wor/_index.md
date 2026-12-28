@@ -255,8 +255,6 @@ Maintenant que vous avez maîtrisé la conversion **html to markdown** et **how 
 
 Chacun de ces sujets suit un schéma similaire : charger, configurer les options, convertir. La documentation de l'API Aspose.Words (https://docs.aspose.com/words/python-net/) est un excellent compagnon pour aller plus loin.
 
-![Diagramme montrant comment le HTML est chargé, filtré pour les liens et les paragraphes, puis enregistré en Markdown – illustrant comment exporter des liens](https://example.com/diagram.png "Diagramme d'exportation de liens depuis HTML vers Markdown")
-
 *Texte alternatif de l'image :* **diagramme d'exportation de liens**
 
 ### TL;DR

@@ -127,8 +127,6 @@ Open the file in any PDF viewer—Adobe Reader, Foxit, or even a browser—and y
 
 ## Visual Overview
 
-![Diagram showing create pdf from html workflow – load HTML, configure rendering, save as PDF](https://example.com/images/pdf-from-html-workflow.png)
-
 *Alt text:* **create pdf from html workflow diagram**
 
 ## Wrap‑Up

@@ -201,8 +201,6 @@ Nyní můžete otevřít kterýkoli z vygenerovaných `.svg` souborů v Inkscape
 
 Níže je rychlý diagram toku dat – od zdrojového HTML souboru po jednotlivé SVG soubory na disku.
 
-![Extract SVG from HTML process diagram](https://example.com/diagram.png "Extract SVG from HTML workflow")
-
 *Alt text: Diagram ukazující, jak extrahovat SVG z HTML pomocí Pythonu a Aspose.HTML.*
 
 ## Rozšíření řešení

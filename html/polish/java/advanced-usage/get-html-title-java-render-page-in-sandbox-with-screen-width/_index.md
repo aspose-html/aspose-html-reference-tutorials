@@ -165,5 +165,3 @@ Wszystkie te tematy opierają się na tym samym koncepcie piaskownicy, więc wzo
 Pokazaliśmy, jak **get HTML title java** uzyskać niezawodnie, tworząc piaskownicę, która **set screen width java**, ładując zdalną stronę, a następnie **extract page title java** za pomocą jednego wywołania metody. Przykład jest kompletny, działa od razu i pokazuje, dlaczego kontrola rozmiaru okna widoku ma znaczenie dla deterministycznych wyników.  
 
 Wypróbuj go, zmień wymiary ekranu i zobacz, jak tytuły zmieniają się w zależności od punktów przerwania. Gdy poczujesz się pewnie, rozszerz wzorzec o pobieranie meta opisów, tagów Open Graph lub nawet pełnych fragmentów DOM. Miłego kodowania i niech Twoje tytuły zawsze będą dokładne! 
-
-![Get HTML title Java example output](https://example.com/images/get-html-title-java.png "Get HTML title Java – console output showing the extracted title")

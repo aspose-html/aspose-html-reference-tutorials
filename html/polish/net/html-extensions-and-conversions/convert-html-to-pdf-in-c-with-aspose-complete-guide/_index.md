@@ -182,8 +182,6 @@ class Program
 
 Uruchomienie tego programu wyświetla przyjazne potwierdzenie i pozostawia Cię z `output.pdf`. Otwórz PDF — zauważ czysty tekst, gładką grafikę i wierne renderowanie czcionek. To rezultat dobrze dostrojonego potoku **convert html to pdf**.
 
-![convert html to pdf example using Aspose](https://example.com/convert-html-to-pdf.png "convert html to pdf example using Aspose")
-
 *(Tekst alternatywny obrazu jest celowo ustawiony na „convert html to pdf example using Aspose”, aby spełnić wymagania SEO.)*
 
 ## Częste pytania i pułapki

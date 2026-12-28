@@ -202,8 +202,6 @@ Egyszerűen úgy érheted el őket, mint egy szótár: `header['class']` vagy `h
 
 ## Vizuális összefoglaló
 
-![how to load html example](https://example.com/placeholder-image.png "how to load html example")
-
 *Alt text:* how to load html example – egy diagram, amely a fájl beolvasásától a szöveg kinyeréséig mutatja a folyamatot.
 
 ## Összefoglalás

@@ -165,8 +165,6 @@ styles.css   (auto‑generated stylesheet)
 
 Öppna `document.html` i någon webbläsare så ser du en trogen visuell kopia av `input.docx`. Inga saknade bilder, inga brutna länkar – arkivet är verkligen självständigt.
 
-![Diagram som illustrerar flödet från DOCX till HTML‑arkiv till ZIP‑fil](https://example.com/diagram-create-html-archive-from-docx.png "Flödesdiagram för att skapa HTML‑arkiv från DOCX")
-
 *Bildtext: "Diagram som visar hur man skapar HTML archive from DOCX och genererar en ZIP‑fil från ett Word‑dokument."*
 
 ## Slutsats

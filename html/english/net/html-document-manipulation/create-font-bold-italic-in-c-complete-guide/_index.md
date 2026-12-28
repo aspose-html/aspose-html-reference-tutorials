@@ -169,8 +169,6 @@ What’s next? Try swapping the `Font` family, experiment with `WebFontStyle.Und
 
 Feel free to tweak the example, drop it into a larger web‑generation pipeline, or share your own tweaks in the comments. Happy coding! 
 
-![Screenshot showing the bold‑italic Arial text created by the tutorial – create font bold italic example](https://example.com/images/create-font-bold-italic.png "create font bold italic example")
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

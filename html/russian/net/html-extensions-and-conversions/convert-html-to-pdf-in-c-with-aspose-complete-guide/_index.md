@@ -182,8 +182,6 @@ class Program
 
 Запуск этой программы выводит дружелюбное подтверждение и оставляет вас с `output.pdf`. Откройте PDF — обратите внимание на чистый текст, плавную графику и точный рендеринг шрифтов. Это результат хорошо настроенного конвейера **convert html to pdf**.
 
-![convert html to pdf example using Aspose](https://example.com/convert-html-to-pdf.png "convert html to pdf example using Aspose")
-
 *(Текст alt изображения намеренно установлен как “convert html to pdf example using Aspose” для удовлетворения SEO‑требований.)*
 
 ## Часто задаваемые вопросы и подводные камни

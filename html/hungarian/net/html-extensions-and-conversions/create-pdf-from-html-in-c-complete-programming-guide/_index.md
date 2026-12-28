@@ -226,8 +226,6 @@ C#‑ban a HTML‑t szakaszokra is feloszthatod, és többször meghívhatod az 
 
 A minta futtatása után nyisd meg az `output.pdf`‑t bármely PDF‑olvasóval. Látni fogod az `input.html` hűséges megjelenítését – címsorok, bekezdések és képek (ha vannak) mind A4 oldalakon. A fájlméret általában 50 KB körül van egyszerű szöveg esetén, néhány száz kilobájt képes oldalaknál.
 
-![create pdf from html example output](https://example.com/assets/create-pdf-from-html.png "create pdf from html example output")
-
 *A fenti képernyőkép egy egyszerű HTML oldalt mutat, amely tiszta PDF‑vé lett átalakítva.*
 
 ## Összefoglalás & Következő

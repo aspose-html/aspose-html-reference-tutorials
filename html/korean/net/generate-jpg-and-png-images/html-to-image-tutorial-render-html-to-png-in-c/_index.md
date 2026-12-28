@@ -130,8 +130,6 @@ using (Bitmap bitmapImage = document.RenderToBitmap(renderingOptions))
 
 프로그램을 실행(`dotnet run`)하면 프로젝트 폴더에 **hello.png** 라는 파일이 생성됩니다. 파일을 열면 흰색 캔버스 위에 Arial 24 pt로 렌더링된 큰 “Hello, world!” 헤딩이 표시됩니다.
 
-![Diagram showing HTML to image conversion flow](https://example.com/diagram.png "HTML to Image Conversion Flow"){: alt="HTML을 이미지로 변환 흐름도"}
-
 *(이미지 alt 텍스트는 SEO를 위해 주요 키워드를 포함합니다.)*
 
 ## Step 5: 출력 확인 및 일반적인 엣지 케이스 처리

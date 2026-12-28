@@ -234,5 +234,3 @@ Aspose.HTML มีรุ่นทดลองฟรีพร้อมฟีเ�
 พร้อมสำหรับความท้าทายต่อไปหรือยัง? ลองต่อการแปลงนี้กับตัวส่งออก PDF, หรือสร้าง static‑site generator เล็ก ๆ ที่อ่านโฟลเดอร์ของไฟล์ Markdown แล้วสร้างเว็บไซต์ HTML พร้อมเผยแพร่. ไม่มีขีดจำกัด—ขอให้สนุกกับการเขียนโค้ด!
 
 --- 
-
-![Diagram showing the flow from a Markdown file through Aspose.HTML to an HTML file – convert markdown to html process](https://example.com/convert-markdown-to-html-diagram.png "convert markdown to html diagram")

@@ -181,8 +181,6 @@ public class ConvertEpubToPdf {
 
 ## Visual summary
 
-![EPUB को PDF में बदलते समय फ़ॉन्ट एम्बेड करने की प्रक्रिया दर्शाता आरेख](https://example.com/diagram-embed-fonts.png "How to embed fonts")
-
 *उपरोक्त छवि प्रवाह दिखाती है: EPUB → HTMLDocument → PdfSaveOptions (embed fonts + margins) → Converter → PDF.*
 
 ---

@@ -195,8 +195,6 @@ renderingOptions.setOutputFile("output/example.jpeg");
 
 ## Konfirmasi Visual  
 
-![contoh output render html ke png](https://example.com/assets/rendered-example.png "contoh output render html ke png")
-
 *Gambar di atas menunjukkan PNG yang dihasilkan oleh potongan kode, mengonfirmasi bahwa halaman dirender persis seperti yang diharapkan.*
 
 ---

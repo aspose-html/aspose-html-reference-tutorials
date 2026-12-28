@@ -39,8 +39,6 @@ No external libraries beyond Aspose.HTML are required, and the code runs on any 
 
 ---
 
-![how to emulate iphone screenshot](https://example.com/images/iphone-emulation.png "how to emulate iphone using Aspose.HTML sandbox")
-
 ## How to Emulate iPhone with Aspose.HTML Sandbox
 
 The first thing we need is a `Screen` that reflects the iPhone’s physical dimensions *and* its pixel density. This is the core of **how to emulate iPhone** accurately.

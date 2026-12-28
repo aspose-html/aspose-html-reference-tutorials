@@ -124,8 +124,6 @@ https://example.com/page2
 
 ## Bonus – Visual Summary
 
-![Iterate over NodeList Java diagram showing loading, namespace registration, querySelectorAll, and iteration steps](https://example.com/iterate-nodelist-java.png "Iterate over NodeList Java")
-
 *Alt text includes the primary keyword to satisfy SEO.*
 
 ---

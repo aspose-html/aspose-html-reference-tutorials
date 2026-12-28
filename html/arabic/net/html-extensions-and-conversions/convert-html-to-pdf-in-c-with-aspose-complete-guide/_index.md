@@ -180,8 +180,6 @@ class Program
 
 تشغيل هذا البرنامج يطبع تأكيدًا ودودًا ويترك لك `output.pdf`. افتح الـ PDF—لاحظ النص النظيف، الرسومات السلسة، وعرض الخط بدقة. هذا هو ناتج مسار **convert html to pdf** المُضبط جيدًا.
 
-![مثال تحويل html إلى pdf باستخدام Aspose](https://example.com/convert-html-to-pdf.png "مثال تحويل html إلى pdf باستخدام Aspose")
-
 *(تم تعيين نص بديل للصورة عمدًا إلى “convert html to pdf example using Aspose” لتلبية متطلبات SEO.)*
 
 ## أسئلة شائعة ومشكلات محتملة

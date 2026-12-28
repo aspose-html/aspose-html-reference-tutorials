@@ -227,8 +227,6 @@ Sẵn sàng bước tiếp? Hãy thử kết hợp kỹ thuật này với các 
 
 Có trang HTML khó tính vẫn gây lỗi? Để lại bình luận bên dưới, chúng tôi sẽ cùng bạn khắc phục. Chúc bạn chuyển đổi thành công!
 
-![Diagram illustrating how to limit resources during Aspose HTML to PDF conversion](https://example.com/limit-resources-diagram.png "cách giới hạn tài nguyên")
-
 ## Bạn nên học gì tiếp theo?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

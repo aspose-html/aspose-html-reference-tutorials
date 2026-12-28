@@ -233,8 +233,6 @@ class Program
 
 ## 圖片說明
 
-![how to save html example](https://example.com/placeholder-image.png)
-
 *替代文字:* **how to save html example** – 示意記憶體串流中包含 HTML 與資源的情況。
 
 ---

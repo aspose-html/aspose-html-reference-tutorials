@@ -70,8 +70,6 @@ url: /ar/python/general/how-to-embed-images-in-html-to-markdown-conversion-using
 
 بنهاية هذا الدليل ستتمكن من تشغيل سكريبت ينتج ملف `embedded_images.md`، وهو ملف Markdown يحتوي على كل صورة مدمجة مسبقًا كسلسلة Base64 URI.
 
-![كيفية تضمين الصور في تحويل HTML إلى Markdown باستخدام Python](https://example.com/placeholder-image.png){.align-center width=600 alt="لقطة شاشة توضح كيفية تضمين الصور في تحويل HTML إلى Markdown باستخدام Python"}
-
 ## كيفية تضمين الصور في تحويل HTML إلى Markdown
 
 جوهر العملية هو تكوين **ResourceHandlingOptions** بحيث يعرف Aspose.HTML أنه يجب تضمين الصور بدلاً من نسخها كملفات منفصلة. الأقسام التالية تقسم سير العمل إلى خطوات واضحة ومنطقية.

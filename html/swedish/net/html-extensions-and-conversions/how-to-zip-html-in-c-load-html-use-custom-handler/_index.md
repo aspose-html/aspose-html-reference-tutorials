@@ -238,5 +238,3 @@ Vi har gått igenom **hur man zippar HTML** i C# från början till slut: laddar
 Nästa steg? Försök komprimera flera sidor till ett arkiv, eller generera PDF‑filer istället för PNG‑bilder med bibliotekets PDF‑renderingsalternativ. Du kan också utforska att kryptera ZIP‑filen eller lägga till en manifestfil för versionering.
 
 Lycka till med kodningen, och njut av enkelheten i att paketera webbinnehåll med C#!
-
-![Diagram showing the flow from loading HTML, applying a custom handler, zipping, and rendering to PNG](https://example.com/placeholder.png "how to zip html example diagram")

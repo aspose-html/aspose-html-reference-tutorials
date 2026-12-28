@@ -146,8 +146,6 @@ htmlDoc.Save(outputPath);
 
 Open `styled.html` in any browser. You should see every piece of text rendered **bold and italic** (unless overridden by more specific CSS). If you added a rule for `h1`, only those headings will show the combined style.
 
-![how to style html example](https://example.com/placeholder.png "how to style html example")
-
 *Image alt text includes the primary keyword for SEO.*
 
 ---

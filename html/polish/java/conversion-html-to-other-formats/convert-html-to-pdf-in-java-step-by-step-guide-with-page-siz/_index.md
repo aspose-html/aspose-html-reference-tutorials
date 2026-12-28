@@ -253,7 +253,6 @@ Używaj pojedynczej instancji `PdfSaveOptions`, aby uniknąć niepotrzebnego two
 
 ## Podsumowanie wizualne
 
-![przykład konwersji html do pdf](https://example.com/images/convert-html-to-pdf.png "przykład konwersji html do pdf")
 [przykład konwersji html do pdf](https://example.com/images/convert-html-to-pdf.png "przykład konwersji html do pdf")
 
 *Obraz przedstawia widok obok siebie oryginalnego HTML i wygenerowanego PDF.*

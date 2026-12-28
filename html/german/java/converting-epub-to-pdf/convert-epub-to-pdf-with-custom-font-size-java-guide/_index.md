@@ -174,8 +174,6 @@ A: Verpacken Sie den Code in einer Schleife, ändern Sie die Eingabe‑/Ausgabe�
 
 ## 🎨 Visueller Überblick
 
-![Convert EPUB to PDF with larger base font size – Java illustration](https://example.com/convert-epub-to-pdf-diagram.png "convert epub to pdf")
-
 *Das Diagramm zeigt den Ablauf: EPUB laden → CSS einfügen → konvertieren → PDF mit vergrößerter Schrift.*
 
 ---

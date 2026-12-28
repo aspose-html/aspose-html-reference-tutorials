@@ -224,5 +224,3 @@ public class RenderWithSandbox {
 尽情实验——更换 URL、调节 DPI，或切换输出格式。相同模式同样适用于生成缩略图、创建 PDF，甚至将图像输送到机器学习管道。
 
 有更多问题？欢迎留言，祝编码愉快！
-
-![high dpi rendering example](https://example.com/high-dpi-rendering.png "high dpi rendering example")

@@ -150,7 +150,6 @@ Ahora adjuntamos un callback con `thenAccept` para imprimir el resultado, y bloq
 > **Por qué llamamos a `get()`:** En una aplicación real probablemente continuarías procesando en otro lugar. Aquí bloqueamos para mantener el ejemplo autocontenido.
 
 ## Visión general visual
-![Diagrama que muestra cómo ejecutar JavaScript de forma asíncrona con CompletableFuture](https://example.com/diagram.png "Cómo ejecutar JavaScript – Flujo asíncrono")
 
 [Diagrama que muestra cómo ejecutar JavaScript de forma asíncrona con CompletableFuture](https://example.com/diagram.png "Cómo ejecutar JavaScript – Flujo asíncrono")
 

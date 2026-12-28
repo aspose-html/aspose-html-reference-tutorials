@@ -227,5 +227,3 @@ Vi har gått igenom allt du behöver för att utföra **high dpi rendering** i J
 Känn dig fri att experimentera – byt ut URL:en, justera DPI:n eller byt ut output‑formatet. Samma mönster fungerar för att generera miniatyrbilder, skapa PDF‑filer eller till och med mata in bilder i maskininlärnings‑pipelines.  
 
 Har du fler frågor? Lämna en kommentar, och lycka till med kodandet!
-
-![high dpi rendering example](https://example.com/high-dpi-rendering.png "high dpi rendering example")

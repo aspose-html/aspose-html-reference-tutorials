@@ -138,8 +138,6 @@ HTML edited and saved.
 
 Vedd észre az új `<p>` elemet közvetlenül a záró `</body>` tag előtt – ez a **append child to body** hatás, amit el akartunk érni.
 
-![Diagram showing a paragraph node being appended to the body element – append child to body](https://example.com/append-child-body.png "append child to body példa")
-
 *Image alt text: **append child to body** illusztráció*
 
 ## Common Questions & Gotchas

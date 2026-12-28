@@ -42,8 +42,6 @@ In this tutorial we’ll walk through the exact steps to **load HTML document Py
 
 If you’ve got those, let’s dive in.
 
-![Diagram showing streaming workflow – how to enable streaming in Aspose HTML Python example](https://example.com/placeholder.png "how to enable streaming in Aspose HTML Python example")
-
 ## Step 1: Install and Import Aspose.HTML
 
 Before any code runs you need the library. Open a terminal and type:

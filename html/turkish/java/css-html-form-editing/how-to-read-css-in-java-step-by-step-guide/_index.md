@@ -50,8 +50,6 @@ Henüz projenize Aspose.HTML eklemediyseniz, aşağıdaki Maven bağımlılığ�
 
 Şimdi, başlayalım.
 
-![how to read css screenshot](https://example.com/placeholder.png "how to read css in Java example")
-
 ## Java'da CSS Değerlerini Okuma
 
 ### Adım 1 – HTML Belgesini Yükleme (load html document java)

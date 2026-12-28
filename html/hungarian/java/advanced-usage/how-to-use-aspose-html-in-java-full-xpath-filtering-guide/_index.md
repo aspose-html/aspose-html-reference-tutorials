@@ -281,8 +281,6 @@ A: Igen. A `NodeList` iterálása után minden árat egy `StringBuilder`‑be í
 
 Ha érdekel a **how to filter xml** a numerikus értékeken túl, nézd meg az Aspose hivatalos dokumentációját az XPath függvényekről. Ez egy igazi kincsesbánya a példákkal, amelyek kiegészítik a most bemutatottakat.
 
-![Aspose HTML használata Java-ban példa](https://example.com/images/aspose-java-xpath.png "Aspose HTML használata Java-ban – vizuális áttekintés")
-
 [Aspose HTML használata Java-ban példa](https://example.com/images/aspose-java-xpath.png "Aspose HTML használata Java-ban – vizuális áttekintés")
 
 *A fenti diagram a dokumentum betöltésétől a szűrt árak kiírásáig mutatja a folyamatot.*

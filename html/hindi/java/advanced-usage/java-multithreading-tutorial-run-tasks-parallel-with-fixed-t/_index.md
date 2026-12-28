@@ -37,8 +37,6 @@ url: /hi/java/advanced-usage/java-multithreading-tutorial-run-tasks-parallel-wit
 
 ---
 
-![java multithreading tutorial diagram showing a thread pool feeding tasks](https://example.com/images/java-multithreading-tutorial.png "java multithreading tutorial diagram")
-
 ## java multithreading tutorial – Set Up a Fixed Thread Pool
 
 एक **fixed thread pool** एक साथ चलने वाले थ्रेड्स की संख्या को सीमित करता है, जिससे आपका एप्लिकेशन बहुत अधिक OS थ्रेड्स नहीं बनाता और संसाधनों की समाप्ति नहीं होती। यहाँ हम चार वर्कर्स के साथ एक पूल बनाते हैं:

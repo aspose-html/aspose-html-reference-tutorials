@@ -264,8 +264,6 @@ Nächste Schritte? Versuchen Sie, das `title`‑Element durch ein `<meta>`‑Tag
 
 Haben Sie eine Variante, die Sie teilen möchten? Hinterlassen Sie unten einen Kommentar und viel Spaß beim Coden!  
 
-![Python‑Skript, das ein Element nach ID findet und den HTML‑Titel ändert](https://example.com/images/find-element-by-id.png "Python‑Skript, das ein Element nach ID findet und den HTML‑Titel ändert")
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.

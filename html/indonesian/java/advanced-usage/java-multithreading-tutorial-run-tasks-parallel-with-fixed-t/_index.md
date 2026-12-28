@@ -37,8 +37,6 @@ Kami akan membahas semua yang Anda butuhkan—tanpa dokumentasi eksternal, hanya
 
 ---
 
-![diagram tutorial multithreading java yang menunjukkan sebuah thread pool memberi tugas](https://example.com/images/java-multithreading-tutorial.png "diagram tutorial multithreading java")
-
 ## tutorial multithreading java – Menyiapkan Fixed Thread Pool
 
 Sebuah **fixed thread pool** membatasi jumlah thread yang berjalan secara bersamaan, mencegah aplikasi Anda membuat terlalu banyak thread OS dan menghabiskan sumber daya. Di sini kami membuat pool dengan empat pekerja:

@@ -196,8 +196,6 @@ python convert_svg.py ./assets/logo.svg ./output/logo.png
 
 녹색 체크 표시가 보이고 `./output` 폴더에 PNG 파일이 생성됩니다.  
 
-![SVG를 PNG로 변환한 결과](https://example.com/images/convert-svg-to-png.png "SVG를 PNG로 변환한 결과")
-
 *위 이미지는 원래 SVG였던 작은 로고가 선명한 PNG로 래스터화된 모습입니다.*
 
 ---

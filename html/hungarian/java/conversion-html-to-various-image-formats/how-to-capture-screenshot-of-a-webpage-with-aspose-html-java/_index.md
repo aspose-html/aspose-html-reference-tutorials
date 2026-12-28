@@ -157,5 +157,3 @@ Most már egy szilárd, vég‑től‑végig megoldásod van **hogyan készíts 
 Nyugodtan kísérletezz: változtasd a DPI‑t nyomtatási minőségű anyagokhoz, cseréld a PNG‑t JPEG‑re, ha a fájlméret számít, vagy integráld ezt a kódot egy CI pipeline‑ba automatizált UI regressziós teszteléshez.  
 
 Van kérdésed **html konvertálásáról** más környezetekben, vagy segítségre van szükséged a hitelesítési trükkökhöz? Írj egy megjegyzést alább, és jó kódolást!  
-
-![hogyan készíts képernyőképet egy weboldalról az Aspose HTML Java használatával](https://example.com/assets/screenshot-demo.png "hogyan készíts képernyőképet egy weboldalról az Aspose HTML Java használatával")

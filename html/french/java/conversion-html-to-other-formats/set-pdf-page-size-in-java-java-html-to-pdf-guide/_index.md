@@ -214,5 +214,3 @@ Prêt pour l’étape suivante ? Essayez de remplacer la taille **A4** par **l
 - **Set A4 Page Size** – Approfondissez les dimensions de page personnalisées pour les factures ou les reçus.  
 
 Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous. Bon codage, et profitez de vos PDF parfaitement dimensionnés !
-
-![Set PDF page size example](https://example.com/images/set-pdf-page-size.png "set pdf page size")

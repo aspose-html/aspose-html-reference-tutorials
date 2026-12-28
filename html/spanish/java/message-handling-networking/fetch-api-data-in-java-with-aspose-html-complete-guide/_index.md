@@ -103,8 +103,6 @@ Primero, crea un archivo HTML mínimo que alojará la función async. No necesit
 
 Guarda este archivo en un lugar accesible, por ejemplo, `C:/temp/async-page.html`. La ruta se usará en el código Java.
 
-![ejemplo de obtención de datos de la API](https://example.com/fetch-api-data.png "ejemplo de obtención de datos de la API")
-
 *Texto alternativo de la imagen: ejemplo de obtención de datos de la API que muestra una salida de consola con las estrellas de GitHub.*
 
 ## Paso 2: Cargar el documento HTML en Java

@@ -159,8 +159,6 @@ Si el tamaño es cero, verifica nuevamente la ruta del HTML de origen y las `Pdf
 
 ---
 
-![convertir html a pdf usando Aspose y Azure Blob](https://example.com/images/convert-html-to-pdf-azure.png "convertir html a pdf usando Aspose y Azure Blob")
-
 *Texto alternativo de la imagen:* **convertir html a pdf usando Aspose y Azure Blob**
 
 ---

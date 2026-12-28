@@ -192,8 +192,6 @@ python convert_svg.py ./assets/logo.svg ./output/logo.png
 
 Yeşil bir onay işareti görmeli ve PNG dosyası `./output` içinde ortaya çıkmalı.  
 
-![svg'yi png'ye dönüştürme çıktısı](https://example.com/images/convert-svg-to-png.png "svg'yi png'ye dönüştürme işleminin sonucu")
-
 *Yukarıdaki görüntü, orijinal olarak bir SVG olan küçük bir logoyu gösterir, şimdi keskin bir PNG olarak rasterleştirilmiş.*
 
 ## Köşe Durumları ve Yaygın Tuzaklar

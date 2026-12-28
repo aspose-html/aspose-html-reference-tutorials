@@ -63,8 +63,6 @@ No external services required—just the standard library and the popular **Beau
 
 ---
 
-![Screenshot showing Python script extracting icons – how to extract icons](https://example.com/images/extract-icons-python.png "फ़ैविकॉन निकालने का तरीका")
-
 *Image alt text: "Python स्क्रिप्ट से आइकॉन निकालना"*
 
 ## Prerequisites

@@ -44,8 +44,6 @@ Neste tutorial vamos percorrer os passos exatos para **carregar documento HTML P
 
 Se você tem tudo isso, vamos mergulhar.
 
-![Diagram showing streaming workflow – how to enable streaming in Aspose HTML Python example](https://example.com/placeholder.png "how to enable streaming in Aspose HTML Python example")
-
 ## Etapa 1: Instalar e Importar Aspose.HTML
 
 Antes de qualquer código ser executado você precisa da biblioteca. Abra um terminal e digite:

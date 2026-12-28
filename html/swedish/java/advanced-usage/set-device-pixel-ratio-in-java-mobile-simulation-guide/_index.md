@@ -130,8 +130,6 @@ Om sidan använder ett mörkt huvud för mobil, kommer utskriften att spegla det
 
 ## Visuell översikt
 
-![Diagram showing how set device pixel ratio, custom user agent, and viewport combine inside Aspose.HTML sandbox to simulate a mobile device](https://example.com/images/sandbox-diagram.png)
-
 *Bildens alt‑text innehåller huvudnyckelordet, vilket hjälper både sökrobotar och skärmläsare.*
 
 ## Vanliga fallgropar och hur man undviker dem

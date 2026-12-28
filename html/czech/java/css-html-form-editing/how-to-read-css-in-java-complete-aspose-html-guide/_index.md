@@ -80,8 +80,6 @@ V tomto průvodci vás provedeme načtením HTML dokumentu v Javě, použitím *
 
 To je vše — žádné těžké prohlížeče, žádný Selenium, jen čistá Java.
 
-![Screenshot showing a Java IDE loading an HTML file – how to read css](https://example.com/images/java-read-css.png "how to read css in Java example")
-
 ## Jak číst CSS v Javě – Krok za krokem
 
 Níže rozdělujeme proces do čtyř stravitelných kroků. Každý krok má jasný účel, úryvek kódu a krátké vysvětlení, *proč* je důležitý.

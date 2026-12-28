@@ -162,8 +162,6 @@ public class DomManipulationTutorial {
 
 ## Visual Overview
 
-![how to append child example](https://example.com/append-child-diagram.png "Diagram showing how a new div is appended to the body and replaces an old element"){: alt="how to append child example"}
-
 上図は各コードセグメントと resulting DOM ツリーの対応を示しており、ノードがどこに挿入・置換・削除されるかを視覚的に把握しやすくしています。
 
 ## Common Questions & Edge Cases

@@ -48,8 +48,6 @@ Neste tutorial vamos percorrer **como baixar ícones** de um arquivo HTML usando
 
 Tem tudo isso? Ótimo—vamos começar.
 
-![Exemplo de download de ícones](https://example.com/placeholder.png "exemplo de download de ícones")
-
 ---
 
 ## Passo 1: Carregar o Documento HTML no Python  

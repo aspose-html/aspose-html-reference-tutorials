@@ -201,8 +201,6 @@ Om du redan har en HTML‑sida (kanske genererad av en webbtjänst) och bara beh
 
 ## Visuell översikt  
 
-![Flödesdiagram som visar konverteringspipeline från markdown till pdf – markdown‑fil → HTML‑sträng → PDF‑fil](https://example.com/markdown-to-pdf-flow.png)
-
 *Alt‑text:* **convert markdown to pdf** processflödesdiagram
 
 *(Bilden är illustrativ; ersätt URL:en med ett faktiskt diagram om du publicerar.)*

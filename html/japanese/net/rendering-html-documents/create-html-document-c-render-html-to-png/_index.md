@@ -39,8 +39,6 @@ HTML ドキュメントを **C# で作成**し、すぐに PNG 画像に変換�
 
 以上だけです。余計なサービスやクラウド API は不要で、ライブラリ一つと数行の C# だけで完結します。
 
-![Create HTML document C# example](https://example.com/placeholder.png "create html document c# example")
-
 *(画像代替テキスト: create html document c# example – シンプルな段落が PNG としてレンダリングされた様子)*
 
 ## Step 1 – Create an HTML Document in C#

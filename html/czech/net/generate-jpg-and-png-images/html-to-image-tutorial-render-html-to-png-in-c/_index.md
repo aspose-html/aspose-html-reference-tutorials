@@ -131,8 +131,6 @@ using (Bitmap bitmapImage = document.RenderToBitmap(renderingOptions))
 
 Po spuštění programu (`dotnet run`) byste měli vidět soubor pojmenovaný **hello.png** ve složce projektu. Po otevření zobrazí bílý plátno s velkým nadpisem „Hello, world!“ vykresleným v Arial 24 pt.
 
-![Diagram ukazující tok konverze HTML na obrázek](https://example.com/diagram.png "Tok konverze HTML na obrázek"){: alt="Diagram ukazující tok konverze HTML na obrázek"}
-
 *(Text alt obrázku obsahuje hlavní klíčové slovo pro SEO.)*
 
 ## Krok 5: Ověřte výstup a řešte běžné okrajové případy

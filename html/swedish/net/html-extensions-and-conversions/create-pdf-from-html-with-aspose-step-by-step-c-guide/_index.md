@@ -142,8 +142,6 @@ När du kör programmet hittar du `output.pdf` bredvid den körbara filen. Öppn
 
 ### Förväntat resultat
 
-![create pdf from html example output](https://example.com/images/pdf-output.png "create pdf from html example output")
-
 *Skärmdumpen visar den genererade PDF‑en med rubriken “Hello, Aspose!” renderad skarpt tack vare text‑hinting.*
 
 ---

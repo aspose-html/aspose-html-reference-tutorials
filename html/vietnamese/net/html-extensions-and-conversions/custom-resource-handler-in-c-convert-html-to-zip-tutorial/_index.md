@@ -231,5 +231,3 @@ Mô hình này có thể mở rộng: thay thế `MemoryStream` trong bộ nhớ
 Sẵn sàng cho bước tiếp theo? Hãy thử nhúng CSS và hình ảnh vào HTML của bạn, thử nghiệm tải tài nguyên từ xa, hoặc tích hợp quy trình này vào một Azure Function trả về ZIP theo yêu cầu. Chúc lập trình vui vẻ!
 
 --- 
-
-![luồng công việc của bộ xử lý tài nguyên tùy chỉnh](https://example.com/placeholder-image.png "luồng công việc của bộ xử lý tài nguyên tùy chỉnh")

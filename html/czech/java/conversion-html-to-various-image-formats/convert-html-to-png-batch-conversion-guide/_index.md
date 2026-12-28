@@ -73,8 +73,6 @@ V tomto tutoriálu vás provedeme kompletním, připraveným řešením, které 
 
 ---
 
-![Diagram zobrazující tok z HTML složky → Java dávkový konvertér → PNG výstupní složka (convert html to png)](https://example.com/convert-html-to-png-flow.png "tok převodu html na png")
-
 *Image alt text: diagram illustrating how to convert html to png using a Java batch process.*
 
 ## Rychlé odpovědi

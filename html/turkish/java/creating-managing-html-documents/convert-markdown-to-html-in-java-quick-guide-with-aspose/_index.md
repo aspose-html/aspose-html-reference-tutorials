@@ -45,8 +45,6 @@ Derinlemesine başlamadan önce, aşağıdaki önkoşullara sahip olduğunuzdan 
 
 Harici hizmetler yok, web API'leri yok—sadece saf Java. Zaten Maven kullanıyorsanız, hazırsınız; aksi takdirde Gradle kod parçacığı kılavuzun sonunda yer alıyor.
 
-![Markdown'i html'e dönüştürme süreç diyagramı](https://example.com/markdown-to-html.png "Markdown'i html'e dönüştür")  
-
 *Görsel alt metni: Markdown'i html'e dönüştürme süreç diyagramı*
 
 ## Adım 1: Aspose HTML for Java'yı Kurun – **Markdown'i HTML'e Dönüştüren** Motor

@@ -202,5 +202,3 @@ Vous disposez maintenant d’une solution complète, de bout en bout, pour **com
 N’hésitez pas à expérimenter : testez différents niveaux de qualité, intégrez la conversion dans un service web, ou combinez‑la avec d’autres fonctionnalités d’Aspose.HTML comme la génération de PDF. En cas de questions, les forums Aspose et la documentation API sont d’excellentes ressources pour approfondir.
 
 Bon codage, et profitez des images plus petites et plus rapides que vous servirez désormais !
-
-![flux de conversion aspose](https://example.com/images/aspose-conversion-flow.png "flux de conversion aspose")

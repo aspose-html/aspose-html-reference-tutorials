@@ -225,8 +225,6 @@ Tak, ale pamiętaj o zwalnianiu strumieni (`using`) aby uniknąć wycieków pami
 
 ## Przegląd wizualny
 
-![Diagram illustrating the html to image tutorial workflow – load HTML, configure options, render, and save PNG](https://example.com/placeholder.png "html to image tutorial diagram")
-
 *Powyższy obraz przedstawia proces end‑to‑end opisany w tym samouczku.*
 
 ## Zakończenie

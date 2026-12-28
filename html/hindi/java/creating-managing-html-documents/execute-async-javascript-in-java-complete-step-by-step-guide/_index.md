@@ -195,8 +195,6 @@ public class JsExecution {
 
 ## दृश्य अवलोकन  
 
-![execute async javascript परिणाम स्क्रीनशॉट](https://example.com/placeholder.png "execute async javascript कंसोल आउटपुट")
-
 *छवि वैकल्पिक पाठ:* **execute async javascript** कंसोल आउटपुट जिसमें प्राप्त शीर्षक दिखाया गया है।
 
 ## निष्कर्ष  

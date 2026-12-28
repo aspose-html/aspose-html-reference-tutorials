@@ -197,8 +197,6 @@ Ensuite, vous pourriez explorer des fonctionnalités plus avancées comme l’aj
 
 Vous avez un SVG capricieux qui vous pose problème ? Laissez un commentaire, et nous le dépannerons ensemble. Bon codage, et profitez de transformer ces vecteurs en PNG nets !
 
-![Diagram showing create SVG document workflow](https://example.com/images/svg-to-png-workflow.png "Diagram showing create SVG document workflow")
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.

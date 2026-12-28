@@ -159,8 +159,6 @@ public class ConvertHtmlToPdfWithOptions {
 - Texto e imagens aparecem nítidos graças à configuração de 300 DPI.  
 - As margens são idênticas em todos os lados, conferindo ao documento um aspecto limpo e profissional.
 
-![exemplo de saída de conversão de html para pdf](https://example.com/convert-html-to-pdf.png "exemplo de saída de conversão de html para pdf")
-
 *A captura de tela acima mostra um PDF de exemplo gerado pelo código — observe as margens uniformes e a renderização nítida.*
 
 ## Perguntas Frequentes & Casos Limites

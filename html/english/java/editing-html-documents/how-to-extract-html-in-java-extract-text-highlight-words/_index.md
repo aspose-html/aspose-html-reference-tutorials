@@ -40,8 +40,6 @@ Prerequisites? Just a recent JDK (8 or newer) and the Aspose.HTML for Java lib
 
 ---
 
-![how to extract html diagram](https://example.com/placeholder.png "how to extract html example")
-
 *Image alt text: how to extract html example showing workflow from loading to saving.*
 
 ## How to Extract HTML – Loading the Document

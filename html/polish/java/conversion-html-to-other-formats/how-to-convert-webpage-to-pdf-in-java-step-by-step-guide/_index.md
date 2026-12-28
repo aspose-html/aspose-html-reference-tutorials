@@ -59,8 +59,6 @@ Dobre wieści są takie, że Aspose.HTML for Java sprawia, że cały proces jest
 
 ---
 
-![Przykład konwersji strony internetowej na pdf](https://example.com/images/convert-webpage-to-pdf.png "Ilustracja konwersji strony internetowej na PDF przy użyciu Aspose.HTML w Javie")
-
 ## Krok 1 – Utwórz piaskownicę renderującą (Główne słowo kluczowe w akcji)
 
 Gdy konwertujesz żywą stronę internetową, silnik renderujący musi znać wymiary viewportu, współczynnik pikseli urządzenia oraz inne szczegóły środowiska. Bez piaskownicy możesz otrzymać przyciętą zawartość lub brakujące obrazy.

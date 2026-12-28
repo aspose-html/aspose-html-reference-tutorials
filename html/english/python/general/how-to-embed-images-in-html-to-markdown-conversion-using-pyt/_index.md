@@ -70,8 +70,6 @@ Embedding images as Base64 eliminates external file dependencies, which is espec
 
 By the end of this guide you will be able to run a script that produces `embedded_images.md`, a Markdown file with every image already embedded as a Base64 data URI.
 
-![How to embed images in HTML to Markdown conversion using Python](https://example.com/placeholder-image.png){.align-center width=600 alt="Screenshot showing how to embed images in HTML to Markdown conversion using Python"}
-
 ## How to embed images in HTML to Markdown conversion
 
 The core of the process is configuring **ResourceHandlingOptions** so that Aspose.HTML knows it must embed images instead of copying them as separate files. The following sections break the workflow into clear, logical steps.

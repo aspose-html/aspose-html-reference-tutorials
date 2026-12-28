@@ -217,8 +217,6 @@ R: Cada instância de `Sandbox` é isolada, mas você deve evitar compartilhar u
 
 ## Visão geral visual
 
-![Diagram showing set device pixel ratio in mobile sandbox](https://example.com/images/sandbox-diagram.png "set device pixel ratio diagram")
-
 [Diagram showing set device pixel ratio in mobile sandbox](https://example.com/images/sandbox-diagram.png "set device pixel ratio diagram")
 
 *A ilustração acima mapeia o fluxo desde a configuração de `SandboxOptions` (incluindo **definir largura e altura da tela** e **definir proporção de pixels do dispositivo**) até o carregamento de uma URL e a extração do título.*

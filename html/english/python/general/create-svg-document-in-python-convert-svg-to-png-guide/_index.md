@@ -195,8 +195,6 @@ Next, you might explore more advanced features like adding text layers, embeddin
 
 Got a quirky SVG you’re struggling with? Drop a comment, and we’ll troubleshoot together. Happy coding, and enjoy turning those vectors into crisp PNGs! 
 
-![Diagram showing create SVG document workflow](https://example.com/images/svg-to-png-workflow.png "Diagram showing create SVG document workflow")
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

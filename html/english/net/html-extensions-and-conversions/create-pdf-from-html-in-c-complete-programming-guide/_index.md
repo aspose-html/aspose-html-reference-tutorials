@@ -227,8 +227,6 @@ Addressing these early saves you countless debugging sessions later.
 
 After running the sample, open `output.pdf` with any PDF viewer. You should see a faithful rendering of `input.html`—headings, paragraphs, and images (if any) all laid out on A4 pages. The file size typically ranges from 50 KB for plain text to a few hundred kilobytes for image‑heavy pages.
 
-![create pdf from html example output](https://example.com/assets/create-pdf-from-html.png "create pdf from html example output")
-
 *The screenshot above shows a simple HTML page turned into a clean PDF.*
 
 ## Recap & Next

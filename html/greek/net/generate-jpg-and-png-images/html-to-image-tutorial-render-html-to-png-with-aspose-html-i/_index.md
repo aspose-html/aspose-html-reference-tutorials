@@ -225,8 +225,6 @@ class RenderHtmlToPng
 
 ## Οπτική Επισκόπηση
 
-![Diagram illustrating the html to image tutorial workflow – load HTML, configure options, render, and save PNG](https://example.com/placeholder.png "html to image tutorial diagram")
-
 *Η παραπάνω εικόνα περιγράφει τη διαδικασία από άκρη σε άκρη που περιγράφεται σε αυτό το tutorial.*
 
 ## Συμπέρασμα
