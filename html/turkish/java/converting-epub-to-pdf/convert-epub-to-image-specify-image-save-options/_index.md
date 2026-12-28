@@ -122,16 +122,14 @@ Evet, Aspose.HTML for Java HTML → PDF, HTML → image gibi çeşitli d
 ### 5. Aspose.HTML for Java hem yeni başlayanlar hem de deneyimli geliştiriciler için uygun mu?
 Kesinlikle! Yeni başlayanlar basit örneklerle başlayabilir, ileri düzey kullanıcılar ise karmaşık iş akışları için tam API’yı kullanabilir.
 
-**Additional Q&A**
+### 6. Birden fazla EPUB sayfasını ayrı görüntülere dönüştürebilir miyim?
+Evet. Sayfa indeksleri üzerinde bir döngü kullanın, her sayfa için `options.setPageSetup(pageSetup)`'ı ayarlayın ve `Converter.convertEPUB`'ı tekrarlayın.
 
-**Q:** Birden fazla EPUB sayfasını ayrı görüntülere dönüştürebilir miyim?  
-**A:** Evet. Sayfa indeksleri üzerinde bir döngü kullanın, her sayfa için `options.setPageSetup(pageSetup)`'ı ayarlayın ve `Converter.convertEPUB`'ı tekrarlayın.
+### 7. JPEG çıktısı için görüntü kalitesini nasıl değiştiririm?
+Dönüşümü çağırmadan önce `options.setQuality(90)` (değer 0‑100) ayarlayın.
 
-**Q:** JPEG çıktısı için görüntü kalitesini nasıl değiştiririm?  
-**A:** Dönüşümü çağırmadan önce `options.setQuality(90)` (değer 0‑100) ayarlayın.
-
-**Q:** Kütüphane şeffaf arka planları destekliyor mu?  
-**A:** PNG çıktısı için `options.setBackgroundColor(Color.getTransparent())` kullanabilirsiniz.
+### 8. Kütüphane şeffaf arka planları destekliyor mu?
+PNG çıktısı için `options.setBackgroundColor(Color.getTransparent())` kullanabilirsiniz.
 
 ## Keşfedebileceğiniz İlgili Konular
 - **How to convert EPUB to PNG** – `ImageFormat.Png`'e geçin ve isteğe bağlı olarak şeffaf bir arka plan ayarlayın.  

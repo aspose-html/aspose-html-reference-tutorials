@@ -122,14 +122,14 @@ Ja, Aspose.HTML for Java unterstützt verschiedene Konvertierungen, darunter HTM
 ### 5. Ist Aspose.HTML for Java sowohl für Anfänger als auch für erfahrene Entwickler geeignet?
 Absolut! Anfänger können mit einfachen Beispielen beginnen, während fortgeschrittene Nutzer die vollständige API für komplexe Workflows nutzen können.
 
-**Q: Kann ich mehrere EPUB‑Seiten in separate Bilder konvertieren?**  
-A: Ja. Verwenden Sie eine Schleife über Seitenindizes, passen Sie `options.setPageSetup(pageSetup)` für jede Seite an und rufen Sie `Converter.convertEPUB` wiederholt auf.
+### 6. Kann ich mehrere EPUB‑Seiten in separate Bilder konvertieren?
+Ja. Verwenden Sie eine Schleife über Seitenindizes, passen Sie `options.setPageSetup(pageSetup)` für jede Seite an und rufen Sie `Converter.convertEPUB` wiederholt auf.
 
-**Q: Wie ändere ich die Bildqualität für JPEG‑Ausgabe?**  
-A: Setzen Sie `options.setQuality(90)` (Wert 0‑100) bevor Sie die Konvertierung aufrufen.
+### 7. Wie ändere ich die Bildqualität für JPEG‑Ausgabe?
+Setzen Sie `options.setQuality(90)` (Wert 0‑100) bevor Sie die Konvertierung aufrufen.
 
-**Q: Unterstützt die Bibliothek transparente Hintergründe?**  
-A: Für PNG‑Ausgabe können Sie `options.setBackgroundColor(Color.getTransparent())` verwenden.
+### 8. Unterstützt die Bibliothek transparente Hintergründe?
+Für PNG‑Ausgabe können Sie `options.setBackgroundColor(Color.getTransparent())` verwenden.
 
 ## Verwandte Themen, die Sie erkunden könnten
 - **Wie man EPUB zu PNG konvertiert** – wechseln Sie zu `ImageFormat.Png` und setzen Sie optional einen transparenten Hintergrund.  

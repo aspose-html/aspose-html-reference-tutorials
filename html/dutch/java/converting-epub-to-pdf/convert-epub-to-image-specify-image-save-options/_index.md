@@ -126,16 +126,14 @@ Ja, Aspose.HTML for Java ondersteunt verschillende conversies, waaronder HTML 
 ### 5. Is Aspose.HTML for Java geschikt voor zowel beginners als ervaren ontwikkelaars?
 Absoluut! Beginners kunnen starten met eenvoudige voorbeelden, terwijl gevorderde gebruikers de volledige API kunnen benutten voor complexe workflows.
 
-**Aanvullende Q&A**
+### 6. Kan ik meerdere EPUB‑pagina's omzetten naar afzonderlijke afbeeldingen?
+Ja. Gebruik een lus over paginanummers, pas `options.setPageSetup(pageSetup)` voor elke pagina aan, en roep `Converter.convertEPUB` herhaaldelijk aan.
 
-**Q: Kan ik meerdere EPUB‑pagina's omzetten naar afzonderlijke afbeeldingen?**  
-A: Ja. Gebruik een lus over paginanummers, pas `options.setPageSetup(pageSetup)` voor elke pagina aan, en roep `Converter.convertEPUB` herhaaldelijk aan.
+### 7. Hoe wijzig ik de afbeeldingskwaliteit voor JPEG‑output?
+Stel `options.setQuality(90)` (waarde 0‑100) in vóór het starten van de conversie.
 
-**Q: Hoe wijzig ik de afbeeldingskwaliteit voor JPEG‑output?**  
-A: Stel `options.setQuality(90)` (waarde 0‑100) in vóór het starten van de conversie.
-
-**Q: Ondersteunt de bibliotheek transparante achtergronden?**  
-A: Voor PNG‑output kun je `options.setBackgroundColor(Color.getTransparent())` gebruiken.
+### 8. Ondersteunt de bibliotheek transparante achtergronden?
+Voor PNG‑output kun je `options.setBackgroundColor(Color.getTransparent())` gebruiken.
 
 ## Gerelateerde onderwerpen die je kunt verkennen
 - **How to convert EPUB to PNG** – schakel `ImageFormat.Png` in en stel eventueel een transparante achtergrond in.  

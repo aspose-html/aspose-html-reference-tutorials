@@ -123,16 +123,14 @@ Converter.convertEPUB(fileInputStream, options, Resources.output("output.jpg"));
 ### 5. Aspose.HTML for Java 适合初学者和有经验的开发者吗？
 完全适合！初学者可以从简单示例入手，进阶用户则可利用完整 API 实现复杂工作流。
 
-**补充问答**
+### 6. 能否将多个 EPUB 页面转换为单独的图像？
+可以。对页面索引进行循环，为每页调整 `options.setPageSetup(pageSetup)`，并多次调用 `Converter.convertEPUB`。
 
-**Q: 能否将多个 EPUB 页面转换为单独的图像？**  
-A: 可以。对页面索引进行循环，为每页调整 `options.setPageSetup(pageSetup)`，并多次调用 `Converter.convertEPUB`。
+### 7. 如何更改 JPEG 输出的图像质量？
+在调用转换前设置 `options.setQuality(90)`（取值范围 0‑100）。
 
-**Q: 如何更改 JPEG 输出的图像质量？**  
-A: 在调用转换前设置 `options.setQuality(90)`（取值范围 0‑100）。
-
-**Q: 库是否支持透明背景？**  
-A: 对于 PNG 输出，您可以使用 `options.setBackgroundColor(Color.getTransparent())`。
+### 8. 库是否支持透明背景？
+对于 PNG 输出，您可以使用 `options.setBackgroundColor(Color.getTransparent())`。
 
 ## 您可能感兴趣的相关主题
 - **如何将 EPUB 转换为 PNG** – 将 `ImageFormat.Png` 替换并可选设置透明背景。  
