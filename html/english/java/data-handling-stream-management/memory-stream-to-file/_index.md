@@ -43,7 +43,7 @@ schemas:
   - name: Write the Stream to a Physical File
     text: Finally, use `FileOutputStream` together with `Files.copy` to persist the
       JPEG bytes to disk as `output.jpg`. This step is the only place where the file
-      system is touched. CODE_BLOCK_PLACEHOLDER_6_END
+      system is touched.
 - type: FAQPage
   questions:
   - question: Can I convert HTML to other image formats using Aspose.HTML for Java?
@@ -137,8 +137,6 @@ java.nio.file.Files.copy(memory, new java.io.File("output.jpg").toPath());
 
 ### Step 5: Write the Stream to a Physical File
 Finally, use `FileOutputStream` together with `Files.copy` to persist the JPEG bytes to disk as `output.jpg`. This step is the only place where the file system is touched.
-
-CODE_BLOCK_PLACEHOLDER_6_END
 
 ## Common issues and solutions
 - **Out‑Of‑Memory errors on large HTML** – Increase the JVM heap (`-Xmx2g`) or switch to direct‑file output using `FileStreamProvider`.  

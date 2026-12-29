@@ -38,7 +38,7 @@ schemas:
   - name: Write the Stream to a Physical File
     text: Finally, use `FileOutputStream` together with `Files.copy` to persist the
       JPEG bytes to disk as `output.jpg`. This step is the only place where the file
-      system is touched. CODE_BLOCK_PLACEHOLDER_6_END
+      system is touched.
   type: HowTo
 - questions:
   - answer: Yes. Use `ImageSaveOptions` with `SaveFormat.Png`, `SaveFormat.Bmp`, or
@@ -137,8 +137,6 @@ java.nio.file.Files.copy(memory, new java.io.File("output.jpg").toPath());
 
 ### 步骤 5：将流写入物理文件
 最后，使用 `FileOutputStream` 配合 `Files.copy` 将 JPEG 字节持久化到磁盘，文件名为 `output.jpg`。这一步是唯一涉及文件系统的操作。
-
-CODE_BLOCK_PLACEHOLDER_6_END
 
 ## 常见问题及解决方案
 - **大 HTML 导致内存溢出** – 增加 JVM 堆大小（`-Xmx2g`）或改用 `FileStreamProvider` 直接写文件。  

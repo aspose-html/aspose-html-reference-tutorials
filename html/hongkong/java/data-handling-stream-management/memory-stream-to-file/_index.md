@@ -38,7 +38,7 @@ schemas:
   - name: Write the Stream to a Physical File
     text: Finally, use `FileOutputStream` together with `Files.copy` to persist the
       JPEG bytes to disk as `output.jpg`. This step is the only place where the file
-      system is touched. CODE_BLOCK_PLACEHOLDER_6_END
+      system is touched.
   type: HowTo
 - questions:
   - answer: Yes. Use `ImageSaveOptions` with `SaveFormat.Png`, `SaveFormat.Bmp`, or
@@ -137,8 +137,6 @@ java.nio.file.Files.copy(memory, new java.io.File("output.jpg").toPath());
 
 ### 步驟 5：將串流寫入實體檔案
 最後，結合 `FileOutputStream` 與 `Files.copy`，將 JPEG 位元組寫入磁碟，檔名為 `output.jpg`。此步驟是唯一會觸及檔案系統的地方。
-
-CODE_BLOCK_PLACEHOLDER_6_END
 
 ## 常見問題與解決方案
 - **大型 HTML 產生記憶體不足** – 增加 JVM 堆疊大小（`-Xmx2g`）或改用 `FileStreamProvider` 直接輸出至檔案。  

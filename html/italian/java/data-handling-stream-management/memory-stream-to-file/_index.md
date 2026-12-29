@@ -39,7 +39,7 @@ schemas:
   - name: Write the Stream to a Physical File
     text: Finally, use `FileOutputStream` together with `Files.copy` to persist the
       JPEG bytes to disk as `output.jpg`. This step is the only place where the file
-      system is touched. CODE_BLOCK_PLACEHOLDER_6_END
+      system is touched.
   type: HowTo
 - questions:
   - answer: Yes. Use `ImageSaveOptions` with `SaveFormat.Png`, `SaveFormat.Bmp`, or
@@ -139,8 +139,6 @@ java.nio.file.Files.copy(memory, new java.io.File("output.jpg").toPath());
 
 ### Passo 5: Scrivere lo stream su un file fisico
 Infine, usa `FileOutputStream` insieme a `Files.copy` per persistere i byte JPEG su disco come `output.jpg`. Questo passo è l'unico punto in cui il file system viene toccato.
-
-CODE_BLOCK_PLACEHOLDER_6_END
 
 ## Problemi comuni e soluzioni
 - **Errori Out‑Of‑Memory su HTML di grandi dimensioni** – Aumenta l'heap JVM (`-Xmx2g`) o passa a output diretto su file usando `FileStreamProvider`.  
