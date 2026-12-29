@@ -190,27 +190,27 @@ Aspose.HTML for Java के साथ Java एप्लिकेशन में
 
 ---
 
-**Last Updated:** 2025-11-29  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2025-11-29  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.11  
+**लेखक:** Aspose  
 
 ### [MHTML से HTML निकालें – पूर्ण Java गाइड](./extract-html-from-mhtml-complete-java-guide/)
 MHTML फ़ाइल से HTML सामग्री निकालने और प्रोसेस करने के लिए Aspose.HTML for Java का उपयोग कैसे करें, सीखें।  
 
 ---
 
-**Last Updated:** 2025-11-29  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2025-11-29  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.11  
+**लेखक:** Aspose  
 
 ### [Java में JavaScript निष्पादित करें – Java से JS चलाने की पूर्ण गाइड](./execute-javascript-in-java-complete-guide-to-running-js-from/)
 Java से JavaScript को कैसे चलाएँ, Aspose.HTML for Java का उपयोग करके पूर्ण मार्गदर्शिका।  
 
 ---
 
-**Last Updated:** 2025-11-29  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2025-11-29  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.11  
+**लेखक:** Aspose  
 
 ### [HTML से PDF Java के लिए सैंडबॉक्स का उपयोग कैसे करें – चरण‑दर‑चरण गाइड](./how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 HTML को PDF में बदलने के लिए सैंडबॉक्स सेटअप, कॉन्फ़िगरेशन और उपयोग के चरणों को सीखें।  

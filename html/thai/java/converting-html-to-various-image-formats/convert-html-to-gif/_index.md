@@ -176,9 +176,9 @@ Aspose.HTML for Java คือไลบรารีที่ทรงพลั�
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-05-30  
+**ทดสอบด้วย:** Aspose.HTML for Java 24.11  
+**ผู้เขียน:** Aspose  
 
 ---
 

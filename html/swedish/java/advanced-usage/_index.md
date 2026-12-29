@@ -189,27 +189,27 @@ Lär dig hur du kör JavaScript i Java‑applikationer med Aspose.HTML, med exem
 
 ---
 
-**Last Updated:** 2025-11-29  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Senast uppdaterad:** 2025-11-29  
+**Testat med:** Aspose.HTML for Java 24.11  
+**Författare:** Aspose  
 
 ### [Extrahera HTML från MHTML – Komplett Java‑guide](./extract-html-from-mhtml-complete-java-guide/)
 Lär dig hur du extraherar HTML‑innehåll från MHTML‑filer med Aspose.HTML för Java i en komplett steg‑för‑steg‑guide.
 
 ---
 
-**Last Updated:** 2025-11-29  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Senast uppdaterad:** 2025-11-29  
+**Testat med:** Aspose.HTML for Java 24.11  
+**Författare:** Aspose  
 
 ### [Kör JavaScript i Java – Komplett guide för att köra JS från Java](./execute-javascript-in-java-complete-guide-to-running-js-from/)
 Lär dig hur du exekverar JavaScript‑kod från Java med Aspose.HTML, inklusive konfiguration och exempel.
 
 ---
 
-**Last Updated:** 2025-11-29  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Senast uppdaterad:** 2025-11-29  
+**Testat med:** Aspose.HTML for Java 24.11  
+**Författare:** Aspose  
 
 ### [Hur man använder Sandbox för HTML till PDF Java – Steg‑för‑steg‑guide](./how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 Lär dig hur du använder Sandbox för att konvertera HTML till PDF med Java i en steg‑för‑steg‑guide.
