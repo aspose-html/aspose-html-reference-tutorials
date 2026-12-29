@@ -172,9 +172,9 @@ A: Посетите форум поддержки Aspose [здесь](https://fo
 **Q: Can I use Aspose.HTML for commercial projects?**  
 A: Да — коммерческое использование требует приобретения лицензии. Подробности о лицензировании доступны [здесь](https://purchase.aspose.com/buy).
 
-**Last Updated:** 2026-07-09  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**Последнее обновление:** 2026-07-09  
+**Тестировано с:** Aspose.HTML for Java 23.10  
+**Автор:** Aspose
 
 ```java
 options.getResourceHandlingOptions().setMaxHandlingDepth(1);

@@ -183,9 +183,9 @@ A: 認証ハンドラの後にロギングハンドラ（例: `new LoggingHandle
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.HTML for Java (latest release)  
-**Author:** Aspose
+**最終更新日:** 2026-08-12  
+**テスト環境:** Aspose.HTML for Java (latest release)  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

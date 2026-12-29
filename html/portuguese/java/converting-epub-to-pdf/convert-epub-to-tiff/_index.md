@@ -192,9 +192,9 @@ Para mais assistência e para explorar mais recursos do Aspose.HTML para Java, c
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose
+**Última atualização:** 2026-06-04  
+**Testado com:** Aspose.HTML for Java 23.12  
+**Autor:** Aspose
 
 ```java
 import java.io.FileInputStream;

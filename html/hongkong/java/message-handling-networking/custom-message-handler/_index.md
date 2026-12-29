@@ -166,9 +166,9 @@ A: 您可在 Aspose 社群論壇 [here](https://forum.aspose.com/c/html/29) 尋�
 
 ---
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.HTML for Java 23.10 (latest at time of writing)  
-**Author:** Aspose
+**最後更新：** 2026-06-29  
+**測試環境：** Aspose.HTML for Java 23.10 (latest at time of writing)  
+**作者：** Aspose
 
 ## 相關教學
 

@@ -317,9 +317,9 @@ PDF generated – output/sample-document.pdf
 **س: هل من الممكن تضمين خطوط غير مثبتة على الخادم؟**  
 ج: نعم — استخدم `PdfSaveOptions.setEmbedFonts(true)` ووفّر ملفات الخط عبر `setFontFolderPath`.
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**آخر تحديث:** 2026-09-14  
+**تم الاختبار مع:** Aspose.HTML for Java 23.10  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

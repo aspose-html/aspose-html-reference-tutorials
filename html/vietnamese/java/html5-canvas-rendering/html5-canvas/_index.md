@@ -200,9 +200,9 @@ Bạn đã có một hướng dẫn thực hành đầy đủ cho **html to pdf 
 
 ---
 
-**Last Updated:** 2026-07-18  
-**Tested With:** Aspose.HTML for Java 23.12 (phiên bản mới nhất tại thời điểm viết)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-07-18  
+**Kiểm tra với:** Aspose.HTML for Java 23.12 (phiên bản mới nhất tại thời điểm viết)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

@@ -301,9 +301,9 @@ Veel programmeerplezier, en geniet van de productiviteitsboost die Aspose.HTML a
 
 ---
 
-**Last Updated:** 2026-10-25  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-25  
+**Getest met:** Aspose.HTML for Java 24.11  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

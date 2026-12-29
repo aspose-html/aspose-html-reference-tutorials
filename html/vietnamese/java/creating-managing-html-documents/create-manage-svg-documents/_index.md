@@ -127,6 +127,6 @@ Bạn có thể tìm hỗ trợ trong [diễn đàn Aspose](https://forum.aspose
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.HTML cho Java 24.12  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-12  
+**Kiểm tra với:** Aspose.HTML cho Java 24.12  
+**Tác giả:** Aspose  

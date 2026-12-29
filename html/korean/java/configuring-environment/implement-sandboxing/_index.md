@@ -220,9 +220,9 @@ A: 물론입니다 – Aspose.HTML for Java는 적절한 저장 옵션을 사용
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-07-23  
+**테스트 환경:** Aspose.HTML for Java 24.12 (latest)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

@@ -187,6 +187,6 @@ A: Lisensi sementara mengangkat batas 10 halaman dan watermark yang muncul dalam
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-04-05  
+**Diuji Dengan:** Aspose.HTML for Java 24.12 (latest at time of writing)  
+**Penulis:** Aspose  

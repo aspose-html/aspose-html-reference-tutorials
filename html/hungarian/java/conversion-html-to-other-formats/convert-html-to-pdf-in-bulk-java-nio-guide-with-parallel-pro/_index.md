@@ -299,9 +299,9 @@ Teljesen. Az NIO API elrejti a fájlrendszer különbségeit, és az Aspose.HTML
 
 Most már egy teljes, **html to pdf java** munkafolyamatod van, amely a **java nio list files** és az Aspose.HTML **párhuzamos feldolgozás** képességét használja, hogy egy HTML oldalakból álló mappát gyorsan és megbízhatóan PDF‑ekké alakítson. Nyugodtan kísérletezz a fenti termelési tippekkel, integráld az osztályt nagyobb kötegelt feladatokba, vagy csomagold be egy egyszerű parancssori eszközbe a nem technikai felhasználók számára.
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.HTML for Java 23.9  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-10-04  
+**Tesztelve:** Aspose.HTML for Java 23.9  
+**Szerző:** Aspose  
 
 ```java
 .filter(p -> p.getFileName().toString().matches(".*\\.html$") && !p.getFileName().toString().startsWith("."))

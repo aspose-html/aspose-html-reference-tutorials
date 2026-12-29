@@ -192,9 +192,9 @@ Aspose.HTML voor Java maakt **svg to pdf java** conversie eenvoudig, met pixelâ€
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-07-23  
+**Getest met:** Aspose.HTML for Java 24.11  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

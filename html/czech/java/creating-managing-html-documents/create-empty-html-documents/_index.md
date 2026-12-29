@@ -91,6 +91,6 @@ Ano, můžete otevřít uložený dokument a upravit jeho obsah podle potřeby p
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-04-03  
+**Testováno s:** Aspose.HTML for Java 23.12  
+**Autor:** Aspose  

@@ -276,6 +276,6 @@ weight: 24
 
 ---
 
-**Last Updated:** 2025-12-19  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Последнее обновление:** 2025-12-19  
+**Тестировано с:** Aspose.HTML for Java 24.12  
+**Автор:** Aspose  

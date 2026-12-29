@@ -239,9 +239,9 @@ document.renderTo(device);
 **问：如何获取 Aspose.HTML for Java 的支持？**  
 答：您可以通过 [Aspose 论坛](https://forum.aspose.com/c/html/29) 获取社区支持，解决使用过程中遇到的任何问题。
 
-**Last Updated:** 2026-06-24  
+**最后更新：** 2026-06-24  
 **已测试使用：** Aspose.HTML for Java 24.11（撰写时的最新版本）  
-**Author:** Aspose
+**作者：** Aspose
 
 ## 相关教程
 

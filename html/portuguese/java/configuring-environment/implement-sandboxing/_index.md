@@ -222,9 +222,9 @@ Você acabou de ver como **criar pdf a partir de html java** mantendo os scripts
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose
+**Última atualização:** 2026-07-23  
+**Testado com:** Aspose.HTML for Java 24.12 (latest)  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

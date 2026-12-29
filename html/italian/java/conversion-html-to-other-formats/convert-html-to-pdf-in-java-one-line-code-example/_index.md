@@ -200,9 +200,9 @@ Se hai incontrato problemi, lascia un commento qui sotto—buona programmazione!
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose HTML for Java 24.10  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-10-19  
+**Testato con:** Aspose HTML for Java 24.10  
+**Autore:** Aspose  
 
 ```xml
 <!-- pom.xml -->

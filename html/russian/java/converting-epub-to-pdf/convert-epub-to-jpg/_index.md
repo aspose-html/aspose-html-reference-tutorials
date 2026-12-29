@@ -115,9 +115,9 @@ A: Вы можете задать `options.setPageIndex(startIndex)` и `options
 
 Если возникнут проблемы или появятся дополнительные вопросы, не стесняйтесь обращаться за помощью к сообществу Aspose на [Aspose Forums](https://forum.aspose.com/).
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-24  
+**Тестировано с:** Aspose.HTML for Java 23.12  
+**Автор:** Aspose  
 
 **Q: Бесплатно ли использовать Aspose.HTML for Java?**  
 A: Aspose.HTML for Java – коммерческая библиотека, но её можно изучать с помощью [free trial](https://releases.aspose.com/).

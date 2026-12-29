@@ -263,9 +263,9 @@ A: Поместите файлы шрифтов в локальную дирек
 
 ![пример конвертации динамического html в pdf](/images/convert-dynamic-html-pdf.png "Скриншот, показывающий PDF, сгенерированный из динамического HTML с помощью Aspose HTML for Java")
 
-**Last Updated:** 2026-10-14  
-**Tested with:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-14  
+**Тестировано с:** Aspose.HTML for Java 23.10  
+**Автор:** Aspose
 
 ```java
 import com.aspose.html.*;

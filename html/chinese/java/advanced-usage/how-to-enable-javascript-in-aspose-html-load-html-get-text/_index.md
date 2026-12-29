@@ -197,9 +197,9 @@ A: 使用 `HtmlLoadOptions.setPageLoadMode(PageLoadMode.Streaming)` 将内容流
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.HTML for Java 24.12（最新）  
-**Author:** Aspose  
+**最后更新：** 2026-08-22  
+**测试环境：** Aspose.HTML for Java 24.12（最新）  
+**作者：** Aspose  
 
 ```java
 import com.aspose.html.*;

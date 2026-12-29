@@ -262,9 +262,9 @@ A: Hoàn toàn – thư viện được biên dịch cho Java 11 nhưng chạy
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested with:** Aspose.HTML 23.10 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-09-03  
+**Kiểm tra với:** Aspose.HTML 23.10 for Java  
+**Tác giả:** Aspose  
 
 ```java
 import com.aspose.html.converters.*;

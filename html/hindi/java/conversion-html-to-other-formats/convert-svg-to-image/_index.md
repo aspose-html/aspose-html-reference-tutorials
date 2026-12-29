@@ -187,9 +187,9 @@ A6: एक ही `ImageSaveOptions` इंस्टेंस को पुन�
 **Q7: क्या वही API उपयोग करके SVG को BMP में भी बदल सकते हैं?**  
 A7: हाँ—`ImageSaveOptions` बनाते समय बस `ImageFormat.Bmp` सेट करें।
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-08-02  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.12 (latest)  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

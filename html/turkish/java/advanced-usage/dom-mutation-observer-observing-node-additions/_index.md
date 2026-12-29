@@ -224,9 +224,9 @@ C: `observer.disconnect()` (Adım 5) çağırın ve bir `HTMLDocument` oluştu
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-09-03  
+**Test Edilen Versiyon:** Aspose.HTML for Java 24.11  
+**Yazar:** Aspose  
 **Related resources:** [Aspose.HTML forum](https://forum.aspose.com/) | [Aspose.HTML for Java documentation](https://reference.aspose.com/html/java/)
 
 ## İlgili Öğreticiler

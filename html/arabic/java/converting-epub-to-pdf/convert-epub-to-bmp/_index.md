@@ -120,6 +120,6 @@ Converter.convertEPUB(
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**آخر تحديث:** 2026-03-16  
+**تم الاختبار مع:** Aspose.HTML for Java 24.12  
+**المؤلف:** Aspose  

@@ -239,9 +239,9 @@ A: आप `SandboxOptions` में `User-Agent` स्ट्रिंग क�
 **Q: क्या लोड किए गए पेज का स्क्रीनशॉट कैप्चर करने का कोई तरीका है?**  
 A: हाँ। दस्तावेज़ लोड करने के बाद `document.save("snapshot.png", SaveFormat.Png);` कॉल करके रेंडर किए गए पेज की PNG इमेज एक्सपोर्ट कर सकते हैं।
 
-**Last Updated:** 2026-09-03  
-**Tested with:** Aspose.HTML for Java 23.1  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-09-03  
+**परीक्षित संस्करण:** Aspose.HTML for Java 23.1  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

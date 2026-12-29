@@ -268,7 +268,7 @@ A: `result.isSuccess()` zwróci `false`; możesz pobrać kod statusu HTTP za pom
 
 ---
 
-**Last Updated:** 2026-06-09  
+**Ostatnia aktualizacja:** 2026-06-09  
 **Testowano z:** Aspose.HTML for Java 24.10 (latest at time of writing)  
 **Autor:** Aspose
 

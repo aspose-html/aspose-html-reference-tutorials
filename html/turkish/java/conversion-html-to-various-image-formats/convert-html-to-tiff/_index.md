@@ -168,9 +168,9 @@ Sorularla karşılaşırsanız veya daha fazla yardıma ihtiyaç duyarsanız, ka
 
 ---
 
-**Last Updated:** 2026-07-18  
-**Tested With:** Aspose.HTML for Java (latest)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-07-18  
+**Test Edilen Versiyon:** Aspose.HTML for Java (latest)  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 

@@ -102,6 +102,6 @@ R: Visite o fórum Aspose.HTML para suporte da comunidade: [Aspose.HTML Forum](h
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
-**Author:** Aspose
+**Última atualização:** 2026-03-26  
+**Testado com:** Aspose.HTML for Java 23.12 (latest at time of writing)  
+**Autor:** Aspose

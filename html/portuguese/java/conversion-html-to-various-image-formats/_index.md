@@ -244,6 +244,6 @@ A: Aspose oferece licenças perpétuas e por assinatura; entre em contato com as
 
 ---
 
-**Last Updated:** 2025-12-19  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Última atualização:** 2025-12-19  
+**Testado com:** Aspose.HTML for Java 24.12  
+**Autor:** Aspose  

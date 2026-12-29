@@ -202,9 +202,9 @@ Genom att följa denna guide vet du nu hur du **konverterar EPUB till bild** sam
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-08-17  
+**Testat med:** Aspose.HTML for Java 24.10  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

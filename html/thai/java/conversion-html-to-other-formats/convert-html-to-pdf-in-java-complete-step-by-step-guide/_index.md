@@ -280,9 +280,9 @@ A: A valid Aspose.HTML license removes the evaluation watermark and unlocks full
 **Q: Can I convert directly from a URL without downloading the file first?**  
 A: Yes, pass the remote URL as the source `URI` to `Converter.convert`; the library fetches the content automatically.
 
-**Last Updated:** 2026-10-14  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-14  
+**ทดสอบด้วย:** Aspose.HTML for Java 24.10  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

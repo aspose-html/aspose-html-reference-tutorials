@@ -204,9 +204,9 @@ A: Aspose.HTML extrai e incorpora automaticamente essas fontes durante a convers
 
 ---
 
-**Last updated:** 2026-08-28  
-**Tested with:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Última atualização:** 2026-08-28  
+**Testado com:** Aspose.HTML for Java 24.11  
+**Autor:** Aspose  
 
 ### Tutoriais Aspose.HTML for Java
 - [Uso avançado do Aspose.HTML Java](./advanced-usage/)

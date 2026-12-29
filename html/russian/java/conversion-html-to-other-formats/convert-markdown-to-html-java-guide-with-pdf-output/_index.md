@@ -266,9 +266,9 @@ A: Да. Создайте endpoint `POST /convert`, принимающий markd
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-19  
+**Тестировано с:** Aspose.HTML for Java 24.12  
+**Автор:** Aspose
 
 ## Связанные руководства
 

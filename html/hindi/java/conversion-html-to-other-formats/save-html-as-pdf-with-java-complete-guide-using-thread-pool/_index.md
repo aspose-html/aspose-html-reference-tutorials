@@ -273,9 +273,9 @@ A: Yes, a valid Aspose.HTML license removes evaluation limitations and unlocks f
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-09-19  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.11  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

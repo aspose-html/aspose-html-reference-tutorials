@@ -123,6 +123,6 @@ A: คุณสามารถขอรับลิขสิทธิ์ชั�
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-02-23  
+**ทดสอบด้วย:** Aspose.HTML for Java 23.12  
+**ผู้เขียน:** Aspose  

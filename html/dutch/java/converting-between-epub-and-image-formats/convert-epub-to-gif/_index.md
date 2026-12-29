@@ -154,9 +154,9 @@ Voor verdere verdieping, bezoek de officiële documentatie op **[Aspose.HTML for
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.HTML for Java (latest at time of writing)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-17  
+**Getest met:** Aspose.HTML for Java (latest at time of writing)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

@@ -234,9 +234,9 @@ Artık Aspose.HTML for Java kullanarak ZIP arşivlerinden **PDF dosyaları oluş
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**Son Güncelleme:** 2026-08-12  
+**Test Edilen Versiyon:** Aspose.HTML for Java 24.11  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

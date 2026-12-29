@@ -119,6 +119,6 @@ A: Anda dapat meminta lisensi sementara dengan mengunjungi [Aspose temporary lic
 
 ---
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.HTML untuk Java 24.11  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-04-23  
+**Diuji Dengan:** Aspose.HTML untuk Java 24.11  
+**Penulis:** Aspose

@@ -313,9 +313,9 @@ Sim. A API NIO é independente de plataforma, e o Aspose.HTML vem com biblioteca
 
 Agora você tem um fluxo de trabalho completo de **html to pdf java** que aproveita **java nio list files** e o **processamento paralelo** do Aspose.HTML para transformar uma pasta de páginas HTML em PDFs de forma rápida e confiável. Sinta‑se à vontade para experimentar as dicas de produção acima, integrar a classe em jobs de lote maiores ou encapsulá‑la em uma ferramenta de linha de comando simples para usuários não técnicos.
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.HTML for Java 23.9  
-**Author:** Aspose  
+**Última atualização:** 2026-10-04  
+**Testado com:** Aspose.HTML for Java 23.9  
+**Autor:** Aspose  
 
 ```java
 .filter(p -> p.getFileName().toString().matches(".*\\.html$") && !p.getFileName().toString().startsWith("."))

@@ -140,6 +140,6 @@ A: Nézd meg az Aspose.HTML for Java dokumentációt és a hivatalos GitHub mint
 
 ---
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-04-23  
+**Tesztelve:** Aspose.HTML for Java 24.12 (latest)  
+**Szerző:** Aspose  

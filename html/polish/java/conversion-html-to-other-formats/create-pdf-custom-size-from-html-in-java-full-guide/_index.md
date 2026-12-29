@@ -217,9 +217,9 @@ A: Do użytku produkcyjnego wymagana jest komercyjna licencja Aspose.HTML; darmo
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.HTML for Java 23.9  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-08  
+**Testowano z:** Aspose.HTML for Java 23.9  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

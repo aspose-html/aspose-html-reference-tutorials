@@ -105,6 +105,6 @@ A: 使用 `ImageSaveOptions.setResolution(desiredDpi)`——例如，`setResolut
 
 ---
 
-**Last Updated:** 2026-02-17  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose
+**最后更新：** 2026-02-17  
+**测试环境：** Aspose.HTML for Java 24.10  
+**作者：** Aspose

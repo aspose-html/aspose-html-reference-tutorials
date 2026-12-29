@@ -118,6 +118,6 @@ Aspose.HTML für Java unterstützt verschiedene Formate, darunter PDF, XPS und v
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-16  
+**Getestet mit:** Aspose.HTML for Java 24.12  
+**Autor:** Aspose  

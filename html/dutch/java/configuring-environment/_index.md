@@ -127,9 +127,9 @@ Leer hoe je een aangepaste user‑agent en schermgrootte configureert in Aspose.
 
 ---
 
-**Last Updated:** 2025-12-03  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2025-12-03  
+**Getest met:** Aspose.HTML for Java 24.12 (latest)  
+**Auteur:** Aspose
 
 ### [Hoe een sandbox‑omgeving te creëren voor HTML‑rendering in Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
 Maak een sandbox‑omgeving in Java en stel de viewportgrootte in om HTML te renderen. Leer hoe je HTML‑bestanden veilig kunt laden met stap‑voor‑stap code.

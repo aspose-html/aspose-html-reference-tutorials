@@ -128,6 +128,6 @@ A: Absolut – `new HtmlDocument("input.epub").save("output.bmp", new ImageSaveO
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-07  
+**Getestet mit:** Aspose.HTML for Java 24.12  
+**Autor:** Aspose  

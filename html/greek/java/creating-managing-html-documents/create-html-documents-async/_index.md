@@ -134,6 +134,6 @@ A: Απόλυτα. Δημιουργήστε το DOM της αναφοράς σ�
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-04-08  
+**Δοκιμή με:** Aspose.HTML for Java 24.12 (latest at time of writing)  
+**Συγγραφέας:** Aspose  

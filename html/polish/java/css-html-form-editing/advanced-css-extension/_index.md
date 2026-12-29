@@ -205,9 +205,9 @@ Teraz wiesz **jak używać Aspose.HTML dla Javy**, aby stosować zaawansowane ro
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.HTML for Java 23.9 (latest at time of writing)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-06-04  
+**Testowano z:** Aspose.HTML for Java 23.9 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

@@ -161,9 +161,9 @@ Aspose.HTML for Java के साथ, **epub to xps** को बदलना �
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-08-02  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.12  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

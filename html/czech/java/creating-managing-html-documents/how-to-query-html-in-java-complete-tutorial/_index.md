@@ -242,6 +242,6 @@ Máte obtížný selektor nebo hraniční případ, který nevyřešíte? Zanech
 
 ---
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-04-23  
+**Testováno s:** Aspose.HTML for Java 24.11  
+**Autor:** Aspose  

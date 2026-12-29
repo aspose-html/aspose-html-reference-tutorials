@@ -322,9 +322,9 @@ A: 保存メソッドを呼び出す前に `PdfSaveOptions.setPageOrientation(Pa
 **Q: サーバーにインストールされていないフォントを埋め込むことは可能ですか？**  
 A: はい—`PdfSaveOptions.setEmbedFonts(true)` を使用し、`setFontFolderPath` でフォントファイルを指定してください。
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**最終更新日:** 2026-09-14  
+**テスト環境:** Aspose.HTML for Java 23.10  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

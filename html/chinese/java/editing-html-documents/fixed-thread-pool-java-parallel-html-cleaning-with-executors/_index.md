@@ -307,9 +307,9 @@ Give it a spin, tweak the pool size, or add extra cleaning rules—your next HTM
 
 [固定线程池 Java 插图](https://example.com/fixed-thread-pool-java.png "固定线程池 Java")
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.HTML 24.12 for Java  
-**Author:** Aspose  
+**最后更新：** 2026-06-24  
+**测试环境：** Aspose.HTML 24.12 for Java  
+**作者：** Aspose  
 
 ## 相关教程
 

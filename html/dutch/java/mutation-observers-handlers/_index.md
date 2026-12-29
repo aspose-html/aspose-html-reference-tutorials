@@ -107,9 +107,9 @@ A: Aspose.HTML kan bestanden tot 500 MB aan, waarbij wijzigingen worden gestre
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-07-04  
+**Getest met:** Aspose.HTML for Java 24.10  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

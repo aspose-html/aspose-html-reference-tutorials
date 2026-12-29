@@ -189,9 +189,9 @@ Bạn giờ đã có một ví dụ hoàn chỉnh, từ đầu đến cuối v�
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-06-19  
+**Kiểm tra với:** Aspose.HTML for Java 23.12  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

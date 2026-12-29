@@ -91,6 +91,6 @@ Evet, kaydedilen belgeyi yeniden açıp içeriğini istediğiniz gibi değiştir
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-04-03  
+**Test Edilen Versiyon:** Aspose.HTML for Java 23.12  
+**Yazar:** Aspose  

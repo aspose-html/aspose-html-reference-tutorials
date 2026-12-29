@@ -165,6 +165,6 @@ Aspose.HTML for Java는 문서 조작, 변환 및 렌더링 작업을 단순화�
 
 ---
 
-**Last Updated:** 2026-03-29  
-**Tested With:** Aspose.HTML for Java 24.12 (작성 시 최신 버전)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-29  
+**테스트 환경:** Aspose.HTML for Java 24.12 (작성 시 최신 버전)  
+**작성자:** Aspose  

@@ -146,6 +146,6 @@ Aspose.HTML for Java 為 EPUB 轉影像提供細緻的控制。透過設定 **cu
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**最後更新：** 2026-03-24  
+**測試環境：** Aspose.HTML for Java 24.12  
+**作者：** Aspose  

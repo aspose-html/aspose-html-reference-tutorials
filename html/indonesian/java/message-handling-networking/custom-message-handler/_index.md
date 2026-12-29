@@ -167,9 +167,9 @@ Dengan mengikuti langkah‑langkah ini Anda kini tahu **cara menambahkan custom 
 
 ---
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.HTML for Java 23.10 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-29  
+**Diuji Dengan:** Aspose.HTML for Java 23.10 (latest at time of writing)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

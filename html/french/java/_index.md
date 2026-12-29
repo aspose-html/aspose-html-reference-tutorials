@@ -204,9 +204,9 @@ R : Aspose.HTML extrait et intègre automatiquement ces polices lors de la con
 
 ---
 
-**Last updated:** 2026-08-28  
-**Tested with:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-08-28  
+**Testé avec :** Aspose.HTML for Java 24.11  
+**Auteur :** Aspose  
 
 ### Tutoriels Aspose.HTML for Java
 - [Utilisation avancée d'Aspose.HTML Java](./advanced-usage/)

@@ -146,6 +146,6 @@ Have questions or need assistance? Reach out to the [Aspose.HTML community](http
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Última actualización:** 2026-03-24  
+**Probado con:** Aspose.HTML for Java 24.12  
+**Autor:** Aspose  

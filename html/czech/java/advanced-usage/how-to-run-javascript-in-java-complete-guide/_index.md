@@ -243,9 +243,9 @@ Pokud narazíte na problémy nebo máte nápady na rozšíření, neváhejte zan
 
 ---
 
-**Last Updated:** 2026-09-24  
-**Tested With:** Aspose.HTML 23.9 (latest at time of writing)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-09-24  
+**Testováno s:** Aspose.HTML 23.9 (latest at time of writing)  
+**Autor:** Aspose  
 
 ![How to run javascript illustration](image.png)  
 [How to run javascript illustration](image.png)

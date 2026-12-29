@@ -225,9 +225,9 @@ Nyní jste se naučili **jak nakreslit gradient** na HTML5 Canvas pomocí Aspose
 
 ---
 
-**Last Updated:** 2026-08-12  
+**Poslední aktualizace:** 2026-08-12  
 **Testováno s:** Aspose.HTML pro Java (nejnovější vydání)  
-**Author:** Aspose  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

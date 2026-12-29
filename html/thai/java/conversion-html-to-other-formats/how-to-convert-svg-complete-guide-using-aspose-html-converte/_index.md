@@ -290,9 +290,9 @@ A: มี, ใช้ `PngOptions.setMetadata(...)` เพื่อแนบค�
 
 ---
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-14  
+**ทดสอบด้วย:** Aspose.HTML for Java 23.10  
+**ผู้เขียน:** Aspose
 
 ```java
 import com.aspose.html.converters.Converter;

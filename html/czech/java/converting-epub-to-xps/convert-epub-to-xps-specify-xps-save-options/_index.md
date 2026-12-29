@@ -132,6 +132,6 @@ A: Java Development Kit (JDK) 8+ a operační systém podporovaný runtime Aspos
 
 ---
 
-**Last Updated:** 2026-03-29  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-29  
+**Testováno s:** Aspose.HTML for Java 24.12  
+**Autor:** Aspose  

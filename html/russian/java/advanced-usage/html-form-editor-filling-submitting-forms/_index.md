@@ -210,9 +210,9 @@ A: Загрузите документ один раз, затем создай�
 **Q: Где можно получить дополнительную поддержку и помощь?**  
 A: Для технической поддержки посетите форум Aspose.HTML **[Aspose.HTML support forum](https://forum.aspose.com/)**.
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-14  
+**Тестировано с:** Aspose.HTML for Java 24.12 (latest at time of writing)  
+**Автор:** Aspose
 
 ## Связанные руководства
 

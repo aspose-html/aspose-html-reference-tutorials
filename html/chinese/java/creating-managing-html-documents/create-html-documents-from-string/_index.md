@@ -116,6 +116,6 @@ Aspose.HTML 提供转换 API，允许您将同一文档转换为 PDF、PNG、JPE
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**最后更新：** 2026-04-08  
+**测试环境：** Aspose.HTML for Java 23.12 (latest at time of writing)  
+**作者：** Aspose  

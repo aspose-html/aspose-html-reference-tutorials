@@ -165,6 +165,6 @@ Java 11 eller nyare ger den mest stabila körmiljön för Aspose.HTML för Jav
 
 ---
 
-**Last Updated:** 2026-02-12  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-02-12  
+**Testat med:** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**Författare:** Aspose  

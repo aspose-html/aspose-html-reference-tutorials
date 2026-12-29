@@ -398,6 +398,6 @@ O: Tak. Możesz ustawić tytuł, autora, temat i słowa kluczowe za pomocą obie
 
 ---
 
-**Last Updated:** 2025-12-18  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2025-12-18  
+**Testowano z:** Aspose.HTML for Java 24.12  
+**Autor:** Aspose  

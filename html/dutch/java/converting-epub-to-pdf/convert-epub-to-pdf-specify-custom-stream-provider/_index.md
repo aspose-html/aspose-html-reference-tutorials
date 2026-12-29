@@ -195,9 +195,9 @@ In deze tutorial hebben we laten zien hoe je **EPUB naar PDF** kunt converteren 
 
 Als je tegen problemen aanloopt, kun je gerust hulp vragen op het [Aspose.HTML forum](https://forum.aspose.com/).
 
-**Last Updated:** 2026-07-28  
+**Laatst bijgewerkt:** 2026-07-28  
 **Getest met:** Aspose.HTML for Java 24.11 (latest op het moment van schrijven)  
-**Author:** Aspose  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

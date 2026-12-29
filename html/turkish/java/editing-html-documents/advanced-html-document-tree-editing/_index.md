@@ -226,9 +226,9 @@ Artık Aspose.HTML for Java kullanarak **HTML'den PDF oluşturma** için tam bir
 
 ---
 
-**Last Updated:** 2026-06-14  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-06-14  
+**Test Edilen Versiyon:** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

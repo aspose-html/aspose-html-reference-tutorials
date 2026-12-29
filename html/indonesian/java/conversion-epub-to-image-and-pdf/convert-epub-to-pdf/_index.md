@@ -194,9 +194,9 @@ A: Lakukan loop pada daftar file, gunakan kembali instance `PdfSaveOptions` yang
 **Q: Apakah memungkinkan menambahkan watermark selama konversi?**  
 A: Meskipun metode dasar `convertEPUB` tidak mendukung watermark secara langsung, Anda dapat memproses PDF yang dihasilkan menggunakan Aspose.PDF untuk menambahkan watermark.
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.HTML for Java (latest version)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-07-23  
+**Diuji Dengan:** Aspose.HTML for Java (latest version)  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

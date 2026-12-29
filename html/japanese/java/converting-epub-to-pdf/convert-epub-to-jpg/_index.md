@@ -130,6 +130,6 @@ If you encounter any issues or have further questions, don't hesitate to seek he
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose  
+**最終更新日:** 2026-03-24  
+**テスト環境:** Aspose.HTML for Java 23.12  
+**作者:** Aspose  

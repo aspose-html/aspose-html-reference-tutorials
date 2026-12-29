@@ -170,9 +170,9 @@ Most már megtanulta, hogyan **konvertálja a HTML‑t JPEG‑re** az Aspose.HTM
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.HTML 23.12 for Java  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-06-19  
+**Tesztelve:** Aspose.HTML 23.12 for Java  
+**Szerző:** Aspose  
 
 ## Kapcsolódó bemutatók
 

@@ -183,9 +183,9 @@ Bạn giờ đã có một phương pháp hoàn chỉnh, sẵn sàng cho sản x
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-08-02  
+**Kiểm tra với:** Aspose.HTML for Java 24.12 (latest at time of writing)  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

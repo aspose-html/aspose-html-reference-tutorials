@@ -314,9 +314,9 @@ Je beschikt nu over een volledige **html to pdf java** workflow die **java nio l
 
 ---
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.HTML for Java 23.9  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-10-04  
+**Getest met:** Aspose.HTML for Java 23.9  
+**Auteur:** Aspose  
 
 ```java
 .filter(p -> p.getFileName().toString().matches(".*\\.html$") && !p.getFileName().toString().startsWith("."))

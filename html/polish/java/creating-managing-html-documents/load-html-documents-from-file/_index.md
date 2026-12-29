@@ -114,6 +114,6 @@ Oczywiście. Możesz używać standardowych metod DOM, takich jak `getElementByI
 ### Jakie są kwestie pamięci przy dużych plikach HTML?
 Dla bardzo dużych plików rozważ ładowanie dokumentu w trybie strumieniowym lub zwiększenie rozmiaru sterty JVM.
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-05-04  
+**Testowano z:** Aspose.HTML for Java 24.12  
+**Autor:** Aspose  

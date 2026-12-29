@@ -260,9 +260,9 @@ R: Absolutamente – la biblioteca está compilada para Java 11 pero se ejecut
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested with:** Aspose.HTML 23.10 for Java  
-**Author:** Aspose  
+**Última actualización:** 2026-09-03  
+**Probado con:** Aspose.HTML 23.10 for Java  
+**Autor:** Aspose  
 
 ```java
 import com.aspose.html.converters.*;

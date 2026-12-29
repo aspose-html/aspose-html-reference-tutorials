@@ -283,9 +283,9 @@ Jika Anda mengalami kendala atau memiliki ide untuk peningkatan lebih lanjut—m
 
 ---
 
-**Last updated:** 2026-09-19  
-**Tested with:** Aspose.HTML 23.9 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-19  
+**Diuji Dengan:** Aspose.HTML 23.9 for Java  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

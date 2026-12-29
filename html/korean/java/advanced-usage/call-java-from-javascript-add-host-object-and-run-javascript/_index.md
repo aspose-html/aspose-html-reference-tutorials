@@ -294,9 +294,9 @@ A: 외부 스크립트는 모두 신뢰할 수 없는 입력으로 간주하세�
 
 시도해 보고, `Logger` 혹은 `Utils` 클래스를 수정해 보면서 **javascript host object** 개념을 여러분의 프로젝트에 얼마나 적용할 수 있는지 확인해 보세요.
 
-**Last Updated:** 2026-10-14  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-10-14  
+**테스트 환경:** Aspose.HTML for Java 23.10  
+**작성자:** Aspose  
 
 ```java
 document.getWindow().addHostObject("javaLogger", new Logger());

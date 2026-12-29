@@ -359,6 +359,6 @@ A: Igen. A `PdfSaveOptions` objektumon keresztül beállíthatja a címet, szerz
 
 ---
 
-**Last Updated:** 2025-12-18  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose
+**Utoljára frissítve:** 2025-12-18  
+**Tesztelve:** Aspose.HTML for Java 24.12  
+**Szerző:** Aspose

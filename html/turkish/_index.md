@@ -179,6 +179,6 @@ C: HTML'yi yükledikten sonra başlık/altbilgi işaretlemesi içeren ek HTML en
 **S: Ticari kullanım için lisans kısıtlamaları var mı?**  
 C: Ticari bir lisans, tüm değerlendirme sınırlamalarını kaldırır ve çözümü üretim ortamlarında dağıtmanız için tam haklar verir.
 
-**Last updated:** 2026-08-28  
-**Tested with:** Aspose.HTML 24.11 for .NET & Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-08-28  
+**Test Edilen Versiyon:** Aspose.HTML 24.11 for .NET & Java  
+**Yazar:** Aspose

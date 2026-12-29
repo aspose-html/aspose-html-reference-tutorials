@@ -205,9 +205,9 @@ R: Sì, Aspose.HTML per Java può essere integrato in applicazioni web per esegu
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-08-02  
+**Testato con:** Aspose.HTML for Java 24.12  
+**Autore:** Aspose  
 
 ## Tutorial Correlati
 

@@ -123,6 +123,6 @@ Dengan mengikuti langkah‑langkah di atas, Anda kini mengetahui **cara mengatur
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-02-23  
+**Diuji Dengan:** Aspose.HTML for Java 23.12  
+**Penulis:** Aspose  

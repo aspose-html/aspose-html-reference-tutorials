@@ -346,6 +346,6 @@ A: Ναι. Μπορείτε να ορίσετε τίτλο, συγγραφέα, 
 
 ---
 
-**Last Updated:** 2025-12-18  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2025-12-18  
+**Δοκιμή με:** Aspose.HTML for Java 24.12  
+**Συγγραφέας:** Aspose  

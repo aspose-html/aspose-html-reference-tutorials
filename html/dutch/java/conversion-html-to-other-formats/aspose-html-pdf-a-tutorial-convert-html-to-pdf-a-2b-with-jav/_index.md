@@ -307,9 +307,9 @@ In deze **aspose html pdfa tutorial** hebben we alles behandeld wat je nodig heb
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-29  
+**Getest met:** Aspose.HTML for Java 24.10  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

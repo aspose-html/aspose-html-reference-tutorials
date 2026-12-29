@@ -226,9 +226,9 @@ Most már megtanultad, **hogyan rajzolj színátmenetet** egy HTML5 Canvas-ra az
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested with:** Aspose.HTML for Java (legújabb kiadás)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-08-12  
+**Tesztelve:** Aspose.HTML for Java (legújabb kiadás)  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

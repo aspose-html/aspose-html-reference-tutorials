@@ -199,9 +199,9 @@ A: पेज को सर्वर‑साइड रेंडर करके 
 **Q: क्या लाइब्रेरी हेडलेस एनवायरनमेंट्स को सपोर्ट करती है?**  
 A: हाँ, Aspose.HTML Linux कंटेनर्स पर हेडलेस मोड में काम करता है, जिससे यह CI/CD पाइपलाइन के लिए आदर्श है।
 
-**Last Updated:** 2026-08-07  
-**Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-08-07  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.12 (latest at time of writing)  
+**लेखक:** Aspose
 
 ```java
 // Convert HTML to PNG

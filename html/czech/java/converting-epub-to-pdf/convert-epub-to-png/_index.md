@@ -168,9 +168,9 @@ A: Pomocí `ImageSaveOptions` můžete exportovat do JPEG, BMP, TIFF a GIF. Sta�
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.HTML pro Java 24.12  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-05-19  
+**Testováno s:** Aspose.HTML pro Java 24.12  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

@@ -200,9 +200,9 @@ A: Tak, Aspose.HTML dla Javy może być zintegrowany z aplikacjami webowymi w ce
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-08-02  
+**Testowano z:** Aspose.HTML for Java 24.12  
+**Autor:** Aspose  
 
 ## Powiązane tutoriale
 

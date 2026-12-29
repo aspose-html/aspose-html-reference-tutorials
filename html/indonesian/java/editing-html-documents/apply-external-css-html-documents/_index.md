@@ -242,9 +242,9 @@ A: Anda dapat mengakses dukungan komunitas melalui [forum Aspose](https://forum.
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.HTML untuk Java 24.11 (versi terbaru pada saat penulisan)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-24  
+**Diuji Dengan:** Aspose.HTML untuk Java 24.11 (versi terbaru pada saat penulisan)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

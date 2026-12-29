@@ -264,9 +264,9 @@ Känn dig fri att experimentera, och lämna en kommentar om du stöter på probl
 
 ---
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-14  
+**Testat med:** Aspose.HTML for Java 23.10  
+**Författare:** Aspose
 
 ```java
 import com.aspose.html.converters.Converter;

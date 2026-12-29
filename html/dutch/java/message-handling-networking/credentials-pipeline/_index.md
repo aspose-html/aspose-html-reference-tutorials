@@ -185,9 +185,9 @@ U weet nu **hoe om te gaan met referenties** in Aspose.HTML voor Java met behulp
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.HTML for Java (latest release)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-12  
+**Getest met:** Aspose.HTML for Java (latest release)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

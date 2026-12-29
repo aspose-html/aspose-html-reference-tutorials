@@ -232,9 +232,9 @@ Lycklig kodning, och kom ihåg—sandboxing är inte bara ett skyddsnät; det ä
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.HTML for Java 23.9  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-29  
+**Testat med:** Aspose.HTML for Java 23.9  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

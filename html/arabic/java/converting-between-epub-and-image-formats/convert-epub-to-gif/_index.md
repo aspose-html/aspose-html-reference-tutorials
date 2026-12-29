@@ -153,7 +153,7 @@ try (FileInputStream fileInputStream = new FileInputStream("input.epub")) {
 
 ---
 
-**Last Updated:** 2026-08-17  
+**آخر تحديث:** 2026-08-17  
 **تم الاختبار باستخدام:** Aspose.HTML for Java (latest at time of writing)  
 **المؤلف:** Aspose
 

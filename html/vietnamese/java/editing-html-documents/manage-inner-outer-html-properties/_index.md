@@ -194,9 +194,9 @@ Bạn đã học cách **convert HTML to string**, quản lý inner HTML bằng 
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.HTML 23.10.0 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-06-24  
+**Kiểm tra với:** Aspose.HTML 23.10.0 for Java  
+**Tác giả:** Aspose
 
 ```xml
 <dependency>

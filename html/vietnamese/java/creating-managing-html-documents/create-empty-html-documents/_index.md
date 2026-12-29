@@ -91,6 +91,6 @@ Có, bạn có thể mở lại tài liệu đã lưu và chỉnh sửa nội du
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-03  
+**Kiểm tra với:** Aspose.HTML for Java 23.12  
+**Tác giả:** Aspose  

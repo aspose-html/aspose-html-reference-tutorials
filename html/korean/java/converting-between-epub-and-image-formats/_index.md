@@ -123,6 +123,6 @@ A: 물론입니다 – `new HtmlDocument("input.epub").save("output.bmp", new Im
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-07  
+**테스트 환경:** Aspose.HTML for Java 24.12  
+**작성자:** Aspose  

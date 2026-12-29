@@ -190,9 +190,9 @@ document.renderTo(device);
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-06-19  
+**Δοκιμή με:** Aspose.HTML for Java 23.12  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Tutorials
 

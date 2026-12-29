@@ -294,9 +294,9 @@ A: 所有现代浏览器（Chrome、Edge、Firefox、Safari 14+）均原生支
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.HTML 23.12 for Java  
-**Author:** Aspose
+**最后更新：** 2026-08-17  
+**测试环境：** Aspose.HTML 23.12 for Java  
+**作者：** Aspose
 
 ## 相关教程
 

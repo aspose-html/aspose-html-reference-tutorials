@@ -221,9 +221,9 @@ Hai ora visto come **creare pdf da html java** mantenendo gli script in sicurezz
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-07-23  
+**Testato con:** Aspose.HTML for Java 24.12 (latest)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

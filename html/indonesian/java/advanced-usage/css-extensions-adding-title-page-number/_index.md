@@ -200,9 +200,9 @@ Untuk panduan lebih mendalam, lihat dokumentasi resmi [Aspose.HTML untuk Java](h
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-24  
+**Diuji Dengan:** Aspose.HTML for Java 23.12  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

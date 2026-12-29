@@ -219,9 +219,9 @@ A: 呼叫 `observer.disconnect()`（Step 5），若您建立了 `HTMLDocument`
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**最後更新：** 2026-09-03  
+**測試環境：** Aspose.HTML for Java 24.11  
+**作者：** Aspose  
 **Related resources:** [Aspose.HTML forum](https://forum.aspose.com/) | [Aspose.HTML for Java documentation](https://reference.aspose.com/html/java/)
 
 ## 相關教學

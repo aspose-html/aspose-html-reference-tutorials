@@ -191,9 +191,9 @@ A: आप विस्तृत API रेफ़रेंसेज़, कोड
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-07-04  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.10  
+**लेखक:** Aspose
 
 ```java
 System.out.println("Waiting for mutation. Press any key to continue...");

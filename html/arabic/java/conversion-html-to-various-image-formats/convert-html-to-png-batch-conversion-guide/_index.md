@@ -282,9 +282,9 @@ new ConversionJob(
 
 ---
 
-**Last updated:** 2026-09-19  
-**Tested with:** Aspose.HTML 23.9 for Java  
-**Author:** Aspose
+**آخر تحديث:** 2026-09-19  
+**تم الاختبار مع:** Aspose.HTML 23.9 for Java  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

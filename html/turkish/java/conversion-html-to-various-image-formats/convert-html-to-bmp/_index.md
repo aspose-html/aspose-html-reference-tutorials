@@ -176,7 +176,7 @@ Aspose.HTML for Java'ın PDF dönüşümü, CSS manipülasyonu veya DOM düzenle
 
 ---
 
-**Last Updated:** 2026-07-18  
+**Son Güncelleme:** 2026-07-18  
 **Test Edilen:** Aspose.HTML for Java 24.12 (yazım anındaki en son sürüm)  
 **Yazar:** Aspose
 

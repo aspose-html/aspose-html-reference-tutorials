@@ -202,9 +202,9 @@ Po přečtení tohoto návodu nyní víte, jak **převést EPUB na obrázek** p�
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-17  
+**Testováno s:** Aspose.HTML for Java 24.10  
+**Autor:** Aspose
 
 ## Související tutoriály
 

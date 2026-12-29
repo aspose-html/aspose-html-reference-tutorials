@@ -117,6 +117,6 @@ Vous savez maintenant comment **créer du HTML à partir du code**, **générer 
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-04-08  
+**Testé avec :** Aspose.HTML for Java 23.12 (latest at time of writing)  
+**Auteur :** Aspose  

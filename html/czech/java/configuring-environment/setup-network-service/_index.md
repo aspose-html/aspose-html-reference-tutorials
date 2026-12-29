@@ -150,6 +150,6 @@ A: Podívejte se do dokumentace Aspose.HTML pro Java a na oficiální stránku s
 
 ---
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-04-23  
+**Testováno s:** Aspose.HTML for Java 24.12 (latest)  
+**Autor:** Aspose  

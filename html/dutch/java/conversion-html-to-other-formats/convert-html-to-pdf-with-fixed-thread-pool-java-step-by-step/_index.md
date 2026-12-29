@@ -291,9 +291,9 @@ Voel je vrij om te experimenteren, je bevindingen te delen, of vragen te stellen
 
 ---
 
-**Last updated:** 2026-09-08  
-**Tested with:** Aspose.HTML 24.12 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-09-08  
+**Getest met:** Aspose.HTML 24.12 for Java  
+**Auteur:** Aspose  
 
 ```xml
 <!-- Maven -->

@@ -183,9 +183,9 @@ Du har nu en komplett, produktionsklar metod för **convert svg to xps** med Asp
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-08-02  
+**Testat med:** Aspose.HTML for Java 24.12 (latest at time of writing)  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

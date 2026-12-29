@@ -237,9 +237,9 @@ A: По умолчанию песочница отключает внешние 
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.HTML 23.10 for Java  
-**Author:** Aspose  
+**Последнее обновление:** 2026-08-22  
+**Тестировано с:** Aspose.HTML 23.10 for Java  
+**Автор:** Aspose  
 
 ```javascript
 function add(a, b) { return a + b; }

@@ -141,9 +141,9 @@ A: 라이브러리가 콘텐츠를 스트리밍하므로 300페이지 규모 출
 **Q: XPS 파일이 올바르게 생성되었는지 어떻게 확인하나요?**  
 A: Windows XPS Viewer와 같은 뷰어로 생성된 XPS를 열어 레이아웃, 글꼴, 이미지를 원본 EPUB과 비교하세요. 또한 `XpsDocument` API를 통해 프로그램matically 메타데이터를 검사할 수 있습니다.
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose HTML for Java 24.12  
-**Author:** Aspose
+**마지막 업데이트:** 2026-05-30  
+**테스트 환경:** Aspose HTML for Java 24.12  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

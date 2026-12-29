@@ -116,6 +116,6 @@ Có, nhưng phiên bản miễn phí có một số hạn chế. Để mở khó
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-12  
+**Kiểm tra với:** Aspose.HTML for Java 23.12 (latest at time of writing)  
+**Tác giả:** Aspose  

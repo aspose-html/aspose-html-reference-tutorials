@@ -196,9 +196,9 @@ A: Dolgozza fel az oldalakat kisebb kötegekben, és hívja meg a `stream.close(
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-08-17  
+**Tesztelve:** Aspose.HTML for Java 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

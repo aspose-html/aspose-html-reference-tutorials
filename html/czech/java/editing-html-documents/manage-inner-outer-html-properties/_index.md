@@ -193,9 +193,9 @@ Naučili jste se, jak **převádět HTML na řetězec**, spravovat vnitřní HTM
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.HTML 23.10.0 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-24  
+**Testováno s:** Aspose.HTML 23.10.0 for Java  
+**Autor:** Aspose
 
 ```xml
 <dependency>

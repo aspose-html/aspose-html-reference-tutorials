@@ -113,6 +113,6 @@ Aspose.HTML for Java kullanarak eKitapları PDF'ye dönüştürmeyi adım adım 
 
 ---
 
-**Last Updated:** 2025-12-28  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Son Güncelleme:** 2025-12-28  
+**Test Edilen Versiyon:** Aspose.HTML for Java 24.12  
+**Yazar:** Aspose  

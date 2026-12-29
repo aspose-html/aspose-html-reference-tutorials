@@ -156,6 +156,6 @@ A: [purchase page](https://purchase.aspose.com/buy)에서 Aspose.HTML 라이선�
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-02-23  
+**테스트 환경:** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**작성자:** Aspose  

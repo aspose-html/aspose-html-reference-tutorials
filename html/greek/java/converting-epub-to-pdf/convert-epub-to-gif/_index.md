@@ -120,6 +120,6 @@ Converter.convertEPUB(fileInputStream, options, "output.gif");
 
 ---
 
-**Last Updated:** 2026-03-16  
+**Τελευταία ενημέρωση:** 2026-03-16  
 **Δοκιμάστηκε με:** Aspose.HTML for Java (latest version)  
 **Συγγραφέας:** Aspose  

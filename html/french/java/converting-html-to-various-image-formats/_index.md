@@ -104,6 +104,6 @@ R : Une licence perpétuelle avec des contrats de support optionnels. Une lice
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-03-31  
+**Testé avec :** Aspose.HTML for Java 24.11  
+**Auteur :** Aspose  

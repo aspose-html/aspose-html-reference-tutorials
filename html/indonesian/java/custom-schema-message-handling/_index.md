@@ -117,9 +117,9 @@ Pelajari cara membuat penangan pesan skema kustom menggunakan Aspose.HTML untuk 
 
 ---
 
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.HTML for Java 23.12 (latest)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-09  
+**Diuji Dengan:** Aspose.HTML for Java 23.12 (latest)  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

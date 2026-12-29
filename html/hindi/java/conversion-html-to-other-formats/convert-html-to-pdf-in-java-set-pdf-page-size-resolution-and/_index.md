@@ -244,9 +244,9 @@ A: बिल्कुल – लाइब्रेरी Java 11 के लि
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested with:** Aspose.HTML 23.10 for Java  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-09-03  
+**परीक्षित संस्करण:** Aspose.HTML 23.10 for Java  
+**लेखक:** Aspose  
 
 ```java
 import com.aspose.html.converters.*;

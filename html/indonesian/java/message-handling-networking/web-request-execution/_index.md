@@ -157,6 +157,6 @@ A: You can purchase a license for Aspose.HTML from the [purchase page](https://p
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-02-23  
+**Diuji Dengan:** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**Penulis:** Aspose  

@@ -224,9 +224,9 @@ A: `observer.disconnect()` (चरण 5) कॉल करें और यद�
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-09-03  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.11  
+**लेखक:** Aspose  
 **Related resources:** [Aspose.HTML forum](https://forum.aspose.com/) | [Aspose.HTML for Java documentation](https://reference.aspose.com/html/java/)
 
 ## संबंधित ट्यूटोरियल

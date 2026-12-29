@@ -205,9 +205,9 @@ Ora sai **come utilizzare Aspose.HTML per Java** per applicare estensioni CSS av
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.HTML for Java 23.9 (latest at time of writing)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-06-04  
+**Testato con:** Aspose.HTML for Java 23.9 (latest at time of writing)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

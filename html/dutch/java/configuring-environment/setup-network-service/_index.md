@@ -150,6 +150,6 @@ A: Bekijk de Aspose.HTML voor Java documentatie en de officiële GitHub‑sample
 
 ---
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-04-23  
+**Getest met:** Aspose.HTML for Java 24.12 (latest)  
+**Auteur:** Aspose  

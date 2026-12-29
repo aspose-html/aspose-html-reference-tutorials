@@ -273,9 +273,9 @@ Pola ini dapat diskalakan dari utilitas baris perintah sederhana hingga layanan 
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-19  
+**Diuji Dengan:** Aspose.HTML for Java 24.11  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

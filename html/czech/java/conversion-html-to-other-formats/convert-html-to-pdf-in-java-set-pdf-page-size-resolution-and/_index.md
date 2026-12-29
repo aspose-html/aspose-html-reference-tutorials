@@ -256,9 +256,9 @@ A: Naprosto – knihovna je zkompilována pro Java 11, ale běží na jakém
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested with:** Aspose.HTML 23.10 for Java  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-09-03  
+**Testováno s:** Aspose.HTML 23.10 for Java  
+**Autor:** Aspose  
 
 ```java
 import com.aspose.html.converters.*;

@@ -169,9 +169,9 @@ A: एक सरल लूप लिखें जो सभी `.mhtml` फ़�
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-08-22  
+**परीक्षित संस्करण:** Aspose.HTML for Java 23.10  
+**लेखक:** Aspose  
 
 ```java
 import com.aspose.html.converters.Converter;

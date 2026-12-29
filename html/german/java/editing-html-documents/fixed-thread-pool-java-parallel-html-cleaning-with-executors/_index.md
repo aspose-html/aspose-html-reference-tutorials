@@ -309,9 +309,9 @@ Probieren Sie es aus, passen Sie die Pool‑Größe an oder fügen Sie weitere B
 
 [Fixed thread pool java illustration](https://example.com/fixed-thread-pool-java.png "Fixed thread pool java")
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.HTML 24.12 for Java  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-06-24  
+**Getestet mit:** Aspose.HTML 24.12 for Java  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

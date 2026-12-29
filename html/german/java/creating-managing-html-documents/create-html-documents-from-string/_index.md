@@ -117,6 +117,6 @@ Sie wissen jetzt, wie man **HTML aus Code erstellt**, **HTML aus einem String ge
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-04-08  
+**Getestet mit:** Aspose.HTML for Java 23.12 (latest at time of writing)  
+**Autor:** Aspose  

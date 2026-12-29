@@ -167,9 +167,9 @@ Seguindo estas etapas, você agora sabe **como adicionar manipulador personaliza
 
 ---
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.HTML for Java 23.10 (latest at time of writing)  
-**Author:** Aspose
+**Última atualização:** 2026-06-29  
+**Testado com:** Aspose.HTML for Java 23.10 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

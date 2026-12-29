@@ -167,9 +167,9 @@ A: 撰寫簡易迴圈，列舉所有 `.mhtml` 檔案，將每個檔案載入 `HT
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose  
+**最後更新：** 2026-08-22  
+**測試環境：** Aspose.HTML for Java 23.10  
+**作者：** Aspose  
 
 ```java
 import com.aspose.html.converters.Converter;

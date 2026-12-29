@@ -242,6 +242,6 @@ Got a tricky selector or an edge case you can’t crack? Drop a comment below, a
 
 ---
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-04-23  
+**테스트 환경:** Aspose.HTML for Java 24.11  
+**작성자:** Aspose  

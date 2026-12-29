@@ -259,9 +259,9 @@ Each of these extensions builds on the core concepts you just mastered: **fixed 
 **Q:** Gibt es eine Möglichkeit, den Fortschritt zu überwachen?  
 **A:** Sie können innerhalb jeder Aufgabe einen `AtomicInteger` erhöhen und den Wert nach jeder erfolgreichen Konvertierung ausgeben.
 
-**Last Updated:** 2026-10-25  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-25  
+**Getestet mit:** Aspose.HTML for Java 23.10  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

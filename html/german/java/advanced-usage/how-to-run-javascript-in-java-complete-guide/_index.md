@@ -244,9 +244,9 @@ Wenn Sie auf Probleme stoßen oder Ideen für Erweiterungen haben, hinterlassen 
 
 ---
 
-**Last Updated:** 2026-09-24  
-**Tested With:** Aspose.HTML 23.9 (latest at time of writing)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-09-24  
+**Getestet mit:** Aspose.HTML 23.9 (latest at time of writing)  
+**Autor:** Aspose  
 
 ![Wie man JavaScript ausführt Illustration](image.png)  
 [Wie man JavaScript ausführt Illustration](image.png)

@@ -142,6 +142,6 @@ A: คุณสมบัติที่ไม่รองรับจะถู�
 **Q: Can I convert HTML to formats other than PDF?**  
 A: ใช่, Aspose.HTML รองรับการแปลงเป็น XPS, TIFF, PNG, JPEG และอื่น ๆ โดยใช้คลาส `SaveOptions` ที่เหมาะสม.
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-04-05  
+**ทดสอบด้วย:** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**ผู้เขียน:** Aspose  

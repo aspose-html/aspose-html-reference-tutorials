@@ -148,6 +148,6 @@ In deze gids hebben we **besproken hoe je html naar jpeg converteert** met Aspos
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-07  
+**Getest met:** Aspose.HTML for Java 24.12 (latest)  
+**Auteur:** Aspose  

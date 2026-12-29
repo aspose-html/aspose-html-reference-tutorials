@@ -220,9 +220,9 @@ You’ve now seen how to **create pdf from html java** while keeping scripts saf
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-07-23  
+**ทดสอบด้วย:** Aspose.HTML for Java 24.12 (latest)  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

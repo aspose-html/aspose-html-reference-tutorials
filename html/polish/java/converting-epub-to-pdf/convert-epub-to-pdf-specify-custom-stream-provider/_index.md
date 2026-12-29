@@ -198,9 +198,9 @@ Jeśli napotkasz jakiekolwiek problemy, śmiało poproś o pomoc na [forum Aspos
 
 ---
 
-**Last Updated:** 2026-07-28  
+**Ostatnia aktualizacja:** 2026-07-28  
 **Testowano z:** Aspose.HTML for Java 24.11 (najnowsza w momencie pisania)  
-**Author:** Aspose  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

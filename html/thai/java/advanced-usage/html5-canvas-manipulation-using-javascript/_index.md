@@ -181,9 +181,9 @@ A: เอกสารอ้างอิง API เต็มรูปแบบม
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-03  
+**ทดสอบด้วย:** Aspose.HTML for Java 24.11  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

@@ -159,9 +159,9 @@ Converter.convertEPUB(
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-05-19  
+**Δοκιμή με:** Aspose.HTML for Java 24.12  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

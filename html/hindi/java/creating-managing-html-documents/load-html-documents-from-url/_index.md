@@ -196,9 +196,9 @@ A: Aspose कम्युनिटी फ़ोरम तेज़ सहाय�
 
 ---
 
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-06-09  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.10  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

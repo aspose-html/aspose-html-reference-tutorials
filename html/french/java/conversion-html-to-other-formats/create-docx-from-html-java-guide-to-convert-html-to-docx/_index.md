@@ -301,9 +301,9 @@ Bon codage, et profitez du gain de productivité qu'Aspose.HTML apporte à vos p
 
 ---
 
-**Last Updated:** 2026-10-25  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-10-25  
+**Testé avec :** Aspose.HTML for Java 24.11  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

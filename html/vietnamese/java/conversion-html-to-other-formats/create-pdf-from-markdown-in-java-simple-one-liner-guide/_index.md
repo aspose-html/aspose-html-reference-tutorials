@@ -267,9 +267,9 @@ Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn hiển th�
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.HTML for Java 23.9  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-08  
+**Kiểm tra với:** Aspose.HTML for Java 23.9  
+**Tác giả:** Aspose
 
 ## Các tutorial liên quan
 

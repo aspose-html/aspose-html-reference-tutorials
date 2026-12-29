@@ -253,9 +253,9 @@ Je hebt nu een volledige, productie‑klare handleiding voor **execute javascrip
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.HTML 23.10 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-08-22  
+**Getest met:** Aspose.HTML 23.10 for Java  
+**Auteur:** Aspose  
 
 ```javascript
 function add(a, b) { return a + b; }

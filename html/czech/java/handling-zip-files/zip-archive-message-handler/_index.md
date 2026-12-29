@@ -203,9 +203,9 @@ Nyní máte kompletní, připravené řešení pro **read zip file java** pomoc�
 
 ---
 
-**Last Updated:** 2026-08-07  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-07  
+**Testováno s:** Aspose.HTML for Java 24.12  
+**Autor:** Aspose
 
 ## Související tutoriály
 

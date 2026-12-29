@@ -223,9 +223,9 @@ Je weet nu hoe je **pdf-paginaformaat kunt aanpassen**, **html naar pdf kunt ren
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.HTML for Java (latest)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-08-28  
+**Getest met:** Aspose.HTML for Java (latest)  
+**Auteur:** Aspose  
 **Gerelateerde bronnen:** [API Reference](https://reference.aspose.com/html/java/) | [Download Free Trial](https://releases.aspose.com/html/java/)
 
 ## Gerelateerde tutorials

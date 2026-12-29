@@ -215,9 +215,9 @@ A: 엔진은 10 MB까지의 스크립트를 편안하게 처리합니다; 더 
 **Q: Java 객체를 JavaScript 컨텍스트에 전달할 수 있나요?**  
 A: 네. 평가 전에 `scriptEngine.put("myObject", javaObject)`를 호출하면 해당 객체가 스크립트 내 전역 변수로 접근 가능합니다.
 
-**Last updated:** 2026-09-24  
-**Tested with:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-24  
+**테스트 환경:** Aspose.HTML for Java 24.11  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

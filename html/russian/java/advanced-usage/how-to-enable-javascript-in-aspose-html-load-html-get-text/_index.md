@@ -197,9 +197,9 @@ A: Aspose.HTML способен обрабатывать более 100 000 HT
 **Q: Как работать с очень большими HTML‑файлами?**  
 A: Используйте `HtmlLoadOptions.setPageLoadMode(PageLoadMode.Streaming)`, чтобы потоково считывать содержимое вместо полной загрузки файла в память.
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-08-22  
+**Тестировано с:** Aspose.HTML for Java 24.12 (latest)  
+**Автор:** Aspose  
 
 ```java
 import com.aspose.html.*;

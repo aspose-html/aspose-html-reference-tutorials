@@ -273,9 +273,9 @@ Este patrón escala desde utilidades simples de línea de comandos hasta servici
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**Última actualización:** 2026-09-19  
+**Probado con:** Aspose.HTML for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

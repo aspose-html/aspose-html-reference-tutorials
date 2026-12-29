@@ -314,9 +314,9 @@ Aspose.HTML इनपुट को स्ट्रीम करता है, �
 
 ---
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.HTML for Java 23.9  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-10-04  
+**परीक्षित संस्करण:** Aspose.HTML for Java 23.9  
+**लेखक:** Aspose  
 
 ```java
 .filter(p -> p.getFileName().toString().matches(".*\\.html$") && !p.getFileName().toString().startsWith("."))

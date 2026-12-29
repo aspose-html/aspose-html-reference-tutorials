@@ -230,9 +230,9 @@ A: Yes—create a `META-INF/MANIFEST.MF` entry with `Implementation-Version` and
 
 ---
 
-**Last Updated:** 2026-10-09  
-**Tested With:** Aspose.HTML 23.9 for Java  
-**Author:** Aspose
+**最后更新：** 2026-10-09  
+**测试环境：** Aspose.HTML 23.9 for Java  
+**作者：** Aspose
 
 ```java
 import com.aspose.html.Version;

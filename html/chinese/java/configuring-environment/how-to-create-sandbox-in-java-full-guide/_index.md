@@ -225,9 +225,9 @@ A: Enable the `setLogLevel(LogLevel.DEBUG)` option on `SandboxConfiguration` to 
 **Q: Is a commercial license required for production use?**  
 A: Yes—Aspose.HTML requires a valid license for production deployments; a free trial is available for evaluation。
 
-**Last Updated:** 2026-10-09  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**最后更新：** 2026-10-09  
+**测试环境：** Aspose.HTML for Java 23.10  
+**作者：** Aspose
 
 ## 相关教程
 

@@ -184,6 +184,6 @@ A: Tymczasowa licencja usuwa limit 10 stron oraz znak wodny pojawiający się w 
 
 ---
 
-**Last Updated:** 2026-04-05  
+**Ostatnia aktualizacja:** 2026-04-05  
 **Testowane z:** Aspose.HTML for Java 24.12 (najnowsza w momencie pisania)  
-**Author:** Aspose  
+**Autor:** Aspose  

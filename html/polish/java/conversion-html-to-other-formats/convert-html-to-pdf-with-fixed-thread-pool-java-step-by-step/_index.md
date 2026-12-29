@@ -304,9 +304,9 @@ Gotowy na kolejny krok? Spróbuj:
 
 ---
 
-**Last updated:** 2026-09-08  
-**Tested with:** Aspose.HTML 24.12 for Java  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-09-08  
+**Testowano z:** Aspose.HTML 24.12 for Java  
+**Autor:** Aspose  
 
 ```xml
 <!-- Maven -->

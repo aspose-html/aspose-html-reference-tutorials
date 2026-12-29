@@ -190,9 +190,9 @@ Masz teraz kompletny, kompleksowy przykład, jak **add style element**, **create
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-06-19  
+**Testowano z:** Aspose.HTML for Java 23.12  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

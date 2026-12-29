@@ -183,9 +183,9 @@ A: Passa samma `HTMLDocument`‑instans till `new PDFDocument(htmlDoc, pdfOption
 
 ---
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.HTML 24.11 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-10-04  
+**Testat med:** Aspose.HTML 24.11 for Java  
+**Författare:** Aspose  
 
 ```java
         var outputElem = htmlDocWithJs.getElementById("output");

@@ -273,9 +273,9 @@ Anda baru saja belajar cara **java load html file**, memilih elemen berdasarkan 
 
 ---
 
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.HTML 23.12 (latest as of Jan 2026)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-09  
+**Diuji Dengan:** Aspose.HTML 23.12 (latest as of Jan 2026)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

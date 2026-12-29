@@ -154,6 +154,6 @@ Artık Aspose.HTML ile **java'da charset nasıl ayarlanır** ve doğru kodlama i
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-04-05  
+**Test Edilen Versiyon:** Aspose.HTML for Java 24.12 (latest at time of writing)  
+**Yazar:** Aspose  

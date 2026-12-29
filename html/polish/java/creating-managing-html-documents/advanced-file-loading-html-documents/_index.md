@@ -103,6 +103,6 @@ Tak, ale wersja darmowa ma pewne ograniczenia. Aby odblokować wszystkie funkcje
 
 ---
 
-**Last Updated:** 2026-04-12  
+**Ostatnia aktualizacja:** 2026-04-12  
 **Testowano z:** Aspose.HTML for Java 23.12 (najnowsza w momencie pisania)  
 **Autor:** Aspose  

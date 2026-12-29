@@ -234,9 +234,9 @@ Du vet nu **hur man genererar PDF**‑filer från ZIP‑arkiv med Aspose.HTML f�
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-08-12  
+**Testat med:** Aspose.HTML for Java 24.11  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

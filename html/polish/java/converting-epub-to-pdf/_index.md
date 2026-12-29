@@ -117,6 +117,6 @@ Dowiedz się, jak kompletnie konwertować EPUB do PDF w Javie przy użyciu Aspos
 
 ---
 
-**Last Updated:** 2025-12-28  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2025-12-28  
+**Testowano z:** Aspose.HTML for Java 24.12  
+**Autor:** Aspose  

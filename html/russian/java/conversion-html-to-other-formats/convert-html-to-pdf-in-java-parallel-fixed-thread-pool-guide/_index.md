@@ -262,9 +262,9 @@ A: You can increment an `AtomicInteger` inside each task and print the value aft
 
 ---
 
-**Last Updated:** 2026-10-25  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-25  
+**Тестировано с:** Aspose.HTML for Java 23.10  
+**Автор:** Aspose
 
 ## Related Tutorials
 

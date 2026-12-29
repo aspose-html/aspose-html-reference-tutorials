@@ -258,9 +258,9 @@ Run the program, open the generated PDF, and you’ll see the exact layout you d
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested with:** Aspose.HTML 23.10 for Java  
-**Author:** Aspose  
+**最后更新：** 2026-09-03  
+**测试环境：** Aspose.HTML 23.10 for Java  
+**作者：** Aspose  
 
 ```java
 import com.aspose.html.converters.*;

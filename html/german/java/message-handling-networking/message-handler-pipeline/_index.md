@@ -234,9 +234,9 @@ Sie wissen jetzt **wie man PDF**-Dateien aus ZIP‑Archiven mit Aspose.HTML für
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-08-12  
+**Getestet mit:** Aspose.HTML for Java 24.11  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

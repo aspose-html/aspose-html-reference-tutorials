@@ -224,9 +224,9 @@ Ahora sabes cómo **ajustar el tamaño de página pdf**, **renderizar html a pdf
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.HTML for Java (latest)  
-**Author:** Aspose  
+**Última actualización:** 2026-08-28  
+**Probado con:** Aspose.HTML for Java (latest)  
+**Autor:** Aspose  
 **Related resources:** [API Reference](https://reference.aspose.com/html/java/) | [Download Free Trial](https://releases.aspose.com/html/java/)
 
 ## Tutoriales relacionados

@@ -161,9 +161,9 @@ A: Jika Anda mengalami masalah, konsultasikan [forum dukungan](https://forum.asp
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-04  
+**Diuji Dengan:** Aspose.HTML for Java 23.12  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

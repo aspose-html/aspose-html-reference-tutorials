@@ -116,6 +116,6 @@ Aspose.HTML는 동일한 문서를 PDF, PNG, JPEG 등 다양한 형식으로 변
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-04-08  
+**테스트 환경:** Aspose.HTML for Java 23.12 (latest at time of writing)  
+**작성자:** Aspose  

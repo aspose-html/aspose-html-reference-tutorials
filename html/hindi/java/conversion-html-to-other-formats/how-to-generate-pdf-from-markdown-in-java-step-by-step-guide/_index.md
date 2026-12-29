@@ -322,9 +322,9 @@ A: हाँ—`PdfSaveOptions.setEmbedFonts(true)` उपयोग करें
 
 ---
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-09-14  
+**परीक्षित संस्करण:** Aspose.HTML for Java 23.10  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

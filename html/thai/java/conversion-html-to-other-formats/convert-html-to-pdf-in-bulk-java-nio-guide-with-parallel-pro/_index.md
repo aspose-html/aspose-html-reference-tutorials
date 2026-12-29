@@ -314,9 +314,9 @@ Aspose.HTML สตรีมอินพุต ทำให้การใช้�
 
 ---
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.HTML for Java 23.9  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-10-04  
+**ทดสอบด้วย:** Aspose.HTML for Java 23.9  
+**ผู้เขียน:** Aspose  
 
 ```java
 .filter(p -> p.getFileName().toString().matches(".*\\.html$") && !p.getFileName().toString().startsWith("."))

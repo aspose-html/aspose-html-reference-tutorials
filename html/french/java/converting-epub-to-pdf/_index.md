@@ -123,6 +123,6 @@ Apprenez à convertir un eBook EPUB en PDF avec Aspose.HTML for Java, étape par
 
 ---
 
-**Last Updated:** 2025-12-28  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Dernière mise à jour :** 2025-12-28  
+**Testé avec :** Aspose.HTML for Java 24.12  
+**Auteur :** Aspose  

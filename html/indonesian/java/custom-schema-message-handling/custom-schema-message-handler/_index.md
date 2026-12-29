@@ -167,9 +167,9 @@ A: Anda dapat mengakses dukungan dengan mengunjungi forum Aspose untuk HTML [di 
 
 ---
 
-**Last Updated:** 2026-06-14  
-**Tested With:** Aspose.HTML for Java (latest)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-14  
+**Diuji Dengan:** Aspose.HTML for Java (latest)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

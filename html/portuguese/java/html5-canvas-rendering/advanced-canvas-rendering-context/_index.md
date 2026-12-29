@@ -223,9 +223,9 @@ Você aprendeu agora **how to draw gradient** em um Canvas HTML5 usando Aspose.H
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested with:** Aspose.HTML for Java (latest release)  
-**Author:** Aspose  
+**Última atualização:** 2026-08-12  
+**Testado com:** Aspose.HTML for Java (latest release)  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

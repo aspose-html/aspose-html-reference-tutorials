@@ -125,6 +125,6 @@ Aspose.HTML cho Java giúp việc **convert canvas to pdf** trở nên đơn gi�
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-05-04  
+**Kiểm tra với:** Aspose.HTML for Java 24.10  
+**Tác giả:** Aspose  

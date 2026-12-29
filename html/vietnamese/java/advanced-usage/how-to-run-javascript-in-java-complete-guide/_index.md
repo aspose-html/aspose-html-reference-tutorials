@@ -243,9 +243,9 @@ Nếu gặp khó khăn hoặc có ý tưởng mở rộng, hãy để lại bìn
 
 ---
 
-**Last Updated:** 2026-09-24  
-**Tested With:** Aspose.HTML 23.9 (latest at time of writing)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-09-24  
+**Kiểm tra với:** Aspose.HTML 23.9 (latest at time of writing)  
+**Tác giả:** Aspose  
 
 ![How to run javascript illustration](image.png)  
 [How to run javascript illustration](image.png)

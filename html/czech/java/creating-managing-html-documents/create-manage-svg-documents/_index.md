@@ -129,6 +129,6 @@ Podporu najdete na [Aspose forum](https://forum.aspose.com/c/html/29).
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-04-12  
+**Testováno s:** Aspose.HTML for Java 24.12  
+**Autor:** Aspose  

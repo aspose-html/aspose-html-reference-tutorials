@@ -145,9 +145,9 @@ A: Abra el XPS resultante en un visor como Windows XPS Viewer y compare el dise�
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose HTML for Java 24.12  
-**Author:** Aspose
+**Última actualización:** 2026-05-30  
+**Probado con:** Aspose HTML for Java 24.12  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

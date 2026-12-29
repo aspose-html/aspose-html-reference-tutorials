@@ -280,9 +280,9 @@ A: 네—유효한 Aspose.HTML 라이선스를 적용하면 평가용 워터마�
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-19  
+**테스트 환경:** Aspose.HTML for Java 23.12  
+**작성자:** Aspose
 
 ## Related Tutorials
 

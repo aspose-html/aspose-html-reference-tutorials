@@ -165,6 +165,6 @@ Có, Aspose.HTML cho Java hỗ trợ chuyển đổi nhiều định dạng tài
 
 ---
 
-**Last Updated:** 2026-03-29  
-**Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-29  
+**Kiểm tra với:** Aspose.HTML for Java 24.12 (latest at time of writing)  
+**Tác giả:** Aspose  

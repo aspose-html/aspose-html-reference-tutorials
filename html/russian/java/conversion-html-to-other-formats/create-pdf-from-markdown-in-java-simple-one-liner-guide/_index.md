@@ -267,9 +267,9 @@ public ResponseEntity<byte[]> convert(@RequestParam MultipartFile file) throws E
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.HTML for Java 23.9  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-08  
+**Тестировано с:** Aspose.HTML for Java 23.9  
+**Автор:** Aspose
 
 ## Связанные руководства
 

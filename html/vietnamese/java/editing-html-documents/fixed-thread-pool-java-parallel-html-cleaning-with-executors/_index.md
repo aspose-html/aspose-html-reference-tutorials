@@ -308,7 +308,7 @@ Hãy thử nghiệm, điều chỉnh kích thước pool, hoặc thêm các quy 
 
 [Minh họa Fixed thread pool java](https://example.com/fixed-thread-pool-java.png "Minh họa Fixed thread pool java")
 
-**Last Updated:** 2026-06-24  
+**Cập nhật lần cuối:** 2026-06-24  
 **Được kiểm tra với:** Aspose.HTML 24.12 for Java  
 **Tác giả:** Aspose  
 

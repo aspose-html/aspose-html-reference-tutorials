@@ -246,9 +246,9 @@ public class SandboxDemo {
 
 ---
 
-**Last Updated:** 2026-09-24  
-**Tested With:** Aspose.HTML for Java 23.9  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-09-24  
+**Δοκιμή με:** Aspose.HTML for Java 23.9  
+**Συγγραφέας:** Aspose  
 
 ```
 Computed background color: rgba(255,255,255,1)

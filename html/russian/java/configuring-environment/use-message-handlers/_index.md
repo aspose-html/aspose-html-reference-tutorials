@@ -151,6 +151,6 @@ A: Код работает с Aspose.HTML for Java 22.10 и более новы
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Последнее обновление:** 2026-05-04  
+**Тестировано с:** Aspose.HTML for Java 24.11  
+**Автор:** Aspose  

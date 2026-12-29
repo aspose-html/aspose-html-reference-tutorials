@@ -100,6 +100,6 @@ A: Az Aspose.HTML lehetőséget biztosít PDF/A‑1b vagy PDF/A‑2b kompatibili
 
 ---
 
-**Last Updated:** 2025-12-10  
-**Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
-**Author:** Aspose
+**Utoljára frissítve:** 2025-12-10  
+**Tesztelve:** Aspose.HTML for Java 23.12 (latest at time of writing)  
+**Szerző:** Aspose

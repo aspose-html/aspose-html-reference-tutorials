@@ -246,9 +246,9 @@ A: Yes, a commercial Aspose.HTML license removes evaluation limits and enables f
 
 ---
 
-**Last Updated:** 2026-09-24  
-**Tested With:** Aspose.HTML for Java 23.9  
-**Author:** Aspose  
+**最終更新日:** 2026-09-24  
+**テスト環境:** Aspose.HTML for Java 23.9  
+**作者:** Aspose  
 
 ```
 Computed background color: rgba(255,255,255,1)

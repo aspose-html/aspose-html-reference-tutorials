@@ -153,6 +153,6 @@ Ora sai **come impostare il charset in java** con Aspose.HTML e come **convertir
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-04-05  
+**Testato con:** Aspose.HTML for Java 24.12 (latest at time of writing)  
+**Autore:** Aspose  

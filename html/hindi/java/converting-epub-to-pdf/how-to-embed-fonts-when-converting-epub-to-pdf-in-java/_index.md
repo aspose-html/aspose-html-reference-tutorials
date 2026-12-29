@@ -210,6 +210,6 @@ public class EpubToPdfDemo {
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-04-12  
+**परीक्षित संस्करण:** Aspose.HTML for Java 23.10  
+**लेखक:** Aspose

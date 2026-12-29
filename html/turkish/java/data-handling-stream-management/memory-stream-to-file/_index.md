@@ -169,9 +169,9 @@ Artık Aspose.HTML for Java kullanarak **HTML'yi JPEG'e nasıl dönüştüreceğ
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.HTML 23.12 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-06-19  
+**Test Edilen Versiyon:** Aspose.HTML 23.12 for Java  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 

@@ -132,6 +132,6 @@ Converter.convertEPUB(
 
 ---
 
-**Last Updated:** 2026-03-29  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-29  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.12  
+**लेखक:** Aspose  

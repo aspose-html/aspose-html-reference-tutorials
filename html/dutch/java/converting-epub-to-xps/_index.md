@@ -144,9 +144,9 @@ A: Open de resulterende XPS in een viewer zoals Windows XPS Viewer en vergelijk 
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose HTML for Java 24.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-05-30  
+**Getest met:** Aspose HTML for Java 24.12  
+**Auteur:** Aspose
 
 ## Gerelateerde Handleidingen
 

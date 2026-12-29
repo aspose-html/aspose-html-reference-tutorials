@@ -152,9 +152,9 @@ I den här handledningen lärde du dig hur du **genererar pdf från epub** med J
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-08-12  
+**Testat med:** Aspose.HTML for Java 23.12  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

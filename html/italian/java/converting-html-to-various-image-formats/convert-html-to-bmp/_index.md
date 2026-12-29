@@ -212,9 +212,9 @@ Ora disponi di un metodo solido e pronto per la produzione per **convert html to
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-05-30  
+**Testato con:** Aspose.HTML for Java 24.12  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

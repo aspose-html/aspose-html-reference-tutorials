@@ -215,7 +215,7 @@ A: Gọi `observer.disconnect()` (Bước 5) và, nếu bạn đã tạo một
 
 ---
 
-**Last Updated:** 2026-09-03  
+**Cập nhật lần cuối:** 2026-09-03  
 **Được kiểm tra với:** Aspose.HTML for Java 24.11  
 **Tác giả:** Aspose  
 **Tài nguyên liên quan:** [Aspose.HTML forum](https://forum.aspose.com/) | [Aspose.HTML for Java documentation](https://reference.aspose.com/html/java/)

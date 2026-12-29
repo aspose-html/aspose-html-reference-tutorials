@@ -116,9 +116,9 @@ Kuasi penanganan file ZIP di Java dengan Aspose.HTML. Pelajari cara mengimplemen
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-19  
+**Diuji Dengan:** Aspose.HTML for Java 24.12  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

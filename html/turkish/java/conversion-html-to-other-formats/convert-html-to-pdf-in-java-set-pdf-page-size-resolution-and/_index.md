@@ -259,9 +259,9 @@ C: Kesinlikle – kütüphane Java 11 için derlenmiştir ancak Java 17 ve J
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested with:** Aspose.HTML 23.10 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-09-03  
+**Test Edilen Versiyon:** Aspose.HTML 23.10 for Java  
+**Yazar:** Aspose  
 
 ```java
 import com.aspose.html.converters.*;

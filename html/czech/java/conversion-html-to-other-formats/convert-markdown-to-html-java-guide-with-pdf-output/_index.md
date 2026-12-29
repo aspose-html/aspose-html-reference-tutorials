@@ -266,9 +266,9 @@ Probrali jsme vše, co potřebujete k **generate html from markdown** a **create
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-09-19  
+**Testováno s:** Aspose.HTML for Java 24.12  
+**Autor:** Aspose
 
 ## Související tutoriály
 

@@ -148,6 +148,6 @@ com.aspose.html.converters.Converter.convertHTML(
 **Ε: Ποια έκδοση του Aspose.HTML απαιτείται για αυτά τα API;**  
 Α: Ο κώδικας λειτουργεί με το Aspose.HTML for Java 22.10 και νεότερες εκδόσεις.
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-05-04  
+**Δοκιμή με:** Aspose.HTML for Java 24.11  
+**Συγγραφέας:** Aspose  

@@ -227,9 +227,9 @@ Sie haben nun einen vollständigen End‑zu‑End‑Workflow für **PDF aus HTML
 
 ---
 
-**Last Updated:** 2026-06-14  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-06-14  
+**Getestet mit:** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

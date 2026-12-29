@@ -226,9 +226,9 @@ Anda kini memiliki pola yang solid dan siap produksi untuk **convert html to pdf
 
 ---
 
-**Last updated:** 2026-10-04  
-**Tested with:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-04  
+**Diuji Dengan:** Aspose.HTML for Java 24.11  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

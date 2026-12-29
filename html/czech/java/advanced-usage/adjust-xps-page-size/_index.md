@@ -224,9 +224,9 @@ Pokud máte jakékoli otázky nebo potřebujete další pomoc, prozkoumejte [dok
 
 ---
 
-**Last Updated:** 2026-08-28  
+**Poslední aktualizace:** 2026-08-28  
 **Testováno s:** Aspose.HTML for Java 24.11 (nejnovější v době psaní)  
-**Author:** Aspose
+**Autor:** Aspose
 
 ## Související tutoriály
 

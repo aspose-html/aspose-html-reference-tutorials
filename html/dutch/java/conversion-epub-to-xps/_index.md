@@ -160,9 +160,9 @@ Met Aspose.HTML voor Java wordt het converteren van **epub to xps** een eenvoudi
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-08-02  
+**Getest met:** Aspose.HTML for Java 24.12  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

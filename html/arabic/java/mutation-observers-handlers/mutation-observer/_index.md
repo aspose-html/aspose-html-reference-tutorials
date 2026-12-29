@@ -191,9 +191,9 @@ A: يمكنك الاطلاع على [Aspose Documentation](https://reference.asp
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose
+**آخر تحديث:** 2026-07-04  
+**تم الاختبار مع:** Aspose.HTML for Java 24.10  
+**المؤلف:** Aspose
 
 ```java
 System.out.println("Waiting for mutation. Press any key to continue...");

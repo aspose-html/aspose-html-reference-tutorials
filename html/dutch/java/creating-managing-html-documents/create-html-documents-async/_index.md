@@ -131,6 +131,6 @@ A: Het pauzeert de huidige thread, wat nuttig is voor eenvoudige demo's maar moe
 **Q: Kan ik een HTML‑rapport genereren met deze aanpak?**  
 A: Absoluut. Bouw je rapport‑DOM, luister naar de ready‑state, exporteer vervolgens `outerHTML` naar een bestand of stream.
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-04-08  
+**Getest met:** Aspose.HTML for Java 24.12 (latest at time of writing)  
+**Auteur:** Aspose  

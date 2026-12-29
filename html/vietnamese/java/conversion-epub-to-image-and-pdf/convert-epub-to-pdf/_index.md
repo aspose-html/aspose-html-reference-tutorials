@@ -192,9 +192,9 @@ Nếu bạn gặp bất kỳ vấn đề nào hoặc có câu hỏi, đừng ng�
 **Q: Có thể thêm watermark trong quá trình chuyển đổi không?**  
 **A:** Mặc dù phương thức `convertEPUB` cơ bản không hỗ trợ watermark trực tiếp, bạn có thể xử lý hậu kỳ PDF đã tạo bằng Aspose.PDF để thêm watermark.
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.HTML for Java (latest version)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-07-23  
+**Kiểm tra với:** Aspose.HTML for Java (latest version)  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

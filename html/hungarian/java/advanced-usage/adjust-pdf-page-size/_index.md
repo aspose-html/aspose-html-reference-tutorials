@@ -220,9 +220,9 @@ Most már tudod, hogyan **adjust pdf page size**, **render html to pdf**, és **
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.HTML for Java (latest)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-08-28  
+**Tesztelve:** Aspose.HTML for Java (latest)  
+**Szerző:** Aspose  
 **Related resources:** [API Reference](https://reference.aspose.com/html/java/) | [Download Free Trial](https://releases.aspose.com/html/java/)
 
 ## Kapcsolódó oktatóanyagok

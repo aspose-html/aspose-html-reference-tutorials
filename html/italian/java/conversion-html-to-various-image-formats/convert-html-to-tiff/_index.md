@@ -165,9 +165,9 @@ Se incontri domande o hai bisogno di ulteriore assistenza, esplora la completa [
 
 ---
 
-**Last Updated:** 2026-07-18  
-**Tested With:** Aspose.HTML for Java (latest)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-07-18  
+**Testato con:** Aspose.HTML for Java (latest)  
+**Autore:** Aspose  
 
 ## Tutorial Correlati
 

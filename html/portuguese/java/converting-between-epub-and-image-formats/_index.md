@@ -120,6 +120,6 @@ R: Absolutamente – `new HtmlDocument("input.epub").save("output.bmp", new Imag
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Última atualização:** 2026-03-07  
+**Testado com:** Aspose.HTML for Java 24.12  
+**Autor:** Aspose  

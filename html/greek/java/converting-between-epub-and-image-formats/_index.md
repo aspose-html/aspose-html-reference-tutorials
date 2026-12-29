@@ -125,6 +125,6 @@ A: Υλοποιήστε έναν προσαρμοσμένο `IStreamProvider` κ
 **Q: Είναι πραγματικά δυνατή η μετατροπή με μία γραμμή;**  
 A: Απόλυτα – `new HtmlDocument("input.epub").save("output.bmp", new ImageSaveOptions(SaveFormat.Bmp));`
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-03-07  
+**Δοκιμή με:** Aspose.HTML for Java 24.12  
+**Συγγραφέας:** Aspose  

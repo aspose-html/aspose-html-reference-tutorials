@@ -115,7 +115,7 @@ A: A művelet memóriában történik, és csak a módosított részeket írja v
 
 ---
 
-**Last Updated:** 2026-06-19  
+**Utoljára frissítve:** 2026-06-19  
 **Tesztelve ezzel:** Aspose.HTML for Java 24.12  
 **Szerző:** Aspose  
 

@@ -192,9 +192,9 @@ Agora você tem um exemplo completo, de ponta a ponta, de como **add style eleme
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose
+**Última atualização:** 2026-06-19  
+**Testado com:** Aspose.HTML for Java 23.12  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

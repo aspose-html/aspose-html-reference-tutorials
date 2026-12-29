@@ -312,9 +312,9 @@ Aspose.HTML 会流式处理输入，内存占用保持适中。但极大文件�
 
 ---
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.HTML for Java 23.9  
-**Author:** Aspose  
+**最后更新：** 2026-10-04  
+**测试环境：** Aspose.HTML for Java 23.9  
+**作者：** Aspose  
 
 ```java
 .filter(p -> p.getFileName().toString().matches(".*\\.html$") && !p.getFileName().toString().startsWith("."))

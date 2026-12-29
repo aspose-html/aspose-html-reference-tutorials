@@ -184,9 +184,9 @@ Converter.convertSVG(svgDocument, options, outputFile);
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-08-02  
+**Тестировано с:** Aspose.HTML for Java 24.12 (latest at time of writing)  
+**Автор:** Aspose  
 
 ## Связанные руководства
 

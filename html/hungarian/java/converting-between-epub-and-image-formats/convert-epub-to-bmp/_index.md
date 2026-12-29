@@ -197,9 +197,9 @@ A: Igen—állítsd be a `options.setResolution(dpi)` és `options.setQuality(qu
 
 A DPI beállítása **epub to bmp** konvertálás közben egyszerű az Aspose.HTML for Java segítségével. Ez az útmutató lefedte a környezet beállítását, a kód bemutatását, a DPI testreszabását és a hibaelhárítási tippeket. Tekintsd meg a teljes Aspose.HTML dokumentációt a [Aspose.HTML Java API referencia](https://reference.aspose.com/html/java/) oldalon, ahol fejlett forgatókönyveket találsz, például kötegelt feldolgozást, egyedi renderelési beállításokat és más e‑könyv formátumok konvertálását.
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.HTML for Java (latest version)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-08-17  
+**Tesztelve:** Aspose.HTML for Java (latest version)  
+**Szerző:** Aspose
 
 ## Kapcsolódó bemutatók
 

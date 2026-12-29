@@ -228,9 +228,9 @@ Je hebt nu een volledige, end‑to‑end workflow voor **het genereren van PDF v
 
 ---
 
-**Last Updated:** 2026-06-14  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-06-14  
+**Getest met:** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

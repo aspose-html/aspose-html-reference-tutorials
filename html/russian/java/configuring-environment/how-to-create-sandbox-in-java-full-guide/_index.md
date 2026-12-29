@@ -230,9 +230,9 @@ A: Yes—Aspose.HTML requires a valid license for production deployments; a free
 
 ---
 
-**Last Updated:** 2026-10-09  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-09  
+**Тестировано с:** Aspose.HTML for Java 23.10  
+**Автор:** Aspose
 
 ## Связанные руководства
 

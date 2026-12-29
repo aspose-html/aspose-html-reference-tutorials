@@ -113,6 +113,6 @@ Aspose.HTML for Java를 사용해 전자책을 PDF로 손쉽게 변환하는 방
 
 ---
 
-**Last Updated:** 2025-12-28  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**마지막 업데이트:** 2025-12-28  
+**테스트 환경:** Aspose.HTML for Java 24.12  
+**작성자:** Aspose  

@@ -152,9 +152,9 @@ if (document != null) {
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-06-04  
+**Δοκιμή με:** Aspose.HTML for Java 24.12  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

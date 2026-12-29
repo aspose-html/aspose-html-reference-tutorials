@@ -299,9 +299,9 @@ Buona programmazione!
 
 ---
 
-**Last Updated:** 2026-10-09  
-**Tested With:** Aspose.HTML for Java 23.7  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-09  
+**Testato con:** Aspose.HTML for Java 23.7  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

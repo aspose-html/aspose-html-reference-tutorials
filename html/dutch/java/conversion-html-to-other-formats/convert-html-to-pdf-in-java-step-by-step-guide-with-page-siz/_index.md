@@ -281,9 +281,9 @@ Happy coding, en moge je PDF’s altijd exact renderen zoals je voor ogen hebt!
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-19  
+**Getest met:** Aspose.HTML for Java 23.12  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

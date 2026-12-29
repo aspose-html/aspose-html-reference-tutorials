@@ -289,9 +289,9 @@ Vous venez d’apprendre comment **java load html file**, sélectionner un élé
 
 ---
 
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.HTML 23.12 (latest as of Jan 2026)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-06-09  
+**Testé avec :** Aspose.HTML 23.12 (latest as of Jan 2026)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

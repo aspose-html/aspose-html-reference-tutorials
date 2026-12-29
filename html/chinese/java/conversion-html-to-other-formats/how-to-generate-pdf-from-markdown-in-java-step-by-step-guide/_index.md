@@ -316,9 +316,9 @@ PDF generated – output/sample-document.pdf
 **Q:** 能否嵌入服务器上未安装的字体？  
 **A:** 可以——使用 `PdfSaveOptions.setEmbedFonts(true)` 并通过 `setFontFolderPath` 提供字体文件路径。
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**最后更新：** 2026-09-14  
+**测试环境：** Aspose.HTML for Java 23.10  
+**作者：** Aspose
 
 ## 相关教程
 

@@ -205,9 +205,9 @@ Artık **Aspose.HTML for Java**'yi kullanarak gelişmiş CSS uzantılarını uyg
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.HTML for Java 23.9 (latest at time of writing)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-06-04  
+**Test Edilen Versiyon:** Aspose.HTML for Java 23.9 (latest at time of writing)  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

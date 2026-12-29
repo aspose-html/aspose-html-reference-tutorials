@@ -134,9 +134,9 @@ Aspose.HTML for Java में सैंडबॉक्स का उपयो�
 
 ---
 
-**Last Updated:** 2025-12-03  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2025-12-03  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.12 (latest)  
+**लेखक:** Aspose
 
 ### [जावा में HTML रेंडरिंग के लिए सैंडबॉक्स वातावरण कैसे बनाएं](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
 जावा में सैंडबॉक्स पर्यावरण बनाएं और HTML रेंडर करने के लिए व्यूपोर्ट आकार सेट करें। चरण‑दर‑चरण कोड के साथ HTML फ़ाइलों को सुरक्षित रूप से लोड करना सीखें।

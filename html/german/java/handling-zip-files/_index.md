@@ -114,9 +114,9 @@ A: The operation is performed in‑memory and writes only the modified parts bac
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-06-19  
+**Getestet mit:** Aspose.HTML for Java 24.12  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

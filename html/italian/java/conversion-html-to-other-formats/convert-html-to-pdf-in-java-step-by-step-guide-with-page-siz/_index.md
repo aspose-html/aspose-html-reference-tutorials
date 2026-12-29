@@ -284,9 +284,9 @@ Buon coding, e che i tuoi PDF vengano sempre renderizzati esattamente come li im
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-19  
+**Testato con:** Aspose.HTML for Java 23.12  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

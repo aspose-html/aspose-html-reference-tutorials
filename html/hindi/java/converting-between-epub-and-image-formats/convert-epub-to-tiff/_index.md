@@ -117,6 +117,6 @@ A6: रूपांतरण सामग्री को TIFF में रा�
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.HTML for Java 24.0 (latest at time of writing)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-16  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.0 (latest at time of writing)  
+**लेखक:** Aspose  

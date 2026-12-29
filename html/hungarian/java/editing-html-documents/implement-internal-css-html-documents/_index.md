@@ -190,9 +190,9 @@ Most már van egy teljes, vég‑től‑végig példád arra, hogyan **add style
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-06-19  
+**Tesztelve:** Aspose.HTML for Java 23.12  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

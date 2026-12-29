@@ -266,9 +266,9 @@ Következő lépések? Próbáld megcserélni az alap `PdfSaveOptions`-t egy egy
 
 Boldog kódolást, és legyenek a PDF‑ek mindig pontosan úgy megjelenítve, ahogy elképzelted!
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.HTML for Java 23.9  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-08  
+**Tesztelve:** Aspose.HTML for Java 23.9  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

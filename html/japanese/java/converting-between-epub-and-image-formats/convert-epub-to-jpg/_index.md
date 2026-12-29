@@ -120,9 +120,9 @@ A: Java 8 以降がサポートされており、Java 11 LTS 以降でも実
 
 ---
 
-**Last Updated:** 2026-05-14  
-**Tested With:** Aspose.HTML for Java 23.11  
-**Author:** Aspose
+**最終更新日:** 2026-05-14  
+**テスト環境:** Aspose.HTML for Java 23.11  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

@@ -308,9 +308,9 @@ Ebben a **aspose html pdfa tutorial**‑ban mindent lefedtünk, amire szüksége
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-29  
+**Tesztelve:** Aspose.HTML for Java 24.10  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

@@ -167,9 +167,9 @@ Tem um cenário complicado ou um caso de uso interessante? Compartilhe suas idei
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose  
+**Última atualização:** 2026-08-22  
+**Testado com:** Aspose.HTML for Java 23.10  
+**Autor:** Aspose  
 
 ```java
 import com.aspose.html.converters.Converter;

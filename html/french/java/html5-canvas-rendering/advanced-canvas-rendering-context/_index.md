@@ -225,7 +225,7 @@ Vous avez maintenant appris **comment dessiner un dégradé** sur un Canvas HTML
 
 ---
 
-**Last Updated:** 2026-08-12  
+**Dernière mise à jour :** 2026-08-12  
 **Testé avec :** Aspose.HTML pour Java (dernière version)  
 **Auteur :** Aspose  
 

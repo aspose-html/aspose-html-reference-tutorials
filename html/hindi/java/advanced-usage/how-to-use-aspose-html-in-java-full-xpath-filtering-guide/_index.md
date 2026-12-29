@@ -284,9 +284,9 @@ NodeList priceNodes = htmlDoc.evaluateXPath(
 
 *ऊपर का चित्र दस्तावेज़ को लोड करने से लेकर फ़िल्टर की गई कीमतों को प्रिंट करने तक के प्रवाह को दर्शाता है।*
 
-**Last Updated:** 2026-10-09  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-10-09  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.11  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

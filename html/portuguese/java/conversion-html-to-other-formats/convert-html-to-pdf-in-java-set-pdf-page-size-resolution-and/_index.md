@@ -259,9 +259,9 @@ A: Absolutamente – a biblioteca é compilada para Java 11 mas funciona em qu
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested with:** Aspose.HTML 23.10 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-09-03  
+**Testado com:** Aspose.HTML 23.10 for Java  
+**Autor:** Aspose  
 
 ```java
 import com.aspose.html.converters.*;

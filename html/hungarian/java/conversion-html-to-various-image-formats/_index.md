@@ -252,6 +252,6 @@ A: Az Aspose kínál örökös és előfizetéses licenceket; vegye fel a kapcso
 
 ---
 
-**Last Updated:** 2025-12-19  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Utoljára frissítve:** 2025-12-19  
+**Tesztelve:** Aspose.HTML for Java 24.12  
+**Szerző:** Aspose  

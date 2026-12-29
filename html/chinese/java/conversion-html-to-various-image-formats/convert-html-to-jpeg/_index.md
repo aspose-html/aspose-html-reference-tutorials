@@ -147,6 +147,6 @@ A5: 有，Aspose.HTML for Java 提供丰富的自定义选项，例如设置图�
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose  
+**最后更新：** 2026-03-07  
+**测试环境：** Aspose.HTML for Java 24.12 (latest)  
+**作者：** Aspose  

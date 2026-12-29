@@ -237,9 +237,9 @@ A: 您可以在 `SandboxOptions` 中自訂 `User-Agent`，或透過 `HtmlLoadOpt
 **Q: 有辦法截取載入頁面的螢幕截圖嗎？**  
 A: 有。載入文件後，呼叫 `document.save("snapshot.png", SaveFormat.Png);` 即可匯出渲染頁面的 PNG 圖片。
 
-**Last Updated:** 2026-09-03  
-**Tested with:** Aspose.HTML for Java 23.1  
-**Author:** Aspose
+**最後更新：** 2026-09-03  
+**測試環境：** Aspose.HTML for Java 23.1  
+**作者：** Aspose
 
 ## 相關教學
 

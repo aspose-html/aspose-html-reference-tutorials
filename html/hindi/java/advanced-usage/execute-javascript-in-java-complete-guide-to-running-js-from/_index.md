@@ -237,9 +237,9 @@ A: सैंडबॉक्स डिफ़ॉल्ट रूप से बा�
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.HTML 23.10 for Java  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-08-22  
+**परीक्षित संस्करण:** Aspose.HTML 23.10 for Java  
+**लेखक:** Aspose  
 
 ```javascript
 function add(a, b) { return a + b; }

@@ -211,9 +211,9 @@ Most már egy stabil, termelésre kész módszerrel rendelkezik a **html‑t bmp
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-05-30  
+**Tesztelve:** Aspose.HTML for Java 24.12  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

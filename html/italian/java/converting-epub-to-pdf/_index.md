@@ -112,6 +112,6 @@ Scopri come convertire EPUB in PDF con Java passo‑a‑passo usando Aspose.HTML
 **A:** La libreria supporta Java 8 e versioni successive, inclusi Java 11, Java 17 e le successive versioni LTS.
 ---
 
-**Last Updated:** 2025-12-28  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2025-12-28  
+**Testato con:** Aspose.HTML for Java 24.12  
+**Autore:** Aspose  

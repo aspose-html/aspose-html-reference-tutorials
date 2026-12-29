@@ -107,6 +107,6 @@ Usa `ImageSaveOptions.setResolution(desiredDpi)` — ad esempio, `setResolution(
 
 ---
 
-**Last Updated:** 2026-02-17  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-02-17  
+**Testato con:** Aspose.HTML for Java 24.10  
+**Autore:** Aspose

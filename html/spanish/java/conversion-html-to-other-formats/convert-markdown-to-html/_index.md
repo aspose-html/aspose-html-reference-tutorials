@@ -141,9 +141,9 @@ En este tutorial cubrimos todo lo que necesita para **convert markdown to html j
 
 ---  
 
-**Last Updated:** 2026-07-28  
-**Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**Última actualización:** 2026-07-28  
+**Probado con:** Aspose.HTML for Java 23.12 (latest at time of writing)  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

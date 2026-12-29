@@ -297,9 +297,9 @@ J: Semua browser modern (Chrome, Edge, Firefox, Safari 14+) mendukung WebP sec
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.HTML 23.12 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-17  
+**Diuji Dengan:** Aspose.HTML 23.12 for Java  
+**Penulis:** Aspose
 
 ## Tutorial terkait
 

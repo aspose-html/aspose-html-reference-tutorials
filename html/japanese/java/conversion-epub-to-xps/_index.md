@@ -168,9 +168,9 @@ Aspose.HTML for Java を使用すれば、**epub to xps** の変換はシンプ�
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**最終更新日:** 2026-08-02  
+**テスト環境:** Aspose.HTML for Java 24.12  
+**作者:** Aspose  
 
 ## 関連チュートリアル
 

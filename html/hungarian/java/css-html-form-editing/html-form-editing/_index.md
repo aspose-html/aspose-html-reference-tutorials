@@ -268,9 +268,9 @@ A: A `result.isSuccess()` `false` értéket ad; a HTTP státuszkódot a `result.
 
 ---
 
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.HTML for Java 24.10 (legújabb a kiadás időpontjában)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-06-09  
+**Tesztelve:** Aspose.HTML for Java 24.10 (legújabb a kiadás időpontjában)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

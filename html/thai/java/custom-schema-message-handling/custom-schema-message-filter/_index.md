@@ -187,7 +187,7 @@ A: ติดต่อผ่าน [Aspose support forum](https://forum.aspose.co
 
 ---
 
-**Last Updated:** 2026-06-09  
+**อัปเดตล่าสุด:** 2026-06-09  
 **ทดสอบด้วย:** Aspose.HTML for Java 24.11 (latest at time of writing)  
 **ผู้เขียน:** Aspose
 

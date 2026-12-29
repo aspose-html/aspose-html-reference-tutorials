@@ -185,6 +185,6 @@ A: आधिकारिक [Aspose.HTML for Java documentation page](https://re
 **Q: अस्थायी Aspose लाइसेंस रूपांतरण को कैसे प्रभावित करता है?**  
 A: अस्थायी लाइसेंस मूल्यांकन मोड में दिखाई देने वाली 10‑पेज सीमा और वॉटरमार्क को हटाता है, जिससे आप **aspose html pdf conversion** वर्कफ़्लो को पूरी तरह परीक्षण कर सकते हैं।
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-04-05  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.12 (latest at time of writing)  
+**लेखक:** Aspose  

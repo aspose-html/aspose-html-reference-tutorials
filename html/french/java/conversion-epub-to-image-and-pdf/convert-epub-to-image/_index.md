@@ -178,9 +178,9 @@ Vous disposez maintenant d'une méthode claire, prête pour la production, pour 
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-09-29  
+**Testé avec :** Aspose.HTML for Java 23.12 (latest at time of writing)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

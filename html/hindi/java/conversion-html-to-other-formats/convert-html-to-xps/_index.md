@@ -191,7 +191,7 @@ A: हाँ, पूर्ण Unicode सपोर्ट बिल्ट‑इ�
 
 ---
 
-**Last Updated:** 2026-08-02  
+**अंतिम अपडेट:** 2026-08-02  
 **परीक्षित संस्करण:** Aspose.HTML for Java 24.12 (latest release)  
 **लेखक:** Aspose  
 

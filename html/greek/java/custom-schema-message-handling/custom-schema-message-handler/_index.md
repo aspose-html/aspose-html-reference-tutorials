@@ -167,9 +167,9 @@ A: Μπορείτε να λάβετε υποστήριξη επισκεπτόμ�
 
 ---
 
-**Last Updated:** 2026-06-14  
-**Tested With:** Aspose.HTML for Java (latest)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-06-14  
+**Δοκιμή με:** Aspose.HTML for Java (latest)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

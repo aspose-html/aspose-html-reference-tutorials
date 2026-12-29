@@ -311,9 +311,9 @@ Aspose.HTML 會串流輸入，記憶體使用量保持適中。然而，極大�
 
 您現在擁有完整的 **html to pdf java** 工作流程，利用 **java nio list files** 與 Aspose.HTML 的 **parallel processing**，能快速且可靠地將資料夾中的 HTML 頁面轉換為 PDF。歡迎試驗上述的生產技巧，將此類別整合至更大的批次作業，或包裝成簡易的指令列工具供非技術使用者使用。
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.HTML for Java 23.9  
-**Author:** Aspose  
+**最後更新：** 2026-10-04  
+**測試環境：** Aspose.HTML for Java 23.9  
+**作者：** Aspose  
 
 ```java
 .filter(p -> p.getFileName().toString().matches(".*\\.html$") && !p.getFileName().toString().startsWith("."))

@@ -115,6 +115,6 @@ Természetesen. Használhatja a szabványos DOM metódusokat, mint a `getElement
 ### Milyen memóriaigények merülnek fel nagy HTML fájlok esetén?
 Nagyon nagy fájloknál fontolja meg a dokumentum streaming módban történő betöltését, vagy növelje a JVM heap méretét.
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-05-04  
+**Tesztelve:** Aspose.HTML for Java 24.12  
+**Szerző:** Aspose  

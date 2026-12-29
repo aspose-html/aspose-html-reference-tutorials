@@ -254,7 +254,7 @@ A: API senkroniktir, ancak gönderim kodunu ayrı bir iş parçacığında, `Exe
 **Q:** Form gönderimi başarısız olursa ne olur?  
 A: `result.isSuccess()` `false` döner; sorunu teşhis etmek için HTTP durum kodunu `result.getStatusCode()` ile ve hata mesajını `result.getResponseMessage()` ile alabilirsiniz.
 
-**Last Updated:** 2026-06-09  
+**Son Güncelleme:** 2026-06-09  
 **Test Edilen:** Aspose.HTML for Java 24.10 (yazım zamanındaki en son sürüm)  
 **Yazar:** Aspose
 

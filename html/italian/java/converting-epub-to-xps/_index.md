@@ -143,9 +143,9 @@ A: Apri l'XPS risultante in un visualizzatore come Windows XPS Viewer e confront
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose HTML for Java 24.12  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-05-30  
+**Testato con:** Aspose HTML for Java 24.12  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

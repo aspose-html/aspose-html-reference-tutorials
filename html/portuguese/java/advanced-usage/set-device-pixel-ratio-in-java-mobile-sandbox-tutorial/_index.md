@@ -231,9 +231,9 @@ Feliz codificação, e que seus layouts móveis estejam sempre nítidos — inde
 
 ---
 
-**Last updated:** 2026-10-19  
-**Tested with:** Aspose.HTML 23.7 for Java  
-**Author:** Aspose
+**Última atualização:** 2026-10-19  
+**Testado com:** Aspose.HTML 23.7 for Java  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

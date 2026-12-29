@@ -303,9 +303,9 @@ public class ParallelConversionTutorial {
 
 ---
 
-**Last updated:** 2026-09-08  
-**Tested with:** Aspose.HTML 24.12 for Java  
-**Author:** Aspose  
+**Последнее обновление:** 2026-09-08  
+**Тестировано с:** Aspose.HTML 24.12 for Java  
+**Автор:** Aspose  
 
 ```xml
 <!-- Maven -->

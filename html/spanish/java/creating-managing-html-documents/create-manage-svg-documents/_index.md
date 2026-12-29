@@ -128,6 +128,6 @@ Puede encontrar soporte en el [foro de Aspose](https://forum.aspose.com/c/html/2
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Última actualización:** 2026-04-12  
+**Probado con:** Aspose.HTML for Java 24.12  
+**Autor:** Aspose  

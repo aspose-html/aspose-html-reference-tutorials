@@ -381,6 +381,6 @@ A: はい。保存前に `PdfSaveOptions` オブジェクトを使用して、�
 
 ---
 
-**Last Updated:** 2025-12-18  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**最終更新日:** 2025-12-18  
+**テスト環境:** Aspose.HTML for Java 24.12  
+**作者:** Aspose  

@@ -169,9 +169,9 @@ Du har nu lärt dig hur du **convert HTML to JPEG** med Aspose.HTML för Java, f
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.HTML 23.12 för Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-06-19  
+**Testat med:** Aspose.HTML 23.12 för Java  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

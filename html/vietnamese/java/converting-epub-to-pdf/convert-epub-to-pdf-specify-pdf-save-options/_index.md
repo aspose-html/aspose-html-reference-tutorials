@@ -193,9 +193,9 @@ A: Bạn có thể tìm câu trả lời và nhận hỗ trợ trên [diễn đ�
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.HTML for Java 24.11 (phiên bản mới nhất tại thời điểm viết)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-05-30  
+**Kiểm tra với:** Aspose.HTML for Java 24.11 (phiên bản mới nhất tại thời điểm viết)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

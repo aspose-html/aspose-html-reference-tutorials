@@ -196,9 +196,9 @@ Aspose.HTML for Java ile **epub'u bmp'ye** dönüştürürken DPI ayarlamak basi
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.HTML for Java (latest version)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-08-17  
+**Test Edilen Versiyon:** Aspose.HTML for Java (latest version)  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

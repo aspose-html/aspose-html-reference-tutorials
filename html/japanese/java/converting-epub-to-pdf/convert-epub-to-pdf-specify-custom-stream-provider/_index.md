@@ -196,7 +196,7 @@ A: EPUB と PDF に加えて、HTML、XHTML、MHTML、そして多数の画像�
 
 ---
 
-**Last Updated:** 2026-07-28  
+**最終更新日:** 2026-07-28  
 **テスト環境:** Aspose.HTML for Java 24.11（執筆時点での最新）  
 **作者:** Aspose  
 

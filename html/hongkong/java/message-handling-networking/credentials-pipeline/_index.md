@@ -182,9 +182,9 @@ A: 在憑證處理程式之後加入記錄處理程式（例如 `new LoggingHand
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.HTML for Java (latest release)  
-**Author:** Aspose
+**最後更新：** 2026-08-12  
+**測試環境：** Aspose.HTML for Java (latest release)  
+**作者：** Aspose
 
 ## 相關教學
 

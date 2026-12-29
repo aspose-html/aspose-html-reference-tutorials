@@ -151,6 +151,6 @@ A: ตรวจสอบเอกสาร Aspose.HTML for Java และหน�
 
 ---
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-04-23  
+**ทดสอบด้วย:** Aspose.HTML for Java 24.12 (latest)  
+**ผู้เขียน:** Aspose  

@@ -185,9 +185,9 @@ Nyní víte **jak zacházet s přihlašovacími údaji** v Aspose.HTML pro Java 
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.HTML for Java (latest release)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-12  
+**Testováno s:** Aspose.HTML for Java (latest release)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

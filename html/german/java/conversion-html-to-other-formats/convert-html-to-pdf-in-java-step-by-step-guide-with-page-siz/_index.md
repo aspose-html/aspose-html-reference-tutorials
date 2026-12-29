@@ -279,9 +279,9 @@ Viel Spaß beim Programmieren, und möge Ihr PDF immer genau so rendern, wie Sie
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-19  
+**Getestet mit:** Aspose.HTML for Java 23.12  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

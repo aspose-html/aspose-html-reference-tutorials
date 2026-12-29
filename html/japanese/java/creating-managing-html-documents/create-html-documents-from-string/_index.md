@@ -115,6 +115,6 @@ Aspose.HTML は変換 API を提供しており、同じドキュメントを PD
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**最終更新日:** 2026-04-08  
+**テスト環境:** Aspose.HTML for Java 23.12 (latest at time of writing)  
+**作者:** Aspose  

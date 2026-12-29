@@ -181,9 +181,9 @@ Most már egy világos, termelésre kész módszerrel rendelkezik a **convert ep
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-29  
+**Tesztelve:** Aspose.HTML for Java 23.12 (latest at time of writing)  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

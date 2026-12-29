@@ -242,6 +242,6 @@ Van egy bonyolult szelektorod vagy egy szélsőséges eset, amit nem tudsz megol
 
 ---
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-04-23  
+**Tesztelve:** Aspose.HTML for Java 24.11  
+**Szerző:** Aspose  

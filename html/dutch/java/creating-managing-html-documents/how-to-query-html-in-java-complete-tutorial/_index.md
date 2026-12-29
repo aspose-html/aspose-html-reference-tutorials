@@ -243,6 +243,6 @@ Heb je een lastige selector of een randgeval dat je niet kunt kraken? Laat een r
 
 ---
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-04-23  
+**Getest met:** Aspose.HTML for Java 24.11  
+**Auteur:** Aspose  

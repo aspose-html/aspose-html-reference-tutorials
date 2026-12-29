@@ -222,6 +222,6 @@ Aspose.HTML for Java का उपयोग करके Java एप्लिक
 
 ---
 
-**Last Updated:** 2025-11-29  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**अंतिम अपडेट:** 2025-11-29  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.11  
+**लेखक:** Aspose

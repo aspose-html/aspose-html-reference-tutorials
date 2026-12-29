@@ -192,9 +192,9 @@ A: เข้าร่วมชุมชน Aspose ที่ [forum](https://foru
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-06-04  
+**ทดสอบด้วย:** Aspose.HTML for Java 23.12  
+**ผู้เขียน:** Aspose
 
 ```java
 import java.io.FileInputStream;

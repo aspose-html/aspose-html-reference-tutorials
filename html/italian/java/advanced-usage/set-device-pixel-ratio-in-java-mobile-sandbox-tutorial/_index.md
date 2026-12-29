@@ -232,9 +232,9 @@ Buona programmazione, e che i tuoi layout mobile siano sempre nitidi—indipende
 
 ---
 
-**Last updated:** 2026-10-19  
-**Tested with:** Aspose.HTML 23.7 for Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-19  
+**Testato con:** Aspose.HTML 23.7 for Java  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

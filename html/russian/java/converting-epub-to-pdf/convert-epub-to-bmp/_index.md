@@ -125,6 +125,6 @@ Aspose.HTML for Java поддерживает различные форматы,
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-16  
+**Тестировано с:** Aspose.HTML for Java 24.12  
+**Автор:** Aspose  

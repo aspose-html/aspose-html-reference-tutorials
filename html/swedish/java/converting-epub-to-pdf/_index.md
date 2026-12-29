@@ -112,6 +112,6 @@ Lär dig hur du konverterar en eBook till PDF med Aspose.HTML för Java i en enk
 
 ---
 
-**Last Updated:** 2025-12-28  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Senast uppdaterad:** 2025-12-28  
+**Testat med:** Aspose.HTML for Java 24.12  
+**Författare:** Aspose  

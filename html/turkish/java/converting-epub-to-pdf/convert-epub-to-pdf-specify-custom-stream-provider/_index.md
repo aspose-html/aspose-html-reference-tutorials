@@ -198,9 +198,9 @@ Herhangi bir sorunla karşılaşırsanız, [Aspose.HTML forumunda](https://forum
 
 ---
 
-**Last Updated:** 2026-07-28  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-07-28  
+**Test Edilen Versiyon:** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 

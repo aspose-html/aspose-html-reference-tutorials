@@ -178,9 +178,9 @@ Converter.convertEPUB(fileInputStream, options, outputFile);
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
-**Author:** Aspose
+**最后更新：** 2026-09-29  
+**测试环境：** Aspose.HTML for Java 23.12 (latest at time of writing)  
+**作者：** Aspose
 
 ## 相关教程
 

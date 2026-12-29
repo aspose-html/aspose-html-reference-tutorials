@@ -228,9 +228,9 @@ Happy coding, and remember—knowing the exact version you’re running is the f
 
 ---
 
-**Last Updated:** 2026-10-09  
-**Tested With:** Aspose.HTML 23.9 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-09  
+**ทดสอบด้วย:** Aspose.HTML 23.9 for Java  
+**ผู้เขียน:** Aspose
 
 ```java
 import com.aspose.html.Version;

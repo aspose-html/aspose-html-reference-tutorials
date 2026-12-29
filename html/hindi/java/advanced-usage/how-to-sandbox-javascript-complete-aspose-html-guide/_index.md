@@ -235,9 +235,9 @@ Happy coding, and remember—sandboxing isn’t just a safety net; it’s a powe
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.HTML for Java 23.9  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-09-29  
+**परीक्षित संस्करण:** Aspose.HTML for Java 23.9  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल्स
 

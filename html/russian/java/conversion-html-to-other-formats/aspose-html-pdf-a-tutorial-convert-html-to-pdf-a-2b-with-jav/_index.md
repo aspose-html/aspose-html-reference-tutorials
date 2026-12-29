@@ -295,9 +295,9 @@ A: Абсолютно. Aspose.HTML — чистый Java и работает н�
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-29  
+**Тестировано с:** Aspose.HTML for Java 24.10  
+**Автор:** Aspose
 
 ## Связанные учебники
 

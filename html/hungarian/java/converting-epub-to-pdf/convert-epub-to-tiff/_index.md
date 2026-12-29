@@ -190,9 +190,9 @@ További segítségért és az Aspose.HTML for Java további funkcióinak felfed
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-06-04  
+**Tesztelve:** Aspose.HTML for Java 23.12  
+**Szerző:** Aspose
 
 ```java
 import java.io.FileInputStream;

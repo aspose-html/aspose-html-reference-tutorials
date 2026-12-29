@@ -156,9 +156,9 @@ Este guia demonstrou um fluxo completo de **java html to image** usando Aspose.H
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Última atualização:** 2026-06-04  
+**Testado com:** Aspose.HTML for Java 24.12  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

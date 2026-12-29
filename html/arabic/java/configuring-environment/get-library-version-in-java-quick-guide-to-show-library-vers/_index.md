@@ -232,9 +232,9 @@ System.out.println("Aspose.Cells version: " + com.aspose.cells.Version.getVersio
 
 ---
 
-**Last Updated:** 2026-10-09  
-**Tested With:** Aspose.HTML 23.9 for Java  
-**Author:** Aspose
+**آخر تحديث:** 2026-10-09  
+**تم الاختبار مع:** Aspose.HTML 23.9 for Java  
+**المؤلف:** Aspose
 
 ```java
 import com.aspose.html.Version;

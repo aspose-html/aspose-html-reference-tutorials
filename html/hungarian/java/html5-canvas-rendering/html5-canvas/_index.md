@@ -198,9 +198,9 @@ Most már rendelkezik egy teljes, gyakorlati útmutatóval a **html to pdf java*
 
 ---
 
-**Last Updated:** 2026-07-18  
-**Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-07-18  
+**Tesztelve:** Aspose.HTML for Java 23.12 (latest at time of writing)  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

@@ -120,6 +120,6 @@ A: Você pode solicitar uma licença temporária visitando a [página de licenç
 
 ---
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**Última atualização:** 2026-04-23  
+**Testado com:** Aspose.HTML for Java 24.11  
+**Autor:** Aspose

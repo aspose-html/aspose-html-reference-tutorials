@@ -199,9 +199,9 @@ Para informações mais detalhadas e recursos adicionais, consulte a [documenta�
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Última atualização:** 2026-05-30  
+**Testado com:** Aspose.HTML for Java 24.11  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

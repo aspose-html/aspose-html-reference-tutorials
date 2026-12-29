@@ -221,9 +221,9 @@ Nyní jste viděli, jak **create pdf from html java** s bezpečným sandboxován
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-07-23  
+**Testováno s:** Aspose.HTML for Java 24.12 (latest)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

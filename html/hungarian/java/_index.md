@@ -205,9 +205,9 @@ V: Az Aspose.HTML automatikusan kicsomagolja és beágyazza ezeket a betűtípus
 
 ---
 
-**Last updated:** 2026-08-28  
-**Tested with:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-08-28  
+**Tesztelve:** Aspose.HTML for Java 24.11  
+**Szerző:** Aspose  
 
 ### Aspose.HTML for Java útmutatók
 - [Az Aspose.HTML Java haladó használata](./advanced-usage/)

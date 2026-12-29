@@ -175,9 +175,9 @@ Ahora sabes **how to add inline css java**, cómo **set element style java**, y 
 
 ---
 
-**Last Updated:** 2026-06-14  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Última actualización:** 2026-06-14  
+**Probado con:** Aspose.HTML for Java 24.12  
+**Autor:** Aspose  
 
 ```java
 com.aspose.html.rendering.pdf.PdfDevice device = new com.aspose.html.rendering.pdf.PdfDevice("edit-inline-css.pdf");

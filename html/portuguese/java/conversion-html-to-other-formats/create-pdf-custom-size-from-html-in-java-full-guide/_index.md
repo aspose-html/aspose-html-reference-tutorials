@@ -215,9 +215,9 @@ R: Uma licença comercial do Aspose.HTML é exigida para produção; uma licenç
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.HTML for Java 23.9  
-**Author:** Aspose
+**Última atualização:** 2026-09-08  
+**Testado com:** Aspose.HTML for Java 23.9  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

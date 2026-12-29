@@ -203,9 +203,9 @@ Agora você tem uma solução completa e pronta para produção para **read zip 
 
 ---
 
-**Last Updated:** 2026-08-07  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose
+**Última atualização:** 2026-08-07  
+**Testado com:** Aspose.HTML for Java 24.12  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

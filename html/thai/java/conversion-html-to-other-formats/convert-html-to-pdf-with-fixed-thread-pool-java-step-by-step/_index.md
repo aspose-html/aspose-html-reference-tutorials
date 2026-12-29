@@ -301,9 +301,9 @@ A: ใช่ ตราบใดที่การแปลงของแต่�
 
 ---
 
-**Last updated:** 2026-09-08  
-**Tested with:** Aspose.HTML 24.12 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-09-08  
+**ทดสอบด้วย:** Aspose.HTML 24.12 for Java  
+**ผู้เขียน:** Aspose  
 
 ```xml
 <!-- Maven -->

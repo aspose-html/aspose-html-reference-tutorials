@@ -120,6 +120,6 @@ Aspose.HTML cho Java hỗ trợ nhiều định dạng, bao gồm PDF, XPS và n
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-16  
+**Kiểm tra với:** Aspose.HTML for Java 24.12  
+**Tác giả:** Aspose  

@@ -106,9 +106,9 @@ A: Aspose.HTML có thể xử lý các tệp lên tới 500 MB, truyền tải
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-07-04  
+**Kiểm tra với:** Aspose.HTML for Java 24.10  
+**Tác giả:** Aspose  
 
 ## Các hướng dẫn liên quan
 

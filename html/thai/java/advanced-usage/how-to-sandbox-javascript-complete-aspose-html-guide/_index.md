@@ -234,9 +234,9 @@ A: รองรับ, เอนจิน V8‑based ในตัวสนับ
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.HTML for Java 23.9  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-29  
+**ทดสอบด้วย:** Aspose.HTML for Java 23.9  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

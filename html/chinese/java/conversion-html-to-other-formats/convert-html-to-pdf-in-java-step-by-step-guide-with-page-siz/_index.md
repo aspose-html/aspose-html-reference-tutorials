@@ -280,9 +280,9 @@ A: 是的——有效的 Aspose.HTML 许可证可去除评估水印并解锁所�
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose
+**最后更新：** 2026-10-19  
+**测试环境：** Aspose.HTML for Java 23.12  
+**作者：** Aspose
 
 ## 相关教程
 

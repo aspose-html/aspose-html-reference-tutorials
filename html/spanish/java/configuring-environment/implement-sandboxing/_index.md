@@ -222,9 +222,9 @@ Ahora ha visto cómo **crear pdf a partir de html java** mientras mantiene los s
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose
+**Última actualización:** 2026-07-23  
+**Probado con:** Aspose.HTML for Java 24.12 (latest)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

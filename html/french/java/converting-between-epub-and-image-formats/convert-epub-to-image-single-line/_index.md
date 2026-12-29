@@ -162,9 +162,9 @@ A: Absolutely – set the `Resolution` property in `ImageSaveOptions` to control
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.HTML for Java (latest at time of writing)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-07-23  
+**Testé avec :** Aspose.HTML for Java (latest at time of writing)  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

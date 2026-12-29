@@ -148,6 +148,6 @@ A: Sim, Aspose.HTML suporta conversão para XPS, TIFF, PNG, JPEG e mais usando a
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Última atualização:** 2026-04-05  
+**Testado com:** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose  

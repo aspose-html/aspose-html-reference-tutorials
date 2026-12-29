@@ -144,6 +144,6 @@ Har du frågor eller behöver hjälp? Kontakta [Aspose.HTML community](https://f
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-24  
+**Testat med:** Aspose.HTML for Java 24.12  
+**Författare:** Aspose  

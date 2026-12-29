@@ -224,9 +224,9 @@ A: [Aspose temporary license page](https://purchase.aspose.com/temporary-license
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested with:** Aspose.HTML for Java (latest release)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-08-12  
+**테스트 환경:** Aspose.HTML for Java (latest release)  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

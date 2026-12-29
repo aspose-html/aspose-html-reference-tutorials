@@ -263,9 +263,9 @@ A: 能。可以暴露 `POST /convert` 接口，接受 markdown 内容，执行 `
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose
+**最后更新：** 2026-09-19  
+**测试环境：** Aspose.HTML for Java 24.12  
+**作者：** Aspose
 
 ## 相关教程
 

@@ -143,9 +143,9 @@ R : Ouvrez le XPS résultant dans un visualiseur tel que Windows XPS Viewer et
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose HTML for Java 24.12  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-05-30  
+**Testé avec :** Aspose HTML for Java 24.12  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

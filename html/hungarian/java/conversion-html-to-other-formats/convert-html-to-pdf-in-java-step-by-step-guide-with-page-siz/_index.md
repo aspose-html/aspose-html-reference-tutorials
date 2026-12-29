@@ -282,9 +282,9 @@ Happy coding, and may your PDFs always render exactly as you envision!
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-19  
+**Tesztelve:** Aspose.HTML for Java 23.12  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

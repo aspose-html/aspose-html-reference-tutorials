@@ -165,6 +165,6 @@ Java 11 ou mais recente fornece o runtime mais estável para Aspose.HTML para 
 
 ---
 
-**Last Updated:** 2026-02-12  
+**Última atualização:** 2026-02-12  
 **Testado com:** Aspose.HTML for Java 24.11 (mais recente no momento da escrita)  
-**Author:** Aspose  
+**Autor:** Aspose  

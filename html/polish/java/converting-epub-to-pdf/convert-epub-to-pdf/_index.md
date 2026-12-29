@@ -153,9 +153,9 @@ W tym samouczku nauczyłeś się, jak **generate pdf from epub** przy użyciu Ja
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-08-12  
+**Testowano z:** Aspose.HTML for Java 23.12  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

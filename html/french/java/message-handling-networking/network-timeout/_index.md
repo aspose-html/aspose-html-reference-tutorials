@@ -124,6 +124,6 @@ En suivant les étapes ci‑dessus, vous savez maintenant **how to set timeout**
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-02-23  
+**Testé avec :** Aspose.HTML for Java 23.12  
+**Auteur :** Aspose  

@@ -173,9 +173,9 @@ Jika Anda mengalami masalah atau membutuhkan bantuan lebih lanjut, jangan ragu u
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-07-23  
+**Diuji Dengan:** Aspose.HTML for Java 24.12 (latest at time of writing)  
+**Penulis:** Aspose
 
 ```java
 import com.aspose.html.drawing.Color;

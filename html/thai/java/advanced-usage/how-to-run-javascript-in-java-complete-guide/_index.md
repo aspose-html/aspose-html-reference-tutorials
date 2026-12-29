@@ -263,6 +263,6 @@ A: ได้ หลังจากได้ HTML สุดท้ายแล้�
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.HTML 23.9 (latest at time of writing)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-03-07  
+**ทดสอบด้วย:** Aspose.HTML 23.9 (latest at time of writing)  
+**ผู้เขียน:** Aspose

@@ -104,6 +104,6 @@ A: ให้วนลอจิกการแปลงในลูปและ�
 **Q: จะตั้งค่าความละเอียดภาพเมื่อแปลง EPUB เป็นรูปภาพอย่างไร?**  
 A: ใช้ `ImageSaveOptions.setResolution(desiredDpi)`—เช่น `setResolution(300)` สำหรับการพิมพ์คุณภาพสูง.
 
-**Last Updated:** 2026-02-17  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-02-17  
+**ทดสอบด้วย:** Aspose.HTML for Java 24.10  
+**ผู้เขียน:** Aspose

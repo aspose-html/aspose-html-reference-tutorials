@@ -164,6 +164,6 @@ Java 11 或更高版本提供了与 Aspose.HTML for Java 最稳定的运行时
 
 ---
 
-**Last Updated:** 2026-02-12  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**最后更新：** 2026-02-12  
+**测试环境：** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**作者：** Aspose  

@@ -198,9 +198,9 @@ Nastavení DPI při převodu **epub to bmp** je s Aspose.HTML pro Java jednoduch
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.HTML for Java (latest version)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-17  
+**Testováno s:** Aspose.HTML for Java (latest version)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

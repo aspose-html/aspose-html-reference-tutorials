@@ -116,6 +116,6 @@ A6: 変換はコンテンツを TIFF にラスタライズするため、ベク�
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.HTML for Java 24.0 (latest at time of writing)  
-**Author:** Aspose  
+**最終更新日:** 2026-03-16  
+**テスト環境:** Aspose.HTML for Java 24.0 (latest at time of writing)  
+**作者:** Aspose  

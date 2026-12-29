@@ -322,9 +322,9 @@ Nyní máte kompletní workflow **html to pdf java**, který využívá **java n
 
 ---
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.HTML for Java 23.9  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-10-04  
+**Testováno s:** Aspose.HTML for Java 23.9  
+**Autor:** Aspose  
 
 ```java
 .filter(p -> p.getFileName().toString().matches(".*\\.html$") && !p.getFileName().toString().startsWith("."))

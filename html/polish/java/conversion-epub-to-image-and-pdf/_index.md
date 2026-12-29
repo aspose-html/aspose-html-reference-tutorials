@@ -106,6 +106,6 @@ Dowiedz się, jak konwertować EPUB do PNG w Javie, ustawiając wymiary obrazu, 
 
 ---
 
-**Last Updated:** 2026-02-17  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-02-17  
+**Testowano z:** Aspose.HTML for Java 24.10  
+**Autor:** Aspose

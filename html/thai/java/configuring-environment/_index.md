@@ -133,9 +133,9 @@ A: การแซนด์บ็อกซ์จำกัด API บางอย
 ### [ตั้งค่า User Agent สำหรับการเรนเดอร์ HTML แบบ Headless – คู่มือฉบับสมบูรณ์](./set-user-agent-for-headless-html-rendering-complete-guide/)
 เรียนรู้วิธีตั้งค่า User Agent ใน Aspose.HTML for Java เพื่อควบคุมการดึงข้อมูลและการเรนเดอร์ HTML แบบ headless อย่างแม่นยำ
 
-**Last Updated:** 2025-12-03  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2025-12-03  
+**ทดสอบด้วย:** Aspose.HTML for Java 24.12 (latest)  
+**ผู้เขียน:** Aspose
 
 ### [วิธีสร้างสภาพแวดล้อมแซนด์บ็อกซ์สำหรับการเรนเดอร์ HTML ใน Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
 สร้างสภาพแวดล้อม sandbox ใน Java และตั้งค่าขนาด viewport เพื่อเรนเดอร์ HTML เรียนรู้วิธีโหลดไฟล์ HTML อย่างปลอดภัยด้วยโค้ดขั้นตอนต่อขั้นตอน.

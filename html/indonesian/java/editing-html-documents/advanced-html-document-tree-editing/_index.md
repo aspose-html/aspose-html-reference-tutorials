@@ -228,8 +228,8 @@ Anda kini memiliki alur kerja lengkap dari awal hingga akhir untuk **menghasilka
 
 ---
 
-**Last Updated:** 2026-06-14  
-**Tested With:** Aspose.HTML untuk Java 24.11 (terbaru pada saat penulisan)  
+**Terakhir Diperbarui:** 2026-06-14  
+**Diuji Dengan:** Aspose.HTML untuk Java 24.11 (terbaru pada saat penulisan)  
 **Penulis:** Aspose
 
 ## Tutorial Terkait

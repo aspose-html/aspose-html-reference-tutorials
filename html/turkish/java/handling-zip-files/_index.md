@@ -114,9 +114,9 @@ A: İşlem bellek içinde gerçekleşir ve yalnızca değiştirilen bölümler y
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-06-19  
+**Test Edilen Versiyon:** Aspose.HTML for Java 24.12  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 

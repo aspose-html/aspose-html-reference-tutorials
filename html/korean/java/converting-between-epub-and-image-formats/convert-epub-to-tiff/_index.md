@@ -117,6 +117,6 @@ A6: 변환은 콘텐츠를 TIFF 래스터 이미지로 변환하므로 벡터 �
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.HTML for Java 24.0 (latest at time of writing)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-16  
+**테스트 환경:** Aspose.HTML for Java 24.0 (latest at time of writing)  
+**작성자:** Aspose  

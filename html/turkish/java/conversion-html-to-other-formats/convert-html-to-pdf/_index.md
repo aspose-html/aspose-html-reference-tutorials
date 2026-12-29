@@ -205,9 +205,9 @@ A: Evet, Aspose.HTML for Java sunucu tarafında HTML'den PDF'ye dönüşüm yapm
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-08-02  
+**Test Edilen Versiyon:** Aspose.HTML for Java 24.12  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 

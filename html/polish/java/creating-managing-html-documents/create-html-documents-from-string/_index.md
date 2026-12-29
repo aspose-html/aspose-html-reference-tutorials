@@ -118,6 +118,6 @@ Teraz wiesz, jak **tworzyć HTML z kodu**, **generować HTML z łańcucha znakó
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-04-08  
+**Testowano z:** Aspose.HTML for Java 23.12 (latest at time of writing)  
+**Autor:** Aspose  

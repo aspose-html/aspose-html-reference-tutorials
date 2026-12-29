@@ -192,9 +192,9 @@ A: 使用 `document.save("output.pdf")` 或 `document.save("output.png")` 可分
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.HTML 23.10.0 for Java  
-**Author:** Aspose
+**最後更新：** 2026-06-24  
+**測試環境：** Aspose.HTML 23.10.0 for Java  
+**作者：** Aspose
 
 ```xml
 <dependency>

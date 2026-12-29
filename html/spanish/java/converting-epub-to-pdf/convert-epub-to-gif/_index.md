@@ -119,6 +119,6 @@ Ahora dispones de un método completo y listo para producción para **convertir 
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.HTML for Java (latest version)  
-**Author:** Aspose  
+**Última actualización:** 2026-03-16  
+**Probado con:** Aspose.HTML for Java (latest version)  
+**Autor:** Aspose  

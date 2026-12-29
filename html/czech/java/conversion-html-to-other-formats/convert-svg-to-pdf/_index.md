@@ -190,9 +190,9 @@ Aspose.HTML for Java usnadňuje **svg to pdf java** převod, dodává pixel‑do
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-07-23  
+**Testováno s:** Aspose.HTML for Java 24.11  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

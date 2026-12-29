@@ -156,9 +156,9 @@ Deze gids toonde een volledige **java html to image** workflow met Aspose.HTML f
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-06-04  
+**Getest met:** Aspose.HTML for Java 24.12  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

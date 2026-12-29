@@ -153,6 +153,6 @@ Vous savez maintenant **comment définir le charset en java** avec Aspose.HTML e
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-04-05  
+**Testé avec :** Aspose.HTML for Java 24.12 (latest at time of writing)  
+**Auteur :** Aspose  

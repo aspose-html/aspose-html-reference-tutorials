@@ -123,6 +123,6 @@ Seguendo i passaggi sopra, ora sai **how to set timeout** e **configure network 
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-02-23  
+**Testato con:** Aspose.HTML for Java 23.12  
+**Autore:** Aspose  

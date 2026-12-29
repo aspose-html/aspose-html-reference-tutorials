@@ -194,9 +194,9 @@ Anda telah mempelajari cara **mengonversi HTML ke string**, mengelola inner HTML
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.HTML 23.10.0 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-24  
+**Diuji Dengan:** Aspose.HTML 23.10.0 for Java  
+**Penulis:** Aspose
 
 ```xml
 <dependency>

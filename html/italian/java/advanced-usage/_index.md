@@ -178,6 +178,6 @@ R: No. Una singola licenza di Aspose.HTML for Java copre tutti i formati di outp
 
 ---
 
-**Last Updated:** 2025-11-29  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2025-11-29  
+**Testato con:** Aspose.HTML for Java 24.11  
+**Autore:** Aspose

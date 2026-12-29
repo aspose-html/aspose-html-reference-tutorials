@@ -258,9 +258,9 @@ A: The exception is caught inside the task (if you add a try‑catch) and logged
 **Q: Is there a way to monitor progress?**  
 A: You can increment an `AtomicInteger` inside each task and print the value after each successful conversion.
 
-**Last Updated:** 2026-10-25  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**Son Güncelleme:** 2026-10-25  
+**Test Edilen Versiyon:** Aspose.HTML for Java 23.10  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

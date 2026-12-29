@@ -192,9 +192,9 @@ A: Loop over the file list, reusing the same `PdfSaveOptions` instance for each 
 **Q: Czy można dodać znak wodny podczas konwersji?**  
 A: While the basic `convertEPUB` method doesn’t support watermarks directly, you can post‑process the generated PDF using Aspose.PDF to add watermarks.
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.HTML for Java (latest version)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-07-23  
+**Testowano z:** Aspose.HTML for Java (latest version)  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

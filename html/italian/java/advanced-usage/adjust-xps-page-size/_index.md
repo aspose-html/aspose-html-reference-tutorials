@@ -226,7 +226,7 @@ Se hai domande o necessiti di ulteriore assistenza, consulta la [documentazione 
 
 ---
 
-**Last Updated:** 2026-08-28  
+**Ultimo aggiornamento:** 2026-08-28  
 **Testato con:** Aspose.HTML per Java 24.11 (latest at time of writing)  
 **Autore:** Aspose
 

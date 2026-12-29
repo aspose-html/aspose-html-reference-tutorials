@@ -222,9 +222,9 @@ A: Конечно — Aspose.HTML для Java также поддерживае�
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose
+**Последнее обновление:** 2026-07-23  
+**Тестировано с:** Aspose.HTML for Java 24.12 (latest)  
+**Автор:** Aspose
 
 ## Связанные руководства
 

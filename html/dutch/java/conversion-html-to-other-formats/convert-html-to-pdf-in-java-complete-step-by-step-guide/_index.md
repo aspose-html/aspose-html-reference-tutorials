@@ -280,9 +280,9 @@ A: Een geldige Aspose.HTML‑licentie verwijdert het evaluatiewatermerk en ontgr
 **Q: Kan ik direct van een URL converteren zonder het bestand eerst te downloaden?**  
 A: Ja, geef de externe URL door als bron‑`URI` aan `Converter.convert`; de bibliotheek haalt de inhoud automatisch op.
 
-**Last Updated:** 2026-10-14  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-14  
+**Getest met:** Aspose.HTML for Java 24.10  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

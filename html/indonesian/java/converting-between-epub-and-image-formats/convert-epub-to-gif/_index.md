@@ -153,9 +153,9 @@ Untuk eksplorasi lebih mendalam, kunjungi dokumentasi resmi di **[Aspose.HTML fo
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.HTML for Java (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-17  
+**Diuji Dengan:** Aspose.HTML for Java (latest at time of writing)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

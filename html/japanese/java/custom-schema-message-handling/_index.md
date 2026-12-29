@@ -114,9 +114,9 @@ A: はい、メッセージにバージョン識別子を保持し、実行時�
 **Q: 本番環境で使用するにはどのようなライセンスが必要ですか？**  
 A: 評価版を超えて展開する場合は、商用の Aspose.HTML for Java ライセンスが必要です。
 
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.HTML for Java 23.12 (latest)  
-**Author:** Aspose  
+**最終更新日:** 2026-06-09  
+**テスト環境:** Aspose.HTML for Java 23.12 (latest)  
+**作者:** Aspose  
 
 ## 関連チュートリアル
 

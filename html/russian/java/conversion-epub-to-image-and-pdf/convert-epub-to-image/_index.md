@@ -180,9 +180,9 @@ A: Нет. Aspose.HTML for Java — это чисто Java‑библиотек�
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-29  
+**Тестировано с:** Aspose.HTML for Java 23.12 (latest at time of writing)  
+**Автор:** Aspose
 
 ## Связанные руководства
 

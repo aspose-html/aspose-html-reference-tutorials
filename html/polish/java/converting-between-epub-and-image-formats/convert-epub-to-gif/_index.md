@@ -152,9 +152,9 @@ Aby zgłębić temat, odwiedź oficjalną dokumentację pod adresem **[Aspose.HT
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.HTML for Java (latest at time of writing)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-17  
+**Testowano z:** Aspose.HTML for Java (latest at time of writing)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

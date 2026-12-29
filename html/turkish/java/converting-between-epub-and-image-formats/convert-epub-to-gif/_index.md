@@ -153,9 +153,9 @@ Daha derin keşifler için resmi dokümantasyona **[Aspose.HTML for Java documen
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.HTML for Java (latest at time of writing)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-08-17  
+**Test Edilen Versiyon:** Aspose.HTML for Java (latest at time of writing)  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

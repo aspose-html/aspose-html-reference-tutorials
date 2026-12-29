@@ -145,6 +145,6 @@ if (configuration != null) {
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**آخر تحديث:** 2026-04-05  
+**تم الاختبار مع:** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**المؤلف:** Aspose  

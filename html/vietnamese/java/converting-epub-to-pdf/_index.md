@@ -113,6 +113,6 @@ Hướng dẫn chi tiết từng bước để chuyển đổi EPUB sang PDF b�
 
 ---
 
-**Last Updated:** 2025-12-28  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2025-12-28  
+**Kiểm tra với:** Aspose.HTML for Java 24.12  
+**Tác giả:** Aspose  

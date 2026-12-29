@@ -180,9 +180,9 @@ Voor meer gedetailleerde informatie en extra functies, raadpleeg de [documentati
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-05-30  
+**Getest met:** Aspose.HTML for Java 24.11  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

@@ -117,6 +117,6 @@ A7: Η μετατροπή rasterizes το περιεχόμενο σε TIFF, έτ
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.HTML for Java 24.0 (latest at time of writing)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-03-16  
+**Δοκιμή με:** Aspose.HTML for Java 24.0 (latest at time of writing)  
+**Συγγραφέας:** Aspose  

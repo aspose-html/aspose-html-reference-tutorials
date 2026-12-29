@@ -162,7 +162,7 @@ A: Absolut – sätt `Resolution`‑egenskapen i `ImageSaveOptions` för att kon
 
 ---
 
-**Last Updated:** 2026-07-23  
+**Senast uppdaterad:** 2026-07-23  
 **Testat med:** Aspose.HTML for Java (latest at time of writing)  
 **Författare:** Aspose  
 

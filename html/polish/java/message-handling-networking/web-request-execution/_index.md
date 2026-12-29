@@ -157,6 +157,6 @@ Ten krok konwersji umożliwia generowanie drukowalnych, łatwych do udostępnian
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-02-23  
+**Testowano z:** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose  

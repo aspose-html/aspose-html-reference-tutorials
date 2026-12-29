@@ -202,9 +202,9 @@ Durch die Befolgung dieser Anleitung wissen Sie jetzt, wie Sie **EPUB in Bild ko
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-08-17  
+**Getestet mit:** Aspose.HTML for Java 24.10  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

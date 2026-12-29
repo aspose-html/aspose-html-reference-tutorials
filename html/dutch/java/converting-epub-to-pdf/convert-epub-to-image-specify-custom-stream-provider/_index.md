@@ -161,9 +161,9 @@ A: De bibliotheek kan ongecodeerde EPUB‑bestanden openen. Voor DRM‑beveiligd
 **Q: Welke versie van Aspose.HTML introduceerde MemoryStreamProvider?**  
 A: `MemoryStreamProvider` is beschikbaar sinds Aspose.HTML 22.9; de tutorial is getest met versie 23.10.
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-05-19  
+**Getest met:** Aspose.HTML for Java 23.10  
+**Auteur:** Aspose  
 
 ```java
 try (java.io.FileInputStream fileInputStream = new java.io.FileInputStream(Resources.input("input.epub"))) {

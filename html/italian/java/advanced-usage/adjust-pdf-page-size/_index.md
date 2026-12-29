@@ -222,9 +222,9 @@ Ora sai come **adjust pdf page size**, **render html to pdf** e **set custom pdf
 
 ---
 
-**Last Updated:** 2026-08-28  
+**Ultimo aggiornamento:** 2026-08-28  
 **Testato con:** Aspose.HTML for Java (latest)  
-**Author:** Aspose  
+**Autore:** Aspose  
 **Risorse correlate:** [API Reference](https://reference.aspose.com/html/java/) | [Download Free Trial](https://releases.aspose.com/html/java/)
 
 ## Tutorial correlati

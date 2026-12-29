@@ -295,8 +295,8 @@ A: हाँ, बशर्ते प्रत्येक टेनेन्ट 
 
 ---
 
-**Last updated:** 2026-09-08  
-**Tested with:** Aspose.HTML 24.12 for Java  
+**अंतिम अपडेट:** 2026-09-08  
+**परीक्षित संस्करण:** Aspose.HTML 24.12 for Java  
 **लेखक:** Aspose  
 
 ```xml

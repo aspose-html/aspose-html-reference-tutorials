@@ -187,9 +187,9 @@ A: जटिल लेआउट और भारी CSS रेंडरिंग
 ## निष्कर्ष
 अब आपके पास **add style element**, **create html document java**, **save html file java**, और **render html to pdf java** को Aspose.HTML के साथ उपयोग करने का पूर्ण, अंत‑से‑अंत उदाहरण है। CSS नियमों के साथ प्रयोग करें, विभिन्न HTML संरचनाओं को आज़माएँ, और Aspose द्वारा प्रदान किए गए समृद्ध रेंडरिंग विकल्पों का अन्वेषण करें। कोडिंग का आनंद लें!
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-06-19  
+**परीक्षित संस्करण:** Aspose.HTML for Java 23.12  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

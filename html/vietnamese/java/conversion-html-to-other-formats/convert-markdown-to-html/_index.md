@@ -141,9 +141,9 @@ Trong tutorial này, chúng tôi đã bao phủ mọi thứ bạn cần để **
 
 ---  
 
-**Last Updated:** 2026-07-28  
-**Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-07-28  
+**Kiểm tra với:** Aspose.HTML for Java 23.12 (latest at time of writing)  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

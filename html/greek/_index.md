@@ -179,6 +179,6 @@ A: Μετά τη φόρτωση του HTML, μπορείτε να ενσωμα�
 **Q: Are there licensing restrictions for commercial use?**  
 A: Μια εμπορική άδεια αφαιρεί όλους τους περιορισμούς αξιολόγησης και σας παρέχει πλήρη δικαιώματα για την ανάπτυξη της λύσης σε περιβάλλον παραγωγής.
 
-**Last updated:** 2026-08-28  
-**Tested with:** Aspose.HTML 24.11 for .NET & Java  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-08-28  
+**Δοκιμή με:** Aspose.HTML 24.11 for .NET & Java  
+**Συγγραφέας:** Aspose

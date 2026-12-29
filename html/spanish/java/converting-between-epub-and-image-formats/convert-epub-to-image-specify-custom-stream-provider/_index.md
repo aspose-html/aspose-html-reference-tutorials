@@ -197,9 +197,9 @@ A: Procesa las páginas en lotes más pequeños y llama a `stream.close()` despu
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**Última actualización:** 2026-08-17  
+**Probado con:** Aspose.HTML for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

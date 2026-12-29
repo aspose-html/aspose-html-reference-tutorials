@@ -263,9 +263,9 @@ A: `result.isSuccess()`가 `false`를 반환합니다; `result.getStatusCode()`�
 
 ---
 
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.HTML for Java 24.10 (latest at time of writing)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-09  
+**테스트 환경:** Aspose.HTML for Java 24.10 (latest at time of writing)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

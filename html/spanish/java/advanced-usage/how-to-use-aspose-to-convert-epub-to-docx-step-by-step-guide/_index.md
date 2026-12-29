@@ -263,9 +263,9 @@ Acabamos de cubrir **cómo usar Aspose** para **convertir EPUB a DOCX** en Java,
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.HTML for Java 23.9  
-**Author:** Aspose
+**Última actualización:** 2026-09-29  
+**Probado con:** Aspose.HTML for Java 23.9  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

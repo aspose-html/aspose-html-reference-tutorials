@@ -113,6 +113,6 @@ Bạn hiện đã biết cách **tạo HTML từ mã**, **tạo HTML từ một 
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-08  
+**Kiểm tra với:** Aspose.HTML for Java 23.12 (latest at time of writing)  
+**Tác giả:** Aspose  

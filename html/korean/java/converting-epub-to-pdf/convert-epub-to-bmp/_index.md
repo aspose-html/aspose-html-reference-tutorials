@@ -123,6 +123,6 @@ Aspose.HTML for Java는 PDF, XPS 및 다양한 이미지 형식을 포함한 여
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-16  
+**테스트 환경:** Aspose.HTML for Java 24.12  
+**작성자:** Aspose  

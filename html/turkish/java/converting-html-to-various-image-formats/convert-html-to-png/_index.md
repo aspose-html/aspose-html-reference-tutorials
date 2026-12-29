@@ -154,9 +154,9 @@ Bu kılavuz, Aspose.HTML for Java kullanarak tam bir **java html to image** iş 
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-06-04  
+**Test Edilen Versiyon:** Aspose.HTML for Java 24.12  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 

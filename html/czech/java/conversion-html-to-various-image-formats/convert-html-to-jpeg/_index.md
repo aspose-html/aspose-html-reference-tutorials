@@ -148,6 +148,6 @@ V tomto průvodci jsme pokryli **jak převést html na jpeg** pomocí Aspose.HTM
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-07  
+**Testováno s:** Aspose.HTML for Java 24.12 (latest)  
+**Autor:** Aspose  

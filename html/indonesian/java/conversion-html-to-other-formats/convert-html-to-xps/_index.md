@@ -193,9 +193,9 @@ A: Ya, dukungan Unicode penuh sudah terintegrasi, mempertahankan karakter dari b
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.HTML for Java 24.12 (latest release)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-08-02  
+**Diuji Dengan:** Aspose.HTML for Java 24.12 (latest release)  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

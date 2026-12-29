@@ -171,6 +171,6 @@ A: Plaats de `sandbox.open()`‑aanroep in een try‑catch‑blok zoals getoond;
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-04-12  
+**Getest met:** Aspose.HTML for Java 24.11  
+**Auteur:** Aspose  

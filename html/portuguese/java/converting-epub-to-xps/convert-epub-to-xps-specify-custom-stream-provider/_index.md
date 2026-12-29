@@ -170,6 +170,6 @@ Para documentação e suporte, visite a [documentação do Aspose.HTML for Java]
 
 ---
 
-**Last Updated:** 2026-03-29  
-**Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Última atualização:** 2026-03-29  
+**Testado com:** Aspose.HTML for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  

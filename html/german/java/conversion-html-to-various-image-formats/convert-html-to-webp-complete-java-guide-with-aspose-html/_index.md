@@ -297,9 +297,9 @@ A: Alle modernen Browser (Chrome, Edge, Firefox, Safari 14 +) unterstützen 
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.HTML 23.12 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-08-17  
+**Getestet mit:** Aspose.HTML 23.12 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

@@ -116,9 +116,9 @@ Per ulteriori dettagli e documentazione, consulta la [documentazione di Aspose.H
 
 ---
 
-**Last Updated:** 2026-05-14  
-**Tested With:** Aspose.HTML for Java 23.11  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-05-14  
+**Testato con:** Aspose.HTML for Java 23.11  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

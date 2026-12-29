@@ -99,6 +99,6 @@ A: 영구 라이선스와 선택적인 지원 계약이 제공됩니다. 평가�
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-31  
+**테스트 환경:** Aspose.HTML for Java 24.11  
+**작성자:** Aspose  

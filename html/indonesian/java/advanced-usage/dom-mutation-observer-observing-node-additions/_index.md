@@ -215,9 +215,9 @@ A: Panggil `observer.disconnect()` (Langkah 5) dan, jika Anda membuat `HTMLDoc
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-09-03  
+**Diuji Dengan:** Aspose.HTML for Java 24.11  
+**Penulis:** Aspose  
 **Related resources:** [forum Aspose.HTML](https://forum.aspose.com/) | [dokumentasi Aspose.HTML untuk Java](https://reference.aspose.com/html/java/)
 
 ## Tutorial Terkait

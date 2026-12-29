@@ -201,9 +201,9 @@ A: Tak, Aspose.HTML działa w trybie headless w kontenerach Linux, co czyni go i
 
 ---
 
-**Last Updated:** 2026-08-07  
-**Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-07  
+**Testowano z:** Aspose.HTML for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose
 
 ```java
 // Convert HTML to PNG

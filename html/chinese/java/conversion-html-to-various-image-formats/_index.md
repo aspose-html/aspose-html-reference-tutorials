@@ -252,9 +252,9 @@ weight: 24
 
 ---
 
-**Last Updated:** 2025-12-19  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**最后更新：** 2025-12-19  
+**测试环境：** Aspose.HTML for Java 24.12  
+**作者：** Aspose  
 
 ### [如何在 Java 中使用 Aspose 将 SVG 转换为 PNG](./how-to-convert-svg-to-png-in-java-using-aspose/)
 使用 Aspose HTML 在 Java 中将 SVG 转换为 PNG。学习如何将 SVG 导出为 PNG、将 SVG 保存为 PNG，并在几行代码中处理转换。

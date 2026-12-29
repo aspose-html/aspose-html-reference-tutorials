@@ -124,6 +124,6 @@ A: Triển khai một `IStreamProvider` tùy chỉnh và truyền nó vào phư�
 **Q: Việc chuyển đổi trong một dòng thực sự có thể không?**  
 A: Chắc chắn – `new HtmlDocument("input.epub").save("output.bmp", new ImageSaveOptions(SaveFormat.Bmp));`
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-07  
+**Kiểm tra với:** Aspose.HTML for Java 24.12  
+**Tác giả:** Aspose  

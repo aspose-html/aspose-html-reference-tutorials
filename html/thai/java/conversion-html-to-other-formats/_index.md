@@ -393,6 +393,6 @@ Aspose.HTML for Java ทำให้กระบวนการแปลง HTML
 
 ---
 
-**Last Updated:** 2025-12-18  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2025-12-18  
+**ทดสอบด้วย:** Aspose.HTML for Java 24.12  
+**ผู้เขียน:** Aspose

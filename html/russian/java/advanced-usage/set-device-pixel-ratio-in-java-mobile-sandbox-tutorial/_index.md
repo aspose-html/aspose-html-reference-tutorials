@@ -231,9 +231,9 @@ Happy coding, and may your mobile layouts always look crisp—no matter the pixe
 
 ---
 
-**Last updated:** 2026-10-19  
-**Tested with:** Aspose.HTML 23.7 for Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-19  
+**Тестировано с:** Aspose.HTML 23.7 for Java  
+**Автор:** Aspose
 
 ## Связанные руководства
 

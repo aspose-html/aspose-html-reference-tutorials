@@ -112,9 +112,9 @@ A: Có, bạn nên duy trì các định danh phiên bản trong tin nhắn và 
 **Q: Cần giấy phép nào cho việc sử dụng trong môi trường sản xuất?**  
 A: Cần giấy phép thương mại Aspose.HTML cho Java cho việc triển khai ngoài giai đoạn đánh giá.
 
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.HTML for Java 23.12 (latest)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-09  
+**Kiểm tra với:** Aspose.HTML for Java 23.12 (latest)  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

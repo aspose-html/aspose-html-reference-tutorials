@@ -173,9 +173,9 @@ A1: 您可在 Aspose.HTML for Java 的 [documentation page](https://reference.as
 
 ---
 
-**Last Updated:** 2026-07-18  
-**Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**最後更新：** 2026-07-18  
+**測試環境：** Aspose.HTML for Java 24.12 (latest at time of writing)  
+**作者：** Aspose
 
 ## 相關教學
 

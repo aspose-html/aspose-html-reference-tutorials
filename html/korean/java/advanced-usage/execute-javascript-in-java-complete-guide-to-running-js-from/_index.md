@@ -250,9 +250,9 @@ A: 샌드박스는 기본적으로 외부 네트워크 호출을 차단합니다
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.HTML 23.10 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-08-22  
+**테스트 환경:** Aspose.HTML 23.10 for Java  
+**작성자:** Aspose  
 
 ```javascript
 function add(a, b) { return a + b; }

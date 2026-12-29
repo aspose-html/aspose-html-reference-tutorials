@@ -116,6 +116,6 @@ A6: การแปลงจะทำให้เนื้อหาเป็น�
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.HTML for Java 24.0 (latest at time of writing)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-16  
+**ทดสอบด้วย:** Aspose.HTML for Java 24.0 (latest at time of writing)  
+**ผู้เขียน:** Aspose  

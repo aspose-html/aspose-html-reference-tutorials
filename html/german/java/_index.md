@@ -205,9 +205,9 @@ A: Aspose.HTML automatically extracts and embeds those fonts during the conversi
 
 ---
 
-**Last updated:** 2026-08-28  
-**Tested with:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-08-28  
+**Getestet mit:** Aspose.HTML for Java 24.11  
+**Autor:** Aspose  
 
 ### Aspose.HTML für Java Tutorials
 - [Erweiterte Nutzung von Aspose.HTML Java](./advanced-usage/)

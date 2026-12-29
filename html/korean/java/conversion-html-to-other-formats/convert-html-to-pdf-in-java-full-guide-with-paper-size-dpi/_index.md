@@ -238,9 +238,9 @@ Java에서 **HTML을 PDF로 변환**하는 전체 흐름을 살펴보았으며, 
 
 ---
 
-**Last Updated:** 2026-10-14  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-14  
+**테스트 환경:** Aspose.HTML for Java 23.12  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

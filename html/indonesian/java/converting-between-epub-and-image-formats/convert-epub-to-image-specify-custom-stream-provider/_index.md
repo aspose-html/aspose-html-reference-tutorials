@@ -196,9 +196,9 @@ J: Proses halaman dalam batch yang lebih kecil dan panggil `stream.close()` sete
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-17  
+**Diuji Dengan:** Aspose.HTML for Java 24.11  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

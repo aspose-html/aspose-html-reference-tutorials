@@ -194,9 +194,9 @@ A: Хотя базовый метод `convertEPUB` не поддерживае�
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.HTML for Java (latest version)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-07-23  
+**Тестировано с:** Aspose.HTML for Java (latest version)  
+**Автор:** Aspose  
 
 ## Похожие руководства
 

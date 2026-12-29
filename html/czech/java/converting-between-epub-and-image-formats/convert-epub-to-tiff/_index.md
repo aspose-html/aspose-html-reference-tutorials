@@ -117,6 +117,6 @@ Pokud narazíte na jakékoli potíže, komunita je připravena pomoci: [Aspose.H
 
 ---
 
-**Last Updated:** 2026-03-16  
+**Poslední aktualizace:** 2026-03-16  
 **Testováno s:** Aspose.HTML for Java 24.0 (latest at time of writing)  
-**Author:** Aspose  
+**Autor:** Aspose  

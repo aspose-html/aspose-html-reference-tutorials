@@ -121,6 +121,6 @@ A: You can request a temporary license for testing purposes [here](https://purch
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-02-23  
+**परीक्षित संस्करण:** Aspose.HTML for Java 23.12  
+**लेखक:** Aspose  

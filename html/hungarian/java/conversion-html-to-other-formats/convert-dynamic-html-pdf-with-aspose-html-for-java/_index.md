@@ -267,9 +267,9 @@ Ha bármilyen problémába ütköztél vagy van ötleted a fejlesztésre, hagyj 
 
 ![convert dynamic html pdf example](/images/convert-dynamic-html-pdf.png "Screenshot showing a PDF generated from dynamic HTML using Aspose HTML for Java")
 
-**Last Updated:** 2026-10-14  
-**Tested with:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-14  
+**Tesztelve:** Aspose.HTML for Java 23.10  
+**Szerző:** Aspose
 
 ```java
 import com.aspose.html.*;

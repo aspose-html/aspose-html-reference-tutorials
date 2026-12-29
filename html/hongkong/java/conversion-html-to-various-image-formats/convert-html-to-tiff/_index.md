@@ -165,9 +165,9 @@ A5: Aspose.HTML for Java 完全支援 HTML5，亦支援較早的 HTML 版本，�
 
 ---
 
-**Last Updated:** 2026-07-18  
-**Tested With:** Aspose.HTML for Java (latest)  
-**Author:** Aspose  
+**最後更新：** 2026-07-18  
+**測試環境：** Aspose.HTML for Java (latest)  
+**作者：** Aspose  
 
 ## 相關教學
 

@@ -119,6 +119,6 @@ Masz teraz kompletną, gotową do produkcji metodę **konwertować EPUB do GIF**
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.HTML for Java (latest version)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-16  
+**Testowano z:** Aspose.HTML for Java (latest version)  
+**Autor:** Aspose  

@@ -148,6 +148,6 @@ I den här guiden har vi gått igenom **hur man konverterar html till jpeg** med
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-07  
+**Testat med:** Aspose.HTML for Java 24.12 (latest)  
+**Författare:** Aspose  

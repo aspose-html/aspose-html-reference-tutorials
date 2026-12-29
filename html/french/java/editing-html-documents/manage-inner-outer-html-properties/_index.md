@@ -194,9 +194,9 @@ Vous avez appris comment **convertir le HTML en chaîne**, gérer le HTML intern
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.HTML 23.10.0 for Java  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-06-24  
+**Testé avec :** Aspose.HTML 23.10.0 for Java  
+**Auteur :** Aspose
 
 ```xml
 <dependency>

@@ -236,9 +236,9 @@ Miłego kodowania i pamiętaj — sandboxing to nie tylko siatka bezpieczeństwa
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.HTML for Java 23.9  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-29  
+**Testowano z:** Aspose.HTML for Java 23.9  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

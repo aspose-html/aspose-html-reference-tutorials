@@ -145,6 +145,6 @@ Aspose.HTML for Java 为 EPUB‑to‑image 转换提供了细粒度的控制。�
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**最后更新：** 2026-03-24  
+**测试环境：** Aspose.HTML for Java 24.12  
+**作者：** Aspose  

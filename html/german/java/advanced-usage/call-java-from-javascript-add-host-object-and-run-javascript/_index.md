@@ -308,9 +308,9 @@ Probieren Sie es aus, passen Sie die `Logger`‑ oder `Utils`‑Klassen an und s
 
 ---
 
-**Last Updated:** 2026-10-14  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-10-14  
+**Getestet mit:** Aspose.HTML for Java 23.10  
+**Autor:** Aspose  
 
 ```java
 document.getWindow().addHostObject("javaLogger", new Logger());

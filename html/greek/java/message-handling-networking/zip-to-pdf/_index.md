@@ -156,9 +156,9 @@ document.render(pdfDevice);
 
 ---  
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-06-29  
+**Δοκιμή με:** Aspose.HTML for Java 23.12  
+**Συγγραφέας:** Aspose  
 
 ```java
 import com.aspose.html.Configuration;

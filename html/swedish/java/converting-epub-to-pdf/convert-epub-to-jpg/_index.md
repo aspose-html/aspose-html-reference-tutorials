@@ -128,6 +128,6 @@ I den här handledningen har vi gått igenom allt du behöver för att **convert
 
 Om du stöter på problem eller har ytterligare frågor, tveka inte att söka hjälp i Aspose‑gemenskapen på [Aspose Forums](https://forum.aspose.com/).
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-03-24  
+**Testat med:** Aspose.HTML for Java 23.12  
+**Författare:** Aspose  

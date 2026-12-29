@@ -172,6 +172,6 @@ V: A `sandbox.open()` hívást a példában látható módon try‑catch blokkba
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-04-12  
+**Tesztelve:** Aspose.HTML for Java 24.11  
+**Szerző:** Aspose  

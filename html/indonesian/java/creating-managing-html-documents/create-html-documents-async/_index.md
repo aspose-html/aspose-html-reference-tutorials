@@ -134,6 +134,6 @@ A: Tentu saja. Bangun DOM laporan Anda, dengarkan ready state, lalu ekspor `oute
 
 ---
 
-**Last Updated:** 2026-04-08  
+**Terakhir Diperbarui:** 2026-04-08  
 **Diuji dengan:** Aspose.HTML for Java 24.12 (terbaru pada saat penulisan)  
 **Penulis:** Aspose  

@@ -223,9 +223,9 @@ A: รองรับ, ใช้ `PageSetup.setMarginTop()`, `setMarginBottom()`
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-08-28  
+**ทดสอบด้วย:** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

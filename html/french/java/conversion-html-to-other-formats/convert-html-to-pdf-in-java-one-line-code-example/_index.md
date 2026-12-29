@@ -201,9 +201,9 @@ Et ensuite ? Essayez d’alimenter une chaîne HTML dynamique générée à la
 
 Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous—bon codage !
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose HTML for Java 24.10  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-10-19  
+**Testé avec :** Aspose HTML for Java 24.10  
+**Auteur :** Aspose  
 
 ```xml
 <!-- pom.xml -->

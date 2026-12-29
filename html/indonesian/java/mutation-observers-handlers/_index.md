@@ -107,9 +107,9 @@ A: Aspose.HTML dapat menangani file hingga 500 MB, men-stream perubahan untuk 
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-07-04  
+**Diuji Dengan:** Aspose.HTML for Java 24.10  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

@@ -204,9 +204,9 @@ A: Aspose.HTML, PDF veya XPS dönüşümü sırasında bu fontları otomatik ola
 
 ---
 
-**Last updated:** 2026-08-28  
-**Tested with:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-08-28  
+**Test Edilen Versiyon:** Aspose.HTML for Java 24.11  
+**Yazar:** Aspose  
 
 ### Aspose.HTML for Java öğreticileri
 - [Aspose.HTML Java'nın Gelişmiş Kullanımı](./advanced-usage/)

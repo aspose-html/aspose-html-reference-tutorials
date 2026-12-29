@@ -181,9 +181,9 @@ A: 完整的 API 参考位于 [Aspose.HTML Java API reference](https://reference
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**最后更新：** 2026-09-03  
+**测试环境：** Aspose.HTML for Java 24.11  
+**作者：** Aspose
 
 ## 相关教程
 

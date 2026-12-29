@@ -105,9 +105,9 @@ Ismerd meg, hogyan nyerheted ki a HTML címét Java-ban biztonságos sandbox kö
 
 ---
 
-**Last Updated:** 2025-12-03  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose
+**Utoljára frissítve:** 2025-12-03  
+**Tesztelve:** Aspose.HTML for Java 24.12 (latest)  
+**Szerző:** Aspose
 
 ### [Hogyan hozhatunk létre sandbox környezetet HTML rendereléshez Java-ban](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
 Hozzon létre egy sandbox környezetet Java‑ban, és állítsa be a nézetablak méretét a HTML megjelenítéséhez. Tanulja meg, hogyan tölthet be HTML‑fájlokat biztonságosan lépésről‑lépésre kóddal.

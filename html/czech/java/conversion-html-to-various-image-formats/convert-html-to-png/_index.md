@@ -200,7 +200,7 @@ A: Ano, Aspose.HTML funguje v headless režimu na Linux kontejneroch, což je id
 
 ---
 
-**Last Updated:** 2026-08-07  
+**Poslední aktualizace:** 2026-08-07  
 **Testováno s:** Aspose.HTML for Java 24.12 (latest at time of writing)  
 **Autor:** Aspose
 

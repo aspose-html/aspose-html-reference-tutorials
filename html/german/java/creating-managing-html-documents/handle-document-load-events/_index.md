@@ -119,6 +119,6 @@ A: Sie können eine temporäre Lizenz beantragen, indem Sie die [Aspose temporar
 
 ---
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-04-23  
+**Getestet mit:** Aspose.HTML for Java 24.11  
+**Autor:** Aspose

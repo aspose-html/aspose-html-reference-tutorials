@@ -205,9 +205,9 @@ A: Aspose.HTML secara otomatis mengekstrak dan menyematkan font tersebut selama 
 
 ---
 
-**Last updated:** 2026-08-28  
-**Tested with:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-08-28  
+**Diuji Dengan:** Aspose.HTML for Java 24.11  
+**Penulis:** Aspose  
 
 ### Tutorial Aspose.HTML untuk Java
 - [Penggunaan Lanjutan Aspose.HTML Java](./advanced-usage/)

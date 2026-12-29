@@ -242,9 +242,9 @@ A: Puoi accedere al supporto della community tramite il [forum Aspose](https://f
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-06-24  
+**Testato con:** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

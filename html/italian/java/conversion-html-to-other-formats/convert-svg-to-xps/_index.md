@@ -181,9 +181,9 @@ Ora disponi di un metodo completo, pronto per la produzione, per **convertire sv
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-08-02  
+**Testato con:** Aspose.HTML for Java 24.12 (latest at time of writing)  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

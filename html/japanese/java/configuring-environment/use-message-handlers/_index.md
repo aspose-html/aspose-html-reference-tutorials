@@ -149,6 +149,6 @@ A: コードは Aspose.HTML for Java 22.10 以降で動作します。
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**最終更新日:** 2026-05-04  
+**テスト環境:** Aspose.HTML for Java 24.11  
+**作者:** Aspose  

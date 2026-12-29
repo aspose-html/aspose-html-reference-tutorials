@@ -117,6 +117,6 @@ Se incontri difficoltà, la community è pronta ad aiutarti: [Aspose.HTML commun
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.HTML for Java 24.0 (latest at time of writing)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-03-16  
+**Testato con:** Aspose.HTML for Java 24.0 (latest at time of writing)  
+**Autore:** Aspose  

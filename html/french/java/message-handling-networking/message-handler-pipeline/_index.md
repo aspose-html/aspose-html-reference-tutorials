@@ -234,9 +234,9 @@ Vous savez maintenant **comment générer des PDF** à partir d'archives ZIP en 
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-12  
+**Testé avec :** Aspose.HTML for Java 24.11  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

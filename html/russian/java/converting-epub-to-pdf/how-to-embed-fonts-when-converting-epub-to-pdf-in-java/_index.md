@@ -212,6 +212,6 @@ Happy coding, and may your PDFs always look exactly as you intended!
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**Последнее обновление:** 2026-04-12  
+**Тестировано с:** Aspose.HTML for Java 23.10  
+**Автор:** Aspose

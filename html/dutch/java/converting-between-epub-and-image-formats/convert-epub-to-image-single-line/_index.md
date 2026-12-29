@@ -162,8 +162,8 @@ A: Absoluut – stel de `Resolution`‑eigenschap in `ImageSaveOptions` in om de
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.HTML for Java (latest at time of writing)  
+**Laatst bijgewerkt:** 2026-07-23  
+**Getest met:** Aspose.HTML for Java (latest at time of writing)  
 **Auteur:** Aspose  
 
 ## Gerelateerde tutorials

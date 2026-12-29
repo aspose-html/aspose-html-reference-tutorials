@@ -287,9 +287,9 @@ Hai appena imparato come **java load html file**, selezionare un elemento per cl
 
 ---
 
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.HTML 23.12 (latest as of Jan 2026)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-06-09  
+**Testato con:** Aspose.HTML 23.12 (latest as of Jan 2026)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

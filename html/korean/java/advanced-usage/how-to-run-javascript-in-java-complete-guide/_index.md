@@ -242,9 +242,9 @@ A: 가능합니다. 최종 HTML을 Aspose.HTML의 PDF 변환 API에 전달하면
 
 ---
 
-**Last Updated:** 2026-09-24  
-**Tested With:** Aspose.HTML 23.9 (latest at time of writing)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-09-24  
+**테스트 환경:** Aspose.HTML 23.9 (latest at time of writing)  
+**작성자:** Aspose  
 
 ![How to run javascript illustration](image.png)  
 [How to run javascript illustration](image.png)

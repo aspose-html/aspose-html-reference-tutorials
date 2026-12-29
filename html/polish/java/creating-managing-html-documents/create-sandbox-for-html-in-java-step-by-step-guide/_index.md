@@ -169,6 +169,6 @@ A: A free evaluation license works for development and testing. A commercial lic
 **P: Jak mogę przechwycić błędy występujące podczas parsowania?**  
 A: Wrap the `sandbox.open()` call in a try‑catch block as shown; the exception message will contain parsing details.
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-04-12  
+**Testowano z:** Aspose.HTML for Java 24.11  
+**Autor:** Aspose  

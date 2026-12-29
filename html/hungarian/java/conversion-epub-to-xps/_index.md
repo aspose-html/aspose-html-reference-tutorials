@@ -162,9 +162,9 @@ Az Aspose.HTML for Java segítségével a **epub to xps** konvertálás egyszer�
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-08-02  
+**Tesztelve:** Aspose.HTML for Java 24.12  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

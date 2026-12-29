@@ -168,9 +168,9 @@ A: Sử dụng `ImageSaveOptions`, bạn có thể xuất ra JPEG, BMP, TIFF và
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.HTML cho Java 24.12  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-05-19  
+**Kiểm tra với:** Aspose.HTML cho Java 24.12  
+**Tác giả:** Aspose  
 
 ## Hướng Dẫn Liên Quan
 

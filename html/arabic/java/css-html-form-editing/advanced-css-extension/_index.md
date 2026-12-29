@@ -204,9 +204,9 @@ document.renderTo(device);
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.HTML for Java 23.9 (latest at time of writing)  
-**Author:** Aspose
+**آخر تحديث:** 2026-06-04  
+**تم الاختبار مع:** Aspose.HTML for Java 23.9 (latest at time of writing)  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

@@ -121,6 +121,6 @@ Az Aspose.HTML for Java számos formátumot támogat, többek között PDF, XPS 
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-03-16  
+**Tesztelve:** Aspose.HTML for Java 24.12  
+**Szerző:** Aspose  

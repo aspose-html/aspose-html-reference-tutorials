@@ -119,6 +119,6 @@ Java と Aspose.HTML を使用して、EPUB を PDF に変換する完全な手�
 
 ---
 
-**Last Updated:** 2025-12-28  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**最終更新日:** 2025-12-28  
+**テスト環境:** Aspose.HTML for Java 24.12  
+**作者:** Aspose  

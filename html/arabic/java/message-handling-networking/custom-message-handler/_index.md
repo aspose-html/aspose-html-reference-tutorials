@@ -166,9 +166,9 @@ HTMLDocument document = new HTMLDocument(documentPath, configuration);
 
 ---
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.HTML for Java 23.10 (latest at time of writing)  
-**Author:** Aspose
+**آخر تحديث:** 2026-06-29  
+**تم الاختبار مع:** Aspose.HTML for Java 23.10 (latest at time of writing)  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

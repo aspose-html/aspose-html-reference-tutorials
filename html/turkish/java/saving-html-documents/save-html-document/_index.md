@@ -213,9 +213,9 @@ You’ve now mastered **how to save html** using Aspose.HTML for Java. By follow
 
 ---
 
-**Last Updated:** 2026-07-09  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-07-09  
+**Test Edilen Versiyon:** Aspose.HTML for Java 23.12  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 

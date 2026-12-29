@@ -214,9 +214,9 @@ A: Rufen Sie `observer.disconnect()` (Schritt 5) auf und, falls Sie ein `HTMLD
 
 ---
 
-**Last Updated:** 2026-09-03  
+**Zuletzt aktualisiert:** 2026-09-03  
 **Getestet mit:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Autor:** Aspose  
 **Verwandte Ressourcen:** [Aspose.HTML forum](https://forum.aspose.com/) | [Aspose.HTML for Java documentation](https://reference.aspose.com/html/java/)
 
 ## Verwandte Tutorials

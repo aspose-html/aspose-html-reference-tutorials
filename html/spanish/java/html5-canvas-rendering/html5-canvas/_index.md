@@ -198,9 +198,9 @@ Ahora tienes una guía completa y práctica para **html to pdf java** usando Asp
 
 ---
 
-**Last Updated:** 2026-07-18  
-**Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
-**Author:** Aspose
+**Última actualización:** 2026-07-18  
+**Probado con:** Aspose.HTML for Java 23.12 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

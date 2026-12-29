@@ -265,9 +265,9 @@ Haben Sie weitere Fragen zu **convert epub document**‑Szenarien oder benötige
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.HTML for Java 23.9  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-29  
+**Getestet mit:** Aspose.HTML for Java 23.9  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

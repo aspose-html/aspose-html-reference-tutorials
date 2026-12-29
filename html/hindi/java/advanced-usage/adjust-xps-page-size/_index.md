@@ -223,9 +223,9 @@ A: हाँ। `PageSetup.setMarginTop()`, `setMarginBottom()` आदि का
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-08-28  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

@@ -199,7 +199,7 @@ Du har nu en komplett, praktisk guide för **html to pdf java** med Aspose.HTML.
 
 ---
 
-**Last Updated:** 2026-07-18  
+**Senast uppdaterad:** 2026-07-18  
 **Testat med:** Aspose.HTML for Java 23.12 (senaste vid skrivtillfället)  
 **Författare:** Aspose
 

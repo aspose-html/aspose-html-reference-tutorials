@@ -173,9 +173,9 @@ Ha bármilyen problémába ütközik vagy további segítségre van szüksége, 
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-07-23  
+**Tesztelve:** Aspose.HTML for Java 24.12 (latest at time of writing)  
+**Szerző:** Aspose
 
 ```java
 import com.aspose.html.drawing.Color;

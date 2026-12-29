@@ -196,9 +196,9 @@ A: 페이지를 서버‑사이드에서 렌더링하고 PNG로 저장함으로�
 **Q: 라이브러리가 헤드리스 환경을 지원하나요?**  
 A: 네, Aspose.HTML는 Linux 컨테이너에서 헤드리스 모드로 작동하여 CI/CD 파이프라인에 이상적입니다.
 
-**Last Updated:** 2026-08-07  
-**Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-08-07  
+**테스트 환경:** Aspose.HTML for Java 24.12 (latest at time of writing)  
+**작성자:** Aspose
 
 ```java
 // Convert HTML to PNG

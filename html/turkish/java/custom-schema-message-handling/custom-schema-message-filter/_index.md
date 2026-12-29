@@ -188,7 +188,7 @@ C: Topluluk ve geliştirici desteği için [Aspose destek forumu](https://forum.
 
 ---
 
-**Last Updated:** 2026-06-09  
+**Son Güncelleme:** 2026-06-09  
 **Test Edildi:** Aspose.HTML for Java 24.11 (yazım anındaki en son sürüm)  
 **Yazar:** Aspose
 

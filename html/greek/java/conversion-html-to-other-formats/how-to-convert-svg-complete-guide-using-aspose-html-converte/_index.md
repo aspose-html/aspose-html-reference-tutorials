@@ -265,9 +265,9 @@ A: Ναι, χρησιμοποιήστε `PngOptions.setMetadata(...)` για ν�
 
 ---
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-09-14  
+**Δοκιμή με:** Aspose.HTML for Java 23.10  
+**Συγγραφέας:** Aspose
 
 ```java
 import com.aspose.html.converters.Converter;

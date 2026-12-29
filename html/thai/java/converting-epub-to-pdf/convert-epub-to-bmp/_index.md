@@ -118,6 +118,6 @@ Aspose.HTML for Java รองรับหลายรูปแบบ รวม�
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-03-16  
+**ทดสอบด้วย:** Aspose.HTML for Java 24.12  
+**ผู้เขียน:** Aspose  

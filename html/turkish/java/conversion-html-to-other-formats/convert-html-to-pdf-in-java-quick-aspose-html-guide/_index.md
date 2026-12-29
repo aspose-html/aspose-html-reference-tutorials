@@ -290,9 +290,9 @@ If you run into layout quirks or have specific formatting requirements, the Aspo
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose
+**Son Güncelleme:** 2026-10-19  
+**Test Edilen Versiyon:** Aspose.HTML for Java 24.12  
+**Yazar:** Aspose
 
 ```xml
 <!-- pom.xml -->

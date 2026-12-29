@@ -221,6 +221,6 @@ Lär dig hur du exekverar JavaScript‑kod i Java‑applikationer med Aspose.HTM
 
 ---
 
-**Last Updated:** 2025-11-29  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2025-11-29  
+**Testat med:** Aspose.HTML for Java 24.11  
+**Författare:** Aspose

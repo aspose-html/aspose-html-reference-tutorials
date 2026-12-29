@@ -115,6 +115,6 @@ Aspose.HTML for Java 是一个强大的库，专为 HTML 文档操作而设计�
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**最后更新：** 2026-05-04  
+**测试环境：** Aspose.HTML for Java 24.12  
+**作者：** Aspose  

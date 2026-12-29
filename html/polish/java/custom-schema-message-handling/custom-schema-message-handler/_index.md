@@ -167,9 +167,9 @@ A: Wsparcie możesz uzyskać, odwiedzając forum Aspose poświęcone HTML [tutaj
 
 ---
 
-**Last Updated:** 2026-06-14  
-**Tested With:** Aspose.HTML for Java (latest)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-06-14  
+**Testowano z:** Aspose.HTML for Java (latest)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

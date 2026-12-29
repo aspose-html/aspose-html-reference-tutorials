@@ -128,6 +128,6 @@ Tanuld meg, hogyan hozhatsz létre PDF-et EPUB-ból Java-ban az Aspose.HTML seg�
 
 ---
 
-**Last Updated:** 2025-12-28  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Utoljára frissítve:** 2025-12-28  
+**Tesztelve:** Aspose.HTML for Java 24.12  
+**Szerző:** Aspose  

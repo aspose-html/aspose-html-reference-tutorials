@@ -123,6 +123,6 @@ Az Aspose.HTML for Java egyszerűvé teszi a **convert canvas to pdf** feladatot
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-05-04  
+**Tesztelve:** Aspose.HTML for Java 24.10  
+**Szerző:** Aspose  

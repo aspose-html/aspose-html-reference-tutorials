@@ -231,9 +231,9 @@ A: Ja—Aspose.HTML vereist een geldige licentie voor productie‑deployments; e
 
 ---
 
-**Last Updated:** 2026-10-09  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-09  
+**Getest met:** Aspose.HTML for Java 23.10  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

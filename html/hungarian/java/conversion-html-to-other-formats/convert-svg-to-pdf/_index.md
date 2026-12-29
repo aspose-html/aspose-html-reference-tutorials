@@ -194,9 +194,9 @@ Az Aspose.HTML for Java egyszerűvé teszi a **svg to pdf java** konvertálást,
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-07-23  
+**Tesztelve:** Aspose.HTML for Java 24.11  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

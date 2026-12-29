@@ -219,9 +219,9 @@ C: Evet. Değerlendirmeden önce `scriptEngine.put("myObject", javaObject)` kull
 
 ---
 
-**Last updated:** 2026-09-24  
-**Tested with:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-24  
+**Test Edilen Versiyon:** Aspose.HTML for Java 24.11  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

@@ -167,9 +167,9 @@ A: 물론입니다. 런타임 데이터에 기반해 Java에서 CSS 문자열을
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-19  
+**테스트 환경:** Aspose.HTML for Java 23.12 (latest at time of writing)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

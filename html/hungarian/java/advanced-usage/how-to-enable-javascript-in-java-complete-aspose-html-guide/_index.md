@@ -182,9 +182,9 @@ A: Add át ugyanazt a `HTMLDocument` példányt a `new PDFDocument(htmlDoc, pdfO
 
 ---
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.HTML 24.11 for Java  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-10-04  
+**Tesztelve:** Aspose.HTML 24.11 for Java  
+**Szerző:** Aspose  
 
 ```java
         var outputElem = htmlDocWithJs.getElementById("output");

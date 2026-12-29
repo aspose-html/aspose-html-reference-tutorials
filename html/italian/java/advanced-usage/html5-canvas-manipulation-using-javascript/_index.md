@@ -182,9 +182,9 @@ Se incontri difficoltà o desideri esplorare funzionalità avanzate, visita il [
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-09-03  
+**Testato con:** Aspose.HTML for Java 24.11  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

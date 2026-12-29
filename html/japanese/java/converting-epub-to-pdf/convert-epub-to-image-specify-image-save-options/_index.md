@@ -143,6 +143,6 @@ Aspose.HTML for Java は EPUB から画像への変換を細かく制御でき�
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**最終更新日:** 2026-03-24  
+**テスト環境:** Aspose.HTML for Java 24.12  
+**作者:** Aspose  

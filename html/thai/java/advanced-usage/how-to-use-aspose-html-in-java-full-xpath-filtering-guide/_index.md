@@ -285,7 +285,7 @@ If you’re curious about **how to filter xml** beyond numeric values, check out
 
 **อัปเดตล่าสุด:** 2026-10-09  
 **ทดสอบกับ:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 

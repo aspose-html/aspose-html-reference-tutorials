@@ -294,9 +294,9 @@ A: All modern browsers (Chrome, Edge, Firefox, Safari 14+) support WebP native
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.HTML 23.12 for Java  
-**Author:** Aspose
+**最終更新日:** 2026-08-17  
+**テスト環境:** Aspose.HTML 23.12 for Java  
+**作者:** Aspose
 
 ## Related Tutorials
 

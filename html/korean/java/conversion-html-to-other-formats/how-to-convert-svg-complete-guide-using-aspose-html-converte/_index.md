@@ -293,9 +293,9 @@ Feel free to experiment, and drop a comment if you hit a snag. Happy coding, and
 
 ---
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-14  
+**테스트 환경:** Aspose.HTML for Java 23.10  
+**작성자:** Aspose
 
 ```java
 import com.aspose.html.converters.Converter;

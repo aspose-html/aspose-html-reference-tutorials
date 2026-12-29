@@ -168,9 +168,9 @@ CODE_BLOCK_PLACEHOLDER_6_END
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.HTML 23.12 for Java  
-**Author:** Aspose  
+**آخر تحديث:** 2026-06-19  
+**تم الاختبار مع:** Aspose.HTML 23.12 for Java  
+**المؤلف:** Aspose  
 
 ## دروس ذات صلة
 

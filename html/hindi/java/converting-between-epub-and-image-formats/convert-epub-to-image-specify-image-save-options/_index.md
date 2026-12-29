@@ -202,9 +202,9 @@ A: लाइब्रेरी Java 1.7 और बाद के संस्�
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-08-17  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.10  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल्स
 

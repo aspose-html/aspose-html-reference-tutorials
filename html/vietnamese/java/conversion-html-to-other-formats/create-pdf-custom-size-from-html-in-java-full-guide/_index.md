@@ -215,9 +215,9 @@ A: Cần giấy phép thương mại Aspose.HTML cho production; giấy phép đ
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.HTML for Java 23.9  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-08  
+**Kiểm tra với:** Aspose.HTML for Java 23.9  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

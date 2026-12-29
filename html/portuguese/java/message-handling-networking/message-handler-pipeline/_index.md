@@ -233,9 +233,9 @@ Agora você sabe **como gerar PDF** a partir de arquivos ZIP usando Aspose.HTML 
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**Última atualização:** 2026-08-12  
+**Testado com:** Aspose.HTML for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriais relacionados
 

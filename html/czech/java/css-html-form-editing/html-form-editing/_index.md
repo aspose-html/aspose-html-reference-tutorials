@@ -267,9 +267,9 @@ A: `result.isSuccess()` vrátí `false`; můžete získat HTTP stavový kód pom
 
 ---
 
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.HTML pro Java 24.10 (nejnovější v době psaní)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-09  
+**Testováno s:** Aspose.HTML pro Java 24.10 (nejnovější v době psaní)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

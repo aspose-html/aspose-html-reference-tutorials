@@ -168,9 +168,9 @@ Converter.convertHTML(htmlDocument, options, outputFile);
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**آخر تحديث:** 2026-05-19  
+**تم الاختبار مع:** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 - [تحويل HTML إلى صيغ صور متعددة](/html/java/conversion-html-to-various-image-formats/)

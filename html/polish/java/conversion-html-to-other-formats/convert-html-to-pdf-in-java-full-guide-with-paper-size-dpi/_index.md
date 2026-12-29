@@ -239,9 +239,9 @@ Miłego kodowania i niech Twoje PDF‑y zawsze renderują się dokładnie tak, j
 
 ---
 
-**Last Updated:** 2026-10-14  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-14  
+**Testowano z:** Aspose.HTML for Java 23.12  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

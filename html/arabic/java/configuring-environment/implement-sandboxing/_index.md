@@ -221,9 +221,9 @@ if (configuration != null) {
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose
+**آخر تحديث:** 2026-07-23  
+**تم الاختبار مع:** Aspose.HTML for Java 24.12 (latest)  
+**المؤلف:** Aspose
 
 ## الدروس ذات الصلة
 

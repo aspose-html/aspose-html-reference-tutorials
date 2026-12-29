@@ -228,9 +228,9 @@ Ahora tienes un flujo de trabajo completo, de extremo a extremo, para **generar 
 
 ---
 
-**Last Updated:** 2026-06-14  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Última actualización:** 2026-06-14  
+**Probado con:** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

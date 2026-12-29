@@ -119,6 +119,6 @@ System.out.println("outerHTML = " + document.getDocumentElement().getOuterHTML()
 
 ---
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**آخر تحديث:** 2026-04-23  
+**تم الاختبار مع:** Aspose.HTML for Java 24.11  
+**المؤلف:** Aspose

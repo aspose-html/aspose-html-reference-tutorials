@@ -119,6 +119,6 @@ Aspose.HTML полностью рендерит CSS, поэтому визуал
 
 ---
 
-**Last Updated:** 2026-03-16  
-**Tested With:** Aspose.HTML for Java (latest version)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-16  
+**Тестировано с:** Aspose.HTML for Java (latest version)  
+**Автор:** Aspose  

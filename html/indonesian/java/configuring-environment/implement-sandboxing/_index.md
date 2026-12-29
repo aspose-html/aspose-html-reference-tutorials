@@ -222,9 +222,9 @@ Anda kini telah melihat cara **membuat pdf dari html java** sambil menjaga skrip
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-07-23  
+**Diuji Dengan:** Aspose.HTML for Java 24.12 (latest)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

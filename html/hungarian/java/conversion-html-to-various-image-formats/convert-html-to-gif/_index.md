@@ -176,9 +176,9 @@ Ebben az útmutatóban bemutattuk, **hogyan mentse el a HTML‑t GIF‑ként** a
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-05-19  
+**Tesztelve:** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

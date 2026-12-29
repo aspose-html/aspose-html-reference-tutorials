@@ -213,9 +213,9 @@ A: Aspose.HTML for Java รองรับ Java 8 และเวอร์ชั
 
 ---
 
-**Last Updated:** 2026-07-28  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-07-28  
+**ทดสอบด้วย:** Aspose.HTML for Java 24.10  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

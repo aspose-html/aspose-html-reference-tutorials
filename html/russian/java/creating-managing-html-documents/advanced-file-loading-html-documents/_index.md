@@ -103,6 +103,6 @@ Aspose.HTML for Java — мощный API, позволяющий разрабо
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-04-12  
+**Тестировано с:** Aspose.HTML for Java 23.12 (latest at time of writing)  
+**Автор:** Aspose  

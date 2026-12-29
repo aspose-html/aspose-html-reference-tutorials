@@ -227,9 +227,9 @@ A: 您可以在 [Aspose purchase page](https://purchase.aspose.com/temporary-lic
 
 ---
 
-**Last Updated:** 2026-06-14  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**最后更新：** 2026-06-14  
+**测试环境：** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**作者：** Aspose
 
 ## 相关教程
 

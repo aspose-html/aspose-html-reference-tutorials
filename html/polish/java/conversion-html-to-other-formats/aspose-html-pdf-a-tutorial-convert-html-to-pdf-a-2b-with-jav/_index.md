@@ -307,9 +307,9 @@ W tym **aspose html pdfa tutorial** omówiliśmy wszystko, co potrzebne, aby prz
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-29  
+**Testowano z:** Aspose.HTML for Java 24.10  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

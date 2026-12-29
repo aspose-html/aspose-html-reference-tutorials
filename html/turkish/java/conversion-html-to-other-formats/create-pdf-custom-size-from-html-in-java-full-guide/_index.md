@@ -215,9 +215,9 @@ C: Üretim için ticari bir Aspose.HTML lisansı gereklidir; geliştirme ve test
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.HTML for Java 23.9  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-08  
+**Test Edilen Versiyon:** Aspose.HTML for Java 23.9  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

@@ -153,6 +153,6 @@ try {
 
 ---
 
-**Last Updated:** 2026-04-05  
+**Последнее обновление:** 2026-04-05  
 **Тестировано с:** Aspose.HTML for Java 24.12 (latest at time of writing)  
 **Автор:** Aspose  

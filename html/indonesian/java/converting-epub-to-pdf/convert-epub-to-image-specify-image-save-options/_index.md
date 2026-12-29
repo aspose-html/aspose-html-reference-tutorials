@@ -144,6 +144,6 @@ Ada pertanyaan atau membutuhkan bantuan? Hubungi [Aspose.HTML community](https:/
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-24  
+**Diuji Dengan:** Aspose.HTML for Java 24.12  
+**Penulis:** Aspose  

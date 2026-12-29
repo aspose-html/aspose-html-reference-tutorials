@@ -132,6 +132,6 @@ W tym tutorialu omówiliśmy wszystko, co potrzebne do **convert epub to jpg** �
 
 Jeśli napotkasz jakiekolwiek problemy lub masz dodatkowe pytania, nie wahaj się szukać pomocy w społeczności Aspose na [Aspose Forums](https://forum.aspose.com/).
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-24  
+**Testowano z:** Aspose.HTML for Java 23.12  
+**Autor:** Aspose  

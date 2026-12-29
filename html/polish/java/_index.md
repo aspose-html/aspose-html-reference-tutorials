@@ -202,9 +202,9 @@ A: Aspose.HTML automatycznie wyodrębnia i osadza te czcionki podczas konwersji 
 
 ---
 
-**Last updated:** 2026-08-28  
-**Tested with:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-08-28  
+**Testowano z:** Aspose.HTML for Java 24.11  
+**Autor:** Aspose  
 
 ### Samouczki Aspose.HTML for Java
 - [Zaawansowane użycie Aspose.HTML Java](./advanced-usage/)

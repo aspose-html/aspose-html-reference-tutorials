@@ -233,9 +233,9 @@ Veel plezier met coderen, en moge je PDF's altijd precies renderen zoals je bedo
 
 ---
 
-**Last Updated:** 2026-10-14  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-14  
+**Getest met:** Aspose.HTML for Java 23.12  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

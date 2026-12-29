@@ -167,9 +167,9 @@ A: `ImageSaveOptions`를 사용하면 JPEG, BMP, TIFF, GIF 등으로 내보낼 �
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-05-19  
+**테스트 환경:** Aspose.HTML for Java 24.12  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

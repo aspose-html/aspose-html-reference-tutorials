@@ -242,6 +242,6 @@ Har du en knepig selektor eller ett kantfall du inte kan lösa? Lägg en komment
 
 ---
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-04-23  
+**Testat med:** Aspose.HTML for Java 24.11  
+**Författare:** Aspose  

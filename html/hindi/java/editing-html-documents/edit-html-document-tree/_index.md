@@ -166,6 +166,6 @@ Java 11 या नया संस्करण Aspose.HTML for Java के ल
 
 ---
 
-**Last Updated:** 2026-02-12  
-**Tested With:** Aspose.HTML for Java 24.11 (लेखन के समय नवीनतम)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-02-12  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.11 (लेखन के समय नवीनतम)  
+**लेखक:** Aspose  

@@ -198,9 +198,9 @@ Wenn Sie auf Herausforderungen stoßen, können Sie gerne im [Aspose.HTML‑Foru
 
 ---
 
-**Last Updated:** 2026-07-28  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-07-28  
+**Getestet mit:** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

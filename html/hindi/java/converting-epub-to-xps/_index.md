@@ -142,9 +142,9 @@ A: परिणामस्वरूप XPS को Windows XPS Viewer जैस�
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose HTML for Java 24.12  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-05-30  
+**परीक्षित संस्करण:** Aspose HTML for Java 24.12  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

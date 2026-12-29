@@ -184,9 +184,9 @@ Teraz wiesz **jak obsługiwać poświadczenia** w Aspose.HTML dla Javy, używaj�
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.HTML for Java (latest release)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-12  
+**Testowano z:** Aspose.HTML for Java (latest release)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

@@ -212,6 +212,6 @@ A: Aspose มีไลเซนส์แบบถาวรและแบบส�
 
 ---
 
-**Last Updated:** 2025-12-19  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2025-12-19  
+**ทดสอบด้วย:** Aspose.HTML for Java 24.12  
+**ผู้เขียน:** Aspose  

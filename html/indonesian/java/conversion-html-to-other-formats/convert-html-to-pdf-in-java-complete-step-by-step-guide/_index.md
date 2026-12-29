@@ -280,9 +280,9 @@ A: Lisensi Aspose.HTML yang valid menghapus watermark evaluasi dan membuka semua
 **Q: Dapatkah saya mengonversi langsung dari URL tanpa mengunduh file terlebih dahulu?**  
 A: Ya, lewati URL remote sebagai `URI` sumber ke `Converter.convert`; pustaka akan mengambil konten secara otomatis.
 
-**Last Updated:** 2026-10-14  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-14  
+**Diuji Dengan:** Aspose.HTML for Java 24.10  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

@@ -113,6 +113,6 @@ Erfahren Sie, wie Sie die Schriftgröße beim EPUB‑zu‑PDF‑Export in Java a
 
 ---
 
-**Last Updated:** 2025-12-28  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2025-12-28  
+**Getestet mit:** Aspose.HTML for Java 24.12  
+**Autor:** Aspose  

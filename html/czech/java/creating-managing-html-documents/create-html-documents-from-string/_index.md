@@ -116,6 +116,6 @@ Nyní víte, jak **vytvořit HTML z kódu**, **generovat HTML ze řetězce** a *
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-04-08  
+**Testováno s:** Aspose.HTML for Java 23.12 (latest at time of writing)  
+**Autor:** Aspose  

@@ -114,9 +114,9 @@ A: Sì, dovresti mantenere gli identificatori di versione nei tuoi messaggi e ca
 **Q: Quale licenza è necessaria per l'uso in produzione?**  
 A: È necessaria una licenza commerciale di Aspose.HTML per Java per il deployment oltre la valutazione.
 
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.HTML for Java 23.12 (latest)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-06-09  
+**Testato con:** Aspose.HTML for Java 23.12 (latest)  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

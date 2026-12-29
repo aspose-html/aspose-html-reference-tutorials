@@ -280,9 +280,9 @@ A: Egy érvényes Aspose.HTML licenc eltávolítja a kiértékelési vízjelet �
 **Q: Konvertálhatok közvetlenül egy URL‑ről anélkül, hogy előbb letölteném a fájlt?**  
 A: Igen, add meg a távoli URL‑t forrás `URI`‑ként a `Converter.convert`‑nek; a könyvtár automatikusan letölti a tartalmat.
 
-**Last Updated:** 2026-10-14  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-14  
+**Tesztelve:** Aspose.HTML for Java 24.10  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

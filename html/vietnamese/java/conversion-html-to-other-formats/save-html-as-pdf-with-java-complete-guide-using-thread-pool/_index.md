@@ -272,9 +272,9 @@ Mẫu này có thể mở rộng từ các tiện ích dòng lệnh đơn giản
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-19  
+**Kiểm tra với:** Aspose.HTML for Java 24.11  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

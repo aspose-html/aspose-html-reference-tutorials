@@ -205,9 +205,9 @@ A: Όχι, μια μόνο άδεια Aspose.HTML καλύπτει όλες τι
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.HTML for Java 23.9 (latest at time of writing)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-06-04  
+**Δοκιμή με:** Aspose.HTML for Java 23.9 (latest at time of writing)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

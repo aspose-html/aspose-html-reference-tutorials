@@ -212,9 +212,9 @@ Agora você tem um método sólido e pronto para produção para **converter htm
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose
+**Última atualização:** 2026-05-30  
+**Testado com:** Aspose.HTML for Java 24.12  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

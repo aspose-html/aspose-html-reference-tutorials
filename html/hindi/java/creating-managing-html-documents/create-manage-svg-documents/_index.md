@@ -126,6 +126,6 @@ SVG का अर्थ Scalable Vector Graphics है, जो XML‑आधा�
 ### मैं Aspose.HTML के लिए समर्थन कैसे प्राप्त कर सकता हूँ?
 आप समर्थन [Aspose forum](https://forum.aspose.com/c/html/29) में पा सकते हैं।
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-04-12  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.12  
+**लेखक:** Aspose  

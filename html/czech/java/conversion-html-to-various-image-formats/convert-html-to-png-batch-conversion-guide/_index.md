@@ -281,9 +281,9 @@ Pokud jste narazili na nějaké potíže nebo máte nápady na další vylepšen
 
 ---
 
-**Last updated:** 2026-09-19  
-**Tested with:** Aspose.HTML 23.9 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-09-19  
+**Testováno s:** Aspose.HTML 23.9 for Java  
+**Autor:** Aspose
 
 ## Související tutoriály
 
