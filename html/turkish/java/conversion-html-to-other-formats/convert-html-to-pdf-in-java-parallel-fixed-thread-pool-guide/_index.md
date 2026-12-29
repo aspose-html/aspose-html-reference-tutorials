@@ -161,7 +161,7 @@ if (!finished) {
 - **Dinamik keşif:** Statik diziyi `Files.list(Paths.get("YOUR_DIRECTORY"))` ile değiştirin ve `*.html` filtreleyin.
 
 ## Tam, çalıştırılabilir örnek
-Aşağıda IDE'ye yapıştırıp hemen çalıştırabileceğiniz tam program yer alıyor. Tüm yer tutucular (`CODE_BLOCK_PLACEHOLDER_X_END`) önceki adımlarda gösterilen kod parçacıklarına karşılık gelir.
+Aşağıda IDE'ye yapıştırıp hemen çalıştırabileceğiniz tam program yer alıyor.
 
 ```java
 import com.aspose.html.*;

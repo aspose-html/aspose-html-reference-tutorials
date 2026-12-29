@@ -159,7 +159,7 @@ if (!finished) {
 - **การค้นหาแบบไดนามิก:** แทนที่อาเรย์คงที่ด้วย `Files.list(Paths.get("YOUR_DIRECTORY"))` และกรอง `*.html`.
 
 ## ตัวอย่างเต็มที่สามารถรันได้
-Below is the complete program you can paste into an IDE and run immediately. All placeholders (`CODE_BLOCK_PLACEHOLDER_X_END`) correspond to the snippets shown in the previous steps.
+Below is the complete program you can paste into an IDE and run immediately.
 
 ```java
 import com.aspose.html.*;

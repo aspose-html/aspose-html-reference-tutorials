@@ -159,7 +159,7 @@ if (!finished) {
 - **Dynamic discovery:** 静的配列を `Files.list(Paths.get("YOUR_DIRECTORY"))` に置き換え、`*.html` でフィルタリングします。
 
 ## 完全な実行可能サンプル
-以下は、IDE に貼り付けてすぐに実行できる完全なプログラムです。すべてのプレースホルダー（`CODE_BLOCK_PLACEHOLDER_X_END`）は、前のステップで示したスニペットに対応しています。
+以下は、IDE に貼り付けてすぐに実行できる完全なプログラムです。
 
 ```java
 import com.aspose.html.*;

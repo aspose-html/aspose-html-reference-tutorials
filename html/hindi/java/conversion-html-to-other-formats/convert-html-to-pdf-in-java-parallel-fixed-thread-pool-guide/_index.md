@@ -162,7 +162,7 @@ if (!finished) {
 - **Dynamic discovery:** स्थैतिक एरे को `Files.list(Paths.get("YOUR_DIRECTORY"))` से बदलें और `*.html` के लिए फ़िल्टर करें।
 
 ## पूर्ण, चलाने योग्य उदाहरण
-नीचे पूर्ण प्रोग्राम है जिसे आप IDE में पेस्ट करके तुरंत चला सकते हैं। सभी प्लेसहोल्डर (`CODE_BLOCK_PLACEHOLDER_X_END`) पिछले चरणों में दिखाए गए स्निपेट्स से मेल खाते हैं।
+
 
 ```java
 import com.aspose.html.*;

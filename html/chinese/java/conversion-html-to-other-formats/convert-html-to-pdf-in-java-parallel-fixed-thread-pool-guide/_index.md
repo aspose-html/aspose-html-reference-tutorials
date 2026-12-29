@@ -159,7 +159,7 @@ if (!finished) {
 - **Dynamic discovery:** 将静态数组替换为 `Files.list(Paths.get("YOUR_DIRECTORY"))` 并过滤 `*.html`。
 
 ## 完整、可运行的示例
-下面是完整的程序，您可以直接粘贴到 IDE 中并立即运行。所有占位符（`CODE_BLOCK_PLACEHOLDER_X_END`）对应前面步骤中展示的代码片段。
+下面是完整的程序，您可以直接粘贴到 IDE 中并立即运行。
 
 ```java
 import com.aspose.html.*;

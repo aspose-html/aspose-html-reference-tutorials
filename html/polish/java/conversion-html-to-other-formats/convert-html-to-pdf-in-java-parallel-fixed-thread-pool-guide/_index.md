@@ -161,7 +161,7 @@ if (!finished) {
 - **Dynamic discovery:** Zastąp statyczną tablicę wywołaniem `Files.list(Paths.get("YOUR_DIRECTORY"))` i przefiltruj `*.html`.
 
 ## Pełny, uruchamialny przykład
-Poniżej znajduje się kompletny program, który możesz wkleić do IDE i uruchomić od razu. Wszystkie zastępniki (`CODE_BLOCK_PLACEHOLDER_X_END`) odpowiadają fragmentom pokazanym w poprzednich krokach.
+Poniżej znajduje się kompletny program, który możesz wkleić do IDE i uruchomić od razu.
 
 ```java
 import com.aspose.html.*;

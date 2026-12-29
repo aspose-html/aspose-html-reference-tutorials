@@ -162,7 +162,7 @@ if (!finished) {
 - **Découverte dynamique :** Remplacez le tableau statique par `Files.list(Paths.get("YOUR_DIRECTORY"))` et filtrez les `*.html`.
 
 ## Exemple complet, exécutable
-Ci-dessous se trouve le programme complet que vous pouvez coller dans un IDE et exécuter immédiatement. Tous les espaces réservés (`CODE_BLOCK_PLACEHOLDER_X_END`) correspondent aux extraits présentés dans les étapes précédentes.
+Ci-dessous se trouve le programme complet que vous pouvez coller dans un IDE et exécuter immédiatement.
 
 ```java
 import com.aspose.html.*;

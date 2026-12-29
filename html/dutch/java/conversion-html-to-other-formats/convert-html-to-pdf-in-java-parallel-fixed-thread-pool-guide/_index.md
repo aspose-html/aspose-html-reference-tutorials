@@ -161,7 +161,7 @@ if (!finished) {
 - **Dynamische ontdekking:** Vervang de statische array door `Files.list(Paths.get("YOUR_DIRECTORY"))` en filter op `*.html`.
 
 ## Volledig, uitvoerbaar voorbeeld
-Hieronder staat het volledige programma dat je in een IDE kunt plakken en direct kunt uitvoeren. Alle placeholders (`CODE_BLOCK_PLACEHOLDER_X_END`) komen overeen met de fragmenten die in de vorige stappen zijn getoond.
+Hieronder staat het volledige programma dat je in een IDE kunt plakken en direct kunt uitvoeren.
 
 ```java
 import com.aspose.html.*;

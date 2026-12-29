@@ -161,7 +161,7 @@ if (!finished) {
 - **Dynamické vyhledávání:** Nahraďte statické pole voláním `Files.list(Paths.get("YOUR_DIRECTORY"))` a filtrujte `*.html`.
 
 ## Kompletní, spustitelný příklad
-Níže je kompletní program, který můžete vložit do IDE a spustit okamžitě. Všechny zástupné značky (`CODE_BLOCK_PLACEHOLDER_X_END`) odpovídají úryvkům uvedeným v předchozích krocích.
+Níže je kompletní program, který můžete vložit do IDE a spustit okamžitě.
 
 ```java
 import com.aspose.html.*;

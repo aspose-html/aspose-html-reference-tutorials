@@ -159,7 +159,7 @@ if (!finished) {
 - **Dynamic discovery:** 정적 배열을 `Files.list(Paths.get("YOUR_DIRECTORY"))` 로 교체하고 `*.html` 로 필터링합니다.
 
 ## 전체 실행 가능한 예제
-아래는 IDE에 붙여넣고 바로 실행할 수 있는 완전한 프로그램입니다. 모든 자리표시자(`CODE_BLOCK_PLACEHOLDER_X_END`)는 이전 단계에서 보여준 코드 조각에 해당합니다.
+아래는 IDE에 붙여넣고 바로 실행할 수 있는 완전한 프로그램입니다.
 
 ```java
 import com.aspose.html.*;

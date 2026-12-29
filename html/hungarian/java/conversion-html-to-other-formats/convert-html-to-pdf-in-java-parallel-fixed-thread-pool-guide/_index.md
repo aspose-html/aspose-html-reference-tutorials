@@ -162,7 +162,7 @@ if (!finished) {
 - **Dinamikus felfedezés:** Cseréld le a statikus tömböt `Files.list(Paths.get("YOUR_DIRECTORY"))`‑re, és szűrd a `*.html` fájlokra.
 
 ## Teljes, futtatható példa
-Az alábbi program a teljes kód, amelyet beilleszthetsz egy IDE‑be és azonnal futtathatsz. Az összes helyőrző (`CODE_BLOCK_PLACEHOLDER_X_END`) a korábban bemutatott kódrészletekre mutat.
+Az alábbi program a teljes kód, amelyet beilleszthetsz egy IDE‑be és azonnal futtathatsz.
 
 ```java
 import com.aspose.html.*;

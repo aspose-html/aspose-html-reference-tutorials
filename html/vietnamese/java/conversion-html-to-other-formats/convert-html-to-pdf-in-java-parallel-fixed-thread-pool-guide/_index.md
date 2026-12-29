@@ -161,7 +161,7 @@ if (!finished) {
 - **Phát hiện động:** Thay thế mảng tĩnh bằng `Files.list(Paths.get("YOUR_DIRECTORY"))` và lọc các tệp `*.html`.
 
 ## Ví dụ đầy đủ, có thể chạy
-Dưới đây là chương trình hoàn chỉnh bạn có thể dán vào IDE và chạy ngay lập tức. Tất cả các placeholder (`CODE_BLOCK_PLACEHOLDER_X_END`) tương ứng với các đoạn mã được hiển thị ở các bước trước.
+Dưới đây là chương trình hoàn chỉnh bạn có thể dán vào IDE và chạy ngay lập tức.
 
 ```java
 import com.aspose.html.*;

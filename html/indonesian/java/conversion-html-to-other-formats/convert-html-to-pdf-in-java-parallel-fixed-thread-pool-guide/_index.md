@@ -161,7 +161,7 @@ if (!finished) {
 - **Dynamic discovery:** Ganti array statis dengan `Files.list(Paths.get("YOUR_DIRECTORY"))` dan filter untuk `*.html`.
 
 ## Contoh lengkap yang dapat dijalankan
-Berikut adalah program lengkap yang dapat Anda tempel ke IDE dan jalankan segera. Semua placeholder (`CODE_BLOCK_PLACEHOLDER_X_END`) sesuai dengan potongan kode yang ditunjukkan pada langkah sebelumnya.
+Berikut adalah program lengkap yang dapat Anda tempel ke IDE dan jalankan segera.
 
 ```java
 import com.aspose.html.*;

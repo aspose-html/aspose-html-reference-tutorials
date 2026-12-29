@@ -159,7 +159,7 @@ if (!finished) {
 - **動態偵測：** 將靜態陣列改為 `Files.list(Paths.get("YOUR_DIRECTORY"))`，並過濾 `*.html`。
 
 ## 完整、可執行範例
-以下是完整程式，您可以直接貼到 IDE 中執行。所有佔位符 (`CODE_BLOCK_PLACEHOLDER_X_END`) 對應前述步驟中的程式碼片段。
+以下是完整程式，您可以直接貼到 IDE 中執行。
 
 ```java
 import com.aspose.html.*;
