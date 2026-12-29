@@ -196,7 +196,7 @@ Dưới đây là ảnh chụp màn hình kết quả console sau khi chạy ch�
 
 ![Kết quả console hiển thị việc lấy phiên bản thư viện trong Java](/images/console-version.png "Kết quả console hiển thị việc lấy phiên bản thư viện trong Java")
 
-## Các câu hỏi thường gặp
+## Câu hỏi thường gặp
 
 **Q: Will this approach work on Java 8?**  
 A: Có, tiện ích `Version` tương thích với Java 8 và các runtime mới hơn.
@@ -213,12 +213,14 @@ A: Lời gọi chỉ đọc một mục manifest duy nhất và gần như khôn
 **Q: How often should I check the version in production?**  
 A: Thông thường một lần khi ứng dụng khởi động hoặc tại endpoint health‑check; việc kiểm tra lặp lại không gây tải đáng kể.
 
-- **Does this work with Maven/Gradle?**  
-  Hoàn toàn. Chỉ cần thêm phụ thuộc Aspose.HTML vào `pom.xml` hoặc `build.gradle`, và cùng một đoạn code sẽ hoạt động mà không cần cấu hình classpath thủ công.
-- **What if I’m using a modular Java project (JPMS)?**  
-  Xuất `com.aspose.html` từ module chứa JAR, sau đó lời gọi vẫn không thay đổi.
-- **Can I retrieve the version of my own library?**  
-  Có—tạo mục `META-INF/MANIFEST.MF` với `Implementation-Version` và cung cấp nó qua một helper tĩnh tương tự.
+**Q: Does this work with Maven/Gradle?**  
+A: Hoàn toàn. Chỉ cần thêm phụ thuộc Aspose.HTML vào `pom.xml` hoặc `build.gradle`, và cùng một đoạn code sẽ hoạt động mà không cần cấu hình classpath thủ công.
+
+**Q: What if I’m using a modular Java project (JPMS)?**  
+A: Xuất `com.aspose.html` từ module chứa JAR, sau đó lời gọi vẫn không thay đổi.
+
+**Q: Can I retrieve the version of my own library?**  
+A: Có—tạo mục `META-INF/MANIFEST.MF` với `Implementation-Version` và cung cấp nó qua một helper tĩnh tương tự.
 
 ## Kết luận
 

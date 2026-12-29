@@ -192,7 +192,7 @@ System.out.println("Aspose.Cells version: " + com.aspose.cells.Version.getVersio
 
 ![ผลลัพธ์คอนโซลที่แสดงผลของการรับเวอร์ชันไลบรารีใน Java](/images/console-version.png "ผลลัพธ์คอนโซลที่แสดงผลของการรับเวอร์ชันไลบรารีใน Java")
 
-## คำถามที่พบบ่อย (FAQ)
+## คำถามที่พบบ่อย
 
 **Q: Will this approach work on Java 8?**  
 A: ใช่, ยูทิลิตี้ `Version` รองรับ Java 8 และ runtime ที่ใหม่กว่า.
@@ -209,12 +209,14 @@ A: การเรียกอ่านรายการ manifest เพีย�
 **Q: How often should I check the version in production?**  
 A: ปกติทำครั้งเดียวที่การเริ่มต้นแอปหรือที่ endpoint ตรวจสุขภาพ; การตรวจสอบซ้ำหลายครั้งไม่มีภาระเพิ่ม.
 
-- **Does this work with Maven/Gradle?**  
-  แน่นอน. เพียงเพิ่ม dependency ของ Aspose.HTML ลงใน `pom.xml` หรือ `build.gradle`, แล้วโค้ดเดียวกันทำงานโดยไม่ต้องแก้ไข classpath ด้วยตนเอง.
-- **What if I’m using a modular Java project (JPMS)?**  
-  ส่งออกแพคเกจ `com.aspose.html` จากโมดูลที่มี JAR, แล้วการเรียกจะยังคงเหมือนเดิม.
-- **Can I retrieve the version of my own library?**  
-  ได้—สร้างรายการ `META-INF/MANIFEST.MF` ที่มี `Implementation-Version` แล้วเปิดเผยผ่านยูทิลิตี้สเตติกคล้ายกัน.
+**Q: Does this work with Maven/Gradle?**  
+A: แน่นอน. เพียงเพิ่ม dependency ของ Aspose.HTML ลงใน `pom.xml` หรือ `build.gradle`, แล้วโค้ดเดียวกันทำงานโดยไม่ต้องแก้ไข classpath ด้วยตนเอง.
+
+**Q: What if I’m using a modular Java project (JPMS)?**  
+A: ส่งออกแพคเกจ `com.aspose.html` จากโมดูลที่มี JAR, แล้วการเรียกจะยังคงเหมือนเดิม.
+
+**Q: Can I retrieve the version of my own library?**  
+A: ได้—สร้างรายการ `META-INF/MANIFEST.MF` ที่มี `Implementation-Version` แล้วเปิดเผยผ่านยูทิลิตี้สเตติกคล้ายกัน.
 
 ## สรุป
 

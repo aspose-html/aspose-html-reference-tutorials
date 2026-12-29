@@ -214,12 +214,14 @@ A: Η κλήση διαβάζει μια μόνο καταχώρηση manifest 
 **Q: How often should I check the version in production?**  
 A: Συνήθως μία φορά κατά την εκκίνηση της εφαρμογής ή κατά ένα endpoint ελέγχου υγείας· επαναλαμβανόμενοι έλεγχοι δεν προσθέτουν μετρήσιμο φόρτο.
 
-- **Does this work with Maven/Gradle?**  
-  Απολύτως. Απλώς προσθέστε την εξάρτηση Aspose.HTML στο `pom.xml` ή `build.gradle`, και ο ίδιος κώδικας λειτουργεί χωρίς χειροκίνητη ρύθμιση classpath.
-- **What if I’m using a modular Java project (JPMS)?**  
-  Εξάγετε το `com.aspose.html` από το module που περιέχει το JAR, τότε η κλήση παραμένει αμετάβλητη.
-- **Can I retrieve the version of my own library?**  
-  Ναι — δημιουργήστε μια καταχώρηση `META-INF/MANIFEST.MF` με `Implementation-Version` και εκθέστε την μέσω ενός παρόμοιου στατικού βοηθού.
+**Q: Does this work with Maven/Gradle?**  
+A: Απολύτως. Απλώς προσθέστε την εξάρτηση Aspose.HTML στο `pom.xml` ή `build.gradle`, και ο ίδιος κώδικας λειτουργεί χωρίς χειροκίνητη ρύθμιση classpath.
+
+**Q: What if I’m using a modular Java project (JPMS)?**  
+A: Εξάγετε το `com.aspose.html` από το module που περιέχει το JAR, τότε η κλήση παραμένει αμετάβλητη.
+
+**Q: Can I retrieve the version of my own library?**  
+A: Ναι — δημιουργήστε μια καταχώρηση `META-INF/MANIFEST.MF` με `Implementation-Version` και εκθέστε την μέσω ενός παρόμοιου στατικού βοηθού.
 
 ## Συμπέρασμα
 

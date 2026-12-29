@@ -213,12 +213,14 @@ A: Вызов читает единственную запись манифес�
 **Q: How often should I check the version in production?**  
 A: Обычно один раз при запуске приложения или во время эндпоинта health‑check; повторные проверки не добавляют заметных накладных расходов.
 
-- **Does this work with Maven/Gradle?**  
-  Абсолютно. Просто добавьте зависимость Aspose.HTML в ваш `pom.xml` или `build.gradle`, и тот же код будет работать без ручного управления classpath.
-- **What if I’m using a modular Java project (JPMS)?**  
-  Экспортируйте `com.aspose.html` из модуля, содержащего JAR, тогда вызов останется без изменений.
-- **Can I retrieve the version of my own library?**  
-  Да — создайте запись `META-INF/MANIFEST.MF` с `Implementation-Version` и откройте её через аналогичный статический помощник.
+**Q: Does this work with Maven/Gradle?**  
+A: Абсолютно. Просто добавьте зависимость Aspose.HTML в ваш `pom.xml` или `build.gradle`, и тот же код будет работать без ручного управления classpath.
+
+**Q: What if I’m using a modular Java project (JPMS)?**  
+A: Экспортируйте `com.aspose.html` из модуля, содержащего JAR, тогда вызов останется без изменений.
+
+**Q: Can I retrieve the version of my own library?**  
+A: Да — создайте запись `META-INF/MANIFEST.MF` с `Implementation-Version` и откройте её через аналогичный статический помощник.
 
 ## Заключение
 

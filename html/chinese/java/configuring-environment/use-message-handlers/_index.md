@@ -19,23 +19,7 @@ weight: 12
 ## HTML 转 PNG 转换简介
 在本教程中，您将了解 **如何将 HTML 转换为 PNG**，并使用 Aspose.HTML for Java 优雅地处理缺失资源。我们将演示如何创建一个指向不存在图像的简易 HTML 页面，绑定一个 **自定义消息处理程序** 来 **拦截网络请求**，配置 **网络服务**，加载文档，最后执行 **html 到图像的转换**。完成后，您将掌握一个既能 **处理 broken links java** 又能生成高质量 PNG 输出的可靠模式——非常适合报告、缩略图或邮件预览。
 
-## 常见问答
-
-**Q: 我可以链式添加多个消息处理程序吗？**  
-A: 可以，您可以向 `network.getMessageHandlers()` 集合中添加多个处理程序；它们会按添加顺序依次执行。
-
-**Q: 处理程序也能处理 CSS 或脚本资源吗？**  
-A: 当然——HTML 引擎发出的任何网络请求（图像、CSS、JS、字体）都会经过该处理程序。
-
-**Q: 我如何在请求发送前修改 HTTP 请求？**  
-A: 实现一个处理程序，在调用 `invoke(context)` 之前修改 `context.getRequest()`。
-
-**Q: 有办法对特定 URL 屏蔽警告吗？**  
-A: 在处理程序内部检查 `context.getRequest().getRequestUri()`，并有条件地跳过日志记录。
-
-**Q: 这些 API 需要哪个版本的 Aspose.HTML？**  
-A: 代码适用于 Aspose.HTML for Java 22.10 及更高版本。
-
+## 常见问题快速解答
 - **Message handler 的作用是什么？** 它拦截网络操作（如图像请求），并允许您对诸如 404 的状态码作出响应。  
 - **Aspose.HTML 能将 HTML 转换为 PNG 吗？** 可以——`Converter.convertHTML` 在一次调用中完成转换。  
 - **这个示例需要许可证吗？** 临时许可证可移除评估限制；生产环境需要正式许可证。  
@@ -146,6 +130,23 @@ com.aspose.html.converters.Converter.convertHTML(
 - **缺少许可证** – 没有有效许可证时，输出的 PNG 将包含水印。  
 - **文件路径错误** – 加载 `document.html` 时使用绝对路径或正确设置工作目录。  
 - **不支持的资源类型** – 确保您想拦截的资源（图像、CSS 等）确实被 HTML 引擎请求。  
+
+## 常见问答
+
+**Q: 我可以链式添加多个消息处理程序吗？**  
+A: 可以，您可以向 `network.getMessageHandlers()` 集合中添加多个处理程序；它们会按添加顺序依次执行。
+
+**Q: 处理程序也能处理 CSS 或脚本资源吗？**  
+A: 当然——HTML 引擎发出的任何网络请求（图像、CSS、JS、字体）都会经过该处理程序。
+
+**Q: 我如何在请求发送前修改 HTTP 请求？**  
+A: 实现一个处理程序，在调用 `invoke(context)` 之前修改 `context.getRequest()`。
+
+**Q: 有办法对特定 URL 屏蔽警告吗？**  
+A: 在处理程序内部检查 `context.getRequest().getRequestUri()`，并有条件地跳过日志记录。
+
+**Q: 这些 API 需要哪个版本的 Aspose.HTML？**  
+A: 代码适用于 Aspose.HTML for Java 22.10 及更高版本。
 
 ---
 

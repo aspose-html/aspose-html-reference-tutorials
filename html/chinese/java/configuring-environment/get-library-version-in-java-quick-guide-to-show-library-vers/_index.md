@@ -194,7 +194,7 @@ System.out.println("Aspose.Cells version: " + com.aspose.cells.Version.getVersio
 
 ![Console output showing the result of get library version in Java](/images/console-version.png "Console output showing the result of get library version in Java")
 
-## 常见问答
+## 常见问题
 
 **Q: Will this approach work on Java 8?**  
 A: Yes, the `Version` utility is compatible with Java 8 and newer runtimes.
@@ -211,12 +211,14 @@ A: The call reads a single manifest entry and is negligible (<1 ms) even for l
 **Q: How often should I check the version in production?**  
 A: Typically once at application startup or during a health‑check endpoint; repeated checks add no measurable overhead.
 
-- **Does this work with Maven/Gradle?**  
-  Absolutely. Just add the Aspose.HTML dependency to your `pom.xml` or `build.gradle`, and the same code works without manual classpath fiddling.
-- **What if I’m using a modular Java project (JPMS)?**  
-  Export `com.aspose.html` from the module that contains the JAR, then the call remains unchanged.
-- **Can I retrieve the version of my own library?**  
-  Yes—create a `META-INF/MANIFEST.MF` entry with `Implementation-Version` and expose it via a similar static helper.
+**Q: Does this work with Maven/Gradle?**  
+A: Absolutely. Just add the Aspose.HTML dependency to your `pom.xml` or `build.gradle`, and the same code works without manual classpath fiddling.
+
+**Q: What if I’m using a modular Java project (JPMS)?**  
+A: Export `com.aspose.html` from the module that contains the JAR, then the call remains unchanged.
+
+**Q: Can I retrieve the version of my own library?**  
+A: Yes—create a `META-INF/MANIFEST.MF` entry with `Implementation-Version` and expose it via a similar static helper.
 
 ## 结论
 
