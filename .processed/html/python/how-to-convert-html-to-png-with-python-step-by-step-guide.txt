@@ -1,0 +1,7 @@
+Title: How to convert HTML to PNG with Python – step‑by‑step guide
+Slug: how-to-convert-html-to-png-with-python-step-by-step-guide
+Category: general
+ProcessedDate: 2026-12-30T19:00:20.842018
+SourceRepo: AI Search API
+Keywords: convert html to png, save html as png, how to convert html, load html document
+PRNumber: 352
