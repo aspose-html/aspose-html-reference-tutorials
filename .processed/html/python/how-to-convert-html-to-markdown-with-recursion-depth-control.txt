@@ -1,0 +1,7 @@
+Title: How to convert HTML to Markdown with recursion depth control
+Slug: how-to-convert-html-to-markdown-with-recursion-depth-control
+Category: general
+ProcessedDate: 2026-12-30T19:00:12.887850
+SourceRepo: AI Search API
+Keywords: convert html to markdown, save html as markdown, how to convert html, limit recursion depth, how to configure markdown
+PRNumber: 352
