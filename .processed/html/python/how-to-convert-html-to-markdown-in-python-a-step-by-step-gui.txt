@@ -1,0 +1,7 @@
+Title: How to convert html to markdown in Python – a step‑by‑step guide
+Slug: how-to-convert-html-to-markdown-in-python-a-step-by-step-gui
+Category: general
+ProcessedDate: 2026-12-30T19:00:10.231196
+SourceRepo: AI Search API
+Keywords: convert html to markdown, extract links from html, generate markdown from html, how to convert html, convert html file md
+PRNumber: 352
