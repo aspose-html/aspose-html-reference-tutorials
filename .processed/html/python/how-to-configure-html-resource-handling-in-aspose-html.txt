@@ -1,0 +1,7 @@
+Title: How to configure HTML resource handling in Aspose.HTML
+Slug: how-to-configure-html-resource-handling-in-aspose-html
+Category: general
+ProcessedDate: 2026-12-30T19:00:07.505003
+SourceRepo: AI Search API
+Keywords: configure html resource handling
+PRNumber: 352
