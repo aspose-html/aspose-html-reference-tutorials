@@ -1,0 +1,7 @@
+Title: How to save trimmed HTML document using Aspose.HTML for Python
+Slug: how-to-save-trimmed-html-document-using-aspose-html-for-pyth
+Category: general
+ProcessedDate: 2026-12-30T19:00:18.264795
+SourceRepo: AI Search API
+Keywords: save trimmed html document
+PRNumber: 352
