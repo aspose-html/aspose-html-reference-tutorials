@@ -1,5 +1,5 @@
 ---
-title: Generate JPG and PNG Images with Aspose.HTML for .NET
+title: Quickly Generate JPG and PNG Images with Aspose.HTML for .NET
 linktitle: Generate JPG and PNG Images
 second_title: Aspose.HTML .NET HTML manipulation API
 description: Learn how to quickly generate JPG and PNG images using Aspose.HTML for .NET with our step‑by‑step tutorials. Create stunning graphics effortlessly.
