@@ -1,0 +1,7 @@
+Title: Save HTML with images using a custom resource handler – complete C# guide
+Slug: save-html-with-images-using-a-custom-resource-handler-comple
+Category: advanced-features
+ProcessedDate: 2026-12-30T18:02:01.595283
+SourceRepo: AI Search API
+Keywords: save html with images, custom resource handler, create zip from html
+PRNumber: 350
