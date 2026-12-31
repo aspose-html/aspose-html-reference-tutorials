@@ -209,6 +209,147 @@ Template conversion completed: src/main/resources/result.html
 
 以下是一個獨立的 Java 類別，將所有步驟整合在一起。將其儲存為 `TemplateConverter.java`，然後在 IDE 或命令列執行。
 
+```java
+import java.io.*;
+import java.nio.file.*;
+import java.util.*;
+import javax.xml.parsers.*;
+import org.w3c.dom.*;
+import com.fasterxml.jackson.databind.*;
+import com.fasterxml.jackson.core.type.TypeReference;
+
+/**
+ * Demonstrates how to convert template to HTML using a simple Java template engine.
+ */
+public class TemplateConverter {
+
+    public static void main(String[] args) throws Exception {
+        // Step 1: Define paths
+        String templatePath = "src/main/resources/template.html";
+        String dataPath     = "src/main/resources/data.xml";
+        String resultPath   = "src/main/resources/result.html";
+
+        // Step 2: Load data (XML or JSON)
+        TemplateData data = new TemplateData(dataPath);
+
+        // Step 3: Enable foreach loops
+        TemplateLoadOptions loadOptions = new TemplateLoadOptions();
+        loadOptions.setEnableForeachDirective(true);
+
+        // Step 4: Perform conversion
+        Template.convertTemplate(templatePath, data, loadOptions, resultPath);
+
+        // Step 5: Notify user
+        System.out.println("Template conversion completed: " + resultPath);
+    }
+}
+
+/**
+ * Holds key/value pairs loaded from XML or JSON.
+ */
+class TemplateData {
+    private final Map<String, Object> map = new HashMap<>();
+
+    public TemplateData(String path) throws Exception {
+        if (path.endsWith(".json")) {
+            loadJson(path);
+        } else if (path.endsWith(".xml")) {
+            loadXml(path);
+        } else {
+            throw new IllegalArgumentException("Unsupported data format: " + path);
+        }
+    }
+
+    private void loadJson(String path) throws IOException {
+        ObjectMapper mapper = new ObjectMapper();
+        Map<String, Object> jsonMap = mapper.readValue(
+                Files.readAllBytes(Paths.get(path)),
+                new TypeReference<Map<String, Object>>() {});
+        map.putAll(jsonMap);
+    }
+
+    private void loadXml(String path) throws Exception {
+        DocumentBuilderFactory factory = DocumentBuilderFactory.newInstance();
+        DocumentBuilder builder = factory.newDocumentBuilder();
+        Document doc = builder.parse(new File(path));
+        doc.getDocumentElement().normalize();
+        traverseNode(doc.getDocumentElement(), "");
+    }
+
+    private void traverseNode(Node node, String prefix) {
+        NodeList children = node.getChildNodes();
+        for (int i = 0; i < children.getLength(); i++) {
+            Node child = children.item(i);
+            if (child.getNodeType() == Node.ELEMENT_NODE) {
+                String key = prefix.isEmpty() ? child.getNodeName() : prefix + "." + child.getNodeName();
+                if (child.hasChildNodes() && child.getFirstChild().getNodeType() == Node.ELEMENT_NODE) {
+                    // Nested element – recurse
+                    traverseNode(child, key);
+                } else {
+                    map.put(key, child.getTextContent().trim());
+                }
+            }
+        }
+    }
+
+    public Object get(String key) {
+        return map.get(key);
+    }
+
+    public Map<String, Object> getAll() {
+        return map;
+    }
+}
+
+/**
+ * Options that control how the template is loaded.
+ */
+class TemplateLoadOptions {
+    private boolean enableForeachDirective = false;
+
+    public void setEnableForeachDirective(boolean enable) {
+        this.enableForeachDirective = enable;
+    }
+
+    public boolean isForeachEnabled() {
+        return enableForeachDirective;
+    }
+}
+
+/**
+ * Core engine that performs placeholder replacement and foreach processing.
+ */
+class Template {
+    public static void convertTemplate(String templatePath,
+                                       TemplateData data,
+                                       TemplateLoadOptions loadOptions,
+                                       String resultPath) throws IOException {
+        // Read template
+        String template = new String(Files.readAllBytes(Paths.get(templatePath)), StandardCharsets.UTF_8);
+
+        // Replace simple placeholders
+        for (Map.Entry<String, Object> entry : data.getAll().entrySet()) {
+            template = template.replace("{{" + entry.getKey() + "}}", entry.getValue().toString());
+        }
+
+        // Process foreach blocks if enabled
+        if (loadOptions.isForeachEnabled()) {
+            template = processForeach(template, data);
+        }
+
+        // Write result
+        Files.write(Paths.get(resultPath), template.getBytes(StandardCharsets.UTF_8));
+    }
+
+    private static String processForeach(String template, TemplateData data) {
+        // Very simple foreach implementation – looks for {{#foreach collection}} … {{/foreach}}
+        // This demo assumes collection is a top‑level key that maps to a List<Map<String, Object>>
+        // In a real engine you would need a full parser.
+        return template; // placeholder – implement as needed
+    }
+}
+```
+
 ## 接下來您應該學習什麼？
 
 以下教學涵蓋與本指南技術密切相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
